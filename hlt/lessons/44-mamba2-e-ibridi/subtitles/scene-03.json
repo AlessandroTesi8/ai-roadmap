@@ -1,0 +1,803 @@
+{
+  "duration": 54.546,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.44,
+      "text": "Torniamo alla matrice S,",
+      "words": [
+        {
+          "text": "Torniamo",
+          "start": 0.02,
+          "end": 0.44
+        },
+        {
+          "text": "alla",
+          "start": 0.58,
+          "end": 0.74
+        },
+        {
+          "text": "matrice",
+          "start": 0.78,
+          "end": 1.16
+        },
+        {
+          "text": "S,",
+          "start": 1.4,
+          "end": 1.44
+        }
+      ]
+    },
+    {
+      "start": 2.2,
+      "end": 4.841,
+      "text": "e scriviamoci due volte sulla stessa chiave.",
+      "words": [
+        {
+          "text": "e",
+          "start": 2.2,
+          "end": 2.24
+        },
+        {
+          "text": "scriviamoci",
+          "start": 2.38,
+          "end": 2.9
+        },
+        {
+          "text": "due",
+          "start": 3.12,
+          "end": 3.36
+        },
+        {
+          "text": "volte",
+          "start": 3.4,
+          "end": 3.821
+        },
+        {
+          "text": "sulla",
+          "start": 4.021,
+          "end": 4.221
+        },
+        {
+          "text": "stessa",
+          "start": 4.261,
+          "end": 4.501
+        },
+        {
+          "text": "chiave.",
+          "start": 4.561,
+          "end": 4.841
+        }
+      ]
+    },
+    {
+      "start": 5.741,
+      "end": 6.881,
+      "text": "Anna ha tre anni.",
+      "words": [
+        {
+          "text": "Anna",
+          "start": 5.741,
+          "end": 6.021
+        },
+        {
+          "text": "ha",
+          "start": 6.221,
+          "end": 6.281
+        },
+        {
+          "text": "tre",
+          "start": 6.381,
+          "end": 6.521
+        },
+        {
+          "text": "anni.",
+          "start": 6.621,
+          "end": 6.881
+        }
+      ]
+    },
+    {
+      "start": 7.561,
+      "end": 8.361,
+      "text": "Bruno ne ha due.",
+      "words": [
+        {
+          "text": "Bruno",
+          "start": 7.561,
+          "end": 7.841
+        },
+        {
+          "text": "ne",
+          "start": 7.981,
+          "end": 8.041
+        },
+        {
+          "text": "ha",
+          "start": 8.081,
+          "end": 8.121
+        },
+        {
+          "text": "due.",
+          "start": 8.181,
+          "end": 8.361
+        }
+      ]
+    },
+    {
+      "start": 9.181,
+      "end": 10.861,
+      "text": "Poi: Anna ne ha cinque.",
+      "words": [
+        {
+          "text": "Poi:",
+          "start": 9.181,
+          "end": 9.361
+        },
+        {
+          "text": "Anna",
+          "start": 9.881,
+          "end": 10.121
+        },
+        {
+          "text": "ne",
+          "start": 10.261,
+          "end": 10.321
+        },
+        {
+          "text": "ha",
+          "start": 10.341,
+          "end": 10.381
+        },
+        {
+          "text": "cinque.",
+          "start": 10.461,
+          "end": 10.861
+        }
+      ]
+    },
+    {
+      "start": 11.622,
+      "end": 14.042,
+      "text": "Se sommi soltanto, Anna ne ha otto.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 11.622,
+          "end": 11.702
+        },
+        {
+          "text": "sommi",
+          "start": 11.782,
+          "end": 12.002
+        },
+        {
+          "text": "soltanto,",
+          "start": 12.042,
+          "end": 12.602
+        },
+        {
+          "text": "Anna",
+          "start": 13.322,
+          "end": 13.502
+        },
+        {
+          "text": "ne",
+          "start": 13.562,
+          "end": 13.622
+        },
+        {
+          "text": "ha",
+          "start": 13.662,
+          "end": 13.702
+        },
+        {
+          "text": "otto.",
+          "start": 13.782,
+          "end": 14.042
+        }
+      ]
+    },
+    {
+      "start": 14.862,
+      "end": 16.082,
+      "text": "Se fai sbiadire tutto,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 14.862,
+          "end": 14.942
+        },
+        {
+          "text": "fai",
+          "start": 15.002,
+          "end": 15.162
+        },
+        {
+          "text": "sbiadire",
+          "start": 15.222,
+          "end": 15.662
+        },
+        {
+          "text": "tutto,",
+          "start": 15.722,
+          "end": 16.082
+        }
+      ]
+    },
+    {
+      "start": 16.642,
+      "end": 19.783,
+      "text": "Anna ne ha quasi sei, e intanto Bruno è ringiovanito.",
+      "words": [
+        {
+          "text": "Anna",
+          "start": 16.642,
+          "end": 16.822
+        },
+        {
+          "text": "ne",
+          "start": 16.902,
+          "end": 16.962
+        },
+        {
+          "text": "ha",
+          "start": 17.002,
+          "end": 17.042
+        },
+        {
+          "text": "quasi",
+          "start": 17.282,
+          "end": 17.642
+        },
+        {
+          "text": "sei,",
+          "start": 17.742,
+          "end": 18.042
+        },
+        {
+          "text": "e",
+          "start": 18.502,
+          "end": 18.542
+        },
+        {
+          "text": "intanto",
+          "start": 18.582,
+          "end": 18.882
+        },
+        {
+          "text": "Bruno",
+          "start": 18.902,
+          "end": 19.143
+        },
+        {
+          "text": "è",
+          "start": 19.183,
+          "end": 19.223
+        },
+        {
+          "text": "ringiovanito.",
+          "start": 19.263,
+          "end": 19.783
+        }
+      ]
+    },
+    {
+      "start": 20.623,
+      "end": 22.823,
+      "text": "Quello che vorresti è correggere solo Anna.",
+      "words": [
+        {
+          "text": "Quello",
+          "start": 20.623,
+          "end": 20.823
+        },
+        {
+          "text": "che",
+          "start": 20.843,
+          "end": 20.903
+        },
+        {
+          "text": "vorresti",
+          "start": 20.943,
+          "end": 21.323
+        },
+        {
+          "text": "è",
+          "start": 21.463,
+          "end": 21.503
+        },
+        {
+          "text": "correggere",
+          "start": 21.563,
+          "end": 22.023
+        },
+        {
+          "text": "solo",
+          "start": 22.143,
+          "end": 22.383
+        },
+        {
+          "text": "Anna.",
+          "start": 22.563,
+          "end": 22.823
+        }
+      ]
+    },
+    {
+      "start": 23.783,
+      "end": 25.423,
+      "text": "La regola delta fa proprio questo.",
+      "words": [
+        {
+          "text": "La",
+          "start": 23.783,
+          "end": 23.823
+        },
+        {
+          "text": "regola",
+          "start": 23.863,
+          "end": 24.123
+        },
+        {
+          "text": "delta",
+          "start": 24.203,
+          "end": 24.563
+        },
+        {
+          "text": "fa",
+          "start": 24.723,
+          "end": 24.783
+        },
+        {
+          "text": "proprio",
+          "start": 24.843,
+          "end": 25.063
+        },
+        {
+          "text": "questo.",
+          "start": 25.103,
+          "end": 25.423
+        }
+      ]
+    },
+    {
+      "start": 26.103,
+      "end": 27.144,
+      "text": "Legge il valore che c'è già,",
+      "words": [
+        {
+          "text": "Legge",
+          "start": 26.103,
+          "end": 26.363
+        },
+        {
+          "text": "il",
+          "start": 26.403,
+          "end": 26.463
+        },
+        {
+          "text": "valore",
+          "start": 26.483,
+          "end": 26.723
+        },
+        {
+          "text": "che",
+          "start": 26.764,
+          "end": 26.844
+        },
+        {
+          "text": "c'è",
+          "start": 26.884,
+          "end": 26.984
+        },
+        {
+          "text": "già,",
+          "start": 27.044,
+          "end": 27.144
+        }
+      ]
+    },
+    {
+      "start": 27.724,
+      "end": 28.984,
+      "text": "lo confronta con il nuovo,",
+      "words": [
+        {
+          "text": "lo",
+          "start": 27.724,
+          "end": 27.804
+        },
+        {
+          "text": "confronta",
+          "start": 27.864,
+          "end": 28.384
+        },
+        {
+          "text": "con",
+          "start": 28.424,
+          "end": 28.544
+        },
+        {
+          "text": "il",
+          "start": 28.564,
+          "end": 28.644
+        },
+        {
+          "text": "nuovo,",
+          "start": 28.704,
+          "end": 28.984
+        }
+      ]
+    },
+    {
+      "start": 29.564,
+      "end": 30.984,
+      "text": "e scrive solo la differenza.",
+      "words": [
+        {
+          "text": "e",
+          "start": 29.564,
+          "end": 29.604
+        },
+        {
+          "text": "scrive",
+          "start": 29.624,
+          "end": 29.904
+        },
+        {
+          "text": "solo",
+          "start": 30.064,
+          "end": 30.324
+        },
+        {
+          "text": "la",
+          "start": 30.364,
+          "end": 30.424
+        },
+        {
+          "text": "differenza.",
+          "start": 30.444,
+          "end": 30.984
+        }
+      ]
+    },
+    {
+      "start": 31.824,
+      "end": 34.745,
+      "text": "Con chiavi perpendicolari, Bruno non si accorge di nulla.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 31.824,
+          "end": 31.964
+        },
+        {
+          "text": "chiavi",
+          "start": 32.004,
+          "end": 32.204
+        },
+        {
+          "text": "perpendicolari,",
+          "start": 32.264,
+          "end": 33.184
+        },
+        {
+          "text": "Bruno",
+          "start": 33.544,
+          "end": 33.804
+        },
+        {
+          "text": "non",
+          "start": 33.844,
+          "end": 33.964
+        },
+        {
+          "text": "si",
+          "start": 33.984,
+          "end": 34.044
+        },
+        {
+          "text": "accorge",
+          "start": 34.064,
+          "end": 34.364
+        },
+        {
+          "text": "di",
+          "start": 34.405,
+          "end": 34.465
+        },
+        {
+          "text": "nulla.",
+          "start": 34.505,
+          "end": 34.745
+        }
+      ]
+    },
+    {
+      "start": 35.645,
+      "end": 40.205,
+      "text": "E se guardi bene la formula, è un passo di discesa del gradiente su un",
+      "words": [
+        {
+          "text": "E",
+          "start": 35.645,
+          "end": 35.685
+        },
+        {
+          "text": "se",
+          "start": 35.725,
+          "end": 35.805
+        },
+        {
+          "text": "guardi",
+          "start": 35.865,
+          "end": 36.105
+        },
+        {
+          "text": "bene",
+          "start": 36.185,
+          "end": 36.345
+        },
+        {
+          "text": "la",
+          "start": 36.405,
+          "end": 36.445
+        },
+        {
+          "text": "formula,",
+          "start": 36.485,
+          "end": 36.925
+        },
+        {
+          "text": "è",
+          "start": 37.385,
+          "end": 37.425
+        },
+        {
+          "text": "un",
+          "start": 37.525,
+          "end": 37.625
+        },
+        {
+          "text": "passo",
+          "start": 37.725,
+          "end": 38.065
+        },
+        {
+          "text": "di",
+          "start": 38.125,
+          "end": 38.185
+        },
+        {
+          "text": "discesa",
+          "start": 38.225,
+          "end": 38.565
+        },
+        {
+          "text": "del",
+          "start": 38.605,
+          "end": 38.705
+        },
+        {
+          "text": "gradiente",
+          "start": 38.725,
+          "end": 39.265
+        },
+        {
+          "text": "su",
+          "start": 39.785,
+          "end": 39.905
+        },
+        {
+          "text": "un",
+          "start": 40.065,
+          "end": 40.205
+        }
+      ]
+    },
+    {
+      "start": 40.245,
+      "end": 41.185,
+      "text": "errore di predizione.",
+      "words": [
+        {
+          "text": "errore",
+          "start": 40.245,
+          "end": 40.505
+        },
+        {
+          "text": "di",
+          "start": 40.545,
+          "end": 40.605
+        },
+        {
+          "text": "predizione.",
+          "start": 40.645,
+          "end": 41.185
+        }
+      ]
+    },
+    {
+      "start": 42.006,
+      "end": 44.586,
+      "text": "Lo stato si sta addestrando, mentre il modello legge.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 42.006,
+          "end": 42.066
+        },
+        {
+          "text": "stato",
+          "start": 42.106,
+          "end": 42.346
+        },
+        {
+          "text": "si",
+          "start": 42.406,
+          "end": 42.486
+        },
+        {
+          "text": "sta",
+          "start": 42.566,
+          "end": 42.666
+        },
+        {
+          "text": "addestrando,",
+          "start": 42.726,
+          "end": 43.446
+        },
+        {
+          "text": "mentre",
+          "start": 43.586,
+          "end": 43.846
+        },
+        {
+          "text": "il",
+          "start": 43.886,
+          "end": 43.926
+        },
+        {
+          "text": "modello",
+          "start": 43.966,
+          "end": 44.246
+        },
+        {
+          "text": "legge.",
+          "start": 44.286,
+          "end": 44.586
+        }
+      ]
+    },
+    {
+      "start": 45.726,
+      "end": 47.906,
+      "text": "Le versioni più recenti combinano le due cose:",
+      "words": [
+        {
+          "text": "Le",
+          "start": 45.726,
+          "end": 45.786
+        },
+        {
+          "text": "versioni",
+          "start": 45.806,
+          "end": 46.106
+        },
+        {
+          "text": "più",
+          "start": 46.146,
+          "end": 46.226
+        },
+        {
+          "text": "recenti",
+          "start": 46.266,
+          "end": 46.626
+        },
+        {
+          "text": "combinano",
+          "start": 46.746,
+          "end": 47.266
+        },
+        {
+          "text": "le",
+          "start": 47.326,
+          "end": 47.386
+        },
+        {
+          "text": "due",
+          "start": 47.426,
+          "end": 47.566
+        },
+        {
+          "text": "cose:",
+          "start": 47.606,
+          "end": 47.906
+        }
+      ]
+    },
+    {
+      "start": 48.546,
+      "end": 53.747,
+      "text": "una porta per cancellare tutto quando cambia argomento, e una correzione per la singola voce.",
+      "words": [
+        {
+          "text": "una",
+          "start": 48.546,
+          "end": 48.666
+        },
+        {
+          "text": "porta",
+          "start": 48.746,
+          "end": 49.106
+        },
+        {
+          "text": "per",
+          "start": 49.146,
+          "end": 49.246
+        },
+        {
+          "text": "cancellare",
+          "start": 49.286,
+          "end": 49.727
+        },
+        {
+          "text": "tutto",
+          "start": 49.767,
+          "end": 50.007
+        },
+        {
+          "text": "quando",
+          "start": 50.047,
+          "end": 50.247
+        },
+        {
+          "text": "cambia",
+          "start": 50.287,
+          "end": 50.507
+        },
+        {
+          "text": "argomento,",
+          "start": 50.547,
+          "end": 51.047
+        },
+        {
+          "text": "e",
+          "start": 51.587,
+          "end": 51.627
+        },
+        {
+          "text": "una",
+          "start": 51.707,
+          "end": 51.827
+        },
+        {
+          "text": "correzione",
+          "start": 51.927,
+          "end": 52.667
+        },
+        {
+          "text": "per",
+          "start": 53.007,
+          "end": 53.107
+        },
+        {
+          "text": "la",
+          "start": 53.147,
+          "end": 53.187
+        },
+        {
+          "text": "singola",
+          "start": 53.227,
+          "end": 53.507
+        },
+        {
+          "text": "voce.",
+          "start": 53.547,
+          "end": 53.747
+        }
+      ]
+    }
+  ]
+}

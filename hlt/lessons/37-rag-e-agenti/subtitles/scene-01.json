@@ -1,0 +1,781 @@
+{
+  "duration": 59.256,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 5.241,
+      "text": "RAG vuol dire generazione aumentata dalla ricerca, e sono due pezzi che già conosci.",
+      "words": [
+        {
+          "text": "RAG",
+          "start": 0.08,
+          "end": 0.32
+        },
+        {
+          "text": "vuol",
+          "start": 0.66,
+          "end": 0.82
+        },
+        {
+          "text": "dire",
+          "start": 0.9,
+          "end": 1.12
+        },
+        {
+          "text": "generazione",
+          "start": 1.22,
+          "end": 1.92
+        },
+        {
+          "text": "aumentata",
+          "start": 2.06,
+          "end": 2.62
+        },
+        {
+          "text": "dalla",
+          "start": 2.68,
+          "end": 2.86
+        },
+        {
+          "text": "ricerca,",
+          "start": 2.9,
+          "end": 3.34
+        },
+        {
+          "text": "e",
+          "start": 3.84,
+          "end": 3.88
+        },
+        {
+          "text": "sono",
+          "start": 3.96,
+          "end": 4.121
+        },
+        {
+          "text": "due",
+          "start": 4.181,
+          "end": 4.281
+        },
+        {
+          "text": "pezzi",
+          "start": 4.321,
+          "end": 4.561
+        },
+        {
+          "text": "che",
+          "start": 4.601,
+          "end": 4.701
+        },
+        {
+          "text": "già",
+          "start": 4.741,
+          "end": 4.821
+        },
+        {
+          "text": "conosci.",
+          "start": 4.861,
+          "end": 5.241
+        }
+      ]
+    },
+    {
+      "start": 5.861,
+      "end": 8.381,
+      "text": "Un retriever, che trova i brani più pertinenti.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 5.861,
+          "end": 5.961
+        },
+        {
+          "text": "retriever,",
+          "start": 6.041,
+          "end": 6.481
+        },
+        {
+          "text": "che",
+          "start": 6.821,
+          "end": 6.921
+        },
+        {
+          "text": "trova",
+          "start": 6.961,
+          "end": 7.201
+        },
+        {
+          "text": "i",
+          "start": 7.281,
+          "end": 7.321
+        },
+        {
+          "text": "brani",
+          "start": 7.361,
+          "end": 7.581
+        },
+        {
+          "text": "più",
+          "start": 7.661,
+          "end": 7.741
+        },
+        {
+          "text": "pertinenti.",
+          "start": 7.781,
+          "end": 8.381
+        }
+      ]
+    },
+    {
+      "start": 9.101,
+      "end": 12.162,
+      "text": "E un generatore, cioè un modello linguistico che risponde.",
+      "words": [
+        {
+          "text": "E",
+          "start": 9.101,
+          "end": 9.141
+        },
+        {
+          "text": "un",
+          "start": 9.221,
+          "end": 9.321
+        },
+        {
+          "text": "generatore,",
+          "start": 9.361,
+          "end": 9.941
+        },
+        {
+          "text": "cioè",
+          "start": 10.301,
+          "end": 10.441
+        },
+        {
+          "text": "un",
+          "start": 10.521,
+          "end": 10.581
+        },
+        {
+          "text": "modello",
+          "start": 10.621,
+          "end": 10.921
+        },
+        {
+          "text": "linguistico",
+          "start": 10.961,
+          "end": 11.501
+        },
+        {
+          "text": "che",
+          "start": 11.541,
+          "end": 11.621
+        },
+        {
+          "text": "risponde.",
+          "start": 11.701,
+          "end": 12.162
+        }
+      ]
+    },
+    {
+      "start": 12.902,
+      "end": 13.542,
+      "text": "Come si parlano?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 12.902,
+          "end": 13.062
+        },
+        {
+          "text": "si",
+          "start": 13.102,
+          "end": 13.162
+        },
+        {
+          "text": "parlano?",
+          "start": 13.202,
+          "end": 13.542
+        }
+      ]
+    },
+    {
+      "start": 14.342,
+      "end": 18.242,
+      "text": "Nel modo più semplice possibile: incolli i brani nel prompt.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 14.342,
+          "end": 14.462
+        },
+        {
+          "text": "modo",
+          "start": 14.502,
+          "end": 14.662
+        },
+        {
+          "text": "più",
+          "start": 14.782,
+          "end": 14.922
+        },
+        {
+          "text": "semplice",
+          "start": 15.042,
+          "end": 15.482
+        },
+        {
+          "text": "possibile:",
+          "start": 15.522,
+          "end": 16.042
+        },
+        {
+          "text": "incolli",
+          "start": 16.422,
+          "end": 17.002
+        },
+        {
+          "text": "i",
+          "start": 17.182,
+          "end": 17.222
+        },
+        {
+          "text": "brani",
+          "start": 17.262,
+          "end": 17.562
+        },
+        {
+          "text": "nel",
+          "start": 17.742,
+          "end": 17.882
+        },
+        {
+          "text": "prompt.",
+          "start": 17.922,
+          "end": 18.242
+        }
+      ]
+    },
+    {
+      "start": 19.162,
+      "end": 21.603,
+      "text": "Ecco due brani sul Flauto magico, numerati.",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 19.162,
+          "end": 19.322
+        },
+        {
+          "text": "due",
+          "start": 19.442,
+          "end": 19.562
+        },
+        {
+          "text": "brani",
+          "start": 19.582,
+          "end": 19.822
+        },
+        {
+          "text": "sul",
+          "start": 19.983,
+          "end": 20.123
+        },
+        {
+          "text": "Flauto",
+          "start": 20.163,
+          "end": 20.443
+        },
+        {
+          "text": "magico,",
+          "start": 20.483,
+          "end": 20.843
+        },
+        {
+          "text": "numerati.",
+          "start": 21.163,
+          "end": 21.603
+        }
+      ]
+    },
+    {
+      "start": 22.283,
+      "end": 26.583,
+      "text": "Poi l'istruzione: rispondi alla domanda usando queste informazioni.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 22.283,
+          "end": 22.443
+        },
+        {
+          "text": "l'istruzione:",
+          "start": 22.583,
+          "end": 23.183
+        },
+        {
+          "text": "rispondi",
+          "start": 23.763,
+          "end": 24.283
+        },
+        {
+          "text": "alla",
+          "start": 24.403,
+          "end": 24.563
+        },
+        {
+          "text": "domanda",
+          "start": 24.603,
+          "end": 24.963
+        },
+        {
+          "text": "usando",
+          "start": 25.123,
+          "end": 25.483
+        },
+        {
+          "text": "queste",
+          "start": 25.563,
+          "end": 25.823
+        },
+        {
+          "text": "informazioni.",
+          "start": 25.863,
+          "end": 26.583
+        }
+      ]
+    },
+    {
+      "start": 27.423,
+      "end": 31.204,
+      "text": "Il modello legge, e risponde: millesettecentonovantuno.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 27.423,
+          "end": 27.503
+        },
+        {
+          "text": "modello",
+          "start": 27.543,
+          "end": 27.883
+        },
+        {
+          "text": "legge,",
+          "start": 27.923,
+          "end": 28.304
+        },
+        {
+          "text": "e",
+          "start": 28.944,
+          "end": 28.984
+        },
+        {
+          "text": "risponde:",
+          "start": 29.064,
+          "end": 29.464
+        },
+        {
+          "text": "millesettecentonovantuno.",
+          "start": 29.884,
+          "end": 31.204
+        }
+      ]
+    },
+    {
+      "start": 31.704,
+      "end": 33.604,
+      "text": "E aggiunge un due fra parentesi.",
+      "words": [
+        {
+          "text": "E",
+          "start": 31.704,
+          "end": 31.744
+        },
+        {
+          "text": "aggiunge",
+          "start": 31.784,
+          "end": 32.144
+        },
+        {
+          "text": "un",
+          "start": 32.324,
+          "end": 32.424
+        },
+        {
+          "text": "due",
+          "start": 32.504,
+          "end": 32.724
+        },
+        {
+          "text": "fra",
+          "start": 32.944,
+          "end": 33.044
+        },
+        {
+          "text": "parentesi.",
+          "start": 33.104,
+          "end": 33.604
+        }
+      ]
+    },
+    {
+      "start": 34.464,
+      "end": 38.025,
+      "text": "Quel numerino vale oro, perché ti dice dove controllare.",
+      "words": [
+        {
+          "text": "Quel",
+          "start": 34.464,
+          "end": 34.644
+        },
+        {
+          "text": "numerino",
+          "start": 34.724,
+          "end": 35.284
+        },
+        {
+          "text": "vale",
+          "start": 35.544,
+          "end": 35.744
+        },
+        {
+          "text": "oro,",
+          "start": 35.864,
+          "end": 36.065
+        },
+        {
+          "text": "perché",
+          "start": 36.565,
+          "end": 36.785
+        },
+        {
+          "text": "ti",
+          "start": 36.825,
+          "end": 36.885
+        },
+        {
+          "text": "dice",
+          "start": 36.925,
+          "end": 37.125
+        },
+        {
+          "text": "dove",
+          "start": 37.205,
+          "end": 37.365
+        },
+        {
+          "text": "controllare.",
+          "start": 37.405,
+          "end": 38.025
+        }
+      ]
+    },
+    {
+      "start": 38.885,
+      "end": 40.725,
+      "text": "Nota che non abbiamo addestrato niente.",
+      "words": [
+        {
+          "text": "Nota",
+          "start": 38.885,
+          "end": 39.085
+        },
+        {
+          "text": "che",
+          "start": 39.245,
+          "end": 39.345
+        },
+        {
+          "text": "non",
+          "start": 39.445,
+          "end": 39.565
+        },
+        {
+          "text": "abbiamo",
+          "start": 39.585,
+          "end": 39.805
+        },
+        {
+          "text": "addestrato",
+          "start": 39.845,
+          "end": 40.305
+        },
+        {
+          "text": "niente.",
+          "start": 40.345,
+          "end": 40.725
+        }
+      ]
+    },
+    {
+      "start": 41.265,
+      "end": 42.565,
+      "text": "Nessun peso è cambiato.",
+      "words": [
+        {
+          "text": "Nessun",
+          "start": 41.265,
+          "end": 41.625
+        },
+        {
+          "text": "peso",
+          "start": 41.705,
+          "end": 41.925
+        },
+        {
+          "text": "è",
+          "start": 41.965,
+          "end": 42.005
+        },
+        {
+          "text": "cambiato.",
+          "start": 42.045,
+          "end": 42.565
+        }
+      ]
+    },
+    {
+      "start": 43.385,
+      "end": 45.446,
+      "text": "La conoscenza arriva con il contesto,",
+      "words": [
+        {
+          "text": "La",
+          "start": 43.385,
+          "end": 43.445
+        },
+        {
+          "text": "conoscenza",
+          "start": 43.485,
+          "end": 44.006
+        },
+        {
+          "text": "arriva",
+          "start": 44.166,
+          "end": 44.506
+        },
+        {
+          "text": "con",
+          "start": 44.566,
+          "end": 44.686
+        },
+        {
+          "text": "il",
+          "start": 44.726,
+          "end": 44.806
+        },
+        {
+          "text": "contesto,",
+          "start": 44.866,
+          "end": 45.446
+        }
+      ]
+    },
+    {
+      "start": 46.146,
+      "end": 47.386,
+      "text": "e quando il documento cambia,",
+      "words": [
+        {
+          "text": "e",
+          "start": 46.146,
+          "end": 46.186
+        },
+        {
+          "text": "quando",
+          "start": 46.246,
+          "end": 46.486
+        },
+        {
+          "text": "il",
+          "start": 46.526,
+          "end": 46.566
+        },
+        {
+          "text": "documento",
+          "start": 46.606,
+          "end": 47.006
+        },
+        {
+          "text": "cambia,",
+          "start": 47.046,
+          "end": 47.386
+        }
+      ]
+    },
+    {
+      "start": 48.066,
+      "end": 49.126,
+      "text": "basta cambiare il documento.",
+      "words": [
+        {
+          "text": "basta",
+          "start": 48.066,
+          "end": 48.266
+        },
+        {
+          "text": "cambiare",
+          "start": 48.306,
+          "end": 48.566
+        },
+        {
+          "text": "il",
+          "start": 48.606,
+          "end": 48.646
+        },
+        {
+          "text": "documento.",
+          "start": 48.666,
+          "end": 49.126
+        }
+      ]
+    },
+    {
+      "start": 49.726,
+      "end": 50.406,
+      "text": "Non il modello.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 49.726,
+          "end": 49.866
+        },
+        {
+          "text": "il",
+          "start": 49.906,
+          "end": 49.986
+        },
+        {
+          "text": "modello.",
+          "start": 50.026,
+          "end": 50.406
+        }
+      ]
+    },
+    {
+      "start": 51.626,
+      "end": 56.067,
+      "text": "Nel lavoro originale del duemilaventi, in realtà, i due pezzi si addestravano insieme.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 51.626,
+          "end": 51.726
+        },
+        {
+          "text": "lavoro",
+          "start": 51.766,
+          "end": 51.987
+        },
+        {
+          "text": "originale",
+          "start": 52.007,
+          "end": 52.487
+        },
+        {
+          "text": "del",
+          "start": 52.647,
+          "end": 52.767
+        },
+        {
+          "text": "duemilaventi,",
+          "start": 52.787,
+          "end": 53.367
+        },
+        {
+          "text": "in",
+          "start": 53.427,
+          "end": 53.487
+        },
+        {
+          "text": "realtà,",
+          "start": 53.527,
+          "end": 53.827
+        },
+        {
+          "text": "i",
+          "start": 54.347,
+          "end": 54.387
+        },
+        {
+          "text": "due",
+          "start": 54.407,
+          "end": 54.527
+        },
+        {
+          "text": "pezzi",
+          "start": 54.567,
+          "end": 54.827
+        },
+        {
+          "text": "si",
+          "start": 54.927,
+          "end": 54.987
+        },
+        {
+          "text": "addestravano",
+          "start": 55.047,
+          "end": 55.587
+        },
+        {
+          "text": "insieme.",
+          "start": 55.647,
+          "end": 56.067
+        }
+      ]
+    },
+    {
+      "start": 56.687,
+      "end": 58.647,
+      "text": "Oggi di solito si prende un modello già pronto.",
+      "words": [
+        {
+          "text": "Oggi",
+          "start": 56.687,
+          "end": 56.867
+        },
+        {
+          "text": "di",
+          "start": 56.967,
+          "end": 57.027
+        },
+        {
+          "text": "solito",
+          "start": 57.067,
+          "end": 57.367
+        },
+        {
+          "text": "si",
+          "start": 57.407,
+          "end": 57.467
+        },
+        {
+          "text": "prende",
+          "start": 57.507,
+          "end": 57.747
+        },
+        {
+          "text": "un",
+          "start": 57.787,
+          "end": 57.847
+        },
+        {
+          "text": "modello",
+          "start": 57.867,
+          "end": 58.167
+        },
+        {
+          "text": "già",
+          "start": 58.207,
+          "end": 58.287
+        },
+        {
+          "text": "pronto.",
+          "start": 58.327,
+          "end": 58.647
+        }
+      ]
+    }
+  ]
+}

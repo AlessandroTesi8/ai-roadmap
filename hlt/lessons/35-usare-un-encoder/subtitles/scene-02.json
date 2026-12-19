@@ -1,0 +1,771 @@
+{
+  "duration": 58.326,
+  "segments": [
+    {
+      "start": 0.919,
+      "end": 4.1,
+      "text": "Disambiguare vuol dire: data una parola in una frase,",
+      "words": [
+        {
+          "text": "Disambiguare",
+          "start": 0.919,
+          "end": 1.64
+        },
+        {
+          "text": "vuol",
+          "start": 1.68,
+          "end": 1.82
+        },
+        {
+          "text": "dire:",
+          "start": 1.84,
+          "end": 2.02
+        },
+        {
+          "text": "data",
+          "start": 2.56,
+          "end": 2.78
+        },
+        {
+          "text": "una",
+          "start": 2.92,
+          "end": 3.06
+        },
+        {
+          "text": "parola",
+          "start": 3.1,
+          "end": 3.38
+        },
+        {
+          "text": "in",
+          "start": 3.44,
+          "end": 3.5
+        },
+        {
+          "text": "una",
+          "start": 3.52,
+          "end": 3.64
+        },
+        {
+          "text": "frase,",
+          "start": 3.68,
+          "end": 4.1
+        }
+      ]
+    },
+    {
+      "start": 4.52,
+      "end": 5.6,
+      "text": "quale dei suoi sensi è?",
+      "words": [
+        {
+          "text": "quale",
+          "start": 4.52,
+          "end": 4.78
+        },
+        {
+          "text": "dei",
+          "start": 4.84,
+          "end": 4.96
+        },
+        {
+          "text": "suoi",
+          "start": 5.0,
+          "end": 5.14
+        },
+        {
+          "text": "sensi",
+          "start": 5.18,
+          "end": 5.46
+        },
+        {
+          "text": "è?",
+          "start": 5.56,
+          "end": 5.6
+        }
+      ]
+    },
+    {
+      "start": 6.54,
+      "end": 8.34,
+      "text": "La ricetta migliore è anche la più semplice.",
+      "words": [
+        {
+          "text": "La",
+          "start": 6.54,
+          "end": 6.6
+        },
+        {
+          "text": "ricetta",
+          "start": 6.64,
+          "end": 6.94
+        },
+        {
+          "text": "migliore",
+          "start": 6.96,
+          "end": 7.28
+        },
+        {
+          "text": "è",
+          "start": 7.4,
+          "end": 7.44
+        },
+        {
+          "text": "anche",
+          "start": 7.48,
+          "end": 7.62
+        },
+        {
+          "text": "la",
+          "start": 7.64,
+          "end": 7.7
+        },
+        {
+          "text": "più",
+          "start": 7.72,
+          "end": 7.82
+        },
+        {
+          "text": "semplice.",
+          "start": 7.9,
+          "end": 8.34
+        }
+      ]
+    },
+    {
+      "start": 8.92,
+      "end": 13.361,
+      "text": "Prendi esempi già etichettati, calcola i vettori, e fai la media per ogni senso.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 8.92,
+          "end": 9.18
+        },
+        {
+          "text": "esempi",
+          "start": 9.24,
+          "end": 9.6
+        },
+        {
+          "text": "già",
+          "start": 9.7,
+          "end": 9.8
+        },
+        {
+          "text": "etichettati,",
+          "start": 9.9,
+          "end": 10.521
+        },
+        {
+          "text": "calcola",
+          "start": 10.921,
+          "end": 11.261
+        },
+        {
+          "text": "i",
+          "start": 11.301,
+          "end": 11.341
+        },
+        {
+          "text": "vettori,",
+          "start": 11.341,
+          "end": 11.721
+        },
+        {
+          "text": "e",
+          "start": 12.021,
+          "end": 12.061
+        },
+        {
+          "text": "fai",
+          "start": 12.121,
+          "end": 12.261
+        },
+        {
+          "text": "la",
+          "start": 12.301,
+          "end": 12.361
+        },
+        {
+          "text": "media",
+          "start": 12.401,
+          "end": 12.621
+        },
+        {
+          "text": "per",
+          "start": 12.641,
+          "end": 12.741
+        },
+        {
+          "text": "ogni",
+          "start": 12.761,
+          "end": 12.921
+        },
+        {
+          "text": "senso.",
+          "start": 13.001,
+          "end": 13.361
+        }
+      ]
+    },
+    {
+      "start": 14.461,
+      "end": 15.241,
+      "text": "Arriva un caso nuovo?",
+      "words": [
+        {
+          "text": "Arriva",
+          "start": 14.461,
+          "end": 14.701
+        },
+        {
+          "text": "un",
+          "start": 14.721,
+          "end": 14.781
+        },
+        {
+          "text": "caso",
+          "start": 14.801,
+          "end": 14.961
+        },
+        {
+          "text": "nuovo?",
+          "start": 15.001,
+          "end": 15.241
+        }
+      ]
+    },
+    {
+      "start": 16.061,
+      "end": 17.701,
+      "text": "Vince il senso più vicino.",
+      "words": [
+        {
+          "text": "Vince",
+          "start": 16.061,
+          "end": 16.441
+        },
+        {
+          "text": "il",
+          "start": 16.601,
+          "end": 16.701
+        },
+        {
+          "text": "senso",
+          "start": 16.841,
+          "end": 17.141
+        },
+        {
+          "text": "più",
+          "start": 17.201,
+          "end": 17.301
+        },
+        {
+          "text": "vicino.",
+          "start": 17.341,
+          "end": 17.701
+        }
+      ]
+    },
+    {
+      "start": 18.682,
+      "end": 21.582,
+      "text": "Passeggiavamo lungo il bank dell'Arno.",
+      "words": [
+        {
+          "text": "Passeggiavamo",
+          "start": 18.682,
+          "end": 19.522
+        },
+        {
+          "text": "lungo",
+          "start": 19.622,
+          "end": 20.002
+        },
+        {
+          "text": "il",
+          "start": 20.282,
+          "end": 20.402
+        },
+        {
+          "text": "bank",
+          "start": 20.582,
+          "end": 20.922
+        },
+        {
+          "text": "dell'Arno.",
+          "start": 21.102,
+          "end": 21.582
+        }
+      ]
+    },
+    {
+      "start": 22.362,
+      "end": 24.942,
+      "text": "Coseno con il senso denaro, settantanove.",
+      "words": [
+        {
+          "text": "Coseno",
+          "start": 22.362,
+          "end": 22.702
+        },
+        {
+          "text": "con",
+          "start": 22.762,
+          "end": 22.882
+        },
+        {
+          "text": "il",
+          "start": 22.922,
+          "end": 23.002
+        },
+        {
+          "text": "senso",
+          "start": 23.042,
+          "end": 23.302
+        },
+        {
+          "text": "denaro,",
+          "start": 23.362,
+          "end": 23.782
+        },
+        {
+          "text": "settantanove.",
+          "start": 24.282,
+          "end": 24.942
+        }
+      ]
+    },
+    {
+      "start": 25.382,
+      "end": 27.463,
+      "text": "Con il senso fiume, novantacinque.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 25.382,
+          "end": 25.502
+        },
+        {
+          "text": "il",
+          "start": 25.542,
+          "end": 25.622
+        },
+        {
+          "text": "senso",
+          "start": 25.662,
+          "end": 25.922
+        },
+        {
+          "text": "fiume,",
+          "start": 26.022,
+          "end": 26.362
+        },
+        {
+          "text": "novantacinque.",
+          "start": 26.662,
+          "end": 27.463
+        }
+      ]
+    },
+    {
+      "start": 28.263,
+      "end": 28.643,
+      "text": "È la riva.",
+      "words": [
+        {
+          "text": "È",
+          "start": 28.263,
+          "end": 28.303
+        },
+        {
+          "text": "la",
+          "start": 28.343,
+          "end": 28.423
+        },
+        {
+          "text": "riva.",
+          "start": 28.483,
+          "end": 28.643
+        }
+      ]
+    },
+    {
+      "start": 30.063,
+      "end": 31.983,
+      "text": "Con word2vec sarebbe impossibile:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 30.063,
+          "end": 30.223
+        },
+        {
+          "text": "word2vec",
+          "start": 30.323,
+          "end": 30.863
+        },
+        {
+          "text": "sarebbe",
+          "start": 31.023,
+          "end": 31.283
+        },
+        {
+          "text": "impossibile:",
+          "start": 31.343,
+          "end": 31.983
+        }
+      ]
+    },
+    {
+      "start": 32.563,
+      "end": 36.124,
+      "text": "bank avrebbe sempre lo stesso vettore, quindi sempre la stessa risposta.",
+      "words": [
+        {
+          "text": "bank",
+          "start": 32.563,
+          "end": 32.863
+        },
+        {
+          "text": "avrebbe",
+          "start": 33.043,
+          "end": 33.343
+        },
+        {
+          "text": "sempre",
+          "start": 33.443,
+          "end": 33.723
+        },
+        {
+          "text": "lo",
+          "start": 33.783,
+          "end": 33.843
+        },
+        {
+          "text": "stesso",
+          "start": 33.863,
+          "end": 34.123
+        },
+        {
+          "text": "vettore,",
+          "start": 34.163,
+          "end": 34.523
+        },
+        {
+          "text": "quindi",
+          "start": 34.563,
+          "end": 34.783
+        },
+        {
+          "text": "sempre",
+          "start": 34.963,
+          "end": 35.243
+        },
+        {
+          "text": "la",
+          "start": 35.323,
+          "end": 35.383
+        },
+        {
+          "text": "stessa",
+          "start": 35.403,
+          "end": 35.644
+        },
+        {
+          "text": "risposta.",
+          "start": 35.684,
+          "end": 36.124
+        }
+      ]
+    },
+    {
+      "start": 37.324,
+      "end": 40.824,
+      "text": "C'è però una stranezza, da tenere a mente quando usi questi vettori.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 37.324,
+          "end": 37.444
+        },
+        {
+          "text": "però",
+          "start": 37.504,
+          "end": 37.644
+        },
+        {
+          "text": "una",
+          "start": 37.704,
+          "end": 37.844
+        },
+        {
+          "text": "stranezza,",
+          "start": 37.904,
+          "end": 38.544
+        },
+        {
+          "text": "da",
+          "start": 38.844,
+          "end": 38.924
+        },
+        {
+          "text": "tenere",
+          "start": 39.004,
+          "end": 39.264
+        },
+        {
+          "text": "a",
+          "start": 39.284,
+          "end": 39.324
+        },
+        {
+          "text": "mente",
+          "start": 39.344,
+          "end": 39.584
+        },
+        {
+          "text": "quando",
+          "start": 39.624,
+          "end": 39.844
+        },
+        {
+          "text": "usi",
+          "start": 39.904,
+          "end": 40.044
+        },
+        {
+          "text": "questi",
+          "start": 40.104,
+          "end": 40.344
+        },
+        {
+          "text": "vettori.",
+          "start": 40.384,
+          "end": 40.824
+        }
+      ]
+    },
+    {
+      "start": 41.824,
+      "end": 44.745,
+      "text": "Nell'ultimo strato puntano quasi tutti dalla stessa parte:",
+      "words": [
+        {
+          "text": "Nell'ultimo",
+          "start": 41.824,
+          "end": 42.244
+        },
+        {
+          "text": "strato",
+          "start": 42.304,
+          "end": 42.664
+        },
+        {
+          "text": "puntano",
+          "start": 42.724,
+          "end": 43.064
+        },
+        {
+          "text": "quasi",
+          "start": 43.164,
+          "end": 43.444
+        },
+        {
+          "text": "tutti",
+          "start": 43.504,
+          "end": 43.804
+        },
+        {
+          "text": "dalla",
+          "start": 43.844,
+          "end": 44.044
+        },
+        {
+          "text": "stessa",
+          "start": 44.084,
+          "end": 44.345
+        },
+        {
+          "text": "parte:",
+          "start": 44.405,
+          "end": 44.745
+        }
+      ]
+    },
+    {
+      "start": 45.305,
+      "end": 47.705,
+      "text": "anche due parole a caso hanno coseno altissimo.",
+      "words": [
+        {
+          "text": "anche",
+          "start": 45.305,
+          "end": 45.485
+        },
+        {
+          "text": "due",
+          "start": 45.545,
+          "end": 45.645
+        },
+        {
+          "text": "parole",
+          "start": 45.685,
+          "end": 45.905
+        },
+        {
+          "text": "a",
+          "start": 45.945,
+          "end": 45.985
+        },
+        {
+          "text": "caso",
+          "start": 46.025,
+          "end": 46.345
+        },
+        {
+          "text": "hanno",
+          "start": 46.525,
+          "end": 46.725
+        },
+        {
+          "text": "coseno",
+          "start": 46.765,
+          "end": 47.065
+        },
+        {
+          "text": "altissimo.",
+          "start": 47.125,
+          "end": 47.705
+        }
+      ]
+    },
+    {
+      "start": 48.145,
+      "end": 50.505,
+      "text": "Poche dimensioni enormi dominano tutto.",
+      "words": [
+        {
+          "text": "Poche",
+          "start": 48.145,
+          "end": 48.365
+        },
+        {
+          "text": "dimensioni",
+          "start": 48.405,
+          "end": 48.965
+        },
+        {
+          "text": "enormi",
+          "start": 49.185,
+          "end": 49.625
+        },
+        {
+          "text": "dominano",
+          "start": 49.765,
+          "end": 50.165
+        },
+        {
+          "text": "tutto.",
+          "start": 50.225,
+          "end": 50.505
+        }
+      ]
+    },
+    {
+      "start": 51.585,
+      "end": 56.306,
+      "text": "Prima di confrontare, quindi, standardizza: togli la media e dividi per la deviazione,",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 51.585,
+          "end": 51.765
+        },
+        {
+          "text": "di",
+          "start": 51.805,
+          "end": 51.865
+        },
+        {
+          "text": "confrontare,",
+          "start": 51.885,
+          "end": 52.445
+        },
+        {
+          "text": "quindi,",
+          "start": 52.505,
+          "end": 52.746
+        },
+        {
+          "text": "standardizza:",
+          "start": 52.806,
+          "end": 53.526
+        },
+        {
+          "text": "togli",
+          "start": 54.006,
+          "end": 54.266
+        },
+        {
+          "text": "la",
+          "start": 54.326,
+          "end": 54.386
+        },
+        {
+          "text": "media",
+          "start": 54.426,
+          "end": 54.706
+        },
+        {
+          "text": "e",
+          "start": 54.926,
+          "end": 54.966
+        },
+        {
+          "text": "dividi",
+          "start": 55.026,
+          "end": 55.346
+        },
+        {
+          "text": "per",
+          "start": 55.406,
+          "end": 55.526
+        },
+        {
+          "text": "la",
+          "start": 55.566,
+          "end": 55.626
+        },
+        {
+          "text": "deviazione,",
+          "start": 55.666,
+          "end": 56.306
+        }
+      ]
+    },
+    {
+      "start": 56.686,
+      "end": 57.826,
+      "text": "dimensione per dimensione.",
+      "words": [
+        {
+          "text": "dimensione",
+          "start": 56.686,
+          "end": 57.126
+        },
+        {
+          "text": "per",
+          "start": 57.166,
+          "end": 57.266
+        },
+        {
+          "text": "dimensione.",
+          "start": 57.306,
+          "end": 57.826
+        }
+      ]
+    }
+  ]
+}

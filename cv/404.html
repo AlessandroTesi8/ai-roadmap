@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="studio">
+<head>
+  <meta charset="UTF-8" /><meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pagina non trovata — Computer Vision</title>
+  <meta name="theme-color" content="#F6F6F3" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/ai-roadmap/cv/assets/favicon-lia.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/ai-roadmap/cv/assets/apple-touch-icon.png" />
+  <script>
+    (function () {
+      var BASE = "/ai-roadmap/cv/";
+      var READY = ["01-cose-la-visione", "02-luce-e-superfici", "03-pinhole-e-prospettiva", "04-camere-lineari", "05-colore", "06-convoluzione", "07-fourier", "08-teorema-convoluzione", "09-filtri-blur", "10-derivate-e-gradiente", "11-laplaciano-e-sharpening"];
+      var path = window.location.pathname || "";
+      var rel = path.indexOf(BASE) === 0 ? path.slice(BASE.length) : path.replace(/^\/+/, "");
+      rel = rel.replace(/^videolezioni\/+/, "").replace(/\/+$/, "").replace(/\.html$/i, "");
+      if (READY.indexOf(rel) !== -1) {
+        window.location.replace(BASE + rel + "/" + window.location.search + window.location.hash);
+      }
+    })();
+  </script>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #F6F6F3;
+      color: #141413;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      padding: 24px;
+    }
+    .card {
+      max-width: 520px;
+      width: 100%;
+      background: #FFFFFF;
+      border: 1px solid #E5E5E0;
+      border-radius: 20px;
+      padding: 36px;
+      box-shadow: 0 1px 2px rgba(20, 20, 19, 0.04), 0 16px 40px rgba(20, 20, 19, 0.06);
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(29, 78, 216, 0.08);
+      color: #1D4ED8;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+    h1 { margin: 18px 0 10px; font-size: 28px; letter-spacing: -0.025em; }
+    p { margin: 0 0 26px; color: #464642; line-height: 1.55; }
+    a.btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 999px;
+      background: #141413;
+      color: #FFFFFF;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a.btn:hover { background: #1D4ED8; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">ERRORE 404 · COMPUTER VISION</span>
+    <h1>Lezione o pagina non trovata</h1>
+    <p>Il link potrebbe appartenere a un capitolo ancora in preparazione oppure contenere un indirizzo non valido.</p>
+    <a class="btn" href="/ai-roadmap/cv/">Torna al catalogo del corso</a>
+  </main>
+</body>
+</html>

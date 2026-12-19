@@ -1,0 +1,803 @@
+{
+  "duration": 59.412,
+  "segments": [
+    {
+      "start": 0.988,
+      "end": 3.368,
+      "text": "La mossa di Mamba, alla fine del duemilaventitré,",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.988,
+          "end": 1.048
+        },
+        {
+          "text": "mossa",
+          "start": 1.088,
+          "end": 1.308
+        },
+        {
+          "text": "di",
+          "start": 1.368,
+          "end": 1.428
+        },
+        {
+          "text": "Mamba,",
+          "start": 1.488,
+          "end": 1.828
+        },
+        {
+          "text": "alla",
+          "start": 2.188,
+          "end": 2.328
+        },
+        {
+          "text": "fine",
+          "start": 2.368,
+          "end": 2.568
+        },
+        {
+          "text": "del",
+          "start": 2.608,
+          "end": 2.728
+        },
+        {
+          "text": "duemilaventitré,",
+          "start": 2.748,
+          "end": 3.368
+        }
+      ]
+    },
+    {
+      "start": 3.988,
+      "end": 4.828,
+      "text": "si dice in una riga:",
+      "words": [
+        {
+          "text": "si",
+          "start": 3.988,
+          "end": 4.048
+        },
+        {
+          "text": "dice",
+          "start": 4.088,
+          "end": 4.288
+        },
+        {
+          "text": "in",
+          "start": 4.348,
+          "end": 4.408
+        },
+        {
+          "text": "una",
+          "start": 4.428,
+          "end": 4.548
+        },
+        {
+          "text": "riga:",
+          "start": 4.608,
+          "end": 4.828
+        }
+      ]
+    },
+    {
+      "start": 5.709,
+      "end": 7.009,
+      "text": "delta, B e C",
+      "words": [
+        {
+          "text": "delta,",
+          "start": 5.709,
+          "end": 6.089
+        },
+        {
+          "text": "B",
+          "start": 6.449,
+          "end": 6.489
+        },
+        {
+          "text": "e",
+          "start": 6.849,
+          "end": 6.889
+        },
+        {
+          "text": "C",
+          "start": 6.969,
+          "end": 7.009
+        }
+      ]
+    },
+    {
+      "start": 7.589,
+      "end": 8.929,
+      "text": "non sono più parametri fissi.",
+      "words": [
+        {
+          "text": "non",
+          "start": 7.589,
+          "end": 7.729
+        },
+        {
+          "text": "sono",
+          "start": 7.789,
+          "end": 7.969
+        },
+        {
+          "text": "più",
+          "start": 8.009,
+          "end": 8.109
+        },
+        {
+          "text": "parametri",
+          "start": 8.169,
+          "end": 8.589
+        },
+        {
+          "text": "fissi.",
+          "start": 8.629,
+          "end": 8.929
+        }
+      ]
+    },
+    {
+      "start": 9.609,
+      "end": 12.089,
+      "text": "Li calcola il token, con un piccolo strato lineare.",
+      "words": [
+        {
+          "text": "Li",
+          "start": 9.609,
+          "end": 9.669
+        },
+        {
+          "text": "calcola",
+          "start": 9.709,
+          "end": 10.089
+        },
+        {
+          "text": "il",
+          "start": 10.129,
+          "end": 10.189
+        },
+        {
+          "text": "token,",
+          "start": 10.269,
+          "end": 10.629
+        },
+        {
+          "text": "con",
+          "start": 10.869,
+          "end": 10.989
+        },
+        {
+          "text": "un",
+          "start": 11.029,
+          "end": 11.089
+        },
+        {
+          "text": "piccolo",
+          "start": 11.109,
+          "end": 11.389
+        },
+        {
+          "text": "strato",
+          "start": 11.429,
+          "end": 11.669
+        },
+        {
+          "text": "lineare.",
+          "start": 11.709,
+          "end": 12.089
+        }
+      ]
+    },
+    {
+      "start": 12.849,
+      "end": 14.629,
+      "text": "Ecco l'effetto, con numeri d'esempio.",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 12.849,
+          "end": 13.009
+        },
+        {
+          "text": "l'effetto,",
+          "start": 13.029,
+          "end": 13.449
+        },
+        {
+          "text": "con",
+          "start": 13.809,
+          "end": 13.909
+        },
+        {
+          "text": "numeri",
+          "start": 13.949,
+          "end": 14.169
+        },
+        {
+          "text": "d'esempio.",
+          "start": 14.209,
+          "end": 14.629
+        }
+      ]
+    },
+    {
+      "start": 15.809,
+      "end": 19.009,
+      "text": "Il gatto, um, uh, si sedette.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 15.809,
+          "end": 15.929
+        },
+        {
+          "text": "gatto,",
+          "start": 16.329,
+          "end": 16.769
+        },
+        {
+          "text": "um,",
+          "start": 17.289,
+          "end": 17.349
+        },
+        {
+          "text": "uh,",
+          "start": 17.449,
+          "end": 18.109
+        },
+        {
+          "text": "si",
+          "start": 18.369,
+          "end": 18.449
+        },
+        {
+          "text": "sedette.",
+          "start": 18.549,
+          "end": 19.009
+        }
+      ]
+    },
+    {
+      "start": 20.549,
+      "end": 24.65,
+      "text": "Alle esitazioni il modello assegna delta quasi zero: il tempo non passa,",
+      "words": [
+        {
+          "text": "Alle",
+          "start": 20.549,
+          "end": 20.689
+        },
+        {
+          "text": "esitazioni",
+          "start": 20.729,
+          "end": 21.229
+        },
+        {
+          "text": "il",
+          "start": 21.289,
+          "end": 21.349
+        },
+        {
+          "text": "modello",
+          "start": 21.369,
+          "end": 21.649
+        },
+        {
+          "text": "assegna",
+          "start": 21.669,
+          "end": 22.01
+        },
+        {
+          "text": "delta",
+          "start": 22.23,
+          "end": 22.53
+        },
+        {
+          "text": "quasi",
+          "start": 22.59,
+          "end": 22.85
+        },
+        {
+          "text": "zero:",
+          "start": 22.95,
+          "end": 23.19
+        },
+        {
+          "text": "il",
+          "start": 23.73,
+          "end": 23.79
+        },
+        {
+          "text": "tempo",
+          "start": 23.81,
+          "end": 24.03
+        },
+        {
+          "text": "non",
+          "start": 24.13,
+          "end": 24.27
+        },
+        {
+          "text": "passa,",
+          "start": 24.31,
+          "end": 24.65
+        }
+      ]
+    },
+    {
+      "start": 25.07,
+      "end": 27.93,
+      "text": "lo stato resta identico, come se non fossero mai state dette.",
+      "words": [
+        {
+          "text": "lo",
+          "start": 25.07,
+          "end": 25.13
+        },
+        {
+          "text": "stato",
+          "start": 25.15,
+          "end": 25.37
+        },
+        {
+          "text": "resta",
+          "start": 25.47,
+          "end": 25.65
+        },
+        {
+          "text": "identico,",
+          "start": 25.73,
+          "end": 26.25
+        },
+        {
+          "text": "come",
+          "start": 26.49,
+          "end": 26.63
+        },
+        {
+          "text": "se",
+          "start": 26.71,
+          "end": 26.79
+        },
+        {
+          "text": "non",
+          "start": 26.83,
+          "end": 26.93
+        },
+        {
+          "text": "fossero",
+          "start": 26.97,
+          "end": 27.27
+        },
+        {
+          "text": "mai",
+          "start": 27.29,
+          "end": 27.41
+        },
+        {
+          "text": "state",
+          "start": 27.43,
+          "end": 27.63
+        },
+        {
+          "text": "dette.",
+          "start": 27.67,
+          "end": 27.93
+        }
+      ]
+    },
+    {
+      "start": 28.91,
+      "end": 31.49,
+      "text": "A gatto assegna un delta grande:",
+      "words": [
+        {
+          "text": "A",
+          "start": 28.91,
+          "end": 28.95
+        },
+        {
+          "text": "gatto",
+          "start": 29.25,
+          "end": 29.67
+        },
+        {
+          "text": "assegna",
+          "start": 30.27,
+          "end": 30.59
+        },
+        {
+          "text": "un",
+          "start": 30.75,
+          "end": 30.83
+        },
+        {
+          "text": "delta",
+          "start": 30.87,
+          "end": 31.09
+        },
+        {
+          "text": "grande:",
+          "start": 31.15,
+          "end": 31.49
+        }
+      ]
+    },
+    {
+      "start": 32.05,
+      "end": 33.29,
+      "text": "scrivi, questo conta.",
+      "words": [
+        {
+          "text": "scrivi,",
+          "start": 32.05,
+          "end": 32.39
+        },
+        {
+          "text": "questo",
+          "start": 32.67,
+          "end": 32.95
+        },
+        {
+          "text": "conta.",
+          "start": 32.99,
+          "end": 33.29
+        }
+      ]
+    },
+    {
+      "start": 34.43,
+      "end": 36.43,
+      "text": "Quindi delta decide quanto dimenticare.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 34.43,
+          "end": 34.63
+        },
+        {
+          "text": "delta",
+          "start": 34.69,
+          "end": 34.91
+        },
+        {
+          "text": "decide",
+          "start": 35.01,
+          "end": 35.29
+        },
+        {
+          "text": "quanto",
+          "start": 35.41,
+          "end": 35.75
+        },
+        {
+          "text": "dimenticare.",
+          "start": 35.79,
+          "end": 36.43
+        }
+      ]
+    },
+    {
+      "start": 37.35,
+      "end": 39.871,
+      "text": "B decide in quale cassetto mettere l'informazione.",
+      "words": [
+        {
+          "text": "B",
+          "start": 37.35,
+          "end": 37.39
+        },
+        {
+          "text": "decide",
+          "start": 37.61,
+          "end": 37.911
+        },
+        {
+          "text": "in",
+          "start": 37.971,
+          "end": 38.031
+        },
+        {
+          "text": "quale",
+          "start": 38.091,
+          "end": 38.311
+        },
+        {
+          "text": "cassetto",
+          "start": 38.351,
+          "end": 38.731
+        },
+        {
+          "text": "mettere",
+          "start": 38.771,
+          "end": 39.051
+        },
+        {
+          "text": "l'informazione.",
+          "start": 39.091,
+          "end": 39.871
+        }
+      ]
+    },
+    {
+      "start": 40.651,
+      "end": 42.471,
+      "text": "C decide quale cassetto aprire.",
+      "words": [
+        {
+          "text": "C",
+          "start": 40.651,
+          "end": 40.691
+        },
+        {
+          "text": "decide",
+          "start": 40.931,
+          "end": 41.251
+        },
+        {
+          "text": "quale",
+          "start": 41.431,
+          "end": 41.731
+        },
+        {
+          "text": "cassetto",
+          "start": 41.771,
+          "end": 42.111
+        },
+        {
+          "text": "aprire.",
+          "start": 42.151,
+          "end": 42.471
+        }
+      ]
+    },
+    {
+      "start": 43.671,
+      "end": 47.691,
+      "text": "La softplus serve a tenere delta positivo, così il sistema resta stabile.",
+      "words": [
+        {
+          "text": "La",
+          "start": 43.671,
+          "end": 43.751
+        },
+        {
+          "text": "softplus",
+          "start": 43.831,
+          "end": 44.351
+        },
+        {
+          "text": "serve",
+          "start": 44.571,
+          "end": 44.791
+        },
+        {
+          "text": "a",
+          "start": 44.831,
+          "end": 44.871
+        },
+        {
+          "text": "tenere",
+          "start": 44.891,
+          "end": 45.131
+        },
+        {
+          "text": "delta",
+          "start": 45.191,
+          "end": 45.411
+        },
+        {
+          "text": "positivo,",
+          "start": 45.451,
+          "end": 45.991
+        },
+        {
+          "text": "così",
+          "start": 46.311,
+          "end": 46.471
+        },
+        {
+          "text": "il",
+          "start": 46.551,
+          "end": 46.611
+        },
+        {
+          "text": "sistema",
+          "start": 46.651,
+          "end": 46.951
+        },
+        {
+          "text": "resta",
+          "start": 47.031,
+          "end": 47.231
+        },
+        {
+          "text": "stabile.",
+          "start": 47.291,
+          "end": 47.691
+        }
+      ]
+    },
+    {
+      "start": 48.611,
+      "end": 50.071,
+      "text": "E attenzione a che cosa abbiamo perso:",
+      "words": [
+        {
+          "text": "E",
+          "start": 48.611,
+          "end": 48.651
+        },
+        {
+          "text": "attenzione",
+          "start": 48.751,
+          "end": 49.111
+        },
+        {
+          "text": "a",
+          "start": 49.151,
+          "end": 49.191
+        },
+        {
+          "text": "che",
+          "start": 49.211,
+          "end": 49.291
+        },
+        {
+          "text": "cosa",
+          "start": 49.311,
+          "end": 49.471
+        },
+        {
+          "text": "abbiamo",
+          "start": 49.491,
+          "end": 49.691
+        },
+        {
+          "text": "perso:",
+          "start": 49.731,
+          "end": 50.071
+        }
+      ]
+    },
+    {
+      "start": 50.671,
+      "end": 53.611,
+      "text": "il filtro non è più unico, quindi addio convoluzione.",
+      "words": [
+        {
+          "text": "il",
+          "start": 50.671,
+          "end": 50.751
+        },
+        {
+          "text": "filtro",
+          "start": 50.771,
+          "end": 51.051
+        },
+        {
+          "text": "non",
+          "start": 51.191,
+          "end": 51.311
+        },
+        {
+          "text": "è",
+          "start": 51.351,
+          "end": 51.391
+        },
+        {
+          "text": "più",
+          "start": 51.411,
+          "end": 51.511
+        },
+        {
+          "text": "unico,",
+          "start": 51.611,
+          "end": 51.931
+        },
+        {
+          "text": "quindi",
+          "start": 52.311,
+          "end": 52.511
+        },
+        {
+          "text": "addio",
+          "start": 52.631,
+          "end": 52.911
+        },
+        {
+          "text": "convoluzione.",
+          "start": 52.951,
+          "end": 53.611
+        }
+      ]
+    },
+    {
+      "start": 54.452,
+      "end": 56.352,
+      "text": "Ma ogni passo è ancora lineare.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 54.452,
+          "end": 54.512
+        },
+        {
+          "text": "ogni",
+          "start": 54.692,
+          "end": 54.912
+        },
+        {
+          "text": "passo",
+          "start": 54.972,
+          "end": 55.292
+        },
+        {
+          "text": "è",
+          "start": 55.352,
+          "end": 55.392
+        },
+        {
+          "text": "ancora",
+          "start": 55.432,
+          "end": 55.792
+        },
+        {
+          "text": "lineare.",
+          "start": 55.852,
+          "end": 56.352
+        }
+      ]
+    },
+    {
+      "start": 56.912,
+      "end": 58.912,
+      "text": "E lo scan, ti ricordi, chiede solo quello.",
+      "words": [
+        {
+          "text": "E",
+          "start": 56.912,
+          "end": 56.952
+        },
+        {
+          "text": "lo",
+          "start": 56.972,
+          "end": 57.032
+        },
+        {
+          "text": "scan,",
+          "start": 57.072,
+          "end": 57.332
+        },
+        {
+          "text": "ti",
+          "start": 57.492,
+          "end": 57.552
+        },
+        {
+          "text": "ricordi,",
+          "start": 57.592,
+          "end": 57.972
+        },
+        {
+          "text": "chiede",
+          "start": 58.112,
+          "end": 58.332
+        },
+        {
+          "text": "solo",
+          "start": 58.472,
+          "end": 58.652
+        },
+        {
+          "text": "quello.",
+          "start": 58.672,
+          "end": 58.912
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,795 @@
+{
+  "duration": 46.598,
+  "segments": [
+    {
+      "start": 0.513,
+      "end": 2.474,
+      "text": "Come si addestra una rete che gira in tondo?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 0.513,
+          "end": 0.673
+        },
+        {
+          "text": "si",
+          "start": 0.753,
+          "end": 0.813
+        },
+        {
+          "text": "addestra",
+          "start": 0.853,
+          "end": 1.253
+        },
+        {
+          "text": "una",
+          "start": 1.353,
+          "end": 1.453
+        },
+        {
+          "text": "rete",
+          "start": 1.493,
+          "end": 1.693
+        },
+        {
+          "text": "che",
+          "start": 1.713,
+          "end": 1.793
+        },
+        {
+          "text": "gira",
+          "start": 1.873,
+          "end": 2.054
+        },
+        {
+          "text": "in",
+          "start": 2.094,
+          "end": 2.154
+        },
+        {
+          "text": "tondo?",
+          "start": 2.174,
+          "end": 2.474
+        }
+      ]
+    },
+    {
+      "start": 3.114,
+      "end": 3.614,
+      "text": "Si srotola.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 3.114,
+          "end": 3.194
+        },
+        {
+          "text": "srotola.",
+          "start": 3.254,
+          "end": 3.614
+        }
+      ]
+    },
+    {
+      "start": 4.334,
+      "end": 6.734,
+      "text": "Fai una copia per ogni passo, e metti le copie in fila.",
+      "words": [
+        {
+          "text": "Fai",
+          "start": 4.334,
+          "end": 4.474
+        },
+        {
+          "text": "una",
+          "start": 4.514,
+          "end": 4.614
+        },
+        {
+          "text": "copia",
+          "start": 4.674,
+          "end": 4.874
+        },
+        {
+          "text": "per",
+          "start": 4.914,
+          "end": 4.994
+        },
+        {
+          "text": "ogni",
+          "start": 5.034,
+          "end": 5.174
+        },
+        {
+          "text": "passo,",
+          "start": 5.214,
+          "end": 5.554
+        },
+        {
+          "text": "e",
+          "start": 5.814,
+          "end": 5.854
+        },
+        {
+          "text": "metti",
+          "start": 5.914,
+          "end": 6.094
+        },
+        {
+          "text": "le",
+          "start": 6.134,
+          "end": 6.194
+        },
+        {
+          "text": "copie",
+          "start": 6.234,
+          "end": 6.414
+        },
+        {
+          "text": "in",
+          "start": 6.454,
+          "end": 6.494
+        },
+        {
+          "text": "fila.",
+          "start": 6.514,
+          "end": 6.734
+        }
+      ]
+    },
+    {
+      "start": 7.314,
+      "end": 10.294,
+      "text": "Non c'è più nessun ciclo: è una normale rete feedforward,",
+      "words": [
+        {
+          "text": "Non",
+          "start": 7.314,
+          "end": 7.414
+        },
+        {
+          "text": "c'è",
+          "start": 7.414,
+          "end": 7.514
+        },
+        {
+          "text": "più",
+          "start": 7.534,
+          "end": 7.634
+        },
+        {
+          "text": "nessun",
+          "start": 7.674,
+          "end": 7.934
+        },
+        {
+          "text": "ciclo:",
+          "start": 7.954,
+          "end": 8.214
+        },
+        {
+          "text": "è",
+          "start": 8.734,
+          "end": 8.774
+        },
+        {
+          "text": "una",
+          "start": 8.794,
+          "end": 8.914
+        },
+        {
+          "text": "normale",
+          "start": 8.954,
+          "end": 9.354
+        },
+        {
+          "text": "rete",
+          "start": 9.434,
+          "end": 9.614
+        },
+        {
+          "text": "feedforward,",
+          "start": 9.674,
+          "end": 10.294
+        }
+      ]
+    },
+    {
+      "start": 10.494,
+      "end": 12.055,
+      "text": "profonda quanto la frase è lunga.",
+      "words": [
+        {
+          "text": "profonda",
+          "start": 10.494,
+          "end": 11.034
+        },
+        {
+          "text": "quanto",
+          "start": 11.094,
+          "end": 11.334
+        },
+        {
+          "text": "la",
+          "start": 11.374,
+          "end": 11.414
+        },
+        {
+          "text": "frase",
+          "start": 11.454,
+          "end": 11.674
+        },
+        {
+          "text": "è",
+          "start": 11.714,
+          "end": 11.754
+        },
+        {
+          "text": "lunga.",
+          "start": 11.794,
+          "end": 12.055
+        }
+      ]
+    },
+    {
+      "start": 12.735,
+      "end": 16.455,
+      "text": "Con una particolarità: tutti gli strati hanno gli stessi pesi.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 12.735,
+          "end": 12.875
+        },
+        {
+          "text": "una",
+          "start": 12.895,
+          "end": 13.015
+        },
+        {
+          "text": "particolarità:",
+          "start": 13.055,
+          "end": 13.635
+        },
+        {
+          "text": "tutti",
+          "start": 14.235,
+          "end": 14.555
+        },
+        {
+          "text": "gli",
+          "start": 14.595,
+          "end": 14.735
+        },
+        {
+          "text": "strati",
+          "start": 14.815,
+          "end": 15.155
+        },
+        {
+          "text": "hanno",
+          "start": 15.195,
+          "end": 15.415
+        },
+        {
+          "text": "gli",
+          "start": 15.515,
+          "end": 15.675
+        },
+        {
+          "text": "stessi",
+          "start": 15.775,
+          "end": 16.155
+        },
+        {
+          "text": "pesi.",
+          "start": 16.195,
+          "end": 16.455
+        }
+      ]
+    },
+    {
+      "start": 17.415,
+      "end": 20.135,
+      "text": "In avanti, si va in ordine, e si conserva ogni stato.",
+      "words": [
+        {
+          "text": "In",
+          "start": 17.415,
+          "end": 17.495
+        },
+        {
+          "text": "avanti,",
+          "start": 17.515,
+          "end": 17.835
+        },
+        {
+          "text": "si",
+          "start": 18.035,
+          "end": 18.095
+        },
+        {
+          "text": "va",
+          "start": 18.135,
+          "end": 18.195
+        },
+        {
+          "text": "in",
+          "start": 18.255,
+          "end": 18.315
+        },
+        {
+          "text": "ordine,",
+          "start": 18.355,
+          "end": 18.695
+        },
+        {
+          "text": "e",
+          "start": 18.995,
+          "end": 19.035
+        },
+        {
+          "text": "si",
+          "start": 19.075,
+          "end": 19.135
+        },
+        {
+          "text": "conserva",
+          "start": 19.175,
+          "end": 19.515
+        },
+        {
+          "text": "ogni",
+          "start": 19.615,
+          "end": 19.795
+        },
+        {
+          "text": "stato.",
+          "start": 19.835,
+          "end": 20.135
+        }
+      ]
+    },
+    {
+      "start": 20.815,
+      "end": 24.176,
+      "text": "All'indietro si parte dall'ultima parola e si torna alla prima.",
+      "words": [
+        {
+          "text": "All'indietro",
+          "start": 20.815,
+          "end": 21.395
+        },
+        {
+          "text": "si",
+          "start": 21.796,
+          "end": 21.856
+        },
+        {
+          "text": "parte",
+          "start": 21.916,
+          "end": 22.136
+        },
+        {
+          "text": "dall'ultima",
+          "start": 22.196,
+          "end": 22.716
+        },
+        {
+          "text": "parola",
+          "start": 22.776,
+          "end": 23.096
+        },
+        {
+          "text": "e",
+          "start": 23.276,
+          "end": 23.316
+        },
+        {
+          "text": "si",
+          "start": 23.356,
+          "end": 23.416
+        },
+        {
+          "text": "torna",
+          "start": 23.456,
+          "end": 23.696
+        },
+        {
+          "text": "alla",
+          "start": 23.736,
+          "end": 23.876
+        },
+        {
+          "text": "prima.",
+          "start": 23.916,
+          "end": 24.176
+        }
+      ]
+    },
+    {
+      "start": 24.996,
+      "end": 29.156,
+      "text": "Siccome U è usata tante volte, il suo gradiente è la somma dei contributi di",
+      "words": [
+        {
+          "text": "Siccome",
+          "start": 24.996,
+          "end": 25.276
+        },
+        {
+          "text": "U",
+          "start": 25.456,
+          "end": 25.496
+        },
+        {
+          "text": "è",
+          "start": 25.676,
+          "end": 25.716
+        },
+        {
+          "text": "usata",
+          "start": 25.736,
+          "end": 25.976
+        },
+        {
+          "text": "tante",
+          "start": 26.016,
+          "end": 26.236
+        },
+        {
+          "text": "volte,",
+          "start": 26.276,
+          "end": 26.616
+        },
+        {
+          "text": "il",
+          "start": 26.956,
+          "end": 27.036
+        },
+        {
+          "text": "suo",
+          "start": 27.056,
+          "end": 27.176
+        },
+        {
+          "text": "gradiente",
+          "start": 27.216,
+          "end": 27.656
+        },
+        {
+          "text": "è",
+          "start": 27.696,
+          "end": 27.736
+        },
+        {
+          "text": "la",
+          "start": 27.776,
+          "end": 27.836
+        },
+        {
+          "text": "somma",
+          "start": 27.936,
+          "end": 28.236
+        },
+        {
+          "text": "dei",
+          "start": 28.296,
+          "end": 28.396
+        },
+        {
+          "text": "contributi",
+          "start": 28.436,
+          "end": 28.996
+        },
+        {
+          "text": "di",
+          "start": 29.076,
+          "end": 29.156
+        }
+      ]
+    },
+    {
+      "start": 29.256,
+      "end": 30.136,
+      "text": "tutti i passi.",
+      "words": [
+        {
+          "text": "tutti",
+          "start": 29.256,
+          "end": 29.596
+        },
+        {
+          "text": "i",
+          "start": 29.676,
+          "end": 29.716
+        },
+        {
+          "text": "passi.",
+          "start": 29.736,
+          "end": 30.136
+        }
+      ]
+    },
+    {
+      "start": 30.716,
+      "end": 34.117,
+      "text": "Si chiama backpropagation attraverso il tempo, ma è quella che sai già.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 30.716,
+          "end": 30.776
+        },
+        {
+          "text": "chiama",
+          "start": 30.816,
+          "end": 30.996
+        },
+        {
+          "text": "backpropagation",
+          "start": 31.136,
+          "end": 31.897
+        },
+        {
+          "text": "attraverso",
+          "start": 31.937,
+          "end": 32.317
+        },
+        {
+          "text": "il",
+          "start": 32.357,
+          "end": 32.417
+        },
+        {
+          "text": "tempo,",
+          "start": 32.457,
+          "end": 32.737
+        },
+        {
+          "text": "ma",
+          "start": 33.057,
+          "end": 33.117
+        },
+        {
+          "text": "è",
+          "start": 33.477,
+          "end": 33.517
+        },
+        {
+          "text": "quella",
+          "start": 33.557,
+          "end": 33.737
+        },
+        {
+          "text": "che",
+          "start": 33.757,
+          "end": 33.837
+        },
+        {
+          "text": "sai",
+          "start": 33.877,
+          "end": 33.997
+        },
+        {
+          "text": "già.",
+          "start": 34.037,
+          "end": 34.117
+        }
+      ]
+    },
+    {
+      "start": 34.997,
+      "end": 36.937,
+      "text": "Qui c'è anche il difetto che l'ha messa in crisi.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 34.997,
+          "end": 35.097
+        },
+        {
+          "text": "c'è",
+          "start": 35.257,
+          "end": 35.357
+        },
+        {
+          "text": "anche",
+          "start": 35.397,
+          "end": 35.577
+        },
+        {
+          "text": "il",
+          "start": 35.617,
+          "end": 35.677
+        },
+        {
+          "text": "difetto",
+          "start": 35.717,
+          "end": 36.117
+        },
+        {
+          "text": "che",
+          "start": 36.157,
+          "end": 36.237
+        },
+        {
+          "text": "l'ha",
+          "start": 36.257,
+          "end": 36.317
+        },
+        {
+          "text": "messa",
+          "start": 36.337,
+          "end": 36.517
+        },
+        {
+          "text": "in",
+          "start": 36.557,
+          "end": 36.597
+        },
+        {
+          "text": "crisi.",
+          "start": 36.637,
+          "end": 36.937
+        }
+      ]
+    },
+    {
+      "start": 37.497,
+      "end": 39.477,
+      "text": "Il passo cento deve aspettare il novantanove.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 37.497,
+          "end": 37.577
+        },
+        {
+          "text": "passo",
+          "start": 37.617,
+          "end": 37.817
+        },
+        {
+          "text": "cento",
+          "start": 37.877,
+          "end": 38.197
+        },
+        {
+          "text": "deve",
+          "start": 38.257,
+          "end": 38.377
+        },
+        {
+          "text": "aspettare",
+          "start": 38.417,
+          "end": 38.797
+        },
+        {
+          "text": "il",
+          "start": 38.817,
+          "end": 38.877
+        },
+        {
+          "text": "novantanove.",
+          "start": 38.897,
+          "end": 39.477
+        }
+      ]
+    },
+    {
+      "start": 40.137,
+      "end": 43.358,
+      "text": "Una scheda grafica con migliaia di processori, e tutti in coda.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 40.137,
+          "end": 40.237
+        },
+        {
+          "text": "scheda",
+          "start": 40.277,
+          "end": 40.477
+        },
+        {
+          "text": "grafica",
+          "start": 40.517,
+          "end": 40.837
+        },
+        {
+          "text": "con",
+          "start": 40.897,
+          "end": 41.017
+        },
+        {
+          "text": "migliaia",
+          "start": 41.057,
+          "end": 41.498
+        },
+        {
+          "text": "di",
+          "start": 41.538,
+          "end": 41.598
+        },
+        {
+          "text": "processori,",
+          "start": 41.638,
+          "end": 42.238
+        },
+        {
+          "text": "e",
+          "start": 42.578,
+          "end": 42.618
+        },
+        {
+          "text": "tutti",
+          "start": 42.738,
+          "end": 42.958
+        },
+        {
+          "text": "in",
+          "start": 42.998,
+          "end": 43.058
+        },
+        {
+          "text": "coda.",
+          "start": 43.098,
+          "end": 43.358
+        }
+      ]
+    },
+    {
+      "start": 43.938,
+      "end": 46.098,
+      "text": "È il motivo per cui il transformer ha vinto.",
+      "words": [
+        {
+          "text": "È",
+          "start": 43.938,
+          "end": 43.978
+        },
+        {
+          "text": "il",
+          "start": 44.018,
+          "end": 44.098
+        },
+        {
+          "text": "motivo",
+          "start": 44.138,
+          "end": 44.598
+        },
+        {
+          "text": "per",
+          "start": 44.778,
+          "end": 44.898
+        },
+        {
+          "text": "cui",
+          "start": 44.938,
+          "end": 45.058
+        },
+        {
+          "text": "il",
+          "start": 45.098,
+          "end": 45.158
+        },
+        {
+          "text": "transformer",
+          "start": 45.178,
+          "end": 45.738
+        },
+        {
+          "text": "ha",
+          "start": 45.738,
+          "end": 45.778
+        },
+        {
+          "text": "vinto.",
+          "start": 45.818,
+          "end": 46.098
+        }
+      ]
+    }
+  ]
+}

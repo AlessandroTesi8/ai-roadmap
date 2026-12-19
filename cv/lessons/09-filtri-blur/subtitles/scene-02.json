@@ -1,0 +1,942 @@
+{
+  "duration": 64.058,
+  "segments": [
+    {
+      "start": 0.987,
+      "end": 4.848,
+      "text": "Il box è semplice e veloce, ma ha un difetto che nello spazio non vedi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.987,
+          "end": 1.067
+        },
+        {
+          "text": "box",
+          "start": 1.107,
+          "end": 1.247
+        },
+        {
+          "text": "è",
+          "start": 1.387,
+          "end": 1.427
+        },
+        {
+          "text": "semplice",
+          "start": 1.528,
+          "end": 1.968
+        },
+        {
+          "text": "e",
+          "start": 2.008,
+          "end": 2.048
+        },
+        {
+          "text": "veloce,",
+          "start": 2.088,
+          "end": 2.448
+        },
+        {
+          "text": "ma",
+          "start": 2.968,
+          "end": 3.028
+        },
+        {
+          "text": "ha",
+          "start": 3.068,
+          "end": 3.128
+        },
+        {
+          "text": "un",
+          "start": 3.148,
+          "end": 3.228
+        },
+        {
+          "text": "difetto",
+          "start": 3.248,
+          "end": 3.628
+        },
+        {
+          "text": "che",
+          "start": 3.748,
+          "end": 3.828
+        },
+        {
+          "text": "nello",
+          "start": 3.888,
+          "end": 4.068
+        },
+        {
+          "text": "spazio",
+          "start": 4.108,
+          "end": 4.428
+        },
+        {
+          "text": "non",
+          "start": 4.468,
+          "end": 4.588
+        },
+        {
+          "text": "vedi.",
+          "start": 4.608,
+          "end": 4.848
+        }
+      ]
+    },
+    {
+      "start": 5.528,
+      "end": 6.548,
+      "text": "Guardiamolo in frequenza.",
+      "words": [
+        {
+          "text": "Guardiamolo",
+          "start": 5.528,
+          "end": 5.948
+        },
+        {
+          "text": "in",
+          "start": 5.968,
+          "end": 6.028
+        },
+        {
+          "text": "frequenza.",
+          "start": 6.048,
+          "end": 6.548
+        }
+      ]
+    },
+    {
+      "start": 7.729,
+      "end": 10.669,
+      "text": "La sua risposta è uno più due coseno di omega,",
+      "words": [
+        {
+          "text": "La",
+          "start": 7.729,
+          "end": 7.789
+        },
+        {
+          "text": "sua",
+          "start": 7.809,
+          "end": 7.909
+        },
+        {
+          "text": "risposta",
+          "start": 7.949,
+          "end": 8.349
+        },
+        {
+          "text": "è",
+          "start": 8.429,
+          "end": 8.469
+        },
+        {
+          "text": "uno",
+          "start": 8.789,
+          "end": 9.009
+        },
+        {
+          "text": "più",
+          "start": 9.229,
+          "end": 9.329
+        },
+        {
+          "text": "due",
+          "start": 9.489,
+          "end": 9.729
+        },
+        {
+          "text": "coseno",
+          "start": 9.809,
+          "end": 10.129
+        },
+        {
+          "text": "di",
+          "start": 10.189,
+          "end": 10.249
+        },
+        {
+          "text": "omega,",
+          "start": 10.349,
+          "end": 10.669
+        }
+      ]
+    },
+    {
+      "start": 10.969,
+      "end": 11.509,
+      "text": "diviso tre.",
+      "words": [
+        {
+          "text": "diviso",
+          "start": 10.969,
+          "end": 11.309
+        },
+        {
+          "text": "tre.",
+          "start": 11.369,
+          "end": 11.509
+        }
+      ]
+    },
+    {
+      "start": 12.409,
+      "end": 13.61,
+      "text": "A frequenza zero vale uno.",
+      "words": [
+        {
+          "text": "A",
+          "start": 12.409,
+          "end": 12.449
+        },
+        {
+          "text": "frequenza",
+          "start": 12.489,
+          "end": 12.829
+        },
+        {
+          "text": "zero",
+          "start": 12.929,
+          "end": 13.109
+        },
+        {
+          "text": "vale",
+          "start": 13.149,
+          "end": 13.33
+        },
+        {
+          "text": "uno.",
+          "start": 13.43,
+          "end": 13.61
+        }
+      ]
+    },
+    {
+      "start": 14.41,
+      "end": 17.43,
+      "text": "Scende, arriva a zero a due terzi di pi greco,",
+      "words": [
+        {
+          "text": "Scende,",
+          "start": 14.41,
+          "end": 14.89
+        },
+        {
+          "text": "arriva",
+          "start": 15.35,
+          "end": 15.61
+        },
+        {
+          "text": "a",
+          "start": 15.63,
+          "end": 15.67
+        },
+        {
+          "text": "zero",
+          "start": 15.73,
+          "end": 15.95
+        },
+        {
+          "text": "a",
+          "start": 16.11,
+          "end": 16.15
+        },
+        {
+          "text": "due",
+          "start": 16.27,
+          "end": 16.45
+        },
+        {
+          "text": "terzi",
+          "start": 16.51,
+          "end": 16.83
+        },
+        {
+          "text": "di",
+          "start": 16.87,
+          "end": 16.93
+        },
+        {
+          "text": "pi",
+          "start": 16.97,
+          "end": 17.05
+        },
+        {
+          "text": "greco,",
+          "start": 17.09,
+          "end": 17.43
+        }
+      ]
+    },
+    {
+      "start": 17.75,
+      "end": 18.47,
+      "text": "e poi risale.",
+      "words": [
+        {
+          "text": "e",
+          "start": 17.75,
+          "end": 17.79
+        },
+        {
+          "text": "poi",
+          "start": 17.83,
+          "end": 17.97
+        },
+        {
+          "text": "risale.",
+          "start": 18.05,
+          "end": 18.47
+        }
+      ]
+    },
+    {
+      "start": 19.07,
+      "end": 21.431,
+      "text": "Alla frequenza più alta vale meno un terzo.",
+      "words": [
+        {
+          "text": "Alla",
+          "start": 19.07,
+          "end": 19.21
+        },
+        {
+          "text": "frequenza",
+          "start": 19.231,
+          "end": 19.571
+        },
+        {
+          "text": "più",
+          "start": 19.631,
+          "end": 19.751
+        },
+        {
+          "text": "alta",
+          "start": 19.831,
+          "end": 20.051
+        },
+        {
+          "text": "vale",
+          "start": 20.111,
+          "end": 20.291
+        },
+        {
+          "text": "meno",
+          "start": 20.471,
+          "end": 20.751
+        },
+        {
+          "text": "un",
+          "start": 20.831,
+          "end": 20.911
+        },
+        {
+          "text": "terzo.",
+          "start": 20.971,
+          "end": 21.431
+        }
+      ]
+    },
+    {
+      "start": 22.211,
+      "end": 23.631,
+      "text": "Questa gobba si chiama sidelobe.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 22.211,
+          "end": 22.411
+        },
+        {
+          "text": "gobba",
+          "start": 22.431,
+          "end": 22.611
+        },
+        {
+          "text": "si",
+          "start": 22.651,
+          "end": 22.711
+        },
+        {
+          "text": "chiama",
+          "start": 22.751,
+          "end": 22.951
+        },
+        {
+          "text": "sidelobe.",
+          "start": 23.071,
+          "end": 23.631
+        }
+      ]
+    },
+    {
+      "start": 24.331,
+      "end": 26.712,
+      "text": "Significa che il dettaglio più fine passa ancora,",
+      "words": [
+        {
+          "text": "Significa",
+          "start": 24.331,
+          "end": 24.731
+        },
+        {
+          "text": "che",
+          "start": 24.771,
+          "end": 24.851
+        },
+        {
+          "text": "il",
+          "start": 24.911,
+          "end": 24.971
+        },
+        {
+          "text": "dettaglio",
+          "start": 25.031,
+          "end": 25.412
+        },
+        {
+          "text": "più",
+          "start": 25.472,
+          "end": 25.572
+        },
+        {
+          "text": "fine",
+          "start": 25.672,
+          "end": 25.952
+        },
+        {
+          "text": "passa",
+          "start": 26.092,
+          "end": 26.312
+        },
+        {
+          "text": "ancora,",
+          "start": 26.372,
+          "end": 26.712
+        }
+      ]
+    },
+    {
+      "start": 27.292,
+      "end": 29.732,
+      "text": "ridotto a un terzo e con il segno invertito:",
+      "words": [
+        {
+          "text": "ridotto",
+          "start": 27.292,
+          "end": 27.612
+        },
+        {
+          "text": "a",
+          "start": 27.652,
+          "end": 27.692
+        },
+        {
+          "text": "un",
+          "start": 27.772,
+          "end": 27.852
+        },
+        {
+          "text": "terzo",
+          "start": 27.932,
+          "end": 28.372
+        },
+        {
+          "text": "e",
+          "start": 28.512,
+          "end": 28.552
+        },
+        {
+          "text": "con",
+          "start": 28.592,
+          "end": 28.712
+        },
+        {
+          "text": "il",
+          "start": 28.752,
+          "end": 28.852
+        },
+        {
+          "text": "segno",
+          "start": 28.932,
+          "end": 29.172
+        },
+        {
+          "text": "invertito:",
+          "start": 29.212,
+          "end": 29.732
+        }
+      ]
+    },
+    {
+      "start": 30.332,
+      "end": 31.793,
+      "text": "il bianco diventa scuro.",
+      "words": [
+        {
+          "text": "il",
+          "start": 30.332,
+          "end": 30.432
+        },
+        {
+          "text": "bianco",
+          "start": 30.512,
+          "end": 30.972
+        },
+        {
+          "text": "diventa",
+          "start": 31.153,
+          "end": 31.453
+        },
+        {
+          "text": "scuro.",
+          "start": 31.493,
+          "end": 31.793
+        }
+      ]
+    },
+    {
+      "start": 32.813,
+      "end": 33.933,
+      "text": "Verifichiamo nello spazio.",
+      "words": [
+        {
+          "text": "Verifichiamo",
+          "start": 32.813,
+          "end": 33.253
+        },
+        {
+          "text": "nello",
+          "start": 33.293,
+          "end": 33.473
+        },
+        {
+          "text": "spazio.",
+          "start": 33.493,
+          "end": 33.933
+        }
+      ]
+    },
+    {
+      "start": 34.673,
+      "end": 37.814,
+      "text": "Sul segnale uno, meno uno, uno, meno uno,",
+      "words": [
+        {
+          "text": "Sul",
+          "start": 34.673,
+          "end": 34.793
+        },
+        {
+          "text": "segnale",
+          "start": 34.813,
+          "end": 35.133
+        },
+        {
+          "text": "uno,",
+          "start": 35.493,
+          "end": 35.733
+        },
+        {
+          "text": "meno",
+          "start": 35.973,
+          "end": 36.173
+        },
+        {
+          "text": "uno,",
+          "start": 36.353,
+          "end": 36.573
+        },
+        {
+          "text": "uno,",
+          "start": 36.933,
+          "end": 37.134
+        },
+        {
+          "text": "meno",
+          "start": 37.334,
+          "end": 37.514
+        },
+        {
+          "text": "uno,",
+          "start": 37.614,
+          "end": 37.814
+        }
+      ]
+    },
+    {
+      "start": 38.374,
+      "end": 40.534,
+      "text": "la media di tre valori fa più o meno un terzo,",
+      "words": [
+        {
+          "text": "la",
+          "start": 38.374,
+          "end": 38.434
+        },
+        {
+          "text": "media",
+          "start": 38.474,
+          "end": 38.694
+        },
+        {
+          "text": "di",
+          "start": 38.754,
+          "end": 38.814
+        },
+        {
+          "text": "tre",
+          "start": 38.874,
+          "end": 38.994
+        },
+        {
+          "text": "valori",
+          "start": 39.054,
+          "end": 39.354
+        },
+        {
+          "text": "fa",
+          "start": 39.394,
+          "end": 39.474
+        },
+        {
+          "text": "più",
+          "start": 39.614,
+          "end": 39.734
+        },
+        {
+          "text": "o",
+          "start": 39.814,
+          "end": 39.854
+        },
+        {
+          "text": "meno",
+          "start": 39.894,
+          "end": 40.034
+        },
+        {
+          "text": "un",
+          "start": 40.074,
+          "end": 40.134
+        },
+        {
+          "text": "terzo,",
+          "start": 40.174,
+          "end": 40.534
+        }
+      ]
+    },
+    {
+      "start": 40.934,
+      "end": 42.534,
+      "text": "col segno opposto a quello del centro.",
+      "words": [
+        {
+          "text": "col",
+          "start": 40.934,
+          "end": 41.034
+        },
+        {
+          "text": "segno",
+          "start": 41.074,
+          "end": 41.274
+        },
+        {
+          "text": "opposto",
+          "start": 41.334,
+          "end": 41.774
+        },
+        {
+          "text": "a",
+          "start": 41.814,
+          "end": 41.854
+        },
+        {
+          "text": "quello",
+          "start": 41.874,
+          "end": 42.054
+        },
+        {
+          "text": "del",
+          "start": 42.074,
+          "end": 42.174
+        },
+        {
+          "text": "centro.",
+          "start": 42.214,
+          "end": 42.534
+        }
+      ]
+    },
+    {
+      "start": 43.655,
+      "end": 47.595,
+      "text": "Il filtro uno, due, uno, diviso quattro, invece scende sempre,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 43.655,
+          "end": 43.735
+        },
+        {
+          "text": "filtro",
+          "start": 43.755,
+          "end": 44.055
+        },
+        {
+          "text": "uno,",
+          "start": 44.435,
+          "end": 44.675
+        },
+        {
+          "text": "due,",
+          "start": 44.875,
+          "end": 45.095
+        },
+        {
+          "text": "uno,",
+          "start": 45.335,
+          "end": 45.535
+        },
+        {
+          "text": "diviso",
+          "start": 45.595,
+          "end": 45.855
+        },
+        {
+          "text": "quattro,",
+          "start": 45.895,
+          "end": 46.295
+        },
+        {
+          "text": "invece",
+          "start": 46.335,
+          "end": 46.715
+        },
+        {
+          "text": "scende",
+          "start": 46.935,
+          "end": 47.195
+        },
+        {
+          "text": "sempre,",
+          "start": 47.235,
+          "end": 47.595
+        }
+      ]
+    },
+    {
+      "start": 47.895,
+      "end": 51.316,
+      "text": "senza risalire, e alla frequenza massima vale esattamente zero.",
+      "words": [
+        {
+          "text": "senza",
+          "start": 47.895,
+          "end": 48.155
+        },
+        {
+          "text": "risalire,",
+          "start": 48.175,
+          "end": 48.575
+        },
+        {
+          "text": "e",
+          "start": 49.036,
+          "end": 49.076
+        },
+        {
+          "text": "alla",
+          "start": 49.076,
+          "end": 49.196
+        },
+        {
+          "text": "frequenza",
+          "start": 49.216,
+          "end": 49.576
+        },
+        {
+          "text": "massima",
+          "start": 49.636,
+          "end": 49.956
+        },
+        {
+          "text": "vale",
+          "start": 50.016,
+          "end": 50.196
+        },
+        {
+          "text": "esattamente",
+          "start": 50.296,
+          "end": 50.956
+        },
+        {
+          "text": "zero.",
+          "start": 51.036,
+          "end": 51.316
+        }
+      ]
+    },
+    {
+      "start": 52.016,
+      "end": 54.316,
+      "text": "Meno uno, più due, meno uno: zero.",
+      "words": [
+        {
+          "text": "Meno",
+          "start": 52.016,
+          "end": 52.196
+        },
+        {
+          "text": "uno,",
+          "start": 52.276,
+          "end": 52.456
+        },
+        {
+          "text": "più",
+          "start": 52.676,
+          "end": 52.776
+        },
+        {
+          "text": "due,",
+          "start": 52.856,
+          "end": 53.036
+        },
+        {
+          "text": "meno",
+          "start": 53.376,
+          "end": 53.536
+        },
+        {
+          "text": "uno:",
+          "start": 53.616,
+          "end": 53.756
+        },
+        {
+          "text": "zero.",
+          "start": 54.116,
+          "end": 54.316
+        }
+      ]
+    },
+    {
+      "start": 55.037,
+      "end": 58.077,
+      "text": "Stesso numero di coefficienti, comportamento molto migliore.",
+      "words": [
+        {
+          "text": "Stesso",
+          "start": 55.037,
+          "end": 55.277
+        },
+        {
+          "text": "numero",
+          "start": 55.317,
+          "end": 55.557
+        },
+        {
+          "text": "di",
+          "start": 55.577,
+          "end": 55.637
+        },
+        {
+          "text": "coefficienti,",
+          "start": 55.677,
+          "end": 56.277
+        },
+        {
+          "text": "comportamento",
+          "start": 56.477,
+          "end": 57.177
+        },
+        {
+          "text": "molto",
+          "start": 57.297,
+          "end": 57.617
+        },
+        {
+          "text": "migliore.",
+          "start": 57.657,
+          "end": 58.077
+        }
+      ]
+    },
+    {
+      "start": 59.297,
+      "end": 63.558,
+      "text": "Inoltre il box è quadrato, quindi non tratta tutte le direzioni allo stesso modo.",
+      "words": [
+        {
+          "text": "Inoltre",
+          "start": 59.297,
+          "end": 59.577
+        },
+        {
+          "text": "il",
+          "start": 59.617,
+          "end": 59.677
+        },
+        {
+          "text": "box",
+          "start": 59.697,
+          "end": 59.817
+        },
+        {
+          "text": "è",
+          "start": 59.957,
+          "end": 59.997
+        },
+        {
+          "text": "quadrato,",
+          "start": 60.057,
+          "end": 60.537
+        },
+        {
+          "text": "quindi",
+          "start": 60.978,
+          "end": 61.198
+        },
+        {
+          "text": "non",
+          "start": 61.458,
+          "end": 61.598
+        },
+        {
+          "text": "tratta",
+          "start": 61.658,
+          "end": 61.958
+        },
+        {
+          "text": "tutte",
+          "start": 62.038,
+          "end": 62.258
+        },
+        {
+          "text": "le",
+          "start": 62.298,
+          "end": 62.358
+        },
+        {
+          "text": "direzioni",
+          "start": 62.378,
+          "end": 62.838
+        },
+        {
+          "text": "allo",
+          "start": 62.878,
+          "end": 63.018
+        },
+        {
+          "text": "stesso",
+          "start": 63.038,
+          "end": 63.298
+        },
+        {
+          "text": "modo.",
+          "start": 63.358,
+          "end": 63.558
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,729 @@
+{
+  "duration": 49.189,
+  "segments": [
+    {
+      "start": 0.926,
+      "end": 2.306,
+      "text": "Sono due malattie molto diverse.",
+      "words": [
+        {
+          "text": "Sono",
+          "start": 0.926,
+          "end": 1.106
+        },
+        {
+          "text": "due",
+          "start": 1.146,
+          "end": 1.266
+        },
+        {
+          "text": "malattie",
+          "start": 1.286,
+          "end": 1.586
+        },
+        {
+          "text": "molto",
+          "start": 1.606,
+          "end": 1.786
+        },
+        {
+          "text": "diverse.",
+          "start": 1.826,
+          "end": 2.306
+        }
+      ]
+    },
+    {
+      "start": 2.826,
+      "end": 6.827,
+      "text": "L'esplosione fa rumore: la loss salta, compaiono numeri impossibili.",
+      "words": [
+        {
+          "text": "L'esplosione",
+          "start": 2.826,
+          "end": 3.286
+        },
+        {
+          "text": "fa",
+          "start": 3.326,
+          "end": 3.406
+        },
+        {
+          "text": "rumore:",
+          "start": 3.486,
+          "end": 3.826
+        },
+        {
+          "text": "la",
+          "start": 4.406,
+          "end": 4.466
+        },
+        {
+          "text": "loss",
+          "start": 4.506,
+          "end": 4.727
+        },
+        {
+          "text": "salta,",
+          "start": 4.787,
+          "end": 5.187
+        },
+        {
+          "text": "compaiono",
+          "start": 5.307,
+          "end": 5.767
+        },
+        {
+          "text": "numeri",
+          "start": 5.827,
+          "end": 6.087
+        },
+        {
+          "text": "impossibili.",
+          "start": 6.127,
+          "end": 6.827
+        }
+      ]
+    },
+    {
+      "start": 7.127,
+      "end": 7.987,
+      "text": "Almeno te ne accorgi.",
+      "words": [
+        {
+          "text": "Almeno",
+          "start": 7.127,
+          "end": 7.387
+        },
+        {
+          "text": "te",
+          "start": 7.407,
+          "end": 7.467
+        },
+        {
+          "text": "ne",
+          "start": 7.487,
+          "end": 7.547
+        },
+        {
+          "text": "accorgi.",
+          "start": 7.567,
+          "end": 7.987
+        }
+      ]
+    },
+    {
+      "start": 8.387,
+      "end": 9.087,
+      "text": "E la cura è banale:",
+      "words": [
+        {
+          "text": "E",
+          "start": 8.387,
+          "end": 8.427
+        },
+        {
+          "text": "la",
+          "start": 8.467,
+          "end": 8.507
+        },
+        {
+          "text": "cura",
+          "start": 8.547,
+          "end": 8.707
+        },
+        {
+          "text": "è",
+          "start": 8.747,
+          "end": 8.787
+        },
+        {
+          "text": "banale:",
+          "start": 8.807,
+          "end": 9.087
+        }
+      ]
+    },
+    {
+      "start": 9.747,
+      "end": 11.687,
+      "text": "se il gradiente è troppo lungo, lo accorci.",
+      "words": [
+        {
+          "text": "se",
+          "start": 9.747,
+          "end": 9.807
+        },
+        {
+          "text": "il",
+          "start": 9.827,
+          "end": 9.887
+        },
+        {
+          "text": "gradiente",
+          "start": 9.907,
+          "end": 10.267
+        },
+        {
+          "text": "è",
+          "start": 10.307,
+          "end": 10.347
+        },
+        {
+          "text": "troppo",
+          "start": 10.367,
+          "end": 10.607
+        },
+        {
+          "text": "lungo,",
+          "start": 10.647,
+          "end": 10.887
+        },
+        {
+          "text": "lo",
+          "start": 11.167,
+          "end": 11.227
+        },
+        {
+          "text": "accorci.",
+          "start": 11.267,
+          "end": 11.687
+        }
+      ]
+    },
+    {
+      "start": 12.327,
+      "end": 14.467,
+      "text": "Stessa direzione, lunghezza massima theta.",
+      "words": [
+        {
+          "text": "Stessa",
+          "start": 12.327,
+          "end": 12.587
+        },
+        {
+          "text": "direzione,",
+          "start": 12.627,
+          "end": 13.147
+        },
+        {
+          "text": "lunghezza",
+          "start": 13.347,
+          "end": 13.747
+        },
+        {
+          "text": "massima",
+          "start": 13.787,
+          "end": 14.127
+        },
+        {
+          "text": "theta.",
+          "start": 14.207,
+          "end": 14.467
+        }
+      ]
+    },
+    {
+      "start": 15.307,
+      "end": 17.307,
+      "text": "Trenta e quaranta, lunghezza cinquanta.",
+      "words": [
+        {
+          "text": "Trenta",
+          "start": 15.307,
+          "end": 15.567
+        },
+        {
+          "text": "e",
+          "start": 15.567,
+          "end": 15.607
+        },
+        {
+          "text": "quaranta,",
+          "start": 15.627,
+          "end": 16.047
+        },
+        {
+          "text": "lunghezza",
+          "start": 16.287,
+          "end": 16.607
+        },
+        {
+          "text": "cinquanta.",
+          "start": 16.667,
+          "end": 17.307
+        }
+      ]
+    },
+    {
+      "start": 17.907,
+      "end": 20.368,
+      "text": "Con un limite di cinque diventa tre e quattro.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 17.907,
+          "end": 18.027
+        },
+        {
+          "text": "un",
+          "start": 18.047,
+          "end": 18.107
+        },
+        {
+          "text": "limite",
+          "start": 18.147,
+          "end": 18.387
+        },
+        {
+          "text": "di",
+          "start": 18.427,
+          "end": 18.487
+        },
+        {
+          "text": "cinque",
+          "start": 18.547,
+          "end": 18.947
+        },
+        {
+          "text": "diventa",
+          "start": 19.147,
+          "end": 19.467
+        },
+        {
+          "text": "tre",
+          "start": 19.567,
+          "end": 19.687
+        },
+        {
+          "text": "e",
+          "start": 19.947,
+          "end": 19.987
+        },
+        {
+          "text": "quattro.",
+          "start": 20.027,
+          "end": 20.368
+        }
+      ]
+    },
+    {
+      "start": 20.948,
+      "end": 22.948,
+      "text": "Il verso è giusto, il passo è ragionevole.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 20.948,
+          "end": 21.028
+        },
+        {
+          "text": "verso",
+          "start": 21.048,
+          "end": 21.248
+        },
+        {
+          "text": "è",
+          "start": 21.268,
+          "end": 21.308
+        },
+        {
+          "text": "giusto,",
+          "start": 21.328,
+          "end": 21.628
+        },
+        {
+          "text": "il",
+          "start": 22.108,
+          "end": 22.168
+        },
+        {
+          "text": "passo",
+          "start": 22.208,
+          "end": 22.388
+        },
+        {
+          "text": "è",
+          "start": 22.408,
+          "end": 22.448
+        },
+        {
+          "text": "ragionevole.",
+          "start": 22.488,
+          "end": 22.948
+        }
+      ]
+    },
+    {
+      "start": 23.868,
+      "end": 25.728,
+      "text": "La scomparsa invece è silenziosa.",
+      "words": [
+        {
+          "text": "La",
+          "start": 23.868,
+          "end": 23.928
+        },
+        {
+          "text": "scomparsa",
+          "start": 23.968,
+          "end": 24.328
+        },
+        {
+          "text": "invece",
+          "start": 24.368,
+          "end": 24.608
+        },
+        {
+          "text": "è",
+          "start": 24.688,
+          "end": 24.728
+        },
+        {
+          "text": "silenziosa.",
+          "start": 24.828,
+          "end": 25.728
+        }
+      ]
+    },
+    {
+      "start": 26.648,
+      "end": 31.208,
+      "text": "La loss scende, tutto pare a posto, ma la rete sta imparando solo dalle parole",
+      "words": [
+        {
+          "text": "La",
+          "start": 26.648,
+          "end": 26.708
+        },
+        {
+          "text": "loss",
+          "start": 26.748,
+          "end": 26.928
+        },
+        {
+          "text": "scende,",
+          "start": 26.948,
+          "end": 27.448
+        },
+        {
+          "text": "tutto",
+          "start": 27.808,
+          "end": 28.088
+        },
+        {
+          "text": "pare",
+          "start": 28.128,
+          "end": 28.308
+        },
+        {
+          "text": "a",
+          "start": 28.368,
+          "end": 28.408
+        },
+        {
+          "text": "posto,",
+          "start": 28.448,
+          "end": 28.888
+        },
+        {
+          "text": "ma",
+          "start": 29.428,
+          "end": 29.488
+        },
+        {
+          "text": "la",
+          "start": 29.588,
+          "end": 29.648
+        },
+        {
+          "text": "rete",
+          "start": 29.688,
+          "end": 29.868
+        },
+        {
+          "text": "sta",
+          "start": 29.908,
+          "end": 29.988
+        },
+        {
+          "text": "imparando",
+          "start": 30.028,
+          "end": 30.388
+        },
+        {
+          "text": "solo",
+          "start": 30.488,
+          "end": 30.688
+        },
+        {
+          "text": "dalle",
+          "start": 30.748,
+          "end": 30.928
+        },
+        {
+          "text": "parole",
+          "start": 30.948,
+          "end": 31.208
+        }
+      ]
+    },
+    {
+      "start": 31.248,
+      "end": 31.588,
+      "text": "vicine.",
+      "words": [
+        {
+          "text": "vicine.",
+          "start": 31.248,
+          "end": 31.588
+        }
+      ]
+    },
+    {
+      "start": 32.468,
+      "end": 33.528,
+      "text": "Non c'è niente da tagliare,",
+      "words": [
+        {
+          "text": "Non",
+          "start": 32.468,
+          "end": 32.568
+        },
+        {
+          "text": "c'è",
+          "start": 32.608,
+          "end": 32.688
+        },
+        {
+          "text": "niente",
+          "start": 32.728,
+          "end": 32.988
+        },
+        {
+          "text": "da",
+          "start": 33.028,
+          "end": 33.088
+        },
+        {
+          "text": "tagliare,",
+          "start": 33.128,
+          "end": 33.528
+        }
+      ]
+    },
+    {
+      "start": 34.248,
+      "end": 36.849,
+      "text": "e non puoi amplificare un segnale che non c'è più.",
+      "words": [
+        {
+          "text": "e",
+          "start": 34.248,
+          "end": 34.288
+        },
+        {
+          "text": "non",
+          "start": 34.408,
+          "end": 34.508
+        },
+        {
+          "text": "puoi",
+          "start": 34.548,
+          "end": 34.748
+        },
+        {
+          "text": "amplificare",
+          "start": 34.888,
+          "end": 35.468
+        },
+        {
+          "text": "un",
+          "start": 35.508,
+          "end": 35.568
+        },
+        {
+          "text": "segnale",
+          "start": 35.628,
+          "end": 36.029
+        },
+        {
+          "text": "che",
+          "start": 36.109,
+          "end": 36.189
+        },
+        {
+          "text": "non",
+          "start": 36.309,
+          "end": 36.449
+        },
+        {
+          "text": "c'è",
+          "start": 36.509,
+          "end": 36.629
+        },
+        {
+          "text": "più.",
+          "start": 36.729,
+          "end": 36.849
+        }
+      ]
+    },
+    {
+      "start": 37.789,
+      "end": 39.769,
+      "text": "Serve cambiare la forma della rete.",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 37.789,
+          "end": 38.029
+        },
+        {
+          "text": "cambiare",
+          "start": 38.209,
+          "end": 38.809
+        },
+        {
+          "text": "la",
+          "start": 38.929,
+          "end": 38.989
+        },
+        {
+          "text": "forma",
+          "start": 39.029,
+          "end": 39.289
+        },
+        {
+          "text": "della",
+          "start": 39.329,
+          "end": 39.489
+        },
+        {
+          "text": "rete.",
+          "start": 39.549,
+          "end": 39.769
+        }
+      ]
+    },
+    {
+      "start": 40.349,
+      "end": 46.649,
+      "text": "Costruire una corsia dove l'informazione, e il gradiente, possano viaggiare per molti passi senza essere",
+      "words": [
+        {
+          "text": "Costruire",
+          "start": 40.349,
+          "end": 40.789
+        },
+        {
+          "text": "una",
+          "start": 40.869,
+          "end": 40.989
+        },
+        {
+          "text": "corsia",
+          "start": 41.049,
+          "end": 41.649
+        },
+        {
+          "text": "dove",
+          "start": 41.749,
+          "end": 41.909
+        },
+        {
+          "text": "l'informazione,",
+          "start": 42.009,
+          "end": 42.929
+        },
+        {
+          "text": "e",
+          "start": 43.269,
+          "end": 43.309
+        },
+        {
+          "text": "il",
+          "start": 43.389,
+          "end": 43.449
+        },
+        {
+          "text": "gradiente,",
+          "start": 43.509,
+          "end": 44.049
+        },
+        {
+          "text": "possano",
+          "start": 44.429,
+          "end": 44.749
+        },
+        {
+          "text": "viaggiare",
+          "start": 44.809,
+          "end": 45.249
+        },
+        {
+          "text": "per",
+          "start": 45.309,
+          "end": 45.409
+        },
+        {
+          "text": "molti",
+          "start": 45.449,
+          "end": 45.689
+        },
+        {
+          "text": "passi",
+          "start": 45.729,
+          "end": 46.009
+        },
+        {
+          "text": "senza",
+          "start": 46.069,
+          "end": 46.329
+        },
+        {
+          "text": "essere",
+          "start": 46.389,
+          "end": 46.649
+        }
+      ]
+    },
+    {
+      "start": 46.709,
+      "end": 48.689,
+      "text": "moltiplicati per qualcosa che li consuma.",
+      "words": [
+        {
+          "text": "moltiplicati",
+          "start": 46.709,
+          "end": 47.449
+        },
+        {
+          "text": "per",
+          "start": 47.489,
+          "end": 47.609
+        },
+        {
+          "text": "qualcosa",
+          "start": 47.629,
+          "end": 48.029
+        },
+        {
+          "text": "che",
+          "start": 48.109,
+          "end": 48.169
+        },
+        {
+          "text": "li",
+          "start": 48.209,
+          "end": 48.269
+        },
+        {
+          "text": "consuma.",
+          "start": 48.309,
+          "end": 48.689
+        }
+      ]
+    }
+  ]
+}

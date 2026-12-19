@@ -1,0 +1,801 @@
+{
+  "duration": 55.954,
+  "segments": [
+    {
+      "start": 0.35,
+      "end": 4.431,
+      "text": "Per capire una parola, importa che il suo soggetto sia tre parole indietro.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 0.35,
+          "end": 0.471
+        },
+        {
+          "text": "capire",
+          "start": 0.511,
+          "end": 0.811
+        },
+        {
+          "text": "una",
+          "start": 0.871,
+          "end": 0.991
+        },
+        {
+          "text": "parola,",
+          "start": 1.011,
+          "end": 1.411
+        },
+        {
+          "text": "importa",
+          "start": 1.891,
+          "end": 2.251
+        },
+        {
+          "text": "che",
+          "start": 2.291,
+          "end": 2.371
+        },
+        {
+          "text": "il",
+          "start": 2.411,
+          "end": 2.471
+        },
+        {
+          "text": "suo",
+          "start": 2.511,
+          "end": 2.611
+        },
+        {
+          "text": "soggetto",
+          "start": 2.671,
+          "end": 3.131
+        },
+        {
+          "text": "sia",
+          "start": 3.251,
+          "end": 3.411
+        },
+        {
+          "text": "tre",
+          "start": 3.491,
+          "end": 3.631
+        },
+        {
+          "text": "parole",
+          "start": 3.711,
+          "end": 3.971
+        },
+        {
+          "text": "indietro.",
+          "start": 4.011,
+          "end": 4.431
+        }
+      ]
+    },
+    {
+      "start": 4.991,
+      "end": 6.711,
+      "text": "Non che sia la numero quarantasette.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 4.991,
+          "end": 5.151
+        },
+        {
+          "text": "che",
+          "start": 5.191,
+          "end": 5.291
+        },
+        {
+          "text": "sia",
+          "start": 5.391,
+          "end": 5.511
+        },
+        {
+          "text": "la",
+          "start": 5.571,
+          "end": 5.611
+        },
+        {
+          "text": "numero",
+          "start": 5.651,
+          "end": 5.891
+        },
+        {
+          "text": "quarantasette.",
+          "start": 5.951,
+          "end": 6.711
+        }
+      ]
+    },
+    {
+      "start": 7.471,
+      "end": 9.711,
+      "text": "Conta la distanza, non l'indirizzo.",
+      "words": [
+        {
+          "text": "Conta",
+          "start": 7.471,
+          "end": 7.731
+        },
+        {
+          "text": "la",
+          "start": 7.771,
+          "end": 7.831
+        },
+        {
+          "text": "distanza,",
+          "start": 7.851,
+          "end": 8.471
+        },
+        {
+          "text": "non",
+          "start": 8.831,
+          "end": 8.991
+        },
+        {
+          "text": "l'indirizzo.",
+          "start": 9.071,
+          "end": 9.711
+        }
+      ]
+    },
+    {
+      "start": 10.631,
+      "end": 13.091,
+      "text": "RoPE lo ottiene con una rotazione.",
+      "words": [
+        {
+          "text": "RoPE",
+          "start": 10.631,
+          "end": 10.991
+        },
+        {
+          "text": "lo",
+          "start": 11.511,
+          "end": 11.591
+        },
+        {
+          "text": "ottiene",
+          "start": 11.631,
+          "end": 11.951
+        },
+        {
+          "text": "con",
+          "start": 12.011,
+          "end": 12.131
+        },
+        {
+          "text": "una",
+          "start": 12.151,
+          "end": 12.271
+        },
+        {
+          "text": "rotazione.",
+          "start": 12.351,
+          "end": 13.091
+        }
+      ]
+    },
+    {
+      "start": 13.891,
+      "end": 15.331,
+      "text": "Prendi la query e la key,",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 13.891,
+          "end": 14.151
+        },
+        {
+          "text": "la",
+          "start": 14.211,
+          "end": 14.271
+        },
+        {
+          "text": "query",
+          "start": 14.331,
+          "end": 14.631
+        },
+        {
+          "text": "e",
+          "start": 15.011,
+          "end": 15.051
+        },
+        {
+          "text": "la",
+          "start": 15.111,
+          "end": 15.171
+        },
+        {
+          "text": "key,",
+          "start": 15.231,
+          "end": 15.331
+        }
+      ]
+    },
+    {
+      "start": 16.111,
+      "end": 16.932,
+      "text": "a coppie di numeri:",
+      "words": [
+        {
+          "text": "a",
+          "start": 16.111,
+          "end": 16.151
+        },
+        {
+          "text": "coppie",
+          "start": 16.212,
+          "end": 16.512
+        },
+        {
+          "text": "di",
+          "start": 16.552,
+          "end": 16.612
+        },
+        {
+          "text": "numeri:",
+          "start": 16.652,
+          "end": 16.932
+        }
+      ]
+    },
+    {
+      "start": 17.552,
+      "end": 19.232,
+      "text": "ogni coppia è una freccia sul piano.",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 17.552,
+          "end": 17.712
+        },
+        {
+          "text": "coppia",
+          "start": 17.752,
+          "end": 18.052
+        },
+        {
+          "text": "è",
+          "start": 18.192,
+          "end": 18.232
+        },
+        {
+          "text": "una",
+          "start": 18.312,
+          "end": 18.452
+        },
+        {
+          "text": "freccia",
+          "start": 18.492,
+          "end": 18.752
+        },
+        {
+          "text": "sul",
+          "start": 18.792,
+          "end": 18.912
+        },
+        {
+          "text": "piano.",
+          "start": 18.952,
+          "end": 19.232
+        }
+      ]
+    },
+    {
+      "start": 20.352,
+      "end": 23.412,
+      "text": "Giri la freccia di un angolo proporzionale alla posizione.",
+      "words": [
+        {
+          "text": "Giri",
+          "start": 20.352,
+          "end": 20.552
+        },
+        {
+          "text": "la",
+          "start": 20.612,
+          "end": 20.672
+        },
+        {
+          "text": "freccia",
+          "start": 20.712,
+          "end": 21.152
+        },
+        {
+          "text": "di",
+          "start": 21.272,
+          "end": 21.332
+        },
+        {
+          "text": "un",
+          "start": 21.372,
+          "end": 21.432
+        },
+        {
+          "text": "angolo",
+          "start": 21.492,
+          "end": 21.772
+        },
+        {
+          "text": "proporzionale",
+          "start": 21.852,
+          "end": 22.632
+        },
+        {
+          "text": "alla",
+          "start": 22.652,
+          "end": 22.792
+        },
+        {
+          "text": "posizione.",
+          "start": 22.832,
+          "end": 23.412
+        }
+      ]
+    },
+    {
+      "start": 24.232,
+      "end": 27.092,
+      "text": "Guarda le frecce continue: posizioni due e uno.",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 24.232,
+          "end": 24.432
+        },
+        {
+          "text": "le",
+          "start": 24.492,
+          "end": 24.552
+        },
+        {
+          "text": "frecce",
+          "start": 24.572,
+          "end": 24.792
+        },
+        {
+          "text": "continue:",
+          "start": 24.832,
+          "end": 25.272
+        },
+        {
+          "text": "posizioni",
+          "start": 25.672,
+          "end": 26.112
+        },
+        {
+          "text": "due",
+          "start": 26.332,
+          "end": 26.552
+        },
+        {
+          "text": "e",
+          "start": 26.772,
+          "end": 26.812
+        },
+        {
+          "text": "uno.",
+          "start": 26.932,
+          "end": 27.092
+        }
+      ]
+    },
+    {
+      "start": 27.672,
+      "end": 30.532,
+      "text": "Quelle tratteggiate: posizioni cinque e quattro.",
+      "words": [
+        {
+          "text": "Quelle",
+          "start": 27.672,
+          "end": 27.872
+        },
+        {
+          "text": "tratteggiate:",
+          "start": 27.932,
+          "end": 28.452
+        },
+        {
+          "text": "posizioni",
+          "start": 28.912,
+          "end": 29.352
+        },
+        {
+          "text": "cinque",
+          "start": 29.552,
+          "end": 29.912
+        },
+        {
+          "text": "e",
+          "start": 30.052,
+          "end": 30.092
+        },
+        {
+          "text": "quattro.",
+          "start": 30.152,
+          "end": 30.532
+        }
+      ]
+    },
+    {
+      "start": 31.452,
+      "end": 34.373,
+      "text": "Si sono girate tutte e due della stessa quantità in più,",
+      "words": [
+        {
+          "text": "Si",
+          "start": 31.452,
+          "end": 31.512
+        },
+        {
+          "text": "sono",
+          "start": 31.552,
+          "end": 31.712
+        },
+        {
+          "text": "girate",
+          "start": 31.752,
+          "end": 32.053
+        },
+        {
+          "text": "tutte",
+          "start": 32.193,
+          "end": 32.533
+        },
+        {
+          "text": "e",
+          "start": 32.553,
+          "end": 32.593
+        },
+        {
+          "text": "due",
+          "start": 32.673,
+          "end": 32.853
+        },
+        {
+          "text": "della",
+          "start": 32.893,
+          "end": 33.073
+        },
+        {
+          "text": "stessa",
+          "start": 33.093,
+          "end": 33.353
+        },
+        {
+          "text": "quantità",
+          "start": 33.393,
+          "end": 33.793
+        },
+        {
+          "text": "in",
+          "start": 33.993,
+          "end": 34.113
+        },
+        {
+          "text": "più,",
+          "start": 34.193,
+          "end": 34.373
+        }
+      ]
+    },
+    {
+      "start": 35.133,
+      "end": 36.993,
+      "text": "quindi l'angolo fra loro è rimasto quello.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 35.133,
+          "end": 35.313
+        },
+        {
+          "text": "l'angolo",
+          "start": 35.393,
+          "end": 35.733
+        },
+        {
+          "text": "fra",
+          "start": 35.773,
+          "end": 35.873
+        },
+        {
+          "text": "loro",
+          "start": 35.953,
+          "end": 36.133
+        },
+        {
+          "text": "è",
+          "start": 36.313,
+          "end": 36.353
+        },
+        {
+          "text": "rimasto",
+          "start": 36.393,
+          "end": 36.673
+        },
+        {
+          "text": "quello.",
+          "start": 36.713,
+          "end": 36.993
+        }
+      ]
+    },
+    {
+      "start": 37.713,
+      "end": 39.933,
+      "text": "E il prodotto scalare dipende dall'angolo:",
+      "words": [
+        {
+          "text": "E",
+          "start": 37.713,
+          "end": 37.753
+        },
+        {
+          "text": "il",
+          "start": 37.913,
+          "end": 38.013
+        },
+        {
+          "text": "prodotto",
+          "start": 38.053,
+          "end": 38.393
+        },
+        {
+          "text": "scalare",
+          "start": 38.453,
+          "end": 38.893
+        },
+        {
+          "text": "dipende",
+          "start": 39.093,
+          "end": 39.393
+        },
+        {
+          "text": "dall'angolo:",
+          "start": 39.433,
+          "end": 39.933
+        }
+      ]
+    },
+    {
+      "start": 40.573,
+      "end": 41.973,
+      "text": "di m e di n",
+      "words": [
+        {
+          "text": "di",
+          "start": 40.573,
+          "end": 40.653
+        },
+        {
+          "text": "m",
+          "start": 41.153,
+          "end": 41.193
+        },
+        {
+          "text": "e",
+          "start": 41.513,
+          "end": 41.553
+        },
+        {
+          "text": "di",
+          "start": 41.593,
+          "end": 41.673
+        },
+        {
+          "text": "n",
+          "start": 41.933,
+          "end": 41.973
+        }
+      ]
+    },
+    {
+      "start": 42.693,
+      "end": 43.793,
+      "text": "resta solo la differenza.",
+      "words": [
+        {
+          "text": "resta",
+          "start": 42.693,
+          "end": 42.893
+        },
+        {
+          "text": "solo",
+          "start": 42.953,
+          "end": 43.113
+        },
+        {
+          "text": "la",
+          "start": 43.153,
+          "end": 43.233
+        },
+        {
+          "text": "differenza.",
+          "start": 43.253,
+          "end": 43.793
+        }
+      ]
+    },
+    {
+      "start": 44.733,
+      "end": 48.554,
+      "text": "Si fa dentro l'attention, a ogni strato, solo su query e key,",
+      "words": [
+        {
+          "text": "Si",
+          "start": 44.733,
+          "end": 44.793
+        },
+        {
+          "text": "fa",
+          "start": 44.833,
+          "end": 44.913
+        },
+        {
+          "text": "dentro",
+          "start": 45.053,
+          "end": 45.393
+        },
+        {
+          "text": "l'attention,",
+          "start": 45.433,
+          "end": 46.033
+        },
+        {
+          "text": "a",
+          "start": 46.213,
+          "end": 46.253
+        },
+        {
+          "text": "ogni",
+          "start": 46.333,
+          "end": 46.533
+        },
+        {
+          "text": "strato,",
+          "start": 46.613,
+          "end": 47.013
+        },
+        {
+          "text": "solo",
+          "start": 47.313,
+          "end": 47.513
+        },
+        {
+          "text": "su",
+          "start": 47.593,
+          "end": 47.674
+        },
+        {
+          "text": "query",
+          "start": 47.794,
+          "end": 48.074
+        },
+        {
+          "text": "e",
+          "start": 48.294,
+          "end": 48.334
+        },
+        {
+          "text": "key,",
+          "start": 48.434,
+          "end": 48.554
+        }
+      ]
+    },
+    {
+      "start": 49.274,
+      "end": 53.354,
+      "text": "perché la posizione serve a decidere chi guardare, non che cosa portare via.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 49.274,
+          "end": 49.494
+        },
+        {
+          "text": "la",
+          "start": 49.594,
+          "end": 49.654
+        },
+        {
+          "text": "posizione",
+          "start": 49.694,
+          "end": 50.094
+        },
+        {
+          "text": "serve",
+          "start": 50.154,
+          "end": 50.354
+        },
+        {
+          "text": "a",
+          "start": 50.374,
+          "end": 50.414
+        },
+        {
+          "text": "decidere",
+          "start": 50.434,
+          "end": 50.794
+        },
+        {
+          "text": "chi",
+          "start": 50.954,
+          "end": 51.054
+        },
+        {
+          "text": "guardare,",
+          "start": 51.154,
+          "end": 51.734
+        },
+        {
+          "text": "non",
+          "start": 52.154,
+          "end": 52.294
+        },
+        {
+          "text": "che",
+          "start": 52.334,
+          "end": 52.414
+        },
+        {
+          "text": "cosa",
+          "start": 52.514,
+          "end": 52.794
+        },
+        {
+          "text": "portare",
+          "start": 52.834,
+          "end": 53.154
+        },
+        {
+          "text": "via.",
+          "start": 53.194,
+          "end": 53.354
+        }
+      ]
+    },
+    {
+      "start": 54.114,
+      "end": 55.454,
+      "text": "Oggi è il metodo più usato.",
+      "words": [
+        {
+          "text": "Oggi",
+          "start": 54.114,
+          "end": 54.334
+        },
+        {
+          "text": "è",
+          "start": 54.474,
+          "end": 54.514
+        },
+        {
+          "text": "il",
+          "start": 54.574,
+          "end": 54.654
+        },
+        {
+          "text": "metodo",
+          "start": 54.694,
+          "end": 54.974
+        },
+        {
+          "text": "più",
+          "start": 55.014,
+          "end": 55.094
+        },
+        {
+          "text": "usato.",
+          "start": 55.154,
+          "end": 55.454
+        }
+      ]
+    }
+  ]
+}

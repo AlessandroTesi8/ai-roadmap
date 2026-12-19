@@ -1,0 +1,722 @@
+{
+  "duration": 45.571,
+  "segments": [
+    {
+      "start": 0.782,
+      "end": 1.422,
+      "text": "Ricapitoliamo.",
+      "words": [
+        {
+          "text": "Ricapitoliamo.",
+          "start": 0.782,
+          "end": 1.422
+        }
+      ]
+    },
+    {
+      "start": 2.002,
+      "end": 4.722,
+      "text": "Fattori sopra uno: il gradiente esplode, e lo tagli.",
+      "words": [
+        {
+          "text": "Fattori",
+          "start": 2.002,
+          "end": 2.362
+        },
+        {
+          "text": "sopra",
+          "start": 2.402,
+          "end": 2.602
+        },
+        {
+          "text": "uno:",
+          "start": 2.682,
+          "end": 2.862
+        },
+        {
+          "text": "il",
+          "start": 3.022,
+          "end": 3.102
+        },
+        {
+          "text": "gradiente",
+          "start": 3.122,
+          "end": 3.502
+        },
+        {
+          "text": "esplode,",
+          "start": 3.542,
+          "end": 3.962
+        },
+        {
+          "text": "e",
+          "start": 4.142,
+          "end": 4.182
+        },
+        {
+          "text": "lo",
+          "start": 4.242,
+          "end": 4.322
+        },
+        {
+          "text": "tagli.",
+          "start": 4.382,
+          "end": 4.722
+        }
+      ]
+    },
+    {
+      "start": 5.103,
+      "end": 8.423,
+      "text": "Fattori sotto uno: svanisce, e gli costruisci una corsia.",
+      "words": [
+        {
+          "text": "Fattori",
+          "start": 5.103,
+          "end": 5.443
+        },
+        {
+          "text": "sotto",
+          "start": 5.543,
+          "end": 5.863
+        },
+        {
+          "text": "uno:",
+          "start": 5.963,
+          "end": 6.123
+        },
+        {
+          "text": "svanisce,",
+          "start": 6.363,
+          "end": 6.883
+        },
+        {
+          "text": "e",
+          "start": 7.203,
+          "end": 7.243
+        },
+        {
+          "text": "gli",
+          "start": 7.263,
+          "end": 7.383
+        },
+        {
+          "text": "costruisci",
+          "start": 7.423,
+          "end": 7.883
+        },
+        {
+          "text": "una",
+          "start": 7.903,
+          "end": 8.003
+        },
+        {
+          "text": "corsia.",
+          "start": 8.043,
+          "end": 8.423
+        }
+      ]
+    },
+    {
+      "start": 9.303,
+      "end": 11.144,
+      "text": "Due formule da scrivere senza esitare:",
+      "words": [
+        {
+          "text": "Due",
+          "start": 9.303,
+          "end": 9.423
+        },
+        {
+          "text": "formule",
+          "start": 9.463,
+          "end": 9.804
+        },
+        {
+          "text": "da",
+          "start": 9.824,
+          "end": 9.884
+        },
+        {
+          "text": "scrivere",
+          "start": 9.924,
+          "end": 10.284
+        },
+        {
+          "text": "senza",
+          "start": 10.384,
+          "end": 10.664
+        },
+        {
+          "text": "esitare:",
+          "start": 10.704,
+          "end": 11.144
+        }
+      ]
+    },
+    {
+      "start": 11.784,
+      "end": 15.165,
+      "text": "il quaderno si aggiorna con una somma, e lo stato ne mostra una parte.",
+      "words": [
+        {
+          "text": "il",
+          "start": 11.784,
+          "end": 11.844
+        },
+        {
+          "text": "quaderno",
+          "start": 11.884,
+          "end": 12.244
+        },
+        {
+          "text": "si",
+          "start": 12.284,
+          "end": 12.344
+        },
+        {
+          "text": "aggiorna",
+          "start": 12.364,
+          "end": 12.664
+        },
+        {
+          "text": "con",
+          "start": 12.704,
+          "end": 12.824
+        },
+        {
+          "text": "una",
+          "start": 12.844,
+          "end": 12.964
+        },
+        {
+          "text": "somma,",
+          "start": 13.024,
+          "end": 13.344
+        },
+        {
+          "text": "e",
+          "start": 13.724,
+          "end": 13.764
+        },
+        {
+          "text": "lo",
+          "start": 13.784,
+          "end": 13.864
+        },
+        {
+          "text": "stato",
+          "start": 13.924,
+          "end": 14.244
+        },
+        {
+          "text": "ne",
+          "start": 14.285,
+          "end": 14.365
+        },
+        {
+          "text": "mostra",
+          "start": 14.405,
+          "end": 14.665
+        },
+        {
+          "text": "una",
+          "start": 14.705,
+          "end": 14.805
+        },
+        {
+          "text": "parte.",
+          "start": 14.845,
+          "end": 15.165
+        }
+      ]
+    },
+    {
+      "start": 16.245,
+      "end": 18.045,
+      "text": "È una bella idea anche fuori dall'informatica.",
+      "words": [
+        {
+          "text": "È",
+          "start": 16.245,
+          "end": 16.285
+        },
+        {
+          "text": "una",
+          "start": 16.305,
+          "end": 16.405
+        },
+        {
+          "text": "bella",
+          "start": 16.445,
+          "end": 16.625
+        },
+        {
+          "text": "idea",
+          "start": 16.665,
+          "end": 16.825
+        },
+        {
+          "text": "anche",
+          "start": 16.865,
+          "end": 17.025
+        },
+        {
+          "text": "fuori",
+          "start": 17.065,
+          "end": 17.245
+        },
+        {
+          "text": "dall'informatica.",
+          "start": 17.285,
+          "end": 18.045
+        }
+      ]
+    },
+    {
+      "start": 18.605,
+      "end": 20.806,
+      "text": "Una buona memoria non è quella che conserva tutto.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 18.605,
+          "end": 18.725
+        },
+        {
+          "text": "buona",
+          "start": 18.745,
+          "end": 18.925
+        },
+        {
+          "text": "memoria",
+          "start": 18.945,
+          "end": 19.286
+        },
+        {
+          "text": "non",
+          "start": 19.306,
+          "end": 19.426
+        },
+        {
+          "text": "è",
+          "start": 19.466,
+          "end": 19.506
+        },
+        {
+          "text": "quella",
+          "start": 19.566,
+          "end": 19.786
+        },
+        {
+          "text": "che",
+          "start": 19.826,
+          "end": 19.906
+        },
+        {
+          "text": "conserva",
+          "start": 19.966,
+          "end": 20.446
+        },
+        {
+          "text": "tutto.",
+          "start": 20.506,
+          "end": 20.806
+        }
+      ]
+    },
+    {
+      "start": 21.426,
+      "end": 23.306,
+      "text": "È quella che sa che cosa dimenticare.",
+      "words": [
+        {
+          "text": "È",
+          "start": 21.426,
+          "end": 21.466
+        },
+        {
+          "text": "quella",
+          "start": 21.506,
+          "end": 21.686
+        },
+        {
+          "text": "che",
+          "start": 21.706,
+          "end": 21.786
+        },
+        {
+          "text": "sa",
+          "start": 21.826,
+          "end": 21.926
+        },
+        {
+          "text": "che",
+          "start": 22.206,
+          "end": 22.286
+        },
+        {
+          "text": "cosa",
+          "start": 22.406,
+          "end": 22.666
+        },
+        {
+          "text": "dimenticare.",
+          "start": 22.706,
+          "end": 23.306
+        }
+      ]
+    },
+    {
+      "start": 24.387,
+      "end": 27.187,
+      "text": "E siccome la cella ha gli stessi ingressi e le stesse uscite della vecchia,",
+      "words": [
+        {
+          "text": "E",
+          "start": 24.387,
+          "end": 24.427
+        },
+        {
+          "text": "siccome",
+          "start": 24.487,
+          "end": 24.747
+        },
+        {
+          "text": "la",
+          "start": 24.767,
+          "end": 24.827
+        },
+        {
+          "text": "cella",
+          "start": 24.887,
+          "end": 25.087
+        },
+        {
+          "text": "ha",
+          "start": 25.087,
+          "end": 25.127
+        },
+        {
+          "text": "gli",
+          "start": 25.127,
+          "end": 25.247
+        },
+        {
+          "text": "stessi",
+          "start": 25.287,
+          "end": 25.527
+        },
+        {
+          "text": "ingressi",
+          "start": 25.567,
+          "end": 25.947
+        },
+        {
+          "text": "e",
+          "start": 25.967,
+          "end": 26.007
+        },
+        {
+          "text": "le",
+          "start": 26.027,
+          "end": 26.067
+        },
+        {
+          "text": "stesse",
+          "start": 26.107,
+          "end": 26.327
+        },
+        {
+          "text": "uscite",
+          "start": 26.367,
+          "end": 26.647
+        },
+        {
+          "text": "della",
+          "start": 26.667,
+          "end": 26.827
+        },
+        {
+          "text": "vecchia,",
+          "start": 26.847,
+          "end": 27.187
+        }
+      ]
+    },
+    {
+      "start": 27.367,
+      "end": 28.628,
+      "text": "la sostituisci ovunque.",
+      "words": [
+        {
+          "text": "la",
+          "start": 27.367,
+          "end": 27.447
+        },
+        {
+          "text": "sostituisci",
+          "start": 27.487,
+          "end": 28.027
+        },
+        {
+          "text": "ovunque.",
+          "start": 28.207,
+          "end": 28.628
+        }
+      ]
+    },
+    {
+      "start": 29.268,
+      "end": 30.748,
+      "text": "Per vent'anni è stata lo standard.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 29.268,
+          "end": 29.368
+        },
+        {
+          "text": "vent'anni",
+          "start": 29.408,
+          "end": 29.788
+        },
+        {
+          "text": "è",
+          "start": 29.828,
+          "end": 29.868
+        },
+        {
+          "text": "stata",
+          "start": 29.868,
+          "end": 30.068
+        },
+        {
+          "text": "lo",
+          "start": 30.108,
+          "end": 30.168
+        },
+        {
+          "text": "standard.",
+          "start": 30.228,
+          "end": 30.748
+        }
+      ]
+    },
+    {
+      "start": 31.528,
+      "end": 33.429,
+      "text": "Ti chiedo di ricordare una cosa in particolare:",
+      "words": [
+        {
+          "text": "Ti",
+          "start": 31.528,
+          "end": 31.588
+        },
+        {
+          "text": "chiedo",
+          "start": 31.628,
+          "end": 31.828
+        },
+        {
+          "text": "di",
+          "start": 31.848,
+          "end": 31.908
+        },
+        {
+          "text": "ricordare",
+          "start": 31.948,
+          "end": 32.328
+        },
+        {
+          "text": "una",
+          "start": 32.368,
+          "end": 32.468
+        },
+        {
+          "text": "cosa",
+          "start": 32.528,
+          "end": 32.708
+        },
+        {
+          "text": "in",
+          "start": 32.748,
+          "end": 32.808
+        },
+        {
+          "text": "particolare:",
+          "start": 32.828,
+          "end": 33.429
+        }
+      ]
+    },
+    {
+      "start": 33.989,
+      "end": 36.729,
+      "text": "quella somma, dove il vecchio passa quasi intatto.",
+      "words": [
+        {
+          "text": "quella",
+          "start": 33.989,
+          "end": 34.229
+        },
+        {
+          "text": "somma,",
+          "start": 34.309,
+          "end": 34.649
+        },
+        {
+          "text": "dove",
+          "start": 34.989,
+          "end": 35.149
+        },
+        {
+          "text": "il",
+          "start": 35.169,
+          "end": 35.229
+        },
+        {
+          "text": "vecchio",
+          "start": 35.269,
+          "end": 35.549
+        },
+        {
+          "text": "passa",
+          "start": 35.609,
+          "end": 35.869
+        },
+        {
+          "text": "quasi",
+          "start": 35.969,
+          "end": 36.229
+        },
+        {
+          "text": "intatto.",
+          "start": 36.289,
+          "end": 36.729
+        }
+      ]
+    },
+    {
+      "start": 37.449,
+      "end": 39.81,
+      "text": "L'hai già vista, si chiamava connessione residua.",
+      "words": [
+        {
+          "text": "L'hai",
+          "start": 37.449,
+          "end": 37.549
+        },
+        {
+          "text": "già",
+          "start": 37.589,
+          "end": 37.649
+        },
+        {
+          "text": "vista,",
+          "start": 37.689,
+          "end": 37.949
+        },
+        {
+          "text": "si",
+          "start": 38.41,
+          "end": 38.47
+        },
+        {
+          "text": "chiamava",
+          "start": 38.49,
+          "end": 38.75
+        },
+        {
+          "text": "connessione",
+          "start": 38.83,
+          "end": 39.37
+        },
+        {
+          "text": "residua.",
+          "start": 39.41,
+          "end": 39.81
+        }
+      ]
+    },
+    {
+      "start": 40.41,
+      "end": 41.41,
+      "text": "E la rivedremo in Mamba.",
+      "words": [
+        {
+          "text": "E",
+          "start": 40.41,
+          "end": 40.45
+        },
+        {
+          "text": "la",
+          "start": 40.47,
+          "end": 40.53
+        },
+        {
+          "text": "rivedremo",
+          "start": 40.57,
+          "end": 40.93
+        },
+        {
+          "text": "in",
+          "start": 40.99,
+          "end": 41.05
+        },
+        {
+          "text": "Mamba.",
+          "start": 41.11,
+          "end": 41.41
+        }
+      ]
+    },
+    {
+      "start": 42.33,
+      "end": 45.071,
+      "text": "Prima, però, le LSTM devono imparare a tradurre.",
+      "words": [
+        {
+          "text": "Prima,",
+          "start": 42.33,
+          "end": 42.55
+        },
+        {
+          "text": "però,",
+          "start": 42.59,
+          "end": 42.73
+        },
+        {
+          "text": "le",
+          "start": 42.911,
+          "end": 42.991
+        },
+        {
+          "text": "LSTM",
+          "start": 43.111,
+          "end": 43.671
+        },
+        {
+          "text": "devono",
+          "start": 43.771,
+          "end": 44.011
+        },
+        {
+          "text": "imparare",
+          "start": 44.111,
+          "end": 44.491
+        },
+        {
+          "text": "a",
+          "start": 44.531,
+          "end": 44.571
+        },
+        {
+          "text": "tradurre.",
+          "start": 44.631,
+          "end": 45.071
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,773 @@
+{
+  "duration": 54.925,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 2.3,
+      "text": "BM25 ha un limite duro:",
+      "words": [
+        {
+          "text": "BM25",
+          "start": 0.08,
+          "end": 0.32
+        },
+        {
+          "text": "ha",
+          "start": 1.32,
+          "end": 1.38
+        },
+        {
+          "text": "un",
+          "start": 1.48,
+          "end": 1.56
+        },
+        {
+          "text": "limite",
+          "start": 1.6,
+          "end": 1.94
+        },
+        {
+          "text": "duro:",
+          "start": 2.02,
+          "end": 2.3
+        }
+      ]
+    },
+    {
+      "start": 2.96,
+      "end": 4.42,
+      "text": "vuole le stesse parole.",
+      "words": [
+        {
+          "text": "vuole",
+          "start": 2.96,
+          "end": 3.28
+        },
+        {
+          "text": "le",
+          "start": 3.36,
+          "end": 3.44
+        },
+        {
+          "text": "stesse",
+          "start": 3.52,
+          "end": 3.98
+        },
+        {
+          "text": "parole.",
+          "start": 4.04,
+          "end": 4.42
+        }
+      ]
+    },
+    {
+      "start": 5.341,
+      "end": 10.601,
+      "text": "Chiedi quanto era precisa la scienza di Interstellar, e il brano giusto parla di astronomi",
+      "words": [
+        {
+          "text": "Chiedi",
+          "start": 5.341,
+          "end": 5.581
+        },
+        {
+          "text": "quanto",
+          "start": 5.741,
+          "end": 6.041
+        },
+        {
+          "text": "era",
+          "start": 6.081,
+          "end": 6.201
+        },
+        {
+          "text": "precisa",
+          "start": 6.241,
+          "end": 6.681
+        },
+        {
+          "text": "la",
+          "start": 6.841,
+          "end": 6.901
+        },
+        {
+          "text": "scienza",
+          "start": 6.941,
+          "end": 7.321
+        },
+        {
+          "text": "di",
+          "start": 7.381,
+          "end": 7.441
+        },
+        {
+          "text": "Interstellar,",
+          "start": 7.461,
+          "end": 8.121
+        },
+        {
+          "text": "e",
+          "start": 8.601,
+          "end": 8.641
+        },
+        {
+          "text": "il",
+          "start": 8.761,
+          "end": 8.841
+        },
+        {
+          "text": "brano",
+          "start": 8.881,
+          "end": 9.101
+        },
+        {
+          "text": "giusto",
+          "start": 9.141,
+          "end": 9.401
+        },
+        {
+          "text": "parla",
+          "start": 9.441,
+          "end": 9.681
+        },
+        {
+          "text": "di",
+          "start": 9.741,
+          "end": 9.821
+        },
+        {
+          "text": "astronomi",
+          "start": 10.001,
+          "end": 10.601
+        }
+      ]
+    },
+    {
+      "start": 10.821,
+      "end": 11.481,
+      "text": "e accuratezza.",
+      "words": [
+        {
+          "text": "e",
+          "start": 10.821,
+          "end": 10.861
+        },
+        {
+          "text": "accuratezza.",
+          "start": 10.921,
+          "end": 11.481
+        }
+      ]
+    },
+    {
+      "start": 12.161,
+      "end": 12.681,
+      "text": "Non lo trova.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 12.161,
+          "end": 12.281
+        },
+        {
+          "text": "lo",
+          "start": 12.321,
+          "end": 12.381
+        },
+        {
+          "text": "trova.",
+          "start": 12.421,
+          "end": 12.681
+        }
+      ]
+    },
+    {
+      "start": 13.681,
+      "end": 14.961,
+      "text": "Servono gli embedding.",
+      "words": [
+        {
+          "text": "Servono",
+          "start": 13.681,
+          "end": 14.081
+        },
+        {
+          "text": "gli",
+          "start": 14.241,
+          "end": 14.361
+        },
+        {
+          "text": "embedding.",
+          "start": 14.401,
+          "end": 14.961
+        }
+      ]
+    },
+    {
+      "start": 15.722,
+      "end": 19.642,
+      "text": "Il bi-encoder trasforma domanda e documento in due vettori,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 15.722,
+          "end": 15.822
+        },
+        {
+          "text": "bi-encoder",
+          "start": 15.922,
+          "end": 16.682
+        },
+        {
+          "text": "trasforma",
+          "start": 16.922,
+          "end": 17.442
+        },
+        {
+          "text": "domanda",
+          "start": 17.582,
+          "end": 18.022
+        },
+        {
+          "text": "e",
+          "start": 18.082,
+          "end": 18.122
+        },
+        {
+          "text": "documento",
+          "start": 18.162,
+          "end": 18.782
+        },
+        {
+          "text": "in",
+          "start": 18.942,
+          "end": 19.042
+        },
+        {
+          "text": "due",
+          "start": 19.082,
+          "end": 19.202
+        },
+        {
+          "text": "vettori,",
+          "start": 19.242,
+          "end": 19.642
+        }
+      ]
+    },
+    {
+      "start": 20.122,
+      "end": 22.302,
+      "text": "ognuno per conto suo, e li moltiplica.",
+      "words": [
+        {
+          "text": "ognuno",
+          "start": 20.122,
+          "end": 20.442
+        },
+        {
+          "text": "per",
+          "start": 20.482,
+          "end": 20.582
+        },
+        {
+          "text": "conto",
+          "start": 20.622,
+          "end": 20.842
+        },
+        {
+          "text": "suo,",
+          "start": 20.902,
+          "end": 21.102
+        },
+        {
+          "text": "e",
+          "start": 21.622,
+          "end": 21.662
+        },
+        {
+          "text": "li",
+          "start": 21.702,
+          "end": 21.762
+        },
+        {
+          "text": "moltiplica.",
+          "start": 21.802,
+          "end": 22.302
+        }
+      ]
+    },
+    {
+      "start": 23.202,
+      "end": 27.423,
+      "text": "Il cross-encoder invece li legge insieme, uno accanto all'altro,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 23.202,
+          "end": 23.302
+        },
+        {
+          "text": "cross-encoder",
+          "start": 23.422,
+          "end": 24.422
+        },
+        {
+          "text": "invece",
+          "start": 24.842,
+          "end": 25.122
+        },
+        {
+          "text": "li",
+          "start": 25.202,
+          "end": 25.282
+        },
+        {
+          "text": "legge",
+          "start": 25.322,
+          "end": 25.523
+        },
+        {
+          "text": "insieme,",
+          "start": 25.583,
+          "end": 25.983
+        },
+        {
+          "text": "uno",
+          "start": 26.283,
+          "end": 26.523
+        },
+        {
+          "text": "accanto",
+          "start": 26.583,
+          "end": 26.923
+        },
+        {
+          "text": "all'altro,",
+          "start": 26.963,
+          "end": 27.423
+        }
+      ]
+    },
+    {
+      "start": 27.823,
+      "end": 28.363,
+      "text": "e dà un voto.",
+      "words": [
+        {
+          "text": "e",
+          "start": 27.823,
+          "end": 27.863
+        },
+        {
+          "text": "dà",
+          "start": 27.923,
+          "end": 27.983
+        },
+        {
+          "text": "un",
+          "start": 28.043,
+          "end": 28.123
+        },
+        {
+          "text": "voto.",
+          "start": 28.143,
+          "end": 28.363
+        }
+      ]
+    },
+    {
+      "start": 29.523,
+      "end": 32.183,
+      "text": "I vettori dei documenti si preparano una volta sola,",
+      "words": [
+        {
+          "text": "I",
+          "start": 29.523,
+          "end": 29.563
+        },
+        {
+          "text": "vettori",
+          "start": 29.623,
+          "end": 29.923
+        },
+        {
+          "text": "dei",
+          "start": 29.983,
+          "end": 30.083
+        },
+        {
+          "text": "documenti",
+          "start": 30.123,
+          "end": 30.583
+        },
+        {
+          "text": "si",
+          "start": 30.943,
+          "end": 31.023
+        },
+        {
+          "text": "preparano",
+          "start": 31.083,
+          "end": 31.523
+        },
+        {
+          "text": "una",
+          "start": 31.563,
+          "end": 31.663
+        },
+        {
+          "text": "volta",
+          "start": 31.683,
+          "end": 31.883
+        },
+        {
+          "text": "sola,",
+          "start": 31.943,
+          "end": 32.183
+        }
+      ]
+    },
+    {
+      "start": 32.343,
+      "end": 32.983,
+      "text": "e restano lì.",
+      "words": [
+        {
+          "text": "e",
+          "start": 32.343,
+          "end": 32.383
+        },
+        {
+          "text": "restano",
+          "start": 32.503,
+          "end": 32.863
+        },
+        {
+          "text": "lì.",
+          "start": 32.903,
+          "end": 32.983
+        }
+      ]
+    },
+    {
+      "start": 33.643,
+      "end": 36.384,
+      "text": "Il cross-encoder deve ricominciare a ogni domanda.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 33.643,
+          "end": 33.743
+        },
+        {
+          "text": "cross-encoder",
+          "start": 33.843,
+          "end": 34.643
+        },
+        {
+          "text": "deve",
+          "start": 34.763,
+          "end": 34.943
+        },
+        {
+          "text": "ricominciare",
+          "start": 35.043,
+          "end": 35.644
+        },
+        {
+          "text": "a",
+          "start": 35.704,
+          "end": 35.744
+        },
+        {
+          "text": "ogni",
+          "start": 35.804,
+          "end": 35.984
+        },
+        {
+          "text": "domanda.",
+          "start": 36.024,
+          "end": 36.384
+        }
+      ]
+    },
+    {
+      "start": 37.084,
+      "end": 40.004,
+      "text": "Però è più accurato, perché confronta parola con parola.",
+      "words": [
+        {
+          "text": "Però",
+          "start": 37.084,
+          "end": 37.284
+        },
+        {
+          "text": "è",
+          "start": 37.344,
+          "end": 37.384
+        },
+        {
+          "text": "più",
+          "start": 37.404,
+          "end": 37.504
+        },
+        {
+          "text": "accurato,",
+          "start": 37.544,
+          "end": 37.964
+        },
+        {
+          "text": "perché",
+          "start": 38.444,
+          "end": 38.664
+        },
+        {
+          "text": "confronta",
+          "start": 38.704,
+          "end": 39.184
+        },
+        {
+          "text": "parola",
+          "start": 39.244,
+          "end": 39.524
+        },
+        {
+          "text": "con",
+          "start": 39.564,
+          "end": 39.684
+        },
+        {
+          "text": "parola.",
+          "start": 39.724,
+          "end": 40.004
+        }
+      ]
+    },
+    {
+      "start": 41.124,
+      "end": 43.744,
+      "text": "E allora si fa come nelle selezioni del personale.",
+      "words": [
+        {
+          "text": "E",
+          "start": 41.124,
+          "end": 41.164
+        },
+        {
+          "text": "allora",
+          "start": 41.204,
+          "end": 41.444
+        },
+        {
+          "text": "si",
+          "start": 41.484,
+          "end": 41.544
+        },
+        {
+          "text": "fa",
+          "start": 41.604,
+          "end": 41.684
+        },
+        {
+          "text": "come",
+          "start": 41.944,
+          "end": 42.164
+        },
+        {
+          "text": "nelle",
+          "start": 42.364,
+          "end": 42.564
+        },
+        {
+          "text": "selezioni",
+          "start": 42.624,
+          "end": 43.064
+        },
+        {
+          "text": "del",
+          "start": 43.104,
+          "end": 43.224
+        },
+        {
+          "text": "personale.",
+          "start": 43.244,
+          "end": 43.744
+        }
+      ]
+    },
+    {
+      "start": 44.404,
+      "end": 48.525,
+      "text": "Un filtro rapido su un milione di candidati, e il colloquio lungo solo con i",
+      "words": [
+        {
+          "text": "Un",
+          "start": 44.404,
+          "end": 44.484
+        },
+        {
+          "text": "filtro",
+          "start": 44.564,
+          "end": 44.864
+        },
+        {
+          "text": "rapido",
+          "start": 44.924,
+          "end": 45.264
+        },
+        {
+          "text": "su",
+          "start": 45.364,
+          "end": 45.424
+        },
+        {
+          "text": "un",
+          "start": 45.484,
+          "end": 45.544
+        },
+        {
+          "text": "milione",
+          "start": 45.564,
+          "end": 45.925
+        },
+        {
+          "text": "di",
+          "start": 45.965,
+          "end": 46.005
+        },
+        {
+          "text": "candidati,",
+          "start": 46.045,
+          "end": 46.585
+        },
+        {
+          "text": "e",
+          "start": 47.045,
+          "end": 47.085
+        },
+        {
+          "text": "il",
+          "start": 47.125,
+          "end": 47.185
+        },
+        {
+          "text": "colloquio",
+          "start": 47.225,
+          "end": 47.625
+        },
+        {
+          "text": "lungo",
+          "start": 47.665,
+          "end": 47.925
+        },
+        {
+          "text": "solo",
+          "start": 48.085,
+          "end": 48.325
+        },
+        {
+          "text": "con",
+          "start": 48.345,
+          "end": 48.465
+        },
+        {
+          "text": "i",
+          "start": 48.485,
+          "end": 48.525
+        }
+      ]
+    },
+    {
+      "start": 48.545,
+      "end": 49.065,
+      "text": "primi cento.",
+      "words": [
+        {
+          "text": "primi",
+          "start": 48.545,
+          "end": 48.705
+        },
+        {
+          "text": "cento.",
+          "start": 48.745,
+          "end": 49.065
+        }
+      ]
+    },
+    {
+      "start": 49.805,
+      "end": 52.385,
+      "text": "Da un miliardo di passaggi nella rete a centomila.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 49.805,
+          "end": 49.865
+        },
+        {
+          "text": "un",
+          "start": 49.945,
+          "end": 50.005
+        },
+        {
+          "text": "miliardo",
+          "start": 50.045,
+          "end": 50.465
+        },
+        {
+          "text": "di",
+          "start": 50.505,
+          "end": 50.565
+        },
+        {
+          "text": "passaggi",
+          "start": 50.605,
+          "end": 51.005
+        },
+        {
+          "text": "nella",
+          "start": 51.065,
+          "end": 51.225
+        },
+        {
+          "text": "rete",
+          "start": 51.265,
+          "end": 51.465
+        },
+        {
+          "text": "a",
+          "start": 51.685,
+          "end": 51.725
+        },
+        {
+          "text": "centomila.",
+          "start": 51.825,
+          "end": 52.385
+        }
+      ]
+    },
+    {
+      "start": 53.045,
+      "end": 54.425,
+      "text": "Si chiama reranking.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 53.045,
+          "end": 53.105
+        },
+        {
+          "text": "chiama",
+          "start": 53.165,
+          "end": 53.445
+        },
+        {
+          "text": "reranking.",
+          "start": 53.805,
+          "end": 54.425
+        }
+      ]
+    }
+  ]
+}

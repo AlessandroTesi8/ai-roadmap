@@ -1,0 +1,761 @@
+{
+  "duration": 51.013,
+  "segments": [
+    {
+      "start": 0.77,
+      "end": 2.85,
+      "text": "Con lo stesso mattone si fanno cose diverse.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 0.77,
+          "end": 0.87
+        },
+        {
+          "text": "lo",
+          "start": 0.89,
+          "end": 0.97
+        },
+        {
+          "text": "stesso",
+          "start": 0.97,
+          "end": 1.21
+        },
+        {
+          "text": "mattone",
+          "start": 1.25,
+          "end": 1.65
+        },
+        {
+          "text": "si",
+          "start": 1.83,
+          "end": 1.91
+        },
+        {
+          "text": "fanno",
+          "start": 1.95,
+          "end": 2.13
+        },
+        {
+          "text": "cose",
+          "start": 2.19,
+          "end": 2.37
+        },
+        {
+          "text": "diverse.",
+          "start": 2.41,
+          "end": 2.85
+        }
+      ]
+    },
+    {
+      "start": 3.59,
+      "end": 4.95,
+      "text": "Ti serve un'etichetta per parola?",
+      "words": [
+        {
+          "text": "Ti",
+          "start": 3.59,
+          "end": 3.67
+        },
+        {
+          "text": "serve",
+          "start": 3.71,
+          "end": 3.95
+        },
+        {
+          "text": "un'etichetta",
+          "start": 3.99,
+          "end": 4.43
+        },
+        {
+          "text": "per",
+          "start": 4.47,
+          "end": 4.59
+        },
+        {
+          "text": "parola?",
+          "start": 4.63,
+          "end": 4.95
+        }
+      ]
+    },
+    {
+      "start": 5.55,
+      "end": 7.23,
+      "text": "Una softmax a ogni passo.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 5.55,
+          "end": 5.67
+        },
+        {
+          "text": "softmax",
+          "start": 5.75,
+          "end": 6.21
+        },
+        {
+          "text": "a",
+          "start": 6.49,
+          "end": 6.53
+        },
+        {
+          "text": "ogni",
+          "start": 6.61,
+          "end": 6.81
+        },
+        {
+          "text": "passo.",
+          "start": 6.89,
+          "end": 7.23
+        }
+      ]
+    },
+    {
+      "start": 8.11,
+      "end": 9.07,
+      "text": "Una per tutto il testo?",
+      "words": [
+        {
+          "text": "Una",
+          "start": 8.11,
+          "end": 8.25
+        },
+        {
+          "text": "per",
+          "start": 8.29,
+          "end": 8.41
+        },
+        {
+          "text": "tutto",
+          "start": 8.45,
+          "end": 8.63
+        },
+        {
+          "text": "il",
+          "start": 8.65,
+          "end": 8.71
+        },
+        {
+          "text": "testo?",
+          "start": 8.75,
+          "end": 9.07
+        }
+      ]
+    },
+    {
+      "start": 9.67,
+      "end": 12.17,
+      "text": "Prendi l'ultimo stato, che ha visto ogni cosa.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 9.67,
+          "end": 9.93
+        },
+        {
+          "text": "l'ultimo",
+          "start": 10.01,
+          "end": 10.37
+        },
+        {
+          "text": "stato,",
+          "start": 10.43,
+          "end": 10.75
+        },
+        {
+          "text": "che",
+          "start": 10.93,
+          "end": 11.01
+        },
+        {
+          "text": "ha",
+          "start": 11.03,
+          "end": 11.09
+        },
+        {
+          "text": "visto",
+          "start": 11.19,
+          "end": 11.49
+        },
+        {
+          "text": "ogni",
+          "start": 11.57,
+          "end": 11.77
+        },
+        {
+          "text": "cosa.",
+          "start": 11.87,
+          "end": 12.17
+        }
+      ]
+    },
+    {
+      "start": 13.11,
+      "end": 17.131,
+      "text": "O meglio, non fidarti solo dell'ultimo: combina tutti gli stati,",
+      "words": [
+        {
+          "text": "O",
+          "start": 13.11,
+          "end": 13.15
+        },
+        {
+          "text": "meglio,",
+          "start": 13.17,
+          "end": 13.39
+        },
+        {
+          "text": "non",
+          "start": 13.79,
+          "end": 13.91
+        },
+        {
+          "text": "fidarti",
+          "start": 13.95,
+          "end": 14.35
+        },
+        {
+          "text": "solo",
+          "start": 14.39,
+          "end": 14.59
+        },
+        {
+          "text": "dell'ultimo:",
+          "start": 14.61,
+          "end": 15.21
+        },
+        {
+          "text": "combina",
+          "start": 15.61,
+          "end": 15.97
+        },
+        {
+          "text": "tutti",
+          "start": 16.11,
+          "end": 16.43
+        },
+        {
+          "text": "gli",
+          "start": 16.47,
+          "end": 16.651
+        },
+        {
+          "text": "stati,",
+          "start": 16.751,
+          "end": 17.131
+        }
+      ]
+    },
+    {
+      "start": 17.651,
+      "end": 20.751,
+      "text": "con la media o con il massimo, elemento per elemento.",
+      "words": [
+        {
+          "text": "con",
+          "start": 17.651,
+          "end": 17.751
+        },
+        {
+          "text": "la",
+          "start": 17.791,
+          "end": 17.851
+        },
+        {
+          "text": "media",
+          "start": 17.871,
+          "end": 18.151
+        },
+        {
+          "text": "o",
+          "start": 18.311,
+          "end": 18.351
+        },
+        {
+          "text": "con",
+          "start": 18.431,
+          "end": 18.571
+        },
+        {
+          "text": "il",
+          "start": 18.611,
+          "end": 18.691
+        },
+        {
+          "text": "massimo,",
+          "start": 18.751,
+          "end": 19.211
+        },
+        {
+          "text": "elemento",
+          "start": 19.451,
+          "end": 19.971
+        },
+        {
+          "text": "per",
+          "start": 20.111,
+          "end": 20.251
+        },
+        {
+          "text": "elemento.",
+          "start": 20.311,
+          "end": 20.751
+        }
+      ]
+    },
+    {
+      "start": 21.271,
+      "end": 22.971,
+      "text": "Così anche l'inizio ha voce.",
+      "words": [
+        {
+          "text": "Così",
+          "start": 21.271,
+          "end": 21.471
+        },
+        {
+          "text": "anche",
+          "start": 21.651,
+          "end": 21.851
+        },
+        {
+          "text": "l'inizio",
+          "start": 21.891,
+          "end": 22.371
+        },
+        {
+          "text": "ha",
+          "start": 22.571,
+          "end": 22.611
+        },
+        {
+          "text": "voce.",
+          "start": 22.691,
+          "end": 22.971
+        }
+      ]
+    },
+    {
+      "start": 23.991,
+      "end": 24.531,
+      "text": "Vuoi generare?",
+      "words": [
+        {
+          "text": "Vuoi",
+          "start": 23.991,
+          "end": 24.111
+        },
+        {
+          "text": "generare?",
+          "start": 24.131,
+          "end": 24.531
+        }
+      ]
+    },
+    {
+      "start": 25.171,
+      "end": 27.571,
+      "text": "Campioni una parola e gliela ridai in pasto.",
+      "words": [
+        {
+          "text": "Campioni",
+          "start": 25.171,
+          "end": 25.551
+        },
+        {
+          "text": "una",
+          "start": 25.611,
+          "end": 25.731
+        },
+        {
+          "text": "parola",
+          "start": 25.771,
+          "end": 26.111
+        },
+        {
+          "text": "e",
+          "start": 26.571,
+          "end": 26.611
+        },
+        {
+          "text": "gliela",
+          "start": 26.631,
+          "end": 26.851
+        },
+        {
+          "text": "ridai",
+          "start": 26.891,
+          "end": 27.091
+        },
+        {
+          "text": "in",
+          "start": 27.131,
+          "end": 27.191
+        },
+        {
+          "text": "pasto.",
+          "start": 27.231,
+          "end": 27.571
+        }
+      ]
+    },
+    {
+      "start": 28.571,
+      "end": 33.012,
+      "text": "Puoi anche impilarle: la sequenza di stati di una diventa l'ingresso dell'altra,",
+      "words": [
+        {
+          "text": "Puoi",
+          "start": 28.571,
+          "end": 28.691
+        },
+        {
+          "text": "anche",
+          "start": 28.751,
+          "end": 28.891
+        },
+        {
+          "text": "impilarle:",
+          "start": 28.931,
+          "end": 29.471
+        },
+        {
+          "text": "la",
+          "start": 30.191,
+          "end": 30.251
+        },
+        {
+          "text": "sequenza",
+          "start": 30.291,
+          "end": 30.611
+        },
+        {
+          "text": "di",
+          "start": 30.651,
+          "end": 30.711
+        },
+        {
+          "text": "stati",
+          "start": 30.751,
+          "end": 30.991
+        },
+        {
+          "text": "di",
+          "start": 31.051,
+          "end": 31.131
+        },
+        {
+          "text": "una",
+          "start": 31.231,
+          "end": 31.431
+        },
+        {
+          "text": "diventa",
+          "start": 31.471,
+          "end": 31.791
+        },
+        {
+          "text": "l'ingresso",
+          "start": 31.871,
+          "end": 32.392
+        },
+        {
+          "text": "dell'altra,",
+          "start": 32.432,
+          "end": 33.012
+        }
+      ]
+    },
+    {
+      "start": 33.572,
+      "end": 36.092,
+      "text": "e ogni piano costruisce concetti più astratti.",
+      "words": [
+        {
+          "text": "e",
+          "start": 33.572,
+          "end": 33.612
+        },
+        {
+          "text": "ogni",
+          "start": 33.672,
+          "end": 33.892
+        },
+        {
+          "text": "piano",
+          "start": 34.012,
+          "end": 34.332
+        },
+        {
+          "text": "costruisce",
+          "start": 34.392,
+          "end": 34.872
+        },
+        {
+          "text": "concetti",
+          "start": 34.912,
+          "end": 35.372
+        },
+        {
+          "text": "più",
+          "start": 35.432,
+          "end": 35.512
+        },
+        {
+          "text": "astratti.",
+          "start": 35.572,
+          "end": 36.092
+        }
+      ]
+    },
+    {
+      "start": 36.972,
+      "end": 40.732,
+      "text": "Oppure usarne due, una che legge da sinistra e una da destra,",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 36.972,
+          "end": 37.252
+        },
+        {
+          "text": "usarne",
+          "start": 37.372,
+          "end": 37.732
+        },
+        {
+          "text": "due,",
+          "start": 37.792,
+          "end": 38.012
+        },
+        {
+          "text": "una",
+          "start": 38.392,
+          "end": 38.512
+        },
+        {
+          "text": "che",
+          "start": 38.572,
+          "end": 38.652
+        },
+        {
+          "text": "legge",
+          "start": 38.692,
+          "end": 38.952
+        },
+        {
+          "text": "da",
+          "start": 39.292,
+          "end": 39.352
+        },
+        {
+          "text": "sinistra",
+          "start": 39.432,
+          "end": 39.932
+        },
+        {
+          "text": "e",
+          "start": 40.032,
+          "end": 40.072
+        },
+        {
+          "text": "una",
+          "start": 40.092,
+          "end": 40.192
+        },
+        {
+          "text": "da",
+          "start": 40.232,
+          "end": 40.292
+        },
+        {
+          "text": "destra,",
+          "start": 40.352,
+          "end": 40.732
+        }
+      ]
+    },
+    {
+      "start": 41.112,
+      "end": 42.512,
+      "text": "e affiancare i loro stati.",
+      "words": [
+        {
+          "text": "e",
+          "start": 41.112,
+          "end": 41.152
+        },
+        {
+          "text": "affiancare",
+          "start": 41.212,
+          "end": 41.892
+        },
+        {
+          "text": "i",
+          "start": 41.932,
+          "end": 41.972
+        },
+        {
+          "text": "loro",
+          "start": 41.972,
+          "end": 42.132
+        },
+        {
+          "text": "stati.",
+          "start": 42.192,
+          "end": 42.512
+        }
+      ]
+    },
+    {
+      "start": 43.052,
+      "end": 45.552,
+      "text": "Così ogni parola conosce il prima e il dopo,",
+      "words": [
+        {
+          "text": "Così",
+          "start": 43.052,
+          "end": 43.232
+        },
+        {
+          "text": "ogni",
+          "start": 43.372,
+          "end": 43.532
+        },
+        {
+          "text": "parola",
+          "start": 43.592,
+          "end": 43.932
+        },
+        {
+          "text": "conosce",
+          "start": 43.972,
+          "end": 44.312
+        },
+        {
+          "text": "il",
+          "start": 44.372,
+          "end": 44.452
+        },
+        {
+          "text": "prima",
+          "start": 44.532,
+          "end": 44.832
+        },
+        {
+          "text": "e",
+          "start": 45.032,
+          "end": 45.072
+        },
+        {
+          "text": "il",
+          "start": 45.152,
+          "end": 45.212
+        },
+        {
+          "text": "dopo,",
+          "start": 45.272,
+          "end": 45.552
+        }
+      ]
+    },
+    {
+      "start": 45.732,
+      "end": 46.372,
+      "text": "come in BERT.",
+      "words": [
+        {
+          "text": "come",
+          "start": 45.732,
+          "end": 45.892
+        },
+        {
+          "text": "in",
+          "start": 45.952,
+          "end": 46.012
+        },
+        {
+          "text": "BERT.",
+          "start": 46.072,
+          "end": 46.372
+        }
+      ]
+    },
+    {
+      "start": 47.292,
+      "end": 48.933,
+      "text": "Vale solo se la frase è già tutta lì:",
+      "words": [
+        {
+          "text": "Vale",
+          "start": 47.292,
+          "end": 47.452
+        },
+        {
+          "text": "solo",
+          "start": 47.492,
+          "end": 47.672
+        },
+        {
+          "text": "se",
+          "start": 47.732,
+          "end": 47.812
+        },
+        {
+          "text": "la",
+          "start": 47.852,
+          "end": 47.912
+        },
+        {
+          "text": "frase",
+          "start": 47.932,
+          "end": 48.213
+        },
+        {
+          "text": "è",
+          "start": 48.393,
+          "end": 48.433
+        },
+        {
+          "text": "già",
+          "start": 48.493,
+          "end": 48.573
+        },
+        {
+          "text": "tutta",
+          "start": 48.613,
+          "end": 48.833
+        },
+        {
+          "text": "lì:",
+          "start": 48.873,
+          "end": 48.933
+        }
+      ]
+    },
+    {
+      "start": 49.433,
+      "end": 50.513,
+      "text": "per generare, no.",
+      "words": [
+        {
+          "text": "per",
+          "start": 49.433,
+          "end": 49.553
+        },
+        {
+          "text": "generare,",
+          "start": 49.613,
+          "end": 50.073
+        },
+        {
+          "text": "no.",
+          "start": 50.433,
+          "end": 50.513
+        }
+      ]
+    }
+  ]
+}

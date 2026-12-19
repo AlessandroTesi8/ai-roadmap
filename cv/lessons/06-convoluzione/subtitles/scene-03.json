@@ -1,0 +1,817 @@
+{
+  "duration": 53.826,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.58,
+      "text": "In due dimensioni è uguale, solo che il kernel è una finestra.",
+      "words": [
+        {
+          "text": "In",
+          "start": 0.08,
+          "end": 0.16
+        },
+        {
+          "text": "due",
+          "start": 0.2,
+          "end": 0.36
+        },
+        {
+          "text": "dimensioni",
+          "start": 0.4,
+          "end": 0.96
+        },
+        {
+          "text": "è",
+          "start": 1.12,
+          "end": 1.1600000000000001
+        },
+        {
+          "text": "uguale,",
+          "start": 1.26,
+          "end": 1.62
+        },
+        {
+          "text": "solo",
+          "start": 1.9,
+          "end": 2.08
+        },
+        {
+          "text": "che",
+          "start": 2.14,
+          "end": 2.24
+        },
+        {
+          "text": "il",
+          "start": 2.28,
+          "end": 2.34
+        },
+        {
+          "text": "kernel",
+          "start": 2.38,
+          "end": 2.76
+        },
+        {
+          "text": "è",
+          "start": 2.9,
+          "end": 2.94
+        },
+        {
+          "text": "una",
+          "start": 3.0,
+          "end": 3.1
+        },
+        {
+          "text": "finestra.",
+          "start": 3.14,
+          "end": 3.58
+        }
+      ]
+    },
+    {
+      "start": 4.46,
+      "end": 8.121,
+      "text": "Prendiamo una patch con un bordo verticale: scuro a sinistra,",
+      "words": [
+        {
+          "text": "Prendiamo",
+          "start": 4.46,
+          "end": 4.78
+        },
+        {
+          "text": "una",
+          "start": 4.9,
+          "end": 5.02
+        },
+        {
+          "text": "patch",
+          "start": 5.1,
+          "end": 5.42
+        },
+        {
+          "text": "con",
+          "start": 5.641,
+          "end": 5.801
+        },
+        {
+          "text": "un",
+          "start": 5.841,
+          "end": 5.921
+        },
+        {
+          "text": "bordo",
+          "start": 5.961,
+          "end": 6.221
+        },
+        {
+          "text": "verticale:",
+          "start": 6.261,
+          "end": 6.801
+        },
+        {
+          "text": "scuro",
+          "start": 7.261,
+          "end": 7.541
+        },
+        {
+          "text": "a",
+          "start": 7.581,
+          "end": 7.621
+        },
+        {
+          "text": "sinistra,",
+          "start": 7.701,
+          "end": 8.121
+        }
+      ]
+    },
+    {
+      "start": 8.401,
+      "end": 9.081,
+      "text": "chiaro a destra.",
+      "words": [
+        {
+          "text": "chiaro",
+          "start": 8.401,
+          "end": 8.641
+        },
+        {
+          "text": "a",
+          "start": 8.681,
+          "end": 8.721
+        },
+        {
+          "text": "destra.",
+          "start": 8.761,
+          "end": 9.081
+        }
+      ]
+    },
+    {
+      "start": 10.001,
+      "end": 12.321,
+      "text": "Il filtro box fa la media dei nove valori.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 10.001,
+          "end": 10.101
+        },
+        {
+          "text": "filtro",
+          "start": 10.141,
+          "end": 10.421
+        },
+        {
+          "text": "box",
+          "start": 10.501,
+          "end": 10.701
+        },
+        {
+          "text": "fa",
+          "start": 11.061,
+          "end": 11.141
+        },
+        {
+          "text": "la",
+          "start": 11.201,
+          "end": 11.241
+        },
+        {
+          "text": "media",
+          "start": 11.281,
+          "end": 11.521
+        },
+        {
+          "text": "dei",
+          "start": 11.581,
+          "end": 11.701
+        },
+        {
+          "text": "nove",
+          "start": 11.761,
+          "end": 11.961
+        },
+        {
+          "text": "valori.",
+          "start": 12.001,
+          "end": 12.321
+        }
+      ]
+    },
+    {
+      "start": 12.901,
+      "end": 16.621,
+      "text": "Trenta diviso nove, cioè tre virgola tre: il bordo si ammorbidisce.",
+      "words": [
+        {
+          "text": "Trenta",
+          "start": 12.901,
+          "end": 13.161
+        },
+        {
+          "text": "diviso",
+          "start": 13.201,
+          "end": 13.441
+        },
+        {
+          "text": "nove,",
+          "start": 13.501,
+          "end": 13.701
+        },
+        {
+          "text": "cioè",
+          "start": 13.841,
+          "end": 13.981
+        },
+        {
+          "text": "tre",
+          "start": 14.161,
+          "end": 14.281
+        },
+        {
+          "text": "virgola",
+          "start": 14.321,
+          "end": 14.621
+        },
+        {
+          "text": "tre:",
+          "start": 14.661,
+          "end": 15.421
+        },
+        {
+          "text": "il",
+          "start": 15.461,
+          "end": 15.521
+        },
+        {
+          "text": "bordo",
+          "start": 15.541,
+          "end": 15.781
+        },
+        {
+          "text": "si",
+          "start": 15.941,
+          "end": 15.981
+        },
+        {
+          "text": "ammorbidisce.",
+          "start": 16.041,
+          "end": 16.621
+        }
+      ]
+    },
+    {
+      "start": 18.062,
+      "end": 21.462,
+      "text": "Il filtro di Sobel sottrae la colonna di sinistra da quella di destra,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 18.062,
+          "end": 18.162
+        },
+        {
+          "text": "filtro",
+          "start": 18.182,
+          "end": 18.462
+        },
+        {
+          "text": "di",
+          "start": 18.502,
+          "end": 18.562
+        },
+        {
+          "text": "Sobel",
+          "start": 18.622,
+          "end": 18.942
+        },
+        {
+          "text": "sottrae",
+          "start": 19.182,
+          "end": 19.522
+        },
+        {
+          "text": "la",
+          "start": 19.562,
+          "end": 19.622
+        },
+        {
+          "text": "colonna",
+          "start": 19.662,
+          "end": 20.002
+        },
+        {
+          "text": "di",
+          "start": 20.042,
+          "end": 20.082
+        },
+        {
+          "text": "sinistra",
+          "start": 20.142,
+          "end": 20.542
+        },
+        {
+          "text": "da",
+          "start": 20.682,
+          "end": 20.742
+        },
+        {
+          "text": "quella",
+          "start": 20.782,
+          "end": 21.002
+        },
+        {
+          "text": "di",
+          "start": 21.042,
+          "end": 21.102
+        },
+        {
+          "text": "destra,",
+          "start": 21.122,
+          "end": 21.462
+        }
+      ]
+    },
+    {
+      "start": 21.762,
+      "end": 23.142,
+      "text": "pesando di più la riga centrale.",
+      "words": [
+        {
+          "text": "pesando",
+          "start": 21.762,
+          "end": 22.102
+        },
+        {
+          "text": "di",
+          "start": 22.142,
+          "end": 22.202
+        },
+        {
+          "text": "più",
+          "start": 22.242,
+          "end": 22.342
+        },
+        {
+          "text": "la",
+          "start": 22.402,
+          "end": 22.462
+        },
+        {
+          "text": "riga",
+          "start": 22.482,
+          "end": 22.642
+        },
+        {
+          "text": "centrale.",
+          "start": 22.702,
+          "end": 23.142
+        }
+      ]
+    },
+    {
+      "start": 23.642,
+      "end": 26.202,
+      "text": "Dieci, più venti, più dieci: quaranta.",
+      "words": [
+        {
+          "text": "Dieci,",
+          "start": 23.642,
+          "end": 23.962
+        },
+        {
+          "text": "più",
+          "start": 24.282,
+          "end": 24.402
+        },
+        {
+          "text": "venti,",
+          "start": 24.442,
+          "end": 24.762
+        },
+        {
+          "text": "più",
+          "start": 24.962,
+          "end": 25.062
+        },
+        {
+          "text": "dieci:",
+          "start": 25.122,
+          "end": 25.402
+        },
+        {
+          "text": "quaranta.",
+          "start": 25.782,
+          "end": 26.202
+        }
+      ]
+    },
+    {
+      "start": 26.922,
+      "end": 28.903,
+      "text": "Una risposta forte, perché il bordo c'è.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 26.922,
+          "end": 27.062
+        },
+        {
+          "text": "risposta",
+          "start": 27.102,
+          "end": 27.482
+        },
+        {
+          "text": "forte,",
+          "start": 27.562,
+          "end": 27.883
+        },
+        {
+          "text": "perché",
+          "start": 28.143,
+          "end": 28.343
+        },
+        {
+          "text": "il",
+          "start": 28.383,
+          "end": 28.443
+        },
+        {
+          "text": "bordo",
+          "start": 28.483,
+          "end": 28.723
+        },
+        {
+          "text": "c'è.",
+          "start": 28.783,
+          "end": 28.903
+        }
+      ]
+    },
+    {
+      "start": 29.923,
+      "end": 32.143,
+      "text": "Su una zona uniforme darebbe esattamente zero.",
+      "words": [
+        {
+          "text": "Su",
+          "start": 29.923,
+          "end": 29.983
+        },
+        {
+          "text": "una",
+          "start": 30.023,
+          "end": 30.123
+        },
+        {
+          "text": "zona",
+          "start": 30.203,
+          "end": 30.383
+        },
+        {
+          "text": "uniforme",
+          "start": 30.443,
+          "end": 30.863
+        },
+        {
+          "text": "darebbe",
+          "start": 30.923,
+          "end": 31.243
+        },
+        {
+          "text": "esattamente",
+          "start": 31.303,
+          "end": 31.823
+        },
+        {
+          "text": "zero.",
+          "start": 31.903,
+          "end": 32.143
+        }
+      ]
+    },
+    {
+      "start": 33.063,
+      "end": 35.463,
+      "text": "Attenzione a un dettaglio che all'esame fa la differenza.",
+      "words": [
+        {
+          "text": "Attenzione",
+          "start": 33.063,
+          "end": 33.463
+        },
+        {
+          "text": "a",
+          "start": 33.503,
+          "end": 33.543
+        },
+        {
+          "text": "un",
+          "start": 33.543,
+          "end": 33.623
+        },
+        {
+          "text": "dettaglio",
+          "start": 33.643,
+          "end": 34.163
+        },
+        {
+          "text": "che",
+          "start": 34.223,
+          "end": 34.283
+        },
+        {
+          "text": "all'esame",
+          "start": 34.303,
+          "end": 34.643
+        },
+        {
+          "text": "fa",
+          "start": 34.703,
+          "end": 34.763
+        },
+        {
+          "text": "la",
+          "start": 34.823,
+          "end": 34.883
+        },
+        {
+          "text": "differenza.",
+          "start": 34.903,
+          "end": 35.463
+        }
+      ]
+    },
+    {
+      "start": 36.203,
+      "end": 40.424,
+      "text": "Nella convoluzione il kernel va ribaltato, nella cross-correlazione no.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 36.203,
+          "end": 36.403
+        },
+        {
+          "text": "convoluzione",
+          "start": 36.443,
+          "end": 37.123
+        },
+        {
+          "text": "il",
+          "start": 37.363,
+          "end": 37.423
+        },
+        {
+          "text": "kernel",
+          "start": 37.483,
+          "end": 37.803
+        },
+        {
+          "text": "va",
+          "start": 37.863,
+          "end": 37.943
+        },
+        {
+          "text": "ribaltato,",
+          "start": 38.043,
+          "end": 38.683
+        },
+        {
+          "text": "nella",
+          "start": 39.044,
+          "end": 39.224
+        },
+        {
+          "text": "cross-correlazione",
+          "start": 39.264,
+          "end": 40.144
+        },
+        {
+          "text": "no.",
+          "start": 40.344,
+          "end": 40.424
+        }
+      ]
+    },
+    {
+      "start": 41.164,
+      "end": 45.604,
+      "text": "Le reti neurali e OpenCV usano la seconda, e la chiamano comunque convoluzione.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 41.164,
+          "end": 41.224
+        },
+        {
+          "text": "reti",
+          "start": 41.264,
+          "end": 41.424
+        },
+        {
+          "text": "neurali",
+          "start": 41.484,
+          "end": 41.924
+        },
+        {
+          "text": "e",
+          "start": 42.004,
+          "end": 42.044
+        },
+        {
+          "text": "OpenCV",
+          "start": 42.104,
+          "end": 42.484
+        },
+        {
+          "text": "usano",
+          "start": 42.784,
+          "end": 43.024
+        },
+        {
+          "text": "la",
+          "start": 43.084,
+          "end": 43.144
+        },
+        {
+          "text": "seconda,",
+          "start": 43.164,
+          "end": 43.584
+        },
+        {
+          "text": "e",
+          "start": 43.924,
+          "end": 43.964
+        },
+        {
+          "text": "la",
+          "start": 44.004,
+          "end": 44.044
+        },
+        {
+          "text": "chiamano",
+          "start": 44.084,
+          "end": 44.344
+        },
+        {
+          "text": "comunque",
+          "start": 44.444,
+          "end": 44.824
+        },
+        {
+          "text": "convoluzione.",
+          "start": 44.884,
+          "end": 45.604
+        }
+      ]
+    },
+    {
+      "start": 46.304,
+      "end": 48.244,
+      "text": "Con un kernel simmetrico il risultato è lo stesso.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 46.304,
+          "end": 46.424
+        },
+        {
+          "text": "un",
+          "start": 46.444,
+          "end": 46.504
+        },
+        {
+          "text": "kernel",
+          "start": 46.524,
+          "end": 46.784
+        },
+        {
+          "text": "simmetrico",
+          "start": 46.824,
+          "end": 47.264
+        },
+        {
+          "text": "il",
+          "start": 47.304,
+          "end": 47.344
+        },
+        {
+          "text": "risultato",
+          "start": 47.364,
+          "end": 47.724
+        },
+        {
+          "text": "è",
+          "start": 47.764,
+          "end": 47.804
+        },
+        {
+          "text": "lo",
+          "start": 47.824,
+          "end": 47.884
+        },
+        {
+          "text": "stesso.",
+          "start": 47.904,
+          "end": 48.244
+        }
+      ]
+    },
+    {
+      "start": 48.744,
+      "end": 49.925,
+      "text": "Con Sobel cambia il segno.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 48.744,
+          "end": 48.884
+        },
+        {
+          "text": "Sobel",
+          "start": 48.924,
+          "end": 49.204
+        },
+        {
+          "text": "cambia",
+          "start": 49.304,
+          "end": 49.524
+        },
+        {
+          "text": "il",
+          "start": 49.564,
+          "end": 49.604
+        },
+        {
+          "text": "segno.",
+          "start": 49.644,
+          "end": 49.925
+        }
+      ]
+    },
+    {
+      "start": 50.625,
+      "end": 53.185,
+      "text": "Per una rete non importa, perché i pesi li impara lei.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 50.625,
+          "end": 50.745
+        },
+        {
+          "text": "una",
+          "start": 50.765,
+          "end": 50.885
+        },
+        {
+          "text": "rete",
+          "start": 50.925,
+          "end": 51.125
+        },
+        {
+          "text": "non",
+          "start": 51.205,
+          "end": 51.325
+        },
+        {
+          "text": "importa,",
+          "start": 51.385,
+          "end": 51.845
+        },
+        {
+          "text": "perché",
+          "start": 51.965,
+          "end": 52.205
+        },
+        {
+          "text": "i",
+          "start": 52.245,
+          "end": 52.285
+        },
+        {
+          "text": "pesi",
+          "start": 52.305,
+          "end": 52.585
+        },
+        {
+          "text": "li",
+          "start": 52.625,
+          "end": 52.665
+        },
+        {
+          "text": "impara",
+          "start": 52.685,
+          "end": 52.965
+        },
+        {
+          "text": "lei.",
+          "start": 53.025,
+          "end": 53.185
+        }
+      ]
+    }
+  ]
+}

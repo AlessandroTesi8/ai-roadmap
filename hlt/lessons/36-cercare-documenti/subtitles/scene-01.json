@@ -1,0 +1,704 @@
+{
+  "duration": 46.023,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 4.58,
+      "text": "Un modello linguistico ha quattro difetti che non spariscono rendendolo più grande.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.04,
+          "end": 0.1
+        },
+        {
+          "text": "modello",
+          "start": 0.14,
+          "end": 0.46
+        },
+        {
+          "text": "linguistico",
+          "start": 0.5,
+          "end": 1.22
+        },
+        {
+          "text": "ha",
+          "start": 1.42,
+          "end": 1.48
+        },
+        {
+          "text": "quattro",
+          "start": 1.68,
+          "end": 2.18
+        },
+        {
+          "text": "difetti",
+          "start": 2.22,
+          "end": 2.66
+        },
+        {
+          "text": "che",
+          "start": 2.72,
+          "end": 2.8
+        },
+        {
+          "text": "non",
+          "start": 2.82,
+          "end": 2.94
+        },
+        {
+          "text": "spariscono",
+          "start": 2.96,
+          "end": 3.52
+        },
+        {
+          "text": "rendendolo",
+          "start": 3.6,
+          "end": 4.02
+        },
+        {
+          "text": "più",
+          "start": 4.06,
+          "end": 4.16
+        },
+        {
+          "text": "grande.",
+          "start": 4.2,
+          "end": 4.58
+        }
+      ]
+    },
+    {
+      "start": 5.42,
+      "end": 11.141,
+      "text": "Inventa: su domande legali, in uno studio, fra il sessantanove e l'ottantotto per cento delle",
+      "words": [
+        {
+          "text": "Inventa:",
+          "start": 5.42,
+          "end": 5.86
+        },
+        {
+          "text": "su",
+          "start": 6.34,
+          "end": 6.4
+        },
+        {
+          "text": "domande",
+          "start": 6.46,
+          "end": 6.74
+        },
+        {
+          "text": "legali,",
+          "start": 6.78,
+          "end": 7.22
+        },
+        {
+          "text": "in",
+          "start": 7.36,
+          "end": 7.441
+        },
+        {
+          "text": "uno",
+          "start": 7.461,
+          "end": 7.581
+        },
+        {
+          "text": "studio,",
+          "start": 7.641,
+          "end": 8.001
+        },
+        {
+          "text": "fra",
+          "start": 8.341,
+          "end": 8.461
+        },
+        {
+          "text": "il",
+          "start": 8.541,
+          "end": 8.621
+        },
+        {
+          "text": "sessantanove",
+          "start": 8.701,
+          "end": 9.641
+        },
+        {
+          "text": "e",
+          "start": 9.701,
+          "end": 9.741
+        },
+        {
+          "text": "l'ottantotto",
+          "start": 9.841,
+          "end": 10.521
+        },
+        {
+          "text": "per",
+          "start": 10.561,
+          "end": 10.661
+        },
+        {
+          "text": "cento",
+          "start": 10.701,
+          "end": 10.941
+        },
+        {
+          "text": "delle",
+          "start": 10.981,
+          "end": 11.141
+        }
+      ]
+    },
+    {
+      "start": 11.161,
+      "end": 11.481,
+      "text": "volte.",
+      "words": [
+        {
+          "text": "volte.",
+          "start": 11.161,
+          "end": 11.481
+        }
+      ]
+    },
+    {
+      "start": 12.141,
+      "end": 15.741,
+      "text": "Lo fa con assoluta sicurezza, quindi non sai quando dubitare.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 12.141,
+          "end": 12.201
+        },
+        {
+          "text": "fa",
+          "start": 12.241,
+          "end": 12.321
+        },
+        {
+          "text": "con",
+          "start": 12.421,
+          "end": 12.581
+        },
+        {
+          "text": "assoluta",
+          "start": 12.641,
+          "end": 13.301
+        },
+        {
+          "text": "sicurezza,",
+          "start": 13.401,
+          "end": 14.021
+        },
+        {
+          "text": "quindi",
+          "start": 14.101,
+          "end": 14.401
+        },
+        {
+          "text": "non",
+          "start": 14.621,
+          "end": 14.761
+        },
+        {
+          "text": "sai",
+          "start": 14.821,
+          "end": 14.961
+        },
+        {
+          "text": "quando",
+          "start": 15.001,
+          "end": 15.221
+        },
+        {
+          "text": "dubitare.",
+          "start": 15.261,
+          "end": 15.741
+        }
+      ]
+    },
+    {
+      "start": 16.481,
+      "end": 19.601,
+      "text": "Non ha mai visto le tue email, né i documenti della tua azienda.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 16.481,
+          "end": 16.601
+        },
+        {
+          "text": "ha",
+          "start": 16.621,
+          "end": 16.681
+        },
+        {
+          "text": "mai",
+          "start": 16.741,
+          "end": 16.881
+        },
+        {
+          "text": "visto",
+          "start": 16.941,
+          "end": 17.261
+        },
+        {
+          "text": "le",
+          "start": 17.361,
+          "end": 17.421
+        },
+        {
+          "text": "tue",
+          "start": 17.461,
+          "end": 17.581
+        },
+        {
+          "text": "email,",
+          "start": 17.641,
+          "end": 18.061
+        },
+        {
+          "text": "né",
+          "start": 18.221,
+          "end": 18.301
+        },
+        {
+          "text": "i",
+          "start": 18.361,
+          "end": 18.401
+        },
+        {
+          "text": "documenti",
+          "start": 18.421,
+          "end": 18.841
+        },
+        {
+          "text": "della",
+          "start": 18.881,
+          "end": 19.041
+        },
+        {
+          "text": "tua",
+          "start": 19.081,
+          "end": 19.161
+        },
+        {
+          "text": "azienda.",
+          "start": 19.201,
+          "end": 19.601
+        }
+      ]
+    },
+    {
+      "start": 20.341,
+      "end": 22.942,
+      "text": "Ed è fermo al giorno in cui ha finito di studiare.",
+      "words": [
+        {
+          "text": "Ed",
+          "start": 20.341,
+          "end": 20.421
+        },
+        {
+          "text": "è",
+          "start": 20.461,
+          "end": 20.501
+        },
+        {
+          "text": "fermo",
+          "start": 20.601,
+          "end": 20.981
+        },
+        {
+          "text": "al",
+          "start": 21.161,
+          "end": 21.261
+        },
+        {
+          "text": "giorno",
+          "start": 21.321,
+          "end": 21.601
+        },
+        {
+          "text": "in",
+          "start": 21.641,
+          "end": 21.701
+        },
+        {
+          "text": "cui",
+          "start": 21.721,
+          "end": 21.861
+        },
+        {
+          "text": "ha",
+          "start": 21.881,
+          "end": 21.941
+        },
+        {
+          "text": "finito",
+          "start": 22.041,
+          "end": 22.322
+        },
+        {
+          "text": "di",
+          "start": 22.362,
+          "end": 22.422
+        },
+        {
+          "text": "studiare.",
+          "start": 22.482,
+          "end": 22.942
+        }
+      ]
+    },
+    {
+      "start": 23.982,
+      "end": 27.062,
+      "text": "La cura è quella che useresti tu a un esame a libro aperto.",
+      "words": [
+        {
+          "text": "La",
+          "start": 23.982,
+          "end": 24.042
+        },
+        {
+          "text": "cura",
+          "start": 24.082,
+          "end": 24.282
+        },
+        {
+          "text": "è",
+          "start": 24.602,
+          "end": 24.642
+        },
+        {
+          "text": "quella",
+          "start": 24.702,
+          "end": 24.942
+        },
+        {
+          "text": "che",
+          "start": 24.962,
+          "end": 25.042
+        },
+        {
+          "text": "useresti",
+          "start": 25.082,
+          "end": 25.482
+        },
+        {
+          "text": "tu",
+          "start": 25.582,
+          "end": 25.682
+        },
+        {
+          "text": "a",
+          "start": 25.822,
+          "end": 25.862
+        },
+        {
+          "text": "un",
+          "start": 25.922,
+          "end": 26.002
+        },
+        {
+          "text": "esame",
+          "start": 26.042,
+          "end": 26.282
+        },
+        {
+          "text": "a",
+          "start": 26.322,
+          "end": 26.362
+        },
+        {
+          "text": "libro",
+          "start": 26.422,
+          "end": 26.622
+        },
+        {
+          "text": "aperto.",
+          "start": 26.662,
+          "end": 27.062
+        }
+      ]
+    },
+    {
+      "start": 27.582,
+      "end": 30.662,
+      "text": "Prima cerchi la pagina giusta, poi rispondi leggendola.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 27.582,
+          "end": 27.802
+        },
+        {
+          "text": "cerchi",
+          "start": 27.962,
+          "end": 28.222
+        },
+        {
+          "text": "la",
+          "start": 28.262,
+          "end": 28.302
+        },
+        {
+          "text": "pagina",
+          "start": 28.342,
+          "end": 28.622
+        },
+        {
+          "text": "giusta,",
+          "start": 28.662,
+          "end": 28.982
+        },
+        {
+          "text": "poi",
+          "start": 29.442,
+          "end": 29.602
+        },
+        {
+          "text": "rispondi",
+          "start": 29.662,
+          "end": 30.102
+        },
+        {
+          "text": "leggendola.",
+          "start": 30.142,
+          "end": 30.662
+        }
+      ]
+    },
+    {
+      "start": 31.402,
+      "end": 34.182,
+      "text": "Si chiama RAG, e ne parliamo nel prossimo capitolo.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 31.402,
+          "end": 31.462
+        },
+        {
+          "text": "chiama",
+          "start": 31.502,
+          "end": 31.682
+        },
+        {
+          "text": "RAG,",
+          "start": 31.942,
+          "end": 32.222
+        },
+        {
+          "text": "e",
+          "start": 32.702,
+          "end": 32.742
+        },
+        {
+          "text": "ne",
+          "start": 32.782,
+          "end": 32.842
+        },
+        {
+          "text": "parliamo",
+          "start": 32.882,
+          "end": 33.182
+        },
+        {
+          "text": "nel",
+          "start": 33.222,
+          "end": 33.342
+        },
+        {
+          "text": "prossimo",
+          "start": 33.362,
+          "end": 33.722
+        },
+        {
+          "text": "capitolo.",
+          "start": 33.762,
+          "end": 34.182
+        }
+      ]
+    },
+    {
+      "start": 34.622,
+      "end": 37.463,
+      "text": "Ma funziona solo se la pagina che trovi è davvero quella giusta.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 34.622,
+          "end": 34.702
+        },
+        {
+          "text": "funziona",
+          "start": 34.822,
+          "end": 35.202
+        },
+        {
+          "text": "solo",
+          "start": 35.362,
+          "end": 35.562
+        },
+        {
+          "text": "se",
+          "start": 35.602,
+          "end": 35.662
+        },
+        {
+          "text": "la",
+          "start": 35.722,
+          "end": 35.762
+        },
+        {
+          "text": "pagina",
+          "start": 35.802,
+          "end": 36.102
+        },
+        {
+          "text": "che",
+          "start": 36.142,
+          "end": 36.202
+        },
+        {
+          "text": "trovi",
+          "start": 36.262,
+          "end": 36.502
+        },
+        {
+          "text": "è",
+          "start": 36.542,
+          "end": 36.582
+        },
+        {
+          "text": "davvero",
+          "start": 36.622,
+          "end": 36.882
+        },
+        {
+          "text": "quella",
+          "start": 36.922,
+          "end": 37.103
+        },
+        {
+          "text": "giusta.",
+          "start": 37.143,
+          "end": 37.463
+        }
+      ]
+    },
+    {
+      "start": 38.043,
+      "end": 39.583,
+      "text": "Quindi, prima, la ricerca:",
+      "words": [
+        {
+          "text": "Quindi,",
+          "start": 38.043,
+          "end": 38.243
+        },
+        {
+          "text": "prima,",
+          "start": 38.403,
+          "end": 38.723
+        },
+        {
+          "text": "la",
+          "start": 39.063,
+          "end": 39.123
+        },
+        {
+          "text": "ricerca:",
+          "start": 39.163,
+          "end": 39.583
+        }
+      ]
+    },
+    {
+      "start": 40.223,
+      "end": 45.523,
+      "text": "una domanda, una collezione di documenti, e una lista ordinata dal più pertinente al meno.",
+      "words": [
+        {
+          "text": "una",
+          "start": 40.223,
+          "end": 40.323
+        },
+        {
+          "text": "domanda,",
+          "start": 40.363,
+          "end": 40.743
+        },
+        {
+          "text": "una",
+          "start": 41.163,
+          "end": 41.263
+        },
+        {
+          "text": "collezione",
+          "start": 41.323,
+          "end": 41.703
+        },
+        {
+          "text": "di",
+          "start": 41.743,
+          "end": 41.803
+        },
+        {
+          "text": "documenti,",
+          "start": 41.843,
+          "end": 42.383
+        },
+        {
+          "text": "e",
+          "start": 42.923,
+          "end": 42.963
+        },
+        {
+          "text": "una",
+          "start": 43.043,
+          "end": 43.163
+        },
+        {
+          "text": "lista",
+          "start": 43.223,
+          "end": 43.503
+        },
+        {
+          "text": "ordinata",
+          "start": 43.563,
+          "end": 44.063
+        },
+        {
+          "text": "dal",
+          "start": 44.203,
+          "end": 44.343
+        },
+        {
+          "text": "più",
+          "start": 44.423,
+          "end": 44.543
+        },
+        {
+          "text": "pertinente",
+          "start": 44.623,
+          "end": 45.143
+        },
+        {
+          "text": "al",
+          "start": 45.183,
+          "end": 45.263
+        },
+        {
+          "text": "meno.",
+          "start": 45.303,
+          "end": 45.523
+        }
+      ]
+    }
+  ]
+}

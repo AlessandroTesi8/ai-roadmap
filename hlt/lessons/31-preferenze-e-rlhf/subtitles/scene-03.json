@@ -1,0 +1,830 @@
+{
+  "duration": 56.113,
+  "segments": [
+    {
+      "start": 0.166,
+      "end": 1.626,
+      "text": "Adesso abbiamo un giudice.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 0.166,
+          "end": 0.566
+        },
+        {
+          "text": "abbiamo",
+          "start": 0.786,
+          "end": 1.106
+        },
+        {
+          "text": "un",
+          "start": 1.146,
+          "end": 1.206
+        },
+        {
+          "text": "giudice.",
+          "start": 1.246,
+          "end": 1.626
+        }
+      ]
+    },
+    {
+      "start": 2.206,
+      "end": 4.267,
+      "text": "Come lo usiamo per migliorare il modello?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 2.206,
+          "end": 2.426
+        },
+        {
+          "text": "lo",
+          "start": 2.486,
+          "end": 2.566
+        },
+        {
+          "text": "usiamo",
+          "start": 2.606,
+          "end": 3.006
+        },
+        {
+          "text": "per",
+          "start": 3.086,
+          "end": 3.206
+        },
+        {
+          "text": "migliorare",
+          "start": 3.286,
+          "end": 3.746
+        },
+        {
+          "text": "il",
+          "start": 3.787,
+          "end": 3.847
+        },
+        {
+          "text": "modello?",
+          "start": 3.867,
+          "end": 4.267
+        }
+      ]
+    },
+    {
+      "start": 5.007,
+      "end": 6.547,
+      "text": "Con l'apprendimento per rinforzo.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 5.007,
+          "end": 5.147
+        },
+        {
+          "text": "l'apprendimento",
+          "start": 5.167,
+          "end": 5.807
+        },
+        {
+          "text": "per",
+          "start": 5.847,
+          "end": 5.967
+        },
+        {
+          "text": "rinforzo.",
+          "start": 6.007,
+          "end": 6.547
+        }
+      ]
+    },
+    {
+      "start": 7.727,
+      "end": 9.287,
+      "text": "Pensa a chi impara gli scacchi da solo.",
+      "words": [
+        {
+          "text": "Pensa",
+          "start": 7.727,
+          "end": 7.987
+        },
+        {
+          "text": "a",
+          "start": 8.007,
+          "end": 8.047
+        },
+        {
+          "text": "chi",
+          "start": 8.047,
+          "end": 8.127
+        },
+        {
+          "text": "impara",
+          "start": 8.167,
+          "end": 8.407
+        },
+        {
+          "text": "gli",
+          "start": 8.447,
+          "end": 8.567
+        },
+        {
+          "text": "scacchi",
+          "start": 8.607,
+          "end": 8.887
+        },
+        {
+          "text": "da",
+          "start": 8.927,
+          "end": 8.987
+        },
+        {
+          "text": "solo.",
+          "start": 9.047,
+          "end": 9.287
+        }
+      ]
+    },
+    {
+      "start": 9.867,
+      "end": 11.367,
+      "text": "Nessuno gli dice la mossa giusta,",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 9.867,
+          "end": 10.187
+        },
+        {
+          "text": "gli",
+          "start": 10.207,
+          "end": 10.307
+        },
+        {
+          "text": "dice",
+          "start": 10.347,
+          "end": 10.527
+        },
+        {
+          "text": "la",
+          "start": 10.647,
+          "end": 10.727
+        },
+        {
+          "text": "mossa",
+          "start": 10.767,
+          "end": 11.007
+        },
+        {
+          "text": "giusta,",
+          "start": 11.047,
+          "end": 11.367
+        }
+      ]
+    },
+    {
+      "start": 11.968,
+      "end": 13.748,
+      "text": "sa solo, alla fine, se ha vinto.",
+      "words": [
+        {
+          "text": "sa",
+          "start": 11.968,
+          "end": 12.048
+        },
+        {
+          "text": "solo,",
+          "start": 12.148,
+          "end": 12.368
+        },
+        {
+          "text": "alla",
+          "start": 12.428,
+          "end": 12.568
+        },
+        {
+          "text": "fine,",
+          "start": 12.628,
+          "end": 12.868
+        },
+        {
+          "text": "se",
+          "start": 13.148,
+          "end": 13.208
+        },
+        {
+          "text": "ha",
+          "start": 13.248,
+          "end": 13.328
+        },
+        {
+          "text": "vinto.",
+          "start": 13.408,
+          "end": 13.748
+        }
+      ]
+    },
+    {
+      "start": 14.768,
+      "end": 16.308,
+      "text": "Un modello linguistico è uguale.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 14.768,
+          "end": 14.848
+        },
+        {
+          "text": "modello",
+          "start": 14.888,
+          "end": 15.188
+        },
+        {
+          "text": "linguistico",
+          "start": 15.228,
+          "end": 15.728
+        },
+        {
+          "text": "è",
+          "start": 15.908,
+          "end": 15.948
+        },
+        {
+          "text": "uguale.",
+          "start": 15.988,
+          "end": 16.308
+        }
+      ]
+    },
+    {
+      "start": 17.008,
+      "end": 18.608,
+      "text": "Lo stato è il testo fin qui,",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 17.008,
+          "end": 17.088
+        },
+        {
+          "text": "stato",
+          "start": 17.148,
+          "end": 17.468
+        },
+        {
+          "text": "è",
+          "start": 17.708,
+          "end": 17.748
+        },
+        {
+          "text": "il",
+          "start": 17.808,
+          "end": 17.888
+        },
+        {
+          "text": "testo",
+          "start": 17.968,
+          "end": 18.248
+        },
+        {
+          "text": "fin",
+          "start": 18.308,
+          "end": 18.448
+        },
+        {
+          "text": "qui,",
+          "start": 18.488,
+          "end": 18.608
+        }
+      ]
+    },
+    {
+      "start": 19.188,
+      "end": 20.929,
+      "text": "l'azione è il prossimo token,",
+      "words": [
+        {
+          "text": "l'azione",
+          "start": 19.188,
+          "end": 19.728
+        },
+        {
+          "text": "è",
+          "start": 19.949,
+          "end": 19.989
+        },
+        {
+          "text": "il",
+          "start": 20.049,
+          "end": 20.109
+        },
+        {
+          "text": "prossimo",
+          "start": 20.169,
+          "end": 20.569
+        },
+        {
+          "text": "token,",
+          "start": 20.609,
+          "end": 20.929
+        }
+      ]
+    },
+    {
+      "start": 21.569,
+      "end": 24.929,
+      "text": "la strategia, che si chiama policy, è il modello stesso.",
+      "words": [
+        {
+          "text": "la",
+          "start": 21.569,
+          "end": 21.629
+        },
+        {
+          "text": "strategia,",
+          "start": 21.669,
+          "end": 22.189
+        },
+        {
+          "text": "che",
+          "start": 22.469,
+          "end": 22.549
+        },
+        {
+          "text": "si",
+          "start": 22.609,
+          "end": 22.689
+        },
+        {
+          "text": "chiama",
+          "start": 22.729,
+          "end": 22.929
+        },
+        {
+          "text": "policy,",
+          "start": 22.989,
+          "end": 23.449
+        },
+        {
+          "text": "è",
+          "start": 23.969,
+          "end": 24.009
+        },
+        {
+          "text": "il",
+          "start": 24.069,
+          "end": 24.149
+        },
+        {
+          "text": "modello",
+          "start": 24.189,
+          "end": 24.509
+        },
+        {
+          "text": "stesso.",
+          "start": 24.549,
+          "end": 24.929
+        }
+      ]
+    },
+    {
+      "start": 25.709,
+      "end": 27.389,
+      "text": "E il voto arriva solo alla fine.",
+      "words": [
+        {
+          "text": "E",
+          "start": 25.709,
+          "end": 25.749
+        },
+        {
+          "text": "il",
+          "start": 25.809,
+          "end": 25.869
+        },
+        {
+          "text": "voto",
+          "start": 25.909,
+          "end": 26.149
+        },
+        {
+          "text": "arriva",
+          "start": 26.389,
+          "end": 26.689
+        },
+        {
+          "text": "solo",
+          "start": 26.789,
+          "end": 26.969
+        },
+        {
+          "text": "alla",
+          "start": 26.989,
+          "end": 27.129
+        },
+        {
+          "text": "fine.",
+          "start": 27.169,
+          "end": 27.389
+        }
+      ]
+    },
+    {
+      "start": 28.39,
+      "end": 30.41,
+      "text": "Esempio: come si fa un uovo sodo.",
+      "words": [
+        {
+          "text": "Esempio:",
+          "start": 28.39,
+          "end": 28.75
+        },
+        {
+          "text": "come",
+          "start": 29.17,
+          "end": 29.37
+        },
+        {
+          "text": "si",
+          "start": 29.43,
+          "end": 29.51
+        },
+        {
+          "text": "fa",
+          "start": 29.59,
+          "end": 29.67
+        },
+        {
+          "text": "un",
+          "start": 29.77,
+          "end": 29.89
+        },
+        {
+          "text": "uovo",
+          "start": 29.91,
+          "end": 30.07
+        },
+        {
+          "text": "sodo.",
+          "start": 30.15,
+          "end": 30.41
+        }
+      ]
+    },
+    {
+      "start": 31.19,
+      "end": 33.55,
+      "text": "Quattro risposte possibili, con il loro voto.",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 31.19,
+          "end": 31.55
+        },
+        {
+          "text": "risposte",
+          "start": 31.59,
+          "end": 31.99
+        },
+        {
+          "text": "possibili,",
+          "start": 32.03,
+          "end": 32.55
+        },
+        {
+          "text": "con",
+          "start": 32.83,
+          "end": 32.99
+        },
+        {
+          "text": "il",
+          "start": 33.01,
+          "end": 33.09
+        },
+        {
+          "text": "loro",
+          "start": 33.13,
+          "end": 33.29
+        },
+        {
+          "text": "voto.",
+          "start": 33.31,
+          "end": 33.55
+        }
+      ]
+    },
+    {
+      "start": 34.83,
+      "end": 39.011,
+      "text": "Prima dell'addestramento il modello dice passi chiari una volta su cinque.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 34.83,
+          "end": 35.05
+        },
+        {
+          "text": "dell'addestramento",
+          "start": 35.09,
+          "end": 35.851
+        },
+        {
+          "text": "il",
+          "start": 36.131,
+          "end": 36.211
+        },
+        {
+          "text": "modello",
+          "start": 36.251,
+          "end": 36.591
+        },
+        {
+          "text": "dice",
+          "start": 36.651,
+          "end": 36.891
+        },
+        {
+          "text": "passi",
+          "start": 36.991,
+          "end": 37.311
+        },
+        {
+          "text": "chiari",
+          "start": 37.371,
+          "end": 37.751
+        },
+        {
+          "text": "una",
+          "start": 38.011,
+          "end": 38.171
+        },
+        {
+          "text": "volta",
+          "start": 38.211,
+          "end": 38.451
+        },
+        {
+          "text": "su",
+          "start": 38.491,
+          "end": 38.551
+        },
+        {
+          "text": "cinque.",
+          "start": 38.651,
+          "end": 39.011
+        }
+      ]
+    },
+    {
+      "start": 39.631,
+      "end": 43.651,
+      "text": "Il reward atteso, cioè il voto medio pesato per le probabilità,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 39.631,
+          "end": 39.731
+        },
+        {
+          "text": "reward",
+          "start": 39.831,
+          "end": 40.251
+        },
+        {
+          "text": "atteso,",
+          "start": 40.311,
+          "end": 40.811
+        },
+        {
+          "text": "cioè",
+          "start": 41.191,
+          "end": 41.351
+        },
+        {
+          "text": "il",
+          "start": 41.571,
+          "end": 41.671
+        },
+        {
+          "text": "voto",
+          "start": 41.731,
+          "end": 41.931
+        },
+        {
+          "text": "medio",
+          "start": 41.991,
+          "end": 42.331
+        },
+        {
+          "text": "pesato",
+          "start": 42.411,
+          "end": 42.751
+        },
+        {
+          "text": "per",
+          "start": 42.811,
+          "end": 42.971
+        },
+        {
+          "text": "le",
+          "start": 43.031,
+          "end": 43.111
+        },
+        {
+          "text": "probabilità,",
+          "start": 43.131,
+          "end": 43.651
+        }
+      ]
+    },
+    {
+      "start": 44.032,
+      "end": 44.792,
+      "text": "è uno e mezzo.",
+      "words": [
+        {
+          "text": "è",
+          "start": 44.032,
+          "end": 44.072
+        },
+        {
+          "text": "uno",
+          "start": 44.172,
+          "end": 44.312
+        },
+        {
+          "text": "e",
+          "start": 44.352,
+          "end": 44.392
+        },
+        {
+          "text": "mezzo.",
+          "start": 44.452,
+          "end": 44.792
+        }
+      ]
+    },
+    {
+      "start": 45.792,
+      "end": 50.192,
+      "text": "Dopo, le risposte buone sono diventate più frequenti, e la media sale a due e",
+      "words": [
+        {
+          "text": "Dopo,",
+          "start": 45.792,
+          "end": 45.992
+        },
+        {
+          "text": "le",
+          "start": 46.312,
+          "end": 46.392
+        },
+        {
+          "text": "risposte",
+          "start": 46.412,
+          "end": 46.792
+        },
+        {
+          "text": "buone",
+          "start": 46.852,
+          "end": 47.052
+        },
+        {
+          "text": "sono",
+          "start": 47.092,
+          "end": 47.252
+        },
+        {
+          "text": "diventate",
+          "start": 47.272,
+          "end": 47.692
+        },
+        {
+          "text": "più",
+          "start": 47.752,
+          "end": 47.832
+        },
+        {
+          "text": "frequenti,",
+          "start": 47.892,
+          "end": 48.372
+        },
+        {
+          "text": "e",
+          "start": 48.892,
+          "end": 48.932
+        },
+        {
+          "text": "la",
+          "start": 48.972,
+          "end": 49.032
+        },
+        {
+          "text": "media",
+          "start": 49.072,
+          "end": 49.292
+        },
+        {
+          "text": "sale",
+          "start": 49.352,
+          "end": 49.612
+        },
+        {
+          "text": "a",
+          "start": 49.732,
+          "end": 49.772
+        },
+        {
+          "text": "due",
+          "start": 49.892,
+          "end": 50.132
+        },
+        {
+          "text": "e",
+          "start": 50.152,
+          "end": 50.192
+        }
+      ]
+    },
+    {
+      "start": 50.232,
+      "end": 50.932,
+      "text": "trentacinque.",
+      "words": [
+        {
+          "text": "trentacinque.",
+          "start": 50.232,
+          "end": 50.932
+        }
+      ]
+    },
+    {
+      "start": 51.673,
+      "end": 53.013,
+      "text": "I voti non sono cambiati:",
+      "words": [
+        {
+          "text": "I",
+          "start": 51.673,
+          "end": 51.713
+        },
+        {
+          "text": "voti",
+          "start": 51.753,
+          "end": 51.973
+        },
+        {
+          "text": "non",
+          "start": 52.053,
+          "end": 52.213
+        },
+        {
+          "text": "sono",
+          "start": 52.293,
+          "end": 52.513
+        },
+        {
+          "text": "cambiati:",
+          "start": 52.553,
+          "end": 53.013
+        }
+      ]
+    },
+    {
+      "start": 53.593,
+      "end": 55.613,
+      "text": "è cambiato quanto spesso sceglie bene.",
+      "words": [
+        {
+          "text": "è",
+          "start": 53.593,
+          "end": 53.633
+        },
+        {
+          "text": "cambiato",
+          "start": 53.693,
+          "end": 54.133
+        },
+        {
+          "text": "quanto",
+          "start": 54.273,
+          "end": 54.653
+        },
+        {
+          "text": "spesso",
+          "start": 54.713,
+          "end": 55.053
+        },
+        {
+          "text": "sceglie",
+          "start": 55.113,
+          "end": 55.393
+        },
+        {
+          "text": "bene.",
+          "start": 55.413,
+          "end": 55.613
+        }
+      ]
+    }
+  ]
+}

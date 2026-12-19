@@ -1,0 +1,772 @@
+{
+  "duration": 55.02,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 1.34,
+      "text": "L'attention in una frase:",
+      "words": [
+        {
+          "text": "L'attention",
+          "start": 0.08,
+          "end": 0.7
+        },
+        {
+          "text": "in",
+          "start": 0.76,
+          "end": 0.82
+        },
+        {
+          "text": "una",
+          "start": 0.86,
+          "end": 0.98
+        },
+        {
+          "text": "frase:",
+          "start": 1.02,
+          "end": 1.34
+        }
+      ]
+    },
+    {
+      "start": 2.141,
+      "end": 8.223,
+      "text": "ogni token costruisce il suo nuovo vettore come media pesata dei contenuti dei token precedenti,",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 2.141,
+          "end": 2.341
+        },
+        {
+          "text": "token",
+          "start": 2.421,
+          "end": 2.841
+        },
+        {
+          "text": "costruisce",
+          "start": 3.101,
+          "end": 3.701
+        },
+        {
+          "text": "il",
+          "start": 3.761,
+          "end": 3.821
+        },
+        {
+          "text": "suo",
+          "start": 3.921,
+          "end": 4.162
+        },
+        {
+          "text": "nuovo",
+          "start": 4.242,
+          "end": 4.482
+        },
+        {
+          "text": "vettore",
+          "start": 4.542,
+          "end": 5.002
+        },
+        {
+          "text": "come",
+          "start": 5.162,
+          "end": 5.362
+        },
+        {
+          "text": "media",
+          "start": 5.482,
+          "end": 5.782
+        },
+        {
+          "text": "pesata",
+          "start": 5.862,
+          "end": 6.222
+        },
+        {
+          "text": "dei",
+          "start": 6.282,
+          "end": 6.422
+        },
+        {
+          "text": "contenuti",
+          "start": 6.482,
+          "end": 7.063
+        },
+        {
+          "text": "dei",
+          "start": 7.123,
+          "end": 7.263
+        },
+        {
+          "text": "token",
+          "start": 7.303,
+          "end": 7.583
+        },
+        {
+          "text": "precedenti,",
+          "start": 7.643,
+          "end": 8.223
+        }
+      ]
+    },
+    {
+      "start": 8.723,
+      "end": 12.505,
+      "text": "con pesi decisi da quanto la sua domanda corrisponde alle loro etichette.",
+      "words": [
+        {
+          "text": "con",
+          "start": 8.723,
+          "end": 8.843
+        },
+        {
+          "text": "pesi",
+          "start": 8.883,
+          "end": 9.103
+        },
+        {
+          "text": "decisi",
+          "start": 9.163,
+          "end": 9.523
+        },
+        {
+          "text": "da",
+          "start": 9.564,
+          "end": 9.644
+        },
+        {
+          "text": "quanto",
+          "start": 9.764,
+          "end": 10.064
+        },
+        {
+          "text": "la",
+          "start": 10.124,
+          "end": 10.184
+        },
+        {
+          "text": "sua",
+          "start": 10.204,
+          "end": 10.324
+        },
+        {
+          "text": "domanda",
+          "start": 10.344,
+          "end": 10.744
+        },
+        {
+          "text": "corrisponde",
+          "start": 10.924,
+          "end": 11.644
+        },
+        {
+          "text": "alle",
+          "start": 11.684,
+          "end": 11.844
+        },
+        {
+          "text": "loro",
+          "start": 11.904,
+          "end": 12.044
+        },
+        {
+          "text": "etichette.",
+          "start": 12.084,
+          "end": 12.505
+        }
+      ]
+    },
+    {
+      "start": 13.305,
+      "end": 18.987,
+      "text": "Cinque operazioni: prodotto, divisione, softmax, somma, proiezione.",
+      "words": [
+        {
+          "text": "Cinque",
+          "start": 13.305,
+          "end": 13.585
+        },
+        {
+          "text": "operazioni:",
+          "start": 13.605,
+          "end": 14.125
+        },
+        {
+          "text": "prodotto,",
+          "start": 14.765,
+          "end": 15.206
+        },
+        {
+          "text": "divisione,",
+          "start": 15.666,
+          "end": 16.206
+        },
+        {
+          "text": "softmax,",
+          "start": 16.706,
+          "end": 17.146
+        },
+        {
+          "text": "somma,",
+          "start": 17.666,
+          "end": 18.027
+        },
+        {
+          "text": "proiezione.",
+          "start": 18.367,
+          "end": 18.987
+        }
+      ]
+    },
+    {
+      "start": 19.747,
+      "end": 21.768,
+      "text": "Le forme, da saper scrivere a occhi chiusi.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 19.747,
+          "end": 19.827
+        },
+        {
+          "text": "forme,",
+          "start": 19.847,
+          "end": 20.167
+        },
+        {
+          "text": "da",
+          "start": 20.548,
+          "end": 20.628
+        },
+        {
+          "text": "saper",
+          "start": 20.668,
+          "end": 20.868
+        },
+        {
+          "text": "scrivere",
+          "start": 20.908,
+          "end": 21.208
+        },
+        {
+          "text": "a",
+          "start": 21.228,
+          "end": 21.268
+        },
+        {
+          "text": "occhi",
+          "start": 21.288,
+          "end": 21.448
+        },
+        {
+          "text": "chiusi.",
+          "start": 21.488,
+          "end": 21.768
+        }
+      ]
+    },
+    {
+      "start": 22.668,
+      "end": 23.909,
+      "text": "Entra un vettore lungo d,",
+      "words": [
+        {
+          "text": "Entra",
+          "start": 22.668,
+          "end": 22.908
+        },
+        {
+          "text": "un",
+          "start": 22.968,
+          "end": 23.028
+        },
+        {
+          "text": "vettore",
+          "start": 23.068,
+          "end": 23.449
+        },
+        {
+          "text": "lungo",
+          "start": 23.509,
+          "end": 23.769
+        },
+        {
+          "text": "d,",
+          "start": 23.869,
+          "end": 23.909
+        }
+      ]
+    },
+    {
+      "start": 24.589,
+      "end": 25.769,
+      "text": "esce un vettore lungo d.",
+      "words": [
+        {
+          "text": "esce",
+          "start": 24.589,
+          "end": 24.809
+        },
+        {
+          "text": "un",
+          "start": 24.869,
+          "end": 24.929
+        },
+        {
+          "text": "vettore",
+          "start": 24.949,
+          "end": 25.309
+        },
+        {
+          "text": "lungo",
+          "start": 25.389,
+          "end": 25.629
+        },
+        {
+          "text": "d.",
+          "start": 25.729,
+          "end": 25.769
+        }
+      ]
+    },
+    {
+      "start": 26.51,
+      "end": 29.471,
+      "text": "È questo che permette di impilare i blocchi come mattoncini.",
+      "words": [
+        {
+          "text": "È",
+          "start": 26.51,
+          "end": 26.55
+        },
+        {
+          "text": "questo",
+          "start": 26.71,
+          "end": 27.07
+        },
+        {
+          "text": "che",
+          "start": 27.11,
+          "end": 27.17
+        },
+        {
+          "text": "permette",
+          "start": 27.21,
+          "end": 27.57
+        },
+        {
+          "text": "di",
+          "start": 27.61,
+          "end": 27.69
+        },
+        {
+          "text": "impilare",
+          "start": 27.75,
+          "end": 28.25
+        },
+        {
+          "text": "i",
+          "start": 28.29,
+          "end": 28.33
+        },
+        {
+          "text": "blocchi",
+          "start": 28.33,
+          "end": 28.63
+        },
+        {
+          "text": "come",
+          "start": 28.711,
+          "end": 28.871
+        },
+        {
+          "text": "mattoncini.",
+          "start": 28.891,
+          "end": 29.471
+        }
+      ]
+    },
+    {
+      "start": 30.791,
+      "end": 33.532,
+      "text": "E non confondere i parametri con i pesi di attention.",
+      "words": [
+        {
+          "text": "E",
+          "start": 30.791,
+          "end": 30.831
+        },
+        {
+          "text": "non",
+          "start": 30.931,
+          "end": 31.051
+        },
+        {
+          "text": "confondere",
+          "start": 31.071,
+          "end": 31.572
+        },
+        {
+          "text": "i",
+          "start": 31.712,
+          "end": 31.752
+        },
+        {
+          "text": "parametri",
+          "start": 31.792,
+          "end": 32.352
+        },
+        {
+          "text": "con",
+          "start": 32.512,
+          "end": 32.652
+        },
+        {
+          "text": "i",
+          "start": 32.692,
+          "end": 32.732
+        },
+        {
+          "text": "pesi",
+          "start": 32.772,
+          "end": 32.952
+        },
+        {
+          "text": "di",
+          "start": 32.992,
+          "end": 33.032
+        },
+        {
+          "text": "attention.",
+          "start": 33.072,
+          "end": 33.532
+        }
+      ]
+    },
+    {
+      "start": 34.233,
+      "end": 36.593,
+      "text": "Le matrici si imparano, e poi restano fisse.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 34.233,
+          "end": 34.293
+        },
+        {
+          "text": "matrici",
+          "start": 34.353,
+          "end": 34.793
+        },
+        {
+          "text": "si",
+          "start": 34.873,
+          "end": 34.933
+        },
+        {
+          "text": "imparano,",
+          "start": 34.973,
+          "end": 35.433
+        },
+        {
+          "text": "e",
+          "start": 35.753,
+          "end": 35.793
+        },
+        {
+          "text": "poi",
+          "start": 35.813,
+          "end": 35.953
+        },
+        {
+          "text": "restano",
+          "start": 35.973,
+          "end": 36.253
+        },
+        {
+          "text": "fisse.",
+          "start": 36.293,
+          "end": 36.593
+        }
+      ]
+    },
+    {
+      "start": 37.214,
+      "end": 40.675,
+      "text": "Gli alfa si ricalcolano per ogni frase: sono la risposta,",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 37.214,
+          "end": 37.314
+        },
+        {
+          "text": "alfa",
+          "start": 37.374,
+          "end": 37.654
+        },
+        {
+          "text": "si",
+          "start": 37.834,
+          "end": 37.914
+        },
+        {
+          "text": "ricalcolano",
+          "start": 37.954,
+          "end": 38.494
+        },
+        {
+          "text": "per",
+          "start": 38.574,
+          "end": 38.754
+        },
+        {
+          "text": "ogni",
+          "start": 38.794,
+          "end": 39.074
+        },
+        {
+          "text": "frase:",
+          "start": 39.134,
+          "end": 39.514
+        },
+        {
+          "text": "sono",
+          "start": 39.935,
+          "end": 40.075
+        },
+        {
+          "text": "la",
+          "start": 40.135,
+          "end": 40.195
+        },
+        {
+          "text": "risposta,",
+          "start": 40.235,
+          "end": 40.675
+        }
+      ]
+    },
+    {
+      "start": 41.055,
+      "end": 41.855,
+      "text": "non la conoscenza.",
+      "words": [
+        {
+          "text": "non",
+          "start": 41.055,
+          "end": 41.195
+        },
+        {
+          "text": "la",
+          "start": 41.235,
+          "end": 41.295
+        },
+        {
+          "text": "conoscenza.",
+          "start": 41.335,
+          "end": 41.855
+        }
+      ]
+    },
+    {
+      "start": 43.456,
+      "end": 45.737,
+      "text": "Una testa sola però fa una domanda sola.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 43.456,
+          "end": 43.576
+        },
+        {
+          "text": "testa",
+          "start": 43.616,
+          "end": 43.836
+        },
+        {
+          "text": "sola",
+          "start": 43.896,
+          "end": 44.096
+        },
+        {
+          "text": "però",
+          "start": 44.136,
+          "end": 44.296
+        },
+        {
+          "text": "fa",
+          "start": 44.516,
+          "end": 44.596
+        },
+        {
+          "text": "una",
+          "start": 44.676,
+          "end": 44.816
+        },
+        {
+          "text": "domanda",
+          "start": 44.876,
+          "end": 45.357
+        },
+        {
+          "text": "sola.",
+          "start": 45.457,
+          "end": 45.737
+        }
+      ]
+    },
+    {
+      "start": 46.397,
+      "end": 50.078,
+      "text": "E una parola, di domande, ne avrebbe tante: chi è il mio soggetto?",
+      "words": [
+        {
+          "text": "E",
+          "start": 46.397,
+          "end": 46.437
+        },
+        {
+          "text": "una",
+          "start": 46.577,
+          "end": 46.697
+        },
+        {
+          "text": "parola,",
+          "start": 46.737,
+          "end": 47.017
+        },
+        {
+          "text": "di",
+          "start": 47.057,
+          "end": 47.117
+        },
+        {
+          "text": "domande,",
+          "start": 47.157,
+          "end": 47.577
+        },
+        {
+          "text": "ne",
+          "start": 47.818,
+          "end": 47.878
+        },
+        {
+          "text": "avrebbe",
+          "start": 47.918,
+          "end": 48.198
+        },
+        {
+          "text": "tante:",
+          "start": 48.238,
+          "end": 48.618
+        },
+        {
+          "text": "chi",
+          "start": 49.018,
+          "end": 49.098
+        },
+        {
+          "text": "è",
+          "start": 49.118,
+          "end": 49.158
+        },
+        {
+          "text": "il",
+          "start": 49.178,
+          "end": 49.238
+        },
+        {
+          "text": "mio",
+          "start": 49.258,
+          "end": 49.378
+        },
+        {
+          "text": "soggetto?",
+          "start": 49.438,
+          "end": 50.078
+        }
+      ]
+    },
+    {
+      "start": 50.559,
+      "end": 51.759,
+      "text": "a che cosa mi riferisco?",
+      "words": [
+        {
+          "text": "a",
+          "start": 50.559,
+          "end": 50.599
+        },
+        {
+          "text": "che",
+          "start": 50.679,
+          "end": 50.759
+        },
+        {
+          "text": "cosa",
+          "start": 50.799,
+          "end": 50.999
+        },
+        {
+          "text": "mi",
+          "start": 51.019,
+          "end": 51.079
+        },
+        {
+          "text": "riferisco?",
+          "start": 51.139,
+          "end": 51.759
+        }
+      ]
+    },
+    {
+      "start": 52.299,
+      "end": 54.52,
+      "text": "Nel prossimo capitolo ne mettiamo molte in parallelo.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 52.299,
+          "end": 52.419
+        },
+        {
+          "text": "prossimo",
+          "start": 52.459,
+          "end": 52.739
+        },
+        {
+          "text": "capitolo",
+          "start": 52.779,
+          "end": 53.139
+        },
+        {
+          "text": "ne",
+          "start": 53.32,
+          "end": 53.38
+        },
+        {
+          "text": "mettiamo",
+          "start": 53.42,
+          "end": 53.72
+        },
+        {
+          "text": "molte",
+          "start": 53.78,
+          "end": 54.0
+        },
+        {
+          "text": "in",
+          "start": 54.04,
+          "end": 54.1
+        },
+        {
+          "text": "parallelo.",
+          "start": 54.12,
+          "end": 54.52
+        }
+      ]
+    }
+  ]
+}

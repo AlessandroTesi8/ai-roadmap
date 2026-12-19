@@ -1,0 +1,700 @@
+{
+  "duration": 46.61,
+  "segments": [
+    {
+      "start": 0.244,
+      "end": 1.564,
+      "text": "L'attention da sola non basta.",
+      "words": [
+        {
+          "text": "L'attention",
+          "start": 0.244,
+          "end": 0.644
+        },
+        {
+          "text": "da",
+          "start": 0.684,
+          "end": 0.744
+        },
+        {
+          "text": "sola",
+          "start": 0.784,
+          "end": 0.964
+        },
+        {
+          "text": "non",
+          "start": 1.044,
+          "end": 1.164
+        },
+        {
+          "text": "basta.",
+          "start": 1.224,
+          "end": 1.564
+        }
+      ]
+    },
+    {
+      "start": 2.044,
+      "end": 3.624,
+      "text": "Attorno ci sono altri tre pezzi.",
+      "words": [
+        {
+          "text": "Attorno",
+          "start": 2.044,
+          "end": 2.404
+        },
+        {
+          "text": "ci",
+          "start": 2.504,
+          "end": 2.584
+        },
+        {
+          "text": "sono",
+          "start": 2.624,
+          "end": 2.784
+        },
+        {
+          "text": "altri",
+          "start": 2.824,
+          "end": 3.004
+        },
+        {
+          "text": "tre",
+          "start": 3.064,
+          "end": 3.164
+        },
+        {
+          "text": "pezzi.",
+          "start": 3.264,
+          "end": 3.624
+        }
+      ]
+    },
+    {
+      "start": 4.104,
+      "end": 6.604,
+      "text": "Immagina un nastro che scorre dal basso verso l'alto:",
+      "words": [
+        {
+          "text": "Immagina",
+          "start": 4.104,
+          "end": 4.444
+        },
+        {
+          "text": "un",
+          "start": 4.584,
+          "end": 4.684
+        },
+        {
+          "text": "nastro",
+          "start": 4.744,
+          "end": 5.064
+        },
+        {
+          "text": "che",
+          "start": 5.084,
+          "end": 5.164
+        },
+        {
+          "text": "scorre",
+          "start": 5.204,
+          "end": 5.464
+        },
+        {
+          "text": "dal",
+          "start": 5.504,
+          "end": 5.644
+        },
+        {
+          "text": "basso",
+          "start": 5.704,
+          "end": 6.004
+        },
+        {
+          "text": "verso",
+          "start": 6.024,
+          "end": 6.264
+        },
+        {
+          "text": "l'alto:",
+          "start": 6.304,
+          "end": 6.604
+        }
+      ]
+    },
+    {
+      "start": 6.824,
+      "end": 7.465,
+      "text": "la linea rossa.",
+      "words": [
+        {
+          "text": "la",
+          "start": 6.824,
+          "end": 6.885
+        },
+        {
+          "text": "linea",
+          "start": 6.925,
+          "end": 7.125
+        },
+        {
+          "text": "rossa.",
+          "start": 7.165,
+          "end": 7.465
+        }
+      ]
+    },
+    {
+      "start": 7.885,
+      "end": 10.085,
+      "text": "È il flusso residuo, il vettore del token.",
+      "words": [
+        {
+          "text": "È",
+          "start": 7.885,
+          "end": 7.925
+        },
+        {
+          "text": "il",
+          "start": 7.985,
+          "end": 8.065
+        },
+        {
+          "text": "flusso",
+          "start": 8.105,
+          "end": 8.365
+        },
+        {
+          "text": "residuo,",
+          "start": 8.385,
+          "end": 8.765
+        },
+        {
+          "text": "il",
+          "start": 9.065,
+          "end": 9.165
+        },
+        {
+          "text": "vettore",
+          "start": 9.205,
+          "end": 9.545
+        },
+        {
+          "text": "del",
+          "start": 9.565,
+          "end": 9.685
+        },
+        {
+          "text": "token.",
+          "start": 9.745,
+          "end": 10.085
+        }
+      ]
+    },
+    {
+      "start": 10.545,
+      "end": 11.625,
+      "text": "Il nastro non si ferma mai.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 10.545,
+          "end": 10.625
+        },
+        {
+          "text": "nastro",
+          "start": 10.665,
+          "end": 10.925
+        },
+        {
+          "text": "non",
+          "start": 10.985,
+          "end": 11.105
+        },
+        {
+          "text": "si",
+          "start": 11.125,
+          "end": 11.185
+        },
+        {
+          "text": "ferma",
+          "start": 11.225,
+          "end": 11.425
+        },
+        {
+          "text": "mai.",
+          "start": 11.465,
+          "end": 11.625
+        }
+      ]
+    },
+    {
+      "start": 12.345,
+      "end": 16.886,
+      "text": "Prima stazione: si legge il nastro, si normalizza, si passa nell'attention,",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 12.345,
+          "end": 12.545
+        },
+        {
+          "text": "stazione:",
+          "start": 12.585,
+          "end": 13.005
+        },
+        {
+          "text": "si",
+          "start": 13.605,
+          "end": 13.665
+        },
+        {
+          "text": "legge",
+          "start": 13.705,
+          "end": 13.885
+        },
+        {
+          "text": "il",
+          "start": 13.925,
+          "end": 13.985
+        },
+        {
+          "text": "nastro,",
+          "start": 14.025,
+          "end": 14.365
+        },
+        {
+          "text": "si",
+          "start": 14.746,
+          "end": 14.826
+        },
+        {
+          "text": "normalizza,",
+          "start": 14.886,
+          "end": 15.466
+        },
+        {
+          "text": "si",
+          "start": 15.806,
+          "end": 15.866
+        },
+        {
+          "text": "passa",
+          "start": 15.906,
+          "end": 16.166
+        },
+        {
+          "text": "nell'attention,",
+          "start": 16.226,
+          "end": 16.886
+        }
+      ]
+    },
+    {
+      "start": 17.266,
+      "end": 19.366,
+      "text": "e il risultato si somma al nastro.",
+      "words": [
+        {
+          "text": "e",
+          "start": 17.266,
+          "end": 17.306
+        },
+        {
+          "text": "il",
+          "start": 17.366,
+          "end": 17.426
+        },
+        {
+          "text": "risultato",
+          "start": 17.466,
+          "end": 17.946
+        },
+        {
+          "text": "si",
+          "start": 18.086,
+          "end": 18.186
+        },
+        {
+          "text": "somma",
+          "start": 18.286,
+          "end": 18.646
+        },
+        {
+          "text": "al",
+          "start": 18.806,
+          "end": 18.906
+        },
+        {
+          "text": "nastro.",
+          "start": 18.986,
+          "end": 19.366
+        }
+      ]
+    },
+    {
+      "start": 20.106,
+      "end": 21.906,
+      "text": "Si somma, non si sostituisce.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 20.106,
+          "end": 20.186
+        },
+        {
+          "text": "somma,",
+          "start": 20.306,
+          "end": 20.646
+        },
+        {
+          "text": "non",
+          "start": 21.006,
+          "end": 21.146
+        },
+        {
+          "text": "si",
+          "start": 21.206,
+          "end": 21.286
+        },
+        {
+          "text": "sostituisce.",
+          "start": 21.346,
+          "end": 21.906
+        }
+      ]
+    },
+    {
+      "start": 22.687,
+      "end": 26.827,
+      "text": "Seconda stazione: si normalizza, si passa in una piccola rete feedforward,",
+      "words": [
+        {
+          "text": "Seconda",
+          "start": 22.687,
+          "end": 22.947
+        },
+        {
+          "text": "stazione:",
+          "start": 22.987,
+          "end": 23.387
+        },
+        {
+          "text": "si",
+          "start": 23.847,
+          "end": 23.907
+        },
+        {
+          "text": "normalizza,",
+          "start": 23.987,
+          "end": 24.567
+        },
+        {
+          "text": "si",
+          "start": 24.907,
+          "end": 24.967
+        },
+        {
+          "text": "passa",
+          "start": 25.027,
+          "end": 25.227
+        },
+        {
+          "text": "in",
+          "start": 25.267,
+          "end": 25.327
+        },
+        {
+          "text": "una",
+          "start": 25.347,
+          "end": 25.467
+        },
+        {
+          "text": "piccola",
+          "start": 25.507,
+          "end": 25.807
+        },
+        {
+          "text": "rete",
+          "start": 25.867,
+          "end": 26.087
+        },
+        {
+          "text": "feedforward,",
+          "start": 26.167,
+          "end": 26.827
+        }
+      ]
+    },
+    {
+      "start": 27.187,
+      "end": 28.227,
+      "text": "e si somma di nuovo.",
+      "words": [
+        {
+          "text": "e",
+          "start": 27.187,
+          "end": 27.227
+        },
+        {
+          "text": "si",
+          "start": 27.347,
+          "end": 27.427
+        },
+        {
+          "text": "somma",
+          "start": 27.487,
+          "end": 27.727
+        },
+        {
+          "text": "di",
+          "start": 27.807,
+          "end": 27.887
+        },
+        {
+          "text": "nuovo.",
+          "start": 27.947,
+          "end": 28.227
+        }
+      ]
+    },
+    {
+      "start": 29.207,
+      "end": 32.348,
+      "text": "Ogni blocco quindi aggiunge qualcosa, senza cancellare.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 29.207,
+          "end": 29.367
+        },
+        {
+          "text": "blocco",
+          "start": 29.427,
+          "end": 29.748
+        },
+        {
+          "text": "quindi",
+          "start": 29.788,
+          "end": 30.088
+        },
+        {
+          "text": "aggiunge",
+          "start": 30.248,
+          "end": 30.888
+        },
+        {
+          "text": "qualcosa,",
+          "start": 30.948,
+          "end": 31.448
+        },
+        {
+          "text": "senza",
+          "start": 31.568,
+          "end": 31.788
+        },
+        {
+          "text": "cancellare.",
+          "start": 31.828,
+          "end": 32.348
+        }
+      ]
+    },
+    {
+      "start": 32.948,
+      "end": 36.028,
+      "text": "E ricordati questa frase, perché è una domanda d'esame perfetta:",
+      "words": [
+        {
+          "text": "E",
+          "start": 32.948,
+          "end": 32.988
+        },
+        {
+          "text": "ricordati",
+          "start": 33.128,
+          "end": 33.568
+        },
+        {
+          "text": "questa",
+          "start": 33.588,
+          "end": 33.788
+        },
+        {
+          "text": "frase,",
+          "start": 33.828,
+          "end": 34.088
+        },
+        {
+          "text": "perché",
+          "start": 34.348,
+          "end": 34.528
+        },
+        {
+          "text": "è",
+          "start": 34.568,
+          "end": 34.608
+        },
+        {
+          "text": "una",
+          "start": 34.608,
+          "end": 34.708
+        },
+        {
+          "text": "domanda",
+          "start": 34.748,
+          "end": 35.068
+        },
+        {
+          "text": "d'esame",
+          "start": 35.108,
+          "end": 35.408
+        },
+        {
+          "text": "perfetta:",
+          "start": 35.488,
+          "end": 36.028
+        }
+      ]
+    },
+    {
+      "start": 36.608,
+      "end": 40.549,
+      "text": "l'attention è l'unico pezzo che sposta informazione da un token all'altro.",
+      "words": [
+        {
+          "text": "l'attention",
+          "start": 36.608,
+          "end": 37.209
+        },
+        {
+          "text": "è",
+          "start": 37.369,
+          "end": 37.409
+        },
+        {
+          "text": "l'unico",
+          "start": 37.549,
+          "end": 37.929
+        },
+        {
+          "text": "pezzo",
+          "start": 37.969,
+          "end": 38.289
+        },
+        {
+          "text": "che",
+          "start": 38.349,
+          "end": 38.429
+        },
+        {
+          "text": "sposta",
+          "start": 38.529,
+          "end": 38.949
+        },
+        {
+          "text": "informazione",
+          "start": 38.989,
+          "end": 39.609
+        },
+        {
+          "text": "da",
+          "start": 39.649,
+          "end": 39.689
+        },
+        {
+          "text": "un",
+          "start": 39.749,
+          "end": 39.809
+        },
+        {
+          "text": "token",
+          "start": 39.849,
+          "end": 40.089
+        },
+        {
+          "text": "all'altro.",
+          "start": 40.129,
+          "end": 40.549
+        }
+      ]
+    },
+    {
+      "start": 41.089,
+      "end": 46.11,
+      "text": "Feedforward e normalizzazione guardano un token alla volta, come se gli altri non esistessero.",
+      "words": [
+        {
+          "text": "Feedforward",
+          "start": 41.089,
+          "end": 41.749
+        },
+        {
+          "text": "e",
+          "start": 41.849,
+          "end": 41.889
+        },
+        {
+          "text": "normalizzazione",
+          "start": 41.969,
+          "end": 42.729
+        },
+        {
+          "text": "guardano",
+          "start": 43.049,
+          "end": 43.409
+        },
+        {
+          "text": "un",
+          "start": 43.469,
+          "end": 43.549
+        },
+        {
+          "text": "token",
+          "start": 43.629,
+          "end": 43.929
+        },
+        {
+          "text": "alla",
+          "start": 43.969,
+          "end": 44.109
+        },
+        {
+          "text": "volta,",
+          "start": 44.129,
+          "end": 44.429
+        },
+        {
+          "text": "come",
+          "start": 44.69,
+          "end": 44.83
+        },
+        {
+          "text": "se",
+          "start": 44.89,
+          "end": 44.95
+        },
+        {
+          "text": "gli",
+          "start": 44.97,
+          "end": 45.07
+        },
+        {
+          "text": "altri",
+          "start": 45.09,
+          "end": 45.31
+        },
+        {
+          "text": "non",
+          "start": 45.39,
+          "end": 45.49
+        },
+        {
+          "text": "esistessero.",
+          "start": 45.53,
+          "end": 46.11
+        }
+      ]
+    }
+  ]
+}

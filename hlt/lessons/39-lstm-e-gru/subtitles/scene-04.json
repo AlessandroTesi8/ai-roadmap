@@ -1,0 +1,819 @@
+{
+  "duration": 49.829,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.84,
+      "text": "Perché il quaderno salva il gradiente?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 0.02,
+          "end": 0.24
+        },
+        {
+          "text": "il",
+          "start": 0.28,
+          "end": 0.36
+        },
+        {
+          "text": "quaderno",
+          "start": 0.38,
+          "end": 0.84
+        },
+        {
+          "text": "salva",
+          "start": 0.92,
+          "end": 1.16
+        },
+        {
+          "text": "il",
+          "start": 1.2,
+          "end": 1.24
+        },
+        {
+          "text": "gradiente?",
+          "start": 1.28,
+          "end": 1.84
+        }
+      ]
+    },
+    {
+      "start": 2.641,
+      "end": 3.841,
+      "text": "Guarda la strada che percorre:",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 2.641,
+          "end": 2.861
+        },
+        {
+          "text": "la",
+          "start": 2.901,
+          "end": 2.961
+        },
+        {
+          "text": "strada",
+          "start": 2.981,
+          "end": 3.221
+        },
+        {
+          "text": "che",
+          "start": 3.261,
+          "end": 3.341
+        },
+        {
+          "text": "percorre:",
+          "start": 3.381,
+          "end": 3.841
+        }
+      ]
+    },
+    {
+      "start": 4.541,
+      "end": 7.662,
+      "text": "da un contesto al successivo c'è solo un prodotto per la porta f,",
+      "words": [
+        {
+          "text": "da",
+          "start": 4.541,
+          "end": 4.581
+        },
+        {
+          "text": "un",
+          "start": 4.641,
+          "end": 4.701
+        },
+        {
+          "text": "contesto",
+          "start": 4.721,
+          "end": 5.121
+        },
+        {
+          "text": "al",
+          "start": 5.161,
+          "end": 5.221
+        },
+        {
+          "text": "successivo",
+          "start": 5.261,
+          "end": 5.781
+        },
+        {
+          "text": "c'è",
+          "start": 5.901,
+          "end": 6.001
+        },
+        {
+          "text": "solo",
+          "start": 6.081,
+          "end": 6.261
+        },
+        {
+          "text": "un",
+          "start": 6.301,
+          "end": 6.361
+        },
+        {
+          "text": "prodotto",
+          "start": 6.461,
+          "end": 6.881
+        },
+        {
+          "text": "per",
+          "start": 6.901,
+          "end": 7.021
+        },
+        {
+          "text": "la",
+          "start": 7.041,
+          "end": 7.101
+        },
+        {
+          "text": "porta",
+          "start": 7.142,
+          "end": 7.382
+        },
+        {
+          "text": "f,",
+          "start": 7.622,
+          "end": 7.662
+        }
+      ]
+    },
+    {
+      "start": 7.982,
+      "end": 8.522,
+      "text": "e una somma.",
+      "words": [
+        {
+          "text": "e",
+          "start": 7.982,
+          "end": 8.022
+        },
+        {
+          "text": "una",
+          "start": 8.062,
+          "end": 8.182
+        },
+        {
+          "text": "somma.",
+          "start": 8.222,
+          "end": 8.522
+        }
+      ]
+    },
+    {
+      "start": 9.062,
+      "end": 10.902,
+      "text": "Nessuna matrice, nessuna tangente.",
+      "words": [
+        {
+          "text": "Nessuna",
+          "start": 9.062,
+          "end": 9.382
+        },
+        {
+          "text": "matrice,",
+          "start": 9.422,
+          "end": 9.822
+        },
+        {
+          "text": "nessuna",
+          "start": 10.082,
+          "end": 10.402
+        },
+        {
+          "text": "tangente.",
+          "start": 10.422,
+          "end": 10.902
+        }
+      ]
+    },
+    {
+      "start": 11.702,
+      "end": 13.523,
+      "text": "Se la rete impara a tenere f vicina a uno,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 11.702,
+          "end": 11.762
+        },
+        {
+          "text": "la",
+          "start": 11.802,
+          "end": 11.883
+        },
+        {
+          "text": "rete",
+          "start": 11.903,
+          "end": 12.063
+        },
+        {
+          "text": "impara",
+          "start": 12.103,
+          "end": 12.323
+        },
+        {
+          "text": "a",
+          "start": 12.343,
+          "end": 12.383
+        },
+        {
+          "text": "tenere",
+          "start": 12.403,
+          "end": 12.623
+        },
+        {
+          "text": "f",
+          "start": 12.763,
+          "end": 12.803
+        },
+        {
+          "text": "vicina",
+          "start": 12.903,
+          "end": 13.203
+        },
+        {
+          "text": "a",
+          "start": 13.223,
+          "end": 13.263
+        },
+        {
+          "text": "uno,",
+          "start": 13.323,
+          "end": 13.523
+        }
+      ]
+    },
+    {
+      "start": 13.883,
+      "end": 16.223,
+      "text": "dopo cento passi resta più di un terzo del segnale.",
+      "words": [
+        {
+          "text": "dopo",
+          "start": 13.883,
+          "end": 14.043
+        },
+        {
+          "text": "cento",
+          "start": 14.083,
+          "end": 14.343
+        },
+        {
+          "text": "passi",
+          "start": 14.383,
+          "end": 14.643
+        },
+        {
+          "text": "resta",
+          "start": 14.683,
+          "end": 14.903
+        },
+        {
+          "text": "più",
+          "start": 14.963,
+          "end": 15.043
+        },
+        {
+          "text": "di",
+          "start": 15.083,
+          "end": 15.143
+        },
+        {
+          "text": "un",
+          "start": 15.183,
+          "end": 15.263
+        },
+        {
+          "text": "terzo",
+          "start": 15.323,
+          "end": 15.603
+        },
+        {
+          "text": "del",
+          "start": 15.643,
+          "end": 15.763
+        },
+        {
+          "text": "segnale.",
+          "start": 15.803,
+          "end": 16.223
+        }
+      ]
+    },
+    {
+      "start": 16.864,
+      "end": 19.084,
+      "text": "Prima restava un numero con trenta zeri.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 16.864,
+          "end": 17.124
+        },
+        {
+          "text": "restava",
+          "start": 17.444,
+          "end": 17.744
+        },
+        {
+          "text": "un",
+          "start": 17.784,
+          "end": 17.844
+        },
+        {
+          "text": "numero",
+          "start": 17.884,
+          "end": 18.124
+        },
+        {
+          "text": "con",
+          "start": 18.144,
+          "end": 18.284
+        },
+        {
+          "text": "trenta",
+          "start": 18.364,
+          "end": 18.684
+        },
+        {
+          "text": "zeri.",
+          "start": 18.804,
+          "end": 19.084
+        }
+      ]
+    },
+    {
+      "start": 20.024,
+      "end": 22.405,
+      "text": "E soprattutto: f la decide lei, caso per caso.",
+      "words": [
+        {
+          "text": "E",
+          "start": 20.024,
+          "end": 20.064
+        },
+        {
+          "text": "soprattutto:",
+          "start": 20.124,
+          "end": 20.564
+        },
+        {
+          "text": "f",
+          "start": 20.824,
+          "end": 20.864
+        },
+        {
+          "text": "la",
+          "start": 20.944,
+          "end": 21.004
+        },
+        {
+          "text": "decide",
+          "start": 21.044,
+          "end": 21.324
+        },
+        {
+          "text": "lei,",
+          "start": 21.364,
+          "end": 21.525
+        },
+        {
+          "text": "caso",
+          "start": 21.765,
+          "end": 21.945
+        },
+        {
+          "text": "per",
+          "start": 21.985,
+          "end": 22.085
+        },
+        {
+          "text": "caso.",
+          "start": 22.145,
+          "end": 22.405
+        }
+      ]
+    },
+    {
+      "start": 23.425,
+      "end": 26.766,
+      "text": "Nel duemilaquattordici arriva una versione più snella, la GRU.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 23.425,
+          "end": 23.565
+        },
+        {
+          "text": "duemilaquattordici",
+          "start": 23.585,
+          "end": 24.445
+        },
+        {
+          "text": "arriva",
+          "start": 24.625,
+          "end": 24.845
+        },
+        {
+          "text": "una",
+          "start": 24.885,
+          "end": 24.965
+        },
+        {
+          "text": "versione",
+          "start": 24.985,
+          "end": 25.285
+        },
+        {
+          "text": "più",
+          "start": 25.325,
+          "end": 25.405
+        },
+        {
+          "text": "snella,",
+          "start": 25.465,
+          "end": 25.825
+        },
+        {
+          "text": "la",
+          "start": 26.105,
+          "end": 26.166
+        },
+        {
+          "text": "GRU.",
+          "start": 26.246,
+          "end": 26.766
+        }
+      ]
+    },
+    {
+      "start": 27.526,
+      "end": 28.766,
+      "text": "Un solo stato e due porte.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 27.526,
+          "end": 27.606
+        },
+        {
+          "text": "solo",
+          "start": 27.666,
+          "end": 27.826
+        },
+        {
+          "text": "stato",
+          "start": 27.886,
+          "end": 28.146
+        },
+        {
+          "text": "e",
+          "start": 28.186,
+          "end": 28.226
+        },
+        {
+          "text": "due",
+          "start": 28.246,
+          "end": 28.366
+        },
+        {
+          "text": "porte.",
+          "start": 28.426,
+          "end": 28.766
+        }
+      ]
+    },
+    {
+      "start": 29.486,
+      "end": 32.787,
+      "text": "La porta z fa una media pesata fra il vecchio e il nuovo:",
+      "words": [
+        {
+          "text": "La",
+          "start": 29.486,
+          "end": 29.546
+        },
+        {
+          "text": "porta",
+          "start": 29.586,
+          "end": 29.826
+        },
+        {
+          "text": "z",
+          "start": 29.946,
+          "end": 29.986
+        },
+        {
+          "text": "fa",
+          "start": 30.546,
+          "end": 30.606
+        },
+        {
+          "text": "una",
+          "start": 30.666,
+          "end": 30.786
+        },
+        {
+          "text": "media",
+          "start": 30.846,
+          "end": 31.127
+        },
+        {
+          "text": "pesata",
+          "start": 31.187,
+          "end": 31.547
+        },
+        {
+          "text": "fra",
+          "start": 31.587,
+          "end": 31.687
+        },
+        {
+          "text": "il",
+          "start": 31.767,
+          "end": 31.827
+        },
+        {
+          "text": "vecchio",
+          "start": 31.887,
+          "end": 32.227
+        },
+        {
+          "text": "e",
+          "start": 32.307,
+          "end": 32.347
+        },
+        {
+          "text": "il",
+          "start": 32.387,
+          "end": 32.447
+        },
+        {
+          "text": "nuovo:",
+          "start": 32.487,
+          "end": 32.787
+        }
+      ]
+    },
+    {
+      "start": 33.327,
+      "end": 36.248,
+      "text": "se tieni l'ottanta per cento del vecchio, scrivi il venti del nuovo.",
+      "words": [
+        {
+          "text": "se",
+          "start": 33.327,
+          "end": 33.407
+        },
+        {
+          "text": "tieni",
+          "start": 33.467,
+          "end": 33.667
+        },
+        {
+          "text": "l'ottanta",
+          "start": 33.707,
+          "end": 34.147
+        },
+        {
+          "text": "per",
+          "start": 34.187,
+          "end": 34.307
+        },
+        {
+          "text": "cento",
+          "start": 34.347,
+          "end": 34.547
+        },
+        {
+          "text": "del",
+          "start": 34.587,
+          "end": 34.687
+        },
+        {
+          "text": "vecchio,",
+          "start": 34.727,
+          "end": 35.027
+        },
+        {
+          "text": "scrivi",
+          "start": 35.067,
+          "end": 35.387
+        },
+        {
+          "text": "il",
+          "start": 35.427,
+          "end": 35.487
+        },
+        {
+          "text": "venti",
+          "start": 35.547,
+          "end": 35.808
+        },
+        {
+          "text": "del",
+          "start": 35.848,
+          "end": 35.968
+        },
+        {
+          "text": "nuovo.",
+          "start": 36.008,
+          "end": 36.248
+        }
+      ]
+    },
+    {
+      "start": 36.808,
+      "end": 38.868,
+      "text": "Una porta che ne vale due.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 36.808,
+          "end": 36.928
+        },
+        {
+          "text": "porta",
+          "start": 36.948,
+          "end": 37.168
+        },
+        {
+          "text": "che",
+          "start": 37.208,
+          "end": 37.268
+        },
+        {
+          "text": "ne",
+          "start": 37.308,
+          "end": 37.368
+        },
+        {
+          "text": "vale",
+          "start": 37.388,
+          "end": 37.548
+        },
+        {
+          "text": "due.",
+          "start": 37.588,
+          "end": 38.868
+        }
+      ]
+    },
+    {
+      "start": 38.968,
+      "end": 41.769,
+      "text": "R invece decide quanto passato usare per pensare la novità.",
+      "words": [
+        {
+          "text": "R",
+          "start": 38.968,
+          "end": 39.008
+        },
+        {
+          "text": "invece",
+          "start": 39.048,
+          "end": 39.308
+        },
+        {
+          "text": "decide",
+          "start": 39.348,
+          "end": 39.688
+        },
+        {
+          "text": "quanto",
+          "start": 39.788,
+          "end": 40.088
+        },
+        {
+          "text": "passato",
+          "start": 40.128,
+          "end": 40.449
+        },
+        {
+          "text": "usare",
+          "start": 40.489,
+          "end": 40.789
+        },
+        {
+          "text": "per",
+          "start": 40.849,
+          "end": 40.949
+        },
+        {
+          "text": "pensare",
+          "start": 40.969,
+          "end": 41.329
+        },
+        {
+          "text": "la",
+          "start": 41.389,
+          "end": 41.449
+        },
+        {
+          "text": "novità.",
+          "start": 41.469,
+          "end": 41.769
+        }
+      ]
+    },
+    {
+      "start": 42.649,
+      "end": 44.269,
+      "text": "Meno matrici, quindi più leggera.",
+      "words": [
+        {
+          "text": "Meno",
+          "start": 42.649,
+          "end": 42.809
+        },
+        {
+          "text": "matrici,",
+          "start": 42.849,
+          "end": 43.249
+        },
+        {
+          "text": "quindi",
+          "start": 43.469,
+          "end": 43.689
+        },
+        {
+          "text": "più",
+          "start": 43.729,
+          "end": 43.829
+        },
+        {
+          "text": "leggera.",
+          "start": 43.889,
+          "end": 44.269
+        }
+      ]
+    },
+    {
+      "start": 45.089,
+      "end": 49.23,
+      "text": "Attento alla convenzione: qui z vicino a uno vuol dire conserva.",
+      "words": [
+        {
+          "text": "Attento",
+          "start": 45.089,
+          "end": 45.41
+        },
+        {
+          "text": "alla",
+          "start": 45.45,
+          "end": 45.57
+        },
+        {
+          "text": "convenzione:",
+          "start": 45.61,
+          "end": 46.31
+        },
+        {
+          "text": "qui",
+          "start": 46.71,
+          "end": 46.83
+        },
+        {
+          "text": "z",
+          "start": 46.97,
+          "end": 47.01
+        },
+        {
+          "text": "vicino",
+          "start": 47.35,
+          "end": 47.65
+        },
+        {
+          "text": "a",
+          "start": 47.69,
+          "end": 47.73
+        },
+        {
+          "text": "uno",
+          "start": 47.77,
+          "end": 47.91
+        },
+        {
+          "text": "vuol",
+          "start": 47.95,
+          "end": 48.11
+        },
+        {
+          "text": "dire",
+          "start": 48.15,
+          "end": 48.35
+        },
+        {
+          "text": "conserva.",
+          "start": 48.57,
+          "end": 49.23
+        }
+      ]
+    }
+  ]
+}

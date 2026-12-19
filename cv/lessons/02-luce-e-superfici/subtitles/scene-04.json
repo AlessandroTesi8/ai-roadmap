@@ -1,0 +1,990 @@
+{
+  "duration": 61.157,
+  "segments": [
+    {
+      "start": 1.172,
+      "end": 4.992,
+      "text": "Una mela lucida ha anche un riflesso brillante, e Lambert non lo spiega.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 1.172,
+          "end": 1.292
+        },
+        {
+          "text": "mela",
+          "start": 1.332,
+          "end": 1.492
+        },
+        {
+          "text": "lucida",
+          "start": 1.532,
+          "end": 1.852
+        },
+        {
+          "text": "ha",
+          "start": 1.932,
+          "end": 2.032
+        },
+        {
+          "text": "anche",
+          "start": 2.052,
+          "end": 2.232
+        },
+        {
+          "text": "un",
+          "start": 2.272,
+          "end": 2.352
+        },
+        {
+          "text": "riflesso",
+          "start": 2.372,
+          "end": 2.752
+        },
+        {
+          "text": "brillante,",
+          "start": 2.792,
+          "end": 3.312
+        },
+        {
+          "text": "e",
+          "start": 3.672,
+          "end": 3.712
+        },
+        {
+          "text": "Lambert",
+          "start": 3.812,
+          "end": 4.172
+        },
+        {
+          "text": "non",
+          "start": 4.312,
+          "end": 4.472
+        },
+        {
+          "text": "lo",
+          "start": 4.512,
+          "end": 4.572
+        },
+        {
+          "text": "spiega.",
+          "start": 4.612,
+          "end": 4.992
+        }
+      ]
+    },
+    {
+      "start": 5.672,
+      "end": 9.593,
+      "text": "Il modello di Phong somma tre termini, e può farlo proprio perché la luce è",
+      "words": [
+        {
+          "text": "Il",
+          "start": 5.672,
+          "end": 5.752
+        },
+        {
+          "text": "modello",
+          "start": 5.772,
+          "end": 6.072
+        },
+        {
+          "text": "di",
+          "start": 6.092,
+          "end": 6.152
+        },
+        {
+          "text": "Phong",
+          "start": 6.212,
+          "end": 6.492
+        },
+        {
+          "text": "somma",
+          "start": 6.592,
+          "end": 6.832
+        },
+        {
+          "text": "tre",
+          "start": 6.992,
+          "end": 7.172
+        },
+        {
+          "text": "termini,",
+          "start": 7.252,
+          "end": 7.693
+        },
+        {
+          "text": "e",
+          "start": 8.053,
+          "end": 8.093
+        },
+        {
+          "text": "può",
+          "start": 8.113,
+          "end": 8.213
+        },
+        {
+          "text": "farlo",
+          "start": 8.253,
+          "end": 8.493
+        },
+        {
+          "text": "proprio",
+          "start": 8.513,
+          "end": 8.793
+        },
+        {
+          "text": "perché",
+          "start": 8.833,
+          "end": 9.053
+        },
+        {
+          "text": "la",
+          "start": 9.093,
+          "end": 9.133
+        },
+        {
+          "text": "luce",
+          "start": 9.173,
+          "end": 9.413
+        },
+        {
+          "text": "è",
+          "start": 9.553,
+          "end": 9.593
+        }
+      ]
+    },
+    {
+      "start": 9.653,
+      "end": 10.073,
+      "text": "lineare.",
+      "words": [
+        {
+          "text": "lineare.",
+          "start": 9.653,
+          "end": 10.073
+        }
+      ]
+    },
+    {
+      "start": 11.173,
+      "end": 16.073,
+      "text": "Il primo è l'ambiente: una costante, che approssima la luce che rimbalza un po' dappertutto.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 11.173,
+          "end": 11.253
+        },
+        {
+          "text": "primo",
+          "start": 11.273,
+          "end": 11.493
+        },
+        {
+          "text": "è",
+          "start": 11.633,
+          "end": 11.673
+        },
+        {
+          "text": "l'ambiente:",
+          "start": 11.693,
+          "end": 12.233
+        },
+        {
+          "text": "una",
+          "start": 12.693,
+          "end": 12.813
+        },
+        {
+          "text": "costante,",
+          "start": 12.853,
+          "end": 13.413
+        },
+        {
+          "text": "che",
+          "start": 13.653,
+          "end": 13.713
+        },
+        {
+          "text": "approssima",
+          "start": 13.733,
+          "end": 14.153
+        },
+        {
+          "text": "la",
+          "start": 14.193,
+          "end": 14.233
+        },
+        {
+          "text": "luce",
+          "start": 14.273,
+          "end": 14.493
+        },
+        {
+          "text": "che",
+          "start": 14.573,
+          "end": 14.653
+        },
+        {
+          "text": "rimbalza",
+          "start": 14.693,
+          "end": 15.133
+        },
+        {
+          "text": "un",
+          "start": 15.193,
+          "end": 15.253
+        },
+        {
+          "text": "po'",
+          "start": 15.313,
+          "end": 15.393
+        },
+        {
+          "text": "dappertutto.",
+          "start": 15.453,
+          "end": 16.073
+        }
+      ]
+    },
+    {
+      "start": 16.633,
+      "end": 18.853,
+      "text": "Il secondo è il termine diffuso di Lambert.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 16.633,
+          "end": 16.713
+        },
+        {
+          "text": "secondo",
+          "start": 16.753,
+          "end": 17.153
+        },
+        {
+          "text": "è",
+          "start": 17.313,
+          "end": 17.353
+        },
+        {
+          "text": "il",
+          "start": 17.393,
+          "end": 17.453
+        },
+        {
+          "text": "termine",
+          "start": 17.493,
+          "end": 17.833
+        },
+        {
+          "text": "diffuso",
+          "start": 17.893,
+          "end": 18.273
+        },
+        {
+          "text": "di",
+          "start": 18.313,
+          "end": 18.373
+        },
+        {
+          "text": "Lambert.",
+          "start": 18.433,
+          "end": 18.853
+        }
+      ]
+    },
+    {
+      "start": 19.414,
+      "end": 24.114,
+      "text": "Il terzo è quello speculare: è grande solo se guardi da vicino alla direzione di",
+      "words": [
+        {
+          "text": "Il",
+          "start": 19.414,
+          "end": 19.494
+        },
+        {
+          "text": "terzo",
+          "start": 19.574,
+          "end": 19.954
+        },
+        {
+          "text": "è",
+          "start": 20.054,
+          "end": 20.094
+        },
+        {
+          "text": "quello",
+          "start": 20.134,
+          "end": 20.354
+        },
+        {
+          "text": "speculare:",
+          "start": 20.414,
+          "end": 21.094
+        },
+        {
+          "text": "è",
+          "start": 21.594,
+          "end": 21.634
+        },
+        {
+          "text": "grande",
+          "start": 21.674,
+          "end": 21.974
+        },
+        {
+          "text": "solo",
+          "start": 22.094,
+          "end": 22.314
+        },
+        {
+          "text": "se",
+          "start": 22.374,
+          "end": 22.454
+        },
+        {
+          "text": "guardi",
+          "start": 22.534,
+          "end": 22.834
+        },
+        {
+          "text": "da",
+          "start": 22.874,
+          "end": 22.934
+        },
+        {
+          "text": "vicino",
+          "start": 23.014,
+          "end": 23.394
+        },
+        {
+          "text": "alla",
+          "start": 23.434,
+          "end": 23.554
+        },
+        {
+          "text": "direzione",
+          "start": 23.594,
+          "end": 24.014
+        },
+        {
+          "text": "di",
+          "start": 24.054,
+          "end": 24.114
+        }
+      ]
+    },
+    {
+      "start": 24.154,
+      "end": 25.134,
+      "text": "riflessione perfetta.",
+      "words": [
+        {
+          "text": "riflessione",
+          "start": 24.154,
+          "end": 24.614
+        },
+        {
+          "text": "perfetta.",
+          "start": 24.654,
+          "end": 25.134
+        }
+      ]
+    },
+    {
+      "start": 25.654,
+      "end": 30.494,
+      "text": "Quella direzione si chiama r, ed è la direzione della luce ribaltata rispetto alla normale.",
+      "words": [
+        {
+          "text": "Quella",
+          "start": 25.654,
+          "end": 25.834
+        },
+        {
+          "text": "direzione",
+          "start": 25.854,
+          "end": 26.274
+        },
+        {
+          "text": "si",
+          "start": 26.334,
+          "end": 26.394
+        },
+        {
+          "text": "chiama",
+          "start": 26.434,
+          "end": 26.634
+        },
+        {
+          "text": "r,",
+          "start": 26.954,
+          "end": 26.994
+        },
+        {
+          "text": "ed",
+          "start": 27.534,
+          "end": 27.634
+        },
+        {
+          "text": "è",
+          "start": 27.654,
+          "end": 27.694
+        },
+        {
+          "text": "la",
+          "start": 27.754,
+          "end": 27.814
+        },
+        {
+          "text": "direzione",
+          "start": 27.854,
+          "end": 28.374
+        },
+        {
+          "text": "della",
+          "start": 28.414,
+          "end": 28.574
+        },
+        {
+          "text": "luce",
+          "start": 28.614,
+          "end": 28.854
+        },
+        {
+          "text": "ribaltata",
+          "start": 28.954,
+          "end": 29.534
+        },
+        {
+          "text": "rispetto",
+          "start": 29.574,
+          "end": 29.914
+        },
+        {
+          "text": "alla",
+          "start": 29.934,
+          "end": 30.074
+        },
+        {
+          "text": "normale.",
+          "start": 30.094,
+          "end": 30.494
+        }
+      ]
+    },
+    {
+      "start": 31.255,
+      "end": 31.655,
+      "text": "E alfa?",
+      "words": [
+        {
+          "text": "E",
+          "start": 31.255,
+          "end": 31.295
+        },
+        {
+          "text": "alfa?",
+          "start": 31.375,
+          "end": 31.655
+        }
+      ]
+    },
+    {
+      "start": 32.335,
+      "end": 33.315,
+      "text": "È la lucentezza.",
+      "words": [
+        {
+          "text": "È",
+          "start": 32.335,
+          "end": 32.375
+        },
+        {
+          "text": "la",
+          "start": 32.415,
+          "end": 32.475
+        },
+        {
+          "text": "lucentezza.",
+          "start": 32.535,
+          "end": 33.315
+        }
+      ]
+    },
+    {
+      "start": 33.815,
+      "end": 37.495,
+      "text": "A dieci gradi dalla riflessione il coseno vale circa zero virgola novantotto.",
+      "words": [
+        {
+          "text": "A",
+          "start": 33.815,
+          "end": 33.855
+        },
+        {
+          "text": "dieci",
+          "start": 33.915,
+          "end": 34.155
+        },
+        {
+          "text": "gradi",
+          "start": 34.195,
+          "end": 34.435
+        },
+        {
+          "text": "dalla",
+          "start": 34.475,
+          "end": 34.635
+        },
+        {
+          "text": "riflessione",
+          "start": 34.675,
+          "end": 35.235
+        },
+        {
+          "text": "il",
+          "start": 35.375,
+          "end": 35.455
+        },
+        {
+          "text": "coseno",
+          "start": 35.495,
+          "end": 35.775
+        },
+        {
+          "text": "vale",
+          "start": 35.815,
+          "end": 35.975
+        },
+        {
+          "text": "circa",
+          "start": 36.035,
+          "end": 36.295
+        },
+        {
+          "text": "zero",
+          "start": 36.415,
+          "end": 36.595
+        },
+        {
+          "text": "virgola",
+          "start": 36.635,
+          "end": 36.915
+        },
+        {
+          "text": "novantotto.",
+          "start": 36.955,
+          "end": 37.495
+        }
+      ]
+    },
+    {
+      "start": 37.955,
+      "end": 40.735,
+      "text": "Con alfa uguale a uno, il riflesso è ancora quasi pieno.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 37.955,
+          "end": 38.075
+        },
+        {
+          "text": "alfa",
+          "start": 38.115,
+          "end": 38.295
+        },
+        {
+          "text": "uguale",
+          "start": 38.335,
+          "end": 38.575
+        },
+        {
+          "text": "a",
+          "start": 38.615,
+          "end": 38.655
+        },
+        {
+          "text": "uno,",
+          "start": 38.715,
+          "end": 38.895
+        },
+        {
+          "text": "il",
+          "start": 39.075,
+          "end": 39.155
+        },
+        {
+          "text": "riflesso",
+          "start": 39.195,
+          "end": 39.595
+        },
+        {
+          "text": "è",
+          "start": 39.735,
+          "end": 39.775
+        },
+        {
+          "text": "ancora",
+          "start": 39.815,
+          "end": 40.115
+        },
+        {
+          "text": "quasi",
+          "start": 40.175,
+          "end": 40.395
+        },
+        {
+          "text": "pieno.",
+          "start": 40.455,
+          "end": 40.735
+        }
+      ]
+    },
+    {
+      "start": 41.235,
+      "end": 43.496,
+      "text": "Con alfa dieci scende all'ottantasei per cento.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 41.235,
+          "end": 41.355
+        },
+        {
+          "text": "alfa",
+          "start": 41.395,
+          "end": 41.575
+        },
+        {
+          "text": "dieci",
+          "start": 41.635,
+          "end": 41.955
+        },
+        {
+          "text": "scende",
+          "start": 42.075,
+          "end": 42.335
+        },
+        {
+          "text": "all'ottantasei",
+          "start": 42.355,
+          "end": 42.935
+        },
+        {
+          "text": "per",
+          "start": 42.975,
+          "end": 43.096
+        },
+        {
+          "text": "cento.",
+          "start": 43.156,
+          "end": 43.496
+        }
+      ]
+    },
+    {
+      "start": 43.896,
+      "end": 46.136,
+      "text": "Con alfa cento crolla al ventidue per cento.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 43.896,
+          "end": 44.016
+        },
+        {
+          "text": "alfa",
+          "start": 44.056,
+          "end": 44.236
+        },
+        {
+          "text": "cento",
+          "start": 44.296,
+          "end": 44.576
+        },
+        {
+          "text": "crolla",
+          "start": 44.636,
+          "end": 44.896
+        },
+        {
+          "text": "al",
+          "start": 44.936,
+          "end": 44.996
+        },
+        {
+          "text": "ventidue",
+          "start": 45.096,
+          "end": 45.596
+        },
+        {
+          "text": "per",
+          "start": 45.616,
+          "end": 45.736
+        },
+        {
+          "text": "cento.",
+          "start": 45.796,
+          "end": 46.136
+        }
+      ]
+    },
+    {
+      "start": 46.676,
+      "end": 49.656,
+      "text": "Un numero appena minore di uno, elevato a una potenza grande,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 46.676,
+          "end": 46.736
+        },
+        {
+          "text": "numero",
+          "start": 46.776,
+          "end": 46.996
+        },
+        {
+          "text": "appena",
+          "start": 47.056,
+          "end": 47.356
+        },
+        {
+          "text": "minore",
+          "start": 47.416,
+          "end": 47.716
+        },
+        {
+          "text": "di",
+          "start": 47.756,
+          "end": 47.816
+        },
+        {
+          "text": "uno,",
+          "start": 47.916,
+          "end": 48.076
+        },
+        {
+          "text": "elevato",
+          "start": 48.376,
+          "end": 48.676
+        },
+        {
+          "text": "a",
+          "start": 48.716,
+          "end": 48.756
+        },
+        {
+          "text": "una",
+          "start": 48.756,
+          "end": 48.876
+        },
+        {
+          "text": "potenza",
+          "start": 48.896,
+          "end": 49.276
+        },
+        {
+          "text": "grande,",
+          "start": 49.336,
+          "end": 49.656
+        }
+      ]
+    },
+    {
+      "start": 49.736,
+      "end": 50.516,
+      "text": "decade subito.",
+      "words": [
+        {
+          "text": "decade",
+          "start": 49.736,
+          "end": 50.056
+        },
+        {
+          "text": "subito.",
+          "start": 50.156,
+          "end": 50.516
+        }
+      ]
+    },
+    {
+      "start": 50.956,
+      "end": 53.996,
+      "text": "Quindi alfa alto dà un riflesso piccolo e concentrato,",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 50.956,
+          "end": 51.196
+        },
+        {
+          "text": "alfa",
+          "start": 51.396,
+          "end": 51.616
+        },
+        {
+          "text": "alto",
+          "start": 51.716,
+          "end": 51.996
+        },
+        {
+          "text": "dà",
+          "start": 52.096,
+          "end": 52.156
+        },
+        {
+          "text": "un",
+          "start": 52.196,
+          "end": 52.256
+        },
+        {
+          "text": "riflesso",
+          "start": 52.296,
+          "end": 52.656
+        },
+        {
+          "text": "piccolo",
+          "start": 52.776,
+          "end": 53.156
+        },
+        {
+          "text": "e",
+          "start": 53.196,
+          "end": 53.236
+        },
+        {
+          "text": "concentrato,",
+          "start": 53.276,
+          "end": 53.996
+        }
+      ]
+    },
+    {
+      "start": 54.336,
+      "end": 55.217,
+      "text": "come il metallo lucido.",
+      "words": [
+        {
+          "text": "come",
+          "start": 54.336,
+          "end": 54.476
+        },
+        {
+          "text": "il",
+          "start": 54.496,
+          "end": 54.556
+        },
+        {
+          "text": "metallo",
+          "start": 54.576,
+          "end": 54.857
+        },
+        {
+          "text": "lucido.",
+          "start": 54.897,
+          "end": 55.217
+        }
+      ]
+    },
+    {
+      "start": 55.857,
+      "end": 59.517,
+      "text": "Il coefficiente k con s, invece, cambia quanto il riflesso è forte,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 55.857,
+          "end": 55.937
+        },
+        {
+          "text": "coefficiente",
+          "start": 55.957,
+          "end": 56.477
+        },
+        {
+          "text": "k",
+          "start": 56.557,
+          "end": 56.597
+        },
+        {
+          "text": "con",
+          "start": 56.817,
+          "end": 56.957
+        },
+        {
+          "text": "s,",
+          "start": 57.097,
+          "end": 57.137
+        },
+        {
+          "text": "invece,",
+          "start": 57.277,
+          "end": 57.597
+        },
+        {
+          "text": "cambia",
+          "start": 57.737,
+          "end": 58.057
+        },
+        {
+          "text": "quanto",
+          "start": 58.197,
+          "end": 58.557
+        },
+        {
+          "text": "il",
+          "start": 58.597,
+          "end": 58.657
+        },
+        {
+          "text": "riflesso",
+          "start": 58.697,
+          "end": 59.057
+        },
+        {
+          "text": "è",
+          "start": 59.097,
+          "end": 59.137
+        },
+        {
+          "text": "forte,",
+          "start": 59.177,
+          "end": 59.517
+        }
+      ]
+    },
+    {
+      "start": 59.857,
+      "end": 60.657,
+      "text": "non quanto è largo.",
+      "words": [
+        {
+          "text": "non",
+          "start": 59.857,
+          "end": 59.977
+        },
+        {
+          "text": "quanto",
+          "start": 60.037,
+          "end": 60.277
+        },
+        {
+          "text": "è",
+          "start": 60.317,
+          "end": 60.357
+        },
+        {
+          "text": "largo.",
+          "start": 60.397,
+          "end": 60.657
+        }
+      ]
+    }
+  ]
+}

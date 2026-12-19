@@ -1,0 +1,791 @@
+{
+  "duration": 49.887,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.12,
+      "text": "Si chiama rinforzo con ricompense verificabili.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 0.08,
+          "end": 0.16
+        },
+        {
+          "text": "chiama",
+          "start": 0.22,
+          "end": 0.48
+        },
+        {
+          "text": "rinforzo",
+          "start": 0.74,
+          "end": 1.46
+        },
+        {
+          "text": "con",
+          "start": 1.52,
+          "end": 1.66
+        },
+        {
+          "text": "ricompense",
+          "start": 1.74,
+          "end": 2.38
+        },
+        {
+          "text": "verificabili.",
+          "start": 2.44,
+          "end": 3.12
+        }
+      ]
+    },
+    {
+      "start": 3.98,
+      "end": 7.46,
+      "text": "Il modello prova a risolvere il problema, e un programma controlla:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 3.98,
+          "end": 4.06
+        },
+        {
+          "text": "modello",
+          "start": 4.1,
+          "end": 4.52
+        },
+        {
+          "text": "prova",
+          "start": 4.64,
+          "end": 4.86
+        },
+        {
+          "text": "a",
+          "start": 4.92,
+          "end": 4.96
+        },
+        {
+          "text": "risolvere",
+          "start": 4.98,
+          "end": 5.42
+        },
+        {
+          "text": "il",
+          "start": 5.44,
+          "end": 5.5
+        },
+        {
+          "text": "problema,",
+          "start": 5.52,
+          "end": 5.94
+        },
+        {
+          "text": "e",
+          "start": 6.36,
+          "end": 6.4
+        },
+        {
+          "text": "un",
+          "start": 6.44,
+          "end": 6.5
+        },
+        {
+          "text": "programma",
+          "start": 6.52,
+          "end": 6.92
+        },
+        {
+          "text": "controlla:",
+          "start": 6.98,
+          "end": 7.46
+        }
+      ]
+    },
+    {
+      "start": 8.14,
+      "end": 10.601,
+      "text": "uno se è giusto, zero se è sbagliato.",
+      "words": [
+        {
+          "text": "uno",
+          "start": 8.14,
+          "end": 8.341
+        },
+        {
+          "text": "se",
+          "start": 8.601,
+          "end": 8.681
+        },
+        {
+          "text": "è",
+          "start": 8.741,
+          "end": 8.781
+        },
+        {
+          "text": "giusto,",
+          "start": 8.821,
+          "end": 9.141
+        },
+        {
+          "text": "zero",
+          "start": 9.621,
+          "end": 9.861
+        },
+        {
+          "text": "se",
+          "start": 9.981,
+          "end": 10.041
+        },
+        {
+          "text": "è",
+          "start": 10.061,
+          "end": 10.101
+        },
+        {
+          "text": "sbagliato.",
+          "start": 10.121,
+          "end": 10.601
+        }
+      ]
+    },
+    {
+      "start": 11.521,
+      "end": 13.201,
+      "text": "Nessuno gli insegna come ragionare.",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 11.521,
+          "end": 11.901
+        },
+        {
+          "text": "gli",
+          "start": 11.941,
+          "end": 12.061
+        },
+        {
+          "text": "insegna",
+          "start": 12.101,
+          "end": 12.521
+        },
+        {
+          "text": "come",
+          "start": 12.581,
+          "end": 12.721
+        },
+        {
+          "text": "ragionare.",
+          "start": 12.781,
+          "end": 13.201
+        }
+      ]
+    },
+    {
+      "start": 13.681,
+      "end": 16.481,
+      "text": "Impara da solo quali ragionamenti portano al traguardo.",
+      "words": [
+        {
+          "text": "Impara",
+          "start": 13.681,
+          "end": 13.981
+        },
+        {
+          "text": "da",
+          "start": 14.161,
+          "end": 14.241
+        },
+        {
+          "text": "solo",
+          "start": 14.341,
+          "end": 14.621
+        },
+        {
+          "text": "quali",
+          "start": 14.701,
+          "end": 14.961
+        },
+        {
+          "text": "ragionamenti",
+          "start": 15.021,
+          "end": 15.541
+        },
+        {
+          "text": "portano",
+          "start": 15.581,
+          "end": 15.901
+        },
+        {
+          "text": "al",
+          "start": 15.921,
+          "end": 16.001
+        },
+        {
+          "text": "traguardo.",
+          "start": 16.021,
+          "end": 16.481
+        }
+      ]
+    },
+    {
+      "start": 17.461,
+      "end": 19.481,
+      "text": "L'algoritmo più citato è GRPO.",
+      "words": [
+        {
+          "text": "L'algoritmo",
+          "start": 17.461,
+          "end": 17.961
+        },
+        {
+          "text": "più",
+          "start": 18.021,
+          "end": 18.101
+        },
+        {
+          "text": "citato",
+          "start": 18.181,
+          "end": 18.581
+        },
+        {
+          "text": "è",
+          "start": 18.661,
+          "end": 18.701
+        },
+        {
+          "text": "GRPO.",
+          "start": 18.841,
+          "end": 19.481
+        }
+      ]
+    },
+    {
+      "start": 20.121,
+      "end": 22.581,
+      "text": "Gli fai generare un gruppo di risposte alla stessa domanda,",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 20.121,
+          "end": 20.241
+        },
+        {
+          "text": "fai",
+          "start": 20.261,
+          "end": 20.381
+        },
+        {
+          "text": "generare",
+          "start": 20.421,
+          "end": 20.801
+        },
+        {
+          "text": "un",
+          "start": 20.861,
+          "end": 20.921
+        },
+        {
+          "text": "gruppo",
+          "start": 20.961,
+          "end": 21.201
+        },
+        {
+          "text": "di",
+          "start": 21.261,
+          "end": 21.321
+        },
+        {
+          "text": "risposte",
+          "start": 21.361,
+          "end": 21.741
+        },
+        {
+          "text": "alla",
+          "start": 21.781,
+          "end": 21.901
+        },
+        {
+          "text": "stessa",
+          "start": 21.941,
+          "end": 22.181
+        },
+        {
+          "text": "domanda,",
+          "start": 22.221,
+          "end": 22.581
+        }
+      ]
+    },
+    {
+      "start": 22.961,
+      "end": 24.622,
+      "text": "e usi la media del gruppo come metro.",
+      "words": [
+        {
+          "text": "e",
+          "start": 22.961,
+          "end": 23.001
+        },
+        {
+          "text": "usi",
+          "start": 23.061,
+          "end": 23.221
+        },
+        {
+          "text": "la",
+          "start": 23.321,
+          "end": 23.381
+        },
+        {
+          "text": "media",
+          "start": 23.441,
+          "end": 23.661
+        },
+        {
+          "text": "del",
+          "start": 23.701,
+          "end": 23.801
+        },
+        {
+          "text": "gruppo",
+          "start": 23.841,
+          "end": 24.101
+        },
+        {
+          "text": "come",
+          "start": 24.141,
+          "end": 24.321
+        },
+        {
+          "text": "metro.",
+          "start": 24.341,
+          "end": 24.622
+        }
+      ]
+    },
+    {
+      "start": 25.102,
+      "end": 28.502,
+      "text": "Chi sta sopra la media viene rinforzato, chi sta sotto indebolito.",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 25.102,
+          "end": 25.182
+        },
+        {
+          "text": "sta",
+          "start": 25.222,
+          "end": 25.322
+        },
+        {
+          "text": "sopra",
+          "start": 25.402,
+          "end": 25.622
+        },
+        {
+          "text": "la",
+          "start": 25.682,
+          "end": 25.742
+        },
+        {
+          "text": "media",
+          "start": 25.762,
+          "end": 26.022
+        },
+        {
+          "text": "viene",
+          "start": 26.062,
+          "end": 26.242
+        },
+        {
+          "text": "rinforzato,",
+          "start": 26.282,
+          "end": 26.922
+        },
+        {
+          "text": "chi",
+          "start": 27.082,
+          "end": 27.182
+        },
+        {
+          "text": "sta",
+          "start": 27.222,
+          "end": 27.342
+        },
+        {
+          "text": "sotto",
+          "start": 27.442,
+          "end": 27.762
+        },
+        {
+          "text": "indebolito.",
+          "start": 27.962,
+          "end": 28.502
+        }
+      ]
+    },
+    {
+      "start": 29.282,
+      "end": 32.322,
+      "text": "Quattro risposte, una sola giusta: la sua spinta è forte,",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 29.282,
+          "end": 29.602
+        },
+        {
+          "text": "risposte,",
+          "start": 29.642,
+          "end": 30.122
+        },
+        {
+          "text": "una",
+          "start": 30.282,
+          "end": 30.402
+        },
+        {
+          "text": "sola",
+          "start": 30.462,
+          "end": 30.622
+        },
+        {
+          "text": "giusta:",
+          "start": 30.662,
+          "end": 30.942
+        },
+        {
+          "text": "la",
+          "start": 31.162,
+          "end": 31.222
+        },
+        {
+          "text": "sua",
+          "start": 31.262,
+          "end": 31.362
+        },
+        {
+          "text": "spinta",
+          "start": 31.382,
+          "end": 31.662
+        },
+        {
+          "text": "è",
+          "start": 31.862,
+          "end": 31.902
+        },
+        {
+          "text": "forte,",
+          "start": 31.962,
+          "end": 32.322
+        }
+      ]
+    },
+    {
+      "start": 32.742,
+      "end": 33.802,
+      "text": "più uno e settantatré.",
+      "words": [
+        {
+          "text": "più",
+          "start": 32.742,
+          "end": 32.862
+        },
+        {
+          "text": "uno",
+          "start": 32.982,
+          "end": 33.142
+        },
+        {
+          "text": "e",
+          "start": 33.162,
+          "end": 33.202
+        },
+        {
+          "text": "settantatré.",
+          "start": 33.282,
+          "end": 33.802
+        }
+      ]
+    },
+    {
+      "start": 34.382,
+      "end": 36.282,
+      "text": "Le tre sbagliate scendono un po' ciascuna.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 34.382,
+          "end": 34.442
+        },
+        {
+          "text": "tre",
+          "start": 34.502,
+          "end": 34.602
+        },
+        {
+          "text": "sbagliate",
+          "start": 34.642,
+          "end": 35.142
+        },
+        {
+          "text": "scendono",
+          "start": 35.222,
+          "end": 35.622
+        },
+        {
+          "text": "un",
+          "start": 35.642,
+          "end": 35.682
+        },
+        {
+          "text": "po'",
+          "start": 35.722,
+          "end": 35.782
+        },
+        {
+          "text": "ciascuna.",
+          "start": 35.862,
+          "end": 36.282
+        }
+      ]
+    },
+    {
+      "start": 36.982,
+      "end": 40.062,
+      "text": "Non serve un modello che giudichi, né uno che stimi le attese:",
+      "words": [
+        {
+          "text": "Non",
+          "start": 36.982,
+          "end": 37.122
+        },
+        {
+          "text": "serve",
+          "start": 37.162,
+          "end": 37.442
+        },
+        {
+          "text": "un",
+          "start": 37.462,
+          "end": 37.522
+        },
+        {
+          "text": "modello",
+          "start": 37.542,
+          "end": 37.822
+        },
+        {
+          "text": "che",
+          "start": 37.862,
+          "end": 37.942
+        },
+        {
+          "text": "giudichi,",
+          "start": 38.002,
+          "end": 38.442
+        },
+        {
+          "text": "né",
+          "start": 38.682,
+          "end": 38.762
+        },
+        {
+          "text": "uno",
+          "start": 38.862,
+          "end": 39.002
+        },
+        {
+          "text": "che",
+          "start": 39.042,
+          "end": 39.142
+        },
+        {
+          "text": "stimi",
+          "start": 39.242,
+          "end": 39.522
+        },
+        {
+          "text": "le",
+          "start": 39.562,
+          "end": 39.642
+        },
+        {
+          "text": "attese:",
+          "start": 39.682,
+          "end": 40.062
+        }
+      ]
+    },
+    {
+      "start": 40.482,
+      "end": 41.443,
+      "text": "lo dice il gruppo.",
+      "words": [
+        {
+          "text": "lo",
+          "start": 40.482,
+          "end": 40.562
+        },
+        {
+          "text": "dice",
+          "start": 40.602,
+          "end": 40.823
+        },
+        {
+          "text": "il",
+          "start": 40.963,
+          "end": 41.063
+        },
+        {
+          "text": "gruppo.",
+          "start": 41.123,
+          "end": 41.443
+        }
+      ]
+    },
+    {
+      "start": 42.203,
+      "end": 44.583,
+      "text": "E se il problema è troppo facile o troppo difficile,",
+      "words": [
+        {
+          "text": "E",
+          "start": 42.203,
+          "end": 42.243
+        },
+        {
+          "text": "se",
+          "start": 42.363,
+          "end": 42.423
+        },
+        {
+          "text": "il",
+          "start": 42.483,
+          "end": 42.543
+        },
+        {
+          "text": "problema",
+          "start": 42.563,
+          "end": 42.943
+        },
+        {
+          "text": "è",
+          "start": 43.003,
+          "end": 43.043
+        },
+        {
+          "text": "troppo",
+          "start": 43.083,
+          "end": 43.303
+        },
+        {
+          "text": "facile",
+          "start": 43.363,
+          "end": 43.763
+        },
+        {
+          "text": "o",
+          "start": 43.823,
+          "end": 43.863
+        },
+        {
+          "text": "troppo",
+          "start": 43.883,
+          "end": 44.083
+        },
+        {
+          "text": "difficile,",
+          "start": 44.123,
+          "end": 44.583
+        }
+      ]
+    },
+    {
+      "start": 45.183,
+      "end": 46.503,
+      "text": "tutti prendono lo stesso voto,",
+      "words": [
+        {
+          "text": "tutti",
+          "start": 45.183,
+          "end": 45.423
+        },
+        {
+          "text": "prendono",
+          "start": 45.463,
+          "end": 45.823
+        },
+        {
+          "text": "lo",
+          "start": 45.883,
+          "end": 45.963
+        },
+        {
+          "text": "stesso",
+          "start": 45.983,
+          "end": 46.243
+        },
+        {
+          "text": "voto,",
+          "start": 46.283,
+          "end": 46.503
+        }
+      ]
+    },
+    {
+      "start": 47.063,
+      "end": 48.083,
+      "text": "e non si impara niente.",
+      "words": [
+        {
+          "text": "e",
+          "start": 47.063,
+          "end": 47.103
+        },
+        {
+          "text": "non",
+          "start": 47.183,
+          "end": 47.303
+        },
+        {
+          "text": "si",
+          "start": 47.363,
+          "end": 47.403
+        },
+        {
+          "text": "impara",
+          "start": 47.443,
+          "end": 47.703
+        },
+        {
+          "text": "niente.",
+          "start": 47.763,
+          "end": 48.083
+        }
+      ]
+    },
+    {
+      "start": 48.723,
+      "end": 49.383,
+      "text": "Come a scuola.",
+      "words": [
+        {
+          "text": "Come",
+          "start": 48.723,
+          "end": 48.903
+        },
+        {
+          "text": "a",
+          "start": 48.963,
+          "end": 49.003
+        },
+        {
+          "text": "scuola.",
+          "start": 49.023,
+          "end": 49.383
+        }
+      ]
+    }
+  ]
+}

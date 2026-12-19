@@ -1,0 +1,798 @@
+{
+  "duration": 58.465,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.22,
+      "text": "La versione pratica è il filtro di Sobel.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.04,
+          "end": 0.12
+        },
+        {
+          "text": "versione",
+          "start": 0.16,
+          "end": 0.48
+        },
+        {
+          "text": "pratica",
+          "start": 0.54,
+          "end": 0.96
+        },
+        {
+          "text": "è",
+          "start": 1.18,
+          "end": 1.22
+        },
+        {
+          "text": "il",
+          "start": 1.28,
+          "end": 1.36
+        },
+        {
+          "text": "filtro",
+          "start": 1.42,
+          "end": 1.74
+        },
+        {
+          "text": "di",
+          "start": 1.78,
+          "end": 1.84
+        },
+        {
+          "text": "Sobel.",
+          "start": 1.92,
+          "end": 2.22
+        }
+      ]
+    },
+    {
+      "start": 2.86,
+      "end": 5.36,
+      "text": "In verticale sfoca con uno, due, uno.",
+      "words": [
+        {
+          "text": "In",
+          "start": 2.86,
+          "end": 2.94
+        },
+        {
+          "text": "verticale",
+          "start": 2.96,
+          "end": 3.42
+        },
+        {
+          "text": "sfoca",
+          "start": 3.48,
+          "end": 3.8
+        },
+        {
+          "text": "con",
+          "start": 3.88,
+          "end": 4.04
+        },
+        {
+          "text": "uno,",
+          "start": 4.3,
+          "end": 4.5
+        },
+        {
+          "text": "due,",
+          "start": 4.72,
+          "end": 4.9
+        },
+        {
+          "text": "uno.",
+          "start": 5.18,
+          "end": 5.36
+        }
+      ]
+    },
+    {
+      "start": 5.901,
+      "end": 9.361,
+      "text": "In orizzontale deriva con meno uno, zero, uno.",
+      "words": [
+        {
+          "text": "In",
+          "start": 5.901,
+          "end": 6.001
+        },
+        {
+          "text": "orizzontale",
+          "start": 6.041,
+          "end": 6.781
+        },
+        {
+          "text": "deriva",
+          "start": 6.881,
+          "end": 7.161
+        },
+        {
+          "text": "con",
+          "start": 7.261,
+          "end": 7.441
+        },
+        {
+          "text": "meno",
+          "start": 7.661,
+          "end": 7.861
+        },
+        {
+          "text": "uno,",
+          "start": 8.001,
+          "end": 8.181
+        },
+        {
+          "text": "zero,",
+          "start": 8.541,
+          "end": 8.841
+        },
+        {
+          "text": "uno.",
+          "start": 9.181,
+          "end": 9.361
+        }
+      ]
+    },
+    {
+      "start": 10.061,
+      "end": 13.061,
+      "text": "È una derivata di gaussiana fatta con piccoli interi,",
+      "words": [
+        {
+          "text": "È",
+          "start": 10.061,
+          "end": 10.101
+        },
+        {
+          "text": "una",
+          "start": 10.181,
+          "end": 10.301
+        },
+        {
+          "text": "derivata",
+          "start": 10.381,
+          "end": 10.821
+        },
+        {
+          "text": "di",
+          "start": 10.861,
+          "end": 10.921
+        },
+        {
+          "text": "gaussiana",
+          "start": 10.981,
+          "end": 11.441
+        },
+        {
+          "text": "fatta",
+          "start": 11.501,
+          "end": 11.741
+        },
+        {
+          "text": "con",
+          "start": 11.821,
+          "end": 11.961
+        },
+        {
+          "text": "piccoli",
+          "start": 12.081,
+          "end": 12.541
+        },
+        {
+          "text": "interi,",
+          "start": 12.581,
+          "end": 13.061
+        }
+      ]
+    },
+    {
+      "start": 13.401,
+      "end": 14.101,
+      "text": "ed è separabile.",
+      "words": [
+        {
+          "text": "ed",
+          "start": 13.401,
+          "end": 13.481
+        },
+        {
+          "text": "è",
+          "start": 13.501,
+          "end": 13.541
+        },
+        {
+          "text": "separabile.",
+          "start": 13.581,
+          "end": 14.101
+        }
+      ]
+    },
+    {
+      "start": 15.021,
+      "end": 18.302,
+      "text": "Facciamo il conto su questa patch, chiara in basso a destra.",
+      "words": [
+        {
+          "text": "Facciamo",
+          "start": 15.021,
+          "end": 15.301
+        },
+        {
+          "text": "il",
+          "start": 15.321,
+          "end": 15.401
+        },
+        {
+          "text": "conto",
+          "start": 15.441,
+          "end": 15.721
+        },
+        {
+          "text": "su",
+          "start": 15.841,
+          "end": 15.921
+        },
+        {
+          "text": "questa",
+          "start": 15.981,
+          "end": 16.241
+        },
+        {
+          "text": "patch,",
+          "start": 16.301,
+          "end": 16.621
+        },
+        {
+          "text": "chiara",
+          "start": 16.841,
+          "end": 17.262
+        },
+        {
+          "text": "in",
+          "start": 17.462,
+          "end": 17.562
+        },
+        {
+          "text": "basso",
+          "start": 17.622,
+          "end": 17.842
+        },
+        {
+          "text": "a",
+          "start": 17.882,
+          "end": 17.922
+        },
+        {
+          "text": "destra.",
+          "start": 17.962,
+          "end": 18.302
+        }
+      ]
+    },
+    {
+      "start": 20.062,
+      "end": 25.642,
+      "text": "La derivata orizzontale: colonna destra meno colonna sinistra, con la riga centrale che pesa doppio.",
+      "words": [
+        {
+          "text": "La",
+          "start": 20.062,
+          "end": 20.122
+        },
+        {
+          "text": "derivata",
+          "start": 20.182,
+          "end": 20.542
+        },
+        {
+          "text": "orizzontale:",
+          "start": 20.582,
+          "end": 21.202
+        },
+        {
+          "text": "colonna",
+          "start": 21.722,
+          "end": 22.062
+        },
+        {
+          "text": "destra",
+          "start": 22.122,
+          "end": 22.462
+        },
+        {
+          "text": "meno",
+          "start": 22.662,
+          "end": 22.862
+        },
+        {
+          "text": "colonna",
+          "start": 23.002,
+          "end": 23.322
+        },
+        {
+          "text": "sinistra,",
+          "start": 23.362,
+          "end": 23.782
+        },
+        {
+          "text": "con",
+          "start": 24.162,
+          "end": 24.242
+        },
+        {
+          "text": "la",
+          "start": 24.282,
+          "end": 24.322
+        },
+        {
+          "text": "riga",
+          "start": 24.362,
+          "end": 24.542
+        },
+        {
+          "text": "centrale",
+          "start": 24.582,
+          "end": 24.962
+        },
+        {
+          "text": "che",
+          "start": 25.002,
+          "end": 25.082
+        },
+        {
+          "text": "pesa",
+          "start": 25.142,
+          "end": 25.302
+        },
+        {
+          "text": "doppio.",
+          "start": 25.342,
+          "end": 25.642
+        }
+      ]
+    },
+    {
+      "start": 26.222,
+      "end": 27.642,
+      "text": "Venti più dieci, trenta.",
+      "words": [
+        {
+          "text": "Venti",
+          "start": 26.222,
+          "end": 26.522
+        },
+        {
+          "text": "più",
+          "start": 26.602,
+          "end": 26.682
+        },
+        {
+          "text": "dieci,",
+          "start": 26.742,
+          "end": 27.042
+        },
+        {
+          "text": "trenta.",
+          "start": 27.322,
+          "end": 27.642
+        }
+      ]
+    },
+    {
+      "start": 28.583,
+      "end": 31.423,
+      "text": "Quella verticale, con y verso il basso, viene uguale.",
+      "words": [
+        {
+          "text": "Quella",
+          "start": 28.583,
+          "end": 28.763
+        },
+        {
+          "text": "verticale,",
+          "start": 28.783,
+          "end": 29.263
+        },
+        {
+          "text": "con",
+          "start": 29.423,
+          "end": 29.543
+        },
+        {
+          "text": "y",
+          "start": 29.783,
+          "end": 29.823
+        },
+        {
+          "text": "verso",
+          "start": 30.003,
+          "end": 30.203
+        },
+        {
+          "text": "il",
+          "start": 30.243,
+          "end": 30.303
+        },
+        {
+          "text": "basso,",
+          "start": 30.343,
+          "end": 30.663
+        },
+        {
+          "text": "viene",
+          "start": 30.843,
+          "end": 31.043
+        },
+        {
+          "text": "uguale.",
+          "start": 31.083,
+          "end": 31.423
+        }
+      ]
+    },
+    {
+      "start": 32.303,
+      "end": 35.183,
+      "text": "Il modulo si trova con Pitagora: quarantadue virgola quattro,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 32.303,
+          "end": 32.383
+        },
+        {
+          "text": "modulo",
+          "start": 32.423,
+          "end": 32.723
+        },
+        {
+          "text": "si",
+          "start": 32.783,
+          "end": 32.843
+        },
+        {
+          "text": "trova",
+          "start": 32.883,
+          "end": 33.063
+        },
+        {
+          "text": "con",
+          "start": 33.103,
+          "end": 33.223
+        },
+        {
+          "text": "Pitagora:",
+          "start": 33.243,
+          "end": 33.643
+        },
+        {
+          "text": "quarantadue",
+          "start": 33.983,
+          "end": 34.443
+        },
+        {
+          "text": "virgola",
+          "start": 34.483,
+          "end": 34.763
+        },
+        {
+          "text": "quattro,",
+          "start": 34.803,
+          "end": 35.183
+        }
+      ]
+    },
+    {
+      "start": 35.383,
+      "end": 36.263,
+      "text": "un bordo forte.",
+      "words": [
+        {
+          "text": "un",
+          "start": 35.383,
+          "end": 35.443
+        },
+        {
+          "text": "bordo",
+          "start": 35.483,
+          "end": 35.743
+        },
+        {
+          "text": "forte.",
+          "start": 35.883,
+          "end": 36.263
+        }
+      ]
+    },
+    {
+      "start": 37.083,
+      "end": 40.044,
+      "text": "L'orientazione è l'arcotangente: quarantacinque gradi.",
+      "words": [
+        {
+          "text": "L'orientazione",
+          "start": 37.083,
+          "end": 37.763
+        },
+        {
+          "text": "è",
+          "start": 37.903,
+          "end": 37.943
+        },
+        {
+          "text": "l'arcotangente:",
+          "start": 38.003,
+          "end": 38.863
+        },
+        {
+          "text": "quarantacinque",
+          "start": 39.083,
+          "end": 39.724
+        },
+        {
+          "text": "gradi.",
+          "start": 39.764,
+          "end": 40.044
+        }
+      ]
+    },
+    {
+      "start": 40.904,
+      "end": 45.524,
+      "text": "Il gradiente punta verso la zona più chiara, ed è perpendicolare al bordo,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 40.904,
+          "end": 40.984
+        },
+        {
+          "text": "gradiente",
+          "start": 41.024,
+          "end": 41.584
+        },
+        {
+          "text": "punta",
+          "start": 41.704,
+          "end": 41.964
+        },
+        {
+          "text": "verso",
+          "start": 42.004,
+          "end": 42.224
+        },
+        {
+          "text": "la",
+          "start": 42.264,
+          "end": 42.324
+        },
+        {
+          "text": "zona",
+          "start": 42.384,
+          "end": 42.544
+        },
+        {
+          "text": "più",
+          "start": 42.624,
+          "end": 42.724
+        },
+        {
+          "text": "chiara,",
+          "start": 42.844,
+          "end": 43.204
+        },
+        {
+          "text": "ed",
+          "start": 43.544,
+          "end": 43.624
+        },
+        {
+          "text": "è",
+          "start": 43.664,
+          "end": 43.704
+        },
+        {
+          "text": "perpendicolare",
+          "start": 43.884,
+          "end": 44.944
+        },
+        {
+          "text": "al",
+          "start": 44.984,
+          "end": 45.084
+        },
+        {
+          "text": "bordo,",
+          "start": 45.144,
+          "end": 45.524
+        }
+      ]
+    },
+    {
+      "start": 45.804,
+      "end": 46.784,
+      "text": "non parallelo.",
+      "words": [
+        {
+          "text": "non",
+          "start": 45.804,
+          "end": 46.004
+        },
+        {
+          "text": "parallelo.",
+          "start": 46.244,
+          "end": 46.784
+        }
+      ]
+    },
+    {
+      "start": 47.724,
+      "end": 48.344,
+      "text": "Un'ultima cosa.",
+      "words": [
+        {
+          "text": "Un'ultima",
+          "start": 47.724,
+          "end": 48.084
+        },
+        {
+          "text": "cosa.",
+          "start": 48.124,
+          "end": 48.344
+        }
+      ]
+    },
+    {
+      "start": 49.024,
+      "end": 52.025,
+      "text": "Con sole due derivate ottieni quella in qualsiasi direzione,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 49.024,
+          "end": 49.164
+        },
+        {
+          "text": "sole",
+          "start": 49.204,
+          "end": 49.404
+        },
+        {
+          "text": "due",
+          "start": 49.464,
+          "end": 49.604
+        },
+        {
+          "text": "derivate",
+          "start": 49.624,
+          "end": 50.064
+        },
+        {
+          "text": "ottieni",
+          "start": 50.204,
+          "end": 50.484
+        },
+        {
+          "text": "quella",
+          "start": 50.564,
+          "end": 50.824
+        },
+        {
+          "text": "in",
+          "start": 50.884,
+          "end": 50.944
+        },
+        {
+          "text": "qualsiasi",
+          "start": 50.985,
+          "end": 51.485
+        },
+        {
+          "text": "direzione,",
+          "start": 51.525,
+          "end": 52.025
+        }
+      ]
+    },
+    {
+      "start": 52.665,
+      "end": 54.245,
+      "text": "combinandole con coseno e seno.",
+      "words": [
+        {
+          "text": "combinandole",
+          "start": 52.665,
+          "end": 53.225
+        },
+        {
+          "text": "con",
+          "start": 53.285,
+          "end": 53.405
+        },
+        {
+          "text": "coseno",
+          "start": 53.485,
+          "end": 53.845
+        },
+        {
+          "text": "e",
+          "start": 53.905,
+          "end": 53.945
+        },
+        {
+          "text": "seno.",
+          "start": 54.005,
+          "end": 54.245
+        }
+      ]
+    },
+    {
+      "start": 54.885,
+      "end": 56.385,
+      "text": "A quarantacinque gradi è massima.",
+      "words": [
+        {
+          "text": "A",
+          "start": 54.885,
+          "end": 54.925
+        },
+        {
+          "text": "quarantacinque",
+          "start": 54.985,
+          "end": 55.505
+        },
+        {
+          "text": "gradi",
+          "start": 55.565,
+          "end": 55.805
+        },
+        {
+          "text": "è",
+          "start": 55.845,
+          "end": 55.885
+        },
+        {
+          "text": "massima.",
+          "start": 55.945,
+          "end": 56.385
+        }
+      ]
+    },
+    {
+      "start": 56.905,
+      "end": 57.965,
+      "text": "Lungo il bordo è zero.",
+      "words": [
+        {
+          "text": "Lungo",
+          "start": 56.905,
+          "end": 57.125
+        },
+        {
+          "text": "il",
+          "start": 57.165,
+          "end": 57.245
+        },
+        {
+          "text": "bordo",
+          "start": 57.285,
+          "end": 57.565
+        },
+        {
+          "text": "è",
+          "start": 57.625,
+          "end": 57.665
+        },
+        {
+          "text": "zero.",
+          "start": 57.725,
+          "end": 57.965
+        }
+      ]
+    }
+  ]
+}

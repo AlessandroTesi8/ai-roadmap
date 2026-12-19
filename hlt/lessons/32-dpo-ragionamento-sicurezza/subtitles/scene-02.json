@@ -1,0 +1,768 @@
+{
+  "duration": 47.891,
+  "segments": [
+    {
+      "start": 0.722,
+      "end": 4.102,
+      "text": "Una scoperta curiosa: invece di chiedere subito il risultato,",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.722,
+          "end": 0.862
+        },
+        {
+          "text": "scoperta",
+          "start": 0.902,
+          "end": 1.262
+        },
+        {
+          "text": "curiosa:",
+          "start": 1.302,
+          "end": 1.722
+        },
+        {
+          "text": "invece",
+          "start": 2.402,
+          "end": 2.662
+        },
+        {
+          "text": "di",
+          "start": 2.702,
+          "end": 2.762
+        },
+        {
+          "text": "chiedere",
+          "start": 2.802,
+          "end": 3.102
+        },
+        {
+          "text": "subito",
+          "start": 3.142,
+          "end": 3.402
+        },
+        {
+          "text": "il",
+          "start": 3.442,
+          "end": 3.482
+        },
+        {
+          "text": "risultato,",
+          "start": 3.542,
+          "end": 4.102
+        }
+      ]
+    },
+    {
+      "start": 4.602,
+      "end": 7.443,
+      "text": "mostra al modello esempi in cui i passaggi sono scritti.",
+      "words": [
+        {
+          "text": "mostra",
+          "start": 4.602,
+          "end": 4.863
+        },
+        {
+          "text": "al",
+          "start": 4.903,
+          "end": 4.983
+        },
+        {
+          "text": "modello",
+          "start": 5.003,
+          "end": 5.323
+        },
+        {
+          "text": "esempi",
+          "start": 5.463,
+          "end": 5.943
+        },
+        {
+          "text": "in",
+          "start": 6.103,
+          "end": 6.163
+        },
+        {
+          "text": "cui",
+          "start": 6.203,
+          "end": 6.323
+        },
+        {
+          "text": "i",
+          "start": 6.363,
+          "end": 6.4030000000000005
+        },
+        {
+          "text": "passaggi",
+          "start": 6.423,
+          "end": 6.803
+        },
+        {
+          "text": "sono",
+          "start": 6.843,
+          "end": 7.003
+        },
+        {
+          "text": "scritti.",
+          "start": 7.043,
+          "end": 7.443
+        }
+      ]
+    },
+    {
+      "start": 8.123,
+      "end": 9.864,
+      "text": "Sui problemi difficili va molto meglio.",
+      "words": [
+        {
+          "text": "Sui",
+          "start": 8.123,
+          "end": 8.263
+        },
+        {
+          "text": "problemi",
+          "start": 8.303,
+          "end": 8.603
+        },
+        {
+          "text": "difficili",
+          "start": 8.643,
+          "end": 9.083
+        },
+        {
+          "text": "va",
+          "start": 9.123,
+          "end": 9.203
+        },
+        {
+          "text": "molto",
+          "start": 9.283,
+          "end": 9.543
+        },
+        {
+          "text": "meglio.",
+          "start": 9.583,
+          "end": 9.864
+        }
+      ]
+    },
+    {
+      "start": 10.244,
+      "end": 11.604,
+      "text": "Si chiama catena di pensiero.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 10.244,
+          "end": 10.324
+        },
+        {
+          "text": "chiama",
+          "start": 10.344,
+          "end": 10.524
+        },
+        {
+          "text": "catena",
+          "start": 10.684,
+          "end": 11.004
+        },
+        {
+          "text": "di",
+          "start": 11.044,
+          "end": 11.084
+        },
+        {
+          "text": "pensiero.",
+          "start": 11.124,
+          "end": 11.604
+        }
+      ]
+    },
+    {
+      "start": 12.344,
+      "end": 13.284,
+      "text": "Perché dovrebbe aiutare?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 12.344,
+          "end": 12.544
+        },
+        {
+          "text": "dovrebbe",
+          "start": 12.584,
+          "end": 12.844
+        },
+        {
+          "text": "aiutare?",
+          "start": 12.864,
+          "end": 13.284
+        }
+      ]
+    },
+    {
+      "start": 13.964,
+      "end": 16.925,
+      "text": "Ogni token ha a disposizione un numero fisso di conti.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 13.964,
+          "end": 14.144
+        },
+        {
+          "text": "token",
+          "start": 14.204,
+          "end": 14.544
+        },
+        {
+          "text": "ha",
+          "start": 14.684,
+          "end": 14.744
+        },
+        {
+          "text": "a",
+          "start": 14.804,
+          "end": 14.844
+        },
+        {
+          "text": "disposizione",
+          "start": 14.865,
+          "end": 15.585
+        },
+        {
+          "text": "un",
+          "start": 15.705,
+          "end": 15.785
+        },
+        {
+          "text": "numero",
+          "start": 15.845,
+          "end": 16.085
+        },
+        {
+          "text": "fisso",
+          "start": 16.145,
+          "end": 16.385
+        },
+        {
+          "text": "di",
+          "start": 16.425,
+          "end": 16.465
+        },
+        {
+          "text": "conti.",
+          "start": 16.525,
+          "end": 16.925
+        }
+      ]
+    },
+    {
+      "start": 17.525,
+      "end": 19.405,
+      "text": "Se la risposta deve uscire in un colpo solo,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 17.525,
+          "end": 17.605
+        },
+        {
+          "text": "la",
+          "start": 17.645,
+          "end": 17.705
+        },
+        {
+          "text": "risposta",
+          "start": 17.725,
+          "end": 18.105
+        },
+        {
+          "text": "deve",
+          "start": 18.185,
+          "end": 18.325
+        },
+        {
+          "text": "uscire",
+          "start": 18.365,
+          "end": 18.605
+        },
+        {
+          "text": "in",
+          "start": 18.645,
+          "end": 18.685
+        },
+        {
+          "text": "un",
+          "start": 18.705,
+          "end": 18.785
+        },
+        {
+          "text": "colpo",
+          "start": 18.805,
+          "end": 19.065
+        },
+        {
+          "text": "solo,",
+          "start": 19.125,
+          "end": 19.405
+        }
+      ]
+    },
+    {
+      "start": 19.725,
+      "end": 20.806,
+      "text": "quei conti devono bastare.",
+      "words": [
+        {
+          "text": "quei",
+          "start": 19.725,
+          "end": 19.866
+        },
+        {
+          "text": "conti",
+          "start": 19.886,
+          "end": 20.146
+        },
+        {
+          "text": "devono",
+          "start": 20.166,
+          "end": 20.386
+        },
+        {
+          "text": "bastare.",
+          "start": 20.426,
+          "end": 20.806
+        }
+      ]
+    },
+    {
+      "start": 21.466,
+      "end": 23.766,
+      "text": "Scrivendo i passaggi, il modello si dà più tempo,",
+      "words": [
+        {
+          "text": "Scrivendo",
+          "start": 21.466,
+          "end": 21.846
+        },
+        {
+          "text": "i",
+          "start": 21.886,
+          "end": 21.926
+        },
+        {
+          "text": "passaggi,",
+          "start": 21.946,
+          "end": 22.406
+        },
+        {
+          "text": "il",
+          "start": 22.566,
+          "end": 22.646
+        },
+        {
+          "text": "modello",
+          "start": 22.686,
+          "end": 22.986
+        },
+        {
+          "text": "si",
+          "start": 23.046,
+          "end": 23.106
+        },
+        {
+          "text": "dà",
+          "start": 23.146,
+          "end": 23.226
+        },
+        {
+          "text": "più",
+          "start": 23.286,
+          "end": 23.386
+        },
+        {
+          "text": "tempo,",
+          "start": 23.426,
+          "end": 23.766
+        }
+      ]
+    },
+    {
+      "start": 24.226,
+      "end": 25.847,
+      "text": "e può rileggere quello che ha già trovato.",
+      "words": [
+        {
+          "text": "e",
+          "start": 24.226,
+          "end": 24.266
+        },
+        {
+          "text": "può",
+          "start": 24.326,
+          "end": 24.426
+        },
+        {
+          "text": "rileggere",
+          "start": 24.506,
+          "end": 24.967
+        },
+        {
+          "text": "quello",
+          "start": 25.007,
+          "end": 25.167
+        },
+        {
+          "text": "che",
+          "start": 25.187,
+          "end": 25.267
+        },
+        {
+          "text": "ha",
+          "start": 25.267,
+          "end": 25.327
+        },
+        {
+          "text": "già",
+          "start": 25.367,
+          "end": 25.467
+        },
+        {
+          "text": "trovato.",
+          "start": 25.507,
+          "end": 25.847
+        }
+      ]
+    },
+    {
+      "start": 26.347,
+      "end": 27.547,
+      "text": "Come te, con carta e penna.",
+      "words": [
+        {
+          "text": "Come",
+          "start": 26.347,
+          "end": 26.507
+        },
+        {
+          "text": "te,",
+          "start": 26.547,
+          "end": 26.627
+        },
+        {
+          "text": "con",
+          "start": 26.827,
+          "end": 26.967
+        },
+        {
+          "text": "carta",
+          "start": 26.987,
+          "end": 27.207
+        },
+        {
+          "text": "e",
+          "start": 27.247,
+          "end": 27.287
+        },
+        {
+          "text": "penna.",
+          "start": 27.287,
+          "end": 27.547
+        }
+      ]
+    },
+    {
+      "start": 28.307,
+      "end": 31.188,
+      "text": "È calcolo speso quando lo usi, non quando lo addestri.",
+      "words": [
+        {
+          "text": "È",
+          "start": 28.307,
+          "end": 28.347
+        },
+        {
+          "text": "calcolo",
+          "start": 28.407,
+          "end": 28.767
+        },
+        {
+          "text": "speso",
+          "start": 28.807,
+          "end": 29.127
+        },
+        {
+          "text": "quando",
+          "start": 29.227,
+          "end": 29.487
+        },
+        {
+          "text": "lo",
+          "start": 29.527,
+          "end": 29.587
+        },
+        {
+          "text": "usi,",
+          "start": 29.687,
+          "end": 29.908
+        },
+        {
+          "text": "non",
+          "start": 30.148,
+          "end": 30.328
+        },
+        {
+          "text": "quando",
+          "start": 30.388,
+          "end": 30.648
+        },
+        {
+          "text": "lo",
+          "start": 30.688,
+          "end": 30.728
+        },
+        {
+          "text": "addestri.",
+          "start": 30.768,
+          "end": 31.188
+        }
+      ]
+    },
+    {
+      "start": 32.008,
+      "end": 33.688,
+      "text": "Finora però era un trucco del prompt.",
+      "words": [
+        {
+          "text": "Finora",
+          "start": 32.008,
+          "end": 32.288
+        },
+        {
+          "text": "però",
+          "start": 32.328,
+          "end": 32.468
+        },
+        {
+          "text": "era",
+          "start": 32.648,
+          "end": 32.768
+        },
+        {
+          "text": "un",
+          "start": 32.828,
+          "end": 32.888
+        },
+        {
+          "text": "trucco",
+          "start": 32.928,
+          "end": 33.168
+        },
+        {
+          "text": "del",
+          "start": 33.208,
+          "end": 33.328
+        },
+        {
+          "text": "prompt.",
+          "start": 33.368,
+          "end": 33.688
+        }
+      ]
+    },
+    {
+      "start": 34.368,
+      "end": 35.129,
+      "text": "Si può addestrare?",
+      "words": [
+        {
+          "text": "Si",
+          "start": 34.368,
+          "end": 34.448
+        },
+        {
+          "text": "può",
+          "start": 34.508,
+          "end": 34.588
+        },
+        {
+          "text": "addestrare?",
+          "start": 34.648,
+          "end": 35.129
+        }
+      ]
+    },
+    {
+      "start": 35.789,
+      "end": 36.669,
+      "text": "Per alcuni compiti sì,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 35.789,
+          "end": 35.889
+        },
+        {
+          "text": "alcuni",
+          "start": 35.909,
+          "end": 36.189
+        },
+        {
+          "text": "compiti",
+          "start": 36.209,
+          "end": 36.529
+        },
+        {
+          "text": "sì,",
+          "start": 36.589,
+          "end": 36.669
+        }
+      ]
+    },
+    {
+      "start": 37.249,
+      "end": 39.669,
+      "text": "perché esiste un giudice infallibile e gratuito:",
+      "words": [
+        {
+          "text": "perché",
+          "start": 37.249,
+          "end": 37.429
+        },
+        {
+          "text": "esiste",
+          "start": 37.469,
+          "end": 37.749
+        },
+        {
+          "text": "un",
+          "start": 37.809,
+          "end": 37.889
+        },
+        {
+          "text": "giudice",
+          "start": 37.949,
+          "end": 38.269
+        },
+        {
+          "text": "infallibile",
+          "start": 38.329,
+          "end": 38.989
+        },
+        {
+          "text": "e",
+          "start": 39.129,
+          "end": 39.169
+        },
+        {
+          "text": "gratuito:",
+          "start": 39.189,
+          "end": 39.669
+        }
+      ]
+    },
+    {
+      "start": 40.29,
+      "end": 43.11,
+      "text": "il risultato di un'equazione, i test di un programma,",
+      "words": [
+        {
+          "text": "il",
+          "start": 40.29,
+          "end": 40.37
+        },
+        {
+          "text": "risultato",
+          "start": 40.43,
+          "end": 40.91
+        },
+        {
+          "text": "di",
+          "start": 40.93,
+          "end": 40.99
+        },
+        {
+          "text": "un'equazione,",
+          "start": 40.99,
+          "end": 41.67
+        },
+        {
+          "text": "i",
+          "start": 42.13,
+          "end": 42.17
+        },
+        {
+          "text": "test",
+          "start": 42.19,
+          "end": 42.39
+        },
+        {
+          "text": "di",
+          "start": 42.47,
+          "end": 42.51
+        },
+        {
+          "text": "un",
+          "start": 42.55,
+          "end": 42.61
+        },
+        {
+          "text": "programma,",
+          "start": 42.63,
+          "end": 43.11
+        }
+      ]
+    },
+    {
+      "start": 43.79,
+      "end": 44.81,
+      "text": "un formato rispettato.",
+      "words": [
+        {
+          "text": "un",
+          "start": 43.79,
+          "end": 43.87
+        },
+        {
+          "text": "formato",
+          "start": 43.91,
+          "end": 44.25
+        },
+        {
+          "text": "rispettato.",
+          "start": 44.29,
+          "end": 44.81
+        }
+      ]
+    },
+    {
+      "start": 45.651,
+      "end": 47.391,
+      "text": "Niente annotatori, niente gusti.",
+      "words": [
+        {
+          "text": "Niente",
+          "start": 45.651,
+          "end": 45.891
+        },
+        {
+          "text": "annotatori,",
+          "start": 45.931,
+          "end": 46.431
+        },
+        {
+          "text": "niente",
+          "start": 46.811,
+          "end": 47.071
+        },
+        {
+          "text": "gusti.",
+          "start": 47.111,
+          "end": 47.391
+        }
+      ]
+    }
+  ]
+}

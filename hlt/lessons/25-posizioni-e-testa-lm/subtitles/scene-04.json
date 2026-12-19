@@ -1,0 +1,821 @@
+{
+  "duration": 52.047,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 0.76,
+      "text": "Saliamo in cima.",
+      "words": [
+        {
+          "text": "Saliamo",
+          "start": 0.04,
+          "end": 0.38
+        },
+        {
+          "text": "in",
+          "start": 0.42,
+          "end": 0.48
+        },
+        {
+          "text": "cima.",
+          "start": 0.52,
+          "end": 0.76
+        }
+      ]
+    },
+    {
+      "start": 1.42,
+      "end": 5.941,
+      "text": "L'ultimo blocco ha prodotto un vettore, e a noi serve una probabilità per ogni token",
+      "words": [
+        {
+          "text": "L'ultimo",
+          "start": 1.42,
+          "end": 1.76
+        },
+        {
+          "text": "blocco",
+          "start": 1.82,
+          "end": 2.14
+        },
+        {
+          "text": "ha",
+          "start": 2.28,
+          "end": 2.34
+        },
+        {
+          "text": "prodotto",
+          "start": 2.4,
+          "end": 2.761
+        },
+        {
+          "text": "un",
+          "start": 2.781,
+          "end": 2.841
+        },
+        {
+          "text": "vettore,",
+          "start": 2.881,
+          "end": 3.301
+        },
+        {
+          "text": "e",
+          "start": 3.721,
+          "end": 3.761
+        },
+        {
+          "text": "a",
+          "start": 3.801,
+          "end": 3.841
+        },
+        {
+          "text": "noi",
+          "start": 3.921,
+          "end": 4.061
+        },
+        {
+          "text": "serve",
+          "start": 4.141,
+          "end": 4.401
+        },
+        {
+          "text": "una",
+          "start": 4.481,
+          "end": 4.581
+        },
+        {
+          "text": "probabilità",
+          "start": 4.641,
+          "end": 5.201
+        },
+        {
+          "text": "per",
+          "start": 5.301,
+          "end": 5.441
+        },
+        {
+          "text": "ogni",
+          "start": 5.481,
+          "end": 5.641
+        },
+        {
+          "text": "token",
+          "start": 5.681,
+          "end": 5.941
+        }
+      ]
+    },
+    {
+      "start": 5.981,
+      "end": 6.661,
+      "text": "del vocabolario.",
+      "words": [
+        {
+          "text": "del",
+          "start": 5.981,
+          "end": 6.081
+        },
+        {
+          "text": "vocabolario.",
+          "start": 6.101,
+          "end": 6.661
+        }
+      ]
+    },
+    {
+      "start": 7.341,
+      "end": 11.522,
+      "text": "Si moltiplica per la matrice degli embedding trasposta, e si ottengono i logit.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 7.341,
+          "end": 7.401
+        },
+        {
+          "text": "moltiplica",
+          "start": 7.481,
+          "end": 8.082
+        },
+        {
+          "text": "per",
+          "start": 8.162,
+          "end": 8.282
+        },
+        {
+          "text": "la",
+          "start": 8.342,
+          "end": 8.402
+        },
+        {
+          "text": "matrice",
+          "start": 8.462,
+          "end": 8.902
+        },
+        {
+          "text": "degli",
+          "start": 8.942,
+          "end": 9.102
+        },
+        {
+          "text": "embedding",
+          "start": 9.162,
+          "end": 9.582
+        },
+        {
+          "text": "trasposta,",
+          "start": 9.602,
+          "end": 10.142
+        },
+        {
+          "text": "e",
+          "start": 10.602,
+          "end": 10.642
+        },
+        {
+          "text": "si",
+          "start": 10.682,
+          "end": 10.722
+        },
+        {
+          "text": "ottengono",
+          "start": 10.762,
+          "end": 11.102
+        },
+        {
+          "text": "i",
+          "start": 11.122,
+          "end": 11.162
+        },
+        {
+          "text": "logit.",
+          "start": 11.182,
+          "end": 11.522
+        }
+      ]
+    },
+    {
+      "start": 12.022,
+      "end": 12.863,
+      "text": "Poi softmax.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 12.022,
+          "end": 12.202
+        },
+        {
+          "text": "softmax.",
+          "start": 12.462,
+          "end": 12.863
+        }
+      ]
+    },
+    {
+      "start": 13.683,
+      "end": 14.363,
+      "text": "Che cosa vuol dire?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 13.683,
+          "end": 13.763
+        },
+        {
+          "text": "cosa",
+          "start": 13.803,
+          "end": 13.963
+        },
+        {
+          "text": "vuol",
+          "start": 14.003,
+          "end": 14.143
+        },
+        {
+          "text": "dire?",
+          "start": 14.163,
+          "end": 14.363
+        }
+      ]
+    },
+    {
+      "start": 14.743,
+      "end": 17.623,
+      "text": "Che confronti il vettore con l'embedding di ogni token,",
+      "words": [
+        {
+          "text": "Che",
+          "start": 14.743,
+          "end": 14.823
+        },
+        {
+          "text": "confronti",
+          "start": 14.903,
+          "end": 15.383
+        },
+        {
+          "text": "il",
+          "start": 15.443,
+          "end": 15.503
+        },
+        {
+          "text": "vettore",
+          "start": 15.543,
+          "end": 16.003
+        },
+        {
+          "text": "con",
+          "start": 16.123,
+          "end": 16.263
+        },
+        {
+          "text": "l'embedding",
+          "start": 16.323,
+          "end": 16.903
+        },
+        {
+          "text": "di",
+          "start": 16.963,
+          "end": 17.003
+        },
+        {
+          "text": "ogni",
+          "start": 17.063,
+          "end": 17.223
+        },
+        {
+          "text": "token,",
+          "start": 17.283,
+          "end": 17.623
+        }
+      ]
+    },
+    {
+      "start": 18.044,
+      "end": 19.464,
+      "text": "e chi gli somiglia di più vince.",
+      "words": [
+        {
+          "text": "e",
+          "start": 18.044,
+          "end": 18.084
+        },
+        {
+          "text": "chi",
+          "start": 18.184,
+          "end": 18.264
+        },
+        {
+          "text": "gli",
+          "start": 18.284,
+          "end": 18.404
+        },
+        {
+          "text": "somiglia",
+          "start": 18.464,
+          "end": 18.784
+        },
+        {
+          "text": "di",
+          "start": 18.804,
+          "end": 18.864
+        },
+        {
+          "text": "più",
+          "start": 18.904,
+          "end": 19.024
+        },
+        {
+          "text": "vince.",
+          "start": 19.144,
+          "end": 19.464
+        }
+      ]
+    },
+    {
+      "start": 20.224,
+      "end": 24.465,
+      "text": "Il contesto è so long and thanks for, e il modello ha prodotto due,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 20.224,
+          "end": 20.284
+        },
+        {
+          "text": "contesto",
+          "start": 20.324,
+          "end": 20.744
+        },
+        {
+          "text": "è",
+          "start": 20.824,
+          "end": 20.864
+        },
+        {
+          "text": "so",
+          "start": 21.204,
+          "end": 21.304
+        },
+        {
+          "text": "long",
+          "start": 21.404,
+          "end": 21.684
+        },
+        {
+          "text": "and",
+          "start": 21.824,
+          "end": 21.944
+        },
+        {
+          "text": "thanks",
+          "start": 21.984,
+          "end": 22.244
+        },
+        {
+          "text": "for,",
+          "start": 22.304,
+          "end": 22.544
+        },
+        {
+          "text": "e",
+          "start": 23.085,
+          "end": 23.125
+        },
+        {
+          "text": "il",
+          "start": 23.205,
+          "end": 23.285
+        },
+        {
+          "text": "modello",
+          "start": 23.325,
+          "end": 23.585
+        },
+        {
+          "text": "ha",
+          "start": 23.605,
+          "end": 23.645
+        },
+        {
+          "text": "prodotto",
+          "start": 23.665,
+          "end": 24.045
+        },
+        {
+          "text": "due,",
+          "start": 24.245,
+          "end": 24.465
+        }
+      ]
+    },
+    {
+      "start": 24.805,
+      "end": 25.625,
+      "text": "zero, uno.",
+      "words": [
+        {
+          "text": "zero,",
+          "start": 24.805,
+          "end": 25.065
+        },
+        {
+          "text": "uno.",
+          "start": 25.445,
+          "end": 25.625
+        }
+      ]
+    },
+    {
+      "start": 26.405,
+      "end": 27.745,
+      "text": "Prodotto scalare con ogni riga.",
+      "words": [
+        {
+          "text": "Prodotto",
+          "start": 26.405,
+          "end": 26.745
+        },
+        {
+          "text": "scalare",
+          "start": 26.785,
+          "end": 27.125
+        },
+        {
+          "text": "con",
+          "start": 27.165,
+          "end": 27.285
+        },
+        {
+          "text": "ogni",
+          "start": 27.325,
+          "end": 27.465
+        },
+        {
+          "text": "riga.",
+          "start": 27.525,
+          "end": 27.745
+        }
+      ]
+    },
+    {
+      "start": 28.466,
+      "end": 31.406,
+      "text": "All fa tre, il massimo: quarantanove per cento.",
+      "words": [
+        {
+          "text": "All",
+          "start": 28.466,
+          "end": 28.626
+        },
+        {
+          "text": "fa",
+          "start": 28.846,
+          "end": 28.926
+        },
+        {
+          "text": "tre,",
+          "start": 28.986,
+          "end": 29.126
+        },
+        {
+          "text": "il",
+          "start": 29.386,
+          "end": 29.466
+        },
+        {
+          "text": "massimo:",
+          "start": 29.526,
+          "end": 29.886
+        },
+        {
+          "text": "quarantanove",
+          "start": 30.326,
+          "end": 30.906
+        },
+        {
+          "text": "per",
+          "start": 30.946,
+          "end": 31.046
+        },
+        {
+          "text": "cento.",
+          "start": 31.106,
+          "end": 31.406
+        }
+      ]
+    },
+    {
+      "start": 31.906,
+      "end": 33.427,
+      "text": "So long and thanks for all.",
+      "words": [
+        {
+          "text": "So",
+          "start": 31.906,
+          "end": 32.006
+        },
+        {
+          "text": "long",
+          "start": 32.086,
+          "end": 32.366
+        },
+        {
+          "text": "and",
+          "start": 32.606,
+          "end": 32.726
+        },
+        {
+          "text": "thanks",
+          "start": 32.786,
+          "end": 33.047
+        },
+        {
+          "text": "for",
+          "start": 33.107,
+          "end": 33.247
+        },
+        {
+          "text": "all.",
+          "start": 33.287,
+          "end": 33.427
+        }
+      ]
+    },
+    {
+      "start": 34.327,
+      "end": 38.868,
+      "text": "La matrice è la stessa usata all'ingresso: un embedding che sa andare e tornare.",
+      "words": [
+        {
+          "text": "La",
+          "start": 34.327,
+          "end": 34.387
+        },
+        {
+          "text": "matrice",
+          "start": 34.427,
+          "end": 34.787
+        },
+        {
+          "text": "è",
+          "start": 34.927,
+          "end": 34.967
+        },
+        {
+          "text": "la",
+          "start": 35.007,
+          "end": 35.067
+        },
+        {
+          "text": "stessa",
+          "start": 35.107,
+          "end": 35.347
+        },
+        {
+          "text": "usata",
+          "start": 35.407,
+          "end": 35.607
+        },
+        {
+          "text": "all'ingresso:",
+          "start": 35.627,
+          "end": 36.187
+        },
+        {
+          "text": "un",
+          "start": 36.687,
+          "end": 36.767
+        },
+        {
+          "text": "embedding",
+          "start": 36.807,
+          "end": 37.327
+        },
+        {
+          "text": "che",
+          "start": 37.367,
+          "end": 37.467
+        },
+        {
+          "text": "sa",
+          "start": 37.547,
+          "end": 37.627
+        },
+        {
+          "text": "andare",
+          "start": 37.707,
+          "end": 38.168
+        },
+        {
+          "text": "e",
+          "start": 38.268,
+          "end": 38.308
+        },
+        {
+          "text": "tornare.",
+          "start": 38.388,
+          "end": 38.868
+        }
+      ]
+    },
+    {
+      "start": 39.288,
+      "end": 41.108,
+      "text": "Si risparmiano decine di milioni di pesi.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 39.288,
+          "end": 39.348
+        },
+        {
+          "text": "risparmiano",
+          "start": 39.388,
+          "end": 39.848
+        },
+        {
+          "text": "decine",
+          "start": 39.928,
+          "end": 40.268
+        },
+        {
+          "text": "di",
+          "start": 40.308,
+          "end": 40.368
+        },
+        {
+          "text": "milioni",
+          "start": 40.388,
+          "end": 40.708
+        },
+        {
+          "text": "di",
+          "start": 40.748,
+          "end": 40.808
+        },
+        {
+          "text": "pesi.",
+          "start": 40.848,
+          "end": 41.108
+        }
+      ]
+    },
+    {
+      "start": 41.968,
+      "end": 44.449,
+      "text": "Quando generi ti serve solo l'ultima posizione.",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 41.968,
+          "end": 42.188
+        },
+        {
+          "text": "generi",
+          "start": 42.248,
+          "end": 42.568
+        },
+        {
+          "text": "ti",
+          "start": 42.688,
+          "end": 42.768
+        },
+        {
+          "text": "serve",
+          "start": 42.828,
+          "end": 43.109
+        },
+        {
+          "text": "solo",
+          "start": 43.229,
+          "end": 43.449
+        },
+        {
+          "text": "l'ultima",
+          "start": 43.489,
+          "end": 43.849
+        },
+        {
+          "text": "posizione.",
+          "start": 43.889,
+          "end": 44.449
+        }
+      ]
+    },
+    {
+      "start": 44.809,
+      "end": 49.23,
+      "text": "Quando addestri le usi tutte: ogni posizione è un esercizio di previsione,",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 44.809,
+          "end": 45.049
+        },
+        {
+          "text": "addestri",
+          "start": 45.089,
+          "end": 45.629
+        },
+        {
+          "text": "le",
+          "start": 45.809,
+          "end": 45.889
+        },
+        {
+          "text": "usi",
+          "start": 45.949,
+          "end": 46.109
+        },
+        {
+          "text": "tutte:",
+          "start": 46.149,
+          "end": 46.469
+        },
+        {
+          "text": "ogni",
+          "start": 46.889,
+          "end": 47.049
+        },
+        {
+          "text": "posizione",
+          "start": 47.109,
+          "end": 47.589
+        },
+        {
+          "text": "è",
+          "start": 47.749,
+          "end": 47.789
+        },
+        {
+          "text": "un",
+          "start": 47.849,
+          "end": 47.929
+        },
+        {
+          "text": "esercizio",
+          "start": 48.009,
+          "end": 48.57
+        },
+        {
+          "text": "di",
+          "start": 48.59,
+          "end": 48.65
+        },
+        {
+          "text": "previsione,",
+          "start": 48.69,
+          "end": 49.23
+        }
+      ]
+    },
+    {
+      "start": 49.59,
+      "end": 51.45,
+      "text": "e ne correggi migliaia in un colpo solo.",
+      "words": [
+        {
+          "text": "e",
+          "start": 49.59,
+          "end": 49.63
+        },
+        {
+          "text": "ne",
+          "start": 49.65,
+          "end": 49.71
+        },
+        {
+          "text": "correggi",
+          "start": 49.75,
+          "end": 50.15
+        },
+        {
+          "text": "migliaia",
+          "start": 50.23,
+          "end": 50.71
+        },
+        {
+          "text": "in",
+          "start": 50.75,
+          "end": 50.81
+        },
+        {
+          "text": "un",
+          "start": 50.83,
+          "end": 50.91
+        },
+        {
+          "text": "colpo",
+          "start": 50.93,
+          "end": 51.17
+        },
+        {
+          "text": "solo.",
+          "start": 51.23,
+          "end": 51.45
+        }
+      ]
+    }
+  ]
+}

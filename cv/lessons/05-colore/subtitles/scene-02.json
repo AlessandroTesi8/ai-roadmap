@@ -1,0 +1,827 @@
+{
+  "duration": 54.428,
+  "segments": [
+    {
+      "start": 0.923,
+      "end": 2.043,
+      "text": "Confrontiamo due scene.",
+      "words": [
+        {
+          "text": "Confrontiamo",
+          "start": 0.923,
+          "end": 1.423
+        },
+        {
+          "text": "due",
+          "start": 1.523,
+          "end": 1.663
+        },
+        {
+          "text": "scene.",
+          "start": 1.703,
+          "end": 2.043
+        }
+      ]
+    },
+    {
+      "start": 2.743,
+      "end": 5.663,
+      "text": "Nella prima c'è luce bianca e un oggetto rossastro.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 2.743,
+          "end": 2.923
+        },
+        {
+          "text": "prima",
+          "start": 2.943,
+          "end": 3.203
+        },
+        {
+          "text": "c'è",
+          "start": 3.383,
+          "end": 3.503
+        },
+        {
+          "text": "luce",
+          "start": 3.623,
+          "end": 3.883
+        },
+        {
+          "text": "bianca",
+          "start": 3.963,
+          "end": 4.403
+        },
+        {
+          "text": "e",
+          "start": 4.583,
+          "end": 4.623
+        },
+        {
+          "text": "un",
+          "start": 4.683,
+          "end": 4.743
+        },
+        {
+          "text": "oggetto",
+          "start": 4.783,
+          "end": 5.083
+        },
+        {
+          "text": "rossastro.",
+          "start": 5.123,
+          "end": 5.663
+        }
+      ]
+    },
+    {
+      "start": 6.223,
+      "end": 9.044,
+      "text": "Nella seconda la luce è rossastra e l'oggetto è grigio.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 6.223,
+          "end": 6.423
+        },
+        {
+          "text": "seconda",
+          "start": 6.463,
+          "end": 6.803
+        },
+        {
+          "text": "la",
+          "start": 6.863,
+          "end": 6.9030000000000005
+        },
+        {
+          "text": "luce",
+          "start": 6.943,
+          "end": 7.123
+        },
+        {
+          "text": "è",
+          "start": 7.184,
+          "end": 7.224
+        },
+        {
+          "text": "rossastra",
+          "start": 7.284,
+          "end": 7.944
+        },
+        {
+          "text": "e",
+          "start": 8.164,
+          "end": 8.204
+        },
+        {
+          "text": "l'oggetto",
+          "start": 8.264,
+          "end": 8.624
+        },
+        {
+          "text": "è",
+          "start": 8.664,
+          "end": 8.704
+        },
+        {
+          "text": "grigio.",
+          "start": 8.744,
+          "end": 9.044
+        }
+      ]
+    },
+    {
+      "start": 9.844,
+      "end": 13.004,
+      "text": "Se fai i prodotti, l'osservato è identico: zero virgola quattro,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 9.844,
+          "end": 9.924
+        },
+        {
+          "text": "fai",
+          "start": 9.984,
+          "end": 10.104
+        },
+        {
+          "text": "i",
+          "start": 10.124,
+          "end": 10.164
+        },
+        {
+          "text": "prodotti,",
+          "start": 10.144,
+          "end": 10.504
+        },
+        {
+          "text": "l'osservato",
+          "start": 10.584,
+          "end": 11.024
+        },
+        {
+          "text": "è",
+          "start": 11.064,
+          "end": 11.104
+        },
+        {
+          "text": "identico:",
+          "start": 11.144,
+          "end": 11.624
+        },
+        {
+          "text": "zero",
+          "start": 12.164,
+          "end": 12.304
+        },
+        {
+          "text": "virgola",
+          "start": 12.344,
+          "end": 12.624
+        },
+        {
+          "text": "quattro,",
+          "start": 12.664,
+          "end": 13.004
+        }
+      ]
+    },
+    {
+      "start": 13.244,
+      "end": 15.044,
+      "text": "zero virgola cinque, zero virgola otto.",
+      "words": [
+        {
+          "text": "zero",
+          "start": 13.244,
+          "end": 13.404
+        },
+        {
+          "text": "virgola",
+          "start": 13.424,
+          "end": 13.724
+        },
+        {
+          "text": "cinque,",
+          "start": 13.784,
+          "end": 14.104
+        },
+        {
+          "text": "zero",
+          "start": 14.284,
+          "end": 14.444
+        },
+        {
+          "text": "virgola",
+          "start": 14.484,
+          "end": 14.744
+        },
+        {
+          "text": "otto.",
+          "start": 14.824,
+          "end": 15.044
+        }
+      ]
+    },
+    {
+      "start": 15.784,
+      "end": 17.945,
+      "text": "Due mondi diversi, una sola misura.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 15.784,
+          "end": 15.924
+        },
+        {
+          "text": "mondi",
+          "start": 15.964,
+          "end": 16.264
+        },
+        {
+          "text": "diversi,",
+          "start": 16.324,
+          "end": 16.804
+        },
+        {
+          "text": "una",
+          "start": 17.084,
+          "end": 17.284
+        },
+        {
+          "text": "sola",
+          "start": 17.364,
+          "end": 17.564
+        },
+        {
+          "text": "misura.",
+          "start": 17.605,
+          "end": 17.945
+        }
+      ]
+    },
+    {
+      "start": 18.885,
+      "end": 23.905,
+      "text": "Ricavare la riflettanza dal solo spettro osservato si chiama problema della color constancy,",
+      "words": [
+        {
+          "text": "Ricavare",
+          "start": 18.885,
+          "end": 19.285
+        },
+        {
+          "text": "la",
+          "start": 19.325,
+          "end": 19.385
+        },
+        {
+          "text": "riflettanza",
+          "start": 19.425,
+          "end": 19.945
+        },
+        {
+          "text": "dal",
+          "start": 19.985,
+          "end": 20.125
+        },
+        {
+          "text": "solo",
+          "start": 20.265,
+          "end": 20.585
+        },
+        {
+          "text": "spettro",
+          "start": 20.645,
+          "end": 21.005
+        },
+        {
+          "text": "osservato",
+          "start": 21.065,
+          "end": 21.525
+        },
+        {
+          "text": "si",
+          "start": 21.565,
+          "end": 21.645
+        },
+        {
+          "text": "chiama",
+          "start": 21.685,
+          "end": 21.905
+        },
+        {
+          "text": "problema",
+          "start": 22.285,
+          "end": 22.665
+        },
+        {
+          "text": "della",
+          "start": 22.705,
+          "end": 22.885
+        },
+        {
+          "text": "color",
+          "start": 22.985,
+          "end": 23.285
+        },
+        {
+          "text": "constancy,",
+          "start": 23.365,
+          "end": 23.905
+        }
+      ]
+    },
+    {
+      "start": 24.345,
+      "end": 27.125,
+      "text": "ed è mal posto: abbiamo un prodotto di due incognite.",
+      "words": [
+        {
+          "text": "ed",
+          "start": 24.345,
+          "end": 24.425
+        },
+        {
+          "text": "è",
+          "start": 24.465,
+          "end": 24.505
+        },
+        {
+          "text": "mal",
+          "start": 24.525,
+          "end": 24.645
+        },
+        {
+          "text": "posto:",
+          "start": 24.685,
+          "end": 24.965
+        },
+        {
+          "text": "abbiamo",
+          "start": 25.445,
+          "end": 25.665
+        },
+        {
+          "text": "un",
+          "start": 25.725,
+          "end": 25.805
+        },
+        {
+          "text": "prodotto",
+          "start": 25.885,
+          "end": 26.305
+        },
+        {
+          "text": "di",
+          "start": 26.345,
+          "end": 26.405
+        },
+        {
+          "text": "due",
+          "start": 26.445,
+          "end": 26.565
+        },
+        {
+          "text": "incognite.",
+          "start": 26.605,
+          "end": 27.125
+        }
+      ]
+    },
+    {
+      "start": 27.805,
+      "end": 29.166,
+      "text": "Eppure noi ci riusciamo quasi sempre.",
+      "words": [
+        {
+          "text": "Eppure",
+          "start": 27.805,
+          "end": 28.026
+        },
+        {
+          "text": "noi",
+          "start": 28.066,
+          "end": 28.166
+        },
+        {
+          "text": "ci",
+          "start": 28.186,
+          "end": 28.266
+        },
+        {
+          "text": "riusciamo",
+          "start": 28.286,
+          "end": 28.586
+        },
+        {
+          "text": "quasi",
+          "start": 28.626,
+          "end": 28.806
+        },
+        {
+          "text": "sempre.",
+          "start": 28.846,
+          "end": 29.166
+        }
+      ]
+    },
+    {
+      "start": 29.526,
+      "end": 33.066,
+      "text": "Un foglio ci sembra bianco sia al sole, sia sotto una lampada gialla.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 29.526,
+          "end": 29.586
+        },
+        {
+          "text": "foglio",
+          "start": 29.626,
+          "end": 29.926
+        },
+        {
+          "text": "ci",
+          "start": 30.006,
+          "end": 30.086
+        },
+        {
+          "text": "sembra",
+          "start": 30.146,
+          "end": 30.386
+        },
+        {
+          "text": "bianco",
+          "start": 30.466,
+          "end": 30.906
+        },
+        {
+          "text": "sia",
+          "start": 31.046,
+          "end": 31.206
+        },
+        {
+          "text": "al",
+          "start": 31.266,
+          "end": 31.326
+        },
+        {
+          "text": "sole,",
+          "start": 31.426,
+          "end": 31.746
+        },
+        {
+          "text": "sia",
+          "start": 31.886,
+          "end": 32.026
+        },
+        {
+          "text": "sotto",
+          "start": 32.066,
+          "end": 32.266
+        },
+        {
+          "text": "una",
+          "start": 32.306,
+          "end": 32.406
+        },
+        {
+          "text": "lampada",
+          "start": 32.446,
+          "end": 32.726
+        },
+        {
+          "text": "gialla.",
+          "start": 32.786,
+          "end": 33.066
+        }
+      ]
+    },
+    {
+      "start": 33.946,
+      "end": 36.526,
+      "text": "Le fotocamere usano algoritmi, come il gray world:",
+      "words": [
+        {
+          "text": "Le",
+          "start": 33.946,
+          "end": 34.006
+        },
+        {
+          "text": "fotocamere",
+          "start": 34.046,
+          "end": 34.506
+        },
+        {
+          "text": "usano",
+          "start": 34.546,
+          "end": 34.746
+        },
+        {
+          "text": "algoritmi,",
+          "start": 34.786,
+          "end": 35.286
+        },
+        {
+          "text": "come",
+          "start": 35.526,
+          "end": 35.686
+        },
+        {
+          "text": "il",
+          "start": 35.786,
+          "end": 35.866
+        },
+        {
+          "text": "gray",
+          "start": 35.926,
+          "end": 36.146
+        },
+        {
+          "text": "world:",
+          "start": 36.226,
+          "end": 36.526
+        }
+      ]
+    },
+    {
+      "start": 37.106,
+      "end": 40.187,
+      "text": "suppone che la scena in media sia grigia, e divide per la media.",
+      "words": [
+        {
+          "text": "suppone",
+          "start": 37.106,
+          "end": 37.406
+        },
+        {
+          "text": "che",
+          "start": 37.426,
+          "end": 37.506
+        },
+        {
+          "text": "la",
+          "start": 37.566,
+          "end": 37.626
+        },
+        {
+          "text": "scena",
+          "start": 37.646,
+          "end": 37.906
+        },
+        {
+          "text": "in",
+          "start": 37.946,
+          "end": 38.006
+        },
+        {
+          "text": "media",
+          "start": 38.046,
+          "end": 38.306
+        },
+        {
+          "text": "sia",
+          "start": 38.386,
+          "end": 38.527
+        },
+        {
+          "text": "grigia,",
+          "start": 38.587,
+          "end": 38.907
+        },
+        {
+          "text": "e",
+          "start": 39.187,
+          "end": 39.227
+        },
+        {
+          "text": "divide",
+          "start": 39.307,
+          "end": 39.587
+        },
+        {
+          "text": "per",
+          "start": 39.627,
+          "end": 39.747
+        },
+        {
+          "text": "la",
+          "start": 39.807,
+          "end": 39.867
+        },
+        {
+          "text": "media.",
+          "start": 39.887,
+          "end": 40.187
+        }
+      ]
+    },
+    {
+      "start": 40.827,
+      "end": 42.087,
+      "text": "Nella seconda scena indovina.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 40.827,
+          "end": 41.007
+        },
+        {
+          "text": "seconda",
+          "start": 41.047,
+          "end": 41.307
+        },
+        {
+          "text": "scena",
+          "start": 41.307,
+          "end": 41.527
+        },
+        {
+          "text": "indovina.",
+          "start": 41.587,
+          "end": 42.087
+        }
+      ]
+    },
+    {
+      "start": 42.507,
+      "end": 46.207,
+      "text": "Nella prima sbaglia, e rende grigio un oggetto che era davvero rossastro.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 42.507,
+          "end": 42.667
+        },
+        {
+          "text": "prima",
+          "start": 42.687,
+          "end": 42.887
+        },
+        {
+          "text": "sbaglia,",
+          "start": 42.947,
+          "end": 43.367
+        },
+        {
+          "text": "e",
+          "start": 43.647,
+          "end": 43.687
+        },
+        {
+          "text": "rende",
+          "start": 43.747,
+          "end": 43.947
+        },
+        {
+          "text": "grigio",
+          "start": 44.007,
+          "end": 44.287
+        },
+        {
+          "text": "un",
+          "start": 44.347,
+          "end": 44.407
+        },
+        {
+          "text": "oggetto",
+          "start": 44.447,
+          "end": 44.807
+        },
+        {
+          "text": "che",
+          "start": 44.867,
+          "end": 44.947
+        },
+        {
+          "text": "era",
+          "start": 44.967,
+          "end": 45.087
+        },
+        {
+          "text": "davvero",
+          "start": 45.147,
+          "end": 45.587
+        },
+        {
+          "text": "rossastro.",
+          "start": 45.647,
+          "end": 46.207
+        }
+      ]
+    },
+    {
+      "start": 47.027,
+      "end": 49.868,
+      "text": "Il famoso vestito blu e nero, o bianco e oro,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 47.027,
+          "end": 47.087
+        },
+        {
+          "text": "famoso",
+          "start": 47.107,
+          "end": 47.427
+        },
+        {
+          "text": "vestito",
+          "start": 47.467,
+          "end": 47.787
+        },
+        {
+          "text": "blu",
+          "start": 47.847,
+          "end": 48.047
+        },
+        {
+          "text": "e",
+          "start": 48.167,
+          "end": 48.207
+        },
+        {
+          "text": "nero,",
+          "start": 48.307,
+          "end": 48.667
+        },
+        {
+          "text": "o",
+          "start": 48.828,
+          "end": 48.868
+        },
+        {
+          "text": "bianco",
+          "start": 48.928,
+          "end": 49.388
+        },
+        {
+          "text": "e",
+          "start": 49.488,
+          "end": 49.528
+        },
+        {
+          "text": "oro,",
+          "start": 49.668,
+          "end": 49.868
+        }
+      ]
+    },
+    {
+      "start": 50.288,
+      "end": 53.928,
+      "text": "è la stessa ambiguità: persone diverse ipotizzano luci diverse.",
+      "words": [
+        {
+          "text": "è",
+          "start": 50.288,
+          "end": 50.328
+        },
+        {
+          "text": "la",
+          "start": 50.368,
+          "end": 50.428
+        },
+        {
+          "text": "stessa",
+          "start": 50.448,
+          "end": 50.708
+        },
+        {
+          "text": "ambiguità:",
+          "start": 50.748,
+          "end": 51.148
+        },
+        {
+          "text": "persone",
+          "start": 51.648,
+          "end": 51.968
+        },
+        {
+          "text": "diverse",
+          "start": 52.008,
+          "end": 52.428
+        },
+        {
+          "text": "ipotizzano",
+          "start": 52.608,
+          "end": 53.128
+        },
+        {
+          "text": "luci",
+          "start": 53.288,
+          "end": 53.508
+        },
+        {
+          "text": "diverse.",
+          "start": 53.548,
+          "end": 53.928
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><title>Lambert e Phong</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><script src="embed.js"></script><link rel="stylesheet" href="stile.css"></head>
+<body>
+<header><h1>Luce e superfici: Lambert e Phong</h1>
+<p>Lezione 2 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>Sfera illuminata da un punto luce</h2>
+<p class="lead">Trascina sul <b>cerchio a destra</b> per spostare la luce. <b>Clicca sulla sfera</b> per scegliere un punto e vedere tutti i vettori e i termini della formula con i numeri.<br>
+l<sub>out</sub> = k<sub>a</sub> + a·l<sub>in</sub>·max(0, n·p) + k<sub>s</sub>·max(0, r·q)<sup>α</sup>·l<sub>in</sub>, con r = 2(n·p)n − p e q = (0,0,1) (osservatore davanti).</p>
+<div class="row">
+<div class="col" style="flex:0 0 auto"><canvas id="sph" width="380" height="380"></canvas></div>
+<div class="col" style="flex:0 0 auto"><canvas id="pad" width="200" height="200"></canvas><div class="hint" style="width:200px">Pad della luce: il centro = luce davanti (dietro all'osservatore), il bordo = luce radente (di lato).</div></div>
+<div class="col">
+<div class="btns"><button id="mL">Solo Lambert</button><button id="mP" class="on">Phong</button></div>
+<label class="ctl"><span class="n">l<sub>in</sub></span><input type="range" id="lin" min="0" max="200" value="100"><output id="lino"></output></label>
+<label class="ctl"><span class="n">albedo a</span><input type="range" id="alb" min="0" max="1" step="0.05" value="0.8"><output id="albo"></output></label>
+<label class="ctl"><span class="n">ambient k<sub>a</sub></span><input type="range" id="ka" min="0" max="60" step="1" value="5"><output id="kao"></output></label>
+<label class="ctl"><span class="n">speculare k<sub>s</sub></span><input type="range" id="ks" min="0" max="1.5" step="0.05" value="0.5"><output id="kso"></output></label>
+<label class="ctl"><span class="n">shininess α</span><input type="range" id="al" min="1" max="200" step="1" value="10"><output id="alo"></output></label>
+<label class="ctl"><span class="n">Seconda luce (linearità)</span><input type="checkbox" id="l2"></label>
+<div class="calc" id="calc"></div>
+</div></div>
+</section>
+<section class="card">
+<h2>Griglia k<sub>s</sub> × α (come la Figure 8 della slide)</h2>
+<p class="lead">Righe: k<sub>s</sub> = 0.2, 0.6, 1.0. Colonne: α = 2, 10, 50, 200. Stessa luce del pad sopra.</p>
+<canvas id="grid" width="760" height="300"></canvas>
+</section>
+<section class="card">
+<h2>Profilo lungo l'equatore</h2>
+<p class="lead">Valore di l<sub>out</sub> lungo la linea orizzontale centrale della sfera: in blu il diffuso, in viola lo speculare, in nero il totale.</p>
+<canvas id="prof" width="760" height="230"></canvas>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let light=[0.55,0.45],phong=true,pick=[0.25,-0.1];
+const norm=v=>{const l=Math.hypot(...v);return v.map(x=>x/l)},dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+function L(){const [x,y]=light;const r2=x*x+y*y;return norm([x,y,Math.sqrt(Math.max(0,1-Math.min(r2,0.999)))]);}
+function P(){return {lin:+$('lin').value,a:+$('alb').value,ka:+$('ka').value,ks:phong?+$('ks').value:0,al:+$('al').value}}
+function shade(n,p,prm){const q=[0,0,1];const np=dot(n,p);const r=[2*np*n[0]-p[0],2*np*n[1]-p[1],2*np*n[2]-p[2]];const rq=dot(r,q);
+ const dif=prm.a*prm.lin*Math.max(0,np);const spe=np>0?prm.ks*Math.pow(Math.max(0,rq),prm.al)*prm.lin:0;return {np,r,rq,dif,spe,tot:prm.ka+dif+spe};}
+function lights(){const p1=L();const ls=[p1];if($('l2').checked)ls.push(norm([-p1[0],p1[1]*0.3+0.4,p1[2]]));return ls;}
+function render(cv,R,cx0,cy0,prm){const c=cv.getContext('2d');const img=c.getImageData(cx0-R,cy0-R,2*R,2*R);const ls=lights();
+ for(let j=0;j<2*R;j++)for(let i=0;i<2*R;i++){const x=(i-R+0.5)/R,y=-(j-R+0.5)/R,r2=x*x+y*y;const k=(j*2*R+i)*4;
+  if(r2>1){img.data[k]=32;img.data[k+1]=38;img.data[k+2]=43;img.data[k+3]=255;continue;}const n=[x,y,Math.sqrt(1-r2)];let v=prm.ka;ls.forEach(p=>{const s=shade(n,p,prm);v+=s.dif+s.spe;});
+  const g=Math.min(255,v*255/200);img.data[k]=g;img.data[k+1]=g*0.97;img.data[k+2]=g*0.92;img.data[k+3]=255;}
+ c.putImageData(img,cx0-R,cy0-R);}
+function draw(){const prm=P();['lin','alb','ka','ks','al'].forEach(i=>$(i+'o').value=$(i).value);
+ const cv=$('sph'),c=cv.getContext('2d');c.fillStyle='#20262b';c.fillRect(0,0,380,380);render(cv,170,190,190,prm);
+ // pick marker and vectors
+ const [x,y]=pick,r2=x*x+y*y;
+ if(r2<1){const n=[x,y,Math.sqrt(1-r2)],p=L(),s=shade(n,p,prm);const X=190+x*170,Y=190-y*170;
+  const arr=(v,col,lab)=>{c.strokeStyle=col;c.fillStyle=col;c.lineWidth=2.5;c.beginPath();c.moveTo(X,Y);c.lineTo(X+v[0]*60,Y-v[1]*60);c.stroke();c.beginPath();c.arc(X+v[0]*60,Y-v[1]*60,3,0,7);c.fill();c.font='bold 13px sans-serif';c.fillText(lab,X+v[0]*66,Y-v[1]*66);};
+  arr(n,'#4fd18a','n');arr(p,'#ffcf4a','p');if(phong)arr(s.r,'#c07cff','r');
+  c.strokeStyle='#ff6b3d';c.lineWidth=2;c.beginPath();c.arc(X,Y,6,0,7);c.stroke();
+  const f=v=>v.map(t=>t.toFixed(3)).join(', ');
+  const th=Math.acos(Math.max(-1,Math.min(1,s.np)))*180/Math.PI;
+  let t=`Punto scelto: n = (${f(n)})\nLuce:         p = (${f(p)})\nn·p = cos θ = ${s.np.toFixed(3)}  (θ = ${th.toFixed(1)}°)\n\n`+
+  `ambient  = k_a = <b>${prm.ka.toFixed(2)}</b>\n`+
+  `diffuso  = a·l_in·max(0,n·p) = ${prm.a}·${prm.lin}·${Math.max(0,s.np).toFixed(3)} = <b>${s.dif.toFixed(2)}</b>\n`;
+  if(phong){t+=`r = 2(n·p)n − p = (${f(s.r)})\nr·q = r_z = ${s.rq.toFixed(3)}\n(r·q)^α = ${Math.max(0,s.rq).toFixed(3)}^${prm.al} = ${Math.pow(Math.max(0,s.rq),prm.al).toExponential(3)}\n`+
+  `speculare = k_s·(r·q)^α·l_in = <b>${s.spe.toFixed(2)}</b>\n`;}
+  let tot=s.tot;if($('l2').checked){const s2=shade(n,lights()[1],prm);tot+=s2.dif+s2.spe;t+=`\n+ seconda luce: diffuso ${s2.dif.toFixed(2)}, speculare ${s2.spe.toFixed(2)} (si sommano: linearità)\n`;}
+  t+=`\nl_out = <b>${tot.toFixed(2)}</b>`;$('calc').innerHTML=t;}
+ else $('calc').textContent='Clicca su un punto della sfera.';
+ // pad
+ const pc=$('pad').getContext('2d');pc.clearRect(0,0,200,200);pc.fillStyle='#f1f1ec';pc.beginPath();pc.arc(100,100,90,0,7);pc.fill();pc.strokeStyle='#bbb';pc.stroke();
+ pc.fillStyle='#e0a800';pc.beginPath();pc.arc(100+light[0]*90,100-light[1]*90,9,0,7);pc.fill();pc.fillStyle='#555';pc.font='11px sans-serif';pc.fillText('luce',100+light[0]*90+11,100-light[1]*90+4);
+ // grid
+ const g=$('grid'),gc=g.getContext('2d');gc.fillStyle='#20262b';gc.fillRect(0,0,760,300);
+ const kss=[0.2,0.6,1.0],als=[2,10,50,200];
+ kss.forEach((ks,ri)=>als.forEach((al,ci)=>{const pp={...prm,ks,al};render(g,44,140+ci*165,52+ri*98,pp);}));
+ gc.fillStyle='#ddd';gc.font='12px sans-serif';als.forEach((a,ci)=>gc.fillText('α='+a,124+ci*165,296));kss.forEach((k,ri)=>gc.fillText('k_s='+k,8,56+ri*98));
+ // profile
+ const pr=$('prof'),pcx=pr.getContext('2d');pcx.clearRect(0,0,760,230);pcx.strokeStyle='#ccc';pcx.beginPath();pcx.moveTo(40,200);pcx.lineTo(740,200);pcx.moveTo(40,10);pcx.lineTo(40,200);pcx.stroke();
+ const N=300,ser=[[],[],[]];const p=L();for(let i=0;i<=N;i++){const x=-1+2*i/N,n=[x,0,Math.sqrt(Math.max(0,1-x*x))];const s=shade(n,p,prm);ser[0].push(s.dif);ser[1].push(s.spe);ser[2].push(s.tot);}
+ const mx=Math.max(50,...ser[2]);[['#2a6fdb',0],['#8a4fd1',1],['#111',2]].forEach(([col,k])=>{pcx.strokeStyle=col;pcx.lineWidth=k==2?2:1.5;pcx.beginPath();ser[k].forEach((v,i)=>{const X=40+700*i/N,Y=200-v/mx*185;i?pcx.lineTo(X,Y):pcx.moveTo(X,Y);});pcx.stroke();});
+ pcx.fillStyle='#666';pcx.font='11px sans-serif';pcx.fillText('bordo sinistro',42,215);pcx.fillText('centro',380,215);pcx.fillText('bordo destro',670,215);pcx.fillText(mx.toFixed(0),8,16);
+}
+function padEv(e){const r=$('pad').getBoundingClientRect();let x=((e.clientX-r.left)*200/r.width-100)/90,y=-((e.clientY-r.top)*200/r.height-100)/90;const l=Math.hypot(x,y);if(l>0.99){x*=0.99/l;y*=0.99/l;}light=[x,y];draw();}
+let pd=false;$('pad').onpointerdown=e=>{pd=true;$('pad').setPointerCapture(e.pointerId);padEv(e)};$('pad').onpointermove=e=>{if(pd)padEv(e)};$('pad').onpointerup=()=>pd=false;
+$('sph').onpointerdown=e=>{const r=$('sph').getBoundingClientRect();pick=[((e.clientX-r.left)*380/r.width-190)/170,-((e.clientY-r.top)*380/r.height-190)/170];draw();};
+['lin','alb','ka','ks','al','l2'].forEach(i=>$(i).oninput=draw);
+$('mL').onclick=()=>{phong=false;$('mL').classList.add('on');$('mP').classList.remove('on');draw();};
+$('mP').onclick=()=>{phong=true;$('mP').classList.add('on');$('mL').classList.remove('on');draw();};
+draw();
+</script></body></html>

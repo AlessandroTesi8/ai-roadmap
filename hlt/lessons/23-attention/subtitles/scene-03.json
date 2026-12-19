@@ -1,0 +1,896 @@
+{
+  "duration": 55.585,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 3.12,
+      "text": "La soluzione è dare a ogni token tre vesti diverse.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.04,
+          "end": 0.1
+        },
+        {
+          "text": "soluzione",
+          "start": 0.16,
+          "end": 0.68
+        },
+        {
+          "text": "è",
+          "start": 0.82,
+          "end": 0.86
+        },
+        {
+          "text": "dare",
+          "start": 0.94,
+          "end": 1.14
+        },
+        {
+          "text": "a",
+          "start": 1.18,
+          "end": 1.22
+        },
+        {
+          "text": "ogni",
+          "start": 1.32,
+          "end": 1.54
+        },
+        {
+          "text": "token",
+          "start": 1.6,
+          "end": 1.94
+        },
+        {
+          "text": "tre",
+          "start": 2.14,
+          "end": 2.28
+        },
+        {
+          "text": "vesti",
+          "start": 2.38,
+          "end": 2.64
+        },
+        {
+          "text": "diverse.",
+          "start": 2.7,
+          "end": 3.12
+        }
+      ]
+    },
+    {
+      "start": 3.74,
+      "end": 4.76,
+      "text": "Pensa a una biblioteca.",
+      "words": [
+        {
+          "text": "Pensa",
+          "start": 3.74,
+          "end": 3.98
+        },
+        {
+          "text": "a",
+          "start": 4.02,
+          "end": 4.06
+        },
+        {
+          "text": "una",
+          "start": 4.06,
+          "end": 4.18
+        },
+        {
+          "text": "biblioteca.",
+          "start": 4.24,
+          "end": 4.76
+        }
+      ]
+    },
+    {
+      "start": 5.34,
+      "end": 7.441,
+      "text": "La query è la domanda che porti al banco.",
+      "words": [
+        {
+          "text": "La",
+          "start": 5.34,
+          "end": 5.401
+        },
+        {
+          "text": "query",
+          "start": 5.481,
+          "end": 5.761
+        },
+        {
+          "text": "è",
+          "start": 6.061,
+          "end": 6.101
+        },
+        {
+          "text": "la",
+          "start": 6.161,
+          "end": 6.221
+        },
+        {
+          "text": "domanda",
+          "start": 6.261,
+          "end": 6.541
+        },
+        {
+          "text": "che",
+          "start": 6.581,
+          "end": 6.661
+        },
+        {
+          "text": "porti",
+          "start": 6.701,
+          "end": 6.921
+        },
+        {
+          "text": "al",
+          "start": 6.941,
+          "end": 7.041
+        },
+        {
+          "text": "banco.",
+          "start": 7.081,
+          "end": 7.441
+        }
+      ]
+    },
+    {
+      "start": 8.121,
+      "end": 10.401,
+      "text": "La key è l'etichetta sul dorso di ogni libro.",
+      "words": [
+        {
+          "text": "La",
+          "start": 8.121,
+          "end": 8.201
+        },
+        {
+          "text": "key",
+          "start": 8.281,
+          "end": 8.381
+        },
+        {
+          "text": "è",
+          "start": 8.681,
+          "end": 8.721
+        },
+        {
+          "text": "l'etichetta",
+          "start": 8.781,
+          "end": 9.221
+        },
+        {
+          "text": "sul",
+          "start": 9.301,
+          "end": 9.441
+        },
+        {
+          "text": "dorso",
+          "start": 9.501,
+          "end": 9.781
+        },
+        {
+          "text": "di",
+          "start": 9.841,
+          "end": 9.881
+        },
+        {
+          "text": "ogni",
+          "start": 9.941,
+          "end": 10.101
+        },
+        {
+          "text": "libro.",
+          "start": 10.141,
+          "end": 10.401
+        }
+      ]
+    },
+    {
+      "start": 11.001,
+      "end": 12.781,
+      "text": "Il value è quello che c'è scritto dentro.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 11.001,
+          "end": 11.101
+        },
+        {
+          "text": "value",
+          "start": 11.181,
+          "end": 11.521
+        },
+        {
+          "text": "è",
+          "start": 11.641,
+          "end": 11.681
+        },
+        {
+          "text": "quello",
+          "start": 11.741,
+          "end": 11.921
+        },
+        {
+          "text": "che",
+          "start": 11.941,
+          "end": 12.021
+        },
+        {
+          "text": "c'è",
+          "start": 12.041,
+          "end": 12.141
+        },
+        {
+          "text": "scritto",
+          "start": 12.161,
+          "end": 12.441
+        },
+        {
+          "text": "dentro.",
+          "start": 12.481,
+          "end": 12.781
+        }
+      ]
+    },
+    {
+      "start": 13.481,
+      "end": 17.062,
+      "text": "Confronti la domanda con le etichette, e porti a casa i contenuti,",
+      "words": [
+        {
+          "text": "Confronti",
+          "start": 13.481,
+          "end": 13.941
+        },
+        {
+          "text": "la",
+          "start": 14.021,
+          "end": 14.081
+        },
+        {
+          "text": "domanda",
+          "start": 14.121,
+          "end": 14.461
+        },
+        {
+          "text": "con",
+          "start": 14.601,
+          "end": 14.741
+        },
+        {
+          "text": "le",
+          "start": 14.781,
+          "end": 14.861
+        },
+        {
+          "text": "etichette,",
+          "start": 14.901,
+          "end": 15.381
+        },
+        {
+          "text": "e",
+          "start": 15.701,
+          "end": 15.741
+        },
+        {
+          "text": "porti",
+          "start": 15.861,
+          "end": 16.141
+        },
+        {
+          "text": "a",
+          "start": 16.182,
+          "end": 16.222
+        },
+        {
+          "text": "casa",
+          "start": 16.262,
+          "end": 16.462
+        },
+        {
+          "text": "i",
+          "start": 16.522,
+          "end": 16.562
+        },
+        {
+          "text": "contenuti,",
+          "start": 16.562,
+          "end": 17.062
+        }
+      ]
+    },
+    {
+      "start": 17.482,
+      "end": 19.422,
+      "text": "in proporzione a quanto corrispondono.",
+      "words": [
+        {
+          "text": "in",
+          "start": 17.482,
+          "end": 17.562
+        },
+        {
+          "text": "proporzione",
+          "start": 17.602,
+          "end": 18.182
+        },
+        {
+          "text": "a",
+          "start": 18.342,
+          "end": 18.382
+        },
+        {
+          "text": "quanto",
+          "start": 18.462,
+          "end": 18.722
+        },
+        {
+          "text": "corrispondono.",
+          "start": 18.782,
+          "end": 19.422
+        }
+      ]
+    },
+    {
+      "start": 20.342,
+      "end": 22.822,
+      "text": "Le tre vesti sono tre matrici, e si imparano.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 20.342,
+          "end": 20.422
+        },
+        {
+          "text": "tre",
+          "start": 20.442,
+          "end": 20.542
+        },
+        {
+          "text": "vesti",
+          "start": 20.582,
+          "end": 20.802
+        },
+        {
+          "text": "sono",
+          "start": 20.922,
+          "end": 21.082
+        },
+        {
+          "text": "tre",
+          "start": 21.142,
+          "end": 21.242
+        },
+        {
+          "text": "matrici,",
+          "start": 21.302,
+          "end": 21.702
+        },
+        {
+          "text": "e",
+          "start": 22.042,
+          "end": 22.082
+        },
+        {
+          "text": "si",
+          "start": 22.162,
+          "end": 22.222
+        },
+        {
+          "text": "imparano.",
+          "start": 22.302,
+          "end": 22.822
+        }
+      ]
+    },
+    {
+      "start": 23.482,
+      "end": 26.762,
+      "text": "Così it può chiedere: cerco un nome a cui riferirmi.",
+      "words": [
+        {
+          "text": "Così",
+          "start": 23.482,
+          "end": 23.682
+        },
+        {
+          "text": "it",
+          "start": 23.942,
+          "end": 24.142
+        },
+        {
+          "text": "può",
+          "start": 24.422,
+          "end": 24.522
+        },
+        {
+          "text": "chiedere:",
+          "start": 24.582,
+          "end": 24.942
+        },
+        {
+          "text": "cerco",
+          "start": 25.342,
+          "end": 25.602
+        },
+        {
+          "text": "un",
+          "start": 25.662,
+          "end": 25.722
+        },
+        {
+          "text": "nome",
+          "start": 25.762,
+          "end": 25.942
+        },
+        {
+          "text": "a",
+          "start": 25.982,
+          "end": 26.022
+        },
+        {
+          "text": "cui",
+          "start": 26.042,
+          "end": 26.162
+        },
+        {
+          "text": "riferirmi.",
+          "start": 26.282,
+          "end": 26.762
+        }
+      ]
+    },
+    {
+      "start": 27.303,
+      "end": 29.823,
+      "text": "E chicken può rispondere: io sono un nome.",
+      "words": [
+        {
+          "text": "E",
+          "start": 27.303,
+          "end": 27.343
+        },
+        {
+          "text": "chicken",
+          "start": 27.423,
+          "end": 27.803
+        },
+        {
+          "text": "può",
+          "start": 27.883,
+          "end": 27.963
+        },
+        {
+          "text": "rispondere:",
+          "start": 28.043,
+          "end": 28.523
+        },
+        {
+          "text": "io",
+          "start": 28.883,
+          "end": 28.983
+        },
+        {
+          "text": "sono",
+          "start": 29.263,
+          "end": 29.463
+        },
+        {
+          "text": "un",
+          "start": 29.503,
+          "end": 29.563
+        },
+        {
+          "text": "nome.",
+          "start": 29.603,
+          "end": 29.823
+        }
+      ]
+    },
+    {
+      "start": 30.283,
+      "end": 32.363,
+      "text": "Anche se i loro vettori non si somigliano per niente.",
+      "words": [
+        {
+          "text": "Anche",
+          "start": 30.283,
+          "end": 30.463
+        },
+        {
+          "text": "se",
+          "start": 30.523,
+          "end": 30.583
+        },
+        {
+          "text": "i",
+          "start": 30.643,
+          "end": 30.683
+        },
+        {
+          "text": "loro",
+          "start": 30.683,
+          "end": 30.823
+        },
+        {
+          "text": "vettori",
+          "start": 30.863,
+          "end": 31.183
+        },
+        {
+          "text": "non",
+          "start": 31.243,
+          "end": 31.343
+        },
+        {
+          "text": "si",
+          "start": 31.363,
+          "end": 31.423
+        },
+        {
+          "text": "somigliano",
+          "start": 31.483,
+          "end": 31.863
+        },
+        {
+          "text": "per",
+          "start": 31.903,
+          "end": 32.003
+        },
+        {
+          "text": "niente.",
+          "start": 32.063,
+          "end": 32.363
+        }
+      ]
+    },
+    {
+      "start": 33.263,
+      "end": 36.423,
+      "text": "La formula è quella di prima, con le vesti al posto dei vettori.",
+      "words": [
+        {
+          "text": "La",
+          "start": 33.263,
+          "end": 33.323
+        },
+        {
+          "text": "formula",
+          "start": 33.363,
+          "end": 33.683
+        },
+        {
+          "text": "è",
+          "start": 33.723,
+          "end": 33.763
+        },
+        {
+          "text": "quella",
+          "start": 33.783,
+          "end": 33.963
+        },
+        {
+          "text": "di",
+          "start": 34.003,
+          "end": 34.063
+        },
+        {
+          "text": "prima,",
+          "start": 34.083,
+          "end": 34.323
+        },
+        {
+          "text": "con",
+          "start": 34.823,
+          "end": 34.943
+        },
+        {
+          "text": "le",
+          "start": 34.983,
+          "end": 35.043
+        },
+        {
+          "text": "vesti",
+          "start": 35.063,
+          "end": 35.343
+        },
+        {
+          "text": "al",
+          "start": 35.483,
+          "end": 35.583
+        },
+        {
+          "text": "posto",
+          "start": 35.623,
+          "end": 35.863
+        },
+        {
+          "text": "dei",
+          "start": 35.883,
+          "end": 36.003
+        },
+        {
+          "text": "vettori.",
+          "start": 36.023,
+          "end": 36.423
+        }
+      ]
+    },
+    {
+      "start": 37.103,
+      "end": 39.984,
+      "text": "E si divide per la radice della dimensione: senza,",
+      "words": [
+        {
+          "text": "E",
+          "start": 37.103,
+          "end": 37.143
+        },
+        {
+          "text": "si",
+          "start": 37.243,
+          "end": 37.323
+        },
+        {
+          "text": "divide",
+          "start": 37.383,
+          "end": 37.643
+        },
+        {
+          "text": "per",
+          "start": 37.703,
+          "end": 37.804
+        },
+        {
+          "text": "la",
+          "start": 37.864,
+          "end": 37.924
+        },
+        {
+          "text": "radice",
+          "start": 37.964,
+          "end": 38.264
+        },
+        {
+          "text": "della",
+          "start": 38.304,
+          "end": 38.444
+        },
+        {
+          "text": "dimensione:",
+          "start": 38.484,
+          "end": 39.084
+        },
+        {
+          "text": "senza,",
+          "start": 39.584,
+          "end": 39.984
+        }
+      ]
+    },
+    {
+      "start": 40.324,
+      "end": 44.464,
+      "text": "i prodotti diventano enormi, la softmax dà tutto a uno solo,",
+      "words": [
+        {
+          "text": "i",
+          "start": 40.324,
+          "end": 40.364
+        },
+        {
+          "text": "prodotti",
+          "start": 40.384,
+          "end": 40.724
+        },
+        {
+          "text": "diventano",
+          "start": 40.764,
+          "end": 41.204
+        },
+        {
+          "text": "enormi,",
+          "start": 41.284,
+          "end": 41.804
+        },
+        {
+          "text": "la",
+          "start": 42.204,
+          "end": 42.264
+        },
+        {
+          "text": "softmax",
+          "start": 42.344,
+          "end": 42.804
+        },
+        {
+          "text": "dà",
+          "start": 43.064,
+          "end": 43.144
+        },
+        {
+          "text": "tutto",
+          "start": 43.324,
+          "end": 43.684
+        },
+        {
+          "text": "a",
+          "start": 43.844,
+          "end": 43.884
+        },
+        {
+          "text": "uno",
+          "start": 43.964,
+          "end": 44.124
+        },
+        {
+          "text": "solo,",
+          "start": 44.184,
+          "end": 44.464
+        }
+      ]
+    },
+    {
+      "start": 44.884,
+      "end": 45.524,
+      "text": "e non si impara più.",
+      "words": [
+        {
+          "text": "e",
+          "start": 44.884,
+          "end": 44.924
+        },
+        {
+          "text": "non",
+          "start": 44.944,
+          "end": 45.044
+        },
+        {
+          "text": "si",
+          "start": 45.064,
+          "end": 45.104
+        },
+        {
+          "text": "impara",
+          "start": 45.144,
+          "end": 45.364
+        },
+        {
+          "text": "più.",
+          "start": 45.424,
+          "end": 45.524
+        }
+      ]
+    },
+    {
+      "start": 46.324,
+      "end": 49.105,
+      "text": "Infine W O riporta alla dimensione di partenza.",
+      "words": [
+        {
+          "text": "Infine",
+          "start": 46.324,
+          "end": 46.584
+        },
+        {
+          "text": "W",
+          "start": 47.084,
+          "end": 47.124
+        },
+        {
+          "text": "O",
+          "start": 47.204,
+          "end": 47.244
+        },
+        {
+          "text": "riporta",
+          "start": 47.464,
+          "end": 47.804
+        },
+        {
+          "text": "alla",
+          "start": 47.844,
+          "end": 47.984
+        },
+        {
+          "text": "dimensione",
+          "start": 48.024,
+          "end": 48.484
+        },
+        {
+          "text": "di",
+          "start": 48.525,
+          "end": 48.565
+        },
+        {
+          "text": "partenza.",
+          "start": 48.605,
+          "end": 49.105
+        }
+      ]
+    },
+    {
+      "start": 49.685,
+      "end": 53.225,
+      "text": "Si entra con cinquecentododici numeri, si lavora con sessantaquattro,",
+      "words": [
+        {
+          "text": "Si",
+          "start": 49.685,
+          "end": 49.745
+        },
+        {
+          "text": "entra",
+          "start": 49.825,
+          "end": 50.025
+        },
+        {
+          "text": "con",
+          "start": 50.085,
+          "end": 50.185
+        },
+        {
+          "text": "cinquecentododici",
+          "start": 50.245,
+          "end": 51.065
+        },
+        {
+          "text": "numeri,",
+          "start": 51.125,
+          "end": 51.425
+        },
+        {
+          "text": "si",
+          "start": 51.785,
+          "end": 51.845
+        },
+        {
+          "text": "lavora",
+          "start": 51.905,
+          "end": 52.145
+        },
+        {
+          "text": "con",
+          "start": 52.205,
+          "end": 52.345
+        },
+        {
+          "text": "sessantaquattro,",
+          "start": 52.405,
+          "end": 53.225
+        }
+      ]
+    },
+    {
+      "start": 53.525,
+      "end": 55.085,
+      "text": "si esce con cinquecentododici.",
+      "words": [
+        {
+          "text": "si",
+          "start": 53.525,
+          "end": 53.605
+        },
+        {
+          "text": "esce",
+          "start": 53.685,
+          "end": 53.905
+        },
+        {
+          "text": "con",
+          "start": 54.085,
+          "end": 54.205
+        },
+        {
+          "text": "cinquecentododici.",
+          "start": 54.245,
+          "end": 55.085
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1009 @@
+{
+  "duration": 65.206,
+  "segments": [
+    {
+      "start": 0.156,
+      "end": 1.416,
+      "text": "La grafica parte da una scena:",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.156,
+          "end": 0.216
+        },
+        {
+          "text": "grafica",
+          "start": 0.256,
+          "end": 0.596
+        },
+        {
+          "text": "parte",
+          "start": 0.636,
+          "end": 0.856
+        },
+        {
+          "text": "da",
+          "start": 0.896,
+          "end": 0.936
+        },
+        {
+          "text": "una",
+          "start": 0.976,
+          "end": 1.076
+        },
+        {
+          "text": "scena:",
+          "start": 1.116,
+          "end": 1.416
+        }
+      ]
+    },
+    {
+      "start": 2.036,
+      "end": 4.517,
+      "text": "geometria, materiali, luce, camera.",
+      "words": [
+        {
+          "text": "geometria,",
+          "start": 2.036,
+          "end": 2.516
+        },
+        {
+          "text": "materiali,",
+          "start": 2.776,
+          "end": 3.336
+        },
+        {
+          "text": "luce,",
+          "start": 3.756,
+          "end": 4.056
+        },
+        {
+          "text": "camera.",
+          "start": 4.196,
+          "end": 4.517
+        }
+      ]
+    },
+    {
+      "start": 4.997,
+      "end": 7.697,
+      "text": "E ne calcola un'immagine, cioè una griglia di numeri.",
+      "words": [
+        {
+          "text": "E",
+          "start": 4.997,
+          "end": 5.037
+        },
+        {
+          "text": "ne",
+          "start": 5.097,
+          "end": 5.157
+        },
+        {
+          "text": "calcola",
+          "start": 5.197,
+          "end": 5.537
+        },
+        {
+          "text": "un'immagine,",
+          "start": 5.577,
+          "end": 6.177
+        },
+        {
+          "text": "cioè",
+          "start": 6.237,
+          "end": 6.417
+        },
+        {
+          "text": "una",
+          "start": 6.857,
+          "end": 6.977
+        },
+        {
+          "text": "griglia",
+          "start": 7.017,
+          "end": 7.277
+        },
+        {
+          "text": "di",
+          "start": 7.317,
+          "end": 7.377
+        },
+        {
+          "text": "numeri.",
+          "start": 7.417,
+          "end": 7.697
+        }
+      ]
+    },
+    {
+      "start": 8.297,
+      "end": 12.718,
+      "text": "È un problema diretto, ed è ben posto: con lo stesso input ottieni sempre lo",
+      "words": [
+        {
+          "text": "È",
+          "start": 8.297,
+          "end": 8.337
+        },
+        {
+          "text": "un",
+          "start": 8.377,
+          "end": 8.437
+        },
+        {
+          "text": "problema",
+          "start": 8.457,
+          "end": 8.777
+        },
+        {
+          "text": "diretto,",
+          "start": 8.837,
+          "end": 9.217
+        },
+        {
+          "text": "ed",
+          "start": 9.577,
+          "end": 9.657
+        },
+        {
+          "text": "è",
+          "start": 9.717,
+          "end": 9.757
+        },
+        {
+          "text": "ben",
+          "start": 9.977,
+          "end": 10.157
+        },
+        {
+          "text": "posto:",
+          "start": 10.297,
+          "end": 10.677
+        },
+        {
+          "text": "con",
+          "start": 11.098,
+          "end": 11.198
+        },
+        {
+          "text": "lo",
+          "start": 11.218,
+          "end": 11.298
+        },
+        {
+          "text": "stesso",
+          "start": 11.298,
+          "end": 11.558
+        },
+        {
+          "text": "input",
+          "start": 11.618,
+          "end": 11.918
+        },
+        {
+          "text": "ottieni",
+          "start": 11.938,
+          "end": 12.218
+        },
+        {
+          "text": "sempre",
+          "start": 12.318,
+          "end": 12.618
+        },
+        {
+          "text": "lo",
+          "start": 12.658,
+          "end": 12.718
+        }
+      ]
+    },
+    {
+      "start": 12.758,
+      "end": 13.418,
+      "text": "stesso output.",
+      "words": [
+        {
+          "text": "stesso",
+          "start": 12.758,
+          "end": 12.978
+        },
+        {
+          "text": "output.",
+          "start": 13.058,
+          "end": 13.418
+        }
+      ]
+    },
+    {
+      "start": 14.418,
+      "end": 15.878,
+      "text": "La visione fa il percorso opposto.",
+      "words": [
+        {
+          "text": "La",
+          "start": 14.418,
+          "end": 14.478
+        },
+        {
+          "text": "visione",
+          "start": 14.538,
+          "end": 14.878
+        },
+        {
+          "text": "fa",
+          "start": 14.918,
+          "end": 14.978
+        },
+        {
+          "text": "il",
+          "start": 14.998,
+          "end": 15.058
+        },
+        {
+          "text": "percorso",
+          "start": 15.078,
+          "end": 15.458
+        },
+        {
+          "text": "opposto.",
+          "start": 15.478,
+          "end": 15.878
+        }
+      ]
+    },
+    {
+      "start": 16.458,
+      "end": 18.799,
+      "text": "Parte dai pixel e vuole ricostruire la scena.",
+      "words": [
+        {
+          "text": "Parte",
+          "start": 16.458,
+          "end": 16.718
+        },
+        {
+          "text": "dai",
+          "start": 16.758,
+          "end": 16.898
+        },
+        {
+          "text": "pixel",
+          "start": 16.938,
+          "end": 17.359
+        },
+        {
+          "text": "e",
+          "start": 17.539,
+          "end": 17.579
+        },
+        {
+          "text": "vuole",
+          "start": 17.619,
+          "end": 17.819
+        },
+        {
+          "text": "ricostruire",
+          "start": 17.859,
+          "end": 18.339
+        },
+        {
+          "text": "la",
+          "start": 18.399,
+          "end": 18.439
+        },
+        {
+          "text": "scena.",
+          "start": 18.479,
+          "end": 18.799
+        }
+      ]
+    },
+    {
+      "start": 19.419,
+      "end": 23.54,
+      "text": "Il guaio è che scene molto diverse possono produrre esattamente la stessa immagine.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 19.419,
+          "end": 19.499
+        },
+        {
+          "text": "guaio",
+          "start": 19.519,
+          "end": 19.739
+        },
+        {
+          "text": "è",
+          "start": 19.779,
+          "end": 19.819
+        },
+        {
+          "text": "che",
+          "start": 19.859,
+          "end": 19.939
+        },
+        {
+          "text": "scene",
+          "start": 20.019,
+          "end": 20.319
+        },
+        {
+          "text": "molto",
+          "start": 20.399,
+          "end": 20.719
+        },
+        {
+          "text": "diverse",
+          "start": 20.759,
+          "end": 21.179
+        },
+        {
+          "text": "possono",
+          "start": 21.239,
+          "end": 21.539
+        },
+        {
+          "text": "produrre",
+          "start": 21.559,
+          "end": 21.919
+        },
+        {
+          "text": "esattamente",
+          "start": 22.079,
+          "end": 22.699
+        },
+        {
+          "text": "la",
+          "start": 22.739,
+          "end": 22.799
+        },
+        {
+          "text": "stessa",
+          "start": 22.819,
+          "end": 23.059
+        },
+        {
+          "text": "immagine.",
+          "start": 23.119,
+          "end": 23.54
+        }
+      ]
+    },
+    {
+      "start": 24.5,
+      "end": 26.22,
+      "text": "Hadamard ci dà la definizione precisa.",
+      "words": [
+        {
+          "text": "Hadamard",
+          "start": 24.5,
+          "end": 24.9
+        },
+        {
+          "text": "ci",
+          "start": 24.96,
+          "end": 25.06
+        },
+        {
+          "text": "dà",
+          "start": 25.1,
+          "end": 25.16
+        },
+        {
+          "text": "la",
+          "start": 25.22,
+          "end": 25.28
+        },
+        {
+          "text": "definizione",
+          "start": 25.3,
+          "end": 25.76
+        },
+        {
+          "text": "precisa.",
+          "start": 25.8,
+          "end": 26.22
+        }
+      ]
+    },
+    {
+      "start": 26.7,
+      "end": 28.92,
+      "text": "Un problema è ben posto se valgono tre cose:",
+      "words": [
+        {
+          "text": "Un",
+          "start": 26.7,
+          "end": 26.78
+        },
+        {
+          "text": "problema",
+          "start": 26.82,
+          "end": 27.16
+        },
+        {
+          "text": "è",
+          "start": 27.24,
+          "end": 27.28
+        },
+        {
+          "text": "ben",
+          "start": 27.38,
+          "end": 27.54
+        },
+        {
+          "text": "posto",
+          "start": 27.64,
+          "end": 27.96
+        },
+        {
+          "text": "se",
+          "start": 28.02,
+          "end": 28.1
+        },
+        {
+          "text": "valgono",
+          "start": 28.12,
+          "end": 28.44
+        },
+        {
+          "text": "tre",
+          "start": 28.48,
+          "end": 28.6
+        },
+        {
+          "text": "cose:",
+          "start": 28.66,
+          "end": 28.92
+        }
+      ]
+    },
+    {
+      "start": 29.5,
+      "end": 32.281,
+      "text": "la soluzione esiste, la soluzione è unica,",
+      "words": [
+        {
+          "text": "la",
+          "start": 29.5,
+          "end": 29.58
+        },
+        {
+          "text": "soluzione",
+          "start": 29.62,
+          "end": 30.061
+        },
+        {
+          "text": "esiste,",
+          "start": 30.121,
+          "end": 30.461
+        },
+        {
+          "text": "la",
+          "start": 31.041,
+          "end": 31.101
+        },
+        {
+          "text": "soluzione",
+          "start": 31.141,
+          "end": 31.621
+        },
+        {
+          "text": "è",
+          "start": 31.781,
+          "end": 31.821
+        },
+        {
+          "text": "unica,",
+          "start": 31.941,
+          "end": 32.281
+        }
+      ]
+    },
+    {
+      "start": 32.861,
+      "end": 36.962,
+      "text": "e la soluzione è stabile, cioè un piccolo disturbo nei dati la sposta solo di",
+      "words": [
+        {
+          "text": "e",
+          "start": 32.861,
+          "end": 32.901
+        },
+        {
+          "text": "la",
+          "start": 32.941,
+          "end": 33.001
+        },
+        {
+          "text": "soluzione",
+          "start": 33.041,
+          "end": 33.461
+        },
+        {
+          "text": "è",
+          "start": 33.561,
+          "end": 33.601
+        },
+        {
+          "text": "stabile,",
+          "start": 33.681,
+          "end": 34.141
+        },
+        {
+          "text": "cioè",
+          "start": 34.541,
+          "end": 34.681
+        },
+        {
+          "text": "un",
+          "start": 34.721,
+          "end": 34.821
+        },
+        {
+          "text": "piccolo",
+          "start": 34.941,
+          "end": 35.341
+        },
+        {
+          "text": "disturbo",
+          "start": 35.381,
+          "end": 35.781
+        },
+        {
+          "text": "nei",
+          "start": 35.821,
+          "end": 35.941
+        },
+        {
+          "text": "dati",
+          "start": 35.961,
+          "end": 36.201
+        },
+        {
+          "text": "la",
+          "start": 36.262,
+          "end": 36.322
+        },
+        {
+          "text": "sposta",
+          "start": 36.342,
+          "end": 36.642
+        },
+        {
+          "text": "solo",
+          "start": 36.702,
+          "end": 36.882
+        },
+        {
+          "text": "di",
+          "start": 36.902,
+          "end": 36.962
+        }
+      ]
+    },
+    {
+      "start": 37.002,
+      "end": 37.262,
+      "text": "poco.",
+      "words": [
+        {
+          "text": "poco.",
+          "start": 37.002,
+          "end": 37.262
+        }
+      ]
+    },
+    {
+      "start": 38.222,
+      "end": 39.962,
+      "text": "La visione viola soprattutto l'unicità,",
+      "words": [
+        {
+          "text": "La",
+          "start": 38.222,
+          "end": 38.282
+        },
+        {
+          "text": "visione",
+          "start": 38.322,
+          "end": 38.642
+        },
+        {
+          "text": "viola",
+          "start": 38.682,
+          "end": 38.922
+        },
+        {
+          "text": "soprattutto",
+          "start": 38.982,
+          "end": 39.382
+        },
+        {
+          "text": "l'unicità,",
+          "start": 39.482,
+          "end": 39.962
+        }
+      ]
+    },
+    {
+      "start": 40.562,
+      "end": 41.822,
+      "text": "e spesso anche la stabilità:",
+      "words": [
+        {
+          "text": "e",
+          "start": 40.562,
+          "end": 40.602
+        },
+        {
+          "text": "spesso",
+          "start": 40.642,
+          "end": 40.882
+        },
+        {
+          "text": "anche",
+          "start": 40.942,
+          "end": 41.102
+        },
+        {
+          "text": "la",
+          "start": 41.162,
+          "end": 41.222
+        },
+        {
+          "text": "stabilità:",
+          "start": 41.282,
+          "end": 41.822
+        }
+      ]
+    },
+    {
+      "start": 42.442,
+      "end": 44.683,
+      "text": "un po' di rumore, e la ricostruzione esplode.",
+      "words": [
+        {
+          "text": "un",
+          "start": 42.442,
+          "end": 42.522
+        },
+        {
+          "text": "po'",
+          "start": 42.563,
+          "end": 42.623
+        },
+        {
+          "text": "di",
+          "start": 42.683,
+          "end": 42.743
+        },
+        {
+          "text": "rumore,",
+          "start": 42.803,
+          "end": 43.123
+        },
+        {
+          "text": "e",
+          "start": 43.243,
+          "end": 43.283
+        },
+        {
+          "text": "la",
+          "start": 43.323,
+          "end": 43.363
+        },
+        {
+          "text": "ricostruzione",
+          "start": 43.403,
+          "end": 44.043
+        },
+        {
+          "text": "esplode.",
+          "start": 44.183,
+          "end": 44.683
+        }
+      ]
+    },
+    {
+      "start": 45.803,
+      "end": 46.443,
+      "text": "Come se ne esce?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 45.803,
+          "end": 45.963
+        },
+        {
+          "text": "se",
+          "start": 46.003,
+          "end": 46.063
+        },
+        {
+          "text": "ne",
+          "start": 46.103,
+          "end": 46.143
+        },
+        {
+          "text": "esce?",
+          "start": 46.223,
+          "end": 46.443
+        }
+      ]
+    },
+    {
+      "start": 47.263,
+      "end": 50.824,
+      "text": "Con un prior, una conoscenza che avevi già prima di guardare i dati.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 47.263,
+          "end": 47.403
+        },
+        {
+          "text": "un",
+          "start": 47.443,
+          "end": 47.523
+        },
+        {
+          "text": "prior,",
+          "start": 47.603,
+          "end": 48.083
+        },
+        {
+          "text": "una",
+          "start": 48.463,
+          "end": 48.583
+        },
+        {
+          "text": "conoscenza",
+          "start": 48.623,
+          "end": 49.124
+        },
+        {
+          "text": "che",
+          "start": 49.164,
+          "end": 49.224
+        },
+        {
+          "text": "avevi",
+          "start": 49.264,
+          "end": 49.464
+        },
+        {
+          "text": "già",
+          "start": 49.584,
+          "end": 49.684
+        },
+        {
+          "text": "prima",
+          "start": 49.804,
+          "end": 50.044
+        },
+        {
+          "text": "di",
+          "start": 50.084,
+          "end": 50.144
+        },
+        {
+          "text": "guardare",
+          "start": 50.184,
+          "end": 50.504
+        },
+        {
+          "text": "i",
+          "start": 50.524,
+          "end": 50.564
+        },
+        {
+          "text": "dati.",
+          "start": 50.564,
+          "end": 50.824
+        }
+      ]
+    },
+    {
+      "start": 51.564,
+      "end": 53.784,
+      "text": "Per esempio: gli oggetti di solito sono lisci,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 51.564,
+          "end": 51.664
+        },
+        {
+          "text": "esempio:",
+          "start": 51.704,
+          "end": 52.064
+        },
+        {
+          "text": "gli",
+          "start": 52.224,
+          "end": 52.344
+        },
+        {
+          "text": "oggetti",
+          "start": 52.384,
+          "end": 52.784
+        },
+        {
+          "text": "di",
+          "start": 52.844,
+          "end": 52.904
+        },
+        {
+          "text": "solito",
+          "start": 52.944,
+          "end": 53.244
+        },
+        {
+          "text": "sono",
+          "start": 53.284,
+          "end": 53.444
+        },
+        {
+          "text": "lisci,",
+          "start": 53.484,
+          "end": 53.784
+        }
+      ]
+    },
+    {
+      "start": 54.344,
+      "end": 55.885,
+      "text": "la luce di solito viene dall'alto.",
+      "words": [
+        {
+          "text": "la",
+          "start": 54.344,
+          "end": 54.404
+        },
+        {
+          "text": "luce",
+          "start": 54.444,
+          "end": 54.724
+        },
+        {
+          "text": "di",
+          "start": 54.804,
+          "end": 54.844
+        },
+        {
+          "text": "solito",
+          "start": 54.904,
+          "end": 55.224
+        },
+        {
+          "text": "viene",
+          "start": 55.244,
+          "end": 55.425
+        },
+        {
+          "text": "dall'alto.",
+          "start": 55.465,
+          "end": 55.885
+        }
+      ]
+    },
+    {
+      "start": 56.765,
+      "end": 60.305,
+      "text": "Il prior non aggiunge misure: sceglie la soluzione più plausibile.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 56.765,
+          "end": 56.845
+        },
+        {
+          "text": "prior",
+          "start": 56.885,
+          "end": 57.165
+        },
+        {
+          "text": "non",
+          "start": 57.225,
+          "end": 57.345
+        },
+        {
+          "text": "aggiunge",
+          "start": 57.365,
+          "end": 57.705
+        },
+        {
+          "text": "misure:",
+          "start": 57.785,
+          "end": 58.125
+        },
+        {
+          "text": "sceglie",
+          "start": 58.625,
+          "end": 58.885
+        },
+        {
+          "text": "la",
+          "start": 58.925,
+          "end": 58.985
+        },
+        {
+          "text": "soluzione",
+          "start": 59.045,
+          "end": 59.525
+        },
+        {
+          "text": "più",
+          "start": 59.565,
+          "end": 59.665
+        },
+        {
+          "text": "plausibile.",
+          "start": 59.725,
+          "end": 60.305
+        }
+      ]
+    },
+    {
+      "start": 60.925,
+      "end": 64.706,
+      "text": "Nel capitolo quattro lo vedremo diventare una formula, la regolarizzazione.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 60.925,
+          "end": 61.045
+        },
+        {
+          "text": "capitolo",
+          "start": 61.065,
+          "end": 61.405
+        },
+        {
+          "text": "quattro",
+          "start": 61.425,
+          "end": 61.746
+        },
+        {
+          "text": "lo",
+          "start": 61.826,
+          "end": 61.886
+        },
+        {
+          "text": "vedremo",
+          "start": 61.926,
+          "end": 62.186
+        },
+        {
+          "text": "diventare",
+          "start": 62.206,
+          "end": 62.566
+        },
+        {
+          "text": "una",
+          "start": 62.586,
+          "end": 62.686
+        },
+        {
+          "text": "formula,",
+          "start": 62.726,
+          "end": 63.126
+        },
+        {
+          "text": "la",
+          "start": 63.606,
+          "end": 63.666
+        },
+        {
+          "text": "regolarizzazione.",
+          "start": 63.806,
+          "end": 64.706
+        }
+      ]
+    }
+  ]
+}

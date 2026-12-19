@@ -1,0 +1,745 @@
+{
+  "duration": 48.766,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 2.6,
+      "text": "Scrivere la risposta perfetta è difficile.",
+      "words": [
+        {
+          "text": "Scrivere",
+          "start": 0.06,
+          "end": 0.44
+        },
+        {
+          "text": "la",
+          "start": 0.52,
+          "end": 0.58
+        },
+        {
+          "text": "risposta",
+          "start": 0.62,
+          "end": 1.0
+        },
+        {
+          "text": "perfetta",
+          "start": 1.04,
+          "end": 1.6
+        },
+        {
+          "text": "è",
+          "start": 1.94,
+          "end": 1.98
+        },
+        {
+          "text": "difficile.",
+          "start": 2.06,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "start": 3.22,
+      "end": 6.621,
+      "text": "Dire quale fra due è migliore è facile: lo fai ogni giorno,",
+      "words": [
+        {
+          "text": "Dire",
+          "start": 3.22,
+          "end": 3.42
+        },
+        {
+          "text": "quale",
+          "start": 3.48,
+          "end": 3.7
+        },
+        {
+          "text": "fra",
+          "start": 3.74,
+          "end": 3.84
+        },
+        {
+          "text": "due",
+          "start": 3.92,
+          "end": 4.101
+        },
+        {
+          "text": "è",
+          "start": 4.121,
+          "end": 4.1610000000000005
+        },
+        {
+          "text": "migliore",
+          "start": 4.201,
+          "end": 4.621
+        },
+        {
+          "text": "è",
+          "start": 4.881,
+          "end": 4.921
+        },
+        {
+          "text": "facile:",
+          "start": 4.961,
+          "end": 5.301
+        },
+        {
+          "text": "lo",
+          "start": 5.721,
+          "end": 5.781
+        },
+        {
+          "text": "fai",
+          "start": 5.821,
+          "end": 5.961
+        },
+        {
+          "text": "ogni",
+          "start": 6.021,
+          "end": 6.161
+        },
+        {
+          "text": "giorno,",
+          "start": 6.221,
+          "end": 6.621
+        }
+      ]
+    },
+    {
+      "start": 6.721,
+      "end": 8.341,
+      "text": "con i ristoranti, con i film.",
+      "words": [
+        {
+          "text": "con",
+          "start": 6.721,
+          "end": 6.841
+        },
+        {
+          "text": "i",
+          "start": 6.861,
+          "end": 6.901
+        },
+        {
+          "text": "ristoranti,",
+          "start": 6.941,
+          "end": 7.641
+        },
+        {
+          "text": "con",
+          "start": 7.801,
+          "end": 7.921
+        },
+        {
+          "text": "i",
+          "start": 7.941,
+          "end": 7.981
+        },
+        {
+          "text": "film.",
+          "start": 8.001,
+          "end": 8.341
+        }
+      ]
+    },
+    {
+      "start": 9.141,
+      "end": 11.501,
+      "text": "Il post-training sfrutta proprio questo.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 9.141,
+          "end": 9.241
+        },
+        {
+          "text": "post-training",
+          "start": 9.301,
+          "end": 10.121
+        },
+        {
+          "text": "sfrutta",
+          "start": 10.401,
+          "end": 10.761
+        },
+        {
+          "text": "proprio",
+          "start": 10.841,
+          "end": 11.141
+        },
+        {
+          "text": "questo.",
+          "start": 11.181,
+          "end": 11.501
+        }
+      ]
+    },
+    {
+      "start": 12.242,
+      "end": 16.462,
+      "text": "Un dato è un prompt con due risposte, una scelta e una scartata.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 12.242,
+          "end": 12.322
+        },
+        {
+          "text": "dato",
+          "start": 12.362,
+          "end": 12.622
+        },
+        {
+          "text": "è",
+          "start": 12.942,
+          "end": 12.982
+        },
+        {
+          "text": "un",
+          "start": 13.022,
+          "end": 13.102
+        },
+        {
+          "text": "prompt",
+          "start": 13.162,
+          "end": 13.442
+        },
+        {
+          "text": "con",
+          "start": 13.522,
+          "end": 13.662
+        },
+        {
+          "text": "due",
+          "start": 13.702,
+          "end": 13.822
+        },
+        {
+          "text": "risposte,",
+          "start": 13.842,
+          "end": 14.342
+        },
+        {
+          "text": "una",
+          "start": 14.762,
+          "end": 14.902
+        },
+        {
+          "text": "scelta",
+          "start": 14.962,
+          "end": 15.422
+        },
+        {
+          "text": "e",
+          "start": 15.702,
+          "end": 15.742
+        },
+        {
+          "text": "una",
+          "start": 15.782,
+          "end": 15.902
+        },
+        {
+          "text": "scartata.",
+          "start": 15.962,
+          "end": 16.462
+        }
+      ]
+    },
+    {
+      "start": 17.482,
+      "end": 21.383,
+      "text": "Se chiedi di mettere in classifica quattro risposte, ne ricavi sei coppie:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 17.482,
+          "end": 17.542
+        },
+        {
+          "text": "chiedi",
+          "start": 17.602,
+          "end": 17.822
+        },
+        {
+          "text": "di",
+          "start": 17.862,
+          "end": 17.902
+        },
+        {
+          "text": "mettere",
+          "start": 17.942,
+          "end": 18.202
+        },
+        {
+          "text": "in",
+          "start": 18.222,
+          "end": 18.262
+        },
+        {
+          "text": "classifica",
+          "start": 18.302,
+          "end": 18.782
+        },
+        {
+          "text": "quattro",
+          "start": 18.922,
+          "end": 19.282
+        },
+        {
+          "text": "risposte,",
+          "start": 19.342,
+          "end": 19.963
+        },
+        {
+          "text": "ne",
+          "start": 20.323,
+          "end": 20.383
+        },
+        {
+          "text": "ricavi",
+          "start": 20.443,
+          "end": 20.723
+        },
+        {
+          "text": "sei",
+          "start": 20.843,
+          "end": 20.983
+        },
+        {
+          "text": "coppie:",
+          "start": 21.023,
+          "end": 21.383
+        }
+      ]
+    },
+    {
+      "start": 21.903,
+      "end": 23.423,
+      "text": "ognuna contro ogni altra.",
+      "words": [
+        {
+          "text": "ognuna",
+          "start": 21.903,
+          "end": 22.363
+        },
+        {
+          "text": "contro",
+          "start": 22.523,
+          "end": 22.843
+        },
+        {
+          "text": "ogni",
+          "start": 22.903,
+          "end": 23.043
+        },
+        {
+          "text": "altra.",
+          "start": 23.143,
+          "end": 23.423
+        }
+      ]
+    },
+    {
+      "start": 24.103,
+      "end": 28.044,
+      "text": "Se chiedi solo la migliore, ne ricavi tre: la vincitrice contro le altre,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 24.103,
+          "end": 24.183
+        },
+        {
+          "text": "chiedi",
+          "start": 24.223,
+          "end": 24.423
+        },
+        {
+          "text": "solo",
+          "start": 24.483,
+          "end": 24.663
+        },
+        {
+          "text": "la",
+          "start": 24.723,
+          "end": 24.763
+        },
+        {
+          "text": "migliore,",
+          "start": 24.803,
+          "end": 25.203
+        },
+        {
+          "text": "ne",
+          "start": 25.403,
+          "end": 25.463
+        },
+        {
+          "text": "ricavi",
+          "start": 25.503,
+          "end": 25.763
+        },
+        {
+          "text": "tre:",
+          "start": 25.803,
+          "end": 25.903
+        },
+        {
+          "text": "la",
+          "start": 26.423,
+          "end": 26.483
+        },
+        {
+          "text": "vincitrice",
+          "start": 26.523,
+          "end": 27.103
+        },
+        {
+          "text": "contro",
+          "start": 27.303,
+          "end": 27.583
+        },
+        {
+          "text": "le",
+          "start": 27.643,
+          "end": 27.703
+        },
+        {
+          "text": "altre,",
+          "start": 27.763,
+          "end": 28.044
+        }
+      ]
+    },
+    {
+      "start": 28.564,
+      "end": 30.584,
+      "text": "ma fra le perdenti non sai nulla.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 28.564,
+          "end": 28.644
+        },
+        {
+          "text": "fra",
+          "start": 28.844,
+          "end": 28.964
+        },
+        {
+          "text": "le",
+          "start": 29.044,
+          "end": 29.104
+        },
+        {
+          "text": "perdenti",
+          "start": 29.124,
+          "end": 29.764
+        },
+        {
+          "text": "non",
+          "start": 29.944,
+          "end": 30.104
+        },
+        {
+          "text": "sai",
+          "start": 30.164,
+          "end": 30.304
+        },
+        {
+          "text": "nulla.",
+          "start": 30.324,
+          "end": 30.584
+        }
+      ]
+    },
+    {
+      "start": 31.404,
+      "end": 32.444,
+      "text": "Da chi arrivano i giudizi?",
+      "words": [
+        {
+          "text": "Da",
+          "start": 31.404,
+          "end": 31.484
+        },
+        {
+          "text": "chi",
+          "start": 31.524,
+          "end": 31.584
+        },
+        {
+          "text": "arrivano",
+          "start": 31.644,
+          "end": 31.984
+        },
+        {
+          "text": "i",
+          "start": 32.024,
+          "end": 32.064
+        },
+        {
+          "text": "giudizi?",
+          "start": 32.064,
+          "end": 32.444
+        }
+      ]
+    },
+    {
+      "start": 33.104,
+      "end": 34.404,
+      "text": "Da persone istruite apposta.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 33.104,
+          "end": 33.184
+        },
+        {
+          "text": "persone",
+          "start": 33.224,
+          "end": 33.564
+        },
+        {
+          "text": "istruite",
+          "start": 33.624,
+          "end": 34.004
+        },
+        {
+          "text": "apposta.",
+          "start": 34.024,
+          "end": 34.404
+        }
+      ]
+    },
+    {
+      "start": 35.024,
+      "end": 37.605,
+      "text": "Dai voti sui forum, che sono classifiche già fatte.",
+      "words": [
+        {
+          "text": "Dai",
+          "start": 35.024,
+          "end": 35.164
+        },
+        {
+          "text": "voti",
+          "start": 35.204,
+          "end": 35.424
+        },
+        {
+          "text": "sui",
+          "start": 35.484,
+          "end": 35.624
+        },
+        {
+          "text": "forum,",
+          "start": 35.664,
+          "end": 36.005
+        },
+        {
+          "text": "che",
+          "start": 36.265,
+          "end": 36.345
+        },
+        {
+          "text": "sono",
+          "start": 36.385,
+          "end": 36.585
+        },
+        {
+          "text": "classifiche",
+          "start": 36.665,
+          "end": 37.125
+        },
+        {
+          "text": "già",
+          "start": 37.185,
+          "end": 37.245
+        },
+        {
+          "text": "fatte.",
+          "start": 37.305,
+          "end": 37.605
+        }
+      ]
+    },
+    {
+      "start": 38.185,
+      "end": 41.645,
+      "text": "O da un altro modello, che è veloce ma porta con sé i suoi gusti.",
+      "words": [
+        {
+          "text": "O",
+          "start": 38.185,
+          "end": 38.225
+        },
+        {
+          "text": "da",
+          "start": 38.345,
+          "end": 38.405
+        },
+        {
+          "text": "un",
+          "start": 38.445,
+          "end": 38.525
+        },
+        {
+          "text": "altro",
+          "start": 38.565,
+          "end": 38.785
+        },
+        {
+          "text": "modello,",
+          "start": 38.825,
+          "end": 39.245
+        },
+        {
+          "text": "che",
+          "start": 39.485,
+          "end": 39.565
+        },
+        {
+          "text": "è",
+          "start": 39.605,
+          "end": 39.645
+        },
+        {
+          "text": "veloce",
+          "start": 39.685,
+          "end": 40.105
+        },
+        {
+          "text": "ma",
+          "start": 40.185,
+          "end": 40.245
+        },
+        {
+          "text": "porta",
+          "start": 40.325,
+          "end": 40.605
+        },
+        {
+          "text": "con",
+          "start": 40.665,
+          "end": 40.785
+        },
+        {
+          "text": "sé",
+          "start": 40.885,
+          "end": 40.965
+        },
+        {
+          "text": "i",
+          "start": 41.065,
+          "end": 41.105
+        },
+        {
+          "text": "suoi",
+          "start": 41.125,
+          "end": 41.285
+        },
+        {
+          "text": "gusti.",
+          "start": 41.305,
+          "end": 41.645
+        }
+      ]
+    },
+    {
+      "start": 42.405,
+      "end": 46.106,
+      "text": "Tieni a mente una cosa: qui non impariamo che cosa è vero.",
+      "words": [
+        {
+          "text": "Tieni",
+          "start": 42.405,
+          "end": 42.605
+        },
+        {
+          "text": "a",
+          "start": 42.645,
+          "end": 42.685
+        },
+        {
+          "text": "mente",
+          "start": 42.725,
+          "end": 42.945
+        },
+        {
+          "text": "una",
+          "start": 42.985,
+          "end": 43.085
+        },
+        {
+          "text": "cosa:",
+          "start": 43.125,
+          "end": 43.385
+        },
+        {
+          "text": "qui",
+          "start": 43.805,
+          "end": 43.966
+        },
+        {
+          "text": "non",
+          "start": 44.226,
+          "end": 44.386
+        },
+        {
+          "text": "impariamo",
+          "start": 44.446,
+          "end": 45.086
+        },
+        {
+          "text": "che",
+          "start": 45.186,
+          "end": 45.286
+        },
+        {
+          "text": "cosa",
+          "start": 45.406,
+          "end": 45.686
+        },
+        {
+          "text": "è",
+          "start": 45.726,
+          "end": 45.766
+        },
+        {
+          "text": "vero.",
+          "start": 45.826,
+          "end": 46.106
+        }
+      ]
+    },
+    {
+      "start": 46.726,
+      "end": 48.266,
+      "text": "Impariamo che cosa piace.",
+      "words": [
+        {
+          "text": "Impariamo",
+          "start": 46.726,
+          "end": 47.226
+        },
+        {
+          "text": "che",
+          "start": 47.406,
+          "end": 47.506
+        },
+        {
+          "text": "cosa",
+          "start": 47.646,
+          "end": 47.906
+        },
+        {
+          "text": "piace.",
+          "start": 47.966,
+          "end": 48.266
+        }
+      ]
+    }
+  ]
+}

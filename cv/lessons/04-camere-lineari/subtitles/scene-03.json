@@ -1,0 +1,850 @@
+{
+  "duration": 57.985,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 2.44,
+      "text": "Come si torna dalla misura alla scena?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 0.08,
+          "end": 0.28
+        },
+        {
+          "text": "si",
+          "start": 0.36,
+          "end": 0.44
+        },
+        {
+          "text": "torna",
+          "start": 0.5,
+          "end": 0.88
+        },
+        {
+          "text": "dalla",
+          "start": 1.02,
+          "end": 1.28
+        },
+        {
+          "text": "misura",
+          "start": 1.32,
+          "end": 1.74
+        },
+        {
+          "text": "alla",
+          "start": 1.92,
+          "end": 2.1
+        },
+        {
+          "text": "scena?",
+          "start": 2.14,
+          "end": 2.44
+        }
+      ]
+    },
+    {
+      "start": 3.14,
+      "end": 6.521,
+      "text": "Se la matrice è quadrata e invertibile, la risposta sembra ovvia:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 3.14,
+          "end": 3.22
+        },
+        {
+          "text": "la",
+          "start": 3.28,
+          "end": 3.34
+        },
+        {
+          "text": "matrice",
+          "start": 3.38,
+          "end": 3.74
+        },
+        {
+          "text": "è",
+          "start": 3.8,
+          "end": 3.84
+        },
+        {
+          "text": "quadrata",
+          "start": 3.88,
+          "end": 4.34
+        },
+        {
+          "text": "e",
+          "start": 4.36,
+          "end": 4.4
+        },
+        {
+          "text": "invertibile,",
+          "start": 4.44,
+          "end": 5.18
+        },
+        {
+          "text": "la",
+          "start": 5.42,
+          "end": 5.5
+        },
+        {
+          "text": "risposta",
+          "start": 5.54,
+          "end": 5.961
+        },
+        {
+          "text": "sembra",
+          "start": 6.001,
+          "end": 6.221
+        },
+        {
+          "text": "ovvia:",
+          "start": 6.301,
+          "end": 6.521
+        }
+      ]
+    },
+    {
+      "start": 6.901,
+      "end": 7.941,
+      "text": "si applica l'inversa.",
+      "words": [
+        {
+          "text": "si",
+          "start": 6.901,
+          "end": 6.961
+        },
+        {
+          "text": "applica",
+          "start": 7.041,
+          "end": 7.421
+        },
+        {
+          "text": "l'inversa.",
+          "start": 7.461,
+          "end": 7.941
+        }
+      ]
+    },
+    {
+      "start": 8.581,
+      "end": 11.541,
+      "text": "Prendiamo una camera con due pixel che si mescolano molto,",
+      "words": [
+        {
+          "text": "Prendiamo",
+          "start": 8.581,
+          "end": 8.961
+        },
+        {
+          "text": "una",
+          "start": 9.021,
+          "end": 9.141
+        },
+        {
+          "text": "camera",
+          "start": 9.181,
+          "end": 9.501
+        },
+        {
+          "text": "con",
+          "start": 9.581,
+          "end": 9.721
+        },
+        {
+          "text": "due",
+          "start": 9.821,
+          "end": 10.021
+        },
+        {
+          "text": "pixel",
+          "start": 10.081,
+          "end": 10.441
+        },
+        {
+          "text": "che",
+          "start": 10.501,
+          "end": 10.601
+        },
+        {
+          "text": "si",
+          "start": 10.661,
+          "end": 10.741
+        },
+        {
+          "text": "mescolano",
+          "start": 10.781,
+          "end": 11.221
+        },
+        {
+          "text": "molto,",
+          "start": 11.261,
+          "end": 11.541
+        }
+      ]
+    },
+    {
+      "start": 11.941,
+      "end": 13.721,
+      "text": "uno e zero virgola nove.",
+      "words": [
+        {
+          "text": "uno",
+          "start": 11.941,
+          "end": 12.201
+        },
+        {
+          "text": "e",
+          "start": 12.701,
+          "end": 12.741
+        },
+        {
+          "text": "zero",
+          "start": 12.921,
+          "end": 13.101
+        },
+        {
+          "text": "virgola",
+          "start": 13.141,
+          "end": 13.441
+        },
+        {
+          "text": "nove.",
+          "start": 13.481,
+          "end": 13.721
+        }
+      ]
+    },
+    {
+      "start": 14.421,
+      "end": 18.382,
+      "text": "L'inversa esiste, ma guardala: numeri grandi e segni alternati.",
+      "words": [
+        {
+          "text": "L'inversa",
+          "start": 14.421,
+          "end": 14.801
+        },
+        {
+          "text": "esiste,",
+          "start": 14.841,
+          "end": 15.201
+        },
+        {
+          "text": "ma",
+          "start": 15.561,
+          "end": 15.641
+        },
+        {
+          "text": "guardala:",
+          "start": 15.701,
+          "end": 16.141
+        },
+        {
+          "text": "numeri",
+          "start": 16.521,
+          "end": 16.841
+        },
+        {
+          "text": "grandi",
+          "start": 16.881,
+          "end": 17.262
+        },
+        {
+          "text": "e",
+          "start": 17.522,
+          "end": 17.562
+        },
+        {
+          "text": "segni",
+          "start": 17.642,
+          "end": 17.862
+        },
+        {
+          "text": "alternati.",
+          "start": 17.902,
+          "end": 18.382
+        }
+      ]
+    },
+    {
+      "start": 19.222,
+      "end": 22.302,
+      "text": "Senza rumore tutto funziona, e ritroviamo la scena vera:",
+      "words": [
+        {
+          "text": "Senza",
+          "start": 19.222,
+          "end": 19.522
+        },
+        {
+          "text": "rumore",
+          "start": 19.582,
+          "end": 19.942
+        },
+        {
+          "text": "tutto",
+          "start": 20.122,
+          "end": 20.362
+        },
+        {
+          "text": "funziona,",
+          "start": 20.422,
+          "end": 20.842
+        },
+        {
+          "text": "e",
+          "start": 21.122,
+          "end": 21.162
+        },
+        {
+          "text": "ritroviamo",
+          "start": 21.282,
+          "end": 21.722
+        },
+        {
+          "text": "la",
+          "start": 21.782,
+          "end": 21.842
+        },
+        {
+          "text": "scena",
+          "start": 21.842,
+          "end": 22.062
+        },
+        {
+          "text": "vera:",
+          "start": 22.102,
+          "end": 22.302
+        }
+      ]
+    },
+    {
+      "start": 22.742,
+      "end": 23.222,
+      "text": "uno, due.",
+      "words": [
+        {
+          "text": "uno,",
+          "start": 22.742,
+          "end": 22.942
+        },
+        {
+          "text": "due.",
+          "start": 23.042,
+          "end": 23.222
+        }
+      ]
+    },
+    {
+      "start": 24.162,
+      "end": 27.442,
+      "text": "Ora aggiungiamo un errore di un decimo, circa il tre per cento.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 24.162,
+          "end": 24.302
+        },
+        {
+          "text": "aggiungiamo",
+          "start": 24.422,
+          "end": 24.942
+        },
+        {
+          "text": "un",
+          "start": 25.002,
+          "end": 25.082
+        },
+        {
+          "text": "errore",
+          "start": 25.122,
+          "end": 25.442
+        },
+        {
+          "text": "di",
+          "start": 25.522,
+          "end": 25.582
+        },
+        {
+          "text": "un",
+          "start": 25.662,
+          "end": 25.762
+        },
+        {
+          "text": "decimo,",
+          "start": 25.842,
+          "end": 26.262
+        },
+        {
+          "text": "circa",
+          "start": 26.422,
+          "end": 26.682
+        },
+        {
+          "text": "il",
+          "start": 26.722,
+          "end": 26.762
+        },
+        {
+          "text": "tre",
+          "start": 26.782,
+          "end": 26.882
+        },
+        {
+          "text": "per",
+          "start": 26.922,
+          "end": 27.042
+        },
+        {
+          "text": "cento.",
+          "start": 27.102,
+          "end": 27.442
+        }
+      ]
+    },
+    {
+      "start": 28.182,
+      "end": 30.123,
+      "text": "La ricostruzione diventa due, uno.",
+      "words": [
+        {
+          "text": "La",
+          "start": 28.182,
+          "end": 28.242
+        },
+        {
+          "text": "ricostruzione",
+          "start": 28.262,
+          "end": 28.823
+        },
+        {
+          "text": "diventa",
+          "start": 28.863,
+          "end": 29.203
+        },
+        {
+          "text": "due,",
+          "start": 29.403,
+          "end": 29.663
+        },
+        {
+          "text": "uno.",
+          "start": 29.923,
+          "end": 30.123
+        }
+      ]
+    },
+    {
+      "start": 30.843,
+      "end": 32.163,
+      "text": "I due pixel si sono scambiati.",
+      "words": [
+        {
+          "text": "I",
+          "start": 30.843,
+          "end": 30.883
+        },
+        {
+          "text": "due",
+          "start": 30.923,
+          "end": 31.043
+        },
+        {
+          "text": "pixel",
+          "start": 31.063,
+          "end": 31.383
+        },
+        {
+          "text": "si",
+          "start": 31.443,
+          "end": 31.503
+        },
+        {
+          "text": "sono",
+          "start": 31.543,
+          "end": 31.683
+        },
+        {
+          "text": "scambiati.",
+          "start": 31.723,
+          "end": 32.163
+        }
+      ]
+    },
+    {
+      "start": 32.803,
+      "end": 33.023,
+      "text": "Perché?",
+      "words": [
+        {
+          "text": "Perché?",
+          "start": 32.803,
+          "end": 33.023
+        }
+      ]
+    },
+    {
+      "start": 33.643,
+      "end": 34.883,
+      "text": "Guardiamo gli autovalori.",
+      "words": [
+        {
+          "text": "Guardiamo",
+          "start": 33.643,
+          "end": 34.003
+        },
+        {
+          "text": "gli",
+          "start": 34.083,
+          "end": 34.203
+        },
+        {
+          "text": "autovalori.",
+          "start": 34.263,
+          "end": 34.883
+        }
+      ]
+    },
+    {
+      "start": 35.543,
+      "end": 39.323,
+      "text": "Nella direzione della media la camera moltiplica per uno virgola nove,",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 35.543,
+          "end": 35.743
+        },
+        {
+          "text": "direzione",
+          "start": 35.803,
+          "end": 36.243
+        },
+        {
+          "text": "della",
+          "start": 36.283,
+          "end": 36.463
+        },
+        {
+          "text": "media",
+          "start": 36.523,
+          "end": 36.843
+        },
+        {
+          "text": "la",
+          "start": 37.023,
+          "end": 37.103
+        },
+        {
+          "text": "camera",
+          "start": 37.163,
+          "end": 37.463
+        },
+        {
+          "text": "moltiplica",
+          "start": 37.503,
+          "end": 38.003
+        },
+        {
+          "text": "per",
+          "start": 38.083,
+          "end": 38.243
+        },
+        {
+          "text": "uno",
+          "start": 38.443,
+          "end": 38.643
+        },
+        {
+          "text": "virgola",
+          "start": 38.703,
+          "end": 39.023
+        },
+        {
+          "text": "nove,",
+          "start": 39.063,
+          "end": 39.323
+        }
+      ]
+    },
+    {
+      "start": 39.423,
+      "end": 40.644,
+      "text": "quindi la media passa bene.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 39.423,
+          "end": 39.643
+        },
+        {
+          "text": "la",
+          "start": 39.783,
+          "end": 39.863
+        },
+        {
+          "text": "media",
+          "start": 39.903,
+          "end": 40.123
+        },
+        {
+          "text": "passa",
+          "start": 40.143,
+          "end": 40.384
+        },
+        {
+          "text": "bene.",
+          "start": 40.424,
+          "end": 40.644
+        }
+      ]
+    },
+    {
+      "start": 41.304,
+      "end": 44.604,
+      "text": "Nella direzione della differenza moltiplica per zero virgola uno,",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 41.304,
+          "end": 41.524
+        },
+        {
+          "text": "direzione",
+          "start": 41.584,
+          "end": 42.024
+        },
+        {
+          "text": "della",
+          "start": 42.084,
+          "end": 42.264
+        },
+        {
+          "text": "differenza",
+          "start": 42.324,
+          "end": 42.924
+        },
+        {
+          "text": "moltiplica",
+          "start": 42.984,
+          "end": 43.444
+        },
+        {
+          "text": "per",
+          "start": 43.504,
+          "end": 43.624
+        },
+        {
+          "text": "zero",
+          "start": 43.744,
+          "end": 43.984
+        },
+        {
+          "text": "virgola",
+          "start": 44.024,
+          "end": 44.364
+        },
+        {
+          "text": "uno,",
+          "start": 44.444,
+          "end": 44.604
+        }
+      ]
+    },
+    {
+      "start": 44.864,
+      "end": 46.044,
+      "text": "cioè quasi la cancella.",
+      "words": [
+        {
+          "text": "cioè",
+          "start": 44.864,
+          "end": 45.024
+        },
+        {
+          "text": "quasi",
+          "start": 45.084,
+          "end": 45.324
+        },
+        {
+          "text": "la",
+          "start": 45.364,
+          "end": 45.424
+        },
+        {
+          "text": "cancella.",
+          "start": 45.464,
+          "end": 46.044
+        }
+      ]
+    },
+    {
+      "start": 46.804,
+      "end": 51.004,
+      "text": "Invertire significa dividere per zero virgola uno: il segnale torna al suo posto,",
+      "words": [
+        {
+          "text": "Invertire",
+          "start": 46.804,
+          "end": 47.304
+        },
+        {
+          "text": "significa",
+          "start": 47.344,
+          "end": 47.764
+        },
+        {
+          "text": "dividere",
+          "start": 47.884,
+          "end": 48.384
+        },
+        {
+          "text": "per",
+          "start": 48.444,
+          "end": 48.564
+        },
+        {
+          "text": "zero",
+          "start": 48.664,
+          "end": 48.824
+        },
+        {
+          "text": "virgola",
+          "start": 48.844,
+          "end": 49.144
+        },
+        {
+          "text": "uno:",
+          "start": 49.224,
+          "end": 49.364
+        },
+        {
+          "text": "il",
+          "start": 49.804,
+          "end": 49.884
+        },
+        {
+          "text": "segnale",
+          "start": 49.924,
+          "end": 50.224
+        },
+        {
+          "text": "torna",
+          "start": 50.264,
+          "end": 50.464
+        },
+        {
+          "text": "al",
+          "start": 50.484,
+          "end": 50.564
+        },
+        {
+          "text": "suo",
+          "start": 50.584,
+          "end": 50.684
+        },
+        {
+          "text": "posto,",
+          "start": 50.704,
+          "end": 51.004
+        }
+      ]
+    },
+    {
+      "start": 51.224,
+      "end": 54.365,
+      "text": "ma il rumore in quella direzione viene moltiplicato per dieci.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 51.224,
+          "end": 51.284
+        },
+        {
+          "text": "il",
+          "start": 51.444,
+          "end": 51.544
+        },
+        {
+          "text": "rumore",
+          "start": 51.604,
+          "end": 51.965
+        },
+        {
+          "text": "in",
+          "start": 52.025,
+          "end": 52.085
+        },
+        {
+          "text": "quella",
+          "start": 52.125,
+          "end": 52.365
+        },
+        {
+          "text": "direzione",
+          "start": 52.385,
+          "end": 52.865
+        },
+        {
+          "text": "viene",
+          "start": 52.945,
+          "end": 53.165
+        },
+        {
+          "text": "moltiplicato",
+          "start": 53.245,
+          "end": 53.865
+        },
+        {
+          "text": "per",
+          "start": 53.905,
+          "end": 54.005
+        },
+        {
+          "text": "dieci.",
+          "start": 54.065,
+          "end": 54.365
+        }
+      ]
+    },
+    {
+      "start": 54.885,
+      "end": 57.485,
+      "text": "Questo si chiama problema mal condizionato.",
+      "words": [
+        {
+          "text": "Questo",
+          "start": 54.885,
+          "end": 55.145
+        },
+        {
+          "text": "si",
+          "start": 55.185,
+          "end": 55.245
+        },
+        {
+          "text": "chiama",
+          "start": 55.285,
+          "end": 55.565
+        },
+        {
+          "text": "problema",
+          "start": 55.765,
+          "end": 56.325
+        },
+        {
+          "text": "mal",
+          "start": 56.525,
+          "end": 56.685
+        },
+        {
+          "text": "condizionato.",
+          "start": 56.745,
+          "end": 57.485
+        }
+      ]
+    }
+  ]
+}

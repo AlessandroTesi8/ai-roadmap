@@ -1,0 +1,745 @@
+{
+  "duration": 46.302,
+  "segments": [
+    {
+      "start": 0.338,
+      "end": 1.418,
+      "text": "Ricapitoliamo il viaggio.",
+      "words": [
+        {
+          "text": "Ricapitoliamo",
+          "start": 0.338,
+          "end": 0.958
+        },
+        {
+          "text": "il",
+          "start": 0.998,
+          "end": 1.058
+        },
+        {
+          "text": "viaggio.",
+          "start": 1.078,
+          "end": 1.418
+        }
+      ]
+    },
+    {
+      "start": 2.198,
+      "end": 5.258,
+      "text": "Coppie di preferenze, un modello che impara a dare voti,",
+      "words": [
+        {
+          "text": "Coppie",
+          "start": 2.198,
+          "end": 2.498
+        },
+        {
+          "text": "di",
+          "start": 2.538,
+          "end": 2.598
+        },
+        {
+          "text": "preferenze,",
+          "start": 2.618,
+          "end": 3.198
+        },
+        {
+          "text": "un",
+          "start": 3.778,
+          "end": 3.878
+        },
+        {
+          "text": "modello",
+          "start": 3.938,
+          "end": 4.338
+        },
+        {
+          "text": "che",
+          "start": 4.378,
+          "end": 4.458
+        },
+        {
+          "text": "impara",
+          "start": 4.498,
+          "end": 4.718
+        },
+        {
+          "text": "a",
+          "start": 4.738,
+          "end": 4.7780000000000005
+        },
+        {
+          "text": "dare",
+          "start": 4.798,
+          "end": 4.958
+        },
+        {
+          "text": "voti,",
+          "start": 4.998,
+          "end": 5.258
+        }
+      ]
+    },
+    {
+      "start": 5.678,
+      "end": 7.538,
+      "text": "e un altro che impara a prenderne di alti.",
+      "words": [
+        {
+          "text": "e",
+          "start": 5.678,
+          "end": 5.718
+        },
+        {
+          "text": "un",
+          "start": 5.758,
+          "end": 5.818
+        },
+        {
+          "text": "altro",
+          "start": 5.858,
+          "end": 6.058
+        },
+        {
+          "text": "che",
+          "start": 6.098,
+          "end": 6.158
+        },
+        {
+          "text": "impara",
+          "start": 6.198,
+          "end": 6.458
+        },
+        {
+          "text": "a",
+          "start": 6.498,
+          "end": 6.538
+        },
+        {
+          "text": "prenderne",
+          "start": 6.578,
+          "end": 7.038
+        },
+        {
+          "text": "di",
+          "start": 7.078,
+          "end": 7.138
+        },
+        {
+          "text": "alti.",
+          "start": 7.238,
+          "end": 7.538
+        }
+      ]
+    },
+    {
+      "start": 8.458,
+      "end": 10.239,
+      "text": "C'è un bel modo di vedere quest'ultimo passo.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 8.458,
+          "end": 8.558
+        },
+        {
+          "text": "un",
+          "start": 8.578,
+          "end": 8.638
+        },
+        {
+          "text": "bel",
+          "start": 8.658,
+          "end": 8.778
+        },
+        {
+          "text": "modo",
+          "start": 8.818,
+          "end": 9.018
+        },
+        {
+          "text": "di",
+          "start": 9.058,
+          "end": 9.118
+        },
+        {
+          "text": "vedere",
+          "start": 9.138,
+          "end": 9.378
+        },
+        {
+          "text": "quest'ultimo",
+          "start": 9.398,
+          "end": 9.839
+        },
+        {
+          "text": "passo.",
+          "start": 9.899,
+          "end": 10.239
+        }
+      ]
+    },
+    {
+      "start": 11.079,
+      "end": 13.959,
+      "text": "Nel fine-tuning la risposta da imitare viene dai dati.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 11.079,
+          "end": 11.239
+        },
+        {
+          "text": "fine-tuning",
+          "start": 11.299,
+          "end": 12.019
+        },
+        {
+          "text": "la",
+          "start": 12.259,
+          "end": 12.299
+        },
+        {
+          "text": "risposta",
+          "start": 12.339,
+          "end": 12.699
+        },
+        {
+          "text": "da",
+          "start": 12.739,
+          "end": 12.779
+        },
+        {
+          "text": "imitare",
+          "start": 12.839,
+          "end": 13.199
+        },
+        {
+          "text": "viene",
+          "start": 13.319,
+          "end": 13.519
+        },
+        {
+          "text": "dai",
+          "start": 13.559,
+          "end": 13.679
+        },
+        {
+          "text": "dati.",
+          "start": 13.699,
+          "end": 13.959
+        }
+      ]
+    },
+    {
+      "start": 14.719,
+      "end": 18.679,
+      "text": "Qui il modello imita le proprie risposte, quelle che ha appena campionato.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 14.719,
+          "end": 14.839
+        },
+        {
+          "text": "il",
+          "start": 14.919,
+          "end": 14.999
+        },
+        {
+          "text": "modello",
+          "start": 15.019,
+          "end": 15.379
+        },
+        {
+          "text": "imita",
+          "start": 15.559,
+          "end": 15.859
+        },
+        {
+          "text": "le",
+          "start": 15.939,
+          "end": 15.999
+        },
+        {
+          "text": "proprie",
+          "start": 16.079,
+          "end": 16.539
+        },
+        {
+          "text": "risposte,",
+          "start": 16.579,
+          "end": 17.099
+        },
+        {
+          "text": "quelle",
+          "start": 17.479,
+          "end": 17.679
+        },
+        {
+          "text": "che",
+          "start": 17.699,
+          "end": 17.759
+        },
+        {
+          "text": "ha",
+          "start": 17.779,
+          "end": 17.839
+        },
+        {
+          "text": "appena",
+          "start": 17.859,
+          "end": 18.099
+        },
+        {
+          "text": "campionato.",
+          "start": 18.139,
+          "end": 18.679
+        }
+      ]
+    },
+    {
+      "start": 19.279,
+      "end": 22.22,
+      "text": "Solo che ognuna pesa quanto è stata migliore del previsto.",
+      "words": [
+        {
+          "text": "Solo",
+          "start": 19.279,
+          "end": 19.439
+        },
+        {
+          "text": "che",
+          "start": 19.479,
+          "end": 19.559
+        },
+        {
+          "text": "ognuna",
+          "start": 19.619,
+          "end": 19.94
+        },
+        {
+          "text": "pesa",
+          "start": 20.1,
+          "end": 20.32
+        },
+        {
+          "text": "quanto",
+          "start": 20.44,
+          "end": 20.78
+        },
+        {
+          "text": "è",
+          "start": 20.82,
+          "end": 20.86
+        },
+        {
+          "text": "stata",
+          "start": 20.86,
+          "end": 21.08
+        },
+        {
+          "text": "migliore",
+          "start": 21.18,
+          "end": 21.58
+        },
+        {
+          "text": "del",
+          "start": 21.62,
+          "end": 21.72
+        },
+        {
+          "text": "previsto.",
+          "start": 21.76,
+          "end": 22.22
+        }
+      ]
+    },
+    {
+      "start": 22.96,
+      "end": 25.74,
+      "text": "Se è stata peggiore, il peso è negativo: impara a non farlo più.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 22.96,
+          "end": 23.02
+        },
+        {
+          "text": "è",
+          "start": 23.04,
+          "end": 23.08
+        },
+        {
+          "text": "stata",
+          "start": 23.06,
+          "end": 23.26
+        },
+        {
+          "text": "peggiore,",
+          "start": 23.3,
+          "end": 23.62
+        },
+        {
+          "text": "il",
+          "start": 23.66,
+          "end": 23.72
+        },
+        {
+          "text": "peso",
+          "start": 23.74,
+          "end": 23.92
+        },
+        {
+          "text": "è",
+          "start": 23.96,
+          "end": 24.0
+        },
+        {
+          "text": "negativo:",
+          "start": 24.04,
+          "end": 24.44
+        },
+        {
+          "text": "impara",
+          "start": 24.82,
+          "end": 25.1
+        },
+        {
+          "text": "a",
+          "start": 25.12,
+          "end": 25.16
+        },
+        {
+          "text": "non",
+          "start": 25.2,
+          "end": 25.32
+        },
+        {
+          "text": "farlo",
+          "start": 25.36,
+          "end": 25.6
+        },
+        {
+          "text": "più.",
+          "start": 25.64,
+          "end": 25.74
+        }
+      ]
+    },
+    {
+      "start": 26.32,
+      "end": 29.66,
+      "text": "Si chiama REINFORCE, ed è SFT su sé stessi,",
+      "words": [
+        {
+          "text": "Si",
+          "start": 26.32,
+          "end": 26.38
+        },
+        {
+          "text": "chiama",
+          "start": 26.42,
+          "end": 26.62
+        },
+        {
+          "text": "REINFORCE,",
+          "start": 26.94,
+          "end": 27.64
+        },
+        {
+          "text": "ed",
+          "start": 28.04,
+          "end": 28.12
+        },
+        {
+          "text": "è",
+          "start": 28.16,
+          "end": 28.2
+        },
+        {
+          "text": "SFT",
+          "start": 28.48,
+          "end": 28.82
+        },
+        {
+          "text": "su",
+          "start": 28.94,
+          "end": 29.02
+        },
+        {
+          "text": "sé",
+          "start": 29.12,
+          "end": 29.2
+        },
+        {
+          "text": "stessi,",
+          "start": 29.28,
+          "end": 29.66
+        }
+      ]
+    },
+    {
+      "start": 29.78,
+      "end": 30.301,
+      "text": "con il voto.",
+      "words": [
+        {
+          "text": "con",
+          "start": 29.78,
+          "end": 29.92
+        },
+        {
+          "text": "il",
+          "start": 29.96,
+          "end": 30.04
+        },
+        {
+          "text": "voto.",
+          "start": 30.08,
+          "end": 30.301
+        }
+      ]
+    },
+    {
+      "start": 31.301,
+      "end": 32.521,
+      "text": "Ricorda però il punto debole:",
+      "words": [
+        {
+          "text": "Ricorda",
+          "start": 31.301,
+          "end": 31.641
+        },
+        {
+          "text": "però",
+          "start": 31.681,
+          "end": 31.821
+        },
+        {
+          "text": "il",
+          "start": 31.881,
+          "end": 31.941
+        },
+        {
+          "text": "punto",
+          "start": 31.961,
+          "end": 32.161
+        },
+        {
+          "text": "debole:",
+          "start": 32.201,
+          "end": 32.521
+        }
+      ]
+    },
+    {
+      "start": 33.101,
+      "end": 34.781,
+      "text": "il reward model non è la verità.",
+      "words": [
+        {
+          "text": "il",
+          "start": 33.101,
+          "end": 33.181
+        },
+        {
+          "text": "reward",
+          "start": 33.241,
+          "end": 33.521
+        },
+        {
+          "text": "model",
+          "start": 33.581,
+          "end": 33.841
+        },
+        {
+          "text": "non",
+          "start": 34.061,
+          "end": 34.221
+        },
+        {
+          "text": "è",
+          "start": 34.281,
+          "end": 34.321
+        },
+        {
+          "text": "la",
+          "start": 34.381,
+          "end": 34.441
+        },
+        {
+          "text": "verità.",
+          "start": 34.481,
+          "end": 34.781
+        }
+      ]
+    },
+    {
+      "start": 35.381,
+      "end": 38.301,
+      "text": "È un'approssimazione di ciò che piaceva a un gruppo di persone.",
+      "words": [
+        {
+          "text": "È",
+          "start": 35.381,
+          "end": 35.421
+        },
+        {
+          "text": "un'approssimazione",
+          "start": 35.461,
+          "end": 36.481
+        },
+        {
+          "text": "di",
+          "start": 36.521,
+          "end": 36.581
+        },
+        {
+          "text": "ciò",
+          "start": 36.621,
+          "end": 36.701
+        },
+        {
+          "text": "che",
+          "start": 36.741,
+          "end": 36.841
+        },
+        {
+          "text": "piaceva",
+          "start": 36.901,
+          "end": 37.281
+        },
+        {
+          "text": "a",
+          "start": 37.321,
+          "end": 37.361
+        },
+        {
+          "text": "un",
+          "start": 37.381,
+          "end": 37.441
+        },
+        {
+          "text": "gruppo",
+          "start": 37.481,
+          "end": 37.721
+        },
+        {
+          "text": "di",
+          "start": 37.761,
+          "end": 37.821
+        },
+        {
+          "text": "persone.",
+          "start": 37.861,
+          "end": 38.301
+        }
+      ]
+    },
+    {
+      "start": 38.961,
+      "end": 41.062,
+      "text": "E quattro modelli in memoria sono tanti.",
+      "words": [
+        {
+          "text": "E",
+          "start": 38.961,
+          "end": 39.001
+        },
+        {
+          "text": "quattro",
+          "start": 39.101,
+          "end": 39.421
+        },
+        {
+          "text": "modelli",
+          "start": 39.461,
+          "end": 39.841
+        },
+        {
+          "text": "in",
+          "start": 39.881,
+          "end": 39.921
+        },
+        {
+          "text": "memoria",
+          "start": 39.941,
+          "end": 40.361
+        },
+        {
+          "text": "sono",
+          "start": 40.481,
+          "end": 40.662
+        },
+        {
+          "text": "tanti.",
+          "start": 40.722,
+          "end": 41.062
+        }
+      ]
+    },
+    {
+      "start": 41.782,
+      "end": 45.802,
+      "text": "Nel prossimo capitolo scopriamo che il giudice, forse, si può licenziare.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 41.782,
+          "end": 41.902
+        },
+        {
+          "text": "prossimo",
+          "start": 41.922,
+          "end": 42.242
+        },
+        {
+          "text": "capitolo",
+          "start": 42.282,
+          "end": 42.682
+        },
+        {
+          "text": "scopriamo",
+          "start": 42.822,
+          "end": 43.182
+        },
+        {
+          "text": "che",
+          "start": 43.242,
+          "end": 43.322
+        },
+        {
+          "text": "il",
+          "start": 43.382,
+          "end": 43.442
+        },
+        {
+          "text": "giudice,",
+          "start": 43.502,
+          "end": 43.922
+        },
+        {
+          "text": "forse,",
+          "start": 44.122,
+          "end": 44.622
+        },
+        {
+          "text": "si",
+          "start": 45.002,
+          "end": 45.062
+        },
+        {
+          "text": "può",
+          "start": 45.122,
+          "end": 45.202
+        },
+        {
+          "text": "licenziare.",
+          "start": 45.282,
+          "end": 45.802
+        }
+      ]
+    }
+  ]
+}

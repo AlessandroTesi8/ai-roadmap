@@ -1,0 +1,945 @@
+{
+  "duration": 60.997,
+  "segments": [
+    {
+      "start": 0.788,
+      "end": 2.668,
+      "text": "Dalla formula escono tre conseguenze.",
+      "words": [
+        {
+          "text": "Dalla",
+          "start": 0.788,
+          "end": 0.968
+        },
+        {
+          "text": "formula",
+          "start": 1.008,
+          "end": 1.328
+        },
+        {
+          "text": "escono",
+          "start": 1.388,
+          "end": 1.628
+        },
+        {
+          "text": "tre",
+          "start": 1.748,
+          "end": 1.868
+        },
+        {
+          "text": "conseguenze.",
+          "start": 1.948,
+          "end": 2.668
+        }
+      ]
+    },
+    {
+      "start": 3.208,
+      "end": 4.228,
+      "text": "La prima la conosci già:",
+      "words": [
+        {
+          "text": "La",
+          "start": 3.208,
+          "end": 3.268
+        },
+        {
+          "text": "prima",
+          "start": 3.308,
+          "end": 3.528
+        },
+        {
+          "text": "la",
+          "start": 3.688,
+          "end": 3.748
+        },
+        {
+          "text": "conosci",
+          "start": 3.788,
+          "end": 4.088
+        },
+        {
+          "text": "già:",
+          "start": 4.148,
+          "end": 4.228
+        }
+      ]
+    },
+    {
+      "start": 4.788,
+      "end": 7.509,
+      "text": "se Z raddoppia, l'immagine si dimezza.",
+      "words": [
+        {
+          "text": "se",
+          "start": 4.788,
+          "end": 4.888
+        },
+        {
+          "text": "Z",
+          "start": 5.068,
+          "end": 5.108
+        },
+        {
+          "text": "raddoppia,",
+          "start": 5.388,
+          "end": 5.948
+        },
+        {
+          "text": "l'immagine",
+          "start": 6.249,
+          "end": 6.709
+        },
+        {
+          "text": "si",
+          "start": 6.869,
+          "end": 6.949
+        },
+        {
+          "text": "dimezza.",
+          "start": 7.009,
+          "end": 7.509
+        }
+      ]
+    },
+    {
+      "start": 8.109,
+      "end": 9.829,
+      "text": "Le cose lontane sembrano piccole.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 8.109,
+          "end": 8.189
+        },
+        {
+          "text": "cose",
+          "start": 8.209,
+          "end": 8.409
+        },
+        {
+          "text": "lontane",
+          "start": 8.509,
+          "end": 8.969
+        },
+        {
+          "text": "sembrano",
+          "start": 9.049,
+          "end": 9.389
+        },
+        {
+          "text": "piccole.",
+          "start": 9.429,
+          "end": 9.829
+        }
+      ]
+    },
+    {
+      "start": 10.449,
+      "end": 14.21,
+      "text": "La seconda: le rette parallele che si allontanano convergono.",
+      "words": [
+        {
+          "text": "La",
+          "start": 10.449,
+          "end": 10.509
+        },
+        {
+          "text": "seconda:",
+          "start": 10.549,
+          "end": 10.969
+        },
+        {
+          "text": "le",
+          "start": 11.529,
+          "end": 11.589
+        },
+        {
+          "text": "rette",
+          "start": 11.649,
+          "end": 11.849
+        },
+        {
+          "text": "parallele",
+          "start": 11.909,
+          "end": 12.469
+        },
+        {
+          "text": "che",
+          "start": 12.509,
+          "end": 12.59
+        },
+        {
+          "text": "si",
+          "start": 12.65,
+          "end": 12.71
+        },
+        {
+          "text": "allontanano",
+          "start": 12.75,
+          "end": 13.35
+        },
+        {
+          "text": "convergono.",
+          "start": 13.51,
+          "end": 14.21
+        }
+      ]
+    },
+    {
+      "start": 14.77,
+      "end": 18.47,
+      "text": "Prendiamo due binari a settantacinque centimetri dal centro, con focale uno.",
+      "words": [
+        {
+          "text": "Prendiamo",
+          "start": 14.77,
+          "end": 15.09
+        },
+        {
+          "text": "due",
+          "start": 15.13,
+          "end": 15.25
+        },
+        {
+          "text": "binari",
+          "start": 15.27,
+          "end": 15.61
+        },
+        {
+          "text": "a",
+          "start": 15.75,
+          "end": 15.79
+        },
+        {
+          "text": "settantacinque",
+          "start": 15.83,
+          "end": 16.43
+        },
+        {
+          "text": "centimetri",
+          "start": 16.47,
+          "end": 16.93
+        },
+        {
+          "text": "dal",
+          "start": 16.99,
+          "end": 17.11
+        },
+        {
+          "text": "centro,",
+          "start": 17.17,
+          "end": 17.51
+        },
+        {
+          "text": "con",
+          "start": 17.65,
+          "end": 17.79
+        },
+        {
+          "text": "focale",
+          "start": 17.83,
+          "end": 18.19
+        },
+        {
+          "text": "uno.",
+          "start": 18.29,
+          "end": 18.47
+        }
+      ]
+    },
+    {
+      "start": 19.191,
+      "end": 22.371,
+      "text": "A cinque metri stanno a meno e più zero virgola quindici.",
+      "words": [
+        {
+          "text": "A",
+          "start": 19.191,
+          "end": 19.231
+        },
+        {
+          "text": "cinque",
+          "start": 19.291,
+          "end": 19.551
+        },
+        {
+          "text": "metri",
+          "start": 19.591,
+          "end": 19.871
+        },
+        {
+          "text": "stanno",
+          "start": 20.131,
+          "end": 20.391
+        },
+        {
+          "text": "a",
+          "start": 20.431,
+          "end": 20.471
+        },
+        {
+          "text": "meno",
+          "start": 20.571,
+          "end": 20.871
+        },
+        {
+          "text": "e",
+          "start": 21.031,
+          "end": 21.071
+        },
+        {
+          "text": "più",
+          "start": 21.151,
+          "end": 21.271
+        },
+        {
+          "text": "zero",
+          "start": 21.411,
+          "end": 21.591
+        },
+        {
+          "text": "virgola",
+          "start": 21.631,
+          "end": 21.911
+        },
+        {
+          "text": "quindici.",
+          "start": 21.951,
+          "end": 22.371
+        }
+      ]
+    },
+    {
+      "start": 23.011,
+      "end": 24.351,
+      "text": "A dieci metri, alla metà.",
+      "words": [
+        {
+          "text": "A",
+          "start": 23.011,
+          "end": 23.051
+        },
+        {
+          "text": "dieci",
+          "start": 23.111,
+          "end": 23.351
+        },
+        {
+          "text": "metri,",
+          "start": 23.411,
+          "end": 23.711
+        },
+        {
+          "text": "alla",
+          "start": 23.891,
+          "end": 24.091
+        },
+        {
+          "text": "metà.",
+          "start": 24.131,
+          "end": 24.351
+        }
+      ]
+    },
+    {
+      "start": 24.951,
+      "end": 26.832,
+      "text": "A cento metri sono quasi uniti.",
+      "words": [
+        {
+          "text": "A",
+          "start": 24.951,
+          "end": 24.991
+        },
+        {
+          "text": "cento",
+          "start": 25.071,
+          "end": 25.412
+        },
+        {
+          "text": "metri",
+          "start": 25.452,
+          "end": 25.772
+        },
+        {
+          "text": "sono",
+          "start": 25.832,
+          "end": 25.992
+        },
+        {
+          "text": "quasi",
+          "start": 26.092,
+          "end": 26.432
+        },
+        {
+          "text": "uniti.",
+          "start": 26.492,
+          "end": 26.832
+        }
+      ]
+    },
+    {
+      "start": 27.472,
+      "end": 31.452,
+      "text": "All'infinito coincidono: x tende a zero, qualunque fosse X.",
+      "words": [
+        {
+          "text": "All'infinito",
+          "start": 27.472,
+          "end": 27.952
+        },
+        {
+          "text": "coincidono:",
+          "start": 28.012,
+          "end": 28.492
+        },
+        {
+          "text": "x",
+          "start": 29.152,
+          "end": 29.192
+        },
+        {
+          "text": "tende",
+          "start": 29.472,
+          "end": 29.712
+        },
+        {
+          "text": "a",
+          "start": 29.772,
+          "end": 29.812
+        },
+        {
+          "text": "zero,",
+          "start": 29.892,
+          "end": 30.172
+        },
+        {
+          "text": "qualunque",
+          "start": 30.392,
+          "end": 30.912
+        },
+        {
+          "text": "fosse",
+          "start": 30.972,
+          "end": 31.212
+        },
+        {
+          "text": "X.",
+          "start": 31.412,
+          "end": 31.452
+        }
+      ]
+    },
+    {
+      "start": 32.133,
+      "end": 33.473,
+      "text": "Quel punto è il punto di fuga.",
+      "words": [
+        {
+          "text": "Quel",
+          "start": 32.133,
+          "end": 32.253
+        },
+        {
+          "text": "punto",
+          "start": 32.293,
+          "end": 32.573
+        },
+        {
+          "text": "è",
+          "start": 32.693,
+          "end": 32.733
+        },
+        {
+          "text": "il",
+          "start": 32.773,
+          "end": 32.833
+        },
+        {
+          "text": "punto",
+          "start": 32.873,
+          "end": 33.093
+        },
+        {
+          "text": "di",
+          "start": 33.133,
+          "end": 33.193
+        },
+        {
+          "text": "fuga.",
+          "start": 33.253,
+          "end": 33.473
+        }
+      ]
+    },
+    {
+      "start": 34.333,
+      "end": 35.613,
+      "text": "La terza è la più importante.",
+      "words": [
+        {
+          "text": "La",
+          "start": 34.333,
+          "end": 34.393
+        },
+        {
+          "text": "terza",
+          "start": 34.433,
+          "end": 34.753
+        },
+        {
+          "text": "è",
+          "start": 34.873,
+          "end": 34.913
+        },
+        {
+          "text": "la",
+          "start": 34.933,
+          "end": 34.993
+        },
+        {
+          "text": "più",
+          "start": 35.013,
+          "end": 35.093
+        },
+        {
+          "text": "importante.",
+          "start": 35.113,
+          "end": 35.613
+        }
+      ]
+    },
+    {
+      "start": 36.453,
+      "end": 39.874,
+      "text": "La posizione sull'immagine dipende solo dal rapporto fra X e Z.",
+      "words": [
+        {
+          "text": "La",
+          "start": 36.453,
+          "end": 36.513
+        },
+        {
+          "text": "posizione",
+          "start": 36.553,
+          "end": 36.973
+        },
+        {
+          "text": "sull'immagine",
+          "start": 37.033,
+          "end": 37.773
+        },
+        {
+          "text": "dipende",
+          "start": 37.893,
+          "end": 38.174
+        },
+        {
+          "text": "solo",
+          "start": 38.234,
+          "end": 38.394
+        },
+        {
+          "text": "dal",
+          "start": 38.414,
+          "end": 38.514
+        },
+        {
+          "text": "rapporto",
+          "start": 38.554,
+          "end": 38.994
+        },
+        {
+          "text": "fra",
+          "start": 39.054,
+          "end": 39.154
+        },
+        {
+          "text": "X",
+          "start": 39.354,
+          "end": 39.394
+        },
+        {
+          "text": "e",
+          "start": 39.674,
+          "end": 39.714
+        },
+        {
+          "text": "Z.",
+          "start": 39.834,
+          "end": 39.874
+        }
+      ]
+    },
+    {
+      "start": 40.794,
+      "end": 43.894,
+      "text": "Se moltiplichi sia la dimensione sia la distanza per lo stesso k,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 40.794,
+          "end": 40.854
+        },
+        {
+          "text": "moltiplichi",
+          "start": 40.894,
+          "end": 41.394
+        },
+        {
+          "text": "sia",
+          "start": 41.534,
+          "end": 41.674
+        },
+        {
+          "text": "la",
+          "start": 41.734,
+          "end": 41.794
+        },
+        {
+          "text": "dimensione",
+          "start": 41.814,
+          "end": 42.494
+        },
+        {
+          "text": "sia",
+          "start": 42.594,
+          "end": 42.694
+        },
+        {
+          "text": "la",
+          "start": 42.754,
+          "end": 42.794
+        },
+        {
+          "text": "distanza",
+          "start": 42.834,
+          "end": 43.234
+        },
+        {
+          "text": "per",
+          "start": 43.274,
+          "end": 43.374
+        },
+        {
+          "text": "lo",
+          "start": 43.414,
+          "end": 43.474
+        },
+        {
+          "text": "stesso",
+          "start": 43.514,
+          "end": 43.794
+        },
+        {
+          "text": "k,",
+          "start": 43.854,
+          "end": 43.894
+        }
+      ]
+    },
+    {
+      "start": 44.454,
+      "end": 45.235,
+      "text": "non cambia niente.",
+      "words": [
+        {
+          "text": "non",
+          "start": 44.454,
+          "end": 44.575
+        },
+        {
+          "text": "cambia",
+          "start": 44.615,
+          "end": 44.835
+        },
+        {
+          "text": "niente.",
+          "start": 44.875,
+          "end": 45.235
+        }
+      ]
+    },
+    {
+      "start": 45.815,
+      "end": 49.795,
+      "text": "Un adulto a dieci metri e una bambina alta la metà a cinque metri fanno",
+      "words": [
+        {
+          "text": "Un",
+          "start": 45.815,
+          "end": 45.895
+        },
+        {
+          "text": "adulto",
+          "start": 45.915,
+          "end": 46.215
+        },
+        {
+          "text": "a",
+          "start": 46.255,
+          "end": 46.295
+        },
+        {
+          "text": "dieci",
+          "start": 46.335,
+          "end": 46.655
+        },
+        {
+          "text": "metri",
+          "start": 46.695,
+          "end": 47.075
+        },
+        {
+          "text": "e",
+          "start": 47.455,
+          "end": 47.495
+        },
+        {
+          "text": "una",
+          "start": 47.555,
+          "end": 47.695
+        },
+        {
+          "text": "bambina",
+          "start": 47.735,
+          "end": 48.055
+        },
+        {
+          "text": "alta",
+          "start": 48.095,
+          "end": 48.295
+        },
+        {
+          "text": "la",
+          "start": 48.335,
+          "end": 48.395
+        },
+        {
+          "text": "metà",
+          "start": 48.415,
+          "end": 48.635
+        },
+        {
+          "text": "a",
+          "start": 48.755,
+          "end": 48.795
+        },
+        {
+          "text": "cinque",
+          "start": 48.855,
+          "end": 49.155
+        },
+        {
+          "text": "metri",
+          "start": 49.195,
+          "end": 49.475
+        },
+        {
+          "text": "fanno",
+          "start": 49.575,
+          "end": 49.795
+        }
+      ]
+    },
+    {
+      "start": 49.855,
+      "end": 52.076,
+      "text": "la stessa immagine: nove millimetri.",
+      "words": [
+        {
+          "text": "la",
+          "start": 49.855,
+          "end": 49.915
+        },
+        {
+          "text": "stessa",
+          "start": 49.975,
+          "end": 50.295
+        },
+        {
+          "text": "immagine:",
+          "start": 50.335,
+          "end": 50.795
+        },
+        {
+          "text": "nove",
+          "start": 51.196,
+          "end": 51.456
+        },
+        {
+          "text": "millimetri.",
+          "start": 51.496,
+          "end": 52.076
+        }
+      ]
+    },
+    {
+      "start": 52.716,
+      "end": 54.196,
+      "text": "Da una sola foto non li puoi distinguere.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 52.716,
+          "end": 52.776
+        },
+        {
+          "text": "una",
+          "start": 52.836,
+          "end": 52.936
+        },
+        {
+          "text": "sola",
+          "start": 52.976,
+          "end": 53.136
+        },
+        {
+          "text": "foto",
+          "start": 53.156,
+          "end": 53.356
+        },
+        {
+          "text": "non",
+          "start": 53.396,
+          "end": 53.476
+        },
+        {
+          "text": "li",
+          "start": 53.496,
+          "end": 53.556
+        },
+        {
+          "text": "puoi",
+          "start": 53.576,
+          "end": 53.696
+        },
+        {
+          "text": "distinguere.",
+          "start": 53.716,
+          "end": 54.196
+        }
+      ]
+    },
+    {
+      "start": 54.536,
+      "end": 57.537,
+      "text": "Per questo ci servono più viste, oppure un prior:",
+      "words": [
+        {
+          "text": "Per",
+          "start": 54.536,
+          "end": 54.636
+        },
+        {
+          "text": "questo",
+          "start": 54.676,
+          "end": 54.876
+        },
+        {
+          "text": "ci",
+          "start": 54.976,
+          "end": 55.056
+        },
+        {
+          "text": "servono",
+          "start": 55.096,
+          "end": 55.416
+        },
+        {
+          "text": "più",
+          "start": 55.496,
+          "end": 55.636
+        },
+        {
+          "text": "viste,",
+          "start": 55.736,
+          "end": 56.116
+        },
+        {
+          "text": "oppure",
+          "start": 56.556,
+          "end": 56.876
+        },
+        {
+          "text": "un",
+          "start": 56.956,
+          "end": 57.036
+        },
+        {
+          "text": "prior:",
+          "start": 57.096,
+          "end": 57.537
+        }
+      ]
+    },
+    {
+      "start": 57.917,
+      "end": 60.497,
+      "text": "di solito gli adulti sono alti più di un metro e mezzo.",
+      "words": [
+        {
+          "text": "di",
+          "start": 57.917,
+          "end": 57.977
+        },
+        {
+          "text": "solito",
+          "start": 58.017,
+          "end": 58.297
+        },
+        {
+          "text": "gli",
+          "start": 58.397,
+          "end": 58.517
+        },
+        {
+          "text": "adulti",
+          "start": 58.557,
+          "end": 58.977
+        },
+        {
+          "text": "sono",
+          "start": 59.117,
+          "end": 59.257
+        },
+        {
+          "text": "alti",
+          "start": 59.317,
+          "end": 59.477
+        },
+        {
+          "text": "più",
+          "start": 59.577,
+          "end": 59.697
+        },
+        {
+          "text": "di",
+          "start": 59.757,
+          "end": 59.817
+        },
+        {
+          "text": "un",
+          "start": 59.857,
+          "end": 59.917
+        },
+        {
+          "text": "metro",
+          "start": 59.957,
+          "end": 60.157
+        },
+        {
+          "text": "e",
+          "start": 60.177,
+          "end": 60.217
+        },
+        {
+          "text": "mezzo.",
+          "start": 60.237,
+          "end": 60.497
+        }
+      ]
+    }
+  ]
+}

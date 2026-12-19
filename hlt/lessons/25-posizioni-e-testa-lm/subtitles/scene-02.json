@@ -1,0 +1,690 @@
+{
+  "duration": 51.077,
+  "segments": [
+    {
+      "start": 0.454,
+      "end": 4.055,
+      "text": "Prima strada: impararli, un vettore per ogni posizione.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 0.454,
+          "end": 0.654
+        },
+        {
+          "text": "strada:",
+          "start": 0.694,
+          "end": 0.974
+        },
+        {
+          "text": "impararli,",
+          "start": 1.354,
+          "end": 1.894
+        },
+        {
+          "text": "un",
+          "start": 2.534,
+          "end": 2.634
+        },
+        {
+          "text": "vettore",
+          "start": 2.674,
+          "end": 3.054
+        },
+        {
+          "text": "per",
+          "start": 3.094,
+          "end": 3.194
+        },
+        {
+          "text": "ogni",
+          "start": 3.234,
+          "end": 3.394
+        },
+        {
+          "text": "posizione.",
+          "start": 3.434,
+          "end": 4.055
+        }
+      ]
+    },
+    {
+      "start": 4.635,
+      "end": 8.275,
+      "text": "Funziona, ma le posizioni lontane si vedono di rado durante l'addestramento,",
+      "words": [
+        {
+          "text": "Funziona,",
+          "start": 4.635,
+          "end": 5.135
+        },
+        {
+          "text": "ma",
+          "start": 5.195,
+          "end": 5.255
+        },
+        {
+          "text": "le",
+          "start": 5.335,
+          "end": 5.395
+        },
+        {
+          "text": "posizioni",
+          "start": 5.435,
+          "end": 5.855
+        },
+        {
+          "text": "lontane",
+          "start": 5.895,
+          "end": 6.235
+        },
+        {
+          "text": "si",
+          "start": 6.295,
+          "end": 6.375
+        },
+        {
+          "text": "vedono",
+          "start": 6.435,
+          "end": 6.735
+        },
+        {
+          "text": "di",
+          "start": 6.775,
+          "end": 6.835
+        },
+        {
+          "text": "rado",
+          "start": 6.895,
+          "end": 7.175
+        },
+        {
+          "text": "durante",
+          "start": 7.235,
+          "end": 7.535
+        },
+        {
+          "text": "l'addestramento,",
+          "start": 7.575,
+          "end": 8.275
+        }
+      ]
+    },
+    {
+      "start": 8.335,
+      "end": 10.035,
+      "text": "quindi restano imparate male.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 8.335,
+          "end": 8.575
+        },
+        {
+          "text": "restano",
+          "start": 8.995,
+          "end": 9.295
+        },
+        {
+          "text": "imparate",
+          "start": 9.335,
+          "end": 9.715
+        },
+        {
+          "text": "male.",
+          "start": 9.755,
+          "end": 10.035
+        }
+      ]
+    },
+    {
+      "start": 10.715,
+      "end": 12.655,
+      "text": "E oltre il massimo non esiste niente.",
+      "words": [
+        {
+          "text": "E",
+          "start": 10.715,
+          "end": 10.755
+        },
+        {
+          "text": "oltre",
+          "start": 10.975,
+          "end": 11.215
+        },
+        {
+          "text": "il",
+          "start": 11.255,
+          "end": 11.315
+        },
+        {
+          "text": "massimo",
+          "start": 11.355,
+          "end": 11.755
+        },
+        {
+          "text": "non",
+          "start": 11.795,
+          "end": 11.915
+        },
+        {
+          "text": "esiste",
+          "start": 11.955,
+          "end": 12.235
+        },
+        {
+          "text": "niente.",
+          "start": 12.275,
+          "end": 12.655
+        }
+      ]
+    },
+    {
+      "start": 13.535,
+      "end": 17.155,
+      "text": "Seconda strada, quella del transformer originale: calcolarli.",
+      "words": [
+        {
+          "text": "Seconda",
+          "start": 13.535,
+          "end": 13.855
+        },
+        {
+          "text": "strada,",
+          "start": 13.895,
+          "end": 14.215
+        },
+        {
+          "text": "quella",
+          "start": 14.395,
+          "end": 14.595
+        },
+        {
+          "text": "del",
+          "start": 14.635,
+          "end": 14.755
+        },
+        {
+          "text": "transformer",
+          "start": 14.795,
+          "end": 15.335
+        },
+        {
+          "text": "originale:",
+          "start": 15.395,
+          "end": 15.895
+        },
+        {
+          "text": "calcolarli.",
+          "start": 16.395,
+          "end": 17.155
+        }
+      ]
+    },
+    {
+      "start": 17.795,
+      "end": 20.736,
+      "text": "Coppie di seno e coseno, a frequenze diverse.",
+      "words": [
+        {
+          "text": "Coppie",
+          "start": 17.795,
+          "end": 18.215
+        },
+        {
+          "text": "di",
+          "start": 18.355,
+          "end": 18.435
+        },
+        {
+          "text": "seno",
+          "start": 18.615,
+          "end": 18.875
+        },
+        {
+          "text": "e",
+          "start": 18.935,
+          "end": 18.975
+        },
+        {
+          "text": "coseno,",
+          "start": 19.035,
+          "end": 19.415
+        },
+        {
+          "text": "a",
+          "start": 19.816,
+          "end": 19.856
+        },
+        {
+          "text": "frequenze",
+          "start": 19.896,
+          "end": 20.276
+        },
+        {
+          "text": "diverse.",
+          "start": 20.316,
+          "end": 20.736
+        }
+      ]
+    },
+    {
+      "start": 21.596,
+      "end": 24.596,
+      "text": "Le prime coppie girano veloci, le ultime lentissime.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 21.596,
+          "end": 21.676
+        },
+        {
+          "text": "prime",
+          "start": 21.716,
+          "end": 21.896
+        },
+        {
+          "text": "coppie",
+          "start": 21.956,
+          "end": 22.236
+        },
+        {
+          "text": "girano",
+          "start": 22.316,
+          "end": 22.636
+        },
+        {
+          "text": "veloci,",
+          "start": 22.696,
+          "end": 23.156
+        },
+        {
+          "text": "le",
+          "start": 23.296,
+          "end": 23.376
+        },
+        {
+          "text": "ultime",
+          "start": 23.436,
+          "end": 23.756
+        },
+        {
+          "text": "lentissime.",
+          "start": 23.856,
+          "end": 24.596
+        }
+      ]
+    },
+    {
+      "start": 25.236,
+      "end": 26.056,
+      "text": "Pensa a un orologio.",
+      "words": [
+        {
+          "text": "Pensa",
+          "start": 25.236,
+          "end": 25.476
+        },
+        {
+          "text": "a",
+          "start": 25.516,
+          "end": 25.556
+        },
+        {
+          "text": "un",
+          "start": 25.556,
+          "end": 25.636
+        },
+        {
+          "text": "orologio.",
+          "start": 25.656,
+          "end": 26.056
+        }
+      ]
+    },
+    {
+      "start": 26.676,
+      "end": 30.856,
+      "text": "La lancetta dei secondi distingue due istanti vicini, quella delle ore due lontani.",
+      "words": [
+        {
+          "text": "La",
+          "start": 26.676,
+          "end": 26.736
+        },
+        {
+          "text": "lancetta",
+          "start": 26.776,
+          "end": 27.116
+        },
+        {
+          "text": "dei",
+          "start": 27.176,
+          "end": 27.296
+        },
+        {
+          "text": "secondi",
+          "start": 27.336,
+          "end": 27.716
+        },
+        {
+          "text": "distingue",
+          "start": 27.776,
+          "end": 28.176
+        },
+        {
+          "text": "due",
+          "start": 28.276,
+          "end": 28.396
+        },
+        {
+          "text": "istanti",
+          "start": 28.416,
+          "end": 28.756
+        },
+        {
+          "text": "vicini,",
+          "start": 28.796,
+          "end": 29.216
+        },
+        {
+          "text": "quella",
+          "start": 29.416,
+          "end": 29.636
+        },
+        {
+          "text": "delle",
+          "start": 29.676,
+          "end": 29.856
+        },
+        {
+          "text": "ore",
+          "start": 29.916,
+          "end": 30.076
+        },
+        {
+          "text": "due",
+          "start": 30.176,
+          "end": 30.296
+        },
+        {
+          "text": "lontani.",
+          "start": 30.356,
+          "end": 30.856
+        }
+      ]
+    },
+    {
+      "start": 31.556,
+      "end": 35.316,
+      "text": "Guarda le prime due colonne: da una posizione all'altra cambiano molto.",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 31.556,
+          "end": 31.796
+        },
+        {
+          "text": "le",
+          "start": 31.876,
+          "end": 31.936
+        },
+        {
+          "text": "prime",
+          "start": 31.996,
+          "end": 32.256
+        },
+        {
+          "text": "due",
+          "start": 32.336,
+          "end": 32.476
+        },
+        {
+          "text": "colonne:",
+          "start": 32.516,
+          "end": 32.956
+        },
+        {
+          "text": "da",
+          "start": 33.476,
+          "end": 33.556
+        },
+        {
+          "text": "una",
+          "start": 33.616,
+          "end": 33.736
+        },
+        {
+          "text": "posizione",
+          "start": 33.776,
+          "end": 34.176
+        },
+        {
+          "text": "all'altra",
+          "start": 34.216,
+          "end": 34.576
+        },
+        {
+          "text": "cambiano",
+          "start": 34.616,
+          "end": 34.956
+        },
+        {
+          "text": "molto.",
+          "start": 34.996,
+          "end": 35.316
+        }
+      ]
+    },
+    {
+      "start": 35.957,
+      "end": 37.417,
+      "text": "Le altre due, quasi niente.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 35.957,
+          "end": 36.017
+        },
+        {
+          "text": "altre",
+          "start": 36.077,
+          "end": 36.317
+        },
+        {
+          "text": "due,",
+          "start": 36.377,
+          "end": 36.557
+        },
+        {
+          "text": "quasi",
+          "start": 36.777,
+          "end": 36.997
+        },
+        {
+          "text": "niente.",
+          "start": 37.037,
+          "end": 37.417
+        }
+      ]
+    },
+    {
+      "start": 38.217,
+      "end": 40.937,
+      "text": "Insieme, identificano ogni posizione.",
+      "words": [
+        {
+          "text": "Insieme,",
+          "start": 38.217,
+          "end": 38.917
+        },
+        {
+          "text": "identificano",
+          "start": 39.157,
+          "end": 39.857
+        },
+        {
+          "text": "ogni",
+          "start": 40.037,
+          "end": 40.257
+        },
+        {
+          "text": "posizione.",
+          "start": 40.317,
+          "end": 40.937
+        }
+      ]
+    },
+    {
+      "start": 41.597,
+      "end": 47.197,
+      "text": "E c'è una proprietà elegante: il prodotto scalare fra due posizioni dipende solo da quanto",
+      "words": [
+        {
+          "text": "E",
+          "start": 41.597,
+          "end": 41.637
+        },
+        {
+          "text": "c'è",
+          "start": 41.677,
+          "end": 41.797
+        },
+        {
+          "text": "una",
+          "start": 41.817,
+          "end": 41.957
+        },
+        {
+          "text": "proprietà",
+          "start": 41.997,
+          "end": 42.357
+        },
+        {
+          "text": "elegante:",
+          "start": 42.437,
+          "end": 42.957
+        },
+        {
+          "text": "il",
+          "start": 43.497,
+          "end": 43.597
+        },
+        {
+          "text": "prodotto",
+          "start": 43.677,
+          "end": 44.077
+        },
+        {
+          "text": "scalare",
+          "start": 44.137,
+          "end": 44.637
+        },
+        {
+          "text": "fra",
+          "start": 44.777,
+          "end": 44.877
+        },
+        {
+          "text": "due",
+          "start": 44.937,
+          "end": 45.057
+        },
+        {
+          "text": "posizioni",
+          "start": 45.097,
+          "end": 45.697
+        },
+        {
+          "text": "dipende",
+          "start": 45.877,
+          "end": 46.257
+        },
+        {
+          "text": "solo",
+          "start": 46.417,
+          "end": 46.697
+        },
+        {
+          "text": "da",
+          "start": 46.737,
+          "end": 46.817
+        },
+        {
+          "text": "quanto",
+          "start": 46.897,
+          "end": 47.197
+        }
+      ]
+    },
+    {
+      "start": 47.237,
+      "end": 47.637,
+      "text": "distano.",
+      "words": [
+        {
+          "text": "distano.",
+          "start": 47.237,
+          "end": 47.637
+        }
+      ]
+    },
+    {
+      "start": 48.257,
+      "end": 50.577,
+      "text": "Tienila a mente, perché la prossima idea parte da qui.",
+      "words": [
+        {
+          "text": "Tienila",
+          "start": 48.257,
+          "end": 48.577
+        },
+        {
+          "text": "a",
+          "start": 48.637,
+          "end": 48.677
+        },
+        {
+          "text": "mente,",
+          "start": 48.657,
+          "end": 48.917
+        },
+        {
+          "text": "perché",
+          "start": 48.957,
+          "end": 49.157
+        },
+        {
+          "text": "la",
+          "start": 49.337,
+          "end": 49.397
+        },
+        {
+          "text": "prossima",
+          "start": 49.437,
+          "end": 49.837
+        },
+        {
+          "text": "idea",
+          "start": 49.877,
+          "end": 50.057
+        },
+        {
+          "text": "parte",
+          "start": 50.077,
+          "end": 50.297
+        },
+        {
+          "text": "da",
+          "start": 50.337,
+          "end": 50.397
+        },
+        {
+          "text": "qui.",
+          "start": 50.457,
+          "end": 50.577
+        }
+      ]
+    }
+  ]
+}

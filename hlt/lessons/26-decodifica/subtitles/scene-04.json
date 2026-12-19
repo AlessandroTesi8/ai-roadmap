@@ -1,0 +1,752 @@
+{
+  "duration": 52.931,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.741,
+      "text": "Per vietare davvero gli assurdi bisogna tagliare la coda.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "text": "vietare",
+          "start": 0.16,
+          "end": 0.56
+        },
+        {
+          "text": "davvero",
+          "start": 0.82,
+          "end": 1.44
+        },
+        {
+          "text": "gli",
+          "start": 1.54,
+          "end": 1.64
+        },
+        {
+          "text": "assurdi",
+          "start": 1.68,
+          "end": 2.22
+        },
+        {
+          "text": "bisogna",
+          "start": 2.521,
+          "end": 2.901
+        },
+        {
+          "text": "tagliare",
+          "start": 2.981,
+          "end": 3.341
+        },
+        {
+          "text": "la",
+          "start": 3.381,
+          "end": 3.441
+        },
+        {
+          "text": "coda.",
+          "start": 3.481,
+          "end": 3.741
+        }
+      ]
+    },
+    {
+      "start": 4.561,
+      "end": 8.602,
+      "text": "Top-k: tieni i k token più probabili, butta gli altri,",
+      "words": [
+        {
+          "text": "Top-k:",
+          "start": 4.561,
+          "end": 4.861
+        },
+        {
+          "text": "tieni",
+          "start": 5.781,
+          "end": 6.041
+        },
+        {
+          "text": "i",
+          "start": 6.221,
+          "end": 6.261
+        },
+        {
+          "text": "k",
+          "start": 6.361,
+          "end": 6.401
+        },
+        {
+          "text": "token",
+          "start": 6.681,
+          "end": 6.961
+        },
+        {
+          "text": "più",
+          "start": 6.981,
+          "end": 7.081
+        },
+        {
+          "text": "probabili,",
+          "start": 7.101,
+          "end": 7.602
+        },
+        {
+          "text": "butta",
+          "start": 7.922,
+          "end": 8.162
+        },
+        {
+          "text": "gli",
+          "start": 8.162,
+          "end": 8.262
+        },
+        {
+          "text": "altri,",
+          "start": 8.322,
+          "end": 8.602
+        }
+      ]
+    },
+    {
+      "start": 8.982,
+      "end": 12.142,
+      "text": "e rinormalizza, cioè dividi per la somma di quelli rimasti.",
+      "words": [
+        {
+          "text": "e",
+          "start": 8.982,
+          "end": 9.022
+        },
+        {
+          "text": "rinormalizza,",
+          "start": 9.182,
+          "end": 9.882
+        },
+        {
+          "text": "cioè",
+          "start": 10.122,
+          "end": 10.282
+        },
+        {
+          "text": "dividi",
+          "start": 10.462,
+          "end": 10.782
+        },
+        {
+          "text": "per",
+          "start": 10.842,
+          "end": 10.962
+        },
+        {
+          "text": "la",
+          "start": 11.022,
+          "end": 11.082
+        },
+        {
+          "text": "somma",
+          "start": 11.142,
+          "end": 11.362
+        },
+        {
+          "text": "di",
+          "start": 11.402,
+          "end": 11.462
+        },
+        {
+          "text": "quelli",
+          "start": 11.502,
+          "end": 11.702
+        },
+        {
+          "text": "rimasti.",
+          "start": 11.742,
+          "end": 12.142
+        }
+      ]
+    },
+    {
+      "start": 12.743,
+      "end": 16.503,
+      "text": "Con due restano all e the, a cinquantasette e quarantatré.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 12.743,
+          "end": 12.883
+        },
+        {
+          "text": "due",
+          "start": 12.963,
+          "end": 13.183
+        },
+        {
+          "text": "restano",
+          "start": 13.423,
+          "end": 13.763
+        },
+        {
+          "text": "all",
+          "start": 14.003,
+          "end": 14.183
+        },
+        {
+          "text": "e",
+          "start": 14.483,
+          "end": 14.523
+        },
+        {
+          "text": "the,",
+          "start": 14.623,
+          "end": 14.703
+        },
+        {
+          "text": "a",
+          "start": 15.123,
+          "end": 15.163
+        },
+        {
+          "text": "cinquantasette",
+          "start": 15.243,
+          "end": 15.903
+        },
+        {
+          "text": "e",
+          "start": 16.023,
+          "end": 16.063
+        },
+        {
+          "text": "quarantatré.",
+          "start": 16.083,
+          "end": 16.503
+        }
+      ]
+    },
+    {
+      "start": 17.223,
+      "end": 18.584,
+      "text": "Ma quanto vale il k giusto?",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 17.223,
+          "end": 17.284
+        },
+        {
+          "text": "quanto",
+          "start": 17.384,
+          "end": 17.644
+        },
+        {
+          "text": "vale",
+          "start": 17.664,
+          "end": 17.864
+        },
+        {
+          "text": "il",
+          "start": 17.904,
+          "end": 17.964
+        },
+        {
+          "text": "k",
+          "start": 18.004,
+          "end": 18.044
+        },
+        {
+          "text": "giusto?",
+          "start": 18.284,
+          "end": 18.584
+        }
+      ]
+    },
+    {
+      "start": 19.144,
+      "end": 21.984,
+      "text": "Dopo Torre di, i candidati sensati sono pochi.",
+      "words": [
+        {
+          "text": "Dopo",
+          "start": 19.144,
+          "end": 19.324
+        },
+        {
+          "text": "Torre",
+          "start": 19.584,
+          "end": 19.924
+        },
+        {
+          "text": "di,",
+          "start": 19.984,
+          "end": 20.064
+        },
+        {
+          "text": "i",
+          "start": 20.544,
+          "end": 20.584
+        },
+        {
+          "text": "candidati",
+          "start": 20.624,
+          "end": 21.024
+        },
+        {
+          "text": "sensati",
+          "start": 21.084,
+          "end": 21.464
+        },
+        {
+          "text": "sono",
+          "start": 21.504,
+          "end": 21.664
+        },
+        {
+          "text": "pochi.",
+          "start": 21.704,
+          "end": 21.984
+        }
+      ]
+    },
+    {
+      "start": 22.385,
+      "end": 24.445,
+      "text": "Dopo Ieri ho visto, sono centinaia.",
+      "words": [
+        {
+          "text": "Dopo",
+          "start": 22.385,
+          "end": 22.565
+        },
+        {
+          "text": "Ieri",
+          "start": 22.785,
+          "end": 23.045
+        },
+        {
+          "text": "ho",
+          "start": 23.065,
+          "end": 23.125
+        },
+        {
+          "text": "visto,",
+          "start": 23.185,
+          "end": 23.485
+        },
+        {
+          "text": "sono",
+          "start": 23.665,
+          "end": 23.825
+        },
+        {
+          "text": "centinaia.",
+          "start": 23.885,
+          "end": 24.445
+        }
+      ]
+    },
+    {
+      "start": 25.085,
+      "end": 29.106,
+      "text": "Con lo stesso k a volte tieni spazzatura, a volte butti buone idee.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 25.085,
+          "end": 25.205
+        },
+        {
+          "text": "lo",
+          "start": 25.245,
+          "end": 25.305
+        },
+        {
+          "text": "stesso",
+          "start": 25.345,
+          "end": 25.645
+        },
+        {
+          "text": "k",
+          "start": 25.685,
+          "end": 25.725
+        },
+        {
+          "text": "a",
+          "start": 25.765,
+          "end": 25.805
+        },
+        {
+          "text": "volte",
+          "start": 26.305,
+          "end": 26.545
+        },
+        {
+          "text": "tieni",
+          "start": 26.585,
+          "end": 26.765
+        },
+        {
+          "text": "spazzatura,",
+          "start": 26.805,
+          "end": 27.326
+        },
+        {
+          "text": "a",
+          "start": 27.686,
+          "end": 27.726
+        },
+        {
+          "text": "volte",
+          "start": 27.806,
+          "end": 28.106
+        },
+        {
+          "text": "butti",
+          "start": 28.346,
+          "end": 28.586
+        },
+        {
+          "text": "buone",
+          "start": 28.646,
+          "end": 28.826
+        },
+        {
+          "text": "idee.",
+          "start": 28.886,
+          "end": 29.106
+        }
+      ]
+    },
+    {
+      "start": 29.986,
+      "end": 31.666,
+      "text": "Top-p ragiona sulla massa.",
+      "words": [
+        {
+          "text": "Top-p",
+          "start": 29.986,
+          "end": 30.326
+        },
+        {
+          "text": "ragiona",
+          "start": 30.746,
+          "end": 31.066
+        },
+        {
+          "text": "sulla",
+          "start": 31.126,
+          "end": 31.306
+        },
+        {
+          "text": "massa.",
+          "start": 31.326,
+          "end": 31.666
+        }
+      ]
+    },
+    {
+      "start": 32.367,
+      "end": 35.047,
+      "text": "Ordini i token, sommi finché non superi la soglia,",
+      "words": [
+        {
+          "text": "Ordini",
+          "start": 32.367,
+          "end": 32.687
+        },
+        {
+          "text": "i",
+          "start": 32.707,
+          "end": 32.747
+        },
+        {
+          "text": "token,",
+          "start": 32.747,
+          "end": 33.107
+        },
+        {
+          "text": "sommi",
+          "start": 33.387,
+          "end": 33.627
+        },
+        {
+          "text": "finché",
+          "start": 33.707,
+          "end": 34.027
+        },
+        {
+          "text": "non",
+          "start": 34.087,
+          "end": 34.187
+        },
+        {
+          "text": "superi",
+          "start": 34.247,
+          "end": 34.507
+        },
+        {
+          "text": "la",
+          "start": 34.567,
+          "end": 34.627
+        },
+        {
+          "text": "soglia,",
+          "start": 34.647,
+          "end": 35.047
+        }
+      ]
+    },
+    {
+      "start": 35.247,
+      "end": 35.727,
+      "text": "e ti fermi.",
+      "words": [
+        {
+          "text": "e",
+          "start": 35.247,
+          "end": 35.287
+        },
+        {
+          "text": "ti",
+          "start": 35.347,
+          "end": 35.427
+        },
+        {
+          "text": "fermi.",
+          "start": 35.447,
+          "end": 35.727
+        }
+      ]
+    },
+    {
+      "start": 36.267,
+      "end": 40.668,
+      "text": "Con zero virgola nove: quarantaquattro, settantasette, novantadue.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 36.267,
+          "end": 36.427
+        },
+        {
+          "text": "zero",
+          "start": 36.507,
+          "end": 36.687
+        },
+        {
+          "text": "virgola",
+          "start": 36.727,
+          "end": 37.028
+        },
+        {
+          "text": "nove:",
+          "start": 37.068,
+          "end": 37.268
+        },
+        {
+          "text": "quarantaquattro,",
+          "start": 37.668,
+          "end": 38.528
+        },
+        {
+          "text": "settantasette,",
+          "start": 38.688,
+          "end": 39.828
+        },
+        {
+          "text": "novantadue.",
+          "start": 40.068,
+          "end": 40.668
+        }
+      ]
+    },
+    {
+      "start": 41.128,
+      "end": 42.009,
+      "text": "Basta, ne tieni tre.",
+      "words": [
+        {
+          "text": "Basta,",
+          "start": 41.128,
+          "end": 41.388
+        },
+        {
+          "text": "ne",
+          "start": 41.608,
+          "end": 41.668
+        },
+        {
+          "text": "tieni",
+          "start": 41.708,
+          "end": 41.868
+        },
+        {
+          "text": "tre.",
+          "start": 41.908,
+          "end": 42.009
+        }
+      ]
+    },
+    {
+      "start": 42.769,
+      "end": 46.729,
+      "text": "Quando il modello è sicuro restano pochi candidati, quando esita ne restano molti.",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 42.769,
+          "end": 42.969
+        },
+        {
+          "text": "il",
+          "start": 42.989,
+          "end": 43.049
+        },
+        {
+          "text": "modello",
+          "start": 43.069,
+          "end": 43.329
+        },
+        {
+          "text": "è",
+          "start": 43.349,
+          "end": 43.389
+        },
+        {
+          "text": "sicuro",
+          "start": 43.429,
+          "end": 43.769
+        },
+        {
+          "text": "restano",
+          "start": 43.949,
+          "end": 44.229
+        },
+        {
+          "text": "pochi",
+          "start": 44.289,
+          "end": 44.449
+        },
+        {
+          "text": "candidati,",
+          "start": 44.489,
+          "end": 44.949
+        },
+        {
+          "text": "quando",
+          "start": 45.189,
+          "end": 45.469
+        },
+        {
+          "text": "esita",
+          "start": 45.549,
+          "end": 45.849
+        },
+        {
+          "text": "ne",
+          "start": 46.029,
+          "end": 46.109
+        },
+        {
+          "text": "restano",
+          "start": 46.169,
+          "end": 46.429
+        },
+        {
+          "text": "molti.",
+          "start": 46.469,
+          "end": 46.729
+        }
+      ]
+    },
+    {
+      "start": 47.23,
+      "end": 48.57,
+      "text": "Nella pratica si combinano.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 47.23,
+          "end": 47.43
+        },
+        {
+          "text": "pratica",
+          "start": 47.45,
+          "end": 47.81
+        },
+        {
+          "text": "si",
+          "start": 47.99,
+          "end": 48.07
+        },
+        {
+          "text": "combinano.",
+          "start": 48.11,
+          "end": 48.57
+        }
+      ]
+    },
+    {
+      "start": 49.19,
+      "end": 52.431,
+      "text": "Trappola tipica: il token che fa superare la soglia è compreso.",
+      "words": [
+        {
+          "text": "Trappola",
+          "start": 49.19,
+          "end": 49.53
+        },
+        {
+          "text": "tipica:",
+          "start": 49.57,
+          "end": 49.87
+        },
+        {
+          "text": "il",
+          "start": 50.23,
+          "end": 50.31
+        },
+        {
+          "text": "token",
+          "start": 50.37,
+          "end": 50.65
+        },
+        {
+          "text": "che",
+          "start": 50.69,
+          "end": 50.77
+        },
+        {
+          "text": "fa",
+          "start": 50.87,
+          "end": 50.93
+        },
+        {
+          "text": "superare",
+          "start": 51.01,
+          "end": 51.33
+        },
+        {
+          "text": "la",
+          "start": 51.39,
+          "end": 51.45
+        },
+        {
+          "text": "soglia",
+          "start": 51.49,
+          "end": 51.79
+        },
+        {
+          "text": "è",
+          "start": 51.971,
+          "end": 52.011
+        },
+        {
+          "text": "compreso.",
+          "start": 52.051,
+          "end": 52.431
+        }
+      ]
+    }
+  ]
+}

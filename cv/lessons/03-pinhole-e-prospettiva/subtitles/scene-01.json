@@ -1,0 +1,896 @@
+{
+  "duration": 56.825,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.32,
+      "text": "La luce di tutta la scena arriva sul muro davanti a te.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.08,
+          "end": 0.14
+        },
+        {
+          "text": "luce",
+          "start": 0.18,
+          "end": 0.46
+        },
+        {
+          "text": "di",
+          "start": 0.54,
+          "end": 0.62
+        },
+        {
+          "text": "tutta",
+          "start": 0.78,
+          "end": 1.08
+        },
+        {
+          "text": "la",
+          "start": 1.14,
+          "end": 1.2
+        },
+        {
+          "text": "scena",
+          "start": 1.28,
+          "end": 1.74
+        },
+        {
+          "text": "arriva",
+          "start": 2.02,
+          "end": 2.28
+        },
+        {
+          "text": "sul",
+          "start": 2.36,
+          "end": 2.52
+        },
+        {
+          "text": "muro",
+          "start": 2.56,
+          "end": 2.76
+        },
+        {
+          "text": "davanti",
+          "start": 2.8,
+          "end": 3.12
+        },
+        {
+          "text": "a",
+          "start": 3.16,
+          "end": 3.2
+        },
+        {
+          "text": "te.",
+          "start": 3.24,
+          "end": 3.32
+        }
+      ]
+    },
+    {
+      "start": 4.22,
+      "end": 6.401,
+      "text": "Allora perché sul muro non vedi un'immagine?",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 4.22,
+          "end": 4.46
+        },
+        {
+          "text": "perché",
+          "start": 4.78,
+          "end": 5.04
+        },
+        {
+          "text": "sul",
+          "start": 5.12,
+          "end": 5.26
+        },
+        {
+          "text": "muro",
+          "start": 5.3,
+          "end": 5.48
+        },
+        {
+          "text": "non",
+          "start": 5.52,
+          "end": 5.62
+        },
+        {
+          "text": "vedi",
+          "start": 5.66,
+          "end": 5.8
+        },
+        {
+          "text": "un'immagine?",
+          "start": 5.84,
+          "end": 6.401
+        }
+      ]
+    },
+    {
+      "start": 7.041,
+      "end": 11.241,
+      "text": "Perché ogni punto del muro riceve luce da tutte le direzioni insieme.",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 7.041,
+          "end": 7.281
+        },
+        {
+          "text": "ogni",
+          "start": 7.481,
+          "end": 7.741
+        },
+        {
+          "text": "punto",
+          "start": 7.841,
+          "end": 8.161
+        },
+        {
+          "text": "del",
+          "start": 8.221,
+          "end": 8.341
+        },
+        {
+          "text": "muro",
+          "start": 8.421,
+          "end": 8.721
+        },
+        {
+          "text": "riceve",
+          "start": 9.001,
+          "end": 9.321
+        },
+        {
+          "text": "luce",
+          "start": 9.421,
+          "end": 9.661
+        },
+        {
+          "text": "da",
+          "start": 9.721,
+          "end": 9.781
+        },
+        {
+          "text": "tutte",
+          "start": 9.921,
+          "end": 10.181
+        },
+        {
+          "text": "le",
+          "start": 10.221,
+          "end": 10.281
+        },
+        {
+          "text": "direzioni",
+          "start": 10.301,
+          "end": 10.781
+        },
+        {
+          "text": "insieme.",
+          "start": 10.841,
+          "end": 11.241
+        }
+      ]
+    },
+    {
+      "start": 11.981,
+      "end": 15.341,
+      "text": "La luce che esce è un integrale su tutte le direzioni,",
+      "words": [
+        {
+          "text": "La",
+          "start": 11.981,
+          "end": 12.021
+        },
+        {
+          "text": "luce",
+          "start": 12.061,
+          "end": 12.261
+        },
+        {
+          "text": "che",
+          "start": 12.321,
+          "end": 12.401
+        },
+        {
+          "text": "esce",
+          "start": 12.521,
+          "end": 12.821
+        },
+        {
+          "text": "è",
+          "start": 12.961,
+          "end": 13.001
+        },
+        {
+          "text": "un",
+          "start": 13.061,
+          "end": 13.161
+        },
+        {
+          "text": "integrale",
+          "start": 13.221,
+          "end": 13.921
+        },
+        {
+          "text": "su",
+          "start": 14.081,
+          "end": 14.161
+        },
+        {
+          "text": "tutte",
+          "start": 14.261,
+          "end": 14.521
+        },
+        {
+          "text": "le",
+          "start": 14.561,
+          "end": 14.621
+        },
+        {
+          "text": "direzioni,",
+          "start": 14.661,
+          "end": 15.341
+        }
+      ]
+    },
+    {
+      "start": 15.761,
+      "end": 16.541,
+      "text": "cioè una media.",
+      "words": [
+        {
+          "text": "cioè",
+          "start": 15.761,
+          "end": 15.881
+        },
+        {
+          "text": "una",
+          "start": 15.981,
+          "end": 16.121
+        },
+        {
+          "text": "media.",
+          "start": 16.181,
+          "end": 16.541
+        }
+      ]
+    },
+    {
+      "start": 17.041,
+      "end": 18.642,
+      "text": "E la media cancella la struttura:",
+      "words": [
+        {
+          "text": "E",
+          "start": 17.041,
+          "end": 17.081
+        },
+        {
+          "text": "la",
+          "start": 17.121,
+          "end": 17.181
+        },
+        {
+          "text": "media",
+          "start": 17.221,
+          "end": 17.481
+        },
+        {
+          "text": "cancella",
+          "start": 17.661,
+          "end": 18.082
+        },
+        {
+          "text": "la",
+          "start": 18.122,
+          "end": 18.182
+        },
+        {
+          "text": "struttura:",
+          "start": 18.202,
+          "end": 18.642
+        }
+      ]
+    },
+    {
+      "start": 19.302,
+      "end": 21.042,
+      "text": "resta un muro illuminato e basta.",
+      "words": [
+        {
+          "text": "resta",
+          "start": 19.302,
+          "end": 19.522
+        },
+        {
+          "text": "un",
+          "start": 19.682,
+          "end": 19.762
+        },
+        {
+          "text": "muro",
+          "start": 19.822,
+          "end": 20.042
+        },
+        {
+          "text": "illuminato",
+          "start": 20.102,
+          "end": 20.582
+        },
+        {
+          "text": "e",
+          "start": 20.702,
+          "end": 20.742
+        },
+        {
+          "text": "basta.",
+          "start": 20.782,
+          "end": 21.042
+        }
+      ]
+    },
+    {
+      "start": 22.042,
+      "end": 25.502,
+      "text": "Adesso metti una barriera con un piccolo foro, il pinhole.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 22.042,
+          "end": 22.302
+        },
+        {
+          "text": "metti",
+          "start": 22.462,
+          "end": 22.722
+        },
+        {
+          "text": "una",
+          "start": 22.762,
+          "end": 22.882
+        },
+        {
+          "text": "barriera",
+          "start": 22.922,
+          "end": 23.442
+        },
+        {
+          "text": "con",
+          "start": 23.582,
+          "end": 23.722
+        },
+        {
+          "text": "un",
+          "start": 23.762,
+          "end": 23.842
+        },
+        {
+          "text": "piccolo",
+          "start": 23.922,
+          "end": 24.302
+        },
+        {
+          "text": "foro,",
+          "start": 24.342,
+          "end": 24.622
+        },
+        {
+          "text": "il",
+          "start": 24.982,
+          "end": 25.062
+        },
+        {
+          "text": "pinhole.",
+          "start": 25.102,
+          "end": 25.502
+        }
+      ]
+    },
+    {
+      "start": 26.462,
+      "end": 29.962,
+      "text": "Ogni punto del muro riceve luce da una sola direzione,",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 26.462,
+          "end": 26.642
+        },
+        {
+          "text": "punto",
+          "start": 26.722,
+          "end": 27.022
+        },
+        {
+          "text": "del",
+          "start": 27.062,
+          "end": 27.182
+        },
+        {
+          "text": "muro",
+          "start": 27.262,
+          "end": 27.582
+        },
+        {
+          "text": "riceve",
+          "start": 27.902,
+          "end": 28.242
+        },
+        {
+          "text": "luce",
+          "start": 28.322,
+          "end": 28.542
+        },
+        {
+          "text": "da",
+          "start": 28.602,
+          "end": 28.662
+        },
+        {
+          "text": "una",
+          "start": 28.762,
+          "end": 28.902
+        },
+        {
+          "text": "sola",
+          "start": 29.042,
+          "end": 29.302
+        },
+        {
+          "text": "direzione,",
+          "start": 29.342,
+          "end": 29.962
+        }
+      ]
+    },
+    {
+      "start": 30.002,
+      "end": 31.743,
+      "text": "quindi da un solo punto della scena.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 30.002,
+          "end": 30.203
+        },
+        {
+          "text": "da",
+          "start": 30.243,
+          "end": 30.303
+        },
+        {
+          "text": "un",
+          "start": 30.363,
+          "end": 30.423
+        },
+        {
+          "text": "solo",
+          "start": 30.523,
+          "end": 30.783
+        },
+        {
+          "text": "punto",
+          "start": 30.863,
+          "end": 31.143
+        },
+        {
+          "text": "della",
+          "start": 31.183,
+          "end": 31.383
+        },
+        {
+          "text": "scena.",
+          "start": 31.423,
+          "end": 31.743
+        }
+      ]
+    },
+    {
+      "start": 32.503,
+      "end": 35.643,
+      "text": "Da tutti verso tutti siamo passati a uno verso uno.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 32.503,
+          "end": 32.563
+        },
+        {
+          "text": "tutti",
+          "start": 32.683,
+          "end": 32.963
+        },
+        {
+          "text": "verso",
+          "start": 33.003,
+          "end": 33.263
+        },
+        {
+          "text": "tutti",
+          "start": 33.323,
+          "end": 33.683
+        },
+        {
+          "text": "siamo",
+          "start": 33.943,
+          "end": 34.143
+        },
+        {
+          "text": "passati",
+          "start": 34.183,
+          "end": 34.583
+        },
+        {
+          "text": "a",
+          "start": 34.763,
+          "end": 34.803
+        },
+        {
+          "text": "uno",
+          "start": 34.923,
+          "end": 35.083
+        },
+        {
+          "text": "verso",
+          "start": 35.123,
+          "end": 35.403
+        },
+        {
+          "text": "uno.",
+          "start": 35.503,
+          "end": 35.643
+        }
+      ]
+    },
+    {
+      "start": 36.403,
+      "end": 37.183,
+      "text": "Ed ecco l'immagine.",
+      "words": [
+        {
+          "text": "Ed",
+          "start": 36.403,
+          "end": 36.503
+        },
+        {
+          "text": "ecco",
+          "start": 36.543,
+          "end": 36.703
+        },
+        {
+          "text": "l'immagine.",
+          "start": 36.723,
+          "end": 37.183
+        }
+      ]
+    },
+    {
+      "start": 37.863,
+      "end": 38.863,
+      "text": "Ha tre caratteristiche.",
+      "words": [
+        {
+          "text": "Ha",
+          "start": 37.863,
+          "end": 37.903
+        },
+        {
+          "text": "tre",
+          "start": 38.043,
+          "end": 38.163
+        },
+        {
+          "text": "caratteristiche.",
+          "start": 38.203,
+          "end": 38.863
+        }
+      ]
+    },
+    {
+      "start": 39.663,
+      "end": 42.304,
+      "text": "È capovolta, perché i raggi si incrociano nel foro.",
+      "words": [
+        {
+          "text": "È",
+          "start": 39.663,
+          "end": 39.703
+        },
+        {
+          "text": "capovolta,",
+          "start": 39.743,
+          "end": 40.343
+        },
+        {
+          "text": "perché",
+          "start": 40.583,
+          "end": 40.803
+        },
+        {
+          "text": "i",
+          "start": 40.843,
+          "end": 40.883
+        },
+        {
+          "text": "raggi",
+          "start": 40.903,
+          "end": 41.123
+        },
+        {
+          "text": "si",
+          "start": 41.183,
+          "end": 41.243
+        },
+        {
+          "text": "incrociano",
+          "start": 41.303,
+          "end": 41.843
+        },
+        {
+          "text": "nel",
+          "start": 41.883,
+          "end": 42.003
+        },
+        {
+          "text": "foro.",
+          "start": 42.043,
+          "end": 42.304
+        }
+      ]
+    },
+    {
+      "start": 43.084,
+      "end": 45.984,
+      "text": "È più scura, perché passa solo una piccola parte della luce.",
+      "words": [
+        {
+          "text": "È",
+          "start": 43.084,
+          "end": 43.124
+        },
+        {
+          "text": "più",
+          "start": 43.184,
+          "end": 43.264
+        },
+        {
+          "text": "scura,",
+          "start": 43.324,
+          "end": 43.624
+        },
+        {
+          "text": "perché",
+          "start": 43.944,
+          "end": 44.144
+        },
+        {
+          "text": "passa",
+          "start": 44.204,
+          "end": 44.424
+        },
+        {
+          "text": "solo",
+          "start": 44.504,
+          "end": 44.704
+        },
+        {
+          "text": "una",
+          "start": 44.744,
+          "end": 44.844
+        },
+        {
+          "text": "piccola",
+          "start": 44.924,
+          "end": 45.264
+        },
+        {
+          "text": "parte",
+          "start": 45.304,
+          "end": 45.544
+        },
+        {
+          "text": "della",
+          "start": 45.584,
+          "end": 45.744
+        },
+        {
+          "text": "luce.",
+          "start": 45.764,
+          "end": 45.984
+        }
+      ]
+    },
+    {
+      "start": 46.844,
+      "end": 50.084,
+      "text": "Ed è un po' sfocata, perché un foro vero non è un punto.",
+      "words": [
+        {
+          "text": "Ed",
+          "start": 46.844,
+          "end": 47.084
+        },
+        {
+          "text": "è",
+          "start": 47.144,
+          "end": 47.184
+        },
+        {
+          "text": "un",
+          "start": 47.224,
+          "end": 47.324
+        },
+        {
+          "text": "po'",
+          "start": 47.404,
+          "end": 47.484
+        },
+        {
+          "text": "sfocata,",
+          "start": 47.544,
+          "end": 48.104
+        },
+        {
+          "text": "perché",
+          "start": 48.344,
+          "end": 48.584
+        },
+        {
+          "text": "un",
+          "start": 48.704,
+          "end": 48.784
+        },
+        {
+          "text": "foro",
+          "start": 48.844,
+          "end": 49.084
+        },
+        {
+          "text": "vero",
+          "start": 49.124,
+          "end": 49.324
+        },
+        {
+          "text": "non",
+          "start": 49.404,
+          "end": 49.544
+        },
+        {
+          "text": "è",
+          "start": 49.584,
+          "end": 49.624
+        },
+        {
+          "text": "un",
+          "start": 49.644,
+          "end": 49.704
+        },
+        {
+          "text": "punto.",
+          "start": 49.744,
+          "end": 50.084
+        }
+      ]
+    },
+    {
+      "start": 51.264,
+      "end": 55.245,
+      "text": "A volte succede da solo, per esempio quando il sole filtra tra le foglie o",
+      "words": [
+        {
+          "text": "A",
+          "start": 51.264,
+          "end": 51.304
+        },
+        {
+          "text": "volte",
+          "start": 51.324,
+          "end": 51.524
+        },
+        {
+          "text": "succede",
+          "start": 51.564,
+          "end": 51.864
+        },
+        {
+          "text": "da",
+          "start": 51.904,
+          "end": 51.964
+        },
+        {
+          "text": "solo,",
+          "start": 52.004,
+          "end": 52.244
+        },
+        {
+          "text": "per",
+          "start": 52.544,
+          "end": 52.644
+        },
+        {
+          "text": "esempio",
+          "start": 52.664,
+          "end": 52.944
+        },
+        {
+          "text": "quando",
+          "start": 53.024,
+          "end": 53.244
+        },
+        {
+          "text": "il",
+          "start": 53.304,
+          "end": 53.384
+        },
+        {
+          "text": "sole",
+          "start": 53.464,
+          "end": 53.704
+        },
+        {
+          "text": "filtra",
+          "start": 53.764,
+          "end": 54.104
+        },
+        {
+          "text": "tra",
+          "start": 54.164,
+          "end": 54.265
+        },
+        {
+          "text": "le",
+          "start": 54.325,
+          "end": 54.385
+        },
+        {
+          "text": "foglie",
+          "start": 54.425,
+          "end": 54.825
+        },
+        {
+          "text": "o",
+          "start": 55.205,
+          "end": 55.245
+        }
+      ]
+    },
+    {
+      "start": 55.345,
+      "end": 56.325,
+      "text": "da un buco nella tenda.",
+      "words": [
+        {
+          "text": "da",
+          "start": 55.345,
+          "end": 55.405
+        },
+        {
+          "text": "un",
+          "start": 55.465,
+          "end": 55.545
+        },
+        {
+          "text": "buco",
+          "start": 55.585,
+          "end": 55.805
+        },
+        {
+          "text": "nella",
+          "start": 55.845,
+          "end": 56.005
+        },
+        {
+          "text": "tenda.",
+          "start": 56.045,
+          "end": 56.325
+        }
+      ]
+    }
+  ]
+}

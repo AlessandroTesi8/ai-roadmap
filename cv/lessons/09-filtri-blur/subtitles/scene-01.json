@@ -1,0 +1,822 @@
+{
+  "duration": 55.049,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 2.24,
+      "text": "Perché dovremmo voler sfocare un'immagine?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 0.02,
+          "end": 0.34
+        },
+        {
+          "text": "dovremmo",
+          "start": 0.44,
+          "end": 0.84
+        },
+        {
+          "text": "voler",
+          "start": 0.9,
+          "end": 1.14
+        },
+        {
+          "text": "sfocare",
+          "start": 1.2,
+          "end": 1.6
+        },
+        {
+          "text": "un'immagine?",
+          "start": 1.64,
+          "end": 2.24
+        }
+      ]
+    },
+    {
+      "start": 3.041,
+      "end": 7.481,
+      "text": "Per ridurre il rumore, per togliere dettagli troppo fini prima di rimpicciolire,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 3.041,
+          "end": 3.161
+        },
+        {
+          "text": "ridurre",
+          "start": 3.201,
+          "end": 3.521
+        },
+        {
+          "text": "il",
+          "start": 3.561,
+          "end": 3.601
+        },
+        {
+          "text": "rumore,",
+          "start": 3.641,
+          "end": 4.021
+        },
+        {
+          "text": "per",
+          "start": 4.341,
+          "end": 4.481
+        },
+        {
+          "text": "togliere",
+          "start": 4.641,
+          "end": 5.061
+        },
+        {
+          "text": "dettagli",
+          "start": 5.121,
+          "end": 5.561
+        },
+        {
+          "text": "troppo",
+          "start": 5.661,
+          "end": 5.961
+        },
+        {
+          "text": "fini",
+          "start": 6.041,
+          "end": 6.321
+        },
+        {
+          "text": "prima",
+          "start": 6.421,
+          "end": 6.641
+        },
+        {
+          "text": "di",
+          "start": 6.701,
+          "end": 6.761
+        },
+        {
+          "text": "rimpicciolire,",
+          "start": 6.781,
+          "end": 7.481
+        }
+      ]
+    },
+    {
+      "start": 8.061,
+      "end": 10.682,
+      "text": "e come primo passo di quasi tutti i rilevatori di bordi.",
+      "words": [
+        {
+          "text": "e",
+          "start": 8.061,
+          "end": 8.101
+        },
+        {
+          "text": "come",
+          "start": 8.121,
+          "end": 8.281
+        },
+        {
+          "text": "primo",
+          "start": 8.321,
+          "end": 8.541
+        },
+        {
+          "text": "passo",
+          "start": 8.601,
+          "end": 8.942
+        },
+        {
+          "text": "di",
+          "start": 8.982,
+          "end": 9.042
+        },
+        {
+          "text": "quasi",
+          "start": 9.102,
+          "end": 9.342
+        },
+        {
+          "text": "tutti",
+          "start": 9.422,
+          "end": 9.682
+        },
+        {
+          "text": "i",
+          "start": 9.722,
+          "end": 9.762
+        },
+        {
+          "text": "rilevatori",
+          "start": 9.762,
+          "end": 10.242
+        },
+        {
+          "text": "di",
+          "start": 10.262,
+          "end": 10.322
+        },
+        {
+          "text": "bordi.",
+          "start": 10.362,
+          "end": 10.682
+        }
+      ]
+    },
+    {
+      "start": 11.682,
+      "end": 15.283,
+      "text": "Nello spazio, sfocare vuol dire fare una media pesata dei vicini.",
+      "words": [
+        {
+          "text": "Nello",
+          "start": 11.682,
+          "end": 11.862
+        },
+        {
+          "text": "spazio,",
+          "start": 11.902,
+          "end": 12.382
+        },
+        {
+          "text": "sfocare",
+          "start": 12.702,
+          "end": 13.262
+        },
+        {
+          "text": "vuol",
+          "start": 13.302,
+          "end": 13.442
+        },
+        {
+          "text": "dire",
+          "start": 13.462,
+          "end": 13.602
+        },
+        {
+          "text": "fare",
+          "start": 13.642,
+          "end": 13.782
+        },
+        {
+          "text": "una",
+          "start": 13.822,
+          "end": 13.942
+        },
+        {
+          "text": "media",
+          "start": 14.002,
+          "end": 14.262
+        },
+        {
+          "text": "pesata",
+          "start": 14.362,
+          "end": 14.722
+        },
+        {
+          "text": "dei",
+          "start": 14.762,
+          "end": 14.863
+        },
+        {
+          "text": "vicini.",
+          "start": 14.883,
+          "end": 15.283
+        }
+      ]
+    },
+    {
+      "start": 15.883,
+      "end": 18.983,
+      "text": "In frequenza, vuol dire attenuare le frequenze alte.",
+      "words": [
+        {
+          "text": "In",
+          "start": 15.883,
+          "end": 15.963
+        },
+        {
+          "text": "frequenza,",
+          "start": 16.023,
+          "end": 16.643
+        },
+        {
+          "text": "vuol",
+          "start": 16.883,
+          "end": 17.023
+        },
+        {
+          "text": "dire",
+          "start": 17.043,
+          "end": 17.203
+        },
+        {
+          "text": "attenuare",
+          "start": 17.343,
+          "end": 18.043
+        },
+        {
+          "text": "le",
+          "start": 18.103,
+          "end": 18.163
+        },
+        {
+          "text": "frequenze",
+          "start": 18.183,
+          "end": 18.623
+        },
+        {
+          "text": "alte.",
+          "start": 18.723,
+          "end": 18.983
+        }
+      ]
+    },
+    {
+      "start": 19.903,
+      "end": 21.184,
+      "text": "Confronteremo tre candidati.",
+      "words": [
+        {
+          "text": "Confronteremo",
+          "start": 19.903,
+          "end": 20.443
+        },
+        {
+          "text": "tre",
+          "start": 20.523,
+          "end": 20.623
+        },
+        {
+          "text": "candidati.",
+          "start": 20.683,
+          "end": 21.184
+        }
+      ]
+    },
+    {
+      "start": 21.864,
+      "end": 24.204,
+      "text": "Il box, dove tutti i pesi sono uguali.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 21.864,
+          "end": 21.944
+        },
+        {
+          "text": "box,",
+          "start": 22.024,
+          "end": 22.244
+        },
+        {
+          "text": "dove",
+          "start": 22.624,
+          "end": 22.784
+        },
+        {
+          "text": "tutti",
+          "start": 22.904,
+          "end": 23.204
+        },
+        {
+          "text": "i",
+          "start": 23.264,
+          "end": 23.304
+        },
+        {
+          "text": "pesi",
+          "start": 23.344,
+          "end": 23.584
+        },
+        {
+          "text": "sono",
+          "start": 23.644,
+          "end": 23.824
+        },
+        {
+          "text": "uguali.",
+          "start": 23.864,
+          "end": 24.204
+        }
+      ]
+    },
+    {
+      "start": 24.824,
+      "end": 28.545,
+      "text": "La gaussiana, dove i pesi calano dolcemente con la distanza.",
+      "words": [
+        {
+          "text": "La",
+          "start": 24.824,
+          "end": 24.904
+        },
+        {
+          "text": "gaussiana,",
+          "start": 24.964,
+          "end": 25.624
+        },
+        {
+          "text": "dove",
+          "start": 26.004,
+          "end": 26.144
+        },
+        {
+          "text": "i",
+          "start": 26.184,
+          "end": 26.224
+        },
+        {
+          "text": "pesi",
+          "start": 26.244,
+          "end": 26.464
+        },
+        {
+          "text": "calano",
+          "start": 26.544,
+          "end": 26.865
+        },
+        {
+          "text": "dolcemente",
+          "start": 26.965,
+          "end": 27.745
+        },
+        {
+          "text": "con",
+          "start": 27.785,
+          "end": 27.885
+        },
+        {
+          "text": "la",
+          "start": 27.925,
+          "end": 27.985
+        },
+        {
+          "text": "distanza.",
+          "start": 28.005,
+          "end": 28.545
+        }
+      ]
+    },
+    {
+      "start": 29.245,
+      "end": 33.206,
+      "text": "Il binomiale, che è fatto di numeri interi e somiglia molto a una gaussiana.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 29.245,
+          "end": 29.345
+        },
+        {
+          "text": "binomiale,",
+          "start": 29.425,
+          "end": 30.045
+        },
+        {
+          "text": "che",
+          "start": 30.425,
+          "end": 30.505
+        },
+        {
+          "text": "è",
+          "start": 30.525,
+          "end": 30.565
+        },
+        {
+          "text": "fatto",
+          "start": 30.565,
+          "end": 30.805
+        },
+        {
+          "text": "di",
+          "start": 30.845,
+          "end": 30.925
+        },
+        {
+          "text": "numeri",
+          "start": 30.965,
+          "end": 31.205
+        },
+        {
+          "text": "interi",
+          "start": 31.245,
+          "end": 31.625
+        },
+        {
+          "text": "e",
+          "start": 31.865,
+          "end": 31.905
+        },
+        {
+          "text": "somiglia",
+          "start": 31.965,
+          "end": 32.305
+        },
+        {
+          "text": "molto",
+          "start": 32.345,
+          "end": 32.545
+        },
+        {
+          "text": "a",
+          "start": 32.566,
+          "end": 32.606
+        },
+        {
+          "text": "una",
+          "start": 32.606,
+          "end": 32.706
+        },
+        {
+          "text": "gaussiana.",
+          "start": 32.746,
+          "end": 33.206
+        }
+      ]
+    },
+    {
+      "start": 34.366,
+      "end": 35.466,
+      "text": "Quanto rumore tolgono?",
+      "words": [
+        {
+          "text": "Quanto",
+          "start": 34.366,
+          "end": 34.686
+        },
+        {
+          "text": "rumore",
+          "start": 34.726,
+          "end": 34.986
+        },
+        {
+          "text": "tolgono?",
+          "start": 35.046,
+          "end": 35.466
+        }
+      ]
+    },
+    {
+      "start": 36.306,
+      "end": 38.366,
+      "text": "Se il rumore è indipendente da pixel a pixel,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 36.306,
+          "end": 36.366
+        },
+        {
+          "text": "il",
+          "start": 36.426,
+          "end": 36.486
+        },
+        {
+          "text": "rumore",
+          "start": 36.506,
+          "end": 36.766
+        },
+        {
+          "text": "è",
+          "start": 36.786,
+          "end": 36.826
+        },
+        {
+          "text": "indipendente",
+          "start": 36.846,
+          "end": 37.406
+        },
+        {
+          "text": "da",
+          "start": 37.446,
+          "end": 37.526
+        },
+        {
+          "text": "pixel",
+          "start": 37.566,
+          "end": 37.886
+        },
+        {
+          "text": "a",
+          "start": 37.886,
+          "end": 37.926
+        },
+        {
+          "text": "pixel,",
+          "start": 37.966,
+          "end": 38.366
+        }
+      ]
+    },
+    {
+      "start": 38.747,
+      "end": 42.967,
+      "text": "la varianza in uscita è quella in ingresso, per la somma dei quadrati dei pesi.",
+      "words": [
+        {
+          "text": "la",
+          "start": 38.747,
+          "end": 38.807
+        },
+        {
+          "text": "varianza",
+          "start": 38.827,
+          "end": 39.227
+        },
+        {
+          "text": "in",
+          "start": 39.267,
+          "end": 39.327
+        },
+        {
+          "text": "uscita",
+          "start": 39.367,
+          "end": 39.827
+        },
+        {
+          "text": "è",
+          "start": 40.007,
+          "end": 40.047
+        },
+        {
+          "text": "quella",
+          "start": 40.087,
+          "end": 40.347
+        },
+        {
+          "text": "in",
+          "start": 40.427,
+          "end": 40.507
+        },
+        {
+          "text": "ingresso,",
+          "start": 40.567,
+          "end": 41.127
+        },
+        {
+          "text": "per",
+          "start": 41.327,
+          "end": 41.467
+        },
+        {
+          "text": "la",
+          "start": 41.507,
+          "end": 41.567
+        },
+        {
+          "text": "somma",
+          "start": 41.647,
+          "end": 41.947
+        },
+        {
+          "text": "dei",
+          "start": 41.987,
+          "end": 42.087
+        },
+        {
+          "text": "quadrati",
+          "start": 42.127,
+          "end": 42.507
+        },
+        {
+          "text": "dei",
+          "start": 42.547,
+          "end": 42.667
+        },
+        {
+          "text": "pesi.",
+          "start": 42.687,
+          "end": 42.967
+        }
+      ]
+    },
+    {
+      "start": 43.787,
+      "end": 46.628,
+      "text": "Con un box di nove pixel la varianza si divide per nove,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 43.787,
+          "end": 43.907
+        },
+        {
+          "text": "un",
+          "start": 43.927,
+          "end": 43.987
+        },
+        {
+          "text": "box",
+          "start": 44.007,
+          "end": 44.167
+        },
+        {
+          "text": "di",
+          "start": 44.327,
+          "end": 44.408
+        },
+        {
+          "text": "nove",
+          "start": 44.468,
+          "end": 44.688
+        },
+        {
+          "text": "pixel",
+          "start": 44.748,
+          "end": 45.148
+        },
+        {
+          "text": "la",
+          "start": 45.308,
+          "end": 45.368
+        },
+        {
+          "text": "varianza",
+          "start": 45.388,
+          "end": 45.768
+        },
+        {
+          "text": "si",
+          "start": 45.828,
+          "end": 45.908
+        },
+        {
+          "text": "divide",
+          "start": 45.948,
+          "end": 46.188
+        },
+        {
+          "text": "per",
+          "start": 46.228,
+          "end": 46.348
+        },
+        {
+          "text": "nove,",
+          "start": 46.408,
+          "end": 46.628
+        }
+      ]
+    },
+    {
+      "start": 47.168,
+      "end": 48.868,
+      "text": "quindi la deviazione standard per tre.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 47.168,
+          "end": 47.388
+        },
+        {
+          "text": "la",
+          "start": 47.428,
+          "end": 47.488
+        },
+        {
+          "text": "deviazione",
+          "start": 47.508,
+          "end": 47.948
+        },
+        {
+          "text": "standard",
+          "start": 47.988,
+          "end": 48.428
+        },
+        {
+          "text": "per",
+          "start": 48.568,
+          "end": 48.688
+        },
+        {
+          "text": "tre.",
+          "start": 48.748,
+          "end": 48.868
+        }
+      ]
+    },
+    {
+      "start": 49.528,
+      "end": 51.549,
+      "text": "Più pixel nella media, meno rumore.",
+      "words": [
+        {
+          "text": "Più",
+          "start": 49.528,
+          "end": 49.628
+        },
+        {
+          "text": "pixel",
+          "start": 49.708,
+          "end": 50.048
+        },
+        {
+          "text": "nella",
+          "start": 50.088,
+          "end": 50.268
+        },
+        {
+          "text": "media,",
+          "start": 50.308,
+          "end": 50.589
+        },
+        {
+          "text": "meno",
+          "start": 51.009,
+          "end": 51.169
+        },
+        {
+          "text": "rumore.",
+          "start": 51.229,
+          "end": 51.549
+        }
+      ]
+    },
+    {
+      "start": 52.249,
+      "end": 54.549,
+      "text": "Ma anche meno dettagli: è sempre un compromesso.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 52.249,
+          "end": 52.289
+        },
+        {
+          "text": "anche",
+          "start": 52.349,
+          "end": 52.489
+        },
+        {
+          "text": "meno",
+          "start": 52.529,
+          "end": 52.669
+        },
+        {
+          "text": "dettagli:",
+          "start": 52.709,
+          "end": 53.149
+        },
+        {
+          "text": "è",
+          "start": 53.629,
+          "end": 53.669
+        },
+        {
+          "text": "sempre",
+          "start": 53.709,
+          "end": 53.929
+        },
+        {
+          "text": "un",
+          "start": 53.949,
+          "end": 53.989
+        },
+        {
+          "text": "compromesso.",
+          "start": 54.009,
+          "end": 54.549
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,721 @@
+{
+  "duration": 48.722,
+  "segments": [
+    {
+      "start": 0.577,
+      "end": 1.117,
+      "text": "Come scegliere?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 0.577,
+          "end": 0.717
+        },
+        {
+          "text": "scegliere?",
+          "start": 0.757,
+          "end": 1.117
+        }
+      ]
+    },
+    {
+      "start": 1.777,
+      "end": 4.278,
+      "text": "Se hai pochi esempi e fretta, scrivi un buon prompt.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 1.777,
+          "end": 1.837
+        },
+        {
+          "text": "hai",
+          "start": 1.877,
+          "end": 1.977
+        },
+        {
+          "text": "pochi",
+          "start": 2.037,
+          "end": 2.237
+        },
+        {
+          "text": "esempi",
+          "start": 2.297,
+          "end": 2.637
+        },
+        {
+          "text": "e",
+          "start": 2.697,
+          "end": 2.737
+        },
+        {
+          "text": "fretta,",
+          "start": 2.797,
+          "end": 3.138
+        },
+        {
+          "text": "scrivi",
+          "start": 3.418,
+          "end": 3.678
+        },
+        {
+          "text": "un",
+          "start": 3.718,
+          "end": 3.778
+        },
+        {
+          "text": "buon",
+          "start": 3.798,
+          "end": 3.938
+        },
+        {
+          "text": "prompt.",
+          "start": 3.978,
+          "end": 4.278
+        }
+      ]
+    },
+    {
+      "start": 4.878,
+      "end": 8.098,
+      "text": "Se al modello mancano informazioni recenti, dagliele nel prompt:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 4.878,
+          "end": 4.938
+        },
+        {
+          "text": "al",
+          "start": 4.978,
+          "end": 5.038
+        },
+        {
+          "text": "modello",
+          "start": 5.038,
+          "end": 5.318
+        },
+        {
+          "text": "mancano",
+          "start": 5.378,
+          "end": 5.718
+        },
+        {
+          "text": "informazioni",
+          "start": 5.738,
+          "end": 6.278
+        },
+        {
+          "text": "recenti,",
+          "start": 6.358,
+          "end": 6.838
+        },
+        {
+          "text": "dagliele",
+          "start": 7.298,
+          "end": 7.618
+        },
+        {
+          "text": "nel",
+          "start": 7.658,
+          "end": 7.778
+        },
+        {
+          "text": "prompt:",
+          "start": 7.798,
+          "end": 8.098
+        }
+      ]
+    },
+    {
+      "start": 8.578,
+      "end": 10.698,
+      "text": "è un sistema che si chiama RAG, ci arriviamo.",
+      "words": [
+        {
+          "text": "è",
+          "start": 8.578,
+          "end": 8.618
+        },
+        {
+          "text": "un",
+          "start": 8.658,
+          "end": 8.738
+        },
+        {
+          "text": "sistema",
+          "start": 8.738,
+          "end": 8.998
+        },
+        {
+          "text": "che",
+          "start": 9.038,
+          "end": 9.118
+        },
+        {
+          "text": "si",
+          "start": 9.138,
+          "end": 9.198
+        },
+        {
+          "text": "chiama",
+          "start": 9.238,
+          "end": 9.438
+        },
+        {
+          "text": "RAG,",
+          "start": 9.678,
+          "end": 9.958
+        },
+        {
+          "text": "ci",
+          "start": 10.258,
+          "end": 10.318
+        },
+        {
+          "text": "arriviamo.",
+          "start": 10.338,
+          "end": 10.698
+        }
+      ]
+    },
+    {
+      "start": 11.478,
+      "end": 15.279,
+      "text": "Se vuoi uno stile o un compito stabile, e hai qualche migliaio di esempi,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 11.478,
+          "end": 11.538
+        },
+        {
+          "text": "vuoi",
+          "start": 11.578,
+          "end": 11.718
+        },
+        {
+          "text": "uno",
+          "start": 11.758,
+          "end": 11.858
+        },
+        {
+          "text": "stile",
+          "start": 11.938,
+          "end": 12.338
+        },
+        {
+          "text": "o",
+          "start": 12.478,
+          "end": 12.518
+        },
+        {
+          "text": "un",
+          "start": 12.578,
+          "end": 12.638
+        },
+        {
+          "text": "compito",
+          "start": 12.678,
+          "end": 13.039
+        },
+        {
+          "text": "stabile,",
+          "start": 13.119,
+          "end": 13.599
+        },
+        {
+          "text": "e",
+          "start": 13.879,
+          "end": 13.919
+        },
+        {
+          "text": "hai",
+          "start": 13.939,
+          "end": 14.039
+        },
+        {
+          "text": "qualche",
+          "start": 14.059,
+          "end": 14.319
+        },
+        {
+          "text": "migliaio",
+          "start": 14.379,
+          "end": 14.739
+        },
+        {
+          "text": "di",
+          "start": 14.779,
+          "end": 14.839
+        },
+        {
+          "text": "esempi,",
+          "start": 14.879,
+          "end": 15.279
+        }
+      ]
+    },
+    {
+      "start": 15.859,
+      "end": 16.099,
+      "text": "LoRA.",
+      "words": [
+        {
+          "text": "LoRA.",
+          "start": 15.859,
+          "end": 16.099
+        }
+      ]
+    },
+    {
+      "start": 17.159,
+      "end": 20.379,
+      "text": "Il fine-tuning completo conviene quando cambi lingua o dominio,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 17.159,
+          "end": 17.219
+        },
+        {
+          "text": "fine-tuning",
+          "start": 17.259,
+          "end": 17.659
+        },
+        {
+          "text": "completo",
+          "start": 17.699,
+          "end": 18.339
+        },
+        {
+          "text": "conviene",
+          "start": 18.539,
+          "end": 18.839
+        },
+        {
+          "text": "quando",
+          "start": 18.879,
+          "end": 19.099
+        },
+        {
+          "text": "cambi",
+          "start": 19.199,
+          "end": 19.519
+        },
+        {
+          "text": "lingua",
+          "start": 19.619,
+          "end": 19.859
+        },
+        {
+          "text": "o",
+          "start": 19.919,
+          "end": 19.959
+        },
+        {
+          "text": "dominio,",
+          "start": 19.979,
+          "end": 20.379
+        }
+      ]
+    },
+    {
+      "start": 20.819,
+      "end": 21.539,
+      "text": "e hai le macchine.",
+      "words": [
+        {
+          "text": "e",
+          "start": 20.819,
+          "end": 20.859
+        },
+        {
+          "text": "hai",
+          "start": 20.899,
+          "end": 21.019
+        },
+        {
+          "text": "le",
+          "start": 21.059,
+          "end": 21.119
+        },
+        {
+          "text": "macchine.",
+          "start": 21.139,
+          "end": 21.539
+        }
+      ]
+    },
+    {
+      "start": 22.259,
+      "end": 25.1,
+      "text": "Di solito si parte dall'alto e si scende solo se serve.",
+      "words": [
+        {
+          "text": "Di",
+          "start": 22.259,
+          "end": 22.339
+        },
+        {
+          "text": "solito",
+          "start": 22.379,
+          "end": 22.619
+        },
+        {
+          "text": "si",
+          "start": 22.659,
+          "end": 22.719
+        },
+        {
+          "text": "parte",
+          "start": 22.759,
+          "end": 22.959
+        },
+        {
+          "text": "dall'alto",
+          "start": 22.999,
+          "end": 23.48
+        },
+        {
+          "text": "e",
+          "start": 23.82,
+          "end": 23.86
+        },
+        {
+          "text": "si",
+          "start": 23.92,
+          "end": 24.0
+        },
+        {
+          "text": "scende",
+          "start": 24.04,
+          "end": 24.34
+        },
+        {
+          "text": "solo",
+          "start": 24.42,
+          "end": 24.62
+        },
+        {
+          "text": "se",
+          "start": 24.66,
+          "end": 24.72
+        },
+        {
+          "text": "serve.",
+          "start": 24.78,
+          "end": 25.1
+        }
+      ]
+    },
+    {
+      "start": 26.12,
+      "end": 27.22,
+      "text": "Le formule da portare via:",
+      "words": [
+        {
+          "text": "Le",
+          "start": 26.12,
+          "end": 26.2
+        },
+        {
+          "text": "formule",
+          "start": 26.24,
+          "end": 26.62
+        },
+        {
+          "text": "da",
+          "start": 26.64,
+          "end": 26.7
+        },
+        {
+          "text": "portare",
+          "start": 26.74,
+          "end": 27.0
+        },
+        {
+          "text": "via:",
+          "start": 27.04,
+          "end": 27.22
+        }
+      ]
+    },
+    {
+      "start": 27.9,
+      "end": 30.4,
+      "text": "la strada originale più x A B.",
+      "words": [
+        {
+          "text": "la",
+          "start": 27.9,
+          "end": 27.98
+        },
+        {
+          "text": "strada",
+          "start": 28.04,
+          "end": 28.3
+        },
+        {
+          "text": "originale",
+          "start": 28.32,
+          "end": 28.78
+        },
+        {
+          "text": "più",
+          "start": 28.84,
+          "end": 28.96
+        },
+        {
+          "text": "x",
+          "start": 29.3,
+          "end": 29.34
+        },
+        {
+          "text": "A",
+          "start": 29.82,
+          "end": 29.86
+        },
+        {
+          "text": "B.",
+          "start": 30.36,
+          "end": 30.4
+        }
+      ]
+    },
+    {
+      "start": 31.52,
+      "end": 32.88,
+      "text": "R per k più d parametri.",
+      "words": [
+        {
+          "text": "R",
+          "start": 31.52,
+          "end": 31.56
+        },
+        {
+          "text": "per",
+          "start": 31.72,
+          "end": 31.84
+        },
+        {
+          "text": "k",
+          "start": 31.92,
+          "end": 31.96
+        },
+        {
+          "text": "più",
+          "start": 32.08,
+          "end": 32.28
+        },
+        {
+          "text": "d",
+          "start": 32.32,
+          "end": 32.36
+        },
+        {
+          "text": "parametri.",
+          "start": 32.44,
+          "end": 32.88
+        }
+      ]
+    },
+    {
+      "start": 33.541,
+      "end": 34.881,
+      "text": "B a zero all'inizio.",
+      "words": [
+        {
+          "text": "B",
+          "start": 33.541,
+          "end": 33.581
+        },
+        {
+          "text": "a",
+          "start": 33.861,
+          "end": 33.901
+        },
+        {
+          "text": "zero",
+          "start": 34.061,
+          "end": 34.341
+        },
+        {
+          "text": "all'inizio.",
+          "start": 34.381,
+          "end": 34.881
+        }
+      ]
+    },
+    {
+      "start": 35.641,
+      "end": 36.681,
+      "text": "Fusione alla fine.",
+      "words": [
+        {
+          "text": "Fusione",
+          "start": 35.641,
+          "end": 36.081
+        },
+        {
+          "text": "alla",
+          "start": 36.261,
+          "end": 36.421
+        },
+        {
+          "text": "fine.",
+          "start": 36.461,
+          "end": 36.681
+        }
+      ]
+    },
+    {
+      "start": 38.321,
+      "end": 39.981,
+      "text": "Ora il modello obbedisce.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 38.321,
+          "end": 38.481
+        },
+        {
+          "text": "il",
+          "start": 38.681,
+          "end": 38.781
+        },
+        {
+          "text": "modello",
+          "start": 38.821,
+          "end": 39.181
+        },
+        {
+          "text": "obbedisce.",
+          "start": 39.361,
+          "end": 39.981
+        }
+      ]
+    },
+    {
+      "start": 40.541,
+      "end": 43.962,
+      "text": "Ma fra due risposte entrambe corrette, quale è migliore?",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 40.541,
+          "end": 40.601
+        },
+        {
+          "text": "fra",
+          "start": 40.861,
+          "end": 40.961
+        },
+        {
+          "text": "due",
+          "start": 41.021,
+          "end": 41.141
+        },
+        {
+          "text": "risposte",
+          "start": 41.161,
+          "end": 41.541
+        },
+        {
+          "text": "entrambe",
+          "start": 41.601,
+          "end": 42.101
+        },
+        {
+          "text": "corrette,",
+          "start": 42.161,
+          "end": 42.701
+        },
+        {
+          "text": "quale",
+          "start": 43.121,
+          "end": 43.362
+        },
+        {
+          "text": "è",
+          "start": 43.402,
+          "end": 43.442
+        },
+        {
+          "text": "migliore?",
+          "start": 43.482,
+          "end": 43.962
+        }
+      ]
+    },
+    {
+      "start": 44.522,
+      "end": 45.782,
+      "text": "Non c'è un'etichetta giusta.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 44.522,
+          "end": 44.662
+        },
+        {
+          "text": "c'è",
+          "start": 44.722,
+          "end": 44.842
+        },
+        {
+          "text": "un'etichetta",
+          "start": 44.902,
+          "end": 45.382
+        },
+        {
+          "text": "giusta.",
+          "start": 45.442,
+          "end": 45.782
+        }
+      ]
+    },
+    {
+      "start": 46.162,
+      "end": 48.222,
+      "text": "C'è solo qualcuno che dice: preferisco questa.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 46.162,
+          "end": 46.242
+        },
+        {
+          "text": "solo",
+          "start": 46.262,
+          "end": 46.442
+        },
+        {
+          "text": "qualcuno",
+          "start": 46.482,
+          "end": 46.782
+        },
+        {
+          "text": "che",
+          "start": 46.802,
+          "end": 46.882
+        },
+        {
+          "text": "dice:",
+          "start": 46.922,
+          "end": 47.122
+        },
+        {
+          "text": "preferisco",
+          "start": 47.482,
+          "end": 47.922
+        },
+        {
+          "text": "questa.",
+          "start": 47.962,
+          "end": 48.222
+        }
+      ]
+    }
+  ]
+}

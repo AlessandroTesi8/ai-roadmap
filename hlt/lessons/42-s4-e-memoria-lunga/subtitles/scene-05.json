@@ -1,0 +1,749 @@
+{
+  "duration": 55.718,
+  "segments": [
+    {
+      "start": 1.468,
+      "end": 5.549,
+      "text": "Un filtro, tre modi di calcolarlo, e una matrice che sa ricordare.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 1.468,
+          "end": 1.568
+        },
+        {
+          "text": "filtro,",
+          "start": 1.628,
+          "end": 2.008
+        },
+        {
+          "text": "tre",
+          "start": 2.508,
+          "end": 2.668
+        },
+        {
+          "text": "modi",
+          "start": 2.748,
+          "end": 2.928
+        },
+        {
+          "text": "di",
+          "start": 2.968,
+          "end": 3.028
+        },
+        {
+          "text": "calcolarlo,",
+          "start": 3.068,
+          "end": 3.648
+        },
+        {
+          "text": "e",
+          "start": 4.168,
+          "end": 4.208
+        },
+        {
+          "text": "una",
+          "start": 4.288,
+          "end": 4.408
+        },
+        {
+          "text": "matrice",
+          "start": 4.428,
+          "end": 4.768
+        },
+        {
+          "text": "che",
+          "start": 4.808,
+          "end": 4.889
+        },
+        {
+          "text": "sa",
+          "start": 4.929,
+          "end": 5.009
+        },
+        {
+          "text": "ricordare.",
+          "start": 5.049,
+          "end": 5.549
+        }
+      ]
+    },
+    {
+      "start": 6.869,
+      "end": 12.37,
+      "text": "Su segnali, audio e immagini lette in fila, questi modelli sono formidabili.",
+      "words": [
+        {
+          "text": "Su",
+          "start": 6.869,
+          "end": 6.949
+        },
+        {
+          "text": "segnali,",
+          "start": 7.129,
+          "end": 7.729
+        },
+        {
+          "text": "audio",
+          "start": 8.129,
+          "end": 8.509
+        },
+        {
+          "text": "e",
+          "start": 8.589,
+          "end": 8.629
+        },
+        {
+          "text": "immagini",
+          "start": 8.669,
+          "end": 9.169
+        },
+        {
+          "text": "lette",
+          "start": 9.489,
+          "end": 9.729
+        },
+        {
+          "text": "in",
+          "start": 9.769,
+          "end": 9.829
+        },
+        {
+          "text": "fila,",
+          "start": 9.909,
+          "end": 10.23
+        },
+        {
+          "text": "questi",
+          "start": 10.59,
+          "end": 10.81
+        },
+        {
+          "text": "modelli",
+          "start": 10.87,
+          "end": 11.17
+        },
+        {
+          "text": "sono",
+          "start": 11.23,
+          "end": 11.41
+        },
+        {
+          "text": "formidabili.",
+          "start": 11.53,
+          "end": 12.37
+        }
+      ]
+    },
+    {
+      "start": 13.09,
+      "end": 16.091,
+      "text": "Sul linguaggio, invece, restano un soffio dietro al transformer.",
+      "words": [
+        {
+          "text": "Sul",
+          "start": 13.09,
+          "end": 13.23
+        },
+        {
+          "text": "linguaggio,",
+          "start": 13.27,
+          "end": 13.79
+        },
+        {
+          "text": "invece,",
+          "start": 13.97,
+          "end": 14.27
+        },
+        {
+          "text": "restano",
+          "start": 14.31,
+          "end": 14.63
+        },
+        {
+          "text": "un",
+          "start": 14.67,
+          "end": 14.73
+        },
+        {
+          "text": "soffio",
+          "start": 14.81,
+          "end": 15.19
+        },
+        {
+          "text": "dietro",
+          "start": 15.23,
+          "end": 15.41
+        },
+        {
+          "text": "al",
+          "start": 15.451,
+          "end": 15.511
+        },
+        {
+          "text": "transformer.",
+          "start": 15.531,
+          "end": 16.091
+        }
+      ]
+    },
+    {
+      "start": 16.911,
+      "end": 17.271,
+      "text": "Come mai?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 16.911,
+          "end": 17.051
+        },
+        {
+          "text": "mai?",
+          "start": 17.091,
+          "end": 17.271
+        }
+      ]
+    },
+    {
+      "start": 18.411,
+      "end": 20.691,
+      "text": "Guarda questa frase, con due esitazioni in mezzo.",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 18.411,
+          "end": 18.631
+        },
+        {
+          "text": "questa",
+          "start": 18.671,
+          "end": 18.851
+        },
+        {
+          "text": "frase,",
+          "start": 18.891,
+          "end": 19.171
+        },
+        {
+          "text": "con",
+          "start": 19.531,
+          "end": 19.671
+        },
+        {
+          "text": "due",
+          "start": 19.711,
+          "end": 19.851
+        },
+        {
+          "text": "esitazioni",
+          "start": 19.871,
+          "end": 20.291
+        },
+        {
+          "text": "in",
+          "start": 20.331,
+          "end": 20.371
+        },
+        {
+          "text": "mezzo.",
+          "start": 20.411,
+          "end": 20.691
+        }
+      ]
+    },
+    {
+      "start": 21.652,
+      "end": 23.112,
+      "text": "La capitale della Toscana, uh, um,",
+      "words": [
+        {
+          "text": "La",
+          "start": 21.652,
+          "end": 21.712
+        },
+        {
+          "text": "capitale",
+          "start": 21.752,
+          "end": 22.112
+        },
+        {
+          "text": "della",
+          "start": 22.132,
+          "end": 22.272
+        },
+        {
+          "text": "Toscana,",
+          "start": 22.312,
+          "end": 22.692
+        },
+        {
+          "text": "uh,",
+          "start": 22.912,
+          "end": 22.952
+        },
+        {
+          "text": "um,",
+          "start": 22.952,
+          "end": 23.112
+        }
+      ]
+    },
+    {
+      "start": 23.692,
+      "end": 23.732,
+      "text": "è.",
+      "words": [
+        {
+          "text": "è.",
+          "start": 23.692,
+          "end": 23.732
+        }
+      ]
+    },
+    {
+      "start": 24.932,
+      "end": 27.273,
+      "text": "Il filtro assegna un peso a ogni distanza:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 24.932,
+          "end": 25.032
+        },
+        {
+          "text": "filtro",
+          "start": 25.092,
+          "end": 25.472
+        },
+        {
+          "text": "assegna",
+          "start": 25.652,
+          "end": 25.992
+        },
+        {
+          "text": "un",
+          "start": 26.032,
+          "end": 26.093
+        },
+        {
+          "text": "peso",
+          "start": 26.133,
+          "end": 26.393
+        },
+        {
+          "text": "a",
+          "start": 26.493,
+          "end": 26.533
+        },
+        {
+          "text": "ogni",
+          "start": 26.593,
+          "end": 26.733
+        },
+        {
+          "text": "distanza:",
+          "start": 26.773,
+          "end": 27.273
+        }
+      ]
+    },
+    {
+      "start": 28.073,
+      "end": 29.753,
+      "text": "cinque passi fa, quattro passi fa.",
+      "words": [
+        {
+          "text": "cinque",
+          "start": 28.073,
+          "end": 28.313
+        },
+        {
+          "text": "passi",
+          "start": 28.353,
+          "end": 28.553
+        },
+        {
+          "text": "fa,",
+          "start": 28.593,
+          "end": 28.673
+        },
+        {
+          "text": "quattro",
+          "start": 29.133,
+          "end": 29.393
+        },
+        {
+          "text": "passi",
+          "start": 29.413,
+          "end": 29.633
+        },
+        {
+          "text": "fa.",
+          "start": 29.673,
+          "end": 29.753
+        }
+      ]
+    },
+    {
+      "start": 30.913,
+      "end": 32.854,
+      "text": "Se scambi Toscana con um,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 30.913,
+          "end": 30.993
+        },
+        {
+          "text": "scambi",
+          "start": 31.033,
+          "end": 31.313
+        },
+        {
+          "text": "Toscana",
+          "start": 31.454,
+          "end": 32.094
+        },
+        {
+          "text": "con",
+          "start": 32.214,
+          "end": 32.374
+        },
+        {
+          "text": "um,",
+          "start": 32.634,
+          "end": 32.854
+        }
+      ]
+    },
+    {
+      "start": 33.654,
+      "end": 34.714,
+      "text": "i pesi restano dove sono.",
+      "words": [
+        {
+          "text": "i",
+          "start": 33.654,
+          "end": 33.694
+        },
+        {
+          "text": "pesi",
+          "start": 33.734,
+          "end": 33.934
+        },
+        {
+          "text": "restano",
+          "start": 33.994,
+          "end": 34.274
+        },
+        {
+          "text": "dove",
+          "start": 34.314,
+          "end": 34.454
+        },
+        {
+          "text": "sono.",
+          "start": 34.494,
+          "end": 34.714
+        }
+      ]
+    },
+    {
+      "start": 35.554,
+      "end": 38.235,
+      "text": "L'esitazione riceve l'attenzione che spettava alla Toscana.",
+      "words": [
+        {
+          "text": "L'esitazione",
+          "start": 35.554,
+          "end": 36.274
+        },
+        {
+          "text": "riceve",
+          "start": 36.334,
+          "end": 36.614
+        },
+        {
+          "text": "l'attenzione",
+          "start": 36.654,
+          "end": 37.135
+        },
+        {
+          "text": "che",
+          "start": 37.175,
+          "end": 37.235
+        },
+        {
+          "text": "spettava",
+          "start": 37.275,
+          "end": 37.615
+        },
+        {
+          "text": "alla",
+          "start": 37.655,
+          "end": 37.795
+        },
+        {
+          "text": "Toscana.",
+          "start": 37.815,
+          "end": 38.235
+        }
+      ]
+    },
+    {
+      "start": 39.135,
+      "end": 41.335,
+      "text": "Il modello vede le distanze, non le parole.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 39.135,
+          "end": 39.195
+        },
+        {
+          "text": "modello",
+          "start": 39.235,
+          "end": 39.515
+        },
+        {
+          "text": "vede",
+          "start": 39.555,
+          "end": 39.695
+        },
+        {
+          "text": "le",
+          "start": 39.735,
+          "end": 39.795
+        },
+        {
+          "text": "distanze,",
+          "start": 39.835,
+          "end": 40.435
+        },
+        {
+          "text": "non",
+          "start": 40.695,
+          "end": 40.835
+        },
+        {
+          "text": "le",
+          "start": 40.875,
+          "end": 40.935
+        },
+        {
+          "text": "parole.",
+          "start": 40.955,
+          "end": 41.335
+        }
+      ]
+    },
+    {
+      "start": 42.076,
+      "end": 45.836,
+      "text": "Non può dire: questa è importante, la tengo, quest'altra la ignoro.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 42.076,
+          "end": 42.176
+        },
+        {
+          "text": "può",
+          "start": 42.216,
+          "end": 42.316
+        },
+        {
+          "text": "dire:",
+          "start": 42.436,
+          "end": 42.656
+        },
+        {
+          "text": "questa",
+          "start": 43.036,
+          "end": 43.256
+        },
+        {
+          "text": "è",
+          "start": 43.276,
+          "end": 43.316
+        },
+        {
+          "text": "importante,",
+          "start": 43.316,
+          "end": 43.996
+        },
+        {
+          "text": "la",
+          "start": 44.196,
+          "end": 44.256
+        },
+        {
+          "text": "tengo,",
+          "start": 44.316,
+          "end": 44.656
+        },
+        {
+          "text": "quest'altra",
+          "start": 44.736,
+          "end": 45.256
+        },
+        {
+          "text": "la",
+          "start": 45.296,
+          "end": 45.376
+        },
+        {
+          "text": "ignoro.",
+          "start": 45.396,
+          "end": 45.836
+        }
+      ]
+    },
+    {
+      "start": 46.956,
+      "end": 50.177,
+      "text": "Per farlo, deve lasciare che sia la parola stessa a regolare la memoria.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 46.956,
+          "end": 47.056
+        },
+        {
+          "text": "farlo,",
+          "start": 47.096,
+          "end": 47.336
+        },
+        {
+          "text": "deve",
+          "start": 47.517,
+          "end": 47.677
+        },
+        {
+          "text": "lasciare",
+          "start": 47.717,
+          "end": 48.057
+        },
+        {
+          "text": "che",
+          "start": 48.097,
+          "end": 48.177
+        },
+        {
+          "text": "sia",
+          "start": 48.237,
+          "end": 48.357
+        },
+        {
+          "text": "la",
+          "start": 48.417,
+          "end": 48.477
+        },
+        {
+          "text": "parola",
+          "start": 48.517,
+          "end": 48.777
+        },
+        {
+          "text": "stessa",
+          "start": 48.837,
+          "end": 49.177
+        },
+        {
+          "text": "a",
+          "start": 49.217,
+          "end": 49.257
+        },
+        {
+          "text": "regolare",
+          "start": 49.297,
+          "end": 49.657
+        },
+        {
+          "text": "la",
+          "start": 49.697,
+          "end": 49.757
+        },
+        {
+          "text": "memoria.",
+          "start": 49.777,
+          "end": 50.177
+        }
+      ]
+    },
+    {
+      "start": 51.017,
+      "end": 52.938,
+      "text": "Basta che delta dipenda dal token.",
+      "words": [
+        {
+          "text": "Basta",
+          "start": 51.017,
+          "end": 51.257
+        },
+        {
+          "text": "che",
+          "start": 51.317,
+          "end": 51.397
+        },
+        {
+          "text": "delta",
+          "start": 51.497,
+          "end": 51.877
+        },
+        {
+          "text": "dipenda",
+          "start": 52.137,
+          "end": 52.437
+        },
+        {
+          "text": "dal",
+          "start": 52.477,
+          "end": 52.577
+        },
+        {
+          "text": "token.",
+          "start": 52.617,
+          "end": 52.938
+        }
+      ]
+    },
+    {
+      "start": 53.758,
+      "end": 55.218,
+      "text": "Il prossimo capitolo si chiama Mamba.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 53.758,
+          "end": 53.818
+        },
+        {
+          "text": "prossimo",
+          "start": 53.858,
+          "end": 54.158
+        },
+        {
+          "text": "capitolo",
+          "start": 54.198,
+          "end": 54.558
+        },
+        {
+          "text": "si",
+          "start": 54.618,
+          "end": 54.678
+        },
+        {
+          "text": "chiama",
+          "start": 54.718,
+          "end": 54.918
+        },
+        {
+          "text": "Mamba.",
+          "start": 54.958,
+          "end": 55.218
+        }
+      ]
+    }
+  ]
+}

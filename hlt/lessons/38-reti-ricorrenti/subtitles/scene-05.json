@@ -1,0 +1,700 @@
+{
+  "duration": 53.232,
+  "segments": [
+    {
+      "start": 0.609,
+      "end": 4.549,
+      "text": "Le cose da ricordare sono poche: un'equazione, pesi condivisi,",
+      "words": [
+        {
+          "text": "Le",
+          "start": 0.609,
+          "end": 0.689
+        },
+        {
+          "text": "cose",
+          "start": 0.709,
+          "end": 0.909
+        },
+        {
+          "text": "da",
+          "start": 0.969,
+          "end": 1.009
+        },
+        {
+          "text": "ricordare",
+          "start": 1.049,
+          "end": 1.529
+        },
+        {
+          "text": "sono",
+          "start": 1.589,
+          "end": 1.789
+        },
+        {
+          "text": "poche:",
+          "start": 1.829,
+          "end": 2.109
+        },
+        {
+          "text": "un'equazione,",
+          "start": 2.649,
+          "end": 3.249
+        },
+        {
+          "text": "pesi",
+          "start": 3.629,
+          "end": 3.909
+        },
+        {
+          "text": "condivisi,",
+          "start": 3.949,
+          "end": 4.549
+        }
+      ]
+    },
+    {
+      "start": 4.949,
+      "end": 6.489,
+      "text": "e una rete srotolata nel tempo.",
+      "words": [
+        {
+          "text": "e",
+          "start": 4.949,
+          "end": 4.989
+        },
+        {
+          "text": "una",
+          "start": 5.069,
+          "end": 5.189
+        },
+        {
+          "text": "rete",
+          "start": 5.229,
+          "end": 5.429
+        },
+        {
+          "text": "srotolata",
+          "start": 5.509,
+          "end": 5.969
+        },
+        {
+          "text": "nel",
+          "start": 6.009,
+          "end": 6.149
+        },
+        {
+          "text": "tempo.",
+          "start": 6.189,
+          "end": 6.489
+        }
+      ]
+    },
+    {
+      "start": 7.349,
+      "end": 12.669,
+      "text": "A favore: lo stato ha dimensione fissa, e leggere un milione di parole costa,",
+      "words": [
+        {
+          "text": "A",
+          "start": 7.349,
+          "end": 7.389
+        },
+        {
+          "text": "favore:",
+          "start": 7.469,
+          "end": 7.829
+        },
+        {
+          "text": "lo",
+          "start": 8.229,
+          "end": 8.309
+        },
+        {
+          "text": "stato",
+          "start": 8.389,
+          "end": 8.769
+        },
+        {
+          "text": "ha",
+          "start": 8.929,
+          "end": 8.989
+        },
+        {
+          "text": "dimensione",
+          "start": 9.109,
+          "end": 9.589
+        },
+        {
+          "text": "fissa,",
+          "start": 9.689,
+          "end": 10.069
+        },
+        {
+          "text": "e",
+          "start": 10.609,
+          "end": 10.649
+        },
+        {
+          "text": "leggere",
+          "start": 10.729,
+          "end": 11.069
+        },
+        {
+          "text": "un",
+          "start": 11.129,
+          "end": 11.189
+        },
+        {
+          "text": "milione",
+          "start": 11.229,
+          "end": 11.609
+        },
+        {
+          "text": "di",
+          "start": 11.669,
+          "end": 11.729
+        },
+        {
+          "text": "parole",
+          "start": 11.769,
+          "end": 12.149
+        },
+        {
+          "text": "costa,",
+          "start": 12.249,
+          "end": 12.669
+        }
+      ]
+    },
+    {
+      "start": 12.829,
+      "end": 14.67,
+      "text": "per ognuna, quanto leggerne dieci.",
+      "words": [
+        {
+          "text": "per",
+          "start": 12.829,
+          "end": 12.969
+        },
+        {
+          "text": "ognuna,",
+          "start": 13.029,
+          "end": 13.49
+        },
+        {
+          "text": "quanto",
+          "start": 13.63,
+          "end": 13.87
+        },
+        {
+          "text": "leggerne",
+          "start": 13.91,
+          "end": 14.31
+        },
+        {
+          "text": "dieci.",
+          "start": 14.37,
+          "end": 14.67
+        }
+      ]
+    },
+    {
+      "start": 15.47,
+      "end": 17.23,
+      "text": "Contro: si addestra in fila indiana.",
+      "words": [
+        {
+          "text": "Contro:",
+          "start": 15.47,
+          "end": 15.87
+        },
+        {
+          "text": "si",
+          "start": 16.21,
+          "end": 16.27
+        },
+        {
+          "text": "addestra",
+          "start": 16.31,
+          "end": 16.63
+        },
+        {
+          "text": "in",
+          "start": 16.67,
+          "end": 16.73
+        },
+        {
+          "text": "fila",
+          "start": 16.75,
+          "end": 16.93
+        },
+        {
+          "text": "indiana.",
+          "start": 16.93,
+          "end": 17.23
+        }
+      ]
+    },
+    {
+      "start": 18.17,
+      "end": 19.69,
+      "text": "E poi c'è quell'in teoria.",
+      "words": [
+        {
+          "text": "E",
+          "start": 18.17,
+          "end": 18.21
+        },
+        {
+          "text": "poi",
+          "start": 18.27,
+          "end": 18.39
+        },
+        {
+          "text": "c'è",
+          "start": 18.43,
+          "end": 18.55
+        },
+        {
+          "text": "quell'in",
+          "start": 18.61,
+          "end": 19.09
+        },
+        {
+          "text": "teoria.",
+          "start": 19.17,
+          "end": 19.69
+        }
+      ]
+    },
+    {
+      "start": 20.61,
+      "end": 24.33,
+      "text": "I voli, che la compagnia stava cancellando, erano pieni.",
+      "words": [
+        {
+          "text": "I",
+          "start": 20.61,
+          "end": 20.65
+        },
+        {
+          "text": "voli,",
+          "start": 20.73,
+          "end": 21.07
+        },
+        {
+          "text": "che",
+          "start": 21.37,
+          "end": 21.45
+        },
+        {
+          "text": "la",
+          "start": 21.51,
+          "end": 21.55
+        },
+        {
+          "text": "compagnia",
+          "start": 21.59,
+          "end": 22.09
+        },
+        {
+          "text": "stava",
+          "start": 22.15,
+          "end": 22.35
+        },
+        {
+          "text": "cancellando,",
+          "start": 22.41,
+          "end": 23.07
+        },
+        {
+          "text": "erano",
+          "start": 23.47,
+          "end": 23.81
+        },
+        {
+          "text": "pieni.",
+          "start": 23.99,
+          "end": 24.33
+        }
+      ]
+    },
+    {
+      "start": 25.09,
+      "end": 28.45,
+      "text": "Per scegliere erano, plurale, devi ricordare voli.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 25.09,
+          "end": 25.21
+        },
+        {
+          "text": "scegliere",
+          "start": 25.23,
+          "end": 25.65
+        },
+        {
+          "text": "erano,",
+          "start": 25.81,
+          "end": 26.15
+        },
+        {
+          "text": "plurale,",
+          "start": 26.31,
+          "end": 26.79
+        },
+        {
+          "text": "devi",
+          "start": 27.23,
+          "end": 27.39
+        },
+        {
+          "text": "ricordare",
+          "start": 27.45,
+          "end": 27.91
+        },
+        {
+          "text": "voli.",
+          "start": 28.13,
+          "end": 28.45
+        }
+      ]
+    },
+    {
+      "start": 28.91,
+      "end": 32.491,
+      "text": "Ma in mezzo c'è compagnia, singolare, e molto più vicina.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 28.91,
+          "end": 28.97
+        },
+        {
+          "text": "in",
+          "start": 29.131,
+          "end": 29.191
+        },
+        {
+          "text": "mezzo",
+          "start": 29.231,
+          "end": 29.451
+        },
+        {
+          "text": "c'è",
+          "start": 29.491,
+          "end": 29.591
+        },
+        {
+          "text": "compagnia,",
+          "start": 29.671,
+          "end": 30.231
+        },
+        {
+          "text": "singolare,",
+          "start": 30.751,
+          "end": 31.311
+        },
+        {
+          "text": "e",
+          "start": 31.551,
+          "end": 31.591
+        },
+        {
+          "text": "molto",
+          "start": 31.711,
+          "end": 31.971
+        },
+        {
+          "text": "più",
+          "start": 32.011,
+          "end": 32.111
+        },
+        {
+          "text": "vicina.",
+          "start": 32.151,
+          "end": 32.491
+        }
+      ]
+    },
+    {
+      "start": 33.271,
+      "end": 35.171,
+      "text": "Una rete ricorrente semplice sbaglia spesso.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 33.271,
+          "end": 33.391
+        },
+        {
+          "text": "rete",
+          "start": 33.431,
+          "end": 33.611
+        },
+        {
+          "text": "ricorrente",
+          "start": 33.651,
+          "end": 34.071
+        },
+        {
+          "text": "semplice",
+          "start": 34.111,
+          "end": 34.451
+        },
+        {
+          "text": "sbaglia",
+          "start": 34.511,
+          "end": 34.791
+        },
+        {
+          "text": "spesso.",
+          "start": 34.831,
+          "end": 35.171
+        }
+      ]
+    },
+    {
+      "start": 35.831,
+      "end": 38.791,
+      "text": "Eppure lo stato poteva contenere quell'informazione.",
+      "words": [
+        {
+          "text": "Eppure",
+          "start": 35.831,
+          "end": 36.271
+        },
+        {
+          "text": "lo",
+          "start": 36.571,
+          "end": 36.651
+        },
+        {
+          "text": "stato",
+          "start": 36.671,
+          "end": 36.891
+        },
+        {
+          "text": "poteva",
+          "start": 36.991,
+          "end": 37.271
+        },
+        {
+          "text": "contenere",
+          "start": 37.351,
+          "end": 37.911
+        },
+        {
+          "text": "quell'informazione.",
+          "start": 37.951,
+          "end": 38.791
+        }
+      ]
+    },
+    {
+      "start": 39.351,
+      "end": 41.091,
+      "text": "Perché non impara a conservarla?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 39.351,
+          "end": 39.611
+        },
+        {
+          "text": "non",
+          "start": 39.791,
+          "end": 39.931
+        },
+        {
+          "text": "impara",
+          "start": 39.991,
+          "end": 40.311
+        },
+        {
+          "text": "a",
+          "start": 40.331,
+          "end": 40.371
+        },
+        {
+          "text": "conservarla?",
+          "start": 40.371,
+          "end": 41.091
+        }
+      ]
+    },
+    {
+      "start": 41.671,
+      "end": 43.171,
+      "text": "La risposta non sta nella memoria.",
+      "words": [
+        {
+          "text": "La",
+          "start": 41.671,
+          "end": 41.731
+        },
+        {
+          "text": "risposta",
+          "start": 41.771,
+          "end": 42.131
+        },
+        {
+          "text": "non",
+          "start": 42.211,
+          "end": 42.331
+        },
+        {
+          "text": "sta",
+          "start": 42.371,
+          "end": 42.491
+        },
+        {
+          "text": "nella",
+          "start": 42.551,
+          "end": 42.751
+        },
+        {
+          "text": "memoria.",
+          "start": 42.791,
+          "end": 43.171
+        }
+      ]
+    },
+    {
+      "start": 43.591,
+      "end": 48.532,
+      "text": "Sta nel gradiente: il segnale che dovrebbe insegnarle a ricordare si spegne per strada.",
+      "words": [
+        {
+          "text": "Sta",
+          "start": 43.591,
+          "end": 43.711
+        },
+        {
+          "text": "nel",
+          "start": 43.811,
+          "end": 43.971
+        },
+        {
+          "text": "gradiente:",
+          "start": 44.031,
+          "end": 44.591
+        },
+        {
+          "text": "il",
+          "start": 45.052,
+          "end": 45.132
+        },
+        {
+          "text": "segnale",
+          "start": 45.212,
+          "end": 45.672
+        },
+        {
+          "text": "che",
+          "start": 45.712,
+          "end": 45.792
+        },
+        {
+          "text": "dovrebbe",
+          "start": 45.832,
+          "end": 46.152
+        },
+        {
+          "text": "insegnarle",
+          "start": 46.192,
+          "end": 46.752
+        },
+        {
+          "text": "a",
+          "start": 46.792,
+          "end": 46.832
+        },
+        {
+          "text": "ricordare",
+          "start": 46.872,
+          "end": 47.492
+        },
+        {
+          "text": "si",
+          "start": 47.672,
+          "end": 47.752
+        },
+        {
+          "text": "spegne",
+          "start": 47.792,
+          "end": 48.052
+        },
+        {
+          "text": "per",
+          "start": 48.092,
+          "end": 48.192
+        },
+        {
+          "text": "strada.",
+          "start": 48.232,
+          "end": 48.532
+        }
+      ]
+    },
+    {
+      "start": 49.312,
+      "end": 52.732,
+      "text": "Nel prossimo capitolo lo vediamo spegnersi, e costruiamo il rimedio.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 49.312,
+          "end": 49.432
+        },
+        {
+          "text": "prossimo",
+          "start": 49.472,
+          "end": 49.772
+        },
+        {
+          "text": "capitolo",
+          "start": 49.812,
+          "end": 50.192
+        },
+        {
+          "text": "lo",
+          "start": 50.592,
+          "end": 50.652
+        },
+        {
+          "text": "vediamo",
+          "start": 50.692,
+          "end": 50.952
+        },
+        {
+          "text": "spegnersi,",
+          "start": 51.012,
+          "end": 51.592
+        },
+        {
+          "text": "e",
+          "start": 51.732,
+          "end": 51.772
+        },
+        {
+          "text": "costruiamo",
+          "start": 51.812,
+          "end": 52.272
+        },
+        {
+          "text": "il",
+          "start": 52.312,
+          "end": 52.352
+        },
+        {
+          "text": "rimedio.",
+          "start": 52.392,
+          "end": 52.732
+        }
+      ]
+    }
+  ]
+}

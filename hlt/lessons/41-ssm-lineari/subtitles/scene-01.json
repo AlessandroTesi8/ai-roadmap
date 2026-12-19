@@ -1,0 +1,774 @@
+{
+  "duration": 51.032,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 2.0,
+      "text": "Ci sono due modi di ricordare un libro.",
+      "words": [
+        {
+          "text": "Ci",
+          "start": 0.02,
+          "end": 0.1
+        },
+        {
+          "text": "sono",
+          "start": 0.16,
+          "end": 0.34
+        },
+        {
+          "text": "due",
+          "start": 0.5,
+          "end": 0.68
+        },
+        {
+          "text": "modi",
+          "start": 0.72,
+          "end": 0.98
+        },
+        {
+          "text": "di",
+          "start": 1.04,
+          "end": 1.1
+        },
+        {
+          "text": "ricordare",
+          "start": 1.16,
+          "end": 1.6
+        },
+        {
+          "text": "un",
+          "start": 1.64,
+          "end": 1.7
+        },
+        {
+          "text": "libro.",
+          "start": 1.74,
+          "end": 2.0
+        }
+      ]
+    },
+    {
+      "start": 2.741,
+      "end": 5.581,
+      "text": "Tenerlo sulla scrivania, o averne fatto un riassunto.",
+      "words": [
+        {
+          "text": "Tenerlo",
+          "start": 2.741,
+          "end": 3.141
+        },
+        {
+          "text": "sulla",
+          "start": 3.221,
+          "end": 3.401
+        },
+        {
+          "text": "scrivania,",
+          "start": 3.421,
+          "end": 3.901
+        },
+        {
+          "text": "o",
+          "start": 4.341,
+          "end": 4.381
+        },
+        {
+          "text": "averne",
+          "start": 4.421,
+          "end": 4.741
+        },
+        {
+          "text": "fatto",
+          "start": 4.781,
+          "end": 4.961
+        },
+        {
+          "text": "un",
+          "start": 5.001,
+          "end": 5.061
+        },
+        {
+          "text": "riassunto.",
+          "start": 5.081,
+          "end": 5.581
+        }
+      ]
+    },
+    {
+      "start": 6.381,
+      "end": 7.882,
+      "text": "Il transformer tiene il libro:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 6.381,
+          "end": 6.461
+        },
+        {
+          "text": "transformer",
+          "start": 6.521,
+          "end": 7.141
+        },
+        {
+          "text": "tiene",
+          "start": 7.221,
+          "end": 7.441
+        },
+        {
+          "text": "il",
+          "start": 7.502,
+          "end": 7.542
+        },
+        {
+          "text": "libro:",
+          "start": 7.582,
+          "end": 7.882
+        }
+      ]
+    },
+    {
+      "start": 8.462,
+      "end": 11.982,
+      "text": "ogni token lascia una chiave e un valore, e non si butta niente.",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 8.462,
+          "end": 8.682
+        },
+        {
+          "text": "token",
+          "start": 8.762,
+          "end": 9.142
+        },
+        {
+          "text": "lascia",
+          "start": 9.242,
+          "end": 9.502
+        },
+        {
+          "text": "una",
+          "start": 9.562,
+          "end": 9.662
+        },
+        {
+          "text": "chiave",
+          "start": 9.722,
+          "end": 10.102
+        },
+        {
+          "text": "e",
+          "start": 10.142,
+          "end": 10.182
+        },
+        {
+          "text": "un",
+          "start": 10.202,
+          "end": 10.282
+        },
+        {
+          "text": "valore,",
+          "start": 10.342,
+          "end": 10.662
+        },
+        {
+          "text": "e",
+          "start": 10.802,
+          "end": 10.842
+        },
+        {
+          "text": "non",
+          "start": 10.922,
+          "end": 11.082
+        },
+        {
+          "text": "si",
+          "start": 11.142,
+          "end": 11.222
+        },
+        {
+          "text": "butta",
+          "start": 11.282,
+          "end": 11.542
+        },
+        {
+          "text": "niente.",
+          "start": 11.602,
+          "end": 11.982
+        }
+      ]
+    },
+    {
+      "start": 12.763,
+      "end": 16.223,
+      "text": "Con un milione di token, la sola cache occupa centoventotto gigabyte,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 12.763,
+          "end": 12.903
+        },
+        {
+          "text": "un",
+          "start": 12.943,
+          "end": 13.003
+        },
+        {
+          "text": "milione",
+          "start": 13.023,
+          "end": 13.303
+        },
+        {
+          "text": "di",
+          "start": 13.343,
+          "end": 13.403
+        },
+        {
+          "text": "token,",
+          "start": 13.443,
+          "end": 13.823
+        },
+        {
+          "text": "la",
+          "start": 14.003,
+          "end": 14.063
+        },
+        {
+          "text": "sola",
+          "start": 14.123,
+          "end": 14.283
+        },
+        {
+          "text": "cache",
+          "start": 14.323,
+          "end": 14.563
+        },
+        {
+          "text": "occupa",
+          "start": 14.603,
+          "end": 14.843
+        },
+        {
+          "text": "centoventotto",
+          "start": 14.943,
+          "end": 15.583
+        },
+        {
+          "text": "gigabyte,",
+          "start": 15.663,
+          "end": 16.223
+        }
+      ]
+    },
+    {
+      "start": 16.503,
+      "end": 17.904,
+      "text": "molto più dei pesi del modello.",
+      "words": [
+        {
+          "text": "molto",
+          "start": 16.503,
+          "end": 16.823
+        },
+        {
+          "text": "più",
+          "start": 16.863,
+          "end": 16.963
+        },
+        {
+          "text": "dei",
+          "start": 17.003,
+          "end": 17.103
+        },
+        {
+          "text": "pesi",
+          "start": 17.143,
+          "end": 17.343
+        },
+        {
+          "text": "del",
+          "start": 17.383,
+          "end": 17.504
+        },
+        {
+          "text": "modello.",
+          "start": 17.544,
+          "end": 17.904
+        }
+      ]
+    },
+    {
+      "start": 18.864,
+      "end": 22.364,
+      "text": "Un modello con stato fisso ne occupa dieci milioni di byte.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 18.864,
+          "end": 18.944
+        },
+        {
+          "text": "modello",
+          "start": 18.964,
+          "end": 19.244
+        },
+        {
+          "text": "con",
+          "start": 19.284,
+          "end": 19.424
+        },
+        {
+          "text": "stato",
+          "start": 19.444,
+          "end": 19.684
+        },
+        {
+          "text": "fisso",
+          "start": 19.784,
+          "end": 20.144
+        },
+        {
+          "text": "ne",
+          "start": 20.384,
+          "end": 20.444
+        },
+        {
+          "text": "occupa",
+          "start": 20.484,
+          "end": 20.764
+        },
+        {
+          "text": "dieci",
+          "start": 21.004,
+          "end": 21.384
+        },
+        {
+          "text": "milioni",
+          "start": 21.464,
+          "end": 21.864
+        },
+        {
+          "text": "di",
+          "start": 21.904,
+          "end": 21.964
+        },
+        {
+          "text": "byte.",
+          "start": 22.004,
+          "end": 22.364
+        }
+      ]
+    },
+    {
+      "start": 22.905,
+      "end": 23.205,
+      "text": "Sempre.",
+      "words": [
+        {
+          "text": "Sempre.",
+          "start": 22.905,
+          "end": 23.205
+        }
+      ]
+    },
+    {
+      "start": 24.385,
+      "end": 25.605,
+      "text": "Nella tabella c'è il desiderio:",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 24.385,
+          "end": 24.565
+        },
+        {
+          "text": "tabella",
+          "start": 24.605,
+          "end": 24.905
+        },
+        {
+          "text": "c'è",
+          "start": 24.945,
+          "end": 25.025
+        },
+        {
+          "text": "il",
+          "start": 25.065,
+          "end": 25.105
+        },
+        {
+          "text": "desiderio:",
+          "start": 25.145,
+          "end": 25.605
+        }
+      ]
+    },
+    {
+      "start": 26.325,
+      "end": 30.386,
+      "text": "addestrarsi come un transformer, generare come una rete ricorrente.",
+      "words": [
+        {
+          "text": "addestrarsi",
+          "start": 26.325,
+          "end": 27.105
+        },
+        {
+          "text": "come",
+          "start": 27.145,
+          "end": 27.285
+        },
+        {
+          "text": "un",
+          "start": 27.345,
+          "end": 27.405
+        },
+        {
+          "text": "transformer,",
+          "start": 27.426,
+          "end": 28.106
+        },
+        {
+          "text": "generare",
+          "start": 28.486,
+          "end": 29.126
+        },
+        {
+          "text": "come",
+          "start": 29.166,
+          "end": 29.346
+        },
+        {
+          "text": "una",
+          "start": 29.386,
+          "end": 29.506
+        },
+        {
+          "text": "rete",
+          "start": 29.566,
+          "end": 29.746
+        },
+        {
+          "text": "ricorrente.",
+          "start": 29.786,
+          "end": 30.386
+        }
+      ]
+    },
+    {
+      "start": 31.166,
+      "end": 32.206,
+      "text": "Che cosa ce lo impedisce?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 31.166,
+          "end": 31.246
+        },
+        {
+          "text": "cosa",
+          "start": 31.326,
+          "end": 31.506
+        },
+        {
+          "text": "ce",
+          "start": 31.526,
+          "end": 31.606
+        },
+        {
+          "text": "lo",
+          "start": 31.646,
+          "end": 31.686
+        },
+        {
+          "text": "impedisce?",
+          "start": 31.726,
+          "end": 32.206
+        }
+      ]
+    },
+    {
+      "start": 33.067,
+      "end": 34.127,
+      "text": "La tangente iperbolica.",
+      "words": [
+        {
+          "text": "La",
+          "start": 33.067,
+          "end": 33.147
+        },
+        {
+          "text": "tangente",
+          "start": 33.207,
+          "end": 33.567
+        },
+        {
+          "text": "iperbolica.",
+          "start": 33.607,
+          "end": 34.127
+        }
+      ]
+    },
+    {
+      "start": 34.867,
+      "end": 38.928,
+      "text": "Finché sta in mezzo alla ricorrenza, il passo cento deve aspettare il novantanove.",
+      "words": [
+        {
+          "text": "Finché",
+          "start": 34.867,
+          "end": 35.087
+        },
+        {
+          "text": "sta",
+          "start": 35.127,
+          "end": 35.227
+        },
+        {
+          "text": "in",
+          "start": 35.267,
+          "end": 35.327
+        },
+        {
+          "text": "mezzo",
+          "start": 35.387,
+          "end": 35.607
+        },
+        {
+          "text": "alla",
+          "start": 35.647,
+          "end": 35.787
+        },
+        {
+          "text": "ricorrenza,",
+          "start": 35.827,
+          "end": 36.447
+        },
+        {
+          "text": "il",
+          "start": 36.727,
+          "end": 36.807
+        },
+        {
+          "text": "passo",
+          "start": 36.867,
+          "end": 37.107
+        },
+        {
+          "text": "cento",
+          "start": 37.147,
+          "end": 37.508
+        },
+        {
+          "text": "deve",
+          "start": 37.548,
+          "end": 37.688
+        },
+        {
+          "text": "aspettare",
+          "start": 37.748,
+          "end": 38.208
+        },
+        {
+          "text": "il",
+          "start": 38.228,
+          "end": 38.288
+        },
+        {
+          "text": "novantanove.",
+          "start": 38.308,
+          "end": 38.928
+        }
+      ]
+    },
+    {
+      "start": 39.548,
+      "end": 41.908,
+      "text": "E allora la proposta è radicale: toglila da lì.",
+      "words": [
+        {
+          "text": "E",
+          "start": 39.548,
+          "end": 39.588
+        },
+        {
+          "text": "allora",
+          "start": 39.628,
+          "end": 39.868
+        },
+        {
+          "text": "la",
+          "start": 39.928,
+          "end": 39.968
+        },
+        {
+          "text": "proposta",
+          "start": 39.988,
+          "end": 40.308
+        },
+        {
+          "text": "è",
+          "start": 40.348,
+          "end": 40.388
+        },
+        {
+          "text": "radicale:",
+          "start": 40.408,
+          "end": 40.848
+        },
+        {
+          "text": "toglila",
+          "start": 41.348,
+          "end": 41.708
+        },
+        {
+          "text": "da",
+          "start": 41.728,
+          "end": 41.788
+        },
+        {
+          "text": "lì.",
+          "start": 41.828,
+          "end": 41.908
+        }
+      ]
+    },
+    {
+      "start": 42.569,
+      "end": 44.369,
+      "text": "Dentro lo strato tutto lineare.",
+      "words": [
+        {
+          "text": "Dentro",
+          "start": 42.569,
+          "end": 42.869
+        },
+        {
+          "text": "lo",
+          "start": 42.949,
+          "end": 43.009
+        },
+        {
+          "text": "strato",
+          "start": 43.049,
+          "end": 43.429
+        },
+        {
+          "text": "tutto",
+          "start": 43.529,
+          "end": 43.849
+        },
+        {
+          "text": "lineare.",
+          "start": 43.889,
+          "end": 44.369
+        }
+      ]
+    },
+    {
+      "start": 44.809,
+      "end": 47.53,
+      "text": "La non linearità la mettiamo fra uno strato e l'altro,",
+      "words": [
+        {
+          "text": "La",
+          "start": 44.809,
+          "end": 44.869
+        },
+        {
+          "text": "non",
+          "start": 44.969,
+          "end": 45.149
+        },
+        {
+          "text": "linearità",
+          "start": 45.209,
+          "end": 45.669
+        },
+        {
+          "text": "la",
+          "start": 45.749,
+          "end": 45.809
+        },
+        {
+          "text": "mettiamo",
+          "start": 45.849,
+          "end": 46.149
+        },
+        {
+          "text": "fra",
+          "start": 46.209,
+          "end": 46.329
+        },
+        {
+          "text": "uno",
+          "start": 46.409,
+          "end": 46.529
+        },
+        {
+          "text": "strato",
+          "start": 46.609,
+          "end": 46.949
+        },
+        {
+          "text": "e",
+          "start": 46.989,
+          "end": 47.029
+        },
+        {
+          "text": "l'altro,",
+          "start": 47.089,
+          "end": 47.53
+        }
+      ]
+    },
+    {
+      "start": 47.83,
+      "end": 49.99,
+      "text": "e ci pensa la profondità a recuperare potenza.",
+      "words": [
+        {
+          "text": "e",
+          "start": 47.83,
+          "end": 47.87
+        },
+        {
+          "text": "ci",
+          "start": 47.91,
+          "end": 47.99
+        },
+        {
+          "text": "pensa",
+          "start": 48.03,
+          "end": 48.27
+        },
+        {
+          "text": "la",
+          "start": 48.33,
+          "end": 48.37
+        },
+        {
+          "text": "profondità",
+          "start": 48.39,
+          "end": 48.87
+        },
+        {
+          "text": "a",
+          "start": 49.07,
+          "end": 49.11
+        },
+        {
+          "text": "recuperare",
+          "start": 49.17,
+          "end": 49.57
+        },
+        {
+          "text": "potenza.",
+          "start": 49.59,
+          "end": 49.99
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,794 @@
+{
+  "duration": 58.944,
+  "segments": [
+    {
+      "start": 0.255,
+      "end": 2.775,
+      "text": "L'idea di separare torna anche nelle reti neurali.",
+      "words": [
+        {
+          "text": "L'idea",
+          "start": 0.255,
+          "end": 0.535
+        },
+        {
+          "text": "di",
+          "start": 0.595,
+          "end": 0.655
+        },
+        {
+          "text": "separare",
+          "start": 0.755,
+          "end": 1.315
+        },
+        {
+          "text": "torna",
+          "start": 1.535,
+          "end": 1.735
+        },
+        {
+          "text": "anche",
+          "start": 1.795,
+          "end": 1.935
+        },
+        {
+          "text": "nelle",
+          "start": 1.975,
+          "end": 2.155
+        },
+        {
+          "text": "reti",
+          "start": 2.195,
+          "end": 2.355
+        },
+        {
+          "text": "neurali.",
+          "start": 2.395,
+          "end": 2.775
+        }
+      ]
+    },
+    {
+      "start": 3.415,
+      "end": 6.135,
+      "text": "Una convoluzione normale mescola insieme spazio e canali.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 3.415,
+          "end": 3.535
+        },
+        {
+          "text": "convoluzione",
+          "start": 3.575,
+          "end": 4.115
+        },
+        {
+          "text": "normale",
+          "start": 4.175,
+          "end": 4.535
+        },
+        {
+          "text": "mescola",
+          "start": 4.575,
+          "end": 4.855
+        },
+        {
+          "text": "insieme",
+          "start": 4.895,
+          "end": 5.155
+        },
+        {
+          "text": "spazio",
+          "start": 5.235,
+          "end": 5.595
+        },
+        {
+          "text": "e",
+          "start": 5.635,
+          "end": 5.675
+        },
+        {
+          "text": "canali.",
+          "start": 5.735,
+          "end": 6.135
+        }
+      ]
+    },
+    {
+      "start": 6.936,
+      "end": 10.556,
+      "text": "La versione depthwise separable fa prima un filtro per ogni canale,",
+      "words": [
+        {
+          "text": "La",
+          "start": 6.936,
+          "end": 6.996
+        },
+        {
+          "text": "versione",
+          "start": 7.016,
+          "end": 7.396
+        },
+        {
+          "text": "depthwise",
+          "start": 7.556,
+          "end": 8.156
+        },
+        {
+          "text": "separable",
+          "start": 8.216,
+          "end": 8.716
+        },
+        {
+          "text": "fa",
+          "start": 8.876,
+          "end": 8.956
+        },
+        {
+          "text": "prima",
+          "start": 9.036,
+          "end": 9.216
+        },
+        {
+          "text": "un",
+          "start": 9.276,
+          "end": 9.336
+        },
+        {
+          "text": "filtro",
+          "start": 9.416,
+          "end": 9.796
+        },
+        {
+          "text": "per",
+          "start": 9.836,
+          "end": 9.956
+        },
+        {
+          "text": "ogni",
+          "start": 9.996,
+          "end": 10.136
+        },
+        {
+          "text": "canale,",
+          "start": 10.176,
+          "end": 10.556
+        }
+      ]
+    },
+    {
+      "start": 10.916,
+      "end": 13.717,
+      "text": "poi mescola i canali con una convoluzione uno per uno.",
+      "words": [
+        {
+          "text": "poi",
+          "start": 10.916,
+          "end": 11.096
+        },
+        {
+          "text": "mescola",
+          "start": 11.156,
+          "end": 11.516
+        },
+        {
+          "text": "i",
+          "start": 11.536,
+          "end": 11.576
+        },
+        {
+          "text": "canali",
+          "start": 11.576,
+          "end": 11.876
+        },
+        {
+          "text": "con",
+          "start": 11.936,
+          "end": 12.056
+        },
+        {
+          "text": "una",
+          "start": 12.076,
+          "end": 12.196
+        },
+        {
+          "text": "convoluzione",
+          "start": 12.256,
+          "end": 12.957
+        },
+        {
+          "text": "uno",
+          "start": 13.197,
+          "end": 13.337
+        },
+        {
+          "text": "per",
+          "start": 13.417,
+          "end": 13.537
+        },
+        {
+          "text": "uno.",
+          "start": 13.597,
+          "end": 13.717
+        }
+      ]
+    },
+    {
+      "start": 14.577,
+      "end": 20.118,
+      "text": "Con kernel tre per tre e duecentocinquantasei canali, si passa da quasi seicentomila parametri a",
+      "words": [
+        {
+          "text": "Con",
+          "start": 14.577,
+          "end": 14.717
+        },
+        {
+          "text": "kernel",
+          "start": 14.757,
+          "end": 15.097
+        },
+        {
+          "text": "tre",
+          "start": 15.157,
+          "end": 15.257
+        },
+        {
+          "text": "per",
+          "start": 15.337,
+          "end": 15.437
+        },
+        {
+          "text": "tre",
+          "start": 15.497,
+          "end": 15.637
+        },
+        {
+          "text": "e",
+          "start": 15.777,
+          "end": 15.817
+        },
+        {
+          "text": "duecentocinquantasei",
+          "start": 15.917,
+          "end": 16.837
+        },
+        {
+          "text": "canali,",
+          "start": 16.877,
+          "end": 17.257
+        },
+        {
+          "text": "si",
+          "start": 17.617,
+          "end": 17.677
+        },
+        {
+          "text": "passa",
+          "start": 17.717,
+          "end": 17.957
+        },
+        {
+          "text": "da",
+          "start": 18.017,
+          "end": 18.077
+        },
+        {
+          "text": "quasi",
+          "start": 18.117,
+          "end": 18.377
+        },
+        {
+          "text": "seicentomila",
+          "start": 18.517,
+          "end": 19.298
+        },
+        {
+          "text": "parametri",
+          "start": 19.338,
+          "end": 19.878
+        },
+        {
+          "text": "a",
+          "start": 20.078,
+          "end": 20.118
+        }
+      ]
+    },
+    {
+      "start": 20.198,
+      "end": 21.198,
+      "text": "meno di settantamila.",
+      "words": [
+        {
+          "text": "meno",
+          "start": 20.198,
+          "end": 20.358
+        },
+        {
+          "text": "di",
+          "start": 20.398,
+          "end": 20.458
+        },
+        {
+          "text": "settantamila.",
+          "start": 20.558,
+          "end": 21.198
+        }
+      ]
+    },
+    {
+      "start": 22.618,
+      "end": 23.098,
+      "text": "Ripassiamo.",
+      "words": [
+        {
+          "text": "Ripassiamo.",
+          "start": 22.618,
+          "end": 23.098
+        }
+      ]
+    },
+    {
+      "start": 23.938,
+      "end": 29.219,
+      "text": "Un sistema lineare e invariante alla traslazione è una convoluzione con la sua risposta all'impulso.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 23.938,
+          "end": 24.038
+        },
+        {
+          "text": "sistema",
+          "start": 24.078,
+          "end": 24.418
+        },
+        {
+          "text": "lineare",
+          "start": 24.518,
+          "end": 24.859
+        },
+        {
+          "text": "e",
+          "start": 24.879,
+          "end": 24.919
+        },
+        {
+          "text": "invariante",
+          "start": 24.919,
+          "end": 25.599
+        },
+        {
+          "text": "alla",
+          "start": 25.659,
+          "end": 25.799
+        },
+        {
+          "text": "traslazione",
+          "start": 25.839,
+          "end": 26.539
+        },
+        {
+          "text": "è",
+          "start": 26.779,
+          "end": 26.819
+        },
+        {
+          "text": "una",
+          "start": 26.879,
+          "end": 26.999
+        },
+        {
+          "text": "convoluzione",
+          "start": 27.059,
+          "end": 27.699
+        },
+        {
+          "text": "con",
+          "start": 27.739,
+          "end": 27.819
+        },
+        {
+          "text": "la",
+          "start": 27.859,
+          "end": 27.919
+        },
+        {
+          "text": "sua",
+          "start": 27.939,
+          "end": 28.059
+        },
+        {
+          "text": "risposta",
+          "start": 28.139,
+          "end": 28.579
+        },
+        {
+          "text": "all'impulso.",
+          "start": 28.619,
+          "end": 29.219
+        }
+      ]
+    },
+    {
+      "start": 30.039,
+      "end": 34.08,
+      "text": "A mano: ribalta, scorri, moltiplica, somma.",
+      "words": [
+        {
+          "text": "A",
+          "start": 30.039,
+          "end": 30.079
+        },
+        {
+          "text": "mano:",
+          "start": 30.179,
+          "end": 30.479
+        },
+        {
+          "text": "ribalta,",
+          "start": 30.98,
+          "end": 31.52
+        },
+        {
+          "text": "scorri,",
+          "start": 31.9,
+          "end": 32.4
+        },
+        {
+          "text": "moltiplica,",
+          "start": 32.76,
+          "end": 33.46
+        },
+        {
+          "text": "somma.",
+          "start": 33.78,
+          "end": 34.08
+        }
+      ]
+    },
+    {
+      "start": 34.78,
+      "end": 37.941,
+      "text": "Il risultato completo è lungo L più K meno uno.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 34.78,
+          "end": 34.88
+        },
+        {
+          "text": "risultato",
+          "start": 34.96,
+          "end": 35.36
+        },
+        {
+          "text": "completo",
+          "start": 35.4,
+          "end": 35.82
+        },
+        {
+          "text": "è",
+          "start": 35.94,
+          "end": 35.98
+        },
+        {
+          "text": "lungo",
+          "start": 36.06,
+          "end": 36.3
+        },
+        {
+          "text": "L",
+          "start": 36.66,
+          "end": 36.7
+        },
+        {
+          "text": "più",
+          "start": 36.9,
+          "end": 37.02
+        },
+        {
+          "text": "K",
+          "start": 37.101,
+          "end": 37.141
+        },
+        {
+          "text": "meno",
+          "start": 37.581,
+          "end": 37.741
+        },
+        {
+          "text": "uno.",
+          "start": 37.801,
+          "end": 37.941
+        }
+      ]
+    },
+    {
+      "start": 38.921,
+      "end": 40.821,
+      "text": "Separabile vuol dire rango uno.",
+      "words": [
+        {
+          "text": "Separabile",
+          "start": 38.921,
+          "end": 39.481
+        },
+        {
+          "text": "vuol",
+          "start": 39.721,
+          "end": 39.861
+        },
+        {
+          "text": "dire",
+          "start": 39.881,
+          "end": 40.061
+        },
+        {
+          "text": "rango",
+          "start": 40.221,
+          "end": 40.521
+        },
+        {
+          "text": "uno.",
+          "start": 40.641,
+          "end": 40.821
+        }
+      ]
+    },
+    {
+      "start": 41.501,
+      "end": 44.082,
+      "text": "Con il bordo circolare ottieni una matrice circolante.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 41.501,
+          "end": 41.621
+        },
+        {
+          "text": "il",
+          "start": 41.661,
+          "end": 41.741
+        },
+        {
+          "text": "bordo",
+          "start": 41.781,
+          "end": 42.001
+        },
+        {
+          "text": "circolare",
+          "start": 42.041,
+          "end": 42.521
+        },
+        {
+          "text": "ottieni",
+          "start": 42.581,
+          "end": 42.901
+        },
+        {
+          "text": "una",
+          "start": 42.941,
+          "end": 43.061
+        },
+        {
+          "text": "matrice",
+          "start": 43.081,
+          "end": 43.402
+        },
+        {
+          "text": "circolante.",
+          "start": 43.462,
+          "end": 44.082
+        }
+      ]
+    },
+    {
+      "start": 45.002,
+      "end": 46.002,
+      "text": "E chiudiamo con una domanda.",
+      "words": [
+        {
+          "text": "E",
+          "start": 45.002,
+          "end": 45.042
+        },
+        {
+          "text": "chiudiamo",
+          "start": 45.062,
+          "end": 45.342
+        },
+        {
+          "text": "con",
+          "start": 45.382,
+          "end": 45.502
+        },
+        {
+          "text": "una",
+          "start": 45.542,
+          "end": 45.642
+        },
+        {
+          "text": "domanda.",
+          "start": 45.682,
+          "end": 46.002
+        }
+      ]
+    },
+    {
+      "start": 46.942,
+      "end": 52.783,
+      "text": "Esiste un modo di guardare i segnali in cui ogni convoluzione diventa una semplice moltiplicazione,",
+      "words": [
+        {
+          "text": "Esiste",
+          "start": 46.942,
+          "end": 47.282
+        },
+        {
+          "text": "un",
+          "start": 47.322,
+          "end": 47.382
+        },
+        {
+          "text": "modo",
+          "start": 47.422,
+          "end": 47.642
+        },
+        {
+          "text": "di",
+          "start": 47.702,
+          "end": 47.762
+        },
+        {
+          "text": "guardare",
+          "start": 47.802,
+          "end": 48.202
+        },
+        {
+          "text": "i",
+          "start": 48.262,
+          "end": 48.302
+        },
+        {
+          "text": "segnali",
+          "start": 48.342,
+          "end": 48.882
+        },
+        {
+          "text": "in",
+          "start": 49.202,
+          "end": 49.262
+        },
+        {
+          "text": "cui",
+          "start": 49.323,
+          "end": 49.483
+        },
+        {
+          "text": "ogni",
+          "start": 49.583,
+          "end": 49.783
+        },
+        {
+          "text": "convoluzione",
+          "start": 49.823,
+          "end": 50.583
+        },
+        {
+          "text": "diventa",
+          "start": 50.683,
+          "end": 50.983
+        },
+        {
+          "text": "una",
+          "start": 51.043,
+          "end": 51.163
+        },
+        {
+          "text": "semplice",
+          "start": 51.323,
+          "end": 51.783
+        },
+        {
+          "text": "moltiplicazione,",
+          "start": 51.843,
+          "end": 52.783
+        }
+      ]
+    },
+    {
+      "start": 52.983,
+      "end": 54.143,
+      "text": "frequenza per frequenza?",
+      "words": [
+        {
+          "text": "frequenza",
+          "start": 52.983,
+          "end": 53.483
+        },
+        {
+          "text": "per",
+          "start": 53.523,
+          "end": 53.623
+        },
+        {
+          "text": "frequenza?",
+          "start": 53.663,
+          "end": 54.143
+        }
+      ]
+    },
+    {
+      "start": 55.183,
+      "end": 55.283,
+      "text": "Sì.",
+      "words": [
+        {
+          "text": "Sì.",
+          "start": 55.183,
+          "end": 55.283
+        }
+      ]
+    },
+    {
+      "start": 55.844,
+      "end": 58.444,
+      "text": "È la trasformata di Fourier, ed è il prossimo capitolo.",
+      "words": [
+        {
+          "text": "È",
+          "start": 55.844,
+          "end": 55.884
+        },
+        {
+          "text": "la",
+          "start": 55.964,
+          "end": 56.004
+        },
+        {
+          "text": "trasformata",
+          "start": 56.064,
+          "end": 56.604
+        },
+        {
+          "text": "di",
+          "start": 56.644,
+          "end": 56.684
+        },
+        {
+          "text": "Fourier,",
+          "start": 56.724,
+          "end": 56.984
+        },
+        {
+          "text": "ed",
+          "start": 57.424,
+          "end": 57.504
+        },
+        {
+          "text": "è",
+          "start": 57.524,
+          "end": 57.564
+        },
+        {
+          "text": "il",
+          "start": 57.604,
+          "end": 57.684
+        },
+        {
+          "text": "prossimo",
+          "start": 57.724,
+          "end": 58.044
+        },
+        {
+          "text": "capitolo.",
+          "start": 58.084,
+          "end": 58.444
+        }
+      ]
+    }
+  ]
+}

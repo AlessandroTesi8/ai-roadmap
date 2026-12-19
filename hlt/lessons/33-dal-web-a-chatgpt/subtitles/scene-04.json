@@ -1,0 +1,777 @@
+{
+  "duration": 49.857,
+  "segments": [
+    {
+      "start": 0.632,
+      "end": 2.472,
+      "text": "A scuola ci sono due tipi di esercizi.",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.632,
+          "end": 0.672
+        },
+        {
+          "text": "scuola",
+          "start": 0.692,
+          "end": 0.952
+        },
+        {
+          "text": "ci",
+          "start": 1.072,
+          "end": 1.152
+        },
+        {
+          "text": "sono",
+          "start": 1.192,
+          "end": 1.372
+        },
+        {
+          "text": "due",
+          "start": 1.432,
+          "end": 1.572
+        },
+        {
+          "text": "tipi",
+          "start": 1.612,
+          "end": 1.792
+        },
+        {
+          "text": "di",
+          "start": 1.832,
+          "end": 1.892
+        },
+        {
+          "text": "esercizi.",
+          "start": 1.932,
+          "end": 2.472
+        }
+      ]
+    },
+    {
+      "start": 3.012,
+      "end": 6.113,
+      "text": "Quelli svolti, da cui copi il metodo: è l'SFT.",
+      "words": [
+        {
+          "text": "Quelli",
+          "start": 3.012,
+          "end": 3.232
+        },
+        {
+          "text": "svolti,",
+          "start": 3.312,
+          "end": 3.772
+        },
+        {
+          "text": "da",
+          "start": 4.052,
+          "end": 4.112
+        },
+        {
+          "text": "cui",
+          "start": 4.152,
+          "end": 4.272
+        },
+        {
+          "text": "copi",
+          "start": 4.312,
+          "end": 4.512
+        },
+        {
+          "text": "il",
+          "start": 4.532,
+          "end": 4.592
+        },
+        {
+          "text": "metodo:",
+          "start": 4.612,
+          "end": 4.952
+        },
+        {
+          "text": "è",
+          "start": 5.392,
+          "end": 5.432
+        },
+        {
+          "text": "l'SFT.",
+          "start": 5.552,
+          "end": 6.113
+        }
+      ]
+    },
+    {
+      "start": 6.993,
+      "end": 9.433,
+      "text": "E quelli con solo il risultato in fondo al libro:",
+      "words": [
+        {
+          "text": "E",
+          "start": 6.993,
+          "end": 7.033
+        },
+        {
+          "text": "quelli",
+          "start": 7.093,
+          "end": 7.313
+        },
+        {
+          "text": "con",
+          "start": 7.373,
+          "end": 7.553
+        },
+        {
+          "text": "solo",
+          "start": 7.693,
+          "end": 7.993
+        },
+        {
+          "text": "il",
+          "start": 8.113,
+          "end": 8.193
+        },
+        {
+          "text": "risultato",
+          "start": 8.273,
+          "end": 8.693
+        },
+        {
+          "text": "in",
+          "start": 8.733,
+          "end": 8.793
+        },
+        {
+          "text": "fondo",
+          "start": 8.813,
+          "end": 9.013
+        },
+        {
+          "text": "al",
+          "start": 9.053,
+          "end": 9.113
+        },
+        {
+          "text": "libro:",
+          "start": 9.153,
+          "end": 9.433
+        }
+      ]
+    },
+    {
+      "start": 9.913,
+      "end": 11.393,
+      "text": "è l'apprendimento per rinforzo.",
+      "words": [
+        {
+          "text": "è",
+          "start": 9.913,
+          "end": 9.953
+        },
+        {
+          "text": "l'apprendimento",
+          "start": 9.993,
+          "end": 10.653
+        },
+        {
+          "text": "per",
+          "start": 10.693,
+          "end": 10.793
+        },
+        {
+          "text": "rinforzo.",
+          "start": 10.853,
+          "end": 11.393
+        }
+      ]
+    },
+    {
+      "start": 12.173,
+      "end": 14.353,
+      "text": "Nei secondi il metodo te lo devi trovare tu.",
+      "words": [
+        {
+          "text": "Nei",
+          "start": 12.173,
+          "end": 12.293
+        },
+        {
+          "text": "secondi",
+          "start": 12.353,
+          "end": 12.793
+        },
+        {
+          "text": "il",
+          "start": 12.993,
+          "end": 13.073
+        },
+        {
+          "text": "metodo",
+          "start": 13.133,
+          "end": 13.473
+        },
+        {
+          "text": "te",
+          "start": 13.553,
+          "end": 13.613
+        },
+        {
+          "text": "lo",
+          "start": 13.653,
+          "end": 13.713
+        },
+        {
+          "text": "devi",
+          "start": 13.733,
+          "end": 13.913
+        },
+        {
+          "text": "trovare",
+          "start": 13.933,
+          "end": 14.233
+        },
+        {
+          "text": "tu.",
+          "start": 14.273,
+          "end": 14.353
+        }
+      ]
+    },
+    {
+      "start": 15.473,
+      "end": 18.114,
+      "text": "DeepSeek ha provato a saltare del tutto i primi.",
+      "words": [
+        {
+          "text": "DeepSeek",
+          "start": 15.473,
+          "end": 15.914
+        },
+        {
+          "text": "ha",
+          "start": 16.094,
+          "end": 16.154
+        },
+        {
+          "text": "provato",
+          "start": 16.234,
+          "end": 16.534
+        },
+        {
+          "text": "a",
+          "start": 16.574,
+          "end": 16.614
+        },
+        {
+          "text": "saltare",
+          "start": 16.674,
+          "end": 17.014
+        },
+        {
+          "text": "del",
+          "start": 17.094,
+          "end": 17.254
+        },
+        {
+          "text": "tutto",
+          "start": 17.374,
+          "end": 17.674
+        },
+        {
+          "text": "i",
+          "start": 17.754,
+          "end": 17.794
+        },
+        {
+          "text": "primi.",
+          "start": 17.814,
+          "end": 18.114
+        }
+      ]
+    },
+    {
+      "start": 18.714,
+      "end": 23.454,
+      "text": "Modello base, problemi di matematica, e un premio solo se il risultato è giusto.",
+      "words": [
+        {
+          "text": "Modello",
+          "start": 18.714,
+          "end": 19.034
+        },
+        {
+          "text": "base,",
+          "start": 19.094,
+          "end": 19.414
+        },
+        {
+          "text": "problemi",
+          "start": 19.614,
+          "end": 19.974
+        },
+        {
+          "text": "di",
+          "start": 20.034,
+          "end": 20.094
+        },
+        {
+          "text": "matematica,",
+          "start": 20.134,
+          "end": 20.734
+        },
+        {
+          "text": "e",
+          "start": 21.214,
+          "end": 21.254
+        },
+        {
+          "text": "un",
+          "start": 21.294,
+          "end": 21.374
+        },
+        {
+          "text": "premio",
+          "start": 21.394,
+          "end": 21.674
+        },
+        {
+          "text": "solo",
+          "start": 21.854,
+          "end": 22.174
+        },
+        {
+          "text": "se",
+          "start": 22.354,
+          "end": 22.434
+        },
+        {
+          "text": "il",
+          "start": 22.494,
+          "end": 22.574
+        },
+        {
+          "text": "risultato",
+          "start": 22.634,
+          "end": 23.054
+        },
+        {
+          "text": "è",
+          "start": 23.094,
+          "end": 23.134
+        },
+        {
+          "text": "giusto.",
+          "start": 23.154,
+          "end": 23.454
+        }
+      ]
+    },
+    {
+      "start": 24.134,
+      "end": 25.775,
+      "text": "Si partiva dal quindici per cento.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 24.134,
+          "end": 24.214
+        },
+        {
+          "text": "partiva",
+          "start": 24.254,
+          "end": 24.554
+        },
+        {
+          "text": "dal",
+          "start": 24.614,
+          "end": 24.754
+        },
+        {
+          "text": "quindici",
+          "start": 24.814,
+          "end": 25.215
+        },
+        {
+          "text": "per",
+          "start": 25.255,
+          "end": 25.375
+        },
+        {
+          "text": "cento.",
+          "start": 25.435,
+          "end": 25.775
+        }
+      ]
+    },
+    {
+      "start": 26.115,
+      "end": 27.795,
+      "text": "Si è arrivati quasi al settantotto.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 26.115,
+          "end": 26.175
+        },
+        {
+          "text": "è",
+          "start": 26.195,
+          "end": 26.235
+        },
+        {
+          "text": "arrivati",
+          "start": 26.235,
+          "end": 26.535
+        },
+        {
+          "text": "quasi",
+          "start": 26.635,
+          "end": 26.955
+        },
+        {
+          "text": "al",
+          "start": 27.015,
+          "end": 27.095
+        },
+        {
+          "text": "settantotto.",
+          "start": 27.135,
+          "end": 27.795
+        }
+      ]
+    },
+    {
+      "start": 28.695,
+      "end": 30.275,
+      "text": "La cosa più sorprendente è un'altra.",
+      "words": [
+        {
+          "text": "La",
+          "start": 28.695,
+          "end": 28.755
+        },
+        {
+          "text": "cosa",
+          "start": 28.795,
+          "end": 28.995
+        },
+        {
+          "text": "più",
+          "start": 29.015,
+          "end": 29.115
+        },
+        {
+          "text": "sorprendente",
+          "start": 29.195,
+          "end": 29.775
+        },
+        {
+          "text": "è",
+          "start": 29.815,
+          "end": 29.855
+        },
+        {
+          "text": "un'altra.",
+          "start": 29.875,
+          "end": 30.275
+        }
+      ]
+    },
+    {
+      "start": 30.935,
+      "end": 33.355,
+      "text": "Le risposte sono diventate sempre più lunghe.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 30.935,
+          "end": 31.015
+        },
+        {
+          "text": "risposte",
+          "start": 31.055,
+          "end": 31.535
+        },
+        {
+          "text": "sono",
+          "start": 31.575,
+          "end": 31.735
+        },
+        {
+          "text": "diventate",
+          "start": 31.755,
+          "end": 32.175
+        },
+        {
+          "text": "sempre",
+          "start": 32.315,
+          "end": 32.695
+        },
+        {
+          "text": "più",
+          "start": 32.755,
+          "end": 32.855
+        },
+        {
+          "text": "lunghe.",
+          "start": 32.975,
+          "end": 33.355
+        }
+      ]
+    },
+    {
+      "start": 34.035,
+      "end": 37.116,
+      "text": "Il modello ha cominciato a ricontrollare, a tornare sui suoi passi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 34.035,
+          "end": 34.115
+        },
+        {
+          "text": "modello",
+          "start": 34.135,
+          "end": 34.415
+        },
+        {
+          "text": "ha",
+          "start": 34.415,
+          "end": 34.475
+        },
+        {
+          "text": "cominciato",
+          "start": 34.515,
+          "end": 34.896
+        },
+        {
+          "text": "a",
+          "start": 34.916,
+          "end": 34.956
+        },
+        {
+          "text": "ricontrollare,",
+          "start": 34.976,
+          "end": 35.696
+        },
+        {
+          "text": "a",
+          "start": 35.916,
+          "end": 35.956
+        },
+        {
+          "text": "tornare",
+          "start": 35.996,
+          "end": 36.336
+        },
+        {
+          "text": "sui",
+          "start": 36.396,
+          "end": 36.536
+        },
+        {
+          "text": "suoi",
+          "start": 36.576,
+          "end": 36.736
+        },
+        {
+          "text": "passi.",
+          "start": 36.776,
+          "end": 37.116
+        }
+      ]
+    },
+    {
+      "start": 37.756,
+      "end": 41.896,
+      "text": "Nessuno premiava la lunghezza: ha scoperto che pensare di più funziona.",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 37.756,
+          "end": 38.116
+        },
+        {
+          "text": "premiava",
+          "start": 38.156,
+          "end": 38.456
+        },
+        {
+          "text": "la",
+          "start": 38.496,
+          "end": 38.556
+        },
+        {
+          "text": "lunghezza:",
+          "start": 38.596,
+          "end": 39.036
+        },
+        {
+          "text": "ha",
+          "start": 39.556,
+          "end": 39.616
+        },
+        {
+          "text": "scoperto",
+          "start": 39.676,
+          "end": 40.096
+        },
+        {
+          "text": "che",
+          "start": 40.156,
+          "end": 40.236
+        },
+        {
+          "text": "pensare",
+          "start": 40.336,
+          "end": 40.776
+        },
+        {
+          "text": "di",
+          "start": 40.836,
+          "end": 40.896
+        },
+        {
+          "text": "più",
+          "start": 40.996,
+          "end": 41.116
+        },
+        {
+          "text": "funziona.",
+          "start": 41.276,
+          "end": 41.896
+        }
+      ]
+    },
+    {
+      "start": 42.576,
+      "end": 43.396,
+      "text": "È la storia di AlphaGo.",
+      "words": [
+        {
+          "text": "È",
+          "start": 42.576,
+          "end": 42.616
+        },
+        {
+          "text": "la",
+          "start": 42.656,
+          "end": 42.716
+        },
+        {
+          "text": "storia",
+          "start": 42.756,
+          "end": 42.996
+        },
+        {
+          "text": "di",
+          "start": 43.016,
+          "end": 43.056
+        },
+        {
+          "text": "AlphaGo.",
+          "start": 43.096,
+          "end": 43.396
+        }
+      ]
+    },
+    {
+      "start": 43.956,
+      "end": 46.857,
+      "text": "Chi imita i maestri resta un passo dietro ai maestri.",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 43.956,
+          "end": 44.056
+        },
+        {
+          "text": "imita",
+          "start": 44.116,
+          "end": 44.356
+        },
+        {
+          "text": "i",
+          "start": 44.416,
+          "end": 44.456
+        },
+        {
+          "text": "maestri",
+          "start": 44.476,
+          "end": 44.937
+        },
+        {
+          "text": "resta",
+          "start": 45.137,
+          "end": 45.377
+        },
+        {
+          "text": "un",
+          "start": 45.437,
+          "end": 45.517
+        },
+        {
+          "text": "passo",
+          "start": 45.597,
+          "end": 45.917
+        },
+        {
+          "text": "dietro",
+          "start": 45.977,
+          "end": 46.257
+        },
+        {
+          "text": "ai",
+          "start": 46.297,
+          "end": 46.377
+        },
+        {
+          "text": "maestri.",
+          "start": 46.397,
+          "end": 46.857
+        }
+      ]
+    },
+    {
+      "start": 47.297,
+      "end": 49.357,
+      "text": "Chi può esplorare, a volte, li supera.",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 47.297,
+          "end": 47.397
+        },
+        {
+          "text": "può",
+          "start": 47.457,
+          "end": 47.557
+        },
+        {
+          "text": "esplorare,",
+          "start": 47.617,
+          "end": 48.197
+        },
+        {
+          "text": "a",
+          "start": 48.617,
+          "end": 48.657
+        },
+        {
+          "text": "volte,",
+          "start": 48.697,
+          "end": 48.937
+        },
+        {
+          "text": "li",
+          "start": 48.977,
+          "end": 49.017
+        },
+        {
+          "text": "supera.",
+          "start": 49.077,
+          "end": 49.357
+        }
+      ]
+    }
+  ]
+}

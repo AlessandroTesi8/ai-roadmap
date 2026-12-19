@@ -1,0 +1,1019 @@
+{
+  "duration": 64.103,
+  "segments": [
+    {
+      "start": 0.898,
+      "end": 2.458,
+      "text": "Quanto dev'essere largo il foro?",
+      "words": [
+        {
+          "text": "Quanto",
+          "start": 0.898,
+          "end": 1.118
+        },
+        {
+          "text": "dev'essere",
+          "start": 1.158,
+          "end": 1.598
+        },
+        {
+          "text": "largo",
+          "start": 1.658,
+          "end": 1.978
+        },
+        {
+          "text": "il",
+          "start": 2.038,
+          "end": 2.098
+        },
+        {
+          "text": "foro?",
+          "start": 2.178,
+          "end": 2.458
+        }
+      ]
+    },
+    {
+      "start": 3.258,
+      "end": 4.118,
+      "text": "È un compromesso.",
+      "words": [
+        {
+          "text": "È",
+          "start": 3.258,
+          "end": 3.298
+        },
+        {
+          "text": "un",
+          "start": 3.398,
+          "end": 3.478
+        },
+        {
+          "text": "compromesso.",
+          "start": 3.518,
+          "end": 4.118
+        }
+      ]
+    },
+    {
+      "start": 4.678,
+      "end": 8.498,
+      "text": "Un foro grande fa entrare più luce, ma i raggi dello stesso punto finiscono in",
+      "words": [
+        {
+          "text": "Un",
+          "start": 4.678,
+          "end": 4.758
+        },
+        {
+          "text": "foro",
+          "start": 4.798,
+          "end": 4.958
+        },
+        {
+          "text": "grande",
+          "start": 4.998,
+          "end": 5.258
+        },
+        {
+          "text": "fa",
+          "start": 5.318,
+          "end": 5.398
+        },
+        {
+          "text": "entrare",
+          "start": 5.458,
+          "end": 5.798
+        },
+        {
+          "text": "più",
+          "start": 5.838,
+          "end": 5.938
+        },
+        {
+          "text": "luce,",
+          "start": 6.038,
+          "end": 6.338
+        },
+        {
+          "text": "ma",
+          "start": 6.698,
+          "end": 6.758
+        },
+        {
+          "text": "i",
+          "start": 6.858,
+          "end": 6.898
+        },
+        {
+          "text": "raggi",
+          "start": 6.938,
+          "end": 7.158
+        },
+        {
+          "text": "dello",
+          "start": 7.198,
+          "end": 7.378
+        },
+        {
+          "text": "stesso",
+          "start": 7.418,
+          "end": 7.678
+        },
+        {
+          "text": "punto",
+          "start": 7.718,
+          "end": 7.958
+        },
+        {
+          "text": "finiscono",
+          "start": 7.998,
+          "end": 8.418
+        },
+        {
+          "text": "in",
+          "start": 8.438,
+          "end": 8.498
+        }
+      ]
+    },
+    {
+      "start": 8.518,
+      "end": 10.379,
+      "text": "posti diversi e l'immagine si sfoca.",
+      "words": [
+        {
+          "text": "posti",
+          "start": 8.518,
+          "end": 8.758
+        },
+        {
+          "text": "diversi",
+          "start": 8.798,
+          "end": 9.218
+        },
+        {
+          "text": "e",
+          "start": 9.438,
+          "end": 9.478
+        },
+        {
+          "text": "l'immagine",
+          "start": 9.519,
+          "end": 9.919
+        },
+        {
+          "text": "si",
+          "start": 9.979,
+          "end": 10.039
+        },
+        {
+          "text": "sfoca.",
+          "start": 10.079,
+          "end": 10.379
+        }
+      ]
+    },
+    {
+      "start": 11.119,
+      "end": 14.479,
+      "text": "Un foro piccolo riduce il blur ma lascia tutto al buio,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 11.119,
+          "end": 11.199
+        },
+        {
+          "text": "foro",
+          "start": 11.219,
+          "end": 11.419
+        },
+        {
+          "text": "piccolo",
+          "start": 11.459,
+          "end": 11.919
+        },
+        {
+          "text": "riduce",
+          "start": 12.119,
+          "end": 12.439
+        },
+        {
+          "text": "il",
+          "start": 12.479,
+          "end": 12.539
+        },
+        {
+          "text": "blur",
+          "start": 12.579,
+          "end": 12.919
+        },
+        {
+          "text": "ma",
+          "start": 13.379,
+          "end": 13.439
+        },
+        {
+          "text": "lascia",
+          "start": 13.579,
+          "end": 13.799
+        },
+        {
+          "text": "tutto",
+          "start": 13.859,
+          "end": 14.059
+        },
+        {
+          "text": "al",
+          "start": 14.079,
+          "end": 14.159
+        },
+        {
+          "text": "buio,",
+          "start": 14.199,
+          "end": 14.479
+        }
+      ]
+    },
+    {
+      "start": 14.919,
+      "end": 15.979,
+      "text": "quindi servono pose lunghe.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 14.919,
+          "end": 15.099
+        },
+        {
+          "text": "servono",
+          "start": 15.139,
+          "end": 15.439
+        },
+        {
+          "text": "pose",
+          "start": 15.479,
+          "end": 15.659
+        },
+        {
+          "text": "lunghe.",
+          "start": 15.719,
+          "end": 15.979
+        }
+      ]
+    },
+    {
+      "start": 16.579,
+      "end": 18.879,
+      "text": "E sotto una certa misura compare anche la diffrazione.",
+      "words": [
+        {
+          "text": "E",
+          "start": 16.579,
+          "end": 16.619
+        },
+        {
+          "text": "sotto",
+          "start": 16.659,
+          "end": 16.859
+        },
+        {
+          "text": "una",
+          "start": 16.879,
+          "end": 16.979
+        },
+        {
+          "text": "certa",
+          "start": 17.019,
+          "end": 17.259
+        },
+        {
+          "text": "misura",
+          "start": 17.299,
+          "end": 17.599
+        },
+        {
+          "text": "compare",
+          "start": 17.659,
+          "end": 17.959
+        },
+        {
+          "text": "anche",
+          "start": 18.019,
+          "end": 18.179
+        },
+        {
+          "text": "la",
+          "start": 18.219,
+          "end": 18.279
+        },
+        {
+          "text": "diffrazione.",
+          "start": 18.319,
+          "end": 18.879
+        }
+      ]
+    },
+    {
+      "start": 19.959,
+      "end": 20.799,
+      "text": "Possiamo calcolarlo.",
+      "words": [
+        {
+          "text": "Possiamo",
+          "start": 19.959,
+          "end": 20.239
+        },
+        {
+          "text": "calcolarlo.",
+          "start": 20.279,
+          "end": 20.799
+        }
+      ]
+    },
+    {
+      "start": 21.68,
+      "end": 23.74,
+      "text": "La macchia prodotta da un punto è larga d,",
+      "words": [
+        {
+          "text": "La",
+          "start": 21.68,
+          "end": 21.74
+        },
+        {
+          "text": "macchia",
+          "start": 21.76,
+          "end": 22.0
+        },
+        {
+          "text": "prodotta",
+          "start": 22.06,
+          "end": 22.4
+        },
+        {
+          "text": "da",
+          "start": 22.44,
+          "end": 22.5
+        },
+        {
+          "text": "un",
+          "start": 22.56,
+          "end": 22.62
+        },
+        {
+          "text": "punto",
+          "start": 22.7,
+          "end": 23.04
+        },
+        {
+          "text": "è",
+          "start": 23.18,
+          "end": 23.22
+        },
+        {
+          "text": "larga",
+          "start": 23.28,
+          "end": 23.56
+        },
+        {
+          "text": "d,",
+          "start": 23.7,
+          "end": 23.74
+        }
+      ]
+    },
+    {
+      "start": 24.2,
+      "end": 26.02,
+      "text": "per Z più f, diviso Z.",
+      "words": [
+        {
+          "text": "per",
+          "start": 24.2,
+          "end": 24.34
+        },
+        {
+          "text": "Z",
+          "start": 24.46,
+          "end": 24.5
+        },
+        {
+          "text": "più",
+          "start": 24.76,
+          "end": 24.84
+        },
+        {
+          "text": "f,",
+          "start": 25.12,
+          "end": 25.16
+        },
+        {
+          "text": "diviso",
+          "start": 25.52,
+          "end": 25.86
+        },
+        {
+          "text": "Z.",
+          "start": 25.98,
+          "end": 26.02
+        }
+      ]
+    },
+    {
+      "start": 27.22,
+      "end": 29.24,
+      "text": "Se la scena è molto più lontana della focale,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 27.22,
+          "end": 27.3
+        },
+        {
+          "text": "la",
+          "start": 27.36,
+          "end": 27.42
+        },
+        {
+          "text": "scena",
+          "start": 27.44,
+          "end": 27.68
+        },
+        {
+          "text": "è",
+          "start": 27.72,
+          "end": 27.76
+        },
+        {
+          "text": "molto",
+          "start": 27.8,
+          "end": 28.06
+        },
+        {
+          "text": "più",
+          "start": 28.1,
+          "end": 28.2
+        },
+        {
+          "text": "lontana",
+          "start": 28.26,
+          "end": 28.6
+        },
+        {
+          "text": "della",
+          "start": 28.64,
+          "end": 28.8
+        },
+        {
+          "text": "focale,",
+          "start": 28.84,
+          "end": 29.24
+        }
+      ]
+    },
+    {
+      "start": 29.44,
+      "end": 31.18,
+      "text": "la macchia è larga più o meno quanto il foro.",
+      "words": [
+        {
+          "text": "la",
+          "start": 29.44,
+          "end": 29.52
+        },
+        {
+          "text": "macchia",
+          "start": 29.56,
+          "end": 29.78
+        },
+        {
+          "text": "è",
+          "start": 29.82,
+          "end": 29.86
+        },
+        {
+          "text": "larga",
+          "start": 29.86,
+          "end": 30.1
+        },
+        {
+          "text": "più",
+          "start": 30.18,
+          "end": 30.28
+        },
+        {
+          "text": "o",
+          "start": 30.32,
+          "end": 30.36
+        },
+        {
+          "text": "meno",
+          "start": 30.38,
+          "end": 30.56
+        },
+        {
+          "text": "quanto",
+          "start": 30.6,
+          "end": 30.8
+        },
+        {
+          "text": "il",
+          "start": 30.84,
+          "end": 30.9
+        },
+        {
+          "text": "foro.",
+          "start": 30.94,
+          "end": 31.18
+        }
+      ]
+    },
+    {
+      "start": 32.2,
+      "end": 37.201,
+      "text": "Prendiamo un foro di mezzo millimetro, focale cinquanta millimetri e un oggetto a due metri.",
+      "words": [
+        {
+          "text": "Prendiamo",
+          "start": 32.2,
+          "end": 32.52
+        },
+        {
+          "text": "un",
+          "start": 32.58,
+          "end": 32.66
+        },
+        {
+          "text": "foro",
+          "start": 32.72,
+          "end": 32.96
+        },
+        {
+          "text": "di",
+          "start": 33.0,
+          "end": 33.06
+        },
+        {
+          "text": "mezzo",
+          "start": 33.1,
+          "end": 33.36
+        },
+        {
+          "text": "millimetro,",
+          "start": 33.42,
+          "end": 34.041
+        },
+        {
+          "text": "focale",
+          "start": 34.461,
+          "end": 34.761
+        },
+        {
+          "text": "cinquanta",
+          "start": 34.841,
+          "end": 35.381
+        },
+        {
+          "text": "millimetri",
+          "start": 35.421,
+          "end": 35.981
+        },
+        {
+          "text": "e",
+          "start": 36.181,
+          "end": 36.221
+        },
+        {
+          "text": "un",
+          "start": 36.261,
+          "end": 36.341
+        },
+        {
+          "text": "oggetto",
+          "start": 36.381,
+          "end": 36.681
+        },
+        {
+          "text": "a",
+          "start": 36.701,
+          "end": 36.741
+        },
+        {
+          "text": "due",
+          "start": 36.761,
+          "end": 36.901
+        },
+        {
+          "text": "metri.",
+          "start": 36.921,
+          "end": 37.201
+        }
+      ]
+    },
+    {
+      "start": 38.081,
+      "end": 39.981,
+      "text": "La macchia è di circa mezzo millimetro.",
+      "words": [
+        {
+          "text": "La",
+          "start": 38.081,
+          "end": 38.141
+        },
+        {
+          "text": "macchia",
+          "start": 38.181,
+          "end": 38.461
+        },
+        {
+          "text": "è",
+          "start": 38.581,
+          "end": 38.621
+        },
+        {
+          "text": "di",
+          "start": 38.641,
+          "end": 38.701
+        },
+        {
+          "text": "circa",
+          "start": 38.761,
+          "end": 39.041
+        },
+        {
+          "text": "mezzo",
+          "start": 39.161,
+          "end": 39.441
+        },
+        {
+          "text": "millimetro.",
+          "start": 39.481,
+          "end": 39.981
+        }
+      ]
+    },
+    {
+      "start": 40.541,
+      "end": 41.021,
+      "text": "Sembra poco.",
+      "words": [
+        {
+          "text": "Sembra",
+          "start": 40.541,
+          "end": 40.721
+        },
+        {
+          "text": "poco.",
+          "start": 40.781,
+          "end": 41.021
+        }
+      ]
+    },
+    {
+      "start": 41.601,
+      "end": 46.222,
+      "text": "Ma se i pixel sono di cinque micron, sono circa cento pixel di sfocatura:",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 41.601,
+          "end": 41.661
+        },
+        {
+          "text": "se",
+          "start": 41.801,
+          "end": 41.861
+        },
+        {
+          "text": "i",
+          "start": 41.921,
+          "end": 41.961
+        },
+        {
+          "text": "pixel",
+          "start": 41.981,
+          "end": 42.341
+        },
+        {
+          "text": "sono",
+          "start": 42.421,
+          "end": 42.601
+        },
+        {
+          "text": "di",
+          "start": 42.641,
+          "end": 42.701
+        },
+        {
+          "text": "cinque",
+          "start": 42.781,
+          "end": 43.081
+        },
+        {
+          "text": "micron,",
+          "start": 43.141,
+          "end": 43.521
+        },
+        {
+          "text": "sono",
+          "start": 44.021,
+          "end": 44.181
+        },
+        {
+          "text": "circa",
+          "start": 44.221,
+          "end": 44.481
+        },
+        {
+          "text": "cento",
+          "start": 44.601,
+          "end": 44.981
+        },
+        {
+          "text": "pixel",
+          "start": 45.061,
+          "end": 45.501
+        },
+        {
+          "text": "di",
+          "start": 45.541,
+          "end": 45.602
+        },
+        {
+          "text": "sfocatura:",
+          "start": 45.662,
+          "end": 46.222
+        }
+      ]
+    },
+    {
+      "start": 46.782,
+      "end": 47.942,
+      "text": "un'immagine inutilizzabile.",
+      "words": [
+        {
+          "text": "un'immagine",
+          "start": 46.782,
+          "end": 47.242
+        },
+        {
+          "text": "inutilizzabile.",
+          "start": 47.262,
+          "end": 47.942
+        }
+      ]
+    },
+    {
+      "start": 48.962,
+      "end": 50.282,
+      "text": "La soluzione è la lente.",
+      "words": [
+        {
+          "text": "La",
+          "start": 48.962,
+          "end": 49.022
+        },
+        {
+          "text": "soluzione",
+          "start": 49.082,
+          "end": 49.542
+        },
+        {
+          "text": "è",
+          "start": 49.702,
+          "end": 49.742
+        },
+        {
+          "text": "la",
+          "start": 49.802,
+          "end": 49.862
+        },
+        {
+          "text": "lente.",
+          "start": 49.922,
+          "end": 50.282
+        }
+      ]
+    },
+    {
+      "start": 50.922,
+      "end": 54.762,
+      "text": "Raccoglie tanti raggi dallo stesso punto e li fa convergere in un punto solo.",
+      "words": [
+        {
+          "text": "Raccoglie",
+          "start": 50.922,
+          "end": 51.302
+        },
+        {
+          "text": "tanti",
+          "start": 51.402,
+          "end": 51.742
+        },
+        {
+          "text": "raggi",
+          "start": 51.822,
+          "end": 52.082
+        },
+        {
+          "text": "dallo",
+          "start": 52.142,
+          "end": 52.322
+        },
+        {
+          "text": "stesso",
+          "start": 52.342,
+          "end": 52.622
+        },
+        {
+          "text": "punto",
+          "start": 52.662,
+          "end": 52.982
+        },
+        {
+          "text": "e",
+          "start": 53.022,
+          "end": 53.062
+        },
+        {
+          "text": "li",
+          "start": 53.082,
+          "end": 53.142
+        },
+        {
+          "text": "fa",
+          "start": 53.182,
+          "end": 53.262
+        },
+        {
+          "text": "convergere",
+          "start": 53.362,
+          "end": 54.002
+        },
+        {
+          "text": "in",
+          "start": 54.042,
+          "end": 54.102
+        },
+        {
+          "text": "un",
+          "start": 54.142,
+          "end": 54.202
+        },
+        {
+          "text": "punto",
+          "start": 54.222,
+          "end": 54.462
+        },
+        {
+          "text": "solo.",
+          "start": 54.522,
+          "end": 54.762
+        }
+      ]
+    },
+    {
+      "start": 55.522,
+      "end": 57.883,
+      "text": "Così hai insieme tanta luce e nitidezza.",
+      "words": [
+        {
+          "text": "Così",
+          "start": 55.522,
+          "end": 55.702
+        },
+        {
+          "text": "hai",
+          "start": 55.842,
+          "end": 55.942
+        },
+        {
+          "text": "insieme",
+          "start": 55.962,
+          "end": 56.262
+        },
+        {
+          "text": "tanta",
+          "start": 56.362,
+          "end": 56.662
+        },
+        {
+          "text": "luce",
+          "start": 56.722,
+          "end": 57.002
+        },
+        {
+          "text": "e",
+          "start": 57.262,
+          "end": 57.302
+        },
+        {
+          "text": "nitidezza.",
+          "start": 57.362,
+          "end": 57.883
+        }
+      ]
+    },
+    {
+      "start": 58.903,
+      "end": 61.743,
+      "text": "Nei calcoli, però, continueremo a usare il modello ideale del pinhole,",
+      "words": [
+        {
+          "text": "Nei",
+          "start": 58.903,
+          "end": 59.023
+        },
+        {
+          "text": "calcoli,",
+          "start": 59.043,
+          "end": 59.383
+        },
+        {
+          "text": "però,",
+          "start": 59.423,
+          "end": 59.583
+        },
+        {
+          "text": "continueremo",
+          "start": 59.623,
+          "end": 60.123
+        },
+        {
+          "text": "a",
+          "start": 60.143,
+          "end": 60.183
+        },
+        {
+          "text": "usare",
+          "start": 60.183,
+          "end": 60.403
+        },
+        {
+          "text": "il",
+          "start": 60.443,
+          "end": 60.503
+        },
+        {
+          "text": "modello",
+          "start": 60.523,
+          "end": 60.823
+        },
+        {
+          "text": "ideale",
+          "start": 60.863,
+          "end": 61.183
+        },
+        {
+          "text": "del",
+          "start": 61.223,
+          "end": 61.323
+        },
+        {
+          "text": "pinhole,",
+          "start": 61.363,
+          "end": 61.743
+        }
+      ]
+    },
+    {
+      "start": 62.043,
+      "end": 63.603,
+      "text": "perché la geometria è la stessa.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 62.043,
+          "end": 62.283
+        },
+        {
+          "text": "la",
+          "start": 62.383,
+          "end": 62.443
+        },
+        {
+          "text": "geometria",
+          "start": 62.483,
+          "end": 62.923
+        },
+        {
+          "text": "è",
+          "start": 63.123,
+          "end": 63.163
+        },
+        {
+          "text": "la",
+          "start": 63.203,
+          "end": 63.263
+        },
+        {
+          "text": "stessa.",
+          "start": 63.303,
+          "end": 63.603
+        }
+      ]
+    }
+  ]
+}

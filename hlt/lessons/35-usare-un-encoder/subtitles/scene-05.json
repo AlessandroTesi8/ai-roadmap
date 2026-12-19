@@ -1,0 +1,731 @@
+{
+  "duration": 45.777,
+  "segments": [
+    {
+      "start": 0.328,
+      "end": 2.108,
+      "text": "Un'ultima tabella, per orientarsi.",
+      "words": [
+        {
+          "text": "Un'ultima",
+          "start": 0.328,
+          "end": 0.668
+        },
+        {
+          "text": "tabella,",
+          "start": 0.708,
+          "end": 1.088
+        },
+        {
+          "text": "per",
+          "start": 1.288,
+          "end": 1.408
+        },
+        {
+          "text": "orientarsi.",
+          "start": 1.428,
+          "end": 2.108
+        }
+      ]
+    },
+    {
+      "start": 2.829,
+      "end": 4.149,
+      "text": "Un'etichetta per tutto il testo:",
+      "words": [
+        {
+          "text": "Un'etichetta",
+          "start": 2.829,
+          "end": 3.349
+        },
+        {
+          "text": "per",
+          "start": 3.389,
+          "end": 3.489
+        },
+        {
+          "text": "tutto",
+          "start": 3.529,
+          "end": 3.709
+        },
+        {
+          "text": "il",
+          "start": 3.729,
+          "end": 3.809
+        },
+        {
+          "text": "testo:",
+          "start": 3.829,
+          "end": 4.149
+        }
+      ]
+    },
+    {
+      "start": 4.809,
+      "end": 5.709,
+      "text": "leggi CLS.",
+      "words": [
+        {
+          "text": "leggi",
+          "start": 4.809,
+          "end": 5.069
+        },
+        {
+          "text": "CLS.",
+          "start": 5.149,
+          "end": 5.709
+        }
+      ]
+    },
+    {
+      "start": 6.529,
+      "end": 7.329,
+      "text": "Una per una coppia:",
+      "words": [
+        {
+          "text": "Una",
+          "start": 6.529,
+          "end": 6.669
+        },
+        {
+          "text": "per",
+          "start": 6.709,
+          "end": 6.829
+        },
+        {
+          "text": "una",
+          "start": 6.869,
+          "end": 6.969
+        },
+        {
+          "text": "coppia:",
+          "start": 7.009,
+          "end": 7.329
+        }
+      ]
+    },
+    {
+      "start": 7.93,
+      "end": 10.11,
+      "text": "ancora CLS, con le due frasi in fila.",
+      "words": [
+        {
+          "text": "ancora",
+          "start": 7.93,
+          "end": 8.23
+        },
+        {
+          "text": "CLS,",
+          "start": 8.29,
+          "end": 8.85
+        },
+        {
+          "text": "con",
+          "start": 9.13,
+          "end": 9.25
+        },
+        {
+          "text": "le",
+          "start": 9.29,
+          "end": 9.35
+        },
+        {
+          "text": "due",
+          "start": 9.37,
+          "end": 9.47
+        },
+        {
+          "text": "frasi",
+          "start": 9.51,
+          "end": 9.71
+        },
+        {
+          "text": "in",
+          "start": 9.75,
+          "end": 9.81
+        },
+        {
+          "text": "fila.",
+          "start": 9.87,
+          "end": 10.11
+        }
+      ]
+    },
+    {
+      "start": 10.99,
+      "end": 13.111,
+      "text": "Una per token: leggi ogni vettore.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 10.99,
+          "end": 11.13
+        },
+        {
+          "text": "per",
+          "start": 11.19,
+          "end": 11.31
+        },
+        {
+          "text": "token:",
+          "start": 11.37,
+          "end": 11.67
+        },
+        {
+          "text": "leggi",
+          "start": 12.17,
+          "end": 12.41
+        },
+        {
+          "text": "ogni",
+          "start": 12.49,
+          "end": 12.67
+        },
+        {
+          "text": "vettore.",
+          "start": 12.71,
+          "end": 13.111
+        }
+      ]
+    },
+    {
+      "start": 13.971,
+      "end": 14.971,
+      "text": "Il senso di una parola:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 13.971,
+          "end": 14.071
+        },
+        {
+          "text": "senso",
+          "start": 14.131,
+          "end": 14.411
+        },
+        {
+          "text": "di",
+          "start": 14.451,
+          "end": 14.491
+        },
+        {
+          "text": "una",
+          "start": 14.531,
+          "end": 14.631
+        },
+        {
+          "text": "parola:",
+          "start": 14.671,
+          "end": 14.971
+        }
+      ]
+    },
+    {
+      "start": 15.611,
+      "end": 17.892,
+      "text": "nemmeno una testa, basta il vicino più prossimo.",
+      "words": [
+        {
+          "text": "nemmeno",
+          "start": 15.611,
+          "end": 15.931
+        },
+        {
+          "text": "una",
+          "start": 15.971,
+          "end": 16.071
+        },
+        {
+          "text": "testa,",
+          "start": 16.111,
+          "end": 16.451
+        },
+        {
+          "text": "basta",
+          "start": 16.711,
+          "end": 16.931
+        },
+        {
+          "text": "il",
+          "start": 16.971,
+          "end": 17.031
+        },
+        {
+          "text": "vicino",
+          "start": 17.051,
+          "end": 17.311
+        },
+        {
+          "text": "più",
+          "start": 17.331,
+          "end": 17.431
+        },
+        {
+          "text": "prossimo.",
+          "start": 17.471,
+          "end": 17.892
+        }
+      ]
+    },
+    {
+      "start": 18.832,
+      "end": 19.912,
+      "text": "E tre cose da ricordare.",
+      "words": [
+        {
+          "text": "E",
+          "start": 18.832,
+          "end": 18.872
+        },
+        {
+          "text": "tre",
+          "start": 18.932,
+          "end": 19.052
+        },
+        {
+          "text": "cose",
+          "start": 19.092,
+          "end": 19.292
+        },
+        {
+          "text": "da",
+          "start": 19.332,
+          "end": 19.372
+        },
+        {
+          "text": "ricordare.",
+          "start": 19.412,
+          "end": 19.912
+        }
+      ]
+    },
+    {
+      "start": 20.492,
+      "end": 21.892,
+      "text": "Il vettore cambia con la frase.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 20.492,
+          "end": 20.572
+        },
+        {
+          "text": "vettore",
+          "start": 20.612,
+          "end": 20.912
+        },
+        {
+          "text": "cambia",
+          "start": 20.952,
+          "end": 21.312
+        },
+        {
+          "text": "con",
+          "start": 21.352,
+          "end": 21.452
+        },
+        {
+          "text": "la",
+          "start": 21.492,
+          "end": 21.532
+        },
+        {
+          "text": "frase.",
+          "start": 21.572,
+          "end": 21.892
+        }
+      ]
+    },
+    {
+      "start": 22.492,
+      "end": 24.473,
+      "text": "Standardizza prima del coseno.",
+      "words": [
+        {
+          "text": "Standardizza",
+          "start": 22.492,
+          "end": 23.253
+        },
+        {
+          "text": "prima",
+          "start": 23.573,
+          "end": 23.853
+        },
+        {
+          "text": "del",
+          "start": 23.913,
+          "end": 24.033
+        },
+        {
+          "text": "coseno.",
+          "start": 24.093,
+          "end": 24.473
+        }
+      ]
+    },
+    {
+      "start": 24.953,
+      "end": 27.373,
+      "text": "E più strati alleni, meglio va, ma più costa.",
+      "words": [
+        {
+          "text": "E",
+          "start": 24.953,
+          "end": 24.993
+        },
+        {
+          "text": "più",
+          "start": 25.093,
+          "end": 25.193
+        },
+        {
+          "text": "strati",
+          "start": 25.273,
+          "end": 25.533
+        },
+        {
+          "text": "alleni,",
+          "start": 25.573,
+          "end": 25.893
+        },
+        {
+          "text": "meglio",
+          "start": 25.993,
+          "end": 26.273
+        },
+        {
+          "text": "va,",
+          "start": 26.333,
+          "end": 26.413
+        },
+        {
+          "text": "ma",
+          "start": 26.733,
+          "end": 26.793
+        },
+        {
+          "text": "più",
+          "start": 26.853,
+          "end": 26.973
+        },
+        {
+          "text": "costa.",
+          "start": 27.033,
+          "end": 27.373
+        }
+      ]
+    },
+    {
+      "start": 28.334,
+      "end": 30.374,
+      "text": "Resta un compito che merita una parte tutta sua.",
+      "words": [
+        {
+          "text": "Resta",
+          "start": 28.334,
+          "end": 28.534
+        },
+        {
+          "text": "un",
+          "start": 28.574,
+          "end": 28.634
+        },
+        {
+          "text": "compito",
+          "start": 28.654,
+          "end": 28.954
+        },
+        {
+          "text": "che",
+          "start": 28.994,
+          "end": 29.054
+        },
+        {
+          "text": "merita",
+          "start": 29.114,
+          "end": 29.374
+        },
+        {
+          "text": "una",
+          "start": 29.414,
+          "end": 29.494
+        },
+        {
+          "text": "parte",
+          "start": 29.534,
+          "end": 29.774
+        },
+        {
+          "text": "tutta",
+          "start": 29.814,
+          "end": 30.074
+        },
+        {
+          "text": "sua.",
+          "start": 30.154,
+          "end": 30.374
+        }
+      ]
+    },
+    {
+      "start": 31.034,
+      "end": 35.875,
+      "text": "Un vettore per una frase intera significa che puoi confrontare una domanda con milioni di",
+      "words": [
+        {
+          "text": "Un",
+          "start": 31.034,
+          "end": 31.114
+        },
+        {
+          "text": "vettore",
+          "start": 31.154,
+          "end": 31.614
+        },
+        {
+          "text": "per",
+          "start": 31.734,
+          "end": 31.834
+        },
+        {
+          "text": "una",
+          "start": 31.874,
+          "end": 31.974
+        },
+        {
+          "text": "frase",
+          "start": 32.014,
+          "end": 32.254
+        },
+        {
+          "text": "intera",
+          "start": 32.314,
+          "end": 32.694
+        },
+        {
+          "text": "significa",
+          "start": 33.215,
+          "end": 33.595
+        },
+        {
+          "text": "che",
+          "start": 33.635,
+          "end": 33.715
+        },
+        {
+          "text": "puoi",
+          "start": 33.755,
+          "end": 33.875
+        },
+        {
+          "text": "confrontare",
+          "start": 33.915,
+          "end": 34.555
+        },
+        {
+          "text": "una",
+          "start": 34.595,
+          "end": 34.715
+        },
+        {
+          "text": "domanda",
+          "start": 34.755,
+          "end": 35.095
+        },
+        {
+          "text": "con",
+          "start": 35.155,
+          "end": 35.275
+        },
+        {
+          "text": "milioni",
+          "start": 35.355,
+          "end": 35.775
+        },
+        {
+          "text": "di",
+          "start": 35.815,
+          "end": 35.875
+        }
+      ]
+    },
+    {
+      "start": 35.935,
+      "end": 37.695,
+      "text": "documenti, e trovare quello giusto.",
+      "words": [
+        {
+          "text": "documenti,",
+          "start": 35.935,
+          "end": 36.475
+        },
+        {
+          "text": "e",
+          "start": 36.715,
+          "end": 36.755
+        },
+        {
+          "text": "trovare",
+          "start": 36.835,
+          "end": 37.115
+        },
+        {
+          "text": "quello",
+          "start": 37.155,
+          "end": 37.355
+        },
+        {
+          "text": "giusto.",
+          "start": 37.395,
+          "end": 37.695
+        }
+      ]
+    },
+    {
+      "start": 38.296,
+      "end": 38.856,
+      "text": "È la ricerca.",
+      "words": [
+        {
+          "text": "È",
+          "start": 38.296,
+          "end": 38.336
+        },
+        {
+          "text": "la",
+          "start": 38.376,
+          "end": 38.436
+        },
+        {
+          "text": "ricerca.",
+          "start": 38.456,
+          "end": 38.856
+        }
+      ]
+    },
+    {
+      "start": 39.596,
+      "end": 42.656,
+      "text": "E quando metti insieme un motore di ricerca e un modello che scrive,",
+      "words": [
+        {
+          "text": "E",
+          "start": 39.596,
+          "end": 39.636
+        },
+        {
+          "text": "quando",
+          "start": 39.656,
+          "end": 39.836
+        },
+        {
+          "text": "metti",
+          "start": 39.856,
+          "end": 40.036
+        },
+        {
+          "text": "insieme",
+          "start": 40.076,
+          "end": 40.356
+        },
+        {
+          "text": "un",
+          "start": 40.396,
+          "end": 40.456
+        },
+        {
+          "text": "motore",
+          "start": 40.476,
+          "end": 40.736
+        },
+        {
+          "text": "di",
+          "start": 40.776,
+          "end": 40.836
+        },
+        {
+          "text": "ricerca",
+          "start": 40.876,
+          "end": 41.396
+        },
+        {
+          "text": "e",
+          "start": 41.616,
+          "end": 41.656
+        },
+        {
+          "text": "un",
+          "start": 41.696,
+          "end": 41.756
+        },
+        {
+          "text": "modello",
+          "start": 41.796,
+          "end": 42.096
+        },
+        {
+          "text": "che",
+          "start": 42.136,
+          "end": 42.216
+        },
+        {
+          "text": "scrive,",
+          "start": 42.276,
+          "end": 42.656
+        }
+      ]
+    },
+    {
+      "start": 43.057,
+      "end": 45.277,
+      "text": "ottieni gli strumenti che oggi usiamo tutti i giorni.",
+      "words": [
+        {
+          "text": "ottieni",
+          "start": 43.057,
+          "end": 43.337
+        },
+        {
+          "text": "gli",
+          "start": 43.357,
+          "end": 43.497
+        },
+        {
+          "text": "strumenti",
+          "start": 43.537,
+          "end": 43.957
+        },
+        {
+          "text": "che",
+          "start": 43.997,
+          "end": 44.077
+        },
+        {
+          "text": "oggi",
+          "start": 44.137,
+          "end": 44.317
+        },
+        {
+          "text": "usiamo",
+          "start": 44.357,
+          "end": 44.617
+        },
+        {
+          "text": "tutti",
+          "start": 44.657,
+          "end": 44.877
+        },
+        {
+          "text": "i",
+          "start": 44.917,
+          "end": 44.957
+        },
+        {
+          "text": "giorni.",
+          "start": 44.977,
+          "end": 45.277
+        }
+      ]
+    }
+  ]
+}

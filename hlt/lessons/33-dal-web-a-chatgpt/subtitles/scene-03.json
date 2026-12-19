@@ -1,0 +1,772 @@
+{
+  "duration": 47.805,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.24,
+      "text": "Perché un modello che scrive poesie sbaglia a contare le lettere?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "text": "un",
+          "start": 0.3,
+          "end": 0.36
+        },
+        {
+          "text": "modello",
+          "start": 0.4,
+          "end": 0.72
+        },
+        {
+          "text": "che",
+          "start": 0.76,
+          "end": 0.84
+        },
+        {
+          "text": "scrive",
+          "start": 0.92,
+          "end": 1.24
+        },
+        {
+          "text": "poesie",
+          "start": 1.3,
+          "end": 1.72
+        },
+        {
+          "text": "sbaglia",
+          "start": 1.98,
+          "end": 2.3
+        },
+        {
+          "text": "a",
+          "start": 2.34,
+          "end": 2.38
+        },
+        {
+          "text": "contare",
+          "start": 2.4,
+          "end": 2.74
+        },
+        {
+          "text": "le",
+          "start": 2.8,
+          "end": 2.84
+        },
+        {
+          "text": "lettere?",
+          "start": 2.9,
+          "end": 3.24
+        }
+      ]
+    },
+    {
+      "start": 3.98,
+      "end": 8.161,
+      "text": "La chiave è questa: per ogni token fa un solo passaggio nella rete,",
+      "words": [
+        {
+          "text": "La",
+          "start": 3.98,
+          "end": 4.06
+        },
+        {
+          "text": "chiave",
+          "start": 4.08,
+          "end": 4.3
+        },
+        {
+          "text": "è",
+          "start": 4.36,
+          "end": 4.4
+        },
+        {
+          "text": "questa:",
+          "start": 4.42,
+          "end": 4.82
+        },
+        {
+          "text": "per",
+          "start": 5.301,
+          "end": 5.401
+        },
+        {
+          "text": "ogni",
+          "start": 5.441,
+          "end": 5.641
+        },
+        {
+          "text": "token",
+          "start": 5.721,
+          "end": 6.181
+        },
+        {
+          "text": "fa",
+          "start": 6.441,
+          "end": 6.521
+        },
+        {
+          "text": "un",
+          "start": 6.601,
+          "end": 6.681
+        },
+        {
+          "text": "solo",
+          "start": 6.821,
+          "end": 7.121
+        },
+        {
+          "text": "passaggio",
+          "start": 7.161,
+          "end": 7.601
+        },
+        {
+          "text": "nella",
+          "start": 7.661,
+          "end": 7.861
+        },
+        {
+          "text": "rete,",
+          "start": 7.901,
+          "end": 8.161
+        }
+      ]
+    },
+    {
+      "start": 8.541,
+      "end": 9.421,
+      "text": "sempre lungo uguale.",
+      "words": [
+        {
+          "text": "sempre",
+          "start": 8.541,
+          "end": 8.821
+        },
+        {
+          "text": "lungo",
+          "start": 8.861,
+          "end": 9.061
+        },
+        {
+          "text": "uguale.",
+          "start": 9.121,
+          "end": 9.421
+        }
+      ]
+    },
+    {
+      "start": 10.081,
+      "end": 12.201,
+      "text": "Facile o difficile, il budget è quello.",
+      "words": [
+        {
+          "text": "Facile",
+          "start": 10.081,
+          "end": 10.441
+        },
+        {
+          "text": "o",
+          "start": 10.501,
+          "end": 10.541
+        },
+        {
+          "text": "difficile,",
+          "start": 10.561,
+          "end": 11.101
+        },
+        {
+          "text": "il",
+          "start": 11.321,
+          "end": 11.401
+        },
+        {
+          "text": "budget",
+          "start": 11.461,
+          "end": 11.781
+        },
+        {
+          "text": "è",
+          "start": 11.841,
+          "end": 11.881
+        },
+        {
+          "text": "quello.",
+          "start": 11.901,
+          "end": 12.201
+        }
+      ]
+    },
+    {
+      "start": 13.041,
+      "end": 14.662,
+      "text": "Quante esse in seamlessly?",
+      "words": [
+        {
+          "text": "Quante",
+          "start": 13.041,
+          "end": 13.341
+        },
+        {
+          "text": "esse",
+          "start": 13.441,
+          "end": 13.741
+        },
+        {
+          "text": "in",
+          "start": 13.881,
+          "end": 14.001
+        },
+        {
+          "text": "seamlessly?",
+          "start": 14.121,
+          "end": 14.662
+        }
+      ]
+    },
+    {
+      "start": 15.282,
+      "end": 16.922,
+      "text": "Non vede lettere, vede pezzi.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 15.282,
+          "end": 15.422
+        },
+        {
+          "text": "vede",
+          "start": 15.462,
+          "end": 15.642
+        },
+        {
+          "text": "lettere,",
+          "start": 15.702,
+          "end": 16.062
+        },
+        {
+          "text": "vede",
+          "start": 16.262,
+          "end": 16.422
+        },
+        {
+          "text": "pezzi.",
+          "start": 16.542,
+          "end": 16.922
+        }
+      ]
+    },
+    {
+      "start": 17.522,
+      "end": 20.402,
+      "text": "È il tokenizer del capitolo quattro che torna a chiedere il conto.",
+      "words": [
+        {
+          "text": "È",
+          "start": 17.522,
+          "end": 17.562
+        },
+        {
+          "text": "il",
+          "start": 17.622,
+          "end": 17.702
+        },
+        {
+          "text": "tokenizer",
+          "start": 17.742,
+          "end": 18.262
+        },
+        {
+          "text": "del",
+          "start": 18.302,
+          "end": 18.422
+        },
+        {
+          "text": "capitolo",
+          "start": 18.462,
+          "end": 18.802
+        },
+        {
+          "text": "quattro",
+          "start": 18.842,
+          "end": 19.162
+        },
+        {
+          "text": "che",
+          "start": 19.202,
+          "end": 19.282
+        },
+        {
+          "text": "torna",
+          "start": 19.322,
+          "end": 19.542
+        },
+        {
+          "text": "a",
+          "start": 19.602,
+          "end": 19.642
+        },
+        {
+          "text": "chiedere",
+          "start": 19.642,
+          "end": 19.902
+        },
+        {
+          "text": "il",
+          "start": 19.942,
+          "end": 20.002
+        },
+        {
+          "text": "conto.",
+          "start": 20.042,
+          "end": 20.402
+        }
+      ]
+    },
+    {
+      "start": 21.022,
+      "end": 22.842,
+      "text": "I puntini in fila sono quasi invisibili.",
+      "words": [
+        {
+          "text": "I",
+          "start": 21.022,
+          "end": 21.062
+        },
+        {
+          "text": "puntini",
+          "start": 21.102,
+          "end": 21.422
+        },
+        {
+          "text": "in",
+          "start": 21.462,
+          "end": 21.522
+        },
+        {
+          "text": "fila",
+          "start": 21.582,
+          "end": 21.822
+        },
+        {
+          "text": "sono",
+          "start": 21.902,
+          "end": 22.062
+        },
+        {
+          "text": "quasi",
+          "start": 22.122,
+          "end": 22.302
+        },
+        {
+          "text": "invisibili.",
+          "start": 22.322,
+          "end": 22.842
+        }
+      ]
+    },
+    {
+      "start": 23.782,
+      "end": 26.383,
+      "text": "Nove e undici è maggiore di nove e sei?",
+      "words": [
+        {
+          "text": "Nove",
+          "start": 23.782,
+          "end": 24.002
+        },
+        {
+          "text": "e",
+          "start": 24.082,
+          "end": 24.122
+        },
+        {
+          "text": "undici",
+          "start": 24.202,
+          "end": 24.683
+        },
+        {
+          "text": "è",
+          "start": 24.943,
+          "end": 24.983
+        },
+        {
+          "text": "maggiore",
+          "start": 25.203,
+          "end": 25.663
+        },
+        {
+          "text": "di",
+          "start": 25.723,
+          "end": 25.783
+        },
+        {
+          "text": "nove",
+          "start": 25.843,
+          "end": 26.023
+        },
+        {
+          "text": "e",
+          "start": 26.063,
+          "end": 26.103
+        },
+        {
+          "text": "sei?",
+          "start": 26.163,
+          "end": 26.383
+        }
+      ]
+    },
+    {
+      "start": 27.283,
+      "end": 29.863,
+      "text": "Nei libri il paragrafo nove undici viene dopo,",
+      "words": [
+        {
+          "text": "Nei",
+          "start": 27.283,
+          "end": 27.443
+        },
+        {
+          "text": "libri",
+          "start": 27.503,
+          "end": 27.803
+        },
+        {
+          "text": "il",
+          "start": 28.003,
+          "end": 28.083
+        },
+        {
+          "text": "paragrafo",
+          "start": 28.123,
+          "end": 28.543
+        },
+        {
+          "text": "nove",
+          "start": 28.603,
+          "end": 28.783
+        },
+        {
+          "text": "undici",
+          "start": 28.883,
+          "end": 29.223
+        },
+        {
+          "text": "viene",
+          "start": 29.383,
+          "end": 29.583
+        },
+        {
+          "text": "dopo,",
+          "start": 29.623,
+          "end": 29.863
+        }
+      ]
+    },
+    {
+      "start": 30.423,
+      "end": 31.923,
+      "text": "e il modello ha letto tanti libri.",
+      "words": [
+        {
+          "text": "e",
+          "start": 30.423,
+          "end": 30.463
+        },
+        {
+          "text": "il",
+          "start": 30.503,
+          "end": 30.583
+        },
+        {
+          "text": "modello",
+          "start": 30.603,
+          "end": 30.863
+        },
+        {
+          "text": "ha",
+          "start": 30.883,
+          "end": 30.923
+        },
+        {
+          "text": "letto",
+          "start": 30.963,
+          "end": 31.183
+        },
+        {
+          "text": "tanti",
+          "start": 31.283,
+          "end": 31.603
+        },
+        {
+          "text": "libri.",
+          "start": 31.683,
+          "end": 31.923
+        }
+      ]
+    },
+    {
+      "start": 32.703,
+      "end": 36.324,
+      "text": "E quattro numeri da moltiplicare in un colpo solo non ci stanno nel budget.",
+      "words": [
+        {
+          "text": "E",
+          "start": 32.703,
+          "end": 32.743
+        },
+        {
+          "text": "quattro",
+          "start": 32.923,
+          "end": 33.243
+        },
+        {
+          "text": "numeri",
+          "start": 33.303,
+          "end": 33.583
+        },
+        {
+          "text": "da",
+          "start": 33.623,
+          "end": 33.683
+        },
+        {
+          "text": "moltiplicare",
+          "start": 33.723,
+          "end": 34.284
+        },
+        {
+          "text": "in",
+          "start": 34.304,
+          "end": 34.364
+        },
+        {
+          "text": "un",
+          "start": 34.404,
+          "end": 34.464
+        },
+        {
+          "text": "colpo",
+          "start": 34.504,
+          "end": 34.764
+        },
+        {
+          "text": "solo",
+          "start": 34.824,
+          "end": 35.064
+        },
+        {
+          "text": "non",
+          "start": 35.224,
+          "end": 35.344
+        },
+        {
+          "text": "ci",
+          "start": 35.364,
+          "end": 35.444
+        },
+        {
+          "text": "stanno",
+          "start": 35.504,
+          "end": 35.764
+        },
+        {
+          "text": "nel",
+          "start": 35.804,
+          "end": 35.924
+        },
+        {
+          "text": "budget.",
+          "start": 35.944,
+          "end": 36.324
+        }
+      ]
+    },
+    {
+      "start": 37.044,
+      "end": 40.584,
+      "text": "Se però scrive i passaggi, ogni token fa un pezzetto facile,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 37.044,
+          "end": 37.104
+        },
+        {
+          "text": "però",
+          "start": 37.164,
+          "end": 37.304
+        },
+        {
+          "text": "scrive",
+          "start": 37.384,
+          "end": 37.704
+        },
+        {
+          "text": "i",
+          "start": 37.764,
+          "end": 37.804
+        },
+        {
+          "text": "passaggi,",
+          "start": 37.824,
+          "end": 38.404
+        },
+        {
+          "text": "ogni",
+          "start": 38.804,
+          "end": 39.024
+        },
+        {
+          "text": "token",
+          "start": 39.104,
+          "end": 39.464
+        },
+        {
+          "text": "fa",
+          "start": 39.544,
+          "end": 39.604
+        },
+        {
+          "text": "un",
+          "start": 39.644,
+          "end": 39.704
+        },
+        {
+          "text": "pezzetto",
+          "start": 39.744,
+          "end": 40.124
+        },
+        {
+          "text": "facile,",
+          "start": 40.164,
+          "end": 40.584
+        }
+      ]
+    },
+    {
+      "start": 40.844,
+      "end": 41.904,
+      "text": "e il risultato è giusto.",
+      "words": [
+        {
+          "text": "e",
+          "start": 40.844,
+          "end": 40.884
+        },
+        {
+          "text": "il",
+          "start": 40.944,
+          "end": 41.004
+        },
+        {
+          "text": "risultato",
+          "start": 41.064,
+          "end": 41.464
+        },
+        {
+          "text": "è",
+          "start": 41.524,
+          "end": 41.564
+        },
+        {
+          "text": "giusto.",
+          "start": 41.584,
+          "end": 41.904
+        }
+      ]
+    },
+    {
+      "start": 42.624,
+      "end": 43.805,
+      "text": "I pesi sono gli stessi.",
+      "words": [
+        {
+          "text": "I",
+          "start": 42.624,
+          "end": 42.664
+        },
+        {
+          "text": "pesi",
+          "start": 42.704,
+          "end": 42.944
+        },
+        {
+          "text": "sono",
+          "start": 43.064,
+          "end": 43.244
+        },
+        {
+          "text": "gli",
+          "start": 43.264,
+          "end": 43.404
+        },
+        {
+          "text": "stessi.",
+          "start": 43.444,
+          "end": 43.805
+        }
+      ]
+    },
+    {
+      "start": 44.205,
+      "end": 47.305,
+      "text": "È cambiato solo quanti token si è concesso per pensare.",
+      "words": [
+        {
+          "text": "È",
+          "start": 44.205,
+          "end": 44.245
+        },
+        {
+          "text": "cambiato",
+          "start": 44.285,
+          "end": 44.625
+        },
+        {
+          "text": "solo",
+          "start": 44.765,
+          "end": 45.045
+        },
+        {
+          "text": "quanti",
+          "start": 45.245,
+          "end": 45.605
+        },
+        {
+          "text": "token",
+          "start": 45.685,
+          "end": 46.005
+        },
+        {
+          "text": "si",
+          "start": 46.065,
+          "end": 46.105
+        },
+        {
+          "text": "è",
+          "start": 46.145,
+          "end": 46.185
+        },
+        {
+          "text": "concesso",
+          "start": 46.225,
+          "end": 46.665
+        },
+        {
+          "text": "per",
+          "start": 46.705,
+          "end": 46.805
+        },
+        {
+          "text": "pensare.",
+          "start": 46.845,
+          "end": 47.305
+        }
+      ]
+    }
+  ]
+}

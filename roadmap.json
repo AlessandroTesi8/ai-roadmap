@@ -1,0 +1,22 @@
+{
+  "title": "Roadmap dell'AI",
+  "subtitle": "Dalla matematica ai modelli di oggi. Ogni nodo è un corso, un argomento o un paper.",
+  "nodes": [
+    {
+      "id": "cv",
+      "title": "Computer Vision",
+      "kind": "corso",
+      "path": "cv/",
+      "requires": [],
+      "summary": "Luce, camere, colore, convoluzione, Fourier, filtri."
+    },
+    {
+      "id": "hlt",
+      "title": "Human Language Technologies",
+      "kind": "corso",
+      "path": "hlt/",
+      "requires": [],
+      "summary": "Dagli n-grammi ai transformer, agli LLM e ai modelli ricorrenti."
+    }
+  ]
+}

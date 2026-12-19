@@ -1,0 +1,814 @@
+{
+  "duration": 54.105,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 4.68,
+      "text": "Da adesso un'immagine è un segnale, e un filtro è una funzione che lo trasforma.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 0.06,
+          "end": 0.14
+        },
+        {
+          "text": "adesso",
+          "start": 0.2,
+          "end": 0.62
+        },
+        {
+          "text": "un'immagine",
+          "start": 0.74,
+          "end": 1.34
+        },
+        {
+          "text": "è",
+          "start": 1.4,
+          "end": 1.44
+        },
+        {
+          "text": "un",
+          "start": 1.46,
+          "end": 1.54
+        },
+        {
+          "text": "segnale,",
+          "start": 1.58,
+          "end": 2.08
+        },
+        {
+          "text": "e",
+          "start": 2.44,
+          "end": 2.48
+        },
+        {
+          "text": "un",
+          "start": 2.58,
+          "end": 2.66
+        },
+        {
+          "text": "filtro",
+          "start": 2.72,
+          "end": 3.08
+        },
+        {
+          "text": "è",
+          "start": 3.2,
+          "end": 3.24
+        },
+        {
+          "text": "una",
+          "start": 3.28,
+          "end": 3.4
+        },
+        {
+          "text": "funzione",
+          "start": 3.44,
+          "end": 3.88
+        },
+        {
+          "text": "che",
+          "start": 3.92,
+          "end": 4.0
+        },
+        {
+          "text": "lo",
+          "start": 4.04,
+          "end": 4.1
+        },
+        {
+          "text": "trasforma.",
+          "start": 4.14,
+          "end": 4.68
+        }
+      ]
+    },
+    {
+      "start": 5.32,
+      "end": 6.261,
+      "text": "Chiediamo due cose.",
+      "words": [
+        {
+          "text": "Chiediamo",
+          "start": 5.32,
+          "end": 5.661
+        },
+        {
+          "text": "due",
+          "start": 5.761,
+          "end": 5.921
+        },
+        {
+          "text": "cose.",
+          "start": 5.961,
+          "end": 6.261
+        }
+      ]
+    },
+    {
+      "start": 6.681,
+      "end": 11.301,
+      "text": "La prima è la linearità: filtrare una somma è come sommare i filtrati.",
+      "words": [
+        {
+          "text": "La",
+          "start": 6.681,
+          "end": 6.741
+        },
+        {
+          "text": "prima",
+          "start": 6.781,
+          "end": 7.021
+        },
+        {
+          "text": "è",
+          "start": 7.221,
+          "end": 7.261
+        },
+        {
+          "text": "la",
+          "start": 7.361,
+          "end": 7.441
+        },
+        {
+          "text": "linearità:",
+          "start": 7.541,
+          "end": 8.161
+        },
+        {
+          "text": "filtrare",
+          "start": 8.661,
+          "end": 9.081
+        },
+        {
+          "text": "una",
+          "start": 9.121,
+          "end": 9.201
+        },
+        {
+          "text": "somma",
+          "start": 9.261,
+          "end": 9.561
+        },
+        {
+          "text": "è",
+          "start": 9.681,
+          "end": 9.721
+        },
+        {
+          "text": "come",
+          "start": 9.781,
+          "end": 9.941
+        },
+        {
+          "text": "sommare",
+          "start": 10.081,
+          "end": 10.521
+        },
+        {
+          "text": "i",
+          "start": 10.621,
+          "end": 10.661
+        },
+        {
+          "text": "filtrati.",
+          "start": 10.701,
+          "end": 11.301
+        }
+      ]
+    },
+    {
+      "start": 11.981,
+      "end": 16.121,
+      "text": "La seconda è l'invarianza alla traslazione: se sposto l'ingresso,",
+      "words": [
+        {
+          "text": "La",
+          "start": 11.981,
+          "end": 12.041
+        },
+        {
+          "text": "seconda",
+          "start": 12.101,
+          "end": 12.501
+        },
+        {
+          "text": "è",
+          "start": 12.661,
+          "end": 12.701
+        },
+        {
+          "text": "l'invarianza",
+          "start": 12.861,
+          "end": 13.541
+        },
+        {
+          "text": "alla",
+          "start": 13.581,
+          "end": 13.741
+        },
+        {
+          "text": "traslazione:",
+          "start": 13.781,
+          "end": 14.561
+        },
+        {
+          "text": "se",
+          "start": 14.941,
+          "end": 15.021
+        },
+        {
+          "text": "sposto",
+          "start": 15.081,
+          "end": 15.421
+        },
+        {
+          "text": "l'ingresso,",
+          "start": 15.461,
+          "end": 16.121
+        }
+      ]
+    },
+    {
+      "start": 16.381,
+      "end": 18.182,
+      "text": "l'uscita si sposta allo stesso modo.",
+      "words": [
+        {
+          "text": "l'uscita",
+          "start": 16.381,
+          "end": 16.822
+        },
+        {
+          "text": "si",
+          "start": 16.902,
+          "end": 16.982
+        },
+        {
+          "text": "sposta",
+          "start": 17.042,
+          "end": 17.362
+        },
+        {
+          "text": "allo",
+          "start": 17.402,
+          "end": 17.542
+        },
+        {
+          "text": "stesso",
+          "start": 17.582,
+          "end": 17.882
+        },
+        {
+          "text": "modo.",
+          "start": 17.922,
+          "end": 18.182
+        }
+      ]
+    },
+    {
+      "start": 18.702,
+      "end": 21.862,
+      "text": "Il filtro si comporta nello stesso modo in ogni punto dell'immagine.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 18.702,
+          "end": 18.782
+        },
+        {
+          "text": "filtro",
+          "start": 18.802,
+          "end": 19.042
+        },
+        {
+          "text": "si",
+          "start": 19.142,
+          "end": 19.202
+        },
+        {
+          "text": "comporta",
+          "start": 19.262,
+          "end": 19.602
+        },
+        {
+          "text": "nello",
+          "start": 19.662,
+          "end": 19.842
+        },
+        {
+          "text": "stesso",
+          "start": 19.902,
+          "end": 20.202
+        },
+        {
+          "text": "modo",
+          "start": 20.242,
+          "end": 20.422
+        },
+        {
+          "text": "in",
+          "start": 20.482,
+          "end": 20.562
+        },
+        {
+          "text": "ogni",
+          "start": 20.602,
+          "end": 20.802
+        },
+        {
+          "text": "punto",
+          "start": 20.882,
+          "end": 21.162
+        },
+        {
+          "text": "dell'immagine.",
+          "start": 21.202,
+          "end": 21.862
+        }
+      ]
+    },
+    {
+      "start": 22.522,
+      "end": 24.542,
+      "text": "Da queste due proprietà esce tutto il resto.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 22.522,
+          "end": 22.582
+        },
+        {
+          "text": "queste",
+          "start": 22.622,
+          "end": 22.822
+        },
+        {
+          "text": "due",
+          "start": 22.862,
+          "end": 22.982
+        },
+        {
+          "text": "proprietà",
+          "start": 23.022,
+          "end": 23.382
+        },
+        {
+          "text": "esce",
+          "start": 23.522,
+          "end": 23.722
+        },
+        {
+          "text": "tutto",
+          "start": 23.802,
+          "end": 24.042
+        },
+        {
+          "text": "il",
+          "start": 24.102,
+          "end": 24.182
+        },
+        {
+          "text": "resto.",
+          "start": 24.222,
+          "end": 24.542
+        }
+      ]
+    },
+    {
+      "start": 25.202,
+      "end": 27.642,
+      "text": "Un segnale si può scrivere come somma di impulsi,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 25.202,
+          "end": 25.282
+        },
+        {
+          "text": "segnale",
+          "start": 25.322,
+          "end": 25.682
+        },
+        {
+          "text": "si",
+          "start": 25.842,
+          "end": 25.922
+        },
+        {
+          "text": "può",
+          "start": 25.962,
+          "end": 26.042
+        },
+        {
+          "text": "scrivere",
+          "start": 26.102,
+          "end": 26.442
+        },
+        {
+          "text": "come",
+          "start": 26.482,
+          "end": 26.642
+        },
+        {
+          "text": "somma",
+          "start": 26.762,
+          "end": 26.982
+        },
+        {
+          "text": "di",
+          "start": 27.042,
+          "end": 27.082
+        },
+        {
+          "text": "impulsi,",
+          "start": 27.142,
+          "end": 27.642
+        }
+      ]
+    },
+    {
+      "start": 27.923,
+      "end": 30.163,
+      "text": "ciascuno pesato e messo al suo posto.",
+      "words": [
+        {
+          "text": "ciascuno",
+          "start": 27.923,
+          "end": 28.323
+        },
+        {
+          "text": "pesato",
+          "start": 28.403,
+          "end": 28.943
+        },
+        {
+          "text": "e",
+          "start": 29.083,
+          "end": 29.123
+        },
+        {
+          "text": "messo",
+          "start": 29.203,
+          "end": 29.443
+        },
+        {
+          "text": "al",
+          "start": 29.503,
+          "end": 29.563
+        },
+        {
+          "text": "suo",
+          "start": 29.623,
+          "end": 29.763
+        },
+        {
+          "text": "posto.",
+          "start": 29.803,
+          "end": 30.163
+        }
+      ]
+    },
+    {
+      "start": 30.783,
+      "end": 34.683,
+      "text": "Per linearità, l'uscita è la somma delle risposte ai singoli impulsi.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 30.783,
+          "end": 30.943
+        },
+        {
+          "text": "linearità,",
+          "start": 31.003,
+          "end": 31.563
+        },
+        {
+          "text": "l'uscita",
+          "start": 31.863,
+          "end": 32.303
+        },
+        {
+          "text": "è",
+          "start": 32.443,
+          "end": 32.483
+        },
+        {
+          "text": "la",
+          "start": 32.543,
+          "end": 32.603
+        },
+        {
+          "text": "somma",
+          "start": 32.683,
+          "end": 32.903
+        },
+        {
+          "text": "delle",
+          "start": 32.943,
+          "end": 33.123
+        },
+        {
+          "text": "risposte",
+          "start": 33.163,
+          "end": 33.603
+        },
+        {
+          "text": "ai",
+          "start": 33.663,
+          "end": 33.743
+        },
+        {
+          "text": "singoli",
+          "start": 33.803,
+          "end": 34.123
+        },
+        {
+          "text": "impulsi.",
+          "start": 34.183,
+          "end": 34.683
+        }
+      ]
+    },
+    {
+      "start": 35.223,
+      "end": 38.163,
+      "text": "Per invarianza, ogni risposta è la stessa funzione h,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 35.223,
+          "end": 35.323
+        },
+        {
+          "text": "invarianza,",
+          "start": 35.383,
+          "end": 36.003
+        },
+        {
+          "text": "ogni",
+          "start": 36.163,
+          "end": 36.303
+        },
+        {
+          "text": "risposta",
+          "start": 36.363,
+          "end": 36.783
+        },
+        {
+          "text": "è",
+          "start": 36.903,
+          "end": 36.943
+        },
+        {
+          "text": "la",
+          "start": 37.003,
+          "end": 37.043
+        },
+        {
+          "text": "stessa",
+          "start": 37.083,
+          "end": 37.323
+        },
+        {
+          "text": "funzione",
+          "start": 37.363,
+          "end": 37.803
+        },
+        {
+          "text": "h,",
+          "start": 38.123,
+          "end": 38.163
+        }
+      ]
+    },
+    {
+      "start": 38.383,
+      "end": 39.184,
+      "text": "solo spostata.",
+      "words": [
+        {
+          "text": "solo",
+          "start": 38.383,
+          "end": 38.583
+        },
+        {
+          "text": "spostata.",
+          "start": 38.623,
+          "end": 39.184
+        }
+      ]
+    },
+    {
+      "start": 39.764,
+      "end": 41.704,
+      "text": "Questa somma è la convoluzione.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 39.764,
+          "end": 39.984
+        },
+        {
+          "text": "somma",
+          "start": 40.044,
+          "end": 40.284
+        },
+        {
+          "text": "è",
+          "start": 40.444,
+          "end": 40.484
+        },
+        {
+          "text": "la",
+          "start": 40.584,
+          "end": 40.664
+        },
+        {
+          "text": "convoluzione.",
+          "start": 40.784,
+          "end": 41.704
+        }
+      ]
+    },
+    {
+      "start": 42.204,
+      "end": 45.684,
+      "text": "E h, la risposta all'impulso, descrive completamente il filtro:",
+      "words": [
+        {
+          "text": "E",
+          "start": 42.204,
+          "end": 42.244
+        },
+        {
+          "text": "h,",
+          "start": 42.504,
+          "end": 42.544
+        },
+        {
+          "text": "la",
+          "start": 42.764,
+          "end": 42.824
+        },
+        {
+          "text": "risposta",
+          "start": 42.864,
+          "end": 43.204
+        },
+        {
+          "text": "all'impulso,",
+          "start": 43.244,
+          "end": 43.844
+        },
+        {
+          "text": "descrive",
+          "start": 43.904,
+          "end": 44.304
+        },
+        {
+          "text": "completamente",
+          "start": 44.424,
+          "end": 45.144
+        },
+        {
+          "text": "il",
+          "start": 45.204,
+          "end": 45.264
+        },
+        {
+          "text": "filtro:",
+          "start": 45.324,
+          "end": 45.684
+        }
+      ]
+    },
+    {
+      "start": 46.144,
+      "end": 48.304,
+      "text": "ti basta provarlo su un solo puntino luminoso.",
+      "words": [
+        {
+          "text": "ti",
+          "start": 46.144,
+          "end": 46.204
+        },
+        {
+          "text": "basta",
+          "start": 46.264,
+          "end": 46.444
+        },
+        {
+          "text": "provarlo",
+          "start": 46.504,
+          "end": 46.864
+        },
+        {
+          "text": "su",
+          "start": 46.944,
+          "end": 47.024
+        },
+        {
+          "text": "un",
+          "start": 47.084,
+          "end": 47.164
+        },
+        {
+          "text": "solo",
+          "start": 47.224,
+          "end": 47.424
+        },
+        {
+          "text": "puntino",
+          "start": 47.464,
+          "end": 47.804
+        },
+        {
+          "text": "luminoso.",
+          "start": 47.864,
+          "end": 48.304
+        }
+      ]
+    },
+    {
+      "start": 48.964,
+      "end": 49.724,
+      "text": "Non tutto è così.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 48.964,
+          "end": 49.104
+        },
+        {
+          "text": "tutto",
+          "start": 49.164,
+          "end": 49.384
+        },
+        {
+          "text": "è",
+          "start": 49.444,
+          "end": 49.484
+        },
+        {
+          "text": "così.",
+          "start": 49.524,
+          "end": 49.724
+        }
+      ]
+    },
+    {
+      "start": 50.225,
+      "end": 53.605,
+      "text": "Mediana, soglia e massimo, per esempio, non sono lineari.",
+      "words": [
+        {
+          "text": "Mediana,",
+          "start": 50.225,
+          "end": 50.705
+        },
+        {
+          "text": "soglia",
+          "start": 50.925,
+          "end": 51.325
+        },
+        {
+          "text": "e",
+          "start": 51.465,
+          "end": 51.505
+        },
+        {
+          "text": "massimo,",
+          "start": 51.565,
+          "end": 52.005
+        },
+        {
+          "text": "per",
+          "start": 52.045,
+          "end": 52.165
+        },
+        {
+          "text": "esempio,",
+          "start": 52.185,
+          "end": 52.545
+        },
+        {
+          "text": "non",
+          "start": 52.665,
+          "end": 52.825
+        },
+        {
+          "text": "sono",
+          "start": 52.905,
+          "end": 53.125
+        },
+        {
+          "text": "lineari.",
+          "start": 53.185,
+          "end": 53.605
+        }
+      ]
+    }
+  ]
+}

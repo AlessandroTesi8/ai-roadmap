@@ -1,0 +1,826 @@
+{
+  "duration": 54.791,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 1.58,
+      "text": "Con due frasi si fa uguale:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 0.04,
+          "end": 0.18
+        },
+        {
+          "text": "due",
+          "start": 0.2,
+          "end": 0.36
+        },
+        {
+          "text": "frasi",
+          "start": 0.4,
+          "end": 0.74
+        },
+        {
+          "text": "si",
+          "start": 0.98,
+          "end": 1.06
+        },
+        {
+          "text": "fa",
+          "start": 1.1,
+          "end": 1.18
+        },
+        {
+          "text": "uguale:",
+          "start": 1.26,
+          "end": 1.58
+        }
+      ]
+    },
+    {
+      "start": 2.36,
+      "end": 6.401,
+      "text": "le metti una dopo l'altra, con il separatore, e classifichi da CLS.",
+      "words": [
+        {
+          "text": "le",
+          "start": 2.36,
+          "end": 2.42
+        },
+        {
+          "text": "metti",
+          "start": 2.46,
+          "end": 2.701
+        },
+        {
+          "text": "una",
+          "start": 2.801,
+          "end": 2.961
+        },
+        {
+          "text": "dopo",
+          "start": 3.001,
+          "end": 3.181
+        },
+        {
+          "text": "l'altra,",
+          "start": 3.221,
+          "end": 3.621
+        },
+        {
+          "text": "con",
+          "start": 3.841,
+          "end": 3.981
+        },
+        {
+          "text": "il",
+          "start": 4.021,
+          "end": 4.101
+        },
+        {
+          "text": "separatore,",
+          "start": 4.141,
+          "end": 4.721
+        },
+        {
+          "text": "e",
+          "start": 4.981,
+          "end": 5.021
+        },
+        {
+          "text": "classifichi",
+          "start": 5.141,
+          "end": 5.681
+        },
+        {
+          "text": "da",
+          "start": 5.721,
+          "end": 5.781
+        },
+        {
+          "text": "CLS.",
+          "start": 5.841,
+          "end": 6.401
+        }
+      ]
+    },
+    {
+      "start": 7.141,
+      "end": 8.822,
+      "text": "Il compito più famoso è l'inferenza:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 7.141,
+          "end": 7.201
+        },
+        {
+          "text": "compito",
+          "start": 7.261,
+          "end": 7.582
+        },
+        {
+          "text": "più",
+          "start": 7.622,
+          "end": 7.722
+        },
+        {
+          "text": "famoso",
+          "start": 7.762,
+          "end": 8.082
+        },
+        {
+          "text": "è",
+          "start": 8.122,
+          "end": 8.162
+        },
+        {
+          "text": "l'inferenza:",
+          "start": 8.182,
+          "end": 8.822
+        }
+      ]
+    },
+    {
+      "start": 9.402,
+      "end": 11.262,
+      "text": "la prima frase implica la seconda,",
+      "words": [
+        {
+          "text": "la",
+          "start": 9.402,
+          "end": 9.462
+        },
+        {
+          "text": "prima",
+          "start": 9.522,
+          "end": 9.722
+        },
+        {
+          "text": "frase",
+          "start": 9.782,
+          "end": 10.122
+        },
+        {
+          "text": "implica",
+          "start": 10.322,
+          "end": 10.702
+        },
+        {
+          "text": "la",
+          "start": 10.762,
+          "end": 10.822
+        },
+        {
+          "text": "seconda,",
+          "start": 10.842,
+          "end": 11.262
+        }
+      ]
+    },
+    {
+      "start": 11.842,
+      "end": 13.843,
+      "text": "la contraddice, o nessuna delle due?",
+      "words": [
+        {
+          "text": "la",
+          "start": 11.842,
+          "end": 11.922
+        },
+        {
+          "text": "contraddice,",
+          "start": 11.962,
+          "end": 12.623
+        },
+        {
+          "text": "o",
+          "start": 12.983,
+          "end": 13.023
+        },
+        {
+          "text": "nessuna",
+          "start": 13.083,
+          "end": 13.423
+        },
+        {
+          "text": "delle",
+          "start": 13.463,
+          "end": 13.623
+        },
+        {
+          "text": "due?",
+          "start": 13.663,
+          "end": 13.843
+        }
+      ]
+    },
+    {
+      "start": 14.863,
+      "end": 16.083,
+      "text": "Attento al neutrale.",
+      "words": [
+        {
+          "text": "Attento",
+          "start": 14.863,
+          "end": 15.343
+        },
+        {
+          "text": "al",
+          "start": 15.363,
+          "end": 15.443
+        },
+        {
+          "text": "neutrale.",
+          "start": 15.523,
+          "end": 16.083
+        }
+      ]
+    },
+    {
+      "start": 16.843,
+      "end": 20.964,
+      "text": "Tornare in città e tornare nella città natale si assomigliano,",
+      "words": [
+        {
+          "text": "Tornare",
+          "start": 16.843,
+          "end": 17.263
+        },
+        {
+          "text": "in",
+          "start": 17.303,
+          "end": 17.363
+        },
+        {
+          "text": "città",
+          "start": 17.403,
+          "end": 17.744
+        },
+        {
+          "text": "e",
+          "start": 18.184,
+          "end": 18.224
+        },
+        {
+          "text": "tornare",
+          "start": 18.344,
+          "end": 18.944
+        },
+        {
+          "text": "nella",
+          "start": 18.984,
+          "end": 19.144
+        },
+        {
+          "text": "città",
+          "start": 19.184,
+          "end": 19.424
+        },
+        {
+          "text": "natale",
+          "start": 19.484,
+          "end": 19.884
+        },
+        {
+          "text": "si",
+          "start": 20.304,
+          "end": 20.364
+        },
+        {
+          "text": "assomigliano,",
+          "start": 20.404,
+          "end": 20.964
+        }
+      ]
+    },
+    {
+      "start": 21.224,
+      "end": 22.525,
+      "text": "ma una non garantisce l'altra.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 21.224,
+          "end": 21.304
+        },
+        {
+          "text": "una",
+          "start": 21.404,
+          "end": 21.544
+        },
+        {
+          "text": "non",
+          "start": 21.584,
+          "end": 21.684
+        },
+        {
+          "text": "garantisce",
+          "start": 21.724,
+          "end": 22.164
+        },
+        {
+          "text": "l'altra.",
+          "start": 22.204,
+          "end": 22.525
+        }
+      ]
+    },
+    {
+      "start": 23.305,
+      "end": 25.605,
+      "text": "Per i nomi propri serve un'etichetta per ogni token,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 23.305,
+          "end": 23.405
+        },
+        {
+          "text": "i",
+          "start": 23.445,
+          "end": 23.485
+        },
+        {
+          "text": "nomi",
+          "start": 23.505,
+          "end": 23.645
+        },
+        {
+          "text": "propri",
+          "start": 23.705,
+          "end": 23.985
+        },
+        {
+          "text": "serve",
+          "start": 24.045,
+          "end": 24.285
+        },
+        {
+          "text": "un'etichetta",
+          "start": 24.345,
+          "end": 24.885
+        },
+        {
+          "text": "per",
+          "start": 24.925,
+          "end": 25.025
+        },
+        {
+          "text": "ogni",
+          "start": 25.045,
+          "end": 25.205
+        },
+        {
+          "text": "token,",
+          "start": 25.265,
+          "end": 25.605
+        }
+      ]
+    },
+    {
+      "start": 25.905,
+      "end": 28.306,
+      "text": "e si legge da ogni vettore, non da CLS.",
+      "words": [
+        {
+          "text": "e",
+          "start": 25.905,
+          "end": 25.945
+        },
+        {
+          "text": "si",
+          "start": 25.985,
+          "end": 26.065
+        },
+        {
+          "text": "legge",
+          "start": 26.105,
+          "end": 26.305
+        },
+        {
+          "text": "da",
+          "start": 26.365,
+          "end": 26.425
+        },
+        {
+          "text": "ogni",
+          "start": 26.505,
+          "end": 26.665
+        },
+        {
+          "text": "vettore,",
+          "start": 26.725,
+          "end": 27.145
+        },
+        {
+          "text": "non",
+          "start": 27.385,
+          "end": 27.566
+        },
+        {
+          "text": "da",
+          "start": 27.626,
+          "end": 27.686
+        },
+        {
+          "text": "CLS.",
+          "start": 27.746,
+          "end": 28.306
+        }
+      ]
+    },
+    {
+      "start": 28.926,
+      "end": 30.466,
+      "text": "Lo schema BIO è quello che conosci.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 28.926,
+          "end": 28.986
+        },
+        {
+          "text": "schema",
+          "start": 29.026,
+          "end": 29.246
+        },
+        {
+          "text": "BIO",
+          "start": 29.326,
+          "end": 29.546
+        },
+        {
+          "text": "è",
+          "start": 29.606,
+          "end": 29.646
+        },
+        {
+          "text": "quello",
+          "start": 29.686,
+          "end": 29.886
+        },
+        {
+          "text": "che",
+          "start": 29.906,
+          "end": 29.986
+        },
+        {
+          "text": "conosci.",
+          "start": 30.046,
+          "end": 30.466
+        }
+      ]
+    },
+    {
+      "start": 31.026,
+      "end": 32.306,
+      "text": "Qui però nasce un intoppo:",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 31.026,
+          "end": 31.146
+        },
+        {
+          "text": "però",
+          "start": 31.186,
+          "end": 31.346
+        },
+        {
+          "text": "nasce",
+          "start": 31.426,
+          "end": 31.686
+        },
+        {
+          "text": "un",
+          "start": 31.746,
+          "end": 31.806
+        },
+        {
+          "text": "intoppo:",
+          "start": 31.846,
+          "end": 32.306
+        }
+      ]
+    },
+    {
+      "start": 32.927,
+      "end": 36.047,
+      "text": "le etichette sono sulle parole, il modello vede sottoparole.",
+      "words": [
+        {
+          "text": "le",
+          "start": 32.927,
+          "end": 32.987
+        },
+        {
+          "text": "etichette",
+          "start": 33.027,
+          "end": 33.367
+        },
+        {
+          "text": "sono",
+          "start": 33.407,
+          "end": 33.547
+        },
+        {
+          "text": "sulle",
+          "start": 33.607,
+          "end": 33.807
+        },
+        {
+          "text": "parole,",
+          "start": 33.827,
+          "end": 34.167
+        },
+        {
+          "text": "il",
+          "start": 34.607,
+          "end": 34.687
+        },
+        {
+          "text": "modello",
+          "start": 34.707,
+          "end": 35.027
+        },
+        {
+          "text": "vede",
+          "start": 35.067,
+          "end": 35.267
+        },
+        {
+          "text": "sottoparole.",
+          "start": 35.387,
+          "end": 36.047
+        }
+      ]
+    },
+    {
+      "start": 36.587,
+      "end": 38.468,
+      "text": "Sanitas è diventata due pezzi.",
+      "words": [
+        {
+          "text": "Sanitas",
+          "start": 36.587,
+          "end": 37.147
+        },
+        {
+          "text": "è",
+          "start": 37.487,
+          "end": 37.527
+        },
+        {
+          "text": "diventata",
+          "start": 37.568,
+          "end": 37.948
+        },
+        {
+          "text": "due",
+          "start": 37.988,
+          "end": 38.108
+        },
+        {
+          "text": "pezzi.",
+          "start": 38.148,
+          "end": 38.468
+        }
+      ]
+    },
+    {
+      "start": 39.148,
+      "end": 42.749,
+      "text": "In addestramento, ogni pezzo eredita l'etichetta della sua parola.",
+      "words": [
+        {
+          "text": "In",
+          "start": 39.148,
+          "end": 39.248
+        },
+        {
+          "text": "addestramento,",
+          "start": 39.268,
+          "end": 40.048
+        },
+        {
+          "text": "ogni",
+          "start": 40.508,
+          "end": 40.668
+        },
+        {
+          "text": "pezzo",
+          "start": 40.728,
+          "end": 40.988
+        },
+        {
+          "text": "eredita",
+          "start": 41.068,
+          "end": 41.588
+        },
+        {
+          "text": "l'etichetta",
+          "start": 41.608,
+          "end": 42.048
+        },
+        {
+          "text": "della",
+          "start": 42.088,
+          "end": 42.248
+        },
+        {
+          "text": "sua",
+          "start": 42.288,
+          "end": 42.388
+        },
+        {
+          "text": "parola.",
+          "start": 42.428,
+          "end": 42.749
+        }
+      ]
+    },
+    {
+      "start": 43.269,
+      "end": 45.389,
+      "text": "Quando decidi, guardi solo il primo pezzo.",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 43.269,
+          "end": 43.489
+        },
+        {
+          "text": "decidi,",
+          "start": 43.529,
+          "end": 43.949
+        },
+        {
+          "text": "guardi",
+          "start": 44.169,
+          "end": 44.389
+        },
+        {
+          "text": "solo",
+          "start": 44.449,
+          "end": 44.609
+        },
+        {
+          "text": "il",
+          "start": 44.669,
+          "end": 44.729
+        },
+        {
+          "text": "primo",
+          "start": 44.789,
+          "end": 45.009
+        },
+        {
+          "text": "pezzo.",
+          "start": 45.049,
+          "end": 45.389
+        }
+      ]
+    },
+    {
+      "start": 46.069,
+      "end": 49.87,
+      "text": "E l'esame si fa sulle entità intere: metà nome è un errore doppio.",
+      "words": [
+        {
+          "text": "E",
+          "start": 46.069,
+          "end": 46.109
+        },
+        {
+          "text": "l'esame",
+          "start": 46.189,
+          "end": 46.509
+        },
+        {
+          "text": "si",
+          "start": 46.569,
+          "end": 46.629
+        },
+        {
+          "text": "fa",
+          "start": 46.669,
+          "end": 46.729
+        },
+        {
+          "text": "sulle",
+          "start": 46.829,
+          "end": 47.029
+        },
+        {
+          "text": "entità",
+          "start": 47.069,
+          "end": 47.369
+        },
+        {
+          "text": "intere:",
+          "start": 47.449,
+          "end": 47.87
+        },
+        {
+          "text": "metà",
+          "start": 48.25,
+          "end": 48.47
+        },
+        {
+          "text": "nome",
+          "start": 48.57,
+          "end": 48.83
+        },
+        {
+          "text": "è",
+          "start": 49.07,
+          "end": 49.11
+        },
+        {
+          "text": "un",
+          "start": 49.15,
+          "end": 49.21
+        },
+        {
+          "text": "errore",
+          "start": 49.25,
+          "end": 49.53
+        },
+        {
+          "text": "doppio.",
+          "start": 49.57,
+          "end": 49.87
+        }
+      ]
+    },
+    {
+      "start": 50.67,
+      "end": 54.291,
+      "text": "Sopra ci puoi mettere un CRF, perché le etichette vicine si parlino.",
+      "words": [
+        {
+          "text": "Sopra",
+          "start": 50.67,
+          "end": 50.91
+        },
+        {
+          "text": "ci",
+          "start": 50.97,
+          "end": 51.03
+        },
+        {
+          "text": "puoi",
+          "start": 51.07,
+          "end": 51.19
+        },
+        {
+          "text": "mettere",
+          "start": 51.21,
+          "end": 51.49
+        },
+        {
+          "text": "un",
+          "start": 51.55,
+          "end": 51.63
+        },
+        {
+          "text": "CRF,",
+          "start": 51.69,
+          "end": 52.21
+        },
+        {
+          "text": "perché",
+          "start": 52.611,
+          "end": 52.831
+        },
+        {
+          "text": "le",
+          "start": 52.891,
+          "end": 52.951
+        },
+        {
+          "text": "etichette",
+          "start": 52.991,
+          "end": 53.351
+        },
+        {
+          "text": "vicine",
+          "start": 53.411,
+          "end": 53.731
+        },
+        {
+          "text": "si",
+          "start": 53.791,
+          "end": 53.851
+        },
+        {
+          "text": "parlino.",
+          "start": 53.891,
+          "end": 54.291
+        }
+      ]
+    }
+  ]
+}

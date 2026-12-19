@@ -1,0 +1,760 @@
+{
+  "duration": 49.003,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.56,
+      "text": "L'idea è questa: forse non serve toccare tutto.",
+      "words": [
+        {
+          "text": "L'idea",
+          "start": 0.08,
+          "end": 0.38
+        },
+        {
+          "text": "è",
+          "start": 0.68,
+          "end": 0.7200000000000001
+        },
+        {
+          "text": "questa:",
+          "start": 0.76,
+          "end": 1.16
+        },
+        {
+          "text": "forse",
+          "start": 1.7,
+          "end": 2.0
+        },
+        {
+          "text": "non",
+          "start": 2.08,
+          "end": 2.24
+        },
+        {
+          "text": "serve",
+          "start": 2.38,
+          "end": 2.72
+        },
+        {
+          "text": "toccare",
+          "start": 2.78,
+          "end": 3.16
+        },
+        {
+          "text": "tutto.",
+          "start": 3.2,
+          "end": 3.56
+        }
+      ]
+    },
+    {
+      "start": 4.04,
+      "end": 8.201,
+      "text": "Per adattare un modello a un nuovo compito bastano poche direzioni di cambiamento.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 4.04,
+          "end": 4.16
+        },
+        {
+          "text": "adattare",
+          "start": 4.2,
+          "end": 4.6
+        },
+        {
+          "text": "un",
+          "start": 4.66,
+          "end": 4.72
+        },
+        {
+          "text": "modello",
+          "start": 4.76,
+          "end": 5.14
+        },
+        {
+          "text": "a",
+          "start": 5.2,
+          "end": 5.24
+        },
+        {
+          "text": "un",
+          "start": 5.28,
+          "end": 5.34
+        },
+        {
+          "text": "nuovo",
+          "start": 5.38,
+          "end": 5.58
+        },
+        {
+          "text": "compito",
+          "start": 5.64,
+          "end": 6.08
+        },
+        {
+          "text": "bastano",
+          "start": 6.14,
+          "end": 6.54
+        },
+        {
+          "text": "poche",
+          "start": 6.66,
+          "end": 6.94
+        },
+        {
+          "text": "direzioni",
+          "start": 6.98,
+          "end": 7.44
+        },
+        {
+          "text": "di",
+          "start": 7.48,
+          "end": 7.54
+        },
+        {
+          "text": "cambiamento.",
+          "start": 7.58,
+          "end": 8.201
+        }
+      ]
+    },
+    {
+      "start": 8.921,
+      "end": 12.121,
+      "text": "In algebra lineare si dice che la modifica ha rango basso,",
+      "words": [
+        {
+          "text": "In",
+          "start": 8.921,
+          "end": 9.021
+        },
+        {
+          "text": "algebra",
+          "start": 9.061,
+          "end": 9.361
+        },
+        {
+          "text": "lineare",
+          "start": 9.421,
+          "end": 9.761
+        },
+        {
+          "text": "si",
+          "start": 9.821,
+          "end": 9.881
+        },
+        {
+          "text": "dice",
+          "start": 9.921,
+          "end": 10.101
+        },
+        {
+          "text": "che",
+          "start": 10.161,
+          "end": 10.261
+        },
+        {
+          "text": "la",
+          "start": 10.341,
+          "end": 10.401
+        },
+        {
+          "text": "modifica",
+          "start": 10.441,
+          "end": 10.901
+        },
+        {
+          "text": "ha",
+          "start": 11.081,
+          "end": 11.141
+        },
+        {
+          "text": "rango",
+          "start": 11.281,
+          "end": 11.621
+        },
+        {
+          "text": "basso,",
+          "start": 11.681,
+          "end": 12.121
+        }
+      ]
+    },
+    {
+      "start": 12.781,
+      "end": 16.601,
+      "text": "e una matrice di rango basso si scrive come prodotto di due matrici sottili.",
+      "words": [
+        {
+          "text": "e",
+          "start": 12.781,
+          "end": 12.821
+        },
+        {
+          "text": "una",
+          "start": 12.921,
+          "end": 13.041
+        },
+        {
+          "text": "matrice",
+          "start": 13.081,
+          "end": 13.441
+        },
+        {
+          "text": "di",
+          "start": 13.481,
+          "end": 13.541
+        },
+        {
+          "text": "rango",
+          "start": 13.581,
+          "end": 13.821
+        },
+        {
+          "text": "basso",
+          "start": 13.861,
+          "end": 14.201
+        },
+        {
+          "text": "si",
+          "start": 14.261,
+          "end": 14.341
+        },
+        {
+          "text": "scrive",
+          "start": 14.401,
+          "end": 14.661
+        },
+        {
+          "text": "come",
+          "start": 14.721,
+          "end": 14.901
+        },
+        {
+          "text": "prodotto",
+          "start": 14.961,
+          "end": 15.401
+        },
+        {
+          "text": "di",
+          "start": 15.461,
+          "end": 15.541
+        },
+        {
+          "text": "due",
+          "start": 15.601,
+          "end": 15.741
+        },
+        {
+          "text": "matrici",
+          "start": 15.801,
+          "end": 16.121
+        },
+        {
+          "text": "sottili.",
+          "start": 16.181,
+          "end": 16.601
+        }
+      ]
+    },
+    {
+      "start": 17.201,
+      "end": 20.781,
+      "text": "Allora congeli W, quella grande, e accanto metti A,",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 17.201,
+          "end": 17.421
+        },
+        {
+          "text": "congeli",
+          "start": 17.601,
+          "end": 18.041
+        },
+        {
+          "text": "W,",
+          "start": 18.481,
+          "end": 18.521
+        },
+        {
+          "text": "quella",
+          "start": 18.841,
+          "end": 19.041
+        },
+        {
+          "text": "grande,",
+          "start": 19.081,
+          "end": 19.521
+        },
+        {
+          "text": "e",
+          "start": 19.941,
+          "end": 19.981
+        },
+        {
+          "text": "accanto",
+          "start": 20.001,
+          "end": 20.361
+        },
+        {
+          "text": "metti",
+          "start": 20.401,
+          "end": 20.641
+        },
+        {
+          "text": "A,",
+          "start": 20.741,
+          "end": 20.781
+        }
+      ]
+    },
+    {
+      "start": 21.261,
+      "end": 23.642,
+      "text": "alta e stretta, e B, bassa e larga.",
+      "words": [
+        {
+          "text": "alta",
+          "start": 21.261,
+          "end": 21.521
+        },
+        {
+          "text": "e",
+          "start": 21.561,
+          "end": 21.601
+        },
+        {
+          "text": "stretta,",
+          "start": 21.621,
+          "end": 22.041
+        },
+        {
+          "text": "e",
+          "start": 22.361,
+          "end": 22.401
+        },
+        {
+          "text": "B,",
+          "start": 22.461,
+          "end": 22.501
+        },
+        {
+          "text": "bassa",
+          "start": 22.961,
+          "end": 23.222
+        },
+        {
+          "text": "e",
+          "start": 23.262,
+          "end": 23.302
+        },
+        {
+          "text": "larga.",
+          "start": 23.342,
+          "end": 23.642
+        }
+      ]
+    },
+    {
+      "start": 24.362,
+      "end": 27.542,
+      "text": "L'ingresso prende tutte e due le strade, e i risultati si sommano.",
+      "words": [
+        {
+          "text": "L'ingresso",
+          "start": 24.362,
+          "end": 24.742
+        },
+        {
+          "text": "prende",
+          "start": 24.802,
+          "end": 25.042
+        },
+        {
+          "text": "tutte",
+          "start": 25.142,
+          "end": 25.422
+        },
+        {
+          "text": "e",
+          "start": 25.442,
+          "end": 25.482
+        },
+        {
+          "text": "due",
+          "start": 25.462,
+          "end": 25.562
+        },
+        {
+          "text": "le",
+          "start": 25.602,
+          "end": 25.662
+        },
+        {
+          "text": "strade,",
+          "start": 25.702,
+          "end": 26.042
+        },
+        {
+          "text": "e",
+          "start": 26.362,
+          "end": 26.402
+        },
+        {
+          "text": "i",
+          "start": 26.442,
+          "end": 26.482
+        },
+        {
+          "text": "risultati",
+          "start": 26.502,
+          "end": 26.982
+        },
+        {
+          "text": "si",
+          "start": 27.022,
+          "end": 27.102
+        },
+        {
+          "text": "sommano.",
+          "start": 27.162,
+          "end": 27.542
+        }
+      ]
+    },
+    {
+      "start": 28.162,
+      "end": 29.622,
+      "text": "Alleni solo A e B.",
+      "words": [
+        {
+          "text": "Alleni",
+          "start": 28.162,
+          "end": 28.482
+        },
+        {
+          "text": "solo",
+          "start": 28.642,
+          "end": 28.842
+        },
+        {
+          "text": "A",
+          "start": 29.062,
+          "end": 29.102
+        },
+        {
+          "text": "e",
+          "start": 29.462,
+          "end": 29.502
+        },
+        {
+          "text": "B.",
+          "start": 29.582,
+          "end": 29.622
+        }
+      ]
+    },
+    {
+      "start": 30.622,
+      "end": 33.922,
+      "text": "Un dettaglio elegante: all'inizio B è tutta zero.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 30.622,
+          "end": 30.682
+        },
+        {
+          "text": "dettaglio",
+          "start": 30.722,
+          "end": 31.042
+        },
+        {
+          "text": "elegante:",
+          "start": 31.062,
+          "end": 31.542
+        },
+        {
+          "text": "all'inizio",
+          "start": 32.022,
+          "end": 32.522
+        },
+        {
+          "text": "B",
+          "start": 32.642,
+          "end": 32.682
+        },
+        {
+          "text": "è",
+          "start": 32.982,
+          "end": 33.022
+        },
+        {
+          "text": "tutta",
+          "start": 33.182,
+          "end": 33.482
+        },
+        {
+          "text": "zero.",
+          "start": 33.622,
+          "end": 33.922
+        }
+      ]
+    },
+    {
+      "start": 34.282,
+      "end": 38.622,
+      "text": "Quindi il prodotto è zero, e il primo giorno il modello si comporta esattamente come",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 34.282,
+          "end": 34.522
+        },
+        {
+          "text": "il",
+          "start": 34.682,
+          "end": 34.742
+        },
+        {
+          "text": "prodotto",
+          "start": 34.782,
+          "end": 35.182
+        },
+        {
+          "text": "è",
+          "start": 35.222,
+          "end": 35.262
+        },
+        {
+          "text": "zero,",
+          "start": 35.322,
+          "end": 35.622
+        },
+        {
+          "text": "e",
+          "start": 36.022,
+          "end": 36.062
+        },
+        {
+          "text": "il",
+          "start": 36.102,
+          "end": 36.182
+        },
+        {
+          "text": "primo",
+          "start": 36.222,
+          "end": 36.402
+        },
+        {
+          "text": "giorno",
+          "start": 36.462,
+          "end": 36.722
+        },
+        {
+          "text": "il",
+          "start": 36.742,
+          "end": 36.802
+        },
+        {
+          "text": "modello",
+          "start": 36.822,
+          "end": 37.102
+        },
+        {
+          "text": "si",
+          "start": 37.162,
+          "end": 37.222
+        },
+        {
+          "text": "comporta",
+          "start": 37.262,
+          "end": 37.682
+        },
+        {
+          "text": "esattamente",
+          "start": 37.762,
+          "end": 38.422
+        },
+        {
+          "text": "come",
+          "start": 38.462,
+          "end": 38.622
+        }
+      ]
+    },
+    {
+      "start": 38.662,
+      "end": 38.923,
+      "text": "prima.",
+      "words": [
+        {
+          "text": "prima.",
+          "start": 38.662,
+          "end": 38.923
+        }
+      ]
+    },
+    {
+      "start": 39.483,
+      "end": 40.463,
+      "text": "Niente scossoni.",
+      "words": [
+        {
+          "text": "Niente",
+          "start": 39.483,
+          "end": 39.863
+        },
+        {
+          "text": "scossoni.",
+          "start": 39.923,
+          "end": 40.463
+        }
+      ]
+    },
+    {
+      "start": 41.403,
+      "end": 42.843,
+      "text": "E perché non tutte e due a zero?",
+      "words": [
+        {
+          "text": "E",
+          "start": 41.403,
+          "end": 41.443
+        },
+        {
+          "text": "perché",
+          "start": 41.563,
+          "end": 41.843
+        },
+        {
+          "text": "non",
+          "start": 41.923,
+          "end": 42.043
+        },
+        {
+          "text": "tutte",
+          "start": 42.083,
+          "end": 42.303
+        },
+        {
+          "text": "e",
+          "start": 42.323,
+          "end": 42.363
+        },
+        {
+          "text": "due",
+          "start": 42.343,
+          "end": 42.463
+        },
+        {
+          "text": "a",
+          "start": 42.503,
+          "end": 42.543
+        },
+        {
+          "text": "zero?",
+          "start": 42.603,
+          "end": 42.843
+        }
+      ]
+    },
+    {
+      "start": 43.363,
+      "end": 46.103,
+      "text": "Perché i gradienti di ciascuna sono moltiplicati per l'altra,",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 43.363,
+          "end": 43.583
+        },
+        {
+          "text": "i",
+          "start": 43.663,
+          "end": 43.703
+        },
+        {
+          "text": "gradienti",
+          "start": 43.723,
+          "end": 44.203
+        },
+        {
+          "text": "di",
+          "start": 44.243,
+          "end": 44.303
+        },
+        {
+          "text": "ciascuna",
+          "start": 44.343,
+          "end": 44.723
+        },
+        {
+          "text": "sono",
+          "start": 44.783,
+          "end": 44.943
+        },
+        {
+          "text": "moltiplicati",
+          "start": 44.983,
+          "end": 45.543
+        },
+        {
+          "text": "per",
+          "start": 45.603,
+          "end": 45.703
+        },
+        {
+          "text": "l'altra,",
+          "start": 45.763,
+          "end": 46.103
+        }
+      ]
+    },
+    {
+      "start": 46.543,
+      "end": 48.503,
+      "text": "e nessuna delle due si muoverebbe mai.",
+      "words": [
+        {
+          "text": "e",
+          "start": 46.543,
+          "end": 46.583
+        },
+        {
+          "text": "nessuna",
+          "start": 46.703,
+          "end": 47.123
+        },
+        {
+          "text": "delle",
+          "start": 47.163,
+          "end": 47.383
+        },
+        {
+          "text": "due",
+          "start": 47.423,
+          "end": 47.583
+        },
+        {
+          "text": "si",
+          "start": 47.643,
+          "end": 47.723
+        },
+        {
+          "text": "muoverebbe",
+          "start": 47.783,
+          "end": 48.243
+        },
+        {
+          "text": "mai.",
+          "start": 48.283,
+          "end": 48.503
+        }
+      ]
+    }
+  ]
+}

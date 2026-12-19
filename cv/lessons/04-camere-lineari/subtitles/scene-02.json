@@ -1,0 +1,841 @@
+{
+  "duration": 56.016,
+  "segments": [
+    {
+      "start": 1.127,
+      "end": 2.327,
+      "text": "Se una camera è una matrice,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 1.127,
+          "end": 1.187
+        },
+        {
+          "text": "una",
+          "start": 1.227,
+          "end": 1.327
+        },
+        {
+          "text": "camera",
+          "start": 1.367,
+          "end": 1.627
+        },
+        {
+          "text": "è",
+          "start": 1.667,
+          "end": 1.707
+        },
+        {
+          "text": "una",
+          "start": 1.747,
+          "end": 1.847
+        },
+        {
+          "text": "matrice,",
+          "start": 1.887,
+          "end": 2.327
+        }
+      ]
+    },
+    {
+      "start": 2.927,
+      "end": 4.567,
+      "text": "allora possiamo inventarne di strane.",
+      "words": [
+        {
+          "text": "allora",
+          "start": 2.927,
+          "end": 3.187
+        },
+        {
+          "text": "possiamo",
+          "start": 3.227,
+          "end": 3.527
+        },
+        {
+          "text": "inventarne",
+          "start": 3.587,
+          "end": 4.047
+        },
+        {
+          "text": "di",
+          "start": 4.087,
+          "end": 4.167
+        },
+        {
+          "text": "strane.",
+          "start": 4.227,
+          "end": 4.567
+        }
+      ]
+    },
+    {
+      "start": 5.227,
+      "end": 6.908,
+      "text": "Pensa allo spigolo di un muro.",
+      "words": [
+        {
+          "text": "Pensa",
+          "start": 5.227,
+          "end": 5.527
+        },
+        {
+          "text": "allo",
+          "start": 5.587,
+          "end": 5.747
+        },
+        {
+          "text": "spigolo",
+          "start": 5.807,
+          "end": 6.328
+        },
+        {
+          "text": "di",
+          "start": 6.388,
+          "end": 6.448
+        },
+        {
+          "text": "un",
+          "start": 6.508,
+          "end": 6.568
+        },
+        {
+          "text": "muro.",
+          "start": 6.608,
+          "end": 6.908
+        }
+      ]
+    },
+    {
+      "start": 7.668,
+      "end": 9.348,
+      "text": "Blocca la luce da una parte della scena,",
+      "words": [
+        {
+          "text": "Blocca",
+          "start": 7.668,
+          "end": 7.908
+        },
+        {
+          "text": "la",
+          "start": 7.948,
+          "end": 8.008
+        },
+        {
+          "text": "luce",
+          "start": 8.048,
+          "end": 8.248
+        },
+        {
+          "text": "da",
+          "start": 8.308,
+          "end": 8.368
+        },
+        {
+          "text": "una",
+          "start": 8.408,
+          "end": 8.508
+        },
+        {
+          "text": "parte",
+          "start": 8.548,
+          "end": 8.788
+        },
+        {
+          "text": "della",
+          "start": 8.828,
+          "end": 9.008
+        },
+        {
+          "text": "scena,",
+          "start": 9.028,
+          "end": 9.348
+        }
+      ]
+    },
+    {
+      "start": 9.928,
+      "end": 13.369,
+      "text": "e ogni pixel vede tutte le direzioni che stanno da un lato.",
+      "words": [
+        {
+          "text": "e",
+          "start": 9.928,
+          "end": 9.968
+        },
+        {
+          "text": "ogni",
+          "start": 10.048,
+          "end": 10.228
+        },
+        {
+          "text": "pixel",
+          "start": 10.288,
+          "end": 10.668
+        },
+        {
+          "text": "vede",
+          "start": 10.848,
+          "end": 11.068
+        },
+        {
+          "text": "tutte",
+          "start": 11.228,
+          "end": 11.528
+        },
+        {
+          "text": "le",
+          "start": 11.568,
+          "end": 11.628
+        },
+        {
+          "text": "direzioni",
+          "start": 11.668,
+          "end": 12.149
+        },
+        {
+          "text": "che",
+          "start": 12.189,
+          "end": 12.269
+        },
+        {
+          "text": "stanno",
+          "start": 12.329,
+          "end": 12.609
+        },
+        {
+          "text": "da",
+          "start": 12.709,
+          "end": 12.789
+        },
+        {
+          "text": "un",
+          "start": 12.889,
+          "end": 12.989
+        },
+        {
+          "text": "lato.",
+          "start": 13.069,
+          "end": 13.369
+        }
+      ]
+    },
+    {
+      "start": 14.069,
+      "end": 16.689,
+      "text": "Spostandoti di un pixel, ne scopri una in più.",
+      "words": [
+        {
+          "text": "Spostandoti",
+          "start": 14.069,
+          "end": 14.649
+        },
+        {
+          "text": "di",
+          "start": 14.709,
+          "end": 14.789
+        },
+        {
+          "text": "un",
+          "start": 14.849,
+          "end": 14.929
+        },
+        {
+          "text": "pixel,",
+          "start": 15.009,
+          "end": 15.489
+        },
+        {
+          "text": "ne",
+          "start": 15.869,
+          "end": 15.949
+        },
+        {
+          "text": "scopri",
+          "start": 15.989,
+          "end": 16.289
+        },
+        {
+          "text": "una",
+          "start": 16.329,
+          "end": 16.449
+        },
+        {
+          "text": "in",
+          "start": 16.469,
+          "end": 16.529
+        },
+        {
+          "text": "più.",
+          "start": 16.569,
+          "end": 16.689
+        }
+      ]
+    },
+    {
+      "start": 17.489,
+      "end": 20.21,
+      "text": "La matrice è triangolare, fatta di uni a scala.",
+      "words": [
+        {
+          "text": "La",
+          "start": 17.489,
+          "end": 17.549
+        },
+        {
+          "text": "matrice",
+          "start": 17.569,
+          "end": 17.89
+        },
+        {
+          "text": "è",
+          "start": 17.95,
+          "end": 17.99
+        },
+        {
+          "text": "triangolare,",
+          "start": 18.09,
+          "end": 18.89
+        },
+        {
+          "text": "fatta",
+          "start": 18.95,
+          "end": 19.21
+        },
+        {
+          "text": "di",
+          "start": 19.27,
+          "end": 19.35
+        },
+        {
+          "text": "uni",
+          "start": 19.47,
+          "end": 19.63
+        },
+        {
+          "text": "a",
+          "start": 19.71,
+          "end": 19.75
+        },
+        {
+          "text": "scala.",
+          "start": 19.81,
+          "end": 20.21
+        }
+      ]
+    },
+    {
+      "start": 20.87,
+      "end": 22.35,
+      "text": "Questa è la edge camera.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 20.87,
+          "end": 21.17
+        },
+        {
+          "text": "è",
+          "start": 21.25,
+          "end": 21.29
+        },
+        {
+          "text": "la",
+          "start": 21.35,
+          "end": 21.41
+        },
+        {
+          "text": "edge",
+          "start": 21.65,
+          "end": 21.89
+        },
+        {
+          "text": "camera.",
+          "start": 21.95,
+          "end": 22.35
+        }
+      ]
+    },
+    {
+      "start": 23.37,
+      "end": 26.791,
+      "text": "La pinspeck camera invece è il contrario del pinhole:",
+      "words": [
+        {
+          "text": "La",
+          "start": 23.37,
+          "end": 23.431
+        },
+        {
+          "text": "pinspeck",
+          "start": 23.591,
+          "end": 24.071
+        },
+        {
+          "text": "camera",
+          "start": 24.191,
+          "end": 24.611
+        },
+        {
+          "text": "invece",
+          "start": 25.091,
+          "end": 25.331
+        },
+        {
+          "text": "è",
+          "start": 25.391,
+          "end": 25.431
+        },
+        {
+          "text": "il",
+          "start": 25.451,
+          "end": 25.531
+        },
+        {
+          "text": "contrario",
+          "start": 25.631,
+          "end": 26.171
+        },
+        {
+          "text": "del",
+          "start": 26.211,
+          "end": 26.331
+        },
+        {
+          "text": "pinhole:",
+          "start": 26.391,
+          "end": 26.791
+        }
+      ]
+    },
+    {
+      "start": 27.431,
+      "end": 29.292,
+      "text": "al posto di un foro c'è un piccolo ostacolo.",
+      "words": [
+        {
+          "text": "al",
+          "start": 27.431,
+          "end": 27.531
+        },
+        {
+          "text": "posto",
+          "start": 27.571,
+          "end": 27.791
+        },
+        {
+          "text": "di",
+          "start": 27.831,
+          "end": 27.891
+        },
+        {
+          "text": "un",
+          "start": 27.911,
+          "end": 27.971
+        },
+        {
+          "text": "foro",
+          "start": 28.011,
+          "end": 28.191
+        },
+        {
+          "text": "c'è",
+          "start": 28.251,
+          "end": 28.351
+        },
+        {
+          "text": "un",
+          "start": 28.391,
+          "end": 28.471
+        },
+        {
+          "text": "piccolo",
+          "start": 28.511,
+          "end": 28.811
+        },
+        {
+          "text": "ostacolo.",
+          "start": 28.851,
+          "end": 29.292
+        }
+      ]
+    },
+    {
+      "start": 29.712,
+      "end": 32.632,
+      "text": "Ogni pixel vede tutto, tranne una direzione.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 29.712,
+          "end": 29.872
+        },
+        {
+          "text": "pixel",
+          "start": 29.932,
+          "end": 30.292
+        },
+        {
+          "text": "vede",
+          "start": 30.352,
+          "end": 30.532
+        },
+        {
+          "text": "tutto,",
+          "start": 30.632,
+          "end": 30.972
+        },
+        {
+          "text": "tranne",
+          "start": 31.352,
+          "end": 31.812
+        },
+        {
+          "text": "una",
+          "start": 31.892,
+          "end": 32.012
+        },
+        {
+          "text": "direzione.",
+          "start": 32.072,
+          "end": 32.632
+        }
+      ]
+    },
+    {
+      "start": 33.252,
+      "end": 36.433,
+      "text": "Quindi ci sono uni dappertutto, e zeri sulla diagonale.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 33.252,
+          "end": 33.472
+        },
+        {
+          "text": "ci",
+          "start": 33.512,
+          "end": 33.592
+        },
+        {
+          "text": "sono",
+          "start": 33.652,
+          "end": 33.832
+        },
+        {
+          "text": "uni",
+          "start": 34.032,
+          "end": 34.212
+        },
+        {
+          "text": "dappertutto,",
+          "start": 34.272,
+          "end": 34.932
+        },
+        {
+          "text": "e",
+          "start": 35.273,
+          "end": 35.313
+        },
+        {
+          "text": "zeri",
+          "start": 35.453,
+          "end": 35.693
+        },
+        {
+          "text": "sulla",
+          "start": 35.733,
+          "end": 35.893
+        },
+        {
+          "text": "diagonale.",
+          "start": 35.933,
+          "end": 36.433
+        }
+      ]
+    },
+    {
+      "start": 37.453,
+      "end": 40.193,
+      "text": "Sensori così non producono un'immagine riconoscibile.",
+      "words": [
+        {
+          "text": "Sensori",
+          "start": 37.453,
+          "end": 37.773
+        },
+        {
+          "text": "così",
+          "start": 37.813,
+          "end": 37.993
+        },
+        {
+          "text": "non",
+          "start": 38.093,
+          "end": 38.233
+        },
+        {
+          "text": "producono",
+          "start": 38.293,
+          "end": 38.813
+        },
+        {
+          "text": "un'immagine",
+          "start": 38.873,
+          "end": 39.373
+        },
+        {
+          "text": "riconoscibile.",
+          "start": 39.413,
+          "end": 40.193
+        }
+      ]
+    },
+    {
+      "start": 40.713,
+      "end": 45.274,
+      "text": "Ma sono camere a tutti gli effetti, a patto di saper tornare indietro dalle misure",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 40.713,
+          "end": 40.773
+        },
+        {
+          "text": "sono",
+          "start": 40.873,
+          "end": 41.074
+        },
+        {
+          "text": "camere",
+          "start": 41.154,
+          "end": 41.574
+        },
+        {
+          "text": "a",
+          "start": 41.734,
+          "end": 41.774
+        },
+        {
+          "text": "tutti",
+          "start": 41.894,
+          "end": 42.154
+        },
+        {
+          "text": "gli",
+          "start": 42.174,
+          "end": 42.294
+        },
+        {
+          "text": "effetti,",
+          "start": 42.314,
+          "end": 42.754
+        },
+        {
+          "text": "a",
+          "start": 43.174,
+          "end": 43.214
+        },
+        {
+          "text": "patto",
+          "start": 43.274,
+          "end": 43.494
+        },
+        {
+          "text": "di",
+          "start": 43.534,
+          "end": 43.594
+        },
+        {
+          "text": "saper",
+          "start": 43.634,
+          "end": 43.874
+        },
+        {
+          "text": "tornare",
+          "start": 43.914,
+          "end": 44.234
+        },
+        {
+          "text": "indietro",
+          "start": 44.274,
+          "end": 44.634
+        },
+        {
+          "text": "dalle",
+          "start": 44.714,
+          "end": 44.934
+        },
+        {
+          "text": "misure",
+          "start": 44.974,
+          "end": 45.274
+        }
+      ]
+    },
+    {
+      "start": 45.314,
+      "end": 45.834,
+      "text": "alla scena.",
+      "words": [
+        {
+          "text": "alla",
+          "start": 45.314,
+          "end": 45.474
+        },
+        {
+          "text": "scena.",
+          "start": 45.494,
+          "end": 45.834
+        }
+      ]
+    },
+    {
+      "start": 46.494,
+      "end": 47.455,
+      "text": "E qui sta il costo.",
+      "words": [
+        {
+          "text": "E",
+          "start": 46.494,
+          "end": 46.534
+        },
+        {
+          "text": "qui",
+          "start": 46.634,
+          "end": 46.774
+        },
+        {
+          "text": "sta",
+          "start": 46.855,
+          "end": 46.955
+        },
+        {
+          "text": "il",
+          "start": 47.015,
+          "end": 47.075
+        },
+        {
+          "text": "costo.",
+          "start": 47.115,
+          "end": 47.455
+        }
+      ]
+    },
+    {
+      "start": 48.075,
+      "end": 53.356,
+      "text": "I pixel sono quasi tutti uguali, e l'informazione sta in piccole differenze fra numeri grandi.",
+      "words": [
+        {
+          "text": "I",
+          "start": 48.075,
+          "end": 48.115
+        },
+        {
+          "text": "pixel",
+          "start": 48.155,
+          "end": 48.495
+        },
+        {
+          "text": "sono",
+          "start": 48.575,
+          "end": 48.755
+        },
+        {
+          "text": "quasi",
+          "start": 48.835,
+          "end": 49.135
+        },
+        {
+          "text": "tutti",
+          "start": 49.195,
+          "end": 49.415
+        },
+        {
+          "text": "uguali,",
+          "start": 49.495,
+          "end": 49.895
+        },
+        {
+          "text": "e",
+          "start": 50.235,
+          "end": 50.275
+        },
+        {
+          "text": "l'informazione",
+          "start": 50.295,
+          "end": 50.915
+        },
+        {
+          "text": "sta",
+          "start": 50.975,
+          "end": 51.095
+        },
+        {
+          "text": "in",
+          "start": 51.195,
+          "end": 51.275
+        },
+        {
+          "text": "piccole",
+          "start": 51.435,
+          "end": 51.855
+        },
+        {
+          "text": "differenze",
+          "start": 51.895,
+          "end": 52.455
+        },
+        {
+          "text": "fra",
+          "start": 52.495,
+          "end": 52.595
+        },
+        {
+          "text": "numeri",
+          "start": 52.655,
+          "end": 52.896
+        },
+        {
+          "text": "grandi.",
+          "start": 52.956,
+          "end": 53.356
+        }
+      ]
+    },
+    {
+      "start": 53.896,
+      "end": 55.516,
+      "text": "Basta poco rumore per coprirla.",
+      "words": [
+        {
+          "text": "Basta",
+          "start": 53.896,
+          "end": 54.136
+        },
+        {
+          "text": "poco",
+          "start": 54.316,
+          "end": 54.536
+        },
+        {
+          "text": "rumore",
+          "start": 54.596,
+          "end": 54.896
+        },
+        {
+          "text": "per",
+          "start": 54.936,
+          "end": 55.056
+        },
+        {
+          "text": "coprirla.",
+          "start": 55.096,
+          "end": 55.516
+        }
+      ]
+    }
+  ]
+}

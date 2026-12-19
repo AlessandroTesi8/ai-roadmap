@@ -1,0 +1,886 @@
+{
+  "duration": 55.807,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 1.04,
+      "text": "Leggi queste due frasi.",
+      "words": [
+        {
+          "text": "Leggi",
+          "start": 0.06,
+          "end": 0.3
+        },
+        {
+          "text": "queste",
+          "start": 0.34,
+          "end": 0.56
+        },
+        {
+          "text": "due",
+          "start": 0.6,
+          "end": 0.7
+        },
+        {
+          "text": "frasi.",
+          "start": 0.74,
+          "end": 1.04
+        }
+      ]
+    },
+    {
+      "start": 1.92,
+      "end": 4.94,
+      "text": "Il pollo non attraversò la strada perché era troppo stanco.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 1.92,
+          "end": 2.02
+        },
+        {
+          "text": "pollo",
+          "start": 2.1,
+          "end": 2.42
+        },
+        {
+          "text": "non",
+          "start": 2.54,
+          "end": 2.68
+        },
+        {
+          "text": "attraversò",
+          "start": 2.72,
+          "end": 3.18
+        },
+        {
+          "text": "la",
+          "start": 3.24,
+          "end": 3.3
+        },
+        {
+          "text": "strada",
+          "start": 3.36,
+          "end": 3.68
+        },
+        {
+          "text": "perché",
+          "start": 3.76,
+          "end": 4.0
+        },
+        {
+          "text": "era",
+          "start": 4.06,
+          "end": 4.14
+        },
+        {
+          "text": "troppo",
+          "start": 4.22,
+          "end": 4.46
+        },
+        {
+          "text": "stanco.",
+          "start": 4.52,
+          "end": 4.94
+        }
+      ]
+    },
+    {
+      "start": 5.56,
+      "end": 6.5,
+      "text": "Perché era troppo larga.",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 5.56,
+          "end": 5.78
+        },
+        {
+          "text": "era",
+          "start": 5.82,
+          "end": 5.92
+        },
+        {
+          "text": "troppo",
+          "start": 5.96,
+          "end": 6.2
+        },
+        {
+          "text": "larga.",
+          "start": 6.24,
+          "end": 6.5
+        }
+      ]
+    },
+    {
+      "start": 7.56,
+      "end": 11.501,
+      "text": "Cambia l'ultima parola, e it passa dal pollo alla strada.",
+      "words": [
+        {
+          "text": "Cambia",
+          "start": 7.56,
+          "end": 7.82
+        },
+        {
+          "text": "l'ultima",
+          "start": 7.82,
+          "end": 8.14
+        },
+        {
+          "text": "parola,",
+          "start": 8.201,
+          "end": 8.501
+        },
+        {
+          "text": "e",
+          "start": 8.961,
+          "end": 9.001
+        },
+        {
+          "text": "it",
+          "start": 9.341,
+          "end": 9.541
+        },
+        {
+          "text": "passa",
+          "start": 9.881,
+          "end": 10.141
+        },
+        {
+          "text": "dal",
+          "start": 10.201,
+          "end": 10.341
+        },
+        {
+          "text": "pollo",
+          "start": 10.421,
+          "end": 10.741
+        },
+        {
+          "text": "alla",
+          "start": 10.981,
+          "end": 11.141
+        },
+        {
+          "text": "strada.",
+          "start": 11.201,
+          "end": 11.501
+        }
+      ]
+    },
+    {
+      "start": 12.241,
+      "end": 14.521,
+      "text": "In italiano ci aiuta il genere, in inglese no.",
+      "words": [
+        {
+          "text": "In",
+          "start": 12.241,
+          "end": 12.301
+        },
+        {
+          "text": "italiano",
+          "start": 12.341,
+          "end": 12.661
+        },
+        {
+          "text": "ci",
+          "start": 12.721,
+          "end": 12.781
+        },
+        {
+          "text": "aiuta",
+          "start": 12.821,
+          "end": 13.021
+        },
+        {
+          "text": "il",
+          "start": 13.061,
+          "end": 13.121
+        },
+        {
+          "text": "genere,",
+          "start": 13.141,
+          "end": 13.461
+        },
+        {
+          "text": "in",
+          "start": 13.801,
+          "end": 13.881
+        },
+        {
+          "text": "inglese",
+          "start": 13.901,
+          "end": 14.221
+        },
+        {
+          "text": "no.",
+          "start": 14.441,
+          "end": 14.521
+        }
+      ]
+    },
+    {
+      "start": 15.581,
+      "end": 20.201,
+      "text": "Con word2vec it ha un vettore solo, e non può significare né l'uno né l'altra.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 15.581,
+          "end": 15.721
+        },
+        {
+          "text": "word2vec",
+          "start": 15.801,
+          "end": 16.421
+        },
+        {
+          "text": "it",
+          "start": 16.721,
+          "end": 16.861
+        },
+        {
+          "text": "ha",
+          "start": 17.061,
+          "end": 17.101
+        },
+        {
+          "text": "un",
+          "start": 17.161,
+          "end": 17.221
+        },
+        {
+          "text": "vettore",
+          "start": 17.241,
+          "end": 17.521
+        },
+        {
+          "text": "solo,",
+          "start": 17.581,
+          "end": 17.821
+        },
+        {
+          "text": "e",
+          "start": 18.121,
+          "end": 18.161
+        },
+        {
+          "text": "non",
+          "start": 18.181,
+          "end": 18.261
+        },
+        {
+          "text": "può",
+          "start": 18.301,
+          "end": 18.361
+        },
+        {
+          "text": "significare",
+          "start": 18.441,
+          "end": 18.961
+        },
+        {
+          "text": "né",
+          "start": 19.081,
+          "end": 19.161
+        },
+        {
+          "text": "l'uno",
+          "start": 19.241,
+          "end": 19.501
+        },
+        {
+          "text": "né",
+          "start": 19.721,
+          "end": 19.801
+        },
+        {
+          "text": "l'altra.",
+          "start": 19.881,
+          "end": 20.201
+        }
+      ]
+    },
+    {
+      "start": 20.981,
+      "end": 24.842,
+      "text": "A noi serve un vettore per ogni occorrenza, costruito guardando attorno.",
+      "words": [
+        {
+          "text": "A",
+          "start": 20.981,
+          "end": 21.021
+        },
+        {
+          "text": "noi",
+          "start": 21.061,
+          "end": 21.161
+        },
+        {
+          "text": "serve",
+          "start": 21.201,
+          "end": 21.421
+        },
+        {
+          "text": "un",
+          "start": 21.481,
+          "end": 21.541
+        },
+        {
+          "text": "vettore",
+          "start": 21.601,
+          "end": 22.081
+        },
+        {
+          "text": "per",
+          "start": 22.141,
+          "end": 22.261
+        },
+        {
+          "text": "ogni",
+          "start": 22.301,
+          "end": 22.461
+        },
+        {
+          "text": "occorrenza,",
+          "start": 22.481,
+          "end": 23.061
+        },
+        {
+          "text": "costruito",
+          "start": 23.441,
+          "end": 23.861
+        },
+        {
+          "text": "guardando",
+          "start": 23.961,
+          "end": 24.381
+        },
+        {
+          "text": "attorno.",
+          "start": 24.421,
+          "end": 24.842
+        }
+      ]
+    },
+    {
+      "start": 25.542,
+      "end": 26.642,
+      "text": "È quello che fa un transformer.",
+      "words": [
+        {
+          "text": "È",
+          "start": 25.542,
+          "end": 25.582
+        },
+        {
+          "text": "quello",
+          "start": 25.602,
+          "end": 25.762
+        },
+        {
+          "text": "che",
+          "start": 25.782,
+          "end": 25.862
+        },
+        {
+          "text": "fa",
+          "start": 25.882,
+          "end": 25.942
+        },
+        {
+          "text": "un",
+          "start": 25.982,
+          "end": 26.042
+        },
+        {
+          "text": "transformer.",
+          "start": 26.062,
+          "end": 26.642
+        }
+      ]
+    },
+    {
+      "start": 27.562,
+      "end": 30.822,
+      "text": "I token entrano come vettori, attraversano una pila di blocchi,",
+      "words": [
+        {
+          "text": "I",
+          "start": 27.562,
+          "end": 27.602
+        },
+        {
+          "text": "token",
+          "start": 27.642,
+          "end": 27.922
+        },
+        {
+          "text": "entrano",
+          "start": 28.062,
+          "end": 28.362
+        },
+        {
+          "text": "come",
+          "start": 28.402,
+          "end": 28.542
+        },
+        {
+          "text": "vettori,",
+          "start": 28.602,
+          "end": 29.002
+        },
+        {
+          "text": "attraversano",
+          "start": 29.382,
+          "end": 29.902
+        },
+        {
+          "text": "una",
+          "start": 29.962,
+          "end": 30.082
+        },
+        {
+          "text": "pila",
+          "start": 30.122,
+          "end": 30.302
+        },
+        {
+          "text": "di",
+          "start": 30.342,
+          "end": 30.402
+        },
+        {
+          "text": "blocchi,",
+          "start": 30.442,
+          "end": 30.822
+        }
+      ]
+    },
+    {
+      "start": 31.062,
+      "end": 32.482,
+      "text": "da dodici a un centinaio,",
+      "words": [
+        {
+          "text": "da",
+          "start": 31.062,
+          "end": 31.142
+        },
+        {
+          "text": "dodici",
+          "start": 31.322,
+          "end": 31.682
+        },
+        {
+          "text": "a",
+          "start": 31.762,
+          "end": 31.802
+        },
+        {
+          "text": "un",
+          "start": 31.822,
+          "end": 31.882
+        },
+        {
+          "text": "centinaio,",
+          "start": 31.922,
+          "end": 32.482
+        }
+      ]
+    },
+    {
+      "start": 33.042,
+      "end": 35.522,
+      "text": "e in cima una softmax predice il token successivo.",
+      "words": [
+        {
+          "text": "e",
+          "start": 33.042,
+          "end": 33.082
+        },
+        {
+          "text": "in",
+          "start": 33.142,
+          "end": 33.202
+        },
+        {
+          "text": "cima",
+          "start": 33.222,
+          "end": 33.402
+        },
+        {
+          "text": "una",
+          "start": 33.482,
+          "end": 33.602
+        },
+        {
+          "text": "softmax",
+          "start": 33.662,
+          "end": 34.102
+        },
+        {
+          "text": "predice",
+          "start": 34.282,
+          "end": 34.602
+        },
+        {
+          "text": "il",
+          "start": 34.642,
+          "end": 34.702
+        },
+        {
+          "text": "token",
+          "start": 34.722,
+          "end": 34.962
+        },
+        {
+          "text": "successivo.",
+          "start": 35.002,
+          "end": 35.522
+        }
+      ]
+    },
+    {
+      "start": 36.382,
+      "end": 38.342,
+      "text": "Il cuore di ogni blocco è l'attention:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 36.382,
+          "end": 36.462
+        },
+        {
+          "text": "cuore",
+          "start": 36.522,
+          "end": 36.702
+        },
+        {
+          "text": "di",
+          "start": 36.742,
+          "end": 36.782
+        },
+        {
+          "text": "ogni",
+          "start": 36.822,
+          "end": 36.962
+        },
+        {
+          "text": "blocco",
+          "start": 37.042,
+          "end": 37.462
+        },
+        {
+          "text": "è",
+          "start": 37.682,
+          "end": 37.722
+        },
+        {
+          "text": "l'attention:",
+          "start": 37.762,
+          "end": 38.342
+        }
+      ]
+    },
+    {
+      "start": 38.982,
+      "end": 43.523,
+      "text": "ogni token guarda gli altri, decide quanto pesano, e ne mescola i vettori dentro il",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 38.982,
+          "end": 39.142
+        },
+        {
+          "text": "token",
+          "start": 39.182,
+          "end": 39.462
+        },
+        {
+          "text": "guarda",
+          "start": 39.522,
+          "end": 39.802
+        },
+        {
+          "text": "gli",
+          "start": 39.842,
+          "end": 39.962
+        },
+        {
+          "text": "altri,",
+          "start": 40.042,
+          "end": 40.342
+        },
+        {
+          "text": "decide",
+          "start": 40.722,
+          "end": 41.023
+        },
+        {
+          "text": "quanto",
+          "start": 41.083,
+          "end": 41.383
+        },
+        {
+          "text": "pesano,",
+          "start": 41.423,
+          "end": 41.783
+        },
+        {
+          "text": "e",
+          "start": 42.163,
+          "end": 42.203
+        },
+        {
+          "text": "ne",
+          "start": 42.223,
+          "end": 42.283
+        },
+        {
+          "text": "mescola",
+          "start": 42.323,
+          "end": 42.643
+        },
+        {
+          "text": "i",
+          "start": 42.663,
+          "end": 42.703
+        },
+        {
+          "text": "vettori",
+          "start": 42.703,
+          "end": 43.103
+        },
+        {
+          "text": "dentro",
+          "start": 43.163,
+          "end": 43.443
+        },
+        {
+          "text": "il",
+          "start": 43.463,
+          "end": 43.523
+        }
+      ]
+    },
+    {
+      "start": 43.563,
+      "end": 43.883,
+      "text": "proprio.",
+      "words": [
+        {
+          "text": "proprio.",
+          "start": 43.563,
+          "end": 43.883
+        }
+      ]
+    },
+    {
+      "start": 44.663,
+      "end": 45.423,
+      "text": "Attenzione a una cosa:",
+      "words": [
+        {
+          "text": "Attenzione",
+          "start": 44.663,
+          "end": 45.003
+        },
+        {
+          "text": "a",
+          "start": 45.023,
+          "end": 45.063
+        },
+        {
+          "text": "una",
+          "start": 45.083,
+          "end": 45.163
+        },
+        {
+          "text": "cosa:",
+          "start": 45.183,
+          "end": 45.423
+        }
+      ]
+    },
+    {
+      "start": 46.003,
+      "end": 49.223,
+      "text": "un modello che legge da sinistra a destra, quando arriva su it,",
+      "words": [
+        {
+          "text": "un",
+          "start": 46.003,
+          "end": 46.083
+        },
+        {
+          "text": "modello",
+          "start": 46.123,
+          "end": 46.423
+        },
+        {
+          "text": "che",
+          "start": 46.463,
+          "end": 46.543
+        },
+        {
+          "text": "legge",
+          "start": 46.583,
+          "end": 46.783
+        },
+        {
+          "text": "da",
+          "start": 46.823,
+          "end": 46.883
+        },
+        {
+          "text": "sinistra",
+          "start": 46.943,
+          "end": 47.323
+        },
+        {
+          "text": "a",
+          "start": 47.343,
+          "end": 47.383
+        },
+        {
+          "text": "destra,",
+          "start": 47.423,
+          "end": 47.823
+        },
+        {
+          "text": "quando",
+          "start": 48.263,
+          "end": 48.463
+        },
+        {
+          "text": "arriva",
+          "start": 48.483,
+          "end": 48.683
+        },
+        {
+          "text": "su",
+          "start": 48.763,
+          "end": 48.843
+        },
+        {
+          "text": "it,",
+          "start": 49.023,
+          "end": 49.223
+        }
+      ]
+    },
+    {
+      "start": 49.903,
+      "end": 50.943,
+      "text": "non conosce ancora la fine.",
+      "words": [
+        {
+          "text": "non",
+          "start": 49.903,
+          "end": 50.003
+        },
+        {
+          "text": "conosce",
+          "start": 50.023,
+          "end": 50.303
+        },
+        {
+          "text": "ancora",
+          "start": 50.343,
+          "end": 50.583
+        },
+        {
+          "text": "la",
+          "start": 50.623,
+          "end": 50.683
+        },
+        {
+          "text": "fine.",
+          "start": 50.703,
+          "end": 50.943
+        }
+      ]
+    },
+    {
+      "start": 51.703,
+      "end": 55.123,
+      "text": "Quindi it deve tenere dentro un po' di pollo e un po' di strada.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 51.703,
+          "end": 51.943
+        },
+        {
+          "text": "it",
+          "start": 52.143,
+          "end": 52.303
+        },
+        {
+          "text": "deve",
+          "start": 52.523,
+          "end": 52.663
+        },
+        {
+          "text": "tenere",
+          "start": 52.723,
+          "end": 52.983
+        },
+        {
+          "text": "dentro",
+          "start": 53.023,
+          "end": 53.283
+        },
+        {
+          "text": "un",
+          "start": 53.363,
+          "end": 53.443
+        },
+        {
+          "text": "po'",
+          "start": 53.503,
+          "end": 53.583
+        },
+        {
+          "text": "di",
+          "start": 53.663,
+          "end": 53.723
+        },
+        {
+          "text": "pollo",
+          "start": 53.783,
+          "end": 54.143
+        },
+        {
+          "text": "e",
+          "start": 54.363,
+          "end": 54.403
+        },
+        {
+          "text": "un",
+          "start": 54.463,
+          "end": 54.543
+        },
+        {
+          "text": "po'",
+          "start": 54.583,
+          "end": 54.643
+        },
+        {
+          "text": "di",
+          "start": 54.703,
+          "end": 54.763
+        },
+        {
+          "text": "strada.",
+          "start": 54.823,
+          "end": 55.123
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,904 @@
+{
+  "duration": 64.549,
+  "segments": [
+    {
+      "start": 0.619,
+      "end": 1.519,
+      "text": "Chiudiamo con una mappa.",
+      "words": [
+        {
+          "text": "Chiudiamo",
+          "start": 0.619,
+          "end": 0.919
+        },
+        {
+          "text": "con",
+          "start": 0.959,
+          "end": 1.079
+        },
+        {
+          "text": "una",
+          "start": 1.099,
+          "end": 1.219
+        },
+        {
+          "text": "mappa.",
+          "start": 1.239,
+          "end": 1.519
+        }
+      ]
+    },
+    {
+      "start": 2.38,
+      "end": 4.9,
+      "text": "Tra gli anni sessanta e ottanta si lavora su bordi,",
+      "words": [
+        {
+          "text": "Tra",
+          "start": 2.38,
+          "end": 2.48
+        },
+        {
+          "text": "gli",
+          "start": 2.5,
+          "end": 2.6
+        },
+        {
+          "text": "anni",
+          "start": 2.62,
+          "end": 2.78
+        },
+        {
+          "text": "sessanta",
+          "start": 2.88,
+          "end": 3.32
+        },
+        {
+          "text": "e",
+          "start": 3.34,
+          "end": 3.38
+        },
+        {
+          "text": "ottanta",
+          "start": 3.38,
+          "end": 3.8
+        },
+        {
+          "text": "si",
+          "start": 3.86,
+          "end": 3.92
+        },
+        {
+          "text": "lavora",
+          "start": 3.98,
+          "end": 4.22
+        },
+        {
+          "text": "su",
+          "start": 4.34,
+          "end": 4.42
+        },
+        {
+          "text": "bordi,",
+          "start": 4.5,
+          "end": 4.9
+        }
+      ]
+    },
+    {
+      "start": 5.24,
+      "end": 7.82,
+      "text": "mondi a blocchi, optical flow e stereo.",
+      "words": [
+        {
+          "text": "mondi",
+          "start": 5.24,
+          "end": 5.5
+        },
+        {
+          "text": "a",
+          "start": 5.52,
+          "end": 5.56
+        },
+        {
+          "text": "blocchi,",
+          "start": 5.6,
+          "end": 6.04
+        },
+        {
+          "text": "optical",
+          "start": 6.32,
+          "end": 6.76
+        },
+        {
+          "text": "flow",
+          "start": 6.82,
+          "end": 7.0
+        },
+        {
+          "text": "e",
+          "start": 7.3,
+          "end": 7.34
+        },
+        {
+          "text": "stereo.",
+          "start": 7.42,
+          "end": 7.82
+        }
+      ]
+    },
+    {
+      "start": 8.46,
+      "end": 11.741,
+      "text": "Negli anni novanta e duemila arrivano le feature progettate a mano,",
+      "words": [
+        {
+          "text": "Negli",
+          "start": 8.46,
+          "end": 8.62
+        },
+        {
+          "text": "anni",
+          "start": 8.66,
+          "end": 8.801
+        },
+        {
+          "text": "novanta",
+          "start": 8.861,
+          "end": 9.341
+        },
+        {
+          "text": "e",
+          "start": 9.401,
+          "end": 9.441
+        },
+        {
+          "text": "duemila",
+          "start": 9.461,
+          "end": 9.881
+        },
+        {
+          "text": "arrivano",
+          "start": 10.021,
+          "end": 10.381
+        },
+        {
+          "text": "le",
+          "start": 10.421,
+          "end": 10.481
+        },
+        {
+          "text": "feature",
+          "start": 10.521,
+          "end": 10.841
+        },
+        {
+          "text": "progettate",
+          "start": 10.861,
+          "end": 11.341
+        },
+        {
+          "text": "a",
+          "start": 11.381,
+          "end": 11.421
+        },
+        {
+          "text": "mano,",
+          "start": 11.461,
+          "end": 11.741
+        }
+      ]
+    },
+    {
+      "start": 11.881,
+      "end": 14.761,
+      "text": "come SIFT e Harris, e la geometria multi-vista.",
+      "words": [
+        {
+          "text": "come",
+          "start": 11.881,
+          "end": 12.041
+        },
+        {
+          "text": "SIFT",
+          "start": 12.201,
+          "end": 12.501
+        },
+        {
+          "text": "e",
+          "start": 12.741,
+          "end": 12.781
+        },
+        {
+          "text": "Harris,",
+          "start": 12.841,
+          "end": 13.301
+        },
+        {
+          "text": "e",
+          "start": 13.561,
+          "end": 13.601
+        },
+        {
+          "text": "la",
+          "start": 13.641,
+          "end": 13.701
+        },
+        {
+          "text": "geometria",
+          "start": 13.741,
+          "end": 14.141
+        },
+        {
+          "text": "multi-vista.",
+          "start": 14.201,
+          "end": 14.761
+        }
+      ]
+    },
+    {
+      "start": 15.562,
+      "end": 20.122,
+      "text": "Dal duemiladieci il deep learning: le reti convoluzionali dominano il riconoscimento.",
+      "words": [
+        {
+          "text": "Dal",
+          "start": 15.562,
+          "end": 15.702
+        },
+        {
+          "text": "duemiladieci",
+          "start": 15.722,
+          "end": 16.322
+        },
+        {
+          "text": "il",
+          "start": 16.522,
+          "end": 16.622
+        },
+        {
+          "text": "deep",
+          "start": 16.682,
+          "end": 16.822
+        },
+        {
+          "text": "learning:",
+          "start": 16.882,
+          "end": 17.302
+        },
+        {
+          "text": "le",
+          "start": 17.642,
+          "end": 17.702
+        },
+        {
+          "text": "reti",
+          "start": 17.762,
+          "end": 17.922
+        },
+        {
+          "text": "convoluzionali",
+          "start": 17.982,
+          "end": 18.762
+        },
+        {
+          "text": "dominano",
+          "start": 18.842,
+          "end": 19.222
+        },
+        {
+          "text": "il",
+          "start": 19.262,
+          "end": 19.322
+        },
+        {
+          "text": "riconoscimento.",
+          "start": 19.362,
+          "end": 20.122
+        }
+      ]
+    },
+    {
+      "start": 20.682,
+      "end": 25.983,
+      "text": "E dal duemiladiciassette transformer, apprendimento auto-supervisionato e modelli fondazionali.",
+      "words": [
+        {
+          "text": "E",
+          "start": 20.682,
+          "end": 20.722
+        },
+        {
+          "text": "dal",
+          "start": 20.782,
+          "end": 20.902
+        },
+        {
+          "text": "duemiladiciassette",
+          "start": 20.902,
+          "end": 21.783
+        },
+        {
+          "text": "transformer,",
+          "start": 21.963,
+          "end": 22.703
+        },
+        {
+          "text": "apprendimento",
+          "start": 22.903,
+          "end": 23.523
+        },
+        {
+          "text": "auto-supervisionato",
+          "start": 23.583,
+          "end": 24.523
+        },
+        {
+          "text": "e",
+          "start": 24.763,
+          "end": 24.803
+        },
+        {
+          "text": "modelli",
+          "start": 24.903,
+          "end": 25.263
+        },
+        {
+          "text": "fondazionali.",
+          "start": 25.283,
+          "end": 25.983
+        }
+      ]
+    },
+    {
+      "start": 26.843,
+      "end": 27.763,
+      "text": "Che cosa ti porti via?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 26.843,
+          "end": 26.923
+        },
+        {
+          "text": "cosa",
+          "start": 26.983,
+          "end": 27.183
+        },
+        {
+          "text": "ti",
+          "start": 27.223,
+          "end": 27.283
+        },
+        {
+          "text": "porti",
+          "start": 27.323,
+          "end": 27.543
+        },
+        {
+          "text": "via?",
+          "start": 27.603,
+          "end": 27.763
+        }
+      ]
+    },
+    {
+      "start": 28.324,
+      "end": 31.764,
+      "text": "La visione è l'inverso della grafica, ed è un problema mal posto.",
+      "words": [
+        {
+          "text": "La",
+          "start": 28.324,
+          "end": 28.384
+        },
+        {
+          "text": "visione",
+          "start": 28.444,
+          "end": 28.804
+        },
+        {
+          "text": "è",
+          "start": 28.944,
+          "end": 28.984
+        },
+        {
+          "text": "l'inverso",
+          "start": 29.064,
+          "end": 29.604
+        },
+        {
+          "text": "della",
+          "start": 29.644,
+          "end": 29.804
+        },
+        {
+          "text": "grafica,",
+          "start": 29.824,
+          "end": 30.244
+        },
+        {
+          "text": "ed",
+          "start": 30.504,
+          "end": 30.564
+        },
+        {
+          "text": "è",
+          "start": 30.604,
+          "end": 30.644
+        },
+        {
+          "text": "un",
+          "start": 30.684,
+          "end": 30.744
+        },
+        {
+          "text": "problema",
+          "start": 30.764,
+          "end": 31.144
+        },
+        {
+          "text": "mal",
+          "start": 31.204,
+          "end": 31.344
+        },
+        {
+          "text": "posto.",
+          "start": 31.424,
+          "end": 31.764
+        }
+      ]
+    },
+    {
+      "start": 32.364,
+      "end": 36.105,
+      "text": "Per risolverlo servono prior, scritti a mano oppure imparati dai dati.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 32.364,
+          "end": 32.484
+        },
+        {
+          "text": "risolverlo",
+          "start": 32.524,
+          "end": 33.004
+        },
+        {
+          "text": "servono",
+          "start": 33.044,
+          "end": 33.364
+        },
+        {
+          "text": "prior,",
+          "start": 33.404,
+          "end": 33.804
+        },
+        {
+          "text": "scritti",
+          "start": 34.064,
+          "end": 34.384
+        },
+        {
+          "text": "a",
+          "start": 34.444,
+          "end": 34.484
+        },
+        {
+          "text": "mano",
+          "start": 34.544,
+          "end": 34.785
+        },
+        {
+          "text": "oppure",
+          "start": 35.005,
+          "end": 35.285
+        },
+        {
+          "text": "imparati",
+          "start": 35.325,
+          "end": 35.645
+        },
+        {
+          "text": "dai",
+          "start": 35.685,
+          "end": 35.825
+        },
+        {
+          "text": "dati.",
+          "start": 35.865,
+          "end": 36.105
+        }
+      ]
+    },
+    {
+      "start": 36.845,
+      "end": 40.105,
+      "text": "Le difficoltà sono cinque, e nel mondo reale arrivano tutte insieme.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 36.845,
+          "end": 36.925
+        },
+        {
+          "text": "difficoltà",
+          "start": 36.945,
+          "end": 37.405
+        },
+        {
+          "text": "sono",
+          "start": 37.465,
+          "end": 37.625
+        },
+        {
+          "text": "cinque,",
+          "start": 37.685,
+          "end": 38.045
+        },
+        {
+          "text": "e",
+          "start": 38.285,
+          "end": 38.325
+        },
+        {
+          "text": "nel",
+          "start": 38.385,
+          "end": 38.485
+        },
+        {
+          "text": "mondo",
+          "start": 38.525,
+          "end": 38.705
+        },
+        {
+          "text": "reale",
+          "start": 38.765,
+          "end": 38.985
+        },
+        {
+          "text": "arrivano",
+          "start": 39.025,
+          "end": 39.325
+        },
+        {
+          "text": "tutte",
+          "start": 39.425,
+          "end": 39.665
+        },
+        {
+          "text": "insieme.",
+          "start": 39.705,
+          "end": 40.105
+        }
+      ]
+    },
+    {
+      "start": 40.845,
+      "end": 43.346,
+      "text": "I metodi classici hanno limiti facili da capire.",
+      "words": [
+        {
+          "text": "I",
+          "start": 40.845,
+          "end": 40.885
+        },
+        {
+          "text": "metodi",
+          "start": 40.905,
+          "end": 41.165
+        },
+        {
+          "text": "classici",
+          "start": 41.205,
+          "end": 41.706
+        },
+        {
+          "text": "hanno",
+          "start": 41.786,
+          "end": 42.006
+        },
+        {
+          "text": "limiti",
+          "start": 42.046,
+          "end": 42.346
+        },
+        {
+          "text": "facili",
+          "start": 42.446,
+          "end": 42.826
+        },
+        {
+          "text": "da",
+          "start": 42.866,
+          "end": 42.926
+        },
+        {
+          "text": "capire.",
+          "start": 42.986,
+          "end": 43.346
+        }
+      ]
+    },
+    {
+      "start": 43.826,
+      "end": 47.927,
+      "text": "Le reti di solito sono più robuste, ma è più difficile prevedere dove falliranno.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 43.826,
+          "end": 43.886
+        },
+        {
+          "text": "reti",
+          "start": 43.926,
+          "end": 44.126
+        },
+        {
+          "text": "di",
+          "start": 44.226,
+          "end": 44.286
+        },
+        {
+          "text": "solito",
+          "start": 44.346,
+          "end": 44.646
+        },
+        {
+          "text": "sono",
+          "start": 44.686,
+          "end": 44.846
+        },
+        {
+          "text": "più",
+          "start": 44.886,
+          "end": 44.966
+        },
+        {
+          "text": "robuste,",
+          "start": 45.026,
+          "end": 45.426
+        },
+        {
+          "text": "ma",
+          "start": 45.646,
+          "end": 45.706
+        },
+        {
+          "text": "è",
+          "start": 45.766,
+          "end": 45.806
+        },
+        {
+          "text": "più",
+          "start": 45.906,
+          "end": 46.026
+        },
+        {
+          "text": "difficile",
+          "start": 46.146,
+          "end": 46.686
+        },
+        {
+          "text": "prevedere",
+          "start": 46.726,
+          "end": 47.126
+        },
+        {
+          "text": "dove",
+          "start": 47.186,
+          "end": 47.346
+        },
+        {
+          "text": "falliranno.",
+          "start": 47.386,
+          "end": 47.927
+        }
+      ]
+    },
+    {
+      "start": 48.607,
+      "end": 51.807,
+      "text": "Quindi, davanti a ogni tecnica, fatti sempre la stessa domanda:",
+      "words": [
+        {
+          "text": "Quindi,",
+          "start": 48.607,
+          "end": 48.847
+        },
+        {
+          "text": "davanti",
+          "start": 49.027,
+          "end": 49.367
+        },
+        {
+          "text": "a",
+          "start": 49.407,
+          "end": 49.447
+        },
+        {
+          "text": "ogni",
+          "start": 49.507,
+          "end": 49.687
+        },
+        {
+          "text": "tecnica,",
+          "start": 49.727,
+          "end": 50.147
+        },
+        {
+          "text": "fatti",
+          "start": 50.367,
+          "end": 50.607
+        },
+        {
+          "text": "sempre",
+          "start": 50.687,
+          "end": 50.987
+        },
+        {
+          "text": "la",
+          "start": 51.067,
+          "end": 51.107
+        },
+        {
+          "text": "stessa",
+          "start": 51.147,
+          "end": 51.387
+        },
+        {
+          "text": "domanda:",
+          "start": 51.447,
+          "end": 51.807
+        }
+      ]
+    },
+    {
+      "start": 52.207,
+      "end": 56.888,
+      "text": "funzionerà con un'altra camera, con un'altra luce, con un oggetto mai visto?",
+      "words": [
+        {
+          "text": "funzionerà",
+          "start": 52.207,
+          "end": 52.727
+        },
+        {
+          "text": "con",
+          "start": 52.907,
+          "end": 53.047
+        },
+        {
+          "text": "un'altra",
+          "start": 53.087,
+          "end": 53.427
+        },
+        {
+          "text": "camera,",
+          "start": 53.487,
+          "end": 53.807
+        },
+        {
+          "text": "con",
+          "start": 54.227,
+          "end": 54.388
+        },
+        {
+          "text": "un'altra",
+          "start": 54.428,
+          "end": 54.828
+        },
+        {
+          "text": "luce,",
+          "start": 54.888,
+          "end": 55.168
+        },
+        {
+          "text": "con",
+          "start": 55.708,
+          "end": 55.868
+        },
+        {
+          "text": "un",
+          "start": 55.908,
+          "end": 55.988
+        },
+        {
+          "text": "oggetto",
+          "start": 56.028,
+          "end": 56.388
+        },
+        {
+          "text": "mai",
+          "start": 56.428,
+          "end": 56.548
+        },
+        {
+          "text": "visto?",
+          "start": 56.568,
+          "end": 56.888
+        }
+      ]
+    },
+    {
+      "start": 57.628,
+      "end": 61.149,
+      "text": "Nel prossimo capitolo partiamo dall'inizio di tutto:",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 57.628,
+          "end": 57.768
+        },
+        {
+          "text": "prossimo",
+          "start": 57.828,
+          "end": 58.248
+        },
+        {
+          "text": "capitolo",
+          "start": 58.308,
+          "end": 58.808
+        },
+        {
+          "text": "partiamo",
+          "start": 59.168,
+          "end": 59.608
+        },
+        {
+          "text": "dall'inizio",
+          "start": 59.868,
+          "end": 60.608
+        },
+        {
+          "text": "di",
+          "start": 60.648,
+          "end": 60.728
+        },
+        {
+          "text": "tutto:",
+          "start": 60.768,
+          "end": 61.149
+        }
+      ]
+    },
+    {
+      "start": 61.809,
+      "end": 64.049,
+      "text": "la luce che colpisce una superficie.",
+      "words": [
+        {
+          "text": "la",
+          "start": 61.809,
+          "end": 61.869
+        },
+        {
+          "text": "luce",
+          "start": 61.949,
+          "end": 62.229
+        },
+        {
+          "text": "che",
+          "start": 62.489,
+          "end": 62.589
+        },
+        {
+          "text": "colpisce",
+          "start": 62.689,
+          "end": 63.249
+        },
+        {
+          "text": "una",
+          "start": 63.289,
+          "end": 63.409
+        },
+        {
+          "text": "superficie.",
+          "start": 63.469,
+          "end": 64.049
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,700 @@
+{
+  "duration": 51.927,
+  "segments": [
+    {
+      "start": 0.544,
+      "end": 5.144,
+      "text": "Prova a tradurre una frase di cinquanta parole dopo averla sentita una volta sola.",
+      "words": [
+        {
+          "text": "Prova",
+          "start": 0.544,
+          "end": 0.884
+        },
+        {
+          "text": "a",
+          "start": 0.924,
+          "end": 0.9640000000000001
+        },
+        {
+          "text": "tradurre",
+          "start": 0.984,
+          "end": 1.424
+        },
+        {
+          "text": "una",
+          "start": 1.484,
+          "end": 1.604
+        },
+        {
+          "text": "frase",
+          "start": 1.644,
+          "end": 1.944
+        },
+        {
+          "text": "di",
+          "start": 2.024,
+          "end": 2.104
+        },
+        {
+          "text": "cinquanta",
+          "start": 2.204,
+          "end": 2.884
+        },
+        {
+          "text": "parole",
+          "start": 2.924,
+          "end": 3.344
+        },
+        {
+          "text": "dopo",
+          "start": 3.564,
+          "end": 3.744
+        },
+        {
+          "text": "averla",
+          "start": 3.784,
+          "end": 4.044
+        },
+        {
+          "text": "sentita",
+          "start": 4.084,
+          "end": 4.424
+        },
+        {
+          "text": "una",
+          "start": 4.484,
+          "end": 4.584
+        },
+        {
+          "text": "volta",
+          "start": 4.624,
+          "end": 4.824
+        },
+        {
+          "text": "sola.",
+          "start": 4.884,
+          "end": 5.144
+        }
+      ]
+    },
+    {
+      "start": 5.744,
+      "end": 9.704,
+      "text": "È quello che chiediamo al decoder: tutta la frase schiacciata in un vettore.",
+      "words": [
+        {
+          "text": "È",
+          "start": 5.744,
+          "end": 5.784
+        },
+        {
+          "text": "quello",
+          "start": 5.884,
+          "end": 6.144
+        },
+        {
+          "text": "che",
+          "start": 6.184,
+          "end": 6.244
+        },
+        {
+          "text": "chiediamo",
+          "start": 6.304,
+          "end": 6.604
+        },
+        {
+          "text": "al",
+          "start": 6.644,
+          "end": 6.724
+        },
+        {
+          "text": "decoder:",
+          "start": 6.764,
+          "end": 7.204
+        },
+        {
+          "text": "tutta",
+          "start": 7.584,
+          "end": 7.884
+        },
+        {
+          "text": "la",
+          "start": 7.924,
+          "end": 7.984
+        },
+        {
+          "text": "frase",
+          "start": 8.024,
+          "end": 8.324
+        },
+        {
+          "text": "schiacciata",
+          "start": 8.404,
+          "end": 8.984
+        },
+        {
+          "text": "in",
+          "start": 9.044,
+          "end": 9.104
+        },
+        {
+          "text": "un",
+          "start": 9.124,
+          "end": 9.204
+        },
+        {
+          "text": "vettore.",
+          "start": 9.244,
+          "end": 9.704
+        }
+      ]
+    },
+    {
+      "start": 10.464,
+      "end": 12.324,
+      "text": "L'inizio, soprattutto, sbiadisce.",
+      "words": [
+        {
+          "text": "L'inizio,",
+          "start": 10.464,
+          "end": 10.904
+        },
+        {
+          "text": "soprattutto,",
+          "start": 10.984,
+          "end": 11.464
+        },
+        {
+          "text": "sbiadisce.",
+          "start": 11.764,
+          "end": 12.324
+        }
+      ]
+    },
+    {
+      "start": 13.404,
+      "end": 16.725,
+      "text": "Nel duemilaquindici Bahdanau propone la cosa più ovvia del mondo:",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 13.404,
+          "end": 13.544
+        },
+        {
+          "text": "duemilaquindici",
+          "start": 13.564,
+          "end": 14.264
+        },
+        {
+          "text": "Bahdanau",
+          "start": 14.464,
+          "end": 14.865
+        },
+        {
+          "text": "propone",
+          "start": 14.965,
+          "end": 15.305
+        },
+        {
+          "text": "la",
+          "start": 15.345,
+          "end": 15.405
+        },
+        {
+          "text": "cosa",
+          "start": 15.445,
+          "end": 15.645
+        },
+        {
+          "text": "più",
+          "start": 15.705,
+          "end": 15.805
+        },
+        {
+          "text": "ovvia",
+          "start": 15.885,
+          "end": 16.145
+        },
+        {
+          "text": "del",
+          "start": 16.205,
+          "end": 16.325
+        },
+        {
+          "text": "mondo:",
+          "start": 16.385,
+          "end": 16.725
+        }
+      ]
+    },
+    {
+      "start": 17.345,
+      "end": 18.605,
+      "text": "lascialo riguardare il testo.",
+      "words": [
+        {
+          "text": "lascialo",
+          "start": 17.345,
+          "end": 17.745
+        },
+        {
+          "text": "riguardare",
+          "start": 17.785,
+          "end": 18.185
+        },
+        {
+          "text": "il",
+          "start": 18.225,
+          "end": 18.265
+        },
+        {
+          "text": "testo.",
+          "start": 18.305,
+          "end": 18.605
+        }
+      ]
+    },
+    {
+      "start": 19.545,
+      "end": 21.685,
+      "text": "L'encoder conserva tutti i suoi stati.",
+      "words": [
+        {
+          "text": "L'encoder",
+          "start": 19.545,
+          "end": 20.025
+        },
+        {
+          "text": "conserva",
+          "start": 20.185,
+          "end": 20.625
+        },
+        {
+          "text": "tutti",
+          "start": 20.765,
+          "end": 21.025
+        },
+        {
+          "text": "i",
+          "start": 21.085,
+          "end": 21.125
+        },
+        {
+          "text": "suoi",
+          "start": 21.125,
+          "end": 21.305
+        },
+        {
+          "text": "stati.",
+          "start": 21.345,
+          "end": 21.685
+        }
+      ]
+    },
+    {
+      "start": 22.305,
+      "end": 26.685,
+      "text": "Ogni volta che deve scrivere una parola, il decoder li confronta con il proprio stato,",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 22.305,
+          "end": 22.525
+        },
+        {
+          "text": "volta",
+          "start": 22.605,
+          "end": 22.925
+        },
+        {
+          "text": "che",
+          "start": 22.965,
+          "end": 23.045
+        },
+        {
+          "text": "deve",
+          "start": 23.085,
+          "end": 23.225
+        },
+        {
+          "text": "scrivere",
+          "start": 23.285,
+          "end": 23.625
+        },
+        {
+          "text": "una",
+          "start": 23.685,
+          "end": 23.785
+        },
+        {
+          "text": "parola,",
+          "start": 23.825,
+          "end": 24.125
+        },
+        {
+          "text": "il",
+          "start": 24.385,
+          "end": 24.465
+        },
+        {
+          "text": "decoder",
+          "start": 24.505,
+          "end": 24.925
+        },
+        {
+          "text": "li",
+          "start": 25.005,
+          "end": 25.085
+        },
+        {
+          "text": "confronta",
+          "start": 25.125,
+          "end": 25.665
+        },
+        {
+          "text": "con",
+          "start": 25.725,
+          "end": 25.825
+        },
+        {
+          "text": "il",
+          "start": 25.865,
+          "end": 25.945
+        },
+        {
+          "text": "proprio",
+          "start": 25.965,
+          "end": 26.265
+        },
+        {
+          "text": "stato,",
+          "start": 26.305,
+          "end": 26.685
+        }
+      ]
+    },
+    {
+      "start": 27.065,
+      "end": 29.526,
+      "text": "trasforma i punteggi in pesi, e fa una media.",
+      "words": [
+        {
+          "text": "trasforma",
+          "start": 27.065,
+          "end": 27.525
+        },
+        {
+          "text": "i",
+          "start": 27.585,
+          "end": 27.625
+        },
+        {
+          "text": "punteggi",
+          "start": 27.645,
+          "end": 28.025
+        },
+        {
+          "text": "in",
+          "start": 28.085,
+          "end": 28.145
+        },
+        {
+          "text": "pesi,",
+          "start": 28.225,
+          "end": 28.545
+        },
+        {
+          "text": "e",
+          "start": 28.885,
+          "end": 28.925
+        },
+        {
+          "text": "fa",
+          "start": 28.965,
+          "end": 29.045
+        },
+        {
+          "text": "una",
+          "start": 29.105,
+          "end": 29.225
+        },
+        {
+          "text": "media.",
+          "start": 29.245,
+          "end": 29.526
+        }
+      ]
+    },
+    {
+      "start": 30.626,
+      "end": 33.166,
+      "text": "Tre stati, punteggi due, uno, zero.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 30.626,
+          "end": 30.746
+        },
+        {
+          "text": "stati,",
+          "start": 30.806,
+          "end": 31.106
+        },
+        {
+          "text": "punteggi",
+          "start": 31.286,
+          "end": 31.666
+        },
+        {
+          "text": "due,",
+          "start": 31.866,
+          "end": 32.106
+        },
+        {
+          "text": "uno,",
+          "start": 32.446,
+          "end": 32.626
+        },
+        {
+          "text": "zero.",
+          "start": 32.906,
+          "end": 33.166
+        }
+      ]
+    },
+    {
+      "start": 33.706,
+      "end": 37.366,
+      "text": "La softmax dà sessantasette, ventiquattro, nove.",
+      "words": [
+        {
+          "text": "La",
+          "start": 33.706,
+          "end": 33.766
+        },
+        {
+          "text": "softmax",
+          "start": 33.846,
+          "end": 34.286
+        },
+        {
+          "text": "dà",
+          "start": 34.566,
+          "end": 34.646
+        },
+        {
+          "text": "sessantasette,",
+          "start": 35.026,
+          "end": 35.806
+        },
+        {
+          "text": "ventiquattro,",
+          "start": 36.086,
+          "end": 36.786
+        },
+        {
+          "text": "nove.",
+          "start": 37.146,
+          "end": 37.366
+        }
+      ]
+    },
+    {
+      "start": 38.406,
+      "end": 41.426,
+      "text": "Il contesto è la media pesata, e somiglia al primo.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 38.406,
+          "end": 38.486
+        },
+        {
+          "text": "contesto",
+          "start": 38.526,
+          "end": 39.026
+        },
+        {
+          "text": "è",
+          "start": 39.266,
+          "end": 39.306
+        },
+        {
+          "text": "la",
+          "start": 39.366,
+          "end": 39.426
+        },
+        {
+          "text": "media",
+          "start": 39.486,
+          "end": 39.746
+        },
+        {
+          "text": "pesata,",
+          "start": 39.806,
+          "end": 40.246
+        },
+        {
+          "text": "e",
+          "start": 40.506,
+          "end": 40.546
+        },
+        {
+          "text": "somiglia",
+          "start": 40.646,
+          "end": 41.006
+        },
+        {
+          "text": "al",
+          "start": 41.026,
+          "end": 41.106
+        },
+        {
+          "text": "primo.",
+          "start": 41.146,
+          "end": 41.426
+        }
+      ]
+    },
+    {
+      "start": 42.186,
+      "end": 45.227,
+      "text": "Per la parola successiva si rifà tutto, e i pesi cambiano.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 42.186,
+          "end": 42.326
+        },
+        {
+          "text": "la",
+          "start": 42.366,
+          "end": 42.426
+        },
+        {
+          "text": "parola",
+          "start": 42.466,
+          "end": 42.726
+        },
+        {
+          "text": "successiva",
+          "start": 42.766,
+          "end": 43.226
+        },
+        {
+          "text": "si",
+          "start": 43.426,
+          "end": 43.486
+        },
+        {
+          "text": "rifà",
+          "start": 43.526,
+          "end": 43.686
+        },
+        {
+          "text": "tutto,",
+          "start": 43.766,
+          "end": 44.046
+        },
+        {
+          "text": "e",
+          "start": 44.327,
+          "end": 44.367
+        },
+        {
+          "text": "i",
+          "start": 44.407,
+          "end": 44.447
+        },
+        {
+          "text": "pesi",
+          "start": 44.467,
+          "end": 44.707
+        },
+        {
+          "text": "cambiano.",
+          "start": 44.767,
+          "end": 45.227
+        }
+      ]
+    },
+    {
+      "start": 45.947,
+      "end": 46.747,
+      "text": "Ti suona familiare?",
+      "words": [
+        {
+          "text": "Ti",
+          "start": 45.947,
+          "end": 46.007
+        },
+        {
+          "text": "suona",
+          "start": 46.067,
+          "end": 46.247
+        },
+        {
+          "text": "familiare?",
+          "start": 46.267,
+          "end": 46.747
+        }
+      ]
+    },
+    {
+      "start": 47.307,
+      "end": 47.587,
+      "text": "Certo.",
+      "words": [
+        {
+          "text": "Certo.",
+          "start": 47.307,
+          "end": 47.587
+        }
+      ]
+    },
+    {
+      "start": 48.227,
+      "end": 51.427,
+      "text": "Punteggio, softmax, somma pesata: è nata qui.",
+      "words": [
+        {
+          "text": "Punteggio,",
+          "start": 48.227,
+          "end": 48.727
+        },
+        {
+          "text": "softmax,",
+          "start": 49.107,
+          "end": 49.567
+        },
+        {
+          "text": "somma",
+          "start": 49.907,
+          "end": 50.127
+        },
+        {
+          "text": "pesata:",
+          "start": 50.187,
+          "end": 50.587
+        },
+        {
+          "text": "è",
+          "start": 51.007,
+          "end": 51.047
+        },
+        {
+          "text": "nata",
+          "start": 51.127,
+          "end": 51.287
+        },
+        {
+          "text": "qui.",
+          "start": 51.347,
+          "end": 51.427
+        }
+      ]
+    }
+  ]
+}

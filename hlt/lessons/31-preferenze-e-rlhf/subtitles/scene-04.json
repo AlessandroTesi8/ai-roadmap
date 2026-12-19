@@ -1,0 +1,866 @@
+{
+  "duration": 58.308,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 3.16,
+      "text": "Mettere in pratica l'idea richiede due accorgimenti.",
+      "words": [
+        {
+          "text": "Mettere",
+          "start": 0.06,
+          "end": 0.36
+        },
+        {
+          "text": "in",
+          "start": 0.42,
+          "end": 0.48
+        },
+        {
+          "text": "pratica",
+          "start": 0.54,
+          "end": 1.02
+        },
+        {
+          "text": "l'idea",
+          "start": 1.08,
+          "end": 1.42
+        },
+        {
+          "text": "richiede",
+          "start": 1.64,
+          "end": 1.98
+        },
+        {
+          "text": "due",
+          "start": 2.12,
+          "end": 2.32
+        },
+        {
+          "text": "accorgimenti.",
+          "start": 2.36,
+          "end": 3.16
+        }
+      ]
+    },
+    {
+      "start": 3.82,
+      "end": 4.96,
+      "text": "Il primo è un freno.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 3.82,
+          "end": 3.9
+        },
+        {
+          "text": "primo",
+          "start": 3.96,
+          "end": 4.2
+        },
+        {
+          "text": "è",
+          "start": 4.36,
+          "end": 4.4
+        },
+        {
+          "text": "un",
+          "start": 4.46,
+          "end": 4.54
+        },
+        {
+          "text": "freno.",
+          "start": 4.62,
+          "end": 4.96
+        }
+      ]
+    },
+    {
+      "start": 5.701,
+      "end": 8.321,
+      "text": "Se il modello insegue solo il voto, trova scorciatoie:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 5.701,
+          "end": 5.761
+        },
+        {
+          "text": "il",
+          "start": 5.801,
+          "end": 5.861
+        },
+        {
+          "text": "modello",
+          "start": 5.901,
+          "end": 6.161
+        },
+        {
+          "text": "insegue",
+          "start": 6.201,
+          "end": 6.521
+        },
+        {
+          "text": "solo",
+          "start": 6.581,
+          "end": 6.761
+        },
+        {
+          "text": "il",
+          "start": 6.801,
+          "end": 6.881
+        },
+        {
+          "text": "voto,",
+          "start": 6.921,
+          "end": 7.241
+        },
+        {
+          "text": "trova",
+          "start": 7.441,
+          "end": 7.661
+        },
+        {
+          "text": "scorciatoie:",
+          "start": 7.701,
+          "end": 8.321
+        }
+      ]
+    },
+    {
+      "start": 8.781,
+      "end": 11.041,
+      "text": "frasi strane che al giudice piacciono e a noi no.",
+      "words": [
+        {
+          "text": "frasi",
+          "start": 8.781,
+          "end": 9.041
+        },
+        {
+          "text": "strane",
+          "start": 9.121,
+          "end": 9.481
+        },
+        {
+          "text": "che",
+          "start": 9.561,
+          "end": 9.641
+        },
+        {
+          "text": "al",
+          "start": 9.661,
+          "end": 9.721
+        },
+        {
+          "text": "giudice",
+          "start": 9.761,
+          "end": 10.061
+        },
+        {
+          "text": "piacciono",
+          "start": 10.101,
+          "end": 10.521
+        },
+        {
+          "text": "e",
+          "start": 10.621,
+          "end": 10.661
+        },
+        {
+          "text": "a",
+          "start": 10.681,
+          "end": 10.721
+        },
+        {
+          "text": "noi",
+          "start": 10.761,
+          "end": 10.921
+        },
+        {
+          "text": "no.",
+          "start": 10.961,
+          "end": 11.041
+        }
+      ]
+    },
+    {
+      "start": 11.881,
+      "end": 16.022,
+      "text": "Allora si toglie punteggio ogni volta che si allontana dal modello di partenza.",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 11.881,
+          "end": 12.161
+        },
+        {
+          "text": "si",
+          "start": 12.221,
+          "end": 12.321
+        },
+        {
+          "text": "toglie",
+          "start": 12.381,
+          "end": 12.721
+        },
+        {
+          "text": "punteggio",
+          "start": 12.761,
+          "end": 13.261
+        },
+        {
+          "text": "ogni",
+          "start": 13.481,
+          "end": 13.701
+        },
+        {
+          "text": "volta",
+          "start": 13.761,
+          "end": 14.061
+        },
+        {
+          "text": "che",
+          "start": 14.121,
+          "end": 14.201
+        },
+        {
+          "text": "si",
+          "start": 14.261,
+          "end": 14.321
+        },
+        {
+          "text": "allontana",
+          "start": 14.361,
+          "end": 14.821
+        },
+        {
+          "text": "dal",
+          "start": 14.841,
+          "end": 14.961
+        },
+        {
+          "text": "modello",
+          "start": 15.021,
+          "end": 15.321
+        },
+        {
+          "text": "di",
+          "start": 15.361,
+          "end": 15.421
+        },
+        {
+          "text": "partenza.",
+          "start": 15.461,
+          "end": 16.022
+        }
+      ]
+    },
+    {
+      "start": 16.682,
+      "end": 20.422,
+      "text": "È il termine con il logaritmo del rapporto, la divergenza KL,",
+      "words": [
+        {
+          "text": "È",
+          "start": 16.682,
+          "end": 16.722
+        },
+        {
+          "text": "il",
+          "start": 16.782,
+          "end": 16.842
+        },
+        {
+          "text": "termine",
+          "start": 16.882,
+          "end": 17.222
+        },
+        {
+          "text": "con",
+          "start": 17.282,
+          "end": 17.422
+        },
+        {
+          "text": "il",
+          "start": 17.482,
+          "end": 17.562
+        },
+        {
+          "text": "logaritmo",
+          "start": 17.602,
+          "end": 18.102
+        },
+        {
+          "text": "del",
+          "start": 18.162,
+          "end": 18.282
+        },
+        {
+          "text": "rapporto,",
+          "start": 18.322,
+          "end": 18.882
+        },
+        {
+          "text": "la",
+          "start": 19.082,
+          "end": 19.162
+        },
+        {
+          "text": "divergenza",
+          "start": 19.182,
+          "end": 19.702
+        },
+        {
+          "text": "KL,",
+          "start": 19.822,
+          "end": 20.422
+        }
+      ]
+    },
+    {
+      "start": 21.082,
+      "end": 23.262,
+      "text": "e beta dice quanto tirare il freno.",
+      "words": [
+        {
+          "text": "e",
+          "start": 21.082,
+          "end": 21.122
+        },
+        {
+          "text": "beta",
+          "start": 21.202,
+          "end": 21.542
+        },
+        {
+          "text": "dice",
+          "start": 21.802,
+          "end": 22.022
+        },
+        {
+          "text": "quanto",
+          "start": 22.142,
+          "end": 22.502
+        },
+        {
+          "text": "tirare",
+          "start": 22.542,
+          "end": 22.842
+        },
+        {
+          "text": "il",
+          "start": 22.882,
+          "end": 22.922
+        },
+        {
+          "text": "freno.",
+          "start": 22.962,
+          "end": 23.262
+        }
+      ]
+    },
+    {
+      "start": 24.382,
+      "end": 26.543,
+      "text": "Il secondo è misurare il vantaggio.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 24.382,
+          "end": 24.482
+        },
+        {
+          "text": "secondo",
+          "start": 24.582,
+          "end": 25.042
+        },
+        {
+          "text": "è",
+          "start": 25.282,
+          "end": 25.322
+        },
+        {
+          "text": "misurare",
+          "start": 25.442,
+          "end": 25.902
+        },
+        {
+          "text": "il",
+          "start": 25.922,
+          "end": 25.982
+        },
+        {
+          "text": "vantaggio.",
+          "start": 26.022,
+          "end": 26.543
+        }
+      ]
+    },
+    {
+      "start": 27.323,
+      "end": 30.223,
+      "text": "Non conta il voto, conta quanto è meglio del solito.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 27.323,
+          "end": 27.443
+        },
+        {
+          "text": "conta",
+          "start": 27.503,
+          "end": 27.763
+        },
+        {
+          "text": "il",
+          "start": 27.803,
+          "end": 27.863
+        },
+        {
+          "text": "voto,",
+          "start": 27.903,
+          "end": 28.143
+        },
+        {
+          "text": "conta",
+          "start": 28.603,
+          "end": 28.863
+        },
+        {
+          "text": "quanto",
+          "start": 29.023,
+          "end": 29.343
+        },
+        {
+          "text": "è",
+          "start": 29.383,
+          "end": 29.423
+        },
+        {
+          "text": "meglio",
+          "start": 29.463,
+          "end": 29.663
+        },
+        {
+          "text": "del",
+          "start": 29.703,
+          "end": 29.803
+        },
+        {
+          "text": "solito.",
+          "start": 29.863,
+          "end": 30.223
+        }
+      ]
+    },
+    {
+      "start": 30.923,
+      "end": 33.903,
+      "text": "Se in media prendi uno e mezzo, un due è una buona notizia,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 30.923,
+          "end": 30.983
+        },
+        {
+          "text": "in",
+          "start": 31.043,
+          "end": 31.083
+        },
+        {
+          "text": "media",
+          "start": 31.103,
+          "end": 31.283
+        },
+        {
+          "text": "prendi",
+          "start": 31.323,
+          "end": 31.543
+        },
+        {
+          "text": "uno",
+          "start": 31.583,
+          "end": 31.683
+        },
+        {
+          "text": "e",
+          "start": 31.723,
+          "end": 31.763
+        },
+        {
+          "text": "mezzo,",
+          "start": 31.803,
+          "end": 32.143
+        },
+        {
+          "text": "un",
+          "start": 32.543,
+          "end": 32.643
+        },
+        {
+          "text": "due",
+          "start": 32.703,
+          "end": 32.903
+        },
+        {
+          "text": "è",
+          "start": 33.023,
+          "end": 33.063
+        },
+        {
+          "text": "una",
+          "start": 33.123,
+          "end": 33.223
+        },
+        {
+          "text": "buona",
+          "start": 33.263,
+          "end": 33.423
+        },
+        {
+          "text": "notizia,",
+          "start": 33.483,
+          "end": 33.903
+        }
+      ]
+    },
+    {
+      "start": 34.203,
+      "end": 35.183,
+      "text": "e un uno una cattiva.",
+      "words": [
+        {
+          "text": "e",
+          "start": 34.203,
+          "end": 34.243
+        },
+        {
+          "text": "un",
+          "start": 34.323,
+          "end": 34.423
+        },
+        {
+          "text": "uno",
+          "start": 34.463,
+          "end": 34.603
+        },
+        {
+          "text": "una",
+          "start": 34.663,
+          "end": 34.763
+        },
+        {
+          "text": "cattiva.",
+          "start": 34.803,
+          "end": 35.183
+        }
+      ]
+    },
+    {
+      "start": 36.063,
+      "end": 39.524,
+      "text": "Si sottrae la media, e gli aggiornamenti vanno tutti nel verso giusto,",
+      "words": [
+        {
+          "text": "Si",
+          "start": 36.063,
+          "end": 36.143
+        },
+        {
+          "text": "sottrae",
+          "start": 36.203,
+          "end": 36.584
+        },
+        {
+          "text": "la",
+          "start": 36.624,
+          "end": 36.684
+        },
+        {
+          "text": "media,",
+          "start": 36.764,
+          "end": 37.084
+        },
+        {
+          "text": "e",
+          "start": 37.464,
+          "end": 37.504
+        },
+        {
+          "text": "gli",
+          "start": 37.504,
+          "end": 37.584
+        },
+        {
+          "text": "aggiornamenti",
+          "start": 37.604,
+          "end": 38.144
+        },
+        {
+          "text": "vanno",
+          "start": 38.184,
+          "end": 38.384
+        },
+        {
+          "text": "tutti",
+          "start": 38.464,
+          "end": 38.704
+        },
+        {
+          "text": "nel",
+          "start": 38.764,
+          "end": 38.864
+        },
+        {
+          "text": "verso",
+          "start": 38.904,
+          "end": 39.144
+        },
+        {
+          "text": "giusto,",
+          "start": 39.184,
+          "end": 39.524
+        }
+      ]
+    },
+    {
+      "start": 39.744,
+      "end": 40.444,
+      "text": "con meno rumore.",
+      "words": [
+        {
+          "text": "con",
+          "start": 39.744,
+          "end": 39.864
+        },
+        {
+          "text": "meno",
+          "start": 39.904,
+          "end": 40.084
+        },
+        {
+          "text": "rumore.",
+          "start": 40.124,
+          "end": 40.444
+        }
+      ]
+    },
+    {
+      "start": 41.484,
+      "end": 43.764,
+      "text": "La ricetta completa è quella di InstructGPT:",
+      "words": [
+        {
+          "text": "La",
+          "start": 41.484,
+          "end": 41.544
+        },
+        {
+          "text": "ricetta",
+          "start": 41.584,
+          "end": 41.864
+        },
+        {
+          "text": "completa",
+          "start": 41.904,
+          "end": 42.284
+        },
+        {
+          "text": "è",
+          "start": 42.424,
+          "end": 42.464
+        },
+        {
+          "text": "quella",
+          "start": 42.504,
+          "end": 42.724
+        },
+        {
+          "text": "di",
+          "start": 42.784,
+          "end": 42.824
+        },
+        {
+          "text": "InstructGPT:",
+          "start": 42.844,
+          "end": 43.764
+        }
+      ]
+    },
+    {
+      "start": 44.504,
+      "end": 49.045,
+      "text": "esempi scritti, reward model, e un algoritmo che fa passi piccoli,",
+      "words": [
+        {
+          "text": "esempi",
+          "start": 44.504,
+          "end": 44.884
+        },
+        {
+          "text": "scritti,",
+          "start": 44.924,
+          "end": 45.344
+        },
+        {
+          "text": "reward",
+          "start": 45.884,
+          "end": 46.264
+        },
+        {
+          "text": "model,",
+          "start": 46.364,
+          "end": 46.684
+        },
+        {
+          "text": "e",
+          "start": 47.185,
+          "end": 47.225
+        },
+        {
+          "text": "un",
+          "start": 47.285,
+          "end": 47.385
+        },
+        {
+          "text": "algoritmo",
+          "start": 47.405,
+          "end": 47.885
+        },
+        {
+          "text": "che",
+          "start": 47.945,
+          "end": 48.005
+        },
+        {
+          "text": "fa",
+          "start": 48.065,
+          "end": 48.125
+        },
+        {
+          "text": "passi",
+          "start": 48.245,
+          "end": 48.565
+        },
+        {
+          "text": "piccoli,",
+          "start": 48.605,
+          "end": 49.045
+        }
+      ]
+    },
+    {
+      "start": 49.285,
+      "end": 49.705,
+      "text": "PPO.",
+      "words": [
+        {
+          "text": "PPO.",
+          "start": 49.285,
+          "end": 49.705
+        }
+      ]
+    },
+    {
+      "start": 50.565,
+      "end": 54.725,
+      "text": "Un modello da un miliardo battè GPT tre da centosettantacinque.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 50.565,
+          "end": 50.625
+        },
+        {
+          "text": "modello",
+          "start": 50.665,
+          "end": 51.045
+        },
+        {
+          "text": "da",
+          "start": 51.125,
+          "end": 51.185
+        },
+        {
+          "text": "un",
+          "start": 51.305,
+          "end": 51.385
+        },
+        {
+          "text": "miliardo",
+          "start": 51.485,
+          "end": 52.105
+        },
+        {
+          "text": "battè",
+          "start": 52.325,
+          "end": 52.585
+        },
+        {
+          "text": "GPT",
+          "start": 52.725,
+          "end": 53.085
+        },
+        {
+          "text": "tre",
+          "start": 53.205,
+          "end": 53.365
+        },
+        {
+          "text": "da",
+          "start": 53.465,
+          "end": 53.525
+        },
+        {
+          "text": "centosettantacinque.",
+          "start": 53.645,
+          "end": 54.725
+        }
+      ]
+    },
+    {
+      "start": 55.285,
+      "end": 57.806,
+      "text": "Ma che fatica: quattro modelli in memoria.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 55.285,
+          "end": 55.345
+        },
+        {
+          "text": "che",
+          "start": 55.425,
+          "end": 55.505
+        },
+        {
+          "text": "fatica:",
+          "start": 55.565,
+          "end": 55.945
+        },
+        {
+          "text": "quattro",
+          "start": 56.425,
+          "end": 56.845
+        },
+        {
+          "text": "modelli",
+          "start": 56.905,
+          "end": 57.285
+        },
+        {
+          "text": "in",
+          "start": 57.326,
+          "end": 57.386
+        },
+        {
+          "text": "memoria.",
+          "start": 57.406,
+          "end": 57.806
+        }
+      ]
+    }
+  ]
+}

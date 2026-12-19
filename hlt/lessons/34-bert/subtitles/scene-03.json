@@ -1,0 +1,736 @@
+{
+  "duration": 53.261,
+  "segments": [
+    {
+      "start": 0.338,
+      "end": 1.238,
+      "text": "Un esempio completo.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.338,
+          "end": 0.418
+        },
+        {
+          "text": "esempio",
+          "start": 0.458,
+          "end": 0.758
+        },
+        {
+          "text": "completo.",
+          "start": 0.818,
+          "end": 1.238
+        }
+      ]
+    },
+    {
+      "start": 1.958,
+      "end": 3.678,
+      "text": "Otto token, tre scelti.",
+      "words": [
+        {
+          "text": "Otto",
+          "start": 1.958,
+          "end": 2.178
+        },
+        {
+          "text": "token,",
+          "start": 2.238,
+          "end": 2.578
+        },
+        {
+          "text": "tre",
+          "start": 3.078,
+          "end": 3.198
+        },
+        {
+          "text": "scelti.",
+          "start": 3.278,
+          "end": 3.678
+        }
+      ]
+    },
+    {
+      "start": 4.358,
+      "end": 8.378,
+      "text": "Due sono diventati mask, e the è stato sostituito con apricot,",
+      "words": [
+        {
+          "text": "Due",
+          "start": 4.358,
+          "end": 4.558
+        },
+        {
+          "text": "sono",
+          "start": 4.678,
+          "end": 4.838
+        },
+        {
+          "text": "diventati",
+          "start": 4.878,
+          "end": 5.278
+        },
+        {
+          "text": "mask,",
+          "start": 5.358,
+          "end": 5.658
+        },
+        {
+          "text": "e",
+          "start": 6.158,
+          "end": 6.198
+        },
+        {
+          "text": "the",
+          "start": 6.398,
+          "end": 6.498
+        },
+        {
+          "text": "è",
+          "start": 6.698,
+          "end": 6.738
+        },
+        {
+          "text": "stato",
+          "start": 6.758,
+          "end": 6.978
+        },
+        {
+          "text": "sostituito",
+          "start": 7.018,
+          "end": 7.518
+        },
+        {
+          "text": "con",
+          "start": 7.578,
+          "end": 7.718
+        },
+        {
+          "text": "apricot,",
+          "start": 7.958,
+          "end": 8.378
+        }
+      ]
+    },
+    {
+      "start": 8.618,
+      "end": 9.098,
+      "text": "albicocca.",
+      "words": [
+        {
+          "text": "albicocca.",
+          "start": 8.618,
+          "end": 9.098
+        }
+      ]
+    },
+    {
+      "start": 9.958,
+      "end": 11.818,
+      "text": "Il modello deve ricostruire gli originali.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 9.958,
+          "end": 10.038
+        },
+        {
+          "text": "modello",
+          "start": 10.078,
+          "end": 10.398
+        },
+        {
+          "text": "deve",
+          "start": 10.458,
+          "end": 10.578
+        },
+        {
+          "text": "ricostruire",
+          "start": 10.618,
+          "end": 11.098
+        },
+        {
+          "text": "gli",
+          "start": 11.118,
+          "end": 11.218
+        },
+        {
+          "text": "originali.",
+          "start": 11.258,
+          "end": 11.818
+        }
+      ]
+    },
+    {
+      "start": 12.558,
+      "end": 16.399,
+      "text": "Le loss: uno e trentanove, sessantanove centesimi, due e trenta.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 12.558,
+          "end": 12.618
+        },
+        {
+          "text": "loss:",
+          "start": 12.678,
+          "end": 12.918
+        },
+        {
+          "text": "uno",
+          "start": 13.498,
+          "end": 13.638
+        },
+        {
+          "text": "e",
+          "start": 13.658,
+          "end": 13.698
+        },
+        {
+          "text": "trentanove,",
+          "start": 13.718,
+          "end": 14.219
+        },
+        {
+          "text": "sessantanove",
+          "start": 14.519,
+          "end": 15.039
+        },
+        {
+          "text": "centesimi,",
+          "start": 15.059,
+          "end": 15.619
+        },
+        {
+          "text": "due",
+          "start": 15.819,
+          "end": 15.979
+        },
+        {
+          "text": "e",
+          "start": 15.999,
+          "end": 16.039
+        },
+        {
+          "text": "trenta.",
+          "start": 16.059,
+          "end": 16.399
+        }
+      ]
+    },
+    {
+      "start": 17.099,
+      "end": 18.699,
+      "text": "La media si fa solo su questi tre.",
+      "words": [
+        {
+          "text": "La",
+          "start": 17.099,
+          "end": 17.179
+        },
+        {
+          "text": "media",
+          "start": 17.219,
+          "end": 17.459
+        },
+        {
+          "text": "si",
+          "start": 17.559,
+          "end": 17.619
+        },
+        {
+          "text": "fa",
+          "start": 17.679,
+          "end": 17.739
+        },
+        {
+          "text": "solo",
+          "start": 17.919,
+          "end": 18.159
+        },
+        {
+          "text": "su",
+          "start": 18.199,
+          "end": 18.259
+        },
+        {
+          "text": "questi",
+          "start": 18.319,
+          "end": 18.539
+        },
+        {
+          "text": "tre.",
+          "start": 18.579,
+          "end": 18.699
+        }
+      ]
+    },
+    {
+      "start": 19.139,
+      "end": 20.659,
+      "text": "Gli altri cinque sono contesto.",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 19.139,
+          "end": 19.239
+        },
+        {
+          "text": "altri",
+          "start": 19.259,
+          "end": 19.459
+        },
+        {
+          "text": "cinque",
+          "start": 19.499,
+          "end": 19.779
+        },
+        {
+          "text": "sono",
+          "start": 19.899,
+          "end": 20.059
+        },
+        {
+          "text": "contesto.",
+          "start": 20.119,
+          "end": 20.659
+        }
+      ]
+    },
+    {
+      "start": 21.599,
+      "end": 25.519,
+      "text": "Confronta con GPT, dove ogni posizione era un esercizio.",
+      "words": [
+        {
+          "text": "Confronta",
+          "start": 21.599,
+          "end": 22.079
+        },
+        {
+          "text": "con",
+          "start": 22.159,
+          "end": 22.299
+        },
+        {
+          "text": "GPT,",
+          "start": 22.379,
+          "end": 22.719
+        },
+        {
+          "text": "dove",
+          "start": 23.239,
+          "end": 23.419
+        },
+        {
+          "text": "ogni",
+          "start": 23.559,
+          "end": 23.779
+        },
+        {
+          "text": "posizione",
+          "start": 23.859,
+          "end": 24.479
+        },
+        {
+          "text": "era",
+          "start": 24.599,
+          "end": 24.739
+        },
+        {
+          "text": "un",
+          "start": 24.799,
+          "end": 24.859
+        },
+        {
+          "text": "esercizio.",
+          "start": 24.899,
+          "end": 25.519
+        }
+      ]
+    },
+    {
+      "start": 26.119,
+      "end": 29.84,
+      "text": "Qui su cinquecentododici posizioni ne lavorano settantasette.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 26.119,
+          "end": 26.259
+        },
+        {
+          "text": "su",
+          "start": 26.459,
+          "end": 26.539
+        },
+        {
+          "text": "cinquecentododici",
+          "start": 26.659,
+          "end": 27.659
+        },
+        {
+          "text": "posizioni",
+          "start": 27.699,
+          "end": 28.239
+        },
+        {
+          "text": "ne",
+          "start": 28.499,
+          "end": 28.559
+        },
+        {
+          "text": "lavorano",
+          "start": 28.619,
+          "end": 28.939
+        },
+        {
+          "text": "settantasette.",
+          "start": 29.019,
+          "end": 29.84
+        }
+      ]
+    },
+    {
+      "start": 30.5,
+      "end": 33.1,
+      "text": "È il difetto del metodo, e vedremo chi l'ha corretto.",
+      "words": [
+        {
+          "text": "È",
+          "start": 30.5,
+          "end": 30.54
+        },
+        {
+          "text": "il",
+          "start": 30.6,
+          "end": 30.66
+        },
+        {
+          "text": "difetto",
+          "start": 30.68,
+          "end": 31.02
+        },
+        {
+          "text": "del",
+          "start": 31.04,
+          "end": 31.16
+        },
+        {
+          "text": "metodo,",
+          "start": 31.18,
+          "end": 31.48
+        },
+        {
+          "text": "e",
+          "start": 31.92,
+          "end": 31.96
+        },
+        {
+          "text": "vedremo",
+          "start": 32.02,
+          "end": 32.32
+        },
+        {
+          "text": "chi",
+          "start": 32.44,
+          "end": 32.54
+        },
+        {
+          "text": "l'ha",
+          "start": 32.58,
+          "end": 32.66
+        },
+        {
+          "text": "corretto.",
+          "start": 32.7,
+          "end": 33.1
+        }
+      ]
+    },
+    {
+      "start": 34.46,
+      "end": 36.14,
+      "text": "BERT aveva un secondo compito.",
+      "words": [
+        {
+          "text": "BERT",
+          "start": 34.46,
+          "end": 34.7
+        },
+        {
+          "text": "aveva",
+          "start": 34.84,
+          "end": 35.06
+        },
+        {
+          "text": "un",
+          "start": 35.12,
+          "end": 35.2
+        },
+        {
+          "text": "secondo",
+          "start": 35.26,
+          "end": 35.64
+        },
+        {
+          "text": "compito.",
+          "start": 35.7,
+          "end": 36.14
+        }
+      ]
+    },
+    {
+      "start": 36.68,
+      "end": 39.04,
+      "text": "Due frasi, separate da un simbolo speciale:",
+      "words": [
+        {
+          "text": "Due",
+          "start": 36.68,
+          "end": 36.82
+        },
+        {
+          "text": "frasi,",
+          "start": 36.86,
+          "end": 37.22
+        },
+        {
+          "text": "separate",
+          "start": 37.64,
+          "end": 38.04
+        },
+        {
+          "text": "da",
+          "start": 38.06,
+          "end": 38.1
+        },
+        {
+          "text": "un",
+          "start": 38.16,
+          "end": 38.22
+        },
+        {
+          "text": "simbolo",
+          "start": 38.26,
+          "end": 38.56
+        },
+        {
+          "text": "speciale:",
+          "start": 38.6,
+          "end": 39.04
+        }
+      ]
+    },
+    {
+      "start": 39.86,
+      "end": 42.48,
+      "text": "la seconda segue davvero la prima, o è presa a caso?",
+      "words": [
+        {
+          "text": "la",
+          "start": 39.86,
+          "end": 39.92
+        },
+        {
+          "text": "seconda",
+          "start": 39.98,
+          "end": 40.34
+        },
+        {
+          "text": "segue",
+          "start": 40.52,
+          "end": 40.76
+        },
+        {
+          "text": "davvero",
+          "start": 40.8,
+          "end": 41.14
+        },
+        {
+          "text": "la",
+          "start": 41.2,
+          "end": 41.24
+        },
+        {
+          "text": "prima,",
+          "start": 41.28,
+          "end": 41.56
+        },
+        {
+          "text": "o",
+          "start": 41.74,
+          "end": 41.78
+        },
+        {
+          "text": "è",
+          "start": 41.82,
+          "end": 41.86
+        },
+        {
+          "text": "presa",
+          "start": 41.88,
+          "end": 42.1
+        },
+        {
+          "text": "a",
+          "start": 42.14,
+          "end": 42.18
+        },
+        {
+          "text": "caso?",
+          "start": 42.22,
+          "end": 42.48
+        }
+      ]
+    },
+    {
+      "start": 43.2,
+      "end": 46.201,
+      "text": "La risposta si legge dal vettore di un token messo all'inizio,",
+      "words": [
+        {
+          "text": "La",
+          "start": 43.2,
+          "end": 43.26
+        },
+        {
+          "text": "risposta",
+          "start": 43.3,
+          "end": 43.72
+        },
+        {
+          "text": "si",
+          "start": 43.84,
+          "end": 43.92
+        },
+        {
+          "text": "legge",
+          "start": 43.98,
+          "end": 44.16
+        },
+        {
+          "text": "dal",
+          "start": 44.2,
+          "end": 44.32
+        },
+        {
+          "text": "vettore",
+          "start": 44.36,
+          "end": 44.72
+        },
+        {
+          "text": "di",
+          "start": 44.78,
+          "end": 44.82
+        },
+        {
+          "text": "un",
+          "start": 44.86,
+          "end": 44.96
+        },
+        {
+          "text": "token",
+          "start": 45.021,
+          "end": 45.361
+        },
+        {
+          "text": "messo",
+          "start": 45.461,
+          "end": 45.681
+        },
+        {
+          "text": "all'inizio,",
+          "start": 45.721,
+          "end": 46.201
+        }
+      ]
+    },
+    {
+      "start": 46.601,
+      "end": 47.301,
+      "text": "CLS.",
+      "words": [
+        {
+          "text": "CLS.",
+          "start": 46.601,
+          "end": 47.301
+        }
+      ]
+    },
+    {
+      "start": 48.161,
+      "end": 50.861,
+      "text": "Così quel vettore impara a riassumere l'intera sequenza.",
+      "words": [
+        {
+          "text": "Così",
+          "start": 48.161,
+          "end": 48.341
+        },
+        {
+          "text": "quel",
+          "start": 48.441,
+          "end": 48.601
+        },
+        {
+          "text": "vettore",
+          "start": 48.601,
+          "end": 48.901
+        },
+        {
+          "text": "impara",
+          "start": 48.961,
+          "end": 49.281
+        },
+        {
+          "text": "a",
+          "start": 49.321,
+          "end": 49.361
+        },
+        {
+          "text": "riassumere",
+          "start": 49.421,
+          "end": 49.941
+        },
+        {
+          "text": "l'intera",
+          "start": 49.981,
+          "end": 50.361
+        },
+        {
+          "text": "sequenza.",
+          "start": 50.421,
+          "end": 50.861
+        }
+      ]
+    },
+    {
+      "start": 51.461,
+      "end": 52.761,
+      "text": "Lo useremo per classificare.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 51.461,
+          "end": 51.521
+        },
+        {
+          "text": "useremo",
+          "start": 51.581,
+          "end": 51.941
+        },
+        {
+          "text": "per",
+          "start": 52.081,
+          "end": 52.201
+        },
+        {
+          "text": "classificare.",
+          "start": 52.221,
+          "end": 52.761
+        }
+      ]
+    }
+  ]
+}

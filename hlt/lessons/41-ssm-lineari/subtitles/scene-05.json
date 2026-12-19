@@ -1,0 +1,755 @@
+{
+  "duration": 53.05,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 2.0,
+      "text": "Mettiamolo accanto a una rete ricorrente.",
+      "words": [
+        {
+          "text": "Mettiamolo",
+          "start": 0.06,
+          "end": 0.5
+        },
+        {
+          "text": "accanto",
+          "start": 0.54,
+          "end": 0.88
+        },
+        {
+          "text": "a",
+          "start": 0.92,
+          "end": 0.9600000000000001
+        },
+        {
+          "text": "una",
+          "start": 0.98,
+          "end": 1.1
+        },
+        {
+          "text": "rete",
+          "start": 1.16,
+          "end": 1.34
+        },
+        {
+          "text": "ricorrente.",
+          "start": 1.38,
+          "end": 2.0
+        }
+      ]
+    },
+    {
+      "start": 3.161,
+      "end": 6.961,
+      "text": "A barra fa il lavoro di U, ma è costruita per essere stabile.",
+      "words": [
+        {
+          "text": "A",
+          "start": 3.161,
+          "end": 3.201
+        },
+        {
+          "text": "barra",
+          "start": 3.301,
+          "end": 3.621
+        },
+        {
+          "text": "fa",
+          "start": 3.841,
+          "end": 3.921
+        },
+        {
+          "text": "il",
+          "start": 3.981,
+          "end": 4.041
+        },
+        {
+          "text": "lavoro",
+          "start": 4.081,
+          "end": 4.381
+        },
+        {
+          "text": "di",
+          "start": 4.441,
+          "end": 4.541
+        },
+        {
+          "text": "U,",
+          "start": 4.621,
+          "end": 4.6610000000000005
+        },
+        {
+          "text": "ma",
+          "start": 5.181,
+          "end": 5.261
+        },
+        {
+          "text": "è",
+          "start": 5.321,
+          "end": 5.361
+        },
+        {
+          "text": "costruita",
+          "start": 5.421,
+          "end": 5.961
+        },
+        {
+          "text": "per",
+          "start": 6.001,
+          "end": 6.121
+        },
+        {
+          "text": "essere",
+          "start": 6.161,
+          "end": 6.421
+        },
+        {
+          "text": "stabile.",
+          "start": 6.501,
+          "end": 6.961
+        }
+      ]
+    },
+    {
+      "start": 7.721,
+      "end": 10.002,
+      "text": "B e C sono ingresso e lettura.",
+      "words": [
+        {
+          "text": "B",
+          "start": 7.721,
+          "end": 7.761
+        },
+        {
+          "text": "e",
+          "start": 7.902,
+          "end": 7.942
+        },
+        {
+          "text": "C",
+          "start": 8.002,
+          "end": 8.042
+        },
+        {
+          "text": "sono",
+          "start": 8.322,
+          "end": 8.502
+        },
+        {
+          "text": "ingresso",
+          "start": 8.682,
+          "end": 9.242
+        },
+        {
+          "text": "e",
+          "start": 9.482,
+          "end": 9.522
+        },
+        {
+          "text": "lettura.",
+          "start": 9.582,
+          "end": 10.002
+        }
+      ]
+    },
+    {
+      "start": 10.802,
+      "end": 14.903,
+      "text": "La vera differenza è quello che manca: nessuna funzione non lineare.",
+      "words": [
+        {
+          "text": "La",
+          "start": 10.802,
+          "end": 10.862
+        },
+        {
+          "text": "vera",
+          "start": 10.902,
+          "end": 11.062
+        },
+        {
+          "text": "differenza",
+          "start": 11.102,
+          "end": 11.542
+        },
+        {
+          "text": "è",
+          "start": 11.562,
+          "end": 11.602
+        },
+        {
+          "text": "quello",
+          "start": 11.642,
+          "end": 11.862
+        },
+        {
+          "text": "che",
+          "start": 11.882,
+          "end": 11.962
+        },
+        {
+          "text": "manca:",
+          "start": 12.062,
+          "end": 12.442
+        },
+        {
+          "text": "nessuna",
+          "start": 12.962,
+          "end": 13.543
+        },
+        {
+          "text": "funzione",
+          "start": 13.603,
+          "end": 14.143
+        },
+        {
+          "text": "non",
+          "start": 14.243,
+          "end": 14.383
+        },
+        {
+          "text": "lineare.",
+          "start": 14.443,
+          "end": 14.903
+        }
+      ]
+    },
+    {
+      "start": 15.903,
+      "end": 19.564,
+      "text": "Nel mondo continuo la stabilità vuol dire stare a sinistra dell'asse.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 15.903,
+          "end": 16.043
+        },
+        {
+          "text": "mondo",
+          "start": 16.083,
+          "end": 16.263
+        },
+        {
+          "text": "continuo",
+          "start": 16.303,
+          "end": 16.783
+        },
+        {
+          "text": "la",
+          "start": 16.963,
+          "end": 17.023
+        },
+        {
+          "text": "stabilità",
+          "start": 17.083,
+          "end": 17.523
+        },
+        {
+          "text": "vuol",
+          "start": 17.623,
+          "end": 17.783
+        },
+        {
+          "text": "dire",
+          "start": 17.843,
+          "end": 18.063
+        },
+        {
+          "text": "stare",
+          "start": 18.143,
+          "end": 18.403
+        },
+        {
+          "text": "a",
+          "start": 18.444,
+          "end": 18.484
+        },
+        {
+          "text": "sinistra",
+          "start": 18.584,
+          "end": 18.984
+        },
+        {
+          "text": "dell'asse.",
+          "start": 19.044,
+          "end": 19.564
+        }
+      ]
+    },
+    {
+      "start": 20.124,
+      "end": 22.944,
+      "text": "In quello discreto, stare dentro il cerchio di raggio uno.",
+      "words": [
+        {
+          "text": "In",
+          "start": 20.124,
+          "end": 20.204
+        },
+        {
+          "text": "quello",
+          "start": 20.244,
+          "end": 20.444
+        },
+        {
+          "text": "discreto,",
+          "start": 20.484,
+          "end": 20.924
+        },
+        {
+          "text": "stare",
+          "start": 21.304,
+          "end": 21.544
+        },
+        {
+          "text": "dentro",
+          "start": 21.604,
+          "end": 21.864
+        },
+        {
+          "text": "il",
+          "start": 21.904,
+          "end": 21.964
+        },
+        {
+          "text": "cerchio",
+          "start": 22.004,
+          "end": 22.344
+        },
+        {
+          "text": "di",
+          "start": 22.384,
+          "end": 22.444
+        },
+        {
+          "text": "raggio",
+          "start": 22.484,
+          "end": 22.744
+        },
+        {
+          "text": "uno.",
+          "start": 22.744,
+          "end": 22.944
+        }
+      ]
+    },
+    {
+      "start": 23.604,
+      "end": 27.425,
+      "text": "In entrambi i casi, chi vuole ricordare a lungo si mette vicino al bordo,",
+      "words": [
+        {
+          "text": "In",
+          "start": 23.604,
+          "end": 23.685
+        },
+        {
+          "text": "entrambi",
+          "start": 23.725,
+          "end": 24.025
+        },
+        {
+          "text": "i",
+          "start": 24.045,
+          "end": 24.085
+        },
+        {
+          "text": "casi,",
+          "start": 24.105,
+          "end": 24.365
+        },
+        {
+          "text": "chi",
+          "start": 24.545,
+          "end": 24.645
+        },
+        {
+          "text": "vuole",
+          "start": 24.725,
+          "end": 24.905
+        },
+        {
+          "text": "ricordare",
+          "start": 24.945,
+          "end": 25.425
+        },
+        {
+          "text": "a",
+          "start": 25.485,
+          "end": 25.525
+        },
+        {
+          "text": "lungo",
+          "start": 25.605,
+          "end": 25.945
+        },
+        {
+          "text": "si",
+          "start": 26.025,
+          "end": 26.125
+        },
+        {
+          "text": "mette",
+          "start": 26.165,
+          "end": 26.425
+        },
+        {
+          "text": "vicino",
+          "start": 26.505,
+          "end": 26.865
+        },
+        {
+          "text": "al",
+          "start": 26.925,
+          "end": 27.005
+        },
+        {
+          "text": "bordo,",
+          "start": 27.065,
+          "end": 27.425
+        }
+      ]
+    },
+    {
+      "start": 27.925,
+      "end": 28.926,
+      "text": "senza superarlo.",
+      "words": [
+        {
+          "text": "senza",
+          "start": 27.925,
+          "end": 28.305
+        },
+        {
+          "text": "superarlo.",
+          "start": 28.365,
+          "end": 28.926
+        }
+      ]
+    },
+    {
+      "start": 29.946,
+      "end": 31.426,
+      "text": "E nota la divisione dei compiti:",
+      "words": [
+        {
+          "text": "E",
+          "start": 29.946,
+          "end": 29.986
+        },
+        {
+          "text": "nota",
+          "start": 30.146,
+          "end": 30.346
+        },
+        {
+          "text": "la",
+          "start": 30.386,
+          "end": 30.426
+        },
+        {
+          "text": "divisione",
+          "start": 30.466,
+          "end": 30.846
+        },
+        {
+          "text": "dei",
+          "start": 30.866,
+          "end": 30.966
+        },
+        {
+          "text": "compiti:",
+          "start": 31.006,
+          "end": 31.426
+        }
+      ]
+    },
+    {
+      "start": 31.986,
+      "end": 35.287,
+      "text": "ogni canale ha il proprio sistema e non parla con gli altri;",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 31.986,
+          "end": 32.166
+        },
+        {
+          "text": "canale",
+          "start": 32.226,
+          "end": 32.626
+        },
+        {
+          "text": "ha",
+          "start": 32.746,
+          "end": 32.806
+        },
+        {
+          "text": "il",
+          "start": 32.866,
+          "end": 32.926
+        },
+        {
+          "text": "proprio",
+          "start": 32.986,
+          "end": 33.286
+        },
+        {
+          "text": "sistema",
+          "start": 33.326,
+          "end": 33.806
+        },
+        {
+          "text": "e",
+          "start": 34.006,
+          "end": 34.046
+        },
+        {
+          "text": "non",
+          "start": 34.146,
+          "end": 34.287
+        },
+        {
+          "text": "parla",
+          "start": 34.387,
+          "end": 34.667
+        },
+        {
+          "text": "con",
+          "start": 34.707,
+          "end": 34.807
+        },
+        {
+          "text": "gli",
+          "start": 34.827,
+          "end": 34.947
+        },
+        {
+          "text": "altri;",
+          "start": 34.987,
+          "end": 35.287
+        }
+      ]
+    },
+    {
+      "start": 35.867,
+      "end": 38.187,
+      "text": "a mescolarli ci pensa lo strato dopo.",
+      "words": [
+        {
+          "text": "a",
+          "start": 35.867,
+          "end": 35.907
+        },
+        {
+          "text": "mescolarli",
+          "start": 35.987,
+          "end": 36.687
+        },
+        {
+          "text": "ci",
+          "start": 37.067,
+          "end": 37.147
+        },
+        {
+          "text": "pensa",
+          "start": 37.187,
+          "end": 37.487
+        },
+        {
+          "text": "lo",
+          "start": 37.547,
+          "end": 37.607
+        },
+        {
+          "text": "strato",
+          "start": 37.647,
+          "end": 37.927
+        },
+        {
+          "text": "dopo.",
+          "start": 37.967,
+          "end": 38.187
+        }
+      ]
+    },
+    {
+      "start": 38.707,
+      "end": 40.728,
+      "text": "Come attention ed emme elle pi.",
+      "words": [
+        {
+          "text": "Come",
+          "start": 38.707,
+          "end": 38.927
+        },
+        {
+          "text": "attention",
+          "start": 39.127,
+          "end": 39.708
+        },
+        {
+          "text": "ed",
+          "start": 40.028,
+          "end": 40.208
+        },
+        {
+          "text": "emme",
+          "start": 40.248,
+          "end": 40.388
+        },
+        {
+          "text": "elle",
+          "start": 40.408,
+          "end": 40.588
+        },
+        {
+          "text": "pi.",
+          "start": 40.648,
+          "end": 40.728
+        }
+      ]
+    },
+    {
+      "start": 42.108,
+      "end": 45.689,
+      "text": "Avevo promesso l'addestramento in parallelo, e non l'ho ancora mostrato.",
+      "words": [
+        {
+          "text": "Avevo",
+          "start": 42.108,
+          "end": 42.348
+        },
+        {
+          "text": "promesso",
+          "start": 42.388,
+          "end": 42.748
+        },
+        {
+          "text": "l'addestramento",
+          "start": 42.788,
+          "end": 43.448
+        },
+        {
+          "text": "in",
+          "start": 43.488,
+          "end": 43.548
+        },
+        {
+          "text": "parallelo,",
+          "start": 43.588,
+          "end": 44.188
+        },
+        {
+          "text": "e",
+          "start": 44.388,
+          "end": 44.428
+        },
+        {
+          "text": "non",
+          "start": 44.608,
+          "end": 44.729
+        },
+        {
+          "text": "l'ho",
+          "start": 44.769,
+          "end": 44.869
+        },
+        {
+          "text": "ancora",
+          "start": 44.889,
+          "end": 45.149
+        },
+        {
+          "text": "mostrato.",
+          "start": 45.209,
+          "end": 45.689
+        }
+      ]
+    },
+    {
+      "start": 46.389,
+      "end": 51.05,
+      "text": "Nel prossimo capitolo srotoliamo la ricorrenza, e viene fuori una vecchia conoscenza:",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 46.389,
+          "end": 46.529
+        },
+        {
+          "text": "prossimo",
+          "start": 46.549,
+          "end": 46.869
+        },
+        {
+          "text": "capitolo",
+          "start": 46.909,
+          "end": 47.289
+        },
+        {
+          "text": "srotoliamo",
+          "start": 47.509,
+          "end": 48.149
+        },
+        {
+          "text": "la",
+          "start": 48.209,
+          "end": 48.269
+        },
+        {
+          "text": "ricorrenza,",
+          "start": 48.309,
+          "end": 49.009
+        },
+        {
+          "text": "e",
+          "start": 49.309,
+          "end": 49.349
+        },
+        {
+          "text": "viene",
+          "start": 49.389,
+          "end": 49.569
+        },
+        {
+          "text": "fuori",
+          "start": 49.609,
+          "end": 49.849
+        },
+        {
+          "text": "una",
+          "start": 49.909,
+          "end": 50.01
+        },
+        {
+          "text": "vecchia",
+          "start": 50.09,
+          "end": 50.39
+        },
+        {
+          "text": "conoscenza:",
+          "start": 50.43,
+          "end": 51.05
+        }
+      ]
+    },
+    {
+      "start": 51.77,
+      "end": 52.55,
+      "text": "la convoluzione.",
+      "words": [
+        {
+          "text": "la",
+          "start": 51.77,
+          "end": 51.83
+        },
+        {
+          "text": "convoluzione.",
+          "start": 51.87,
+          "end": 52.55
+        }
+      ]
+    }
+  ]
+}

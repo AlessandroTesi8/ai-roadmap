@@ -1,0 +1,710 @@
+{
+  "duration": 49.43,
+  "segments": [
+    {
+      "start": 0.301,
+      "end": 1.801,
+      "text": "Mettiamo le due fasi a confronto.",
+      "words": [
+        {
+          "text": "Mettiamo",
+          "start": 0.301,
+          "end": 0.621
+        },
+        {
+          "text": "le",
+          "start": 0.661,
+          "end": 0.741
+        },
+        {
+          "text": "due",
+          "start": 0.781,
+          "end": 0.921
+        },
+        {
+          "text": "fasi",
+          "start": 0.961,
+          "end": 1.161
+        },
+        {
+          "text": "a",
+          "start": 1.201,
+          "end": 1.241
+        },
+        {
+          "text": "confronto.",
+          "start": 1.261,
+          "end": 1.801
+        }
+      ]
+    },
+    {
+      "start": 2.421,
+      "end": 5.902,
+      "text": "Testo qualsiasi contro coppie istruzione e risposta.",
+      "words": [
+        {
+          "text": "Testo",
+          "start": 2.421,
+          "end": 2.721
+        },
+        {
+          "text": "qualsiasi",
+          "start": 2.801,
+          "end": 3.501
+        },
+        {
+          "text": "contro",
+          "start": 3.941,
+          "end": 4.221
+        },
+        {
+          "text": "coppie",
+          "start": 4.281,
+          "end": 4.621
+        },
+        {
+          "text": "istruzione",
+          "start": 4.662,
+          "end": 5.302
+        },
+        {
+          "text": "e",
+          "start": 5.322,
+          "end": 5.362
+        },
+        {
+          "text": "risposta.",
+          "start": 5.382,
+          "end": 5.902
+        }
+      ]
+    },
+    {
+      "start": 6.722,
+      "end": 10.183,
+      "text": "La loss è la stessa, ma nel secondo caso solo sulla risposta.",
+      "words": [
+        {
+          "text": "La",
+          "start": 6.722,
+          "end": 6.782
+        },
+        {
+          "text": "loss",
+          "start": 6.842,
+          "end": 7.022
+        },
+        {
+          "text": "è",
+          "start": 7.082,
+          "end": 7.122
+        },
+        {
+          "text": "la",
+          "start": 7.142,
+          "end": 7.182
+        },
+        {
+          "text": "stessa,",
+          "start": 7.222,
+          "end": 7.542
+        },
+        {
+          "text": "ma",
+          "start": 8.042,
+          "end": 8.102
+        },
+        {
+          "text": "nel",
+          "start": 8.162,
+          "end": 8.282
+        },
+        {
+          "text": "secondo",
+          "start": 8.322,
+          "end": 8.602
+        },
+        {
+          "text": "caso",
+          "start": 8.622,
+          "end": 8.902
+        },
+        {
+          "text": "solo",
+          "start": 9.162,
+          "end": 9.382
+        },
+        {
+          "text": "sulla",
+          "start": 9.482,
+          "end": 9.682
+        },
+        {
+          "text": "risposta.",
+          "start": 9.722,
+          "end": 10.183
+        }
+      ]
+    },
+    {
+      "start": 10.963,
+      "end": 12.483,
+      "text": "Il primo si supervisiona da solo,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 10.963,
+          "end": 11.043
+        },
+        {
+          "text": "primo",
+          "start": 11.083,
+          "end": 11.303
+        },
+        {
+          "text": "si",
+          "start": 11.383,
+          "end": 11.463
+        },
+        {
+          "text": "supervisiona",
+          "start": 11.523,
+          "end": 12.103
+        },
+        {
+          "text": "da",
+          "start": 12.143,
+          "end": 12.203
+        },
+        {
+          "text": "solo,",
+          "start": 12.263,
+          "end": 12.483
+        }
+      ]
+    },
+    {
+      "start": 13.083,
+      "end": 15.584,
+      "text": "nel secondo qualcuno ha scritto che cosa andava detto.",
+      "words": [
+        {
+          "text": "nel",
+          "start": 13.083,
+          "end": 13.203
+        },
+        {
+          "text": "secondo",
+          "start": 13.243,
+          "end": 13.583
+        },
+        {
+          "text": "qualcuno",
+          "start": 13.623,
+          "end": 13.983
+        },
+        {
+          "text": "ha",
+          "start": 14.003,
+          "end": 14.063
+        },
+        {
+          "text": "scritto",
+          "start": 14.123,
+          "end": 14.563
+        },
+        {
+          "text": "che",
+          "start": 14.623,
+          "end": 14.703
+        },
+        {
+          "text": "cosa",
+          "start": 14.803,
+          "end": 15.003
+        },
+        {
+          "text": "andava",
+          "start": 15.023,
+          "end": 15.264
+        },
+        {
+          "text": "detto.",
+          "start": 15.304,
+          "end": 15.584
+        }
+      ]
+    },
+    {
+      "start": 16.564,
+      "end": 17.904,
+      "text": "E le quantità sono incomparabili.",
+      "words": [
+        {
+          "text": "E",
+          "start": 16.564,
+          "end": 16.604
+        },
+        {
+          "text": "le",
+          "start": 16.664,
+          "end": 16.724
+        },
+        {
+          "text": "quantità",
+          "start": 16.744,
+          "end": 17.044
+        },
+        {
+          "text": "sono",
+          "start": 17.104,
+          "end": 17.244
+        },
+        {
+          "text": "incomparabili.",
+          "start": 17.284,
+          "end": 17.904
+        }
+      ]
+    },
+    {
+      "start": 18.964,
+      "end": 20.645,
+      "text": "Resta un problema molto terra terra.",
+      "words": [
+        {
+          "text": "Resta",
+          "start": 18.964,
+          "end": 19.184
+        },
+        {
+          "text": "un",
+          "start": 19.204,
+          "end": 19.264
+        },
+        {
+          "text": "problema",
+          "start": 19.284,
+          "end": 19.604
+        },
+        {
+          "text": "molto",
+          "start": 19.764,
+          "end": 20.064
+        },
+        {
+          "text": "terra",
+          "start": 20.124,
+          "end": 20.325
+        },
+        {
+          "text": "terra.",
+          "start": 20.365,
+          "end": 20.645
+        }
+      ]
+    },
+    {
+      "start": 21.305,
+      "end": 22.545,
+      "text": "Anche se gli esempi sono pochi,",
+      "words": [
+        {
+          "text": "Anche",
+          "start": 21.305,
+          "end": 21.485
+        },
+        {
+          "text": "se",
+          "start": 21.525,
+          "end": 21.585
+        },
+        {
+          "text": "gli",
+          "start": 21.605,
+          "end": 21.685
+        },
+        {
+          "text": "esempi",
+          "start": 21.705,
+          "end": 21.965
+        },
+        {
+          "text": "sono",
+          "start": 22.005,
+          "end": 22.145
+        },
+        {
+          "text": "pochi,",
+          "start": 22.205,
+          "end": 22.545
+        }
+      ]
+    },
+    {
+      "start": 23.185,
+      "end": 25.345,
+      "text": "a ogni passo vuoi aggiornare tutti i pesi.",
+      "words": [
+        {
+          "text": "a",
+          "start": 23.185,
+          "end": 23.225
+        },
+        {
+          "text": "ogni",
+          "start": 23.265,
+          "end": 23.445
+        },
+        {
+          "text": "passo",
+          "start": 23.485,
+          "end": 23.785
+        },
+        {
+          "text": "vuoi",
+          "start": 23.825,
+          "end": 23.985
+        },
+        {
+          "text": "aggiornare",
+          "start": 24.025,
+          "end": 24.425
+        },
+        {
+          "text": "tutti",
+          "start": 24.565,
+          "end": 24.905
+        },
+        {
+          "text": "i",
+          "start": 24.965,
+          "end": 25.005
+        },
+        {
+          "text": "pesi.",
+          "start": 25.005,
+          "end": 25.345
+        }
+      ]
+    },
+    {
+      "start": 26.306,
+      "end": 31.467,
+      "text": "Con un modello piccolo, sette miliardi di parametri, servono centododici gigabyte:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 26.306,
+          "end": 26.406
+        },
+        {
+          "text": "un",
+          "start": 26.446,
+          "end": 26.486
+        },
+        {
+          "text": "modello",
+          "start": 26.526,
+          "end": 26.786
+        },
+        {
+          "text": "piccolo,",
+          "start": 26.826,
+          "end": 27.266
+        },
+        {
+          "text": "sette",
+          "start": 27.626,
+          "end": 27.886
+        },
+        {
+          "text": "miliardi",
+          "start": 27.926,
+          "end": 28.346
+        },
+        {
+          "text": "di",
+          "start": 28.386,
+          "end": 28.446
+        },
+        {
+          "text": "parametri,",
+          "start": 28.486,
+          "end": 29.006
+        },
+        {
+          "text": "servono",
+          "start": 29.466,
+          "end": 29.786
+        },
+        {
+          "text": "centododici",
+          "start": 29.946,
+          "end": 30.787
+        },
+        {
+          "text": "gigabyte:",
+          "start": 30.847,
+          "end": 31.467
+        }
+      ]
+    },
+    {
+      "start": 32.307,
+      "end": 35.607,
+      "text": "i pesi, i gradienti, e tutta la contabilità di Adam.",
+      "words": [
+        {
+          "text": "i",
+          "start": 32.307,
+          "end": 32.347
+        },
+        {
+          "text": "pesi,",
+          "start": 32.367,
+          "end": 32.687
+        },
+        {
+          "text": "i",
+          "start": 33.167,
+          "end": 33.207
+        },
+        {
+          "text": "gradienti,",
+          "start": 33.227,
+          "end": 33.787
+        },
+        {
+          "text": "e",
+          "start": 34.307,
+          "end": 34.347
+        },
+        {
+          "text": "tutta",
+          "start": 34.387,
+          "end": 34.607
+        },
+        {
+          "text": "la",
+          "start": 34.647,
+          "end": 34.687
+        },
+        {
+          "text": "contabilità",
+          "start": 34.727,
+          "end": 35.207
+        },
+        {
+          "text": "di",
+          "start": 35.247,
+          "end": 35.307
+        },
+        {
+          "text": "Adam.",
+          "start": 35.387,
+          "end": 35.607
+        }
+      ]
+    },
+    {
+      "start": 36.368,
+      "end": 39.188,
+      "text": "Non ci sta nemmeno in una buona scheda da data center.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 36.368,
+          "end": 36.488
+        },
+        {
+          "text": "ci",
+          "start": 36.528,
+          "end": 36.628
+        },
+        {
+          "text": "sta",
+          "start": 36.688,
+          "end": 36.788
+        },
+        {
+          "text": "nemmeno",
+          "start": 36.908,
+          "end": 37.428
+        },
+        {
+          "text": "in",
+          "start": 37.468,
+          "end": 37.548
+        },
+        {
+          "text": "una",
+          "start": 37.568,
+          "end": 37.688
+        },
+        {
+          "text": "buona",
+          "start": 37.768,
+          "end": 37.968
+        },
+        {
+          "text": "scheda",
+          "start": 38.048,
+          "end": 38.328
+        },
+        {
+          "text": "da",
+          "start": 38.388,
+          "end": 38.448
+        },
+        {
+          "text": "data",
+          "start": 38.528,
+          "end": 38.708
+        },
+        {
+          "text": "center.",
+          "start": 38.768,
+          "end": 39.188
+        }
+      ]
+    },
+    {
+      "start": 40.128,
+      "end": 42.249,
+      "text": "Uno studente con un portatile dovrebbe rinunciare.",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 40.128,
+          "end": 40.248
+        },
+        {
+          "text": "studente",
+          "start": 40.268,
+          "end": 40.628
+        },
+        {
+          "text": "con",
+          "start": 40.648,
+          "end": 40.748
+        },
+        {
+          "text": "un",
+          "start": 40.768,
+          "end": 40.828
+        },
+        {
+          "text": "portatile",
+          "start": 40.848,
+          "end": 41.329
+        },
+        {
+          "text": "dovrebbe",
+          "start": 41.469,
+          "end": 41.749
+        },
+        {
+          "text": "rinunciare.",
+          "start": 41.789,
+          "end": 42.249
+        }
+      ]
+    },
+    {
+      "start": 43.189,
+      "end": 45.089,
+      "text": "O trovare un trucco di algebra lineare.",
+      "words": [
+        {
+          "text": "O",
+          "start": 43.189,
+          "end": 43.229
+        },
+        {
+          "text": "trovare",
+          "start": 43.309,
+          "end": 43.629
+        },
+        {
+          "text": "un",
+          "start": 43.689,
+          "end": 43.749
+        },
+        {
+          "text": "trucco",
+          "start": 43.809,
+          "end": 44.089
+        },
+        {
+          "text": "di",
+          "start": 44.149,
+          "end": 44.189
+        },
+        {
+          "text": "algebra",
+          "start": 44.269,
+          "end": 44.609
+        },
+        {
+          "text": "lineare.",
+          "start": 44.669,
+          "end": 45.089
+        }
+      ]
+    },
+    {
+      "start": 45.889,
+      "end": 48.93,
+      "text": "Esiste, si chiama LoRA, ed è il prossimo capitolo.",
+      "words": [
+        {
+          "text": "Esiste,",
+          "start": 45.889,
+          "end": 46.409
+        },
+        {
+          "text": "si",
+          "start": 46.83,
+          "end": 46.89
+        },
+        {
+          "text": "chiama",
+          "start": 46.93,
+          "end": 47.13
+        },
+        {
+          "text": "LoRA,",
+          "start": 47.31,
+          "end": 47.63
+        },
+        {
+          "text": "ed",
+          "start": 47.97,
+          "end": 48.05
+        },
+        {
+          "text": "è",
+          "start": 48.07,
+          "end": 48.11
+        },
+        {
+          "text": "il",
+          "start": 48.13,
+          "end": 48.19
+        },
+        {
+          "text": "prossimo",
+          "start": 48.23,
+          "end": 48.53
+        },
+        {
+          "text": "capitolo.",
+          "start": 48.57,
+          "end": 48.93
+        }
+      ]
+    }
+  ]
+}

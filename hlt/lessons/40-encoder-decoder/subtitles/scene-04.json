@@ -1,0 +1,779 @@
+{
+  "duration": 51.29,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.301,
+      "text": "Se l'attention funziona così bene, a che serve la ricorrenza?",
+      "words": [
+        {
+          "text": "Se",
+          "start": 0.08,
+          "end": 0.14
+        },
+        {
+          "text": "l'attention",
+          "start": 0.22,
+          "end": 0.74
+        },
+        {
+          "text": "funziona",
+          "start": 0.78,
+          "end": 1.16
+        },
+        {
+          "text": "così",
+          "start": 1.22,
+          "end": 1.38
+        },
+        {
+          "text": "bene,",
+          "start": 1.44,
+          "end": 1.68
+        },
+        {
+          "text": "a",
+          "start": 2.08,
+          "end": 2.12
+        },
+        {
+          "text": "che",
+          "start": 2.16,
+          "end": 2.24
+        },
+        {
+          "text": "serve",
+          "start": 2.34,
+          "end": 2.641
+        },
+        {
+          "text": "la",
+          "start": 2.681,
+          "end": 2.721
+        },
+        {
+          "text": "ricorrenza?",
+          "start": 2.761,
+          "end": 3.301
+        }
+      ]
+    },
+    {
+      "start": 4.341,
+      "end": 7.121,
+      "text": "La risposta del duemiladiciassette è stata: a niente.",
+      "words": [
+        {
+          "text": "La",
+          "start": 4.341,
+          "end": 4.401
+        },
+        {
+          "text": "risposta",
+          "start": 4.441,
+          "end": 4.801
+        },
+        {
+          "text": "del",
+          "start": 4.821,
+          "end": 4.941
+        },
+        {
+          "text": "duemiladiciassette",
+          "start": 4.961,
+          "end": 5.701
+        },
+        {
+          "text": "è",
+          "start": 5.741,
+          "end": 5.781
+        },
+        {
+          "text": "stata:",
+          "start": 5.801,
+          "end": 6.101
+        },
+        {
+          "text": "a",
+          "start": 6.601,
+          "end": 6.641
+        },
+        {
+          "text": "niente.",
+          "start": 6.741,
+          "end": 7.121
+        }
+      ]
+    },
+    {
+      "start": 7.661,
+      "end": 8.662,
+      "text": "Ed è nato il transformer.",
+      "words": [
+        {
+          "text": "Ed",
+          "start": 7.661,
+          "end": 7.762
+        },
+        {
+          "text": "è",
+          "start": 7.782,
+          "end": 7.822
+        },
+        {
+          "text": "nato",
+          "start": 7.862,
+          "end": 8.022
+        },
+        {
+          "text": "il",
+          "start": 8.062,
+          "end": 8.122
+        },
+        {
+          "text": "transformer.",
+          "start": 8.142,
+          "end": 8.662
+        }
+      ]
+    },
+    {
+      "start": 9.322,
+      "end": 11.502,
+      "text": "Ma è uno scambio, non una vittoria gratis.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 9.322,
+          "end": 9.382
+        },
+        {
+          "text": "è",
+          "start": 9.522,
+          "end": 9.562
+        },
+        {
+          "text": "uno",
+          "start": 9.622,
+          "end": 9.722
+        },
+        {
+          "text": "scambio,",
+          "start": 9.762,
+          "end": 10.122
+        },
+        {
+          "text": "non",
+          "start": 10.502,
+          "end": 10.642
+        },
+        {
+          "text": "una",
+          "start": 10.682,
+          "end": 10.782
+        },
+        {
+          "text": "vittoria",
+          "start": 10.822,
+          "end": 11.102
+        },
+        {
+          "text": "gratis.",
+          "start": 11.142,
+          "end": 11.502
+        }
+      ]
+    },
+    {
+      "start": 12.302,
+      "end": 15.523,
+      "text": "Il transformer si addestra in parallelo, e questo ha deciso la gara.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 12.302,
+          "end": 12.382
+        },
+        {
+          "text": "transformer",
+          "start": 12.402,
+          "end": 12.862
+        },
+        {
+          "text": "si",
+          "start": 12.902,
+          "end": 12.963
+        },
+        {
+          "text": "addestra",
+          "start": 13.003,
+          "end": 13.303
+        },
+        {
+          "text": "in",
+          "start": 13.363,
+          "end": 13.423
+        },
+        {
+          "text": "parallelo,",
+          "start": 13.443,
+          "end": 13.963
+        },
+        {
+          "text": "e",
+          "start": 14.423,
+          "end": 14.463
+        },
+        {
+          "text": "questo",
+          "start": 14.503,
+          "end": 14.743
+        },
+        {
+          "text": "ha",
+          "start": 14.783,
+          "end": 14.823
+        },
+        {
+          "text": "deciso",
+          "start": 14.883,
+          "end": 15.143
+        },
+        {
+          "text": "la",
+          "start": 15.183,
+          "end": 15.243
+        },
+        {
+          "text": "gara.",
+          "start": 15.283,
+          "end": 15.523
+        }
+      ]
+    },
+    {
+      "start": 16.403,
+      "end": 19.524,
+      "text": "Però quando genera si porta dietro tutto il passato,",
+      "words": [
+        {
+          "text": "Però",
+          "start": 16.403,
+          "end": 16.523
+        },
+        {
+          "text": "quando",
+          "start": 16.643,
+          "end": 16.943
+        },
+        {
+          "text": "genera",
+          "start": 17.023,
+          "end": 17.443
+        },
+        {
+          "text": "si",
+          "start": 17.763,
+          "end": 17.823
+        },
+        {
+          "text": "porta",
+          "start": 17.863,
+          "end": 18.084
+        },
+        {
+          "text": "dietro",
+          "start": 18.124,
+          "end": 18.364
+        },
+        {
+          "text": "tutto",
+          "start": 18.524,
+          "end": 18.824
+        },
+        {
+          "text": "il",
+          "start": 18.884,
+          "end": 18.944
+        },
+        {
+          "text": "passato,",
+          "start": 19.004,
+          "end": 19.524
+        }
+      ]
+    },
+    {
+      "start": 19.884,
+      "end": 20.724,
+      "text": "e la memoria cresce.",
+      "words": [
+        {
+          "text": "e",
+          "start": 19.884,
+          "end": 19.924
+        },
+        {
+          "text": "la",
+          "start": 19.964,
+          "end": 20.024
+        },
+        {
+          "text": "memoria",
+          "start": 20.044,
+          "end": 20.344
+        },
+        {
+          "text": "cresce.",
+          "start": 20.384,
+          "end": 20.724
+        }
+      ]
+    },
+    {
+      "start": 21.764,
+      "end": 24.345,
+      "text": "La rete ricorrente ha uno stato di dimensione fissa,",
+      "words": [
+        {
+          "text": "La",
+          "start": 21.764,
+          "end": 21.824
+        },
+        {
+          "text": "rete",
+          "start": 21.864,
+          "end": 22.024
+        },
+        {
+          "text": "ricorrente",
+          "start": 22.064,
+          "end": 22.524
+        },
+        {
+          "text": "ha",
+          "start": 22.844,
+          "end": 22.904
+        },
+        {
+          "text": "uno",
+          "start": 22.984,
+          "end": 23.104
+        },
+        {
+          "text": "stato",
+          "start": 23.144,
+          "end": 23.405
+        },
+        {
+          "text": "di",
+          "start": 23.445,
+          "end": 23.505
+        },
+        {
+          "text": "dimensione",
+          "start": 23.525,
+          "end": 23.945
+        },
+        {
+          "text": "fissa,",
+          "start": 23.985,
+          "end": 24.345
+        }
+      ]
+    },
+    {
+      "start": 24.645,
+      "end": 25.305,
+      "text": "per sempre.",
+      "words": [
+        {
+          "text": "per",
+          "start": 24.645,
+          "end": 24.785
+        },
+        {
+          "text": "sempre.",
+          "start": 24.905,
+          "end": 25.305
+        }
+      ]
+    },
+    {
+      "start": 26.185,
+      "end": 28.105,
+      "text": "Costo lineare contro quadratico.",
+      "words": [
+        {
+          "text": "Costo",
+          "start": 26.185,
+          "end": 26.465
+        },
+        {
+          "text": "lineare",
+          "start": 26.565,
+          "end": 27.065
+        },
+        {
+          "text": "contro",
+          "start": 27.265,
+          "end": 27.545
+        },
+        {
+          "text": "quadratico.",
+          "start": 27.585,
+          "end": 28.105
+        }
+      ]
+    },
+    {
+      "start": 29.246,
+      "end": 33.266,
+      "text": "In cambio, il transformer ritrova ogni parola esatta, l'altra ha un riassunto.",
+      "words": [
+        {
+          "text": "In",
+          "start": 29.246,
+          "end": 29.326
+        },
+        {
+          "text": "cambio,",
+          "start": 29.366,
+          "end": 29.606
+        },
+        {
+          "text": "il",
+          "start": 29.626,
+          "end": 29.686
+        },
+        {
+          "text": "transformer",
+          "start": 29.706,
+          "end": 30.206
+        },
+        {
+          "text": "ritrova",
+          "start": 30.366,
+          "end": 30.686
+        },
+        {
+          "text": "ogni",
+          "start": 30.866,
+          "end": 31.146
+        },
+        {
+          "text": "parola",
+          "start": 31.206,
+          "end": 31.466
+        },
+        {
+          "text": "esatta,",
+          "start": 31.486,
+          "end": 31.846
+        },
+        {
+          "text": "l'altra",
+          "start": 32.346,
+          "end": 32.586
+        },
+        {
+          "text": "ha",
+          "start": 32.606,
+          "end": 32.686
+        },
+        {
+          "text": "un",
+          "start": 32.706,
+          "end": 32.786
+        },
+        {
+          "text": "riassunto.",
+          "start": 32.806,
+          "end": 33.266
+        }
+      ]
+    },
+    {
+      "start": 34.467,
+      "end": 36.327,
+      "text": "Una curiosità che a Pisa si studia da anni.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 34.467,
+          "end": 34.587
+        },
+        {
+          "text": "curiosità",
+          "start": 34.627,
+          "end": 35.007
+        },
+        {
+          "text": "che",
+          "start": 35.167,
+          "end": 35.227
+        },
+        {
+          "text": "a",
+          "start": 35.247,
+          "end": 35.287
+        },
+        {
+          "text": "Pisa",
+          "start": 35.327,
+          "end": 35.507
+        },
+        {
+          "text": "si",
+          "start": 35.567,
+          "end": 35.627
+        },
+        {
+          "text": "studia",
+          "start": 35.687,
+          "end": 35.947
+        },
+        {
+          "text": "da",
+          "start": 35.987,
+          "end": 36.047
+        },
+        {
+          "text": "anni.",
+          "start": 36.107,
+          "end": 36.327
+        }
+      ]
+    },
+    {
+      "start": 37.087,
+      "end": 39.648,
+      "text": "E se i pesi ricorrenti non li addestrassi affatto?",
+      "words": [
+        {
+          "text": "E",
+          "start": 37.087,
+          "end": 37.127
+        },
+        {
+          "text": "se",
+          "start": 37.267,
+          "end": 37.347
+        },
+        {
+          "text": "i",
+          "start": 37.407,
+          "end": 37.447
+        },
+        {
+          "text": "pesi",
+          "start": 37.447,
+          "end": 37.647
+        },
+        {
+          "text": "ricorrenti",
+          "start": 37.707,
+          "end": 38.267
+        },
+        {
+          "text": "non",
+          "start": 38.327,
+          "end": 38.447
+        },
+        {
+          "text": "li",
+          "start": 38.487,
+          "end": 38.547
+        },
+        {
+          "text": "addestrassi",
+          "start": 38.587,
+          "end": 39.068
+        },
+        {
+          "text": "affatto?",
+          "start": 39.128,
+          "end": 39.648
+        }
+      ]
+    },
+    {
+      "start": 40.208,
+      "end": 44.129,
+      "text": "Li scegli a caso, con una scala giusta, e impari solo l'ultimo strato,",
+      "words": [
+        {
+          "text": "Li",
+          "start": 40.208,
+          "end": 40.268
+        },
+        {
+          "text": "scegli",
+          "start": 40.308,
+          "end": 40.568
+        },
+        {
+          "text": "a",
+          "start": 40.608,
+          "end": 40.648
+        },
+        {
+          "text": "caso,",
+          "start": 40.688,
+          "end": 41.068
+        },
+        {
+          "text": "con",
+          "start": 41.328,
+          "end": 41.428
+        },
+        {
+          "text": "una",
+          "start": 41.448,
+          "end": 41.568
+        },
+        {
+          "text": "scala",
+          "start": 41.588,
+          "end": 41.808
+        },
+        {
+          "text": "giusta,",
+          "start": 41.848,
+          "end": 42.168
+        },
+        {
+          "text": "e",
+          "start": 42.628,
+          "end": 42.668
+        },
+        {
+          "text": "impari",
+          "start": 42.708,
+          "end": 42.968
+        },
+        {
+          "text": "solo",
+          "start": 43.108,
+          "end": 43.348
+        },
+        {
+          "text": "l'ultimo",
+          "start": 43.388,
+          "end": 43.708
+        },
+        {
+          "text": "strato,",
+          "start": 43.768,
+          "end": 44.129
+        }
+      ]
+    },
+    {
+      "start": 44.729,
+      "end": 45.929,
+      "text": "con una regressione lineare.",
+      "words": [
+        {
+          "text": "con",
+          "start": 44.729,
+          "end": 44.829
+        },
+        {
+          "text": "una",
+          "start": 44.849,
+          "end": 44.969
+        },
+        {
+          "text": "regressione",
+          "start": 45.049,
+          "end": 45.469
+        },
+        {
+          "text": "lineare.",
+          "start": 45.529,
+          "end": 45.929
+        }
+      ]
+    },
+    {
+      "start": 46.549,
+      "end": 48.169,
+      "text": "Sembra assurdo, e funziona.",
+      "words": [
+        {
+          "text": "Sembra",
+          "start": 46.549,
+          "end": 46.769
+        },
+        {
+          "text": "assurdo,",
+          "start": 46.789,
+          "end": 47.169
+        },
+        {
+          "text": "e",
+          "start": 47.609,
+          "end": 47.649
+        },
+        {
+          "text": "funziona.",
+          "start": 47.729,
+          "end": 48.169
+        }
+      ]
+    },
+    {
+      "start": 48.749,
+      "end": 50.79,
+      "text": "Qualcuno ci ha provato persino con un secchio d'acqua.",
+      "words": [
+        {
+          "text": "Qualcuno",
+          "start": 48.749,
+          "end": 49.069
+        },
+        {
+          "text": "ci",
+          "start": 49.11,
+          "end": 49.17
+        },
+        {
+          "text": "ha",
+          "start": 49.17,
+          "end": 49.21
+        },
+        {
+          "text": "provato",
+          "start": 49.25,
+          "end": 49.51
+        },
+        {
+          "text": "persino",
+          "start": 49.57,
+          "end": 49.97
+        },
+        {
+          "text": "con",
+          "start": 50.01,
+          "end": 50.11
+        },
+        {
+          "text": "un",
+          "start": 50.13,
+          "end": 50.21
+        },
+        {
+          "text": "secchio",
+          "start": 50.25,
+          "end": 50.47
+        },
+        {
+          "text": "d'acqua.",
+          "start": 50.49,
+          "end": 50.79
+        }
+      ]
+    }
+  ]
+}

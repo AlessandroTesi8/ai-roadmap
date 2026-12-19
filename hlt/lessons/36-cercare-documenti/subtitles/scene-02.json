@@ -1,0 +1,780 @@
+{
+  "duration": 53.248,
+  "segments": [
+    {
+      "start": 0.604,
+      "end": 3.684,
+      "text": "Il punto di partenza lo conosci: tf-idf.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.604,
+          "end": 0.664
+        },
+        {
+          "text": "punto",
+          "start": 0.704,
+          "end": 0.944
+        },
+        {
+          "text": "di",
+          "start": 0.984,
+          "end": 1.044
+        },
+        {
+          "text": "partenza",
+          "start": 1.064,
+          "end": 1.504
+        },
+        {
+          "text": "lo",
+          "start": 1.704,
+          "end": 1.784
+        },
+        {
+          "text": "conosci:",
+          "start": 1.824,
+          "end": 2.284
+        },
+        {
+          "text": "tf-idf.",
+          "start": 2.704,
+          "end": 3.684
+        }
+      ]
+    },
+    {
+      "start": 4.384,
+      "end": 7.505,
+      "text": "Ogni documento è un lungo vettore, quasi tutto di zeri,",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 4.384,
+          "end": 4.524
+        },
+        {
+          "text": "documento",
+          "start": 4.564,
+          "end": 5.024
+        },
+        {
+          "text": "è",
+          "start": 5.284,
+          "end": 5.324
+        },
+        {
+          "text": "un",
+          "start": 5.404,
+          "end": 5.484
+        },
+        {
+          "text": "lungo",
+          "start": 5.544,
+          "end": 5.864
+        },
+        {
+          "text": "vettore,",
+          "start": 5.924,
+          "end": 6.445
+        },
+        {
+          "text": "quasi",
+          "start": 6.545,
+          "end": 6.765
+        },
+        {
+          "text": "tutto",
+          "start": 6.805,
+          "end": 7.025
+        },
+        {
+          "text": "di",
+          "start": 7.065,
+          "end": 7.125
+        },
+        {
+          "text": "zeri,",
+          "start": 7.225,
+          "end": 7.505
+        }
+      ]
+    },
+    {
+      "start": 7.905,
+      "end": 10.145,
+      "text": "e si confronta con la domanda usando il coseno.",
+      "words": [
+        {
+          "text": "e",
+          "start": 7.905,
+          "end": 7.945
+        },
+        {
+          "text": "si",
+          "start": 8.025,
+          "end": 8.105
+        },
+        {
+          "text": "confronta",
+          "start": 8.145,
+          "end": 8.565
+        },
+        {
+          "text": "con",
+          "start": 8.605,
+          "end": 8.705
+        },
+        {
+          "text": "la",
+          "start": 8.745,
+          "end": 8.785
+        },
+        {
+          "text": "domanda",
+          "start": 8.825,
+          "end": 9.185
+        },
+        {
+          "text": "usando",
+          "start": 9.305,
+          "end": 9.625
+        },
+        {
+          "text": "il",
+          "start": 9.645,
+          "end": 9.705
+        },
+        {
+          "text": "coseno.",
+          "start": 9.745,
+          "end": 10.145
+        }
+      ]
+    },
+    {
+      "start": 11.185,
+      "end": 13.165,
+      "text": "Nei motori di ricerca se ne usa una variante,",
+      "words": [
+        {
+          "text": "Nei",
+          "start": 11.185,
+          "end": 11.305
+        },
+        {
+          "text": "motori",
+          "start": 11.345,
+          "end": 11.585
+        },
+        {
+          "text": "di",
+          "start": 11.625,
+          "end": 11.685
+        },
+        {
+          "text": "ricerca",
+          "start": 11.725,
+          "end": 12.065
+        },
+        {
+          "text": "se",
+          "start": 12.145,
+          "end": 12.225
+        },
+        {
+          "text": "ne",
+          "start": 12.265,
+          "end": 12.325
+        },
+        {
+          "text": "usa",
+          "start": 12.365,
+          "end": 12.485
+        },
+        {
+          "text": "una",
+          "start": 12.525,
+          "end": 12.625
+        },
+        {
+          "text": "variante,",
+          "start": 12.665,
+          "end": 13.165
+        }
+      ]
+    },
+    {
+      "start": 13.825,
+      "end": 14.125,
+      "text": "BM25.",
+      "words": [
+        {
+          "text": "BM25.",
+          "start": 13.825,
+          "end": 14.125
+        }
+      ]
+    },
+    {
+      "start": 15.685,
+      "end": 19.025,
+      "text": "A sinistra c'è l'idf di sempre: le parole rare pesano di più.",
+      "words": [
+        {
+          "text": "A",
+          "start": 15.685,
+          "end": 15.725
+        },
+        {
+          "text": "sinistra",
+          "start": 15.765,
+          "end": 16.105
+        },
+        {
+          "text": "c'è",
+          "start": 16.305,
+          "end": 16.385
+        },
+        {
+          "text": "l'idf",
+          "start": 16.465,
+          "end": 16.805
+        },
+        {
+          "text": "di",
+          "start": 16.905,
+          "end": 16.965
+        },
+        {
+          "text": "sempre:",
+          "start": 17.005,
+          "end": 17.345
+        },
+        {
+          "text": "le",
+          "start": 17.765,
+          "end": 17.825
+        },
+        {
+          "text": "parole",
+          "start": 17.865,
+          "end": 18.125
+        },
+        {
+          "text": "rare",
+          "start": 18.165,
+          "end": 18.405
+        },
+        {
+          "text": "pesano",
+          "start": 18.505,
+          "end": 18.765
+        },
+        {
+          "text": "di",
+          "start": 18.805,
+          "end": 18.865
+        },
+        {
+          "text": "più.",
+          "start": 18.905,
+          "end": 19.025
+        }
+      ]
+    },
+    {
+      "start": 19.905,
+      "end": 23.726,
+      "text": "A destra, il conteggio passa per una frazione, che non supera mai uno.",
+      "words": [
+        {
+          "text": "A",
+          "start": 19.905,
+          "end": 19.945
+        },
+        {
+          "text": "destra,",
+          "start": 19.965,
+          "end": 20.285
+        },
+        {
+          "text": "il",
+          "start": 20.405,
+          "end": 20.485
+        },
+        {
+          "text": "conteggio",
+          "start": 20.565,
+          "end": 21.166
+        },
+        {
+          "text": "passa",
+          "start": 21.226,
+          "end": 21.486
+        },
+        {
+          "text": "per",
+          "start": 21.526,
+          "end": 21.646
+        },
+        {
+          "text": "una",
+          "start": 21.666,
+          "end": 21.766
+        },
+        {
+          "text": "frazione,",
+          "start": 21.826,
+          "end": 22.406
+        },
+        {
+          "text": "che",
+          "start": 22.646,
+          "end": 22.726
+        },
+        {
+          "text": "non",
+          "start": 22.806,
+          "end": 22.926
+        },
+        {
+          "text": "supera",
+          "start": 22.946,
+          "end": 23.226
+        },
+        {
+          "text": "mai",
+          "start": 23.286,
+          "end": 23.446
+        },
+        {
+          "text": "uno.",
+          "start": 23.546,
+          "end": 23.726
+        }
+      ]
+    },
+    {
+      "start": 24.486,
+      "end": 26.086,
+      "text": "Il senso è la saturazione.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 24.486,
+          "end": 24.566
+        },
+        {
+          "text": "senso",
+          "start": 24.626,
+          "end": 24.946
+        },
+        {
+          "text": "è",
+          "start": 25.066,
+          "end": 25.106
+        },
+        {
+          "text": "la",
+          "start": 25.146,
+          "end": 25.206
+        },
+        {
+          "text": "saturazione.",
+          "start": 25.306,
+          "end": 26.086
+        }
+      ]
+    },
+    {
+      "start": 26.626,
+      "end": 29.586,
+      "text": "Se un documento dice sweet una volta, è interessante.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 26.626,
+          "end": 26.686
+        },
+        {
+          "text": "un",
+          "start": 26.726,
+          "end": 26.786
+        },
+        {
+          "text": "documento",
+          "start": 26.806,
+          "end": 27.186
+        },
+        {
+          "text": "dice",
+          "start": 27.226,
+          "end": 27.406
+        },
+        {
+          "text": "sweet",
+          "start": 27.486,
+          "end": 27.766
+        },
+        {
+          "text": "una",
+          "start": 27.966,
+          "end": 28.106
+        },
+        {
+          "text": "volta,",
+          "start": 28.166,
+          "end": 28.546
+        },
+        {
+          "text": "è",
+          "start": 28.866,
+          "end": 28.906
+        },
+        {
+          "text": "interessante.",
+          "start": 28.966,
+          "end": 29.586
+        }
+      ]
+    },
+    {
+      "start": 30.086,
+      "end": 33.646,
+      "text": "Se lo dice dieci volte, non è dieci volte più interessante.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 30.086,
+          "end": 30.146
+        },
+        {
+          "text": "lo",
+          "start": 30.186,
+          "end": 30.246
+        },
+        {
+          "text": "dice",
+          "start": 30.286,
+          "end": 30.466
+        },
+        {
+          "text": "dieci",
+          "start": 30.566,
+          "end": 30.986
+        },
+        {
+          "text": "volte,",
+          "start": 31.026,
+          "end": 31.466
+        },
+        {
+          "text": "non",
+          "start": 31.726,
+          "end": 31.866
+        },
+        {
+          "text": "è",
+          "start": 31.906,
+          "end": 31.946
+        },
+        {
+          "text": "dieci",
+          "start": 32.086,
+          "end": 32.506
+        },
+        {
+          "text": "volte",
+          "start": 32.566,
+          "end": 32.846
+        },
+        {
+          "text": "più",
+          "start": 32.866,
+          "end": 32.946
+        },
+        {
+          "text": "interessante.",
+          "start": 32.986,
+          "end": 33.646
+        }
+      ]
+    },
+    {
+      "start": 34.546,
+      "end": 36.627,
+      "text": "K decide quanto in fretta ci si stanca.",
+      "words": [
+        {
+          "text": "K",
+          "start": 34.546,
+          "end": 34.586
+        },
+        {
+          "text": "decide",
+          "start": 34.826,
+          "end": 35.146
+        },
+        {
+          "text": "quanto",
+          "start": 35.186,
+          "end": 35.546
+        },
+        {
+          "text": "in",
+          "start": 35.606,
+          "end": 35.667
+        },
+        {
+          "text": "fretta",
+          "start": 35.707,
+          "end": 35.947
+        },
+        {
+          "text": "ci",
+          "start": 35.987,
+          "end": 36.067
+        },
+        {
+          "text": "si",
+          "start": 36.107,
+          "end": 36.187
+        },
+        {
+          "text": "stanca.",
+          "start": 36.227,
+          "end": 36.627
+        }
+      ]
+    },
+    {
+      "start": 37.307,
+      "end": 41.367,
+      "text": "B corregge la lunghezza: in un testo corto la stessa parola vale di più.",
+      "words": [
+        {
+          "text": "B",
+          "start": 37.307,
+          "end": 37.347
+        },
+        {
+          "text": "corregge",
+          "start": 37.627,
+          "end": 37.987
+        },
+        {
+          "text": "la",
+          "start": 38.027,
+          "end": 38.087
+        },
+        {
+          "text": "lunghezza:",
+          "start": 38.147,
+          "end": 38.627
+        },
+        {
+          "text": "in",
+          "start": 39.107,
+          "end": 39.187
+        },
+        {
+          "text": "un",
+          "start": 39.227,
+          "end": 39.287
+        },
+        {
+          "text": "testo",
+          "start": 39.327,
+          "end": 39.587
+        },
+        {
+          "text": "corto",
+          "start": 39.647,
+          "end": 40.027
+        },
+        {
+          "text": "la",
+          "start": 40.107,
+          "end": 40.167
+        },
+        {
+          "text": "stessa",
+          "start": 40.207,
+          "end": 40.447
+        },
+        {
+          "text": "parola",
+          "start": 40.487,
+          "end": 40.807
+        },
+        {
+          "text": "vale",
+          "start": 40.967,
+          "end": 41.127
+        },
+        {
+          "text": "di",
+          "start": 41.167,
+          "end": 41.227
+        },
+        {
+          "text": "più.",
+          "start": 41.267,
+          "end": 41.367
+        }
+      ]
+    },
+    {
+      "start": 42.447,
+      "end": 46.807,
+      "text": "Sulla nostra mini collezione l'ordine resta lo stesso, ma guarda le distanze.",
+      "words": [
+        {
+          "text": "Sulla",
+          "start": 42.447,
+          "end": 42.607
+        },
+        {
+          "text": "nostra",
+          "start": 42.647,
+          "end": 42.887
+        },
+        {
+          "text": "mini",
+          "start": 42.967,
+          "end": 43.167
+        },
+        {
+          "text": "collezione",
+          "start": 43.207,
+          "end": 43.767
+        },
+        {
+          "text": "l'ordine",
+          "start": 44.127,
+          "end": 44.487
+        },
+        {
+          "text": "resta",
+          "start": 44.547,
+          "end": 44.767
+        },
+        {
+          "text": "lo",
+          "start": 44.847,
+          "end": 44.907
+        },
+        {
+          "text": "stesso,",
+          "start": 44.947,
+          "end": 45.347
+        },
+        {
+          "text": "ma",
+          "start": 45.727,
+          "end": 45.787
+        },
+        {
+          "text": "guarda",
+          "start": 45.847,
+          "end": 46.067
+        },
+        {
+          "text": "le",
+          "start": 46.107,
+          "end": 46.167
+        },
+        {
+          "text": "distanze.",
+          "start": 46.207,
+          "end": 46.807
+        }
+      ]
+    },
+    {
+      "start": 47.387,
+      "end": 50.588,
+      "text": "Con BM25 il primo e il terzo sono quasi pari:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 47.387,
+          "end": 47.507
+        },
+        {
+          "text": "BM25",
+          "start": 47.547,
+          "end": 47.767
+        },
+        {
+          "text": "il",
+          "start": 48.727,
+          "end": 48.827
+        },
+        {
+          "text": "primo",
+          "start": 48.907,
+          "end": 49.167
+        },
+        {
+          "text": "e",
+          "start": 49.227,
+          "end": 49.267
+        },
+        {
+          "text": "il",
+          "start": 49.267,
+          "end": 49.327
+        },
+        {
+          "text": "terzo",
+          "start": 49.387,
+          "end": 49.707
+        },
+        {
+          "text": "sono",
+          "start": 49.767,
+          "end": 49.927
+        },
+        {
+          "text": "quasi",
+          "start": 49.987,
+          "end": 50.247
+        },
+        {
+          "text": "pari:",
+          "start": 50.307,
+          "end": 50.588
+        }
+      ]
+    },
+    {
+      "start": 51.128,
+      "end": 52.748,
+      "text": "ripetere sweet aiuta poco.",
+      "words": [
+        {
+          "text": "ripetere",
+          "start": 51.128,
+          "end": 51.488
+        },
+        {
+          "text": "sweet",
+          "start": 51.568,
+          "end": 51.888
+        },
+        {
+          "text": "aiuta",
+          "start": 52.228,
+          "end": 52.488
+        },
+        {
+          "text": "poco.",
+          "start": 52.528,
+          "end": 52.748
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,776 @@
+{
+  "duration": 49.979,
+  "segments": [
+    {
+      "start": 0.93,
+      "end": 3.891,
+      "text": "Per un computer un'immagine è solo una matrice di numeri.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 0.93,
+          "end": 1.05
+        },
+        {
+          "text": "un",
+          "start": 1.09,
+          "end": 1.15
+        },
+        {
+          "text": "computer",
+          "start": 1.21,
+          "end": 1.79
+        },
+        {
+          "text": "un'immagine",
+          "start": 1.99,
+          "end": 2.43
+        },
+        {
+          "text": "è",
+          "start": 2.55,
+          "end": 2.59
+        },
+        {
+          "text": "solo",
+          "start": 2.67,
+          "end": 2.85
+        },
+        {
+          "text": "una",
+          "start": 2.99,
+          "end": 3.11
+        },
+        {
+          "text": "matrice",
+          "start": 3.13,
+          "end": 3.471
+        },
+        {
+          "text": "di",
+          "start": 3.491,
+          "end": 3.551
+        },
+        {
+          "text": "numeri.",
+          "start": 3.611,
+          "end": 3.891
+        }
+      ]
+    },
+    {
+      "start": 4.431,
+      "end": 7.791,
+      "text": "Se guardi i valori di una zona piccola, non capisci che cosa rappresentano.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 4.431,
+          "end": 4.511
+        },
+        {
+          "text": "guardi",
+          "start": 4.571,
+          "end": 4.831
+        },
+        {
+          "text": "i",
+          "start": 4.891,
+          "end": 4.931
+        },
+        {
+          "text": "valori",
+          "start": 4.951,
+          "end": 5.251
+        },
+        {
+          "text": "di",
+          "start": 5.291,
+          "end": 5.351
+        },
+        {
+          "text": "una",
+          "start": 5.371,
+          "end": 5.491
+        },
+        {
+          "text": "zona",
+          "start": 5.531,
+          "end": 5.691
+        },
+        {
+          "text": "piccola,",
+          "start": 5.711,
+          "end": 6.051
+        },
+        {
+          "text": "non",
+          "start": 6.211,
+          "end": 6.351
+        },
+        {
+          "text": "capisci",
+          "start": 6.431,
+          "end": 6.831
+        },
+        {
+          "text": "che",
+          "start": 6.891,
+          "end": 6.971
+        },
+        {
+          "text": "cosa",
+          "start": 7.031,
+          "end": 7.191
+        },
+        {
+          "text": "rappresentano.",
+          "start": 7.211,
+          "end": 7.791
+        }
+      ]
+    },
+    {
+      "start": 8.351,
+      "end": 12.332,
+      "text": "Noi invece vediamo subito, perché il cervello aggiunge contesto e conoscenza.",
+      "words": [
+        {
+          "text": "Noi",
+          "start": 8.351,
+          "end": 8.451
+        },
+        {
+          "text": "invece",
+          "start": 8.471,
+          "end": 8.731
+        },
+        {
+          "text": "vediamo",
+          "start": 8.771,
+          "end": 9.012
+        },
+        {
+          "text": "subito,",
+          "start": 9.072,
+          "end": 9.372
+        },
+        {
+          "text": "perché",
+          "start": 9.772,
+          "end": 9.972
+        },
+        {
+          "text": "il",
+          "start": 10.012,
+          "end": 10.072
+        },
+        {
+          "text": "cervello",
+          "start": 10.092,
+          "end": 10.472
+        },
+        {
+          "text": "aggiunge",
+          "start": 10.492,
+          "end": 10.812
+        },
+        {
+          "text": "contesto",
+          "start": 10.912,
+          "end": 11.472
+        },
+        {
+          "text": "e",
+          "start": 11.512,
+          "end": 11.552
+        },
+        {
+          "text": "conoscenza.",
+          "start": 11.632,
+          "end": 12.332
+        }
+      ]
+    },
+    {
+      "start": 12.972,
+      "end": 16.733,
+      "text": "Quello che percepiamo non è una misura: è un'ipotesi sulla scena.",
+      "words": [
+        {
+          "text": "Quello",
+          "start": 12.972,
+          "end": 13.172
+        },
+        {
+          "text": "che",
+          "start": 13.192,
+          "end": 13.272
+        },
+        {
+          "text": "percepiamo",
+          "start": 13.352,
+          "end": 13.992
+        },
+        {
+          "text": "non",
+          "start": 14.273,
+          "end": 14.393
+        },
+        {
+          "text": "è",
+          "start": 14.433,
+          "end": 14.473
+        },
+        {
+          "text": "una",
+          "start": 14.553,
+          "end": 14.673
+        },
+        {
+          "text": "misura:",
+          "start": 14.713,
+          "end": 15.053
+        },
+        {
+          "text": "è",
+          "start": 15.453,
+          "end": 15.493
+        },
+        {
+          "text": "un'ipotesi",
+          "start": 15.553,
+          "end": 16.113
+        },
+        {
+          "text": "sulla",
+          "start": 16.253,
+          "end": 16.433
+        },
+        {
+          "text": "scena.",
+          "start": 16.433,
+          "end": 16.733
+        }
+      ]
+    },
+    {
+      "start": 17.813,
+      "end": 19.593,
+      "text": "La prova più bella è il punto cieco.",
+      "words": [
+        {
+          "text": "La",
+          "start": 17.813,
+          "end": 17.873
+        },
+        {
+          "text": "prova",
+          "start": 17.913,
+          "end": 18.133
+        },
+        {
+          "text": "più",
+          "start": 18.173,
+          "end": 18.273
+        },
+        {
+          "text": "bella",
+          "start": 18.333,
+          "end": 18.613
+        },
+        {
+          "text": "è",
+          "start": 18.773,
+          "end": 18.813
+        },
+        {
+          "text": "il",
+          "start": 18.873,
+          "end": 18.953
+        },
+        {
+          "text": "punto",
+          "start": 19.033,
+          "end": 19.293
+        },
+        {
+          "text": "cieco.",
+          "start": 19.333,
+          "end": 19.593
+        }
+      ]
+    },
+    {
+      "start": 20.294,
+      "end": 23.334,
+      "text": "Dove il nervo ottico esce dalla retina non ci sono recettori.",
+      "words": [
+        {
+          "text": "Dove",
+          "start": 20.294,
+          "end": 20.474
+        },
+        {
+          "text": "il",
+          "start": 20.634,
+          "end": 20.714
+        },
+        {
+          "text": "nervo",
+          "start": 20.774,
+          "end": 21.074
+        },
+        {
+          "text": "ottico",
+          "start": 21.114,
+          "end": 21.414
+        },
+        {
+          "text": "esce",
+          "start": 21.494,
+          "end": 21.694
+        },
+        {
+          "text": "dalla",
+          "start": 21.754,
+          "end": 21.914
+        },
+        {
+          "text": "retina",
+          "start": 21.954,
+          "end": 22.314
+        },
+        {
+          "text": "non",
+          "start": 22.414,
+          "end": 22.534
+        },
+        {
+          "text": "ci",
+          "start": 22.554,
+          "end": 22.634
+        },
+        {
+          "text": "sono",
+          "start": 22.674,
+          "end": 22.814
+        },
+        {
+          "text": "recettori.",
+          "start": 22.854,
+          "end": 23.334
+        }
+      ]
+    },
+    {
+      "start": 23.734,
+      "end": 26.995,
+      "text": "In quella zona non vediamo niente, eppure non notiamo nessun buco,",
+      "words": [
+        {
+          "text": "In",
+          "start": 23.734,
+          "end": 23.814
+        },
+        {
+          "text": "quella",
+          "start": 23.854,
+          "end": 24.034
+        },
+        {
+          "text": "zona",
+          "start": 24.074,
+          "end": 24.254
+        },
+        {
+          "text": "non",
+          "start": 24.274,
+          "end": 24.374
+        },
+        {
+          "text": "vediamo",
+          "start": 24.394,
+          "end": 24.654
+        },
+        {
+          "text": "niente,",
+          "start": 24.714,
+          "end": 25.094
+        },
+        {
+          "text": "eppure",
+          "start": 25.475,
+          "end": 25.735
+        },
+        {
+          "text": "non",
+          "start": 25.855,
+          "end": 25.995
+        },
+        {
+          "text": "notiamo",
+          "start": 26.035,
+          "end": 26.355
+        },
+        {
+          "text": "nessun",
+          "start": 26.395,
+          "end": 26.715
+        },
+        {
+          "text": "buco,",
+          "start": 26.755,
+          "end": 26.995
+        }
+      ]
+    },
+    {
+      "start": 27.495,
+      "end": 30.015,
+      "text": "perché il cervello lo riempie con quello che c'è intorno.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 27.495,
+          "end": 27.715
+        },
+        {
+          "text": "il",
+          "start": 27.755,
+          "end": 27.815
+        },
+        {
+          "text": "cervello",
+          "start": 27.855,
+          "end": 28.275
+        },
+        {
+          "text": "lo",
+          "start": 28.355,
+          "end": 28.435
+        },
+        {
+          "text": "riempie",
+          "start": 28.495,
+          "end": 28.935
+        },
+        {
+          "text": "con",
+          "start": 28.975,
+          "end": 29.095
+        },
+        {
+          "text": "quello",
+          "start": 29.135,
+          "end": 29.355
+        },
+        {
+          "text": "che",
+          "start": 29.375,
+          "end": 29.455
+        },
+        {
+          "text": "c'è",
+          "start": 29.495,
+          "end": 29.575
+        },
+        {
+          "text": "intorno.",
+          "start": 29.615,
+          "end": 30.015
+        }
+      ]
+    },
+    {
+      "start": 30.395,
+      "end": 32.616,
+      "text": "Puoi misurare il tuo nell'esperimento di questa scena.",
+      "words": [
+        {
+          "text": "Puoi",
+          "start": 30.395,
+          "end": 30.555
+        },
+        {
+          "text": "misurare",
+          "start": 30.616,
+          "end": 30.996
+        },
+        {
+          "text": "il",
+          "start": 31.036,
+          "end": 31.096
+        },
+        {
+          "text": "tuo",
+          "start": 31.136,
+          "end": 31.296
+        },
+        {
+          "text": "nell'esperimento",
+          "start": 31.356,
+          "end": 31.996
+        },
+        {
+          "text": "di",
+          "start": 32.016,
+          "end": 32.076
+        },
+        {
+          "text": "questa",
+          "start": 32.096,
+          "end": 32.316
+        },
+        {
+          "text": "scena.",
+          "start": 32.336,
+          "end": 32.616
+        }
+      ]
+    },
+    {
+      "start": 33.476,
+      "end": 37.137,
+      "text": "Allo stesso modo scontiamo automaticamente le ombre e il colore della luce.",
+      "words": [
+        {
+          "text": "Allo",
+          "start": 33.476,
+          "end": 33.636
+        },
+        {
+          "text": "stesso",
+          "start": 33.656,
+          "end": 33.876
+        },
+        {
+          "text": "modo",
+          "start": 33.916,
+          "end": 34.096
+        },
+        {
+          "text": "scontiamo",
+          "start": 34.156,
+          "end": 34.716
+        },
+        {
+          "text": "automaticamente",
+          "start": 34.796,
+          "end": 35.556
+        },
+        {
+          "text": "le",
+          "start": 35.616,
+          "end": 35.676
+        },
+        {
+          "text": "ombre",
+          "start": 35.776,
+          "end": 36.037
+        },
+        {
+          "text": "e",
+          "start": 36.117,
+          "end": 36.157
+        },
+        {
+          "text": "il",
+          "start": 36.217,
+          "end": 36.277
+        },
+        {
+          "text": "colore",
+          "start": 36.337,
+          "end": 36.657
+        },
+        {
+          "text": "della",
+          "start": 36.697,
+          "end": 36.857
+        },
+        {
+          "text": "luce.",
+          "start": 36.897,
+          "end": 37.137
+        }
+      ]
+    },
+    {
+      "start": 37.637,
+      "end": 40.817,
+      "text": "Per questo due pixel identici possono sembrarci di colore diverso.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 37.637,
+          "end": 37.737
+        },
+        {
+          "text": "questo",
+          "start": 37.777,
+          "end": 37.997
+        },
+        {
+          "text": "due",
+          "start": 38.097,
+          "end": 38.237
+        },
+        {
+          "text": "pixel",
+          "start": 38.297,
+          "end": 38.637
+        },
+        {
+          "text": "identici",
+          "start": 38.677,
+          "end": 39.177
+        },
+        {
+          "text": "possono",
+          "start": 39.217,
+          "end": 39.517
+        },
+        {
+          "text": "sembrarci",
+          "start": 39.557,
+          "end": 39.957
+        },
+        {
+          "text": "di",
+          "start": 40.017,
+          "end": 40.077
+        },
+        {
+          "text": "colore",
+          "start": 40.117,
+          "end": 40.377
+        },
+        {
+          "text": "diverso.",
+          "start": 40.417,
+          "end": 40.817
+        }
+      ]
+    },
+    {
+      "start": 41.618,
+      "end": 46.138,
+      "text": "Morale: per costruire sistemi robusti servono prior simili ai nostri,",
+      "words": [
+        {
+          "text": "Morale:",
+          "start": 41.618,
+          "end": 41.998
+        },
+        {
+          "text": "per",
+          "start": 42.538,
+          "end": 42.638
+        },
+        {
+          "text": "costruire",
+          "start": 42.678,
+          "end": 43.098
+        },
+        {
+          "text": "sistemi",
+          "start": 43.178,
+          "end": 43.518
+        },
+        {
+          "text": "robusti",
+          "start": 43.578,
+          "end": 44.018
+        },
+        {
+          "text": "servono",
+          "start": 44.238,
+          "end": 44.558
+        },
+        {
+          "text": "prior",
+          "start": 44.618,
+          "end": 45.058
+        },
+        {
+          "text": "simili",
+          "start": 45.238,
+          "end": 45.598
+        },
+        {
+          "text": "ai",
+          "start": 45.638,
+          "end": 45.718
+        },
+        {
+          "text": "nostri,",
+          "start": 45.778,
+          "end": 46.138
+        }
+      ]
+    },
+    {
+      "start": 46.618,
+      "end": 49.479,
+      "text": "e oggi il modo principale per ottenerli è impararli dai dati.",
+      "words": [
+        {
+          "text": "e",
+          "start": 46.618,
+          "end": 46.658
+        },
+        {
+          "text": "oggi",
+          "start": 46.718,
+          "end": 46.899
+        },
+        {
+          "text": "il",
+          "start": 46.939,
+          "end": 47.019
+        },
+        {
+          "text": "modo",
+          "start": 47.039,
+          "end": 47.199
+        },
+        {
+          "text": "principale",
+          "start": 47.219,
+          "end": 47.719
+        },
+        {
+          "text": "per",
+          "start": 47.739,
+          "end": 47.839
+        },
+        {
+          "text": "ottenerli",
+          "start": 47.879,
+          "end": 48.339
+        },
+        {
+          "text": "è",
+          "start": 48.439,
+          "end": 48.479
+        },
+        {
+          "text": "impararli",
+          "start": 48.539,
+          "end": 49.039
+        },
+        {
+          "text": "dai",
+          "start": 49.079,
+          "end": 49.219
+        },
+        {
+          "text": "dati.",
+          "start": 49.239,
+          "end": 49.479
+        }
+      ]
+    }
+  ]
+}

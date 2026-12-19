@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Percezione e stereo</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"></head>
+<body>
+<header><h1>Percezione e stereo</h1><p>Lezioni 1 e 4 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Trova il tuo punto cieco</h2>
+<p class="lead">Chiudi l'occhio <b>sinistro</b> e fissa la croce con il destro, a circa 40 cm dallo schermo. Senza spostare lo sguardo, muovi il disco finché sparisce.</p>
+<canvas id="blind" width="900" height="240"></canvas>
+<label class="ctl"><span class="n">Posizione del disco</span><input type="range" id="bx" min="180" max="870" value="300"><output id="bxo"></output></label>
+<div class="btns"><button id="bl">Linea di sfondo</button><button id="ba">Muovi da solo</button></div>
+<div class="calc" id="bc"></div>
+</section>
+<section class="card">
+<h2>2 · Numeri o immagine?</h2>
+<p class="lead">Questi sono i pixel come li riceve un algoritmo. Prova a indovinare cosa rappresentano, poi scopri l'immagine.</p>
+<canvas id="pix" width="640" height="480"></canvas>
+<label class="ctl"><span class="n">Da numeri a immagine</span><input type="range" id="pm" min="0" max="100" value="0"><output id="pmo"></output></label>
+</section>
+<section class="card">
+<h2>3 · Triangolazione stereo: Z = f·b / d</h2>
+<p class="lead">Trascina il punto P. Vista dall'alto: due camere parallele, stessa focale. In chiaro, l'intervallo di profondità compatibile con un errore di ± 1 pixel sulla disparità.</p>
+<div class="row"><div><canvas id="st" width="560" height="420"></canvas></div>
+<div class="col">
+<label class="ctl"><span class="n">focale f (px)</span><input type="range" id="sf" min="200" max="1200" step="50" value="500"><output id="sfo"></output></label>
+<label class="ctl"><span class="n">baseline b (m)</span><input type="range" id="sb" min="0.05" max="0.6" step="0.05" value="0.1"><output id="sbo"></output></label>
+<label class="ctl"><span class="n">distanza Z (m)</span><input type="range" id="sz" min="0.5" max="8" step="0.1" value="2"><output id="szo"></output></label>
+<div class="calc" id="sc"></div></div></div>
+</section>
+<section class="card">
+<h2>4 · La tua sensibilità al contrasto (Campbell-Robson)</h2>
+<p class="lead">La frequenza cresce verso destra, il contrasto verso il basso. Su ogni riga il contrasto è identico, ma le strisce centrali si vedono più in alto. Clicca nei punti in cui, secondo te, le strisce spariscono: disegni la tua curva.</p>
+<canvas id="csf" width="900" height="420"></canvas>
+<div class="btns"><button id="cc">Cancella i punti</button></div>
+<div class="calc" id="csc">Clicca sull'immagine per segnare la tua soglia.</div>
+</section>
+<section class="card">
+<h2>5 · Due caselle, stesso grigio</h2>
+<p class="lead">La casella A e la casella B hanno lo stesso valore di pixel. Il cervello «sconta» l'ombra. Collegale con la striscia per verificarlo.</p>
+<canvas id="chk" width="520" height="420"></canvas>
+<div class="btns"><button id="cs">Striscia di collegamento</button></div>
+<div class="calc" id="ck"></div>
+</section>
+</main>
+<script>
+const $=i=>document.getElementById(i);
+const pos=(cv,e)=>{const r=cv.getBoundingClientRect();return [(e.clientX-r.left)*cv.width/r.width,(e.clientY-r.top)*cv.height/r.height]};
+// 1
+let line=false,anim=null;
+function blind(){const c=$('blind').getContext('2d'),x=+$('bx').value;c.fillStyle='#fff';c.fillRect(0,0,900,240);
+ if(line){c.strokeStyle='#2a6fdb';c.lineWidth=6;c.beginPath();c.moveTo(130,120);c.lineTo(900,120);c.stroke();}
+ c.strokeStyle='#111';c.lineWidth=4;c.beginPath();c.moveTo(45,120);c.lineTo(75,120);c.moveTo(60,105);c.lineTo(60,135);c.stroke();
+ c.fillStyle='#d23c3c';c.beginPath();c.arc(x,120,20,0,7);c.fill();
+ const s=$('blind').getBoundingClientRect().width/900||1,cm=(x-60)*s/37.8;$('bxo').value=cm.toFixed(1)+' cm';
+ $('bc').textContent=`Distanza croce-disco ≈ ${cm.toFixed(1)} cm. A 40 cm dallo schermo sono ${(Math.atan(cm/40)*180/Math.PI).toFixed(1)}° dal centro dello sguardo.\nIl punto cieco sta di solito a circa 15° verso l'esterno, quindi intorno a 10-11 cm (dipende dallo zoom dello schermo).`;}
+$('bx').oninput=blind;$('bl').onclick=()=>{line=!line;$('bl').classList.toggle('on',line);blind();};
+$('ba').onclick=()=>{if(anim){clearInterval(anim);anim=null;}else{let d=2;anim=setInterval(()=>{let x=+$('bx').value+d;if(x>=870||x<=180)d=-d;$('bx').value=x;blind();},40);}$('ba').classList.toggle('on',!!anim);};
+// 2: volto di gatto 20x15 disegnato in piccolo e campionato
+const G=(()=>{const k=document.createElement('canvas');k.width=20;k.height=15;const c=k.getContext('2d',{willReadFrequently:true});c.fillStyle='#e6e6e6';c.fillRect(0,0,20,15);
+ c.fillStyle='#777';c.beginPath();c.moveTo(4,1);c.lineTo(8,4.5);c.lineTo(12,4.5);c.lineTo(16,1);c.lineTo(16.6,8);c.bezierCurveTo(16,14,4,14,3.4,8);c.fill();
+ c.fillStyle='#f8f8f8';c.fillRect(6,6,2,2);c.fillRect(12,6,2,2);c.fillStyle='#111';c.fillRect(7,6,1,2);c.fillRect(12,6,1,2);c.fillRect(9,9,2,1);c.fillStyle='#333';c.fillRect(8,11,1,1);c.fillRect(11,11,1,1);c.fillRect(9,10,2,1);
+ const d=c.getImageData(0,0,20,15).data;return Array.from({length:300},(_,i)=>d[i*4]);})();
+function pix(){const c=$('pix').getContext('2d'),a=+$('pm').value/100;$('pmo').value=Math.round(a*100)+'%';c.fillStyle='#fff';c.fillRect(0,0,640,480);c.font='11px Consolas,monospace';c.textAlign='center';
+ G.forEach((v,i)=>{const x=i%20*32,y=(i/20|0)*32;c.fillStyle=`rgba(${v},${v},${v},${a})`;c.fillRect(x,y,32,32);c.fillStyle=`rgba(30,30,30,${1-a})`;c.fillText(v,x+16,y+20);});}
+$('pm').oninput=pix;
+// 3
+let PX=0.0;const ZM=8.5,sx=x=>280+x*70,sy=z=>395-z*44;
+function st(){const c=$('st').getContext('2d'),f=+$('sf').value,b=+$('sb').value,Z=+$('sz').value;$('sfo').value=f;$('sbo').value=b.toFixed(2);$('szo').value=Z.toFixed(1);
+ c.fillStyle='#fff';c.fillRect(0,0,560,420);c.strokeStyle='#e4e4e0';c.fillStyle='#777';c.font='11px sans-serif';c.lineWidth=1;for(let z=0;z<=8;z++){c.beginPath();c.moveTo(30,sy(z));c.lineTo(550,sy(z));c.stroke();c.fillText(z+' m',4,sy(z)+4);}
+ const L=-b/2,R=b/2,d=f*b/Z,z1=f*b/(d+1),z2=d>1?f*b/(d-1):99;
+ const ray=(o,col)=>{const k=ZM/Z;c.strokeStyle=col;c.lineWidth=2;c.beginPath();c.moveTo(sx(o),sy(0));c.lineTo(sx(o+(PX-o)*k),sy(ZM));c.stroke();c.fillStyle=col;c.beginPath();c.arc(sx(o),sy(0),6,0,7);c.fill();};
+ c.strokeStyle='rgba(217,98,43,.35)';c.lineWidth=16;c.beginPath();c.moveTo(sx(PX*z1/Z),sy(z1));c.lineTo(sx(PX*Math.min(z2,ZM)/Z),sy(Math.min(z2,ZM)));c.stroke();
+ ray(L,'#2a6fdb');ray(R,'#d23c3c');c.fillStyle='#111';c.beginPath();c.arc(sx(PX),sy(Z),8,0,7);c.fill();c.font='bold 14px sans-serif';c.fillText('P',sx(PX)+13,sy(Z)+5);
+ const xl=f*(PX-L)/Z,xr=f*(PX-R)/Z;
+ $('sc').innerHTML=`x_L = f·(X + b/2)/Z = ${xl.toFixed(1)} px\nx_R = f·(X − b/2)/Z = ${xr.toFixed(1)} px\n\nd = x_L − x_R = <b>${d.toFixed(1)} px</b>\nZ = f·b/d = ${f}·${b.toFixed(2)}/${d.toFixed(1)} = <b>${Z.toFixed(2)} m</b>\n\nCon ±1 px di errore:\nZ fra ${z1.toFixed(2)} e ${z2>90?'∞':z2.toFixed(2)} m\nerrore ≈ Z²/(f·b) = ${(Z*Z/(f*b)).toFixed(2)} m`;}
+['sf','sb','sz'].forEach(i=>$(i).oninput=st);let sd=false;const sm=e=>{const [x,y]=pos($('st'),e);PX=Math.max(-3.5,Math.min(3.5,(x-280)/70));$('sz').value=Math.max(.5,Math.min(8,(395-y)/44));st();};
+$('st').onpointerdown=e=>{sd=true;$('st').setPointerCapture(e.pointerId);sm(e)};$('st').onpointermove=e=>sd&&sm(e);$('st').onpointerup=()=>sd=false;
+// 4
+let pts=[];const W=900,H=420,fr=x=>2*Math.pow(90,x/W),ct=y=>Math.pow(10,-2.6*(1-y/H));
+const base=(()=>{const c=$('csf').getContext('2d'),im=c.createImageData(W,H);let ph=0;const s=new Float64Array(W);for(let x=0;x<W;x++){ph+=2*Math.PI*fr(x)/W;s[x]=Math.sin(ph);}
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++){const v=127.5+127.5*ct(y)*s[x],i=(y*W+x)*4,g=Math.floor(v+Math.random());im.data[i]=im.data[i+1]=im.data[i+2]=g;im.data[i+3]=255;}return im;})();
+function csf(){const c=$('csf').getContext('2d');c.putImageData(base,0,0);const p=[...pts].sort((a,b)=>a[0]-b[0]);c.strokeStyle='#ff7a30';c.lineWidth=3;c.beginPath();p.forEach((q,i)=>i?c.lineTo(...q):c.moveTo(...q));c.stroke();c.fillStyle='#ff7a30';p.forEach(q=>{c.beginPath();c.arc(...q,6,0,7);c.fill();});
+ if(p.length){const b=p.reduce((a,q)=>q[1]<a[1]?q:a);$('csc').textContent=`Punti: ${p.length}. Massima sensibilità a circa ${fr(b[0]).toFixed(0)} cicli per larghezza, con contrasto ${(100*ct(b[1])).toFixed(2)}%.\nModello: H(ω) = (ω² + λ)·e^(−ω²σ²/2), massimo a frequenze intermedie.`;}else $('csc').textContent="Clicca sull'immagine per segnare la tua soglia.";}
+$('csf').onpointerdown=e=>{pts.push(pos($('csf'),e));csf();};$('cc').onclick=()=>{pts=[];csf();};
+// 5
+let strip=false;function chk(){const c=$('chk').getContext('2d');const S=84,lo=0.46;const hi=0.92,sh=lo/hi;const val=(i,j)=>((i+j)%2?lo:hi);
+ const shade=(i,j)=>(i>=2&&i<=4&&j>=2&&j<=4?sh:1);
+ for(let j=0;j<5;j++)for(let i=0;i<6;i++){const v=Math.round(255*val(i,j)*shade(i,j));c.fillStyle=`rgb(${v},${v},${v})`;c.fillRect(i*S,j*S,S+1,S+1);}
+ const A=[1,0],B=[3,3],g=Math.round(255*lo);
+ if(strip){c.strokeStyle=`rgb(${g},${g},${g})`;c.lineWidth=34;c.beginPath();c.moveTo((A[0]+.5)*S,(A[1]+.5)*S);c.lineTo((B[0]+.5)*S,(B[1]+.5)*S);c.stroke();}
+ c.fillStyle='#fff';c.font='bold 24px sans-serif';c.textAlign='center';c.fillText('A',(A[0]+.5)*S,(A[1]+.5)*S+9);c.fillText('B',(B[0]+.5)*S,(B[1]+.5)*S+9);
+ $('ck').innerHTML=`A: casella scura in luce = ${lo} × 1 → pixel <b>${g}</b>\nB: casella chiara in ombra = ${hi} × ${sh} → pixel <b>${Math.round(255*hi*sh)}</b>\nMateriale × luce: due prodotti uguali, due colori percepiti.`;}
+$('cs').onclick=()=>{strip=!strip;$('cs').classList.toggle('on',strip);chk();};
+blind();pix();st();csf();chk();
+</script></body></html>

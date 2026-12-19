@@ -1,0 +1,824 @@
+{
+  "duration": 55.304,
+  "segments": [
+    {
+      "start": 0.474,
+      "end": 3.175,
+      "text": "Due derivate amplificano il rumore ancora più di una.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 0.474,
+          "end": 0.614
+        },
+        {
+          "text": "derivate",
+          "start": 0.634,
+          "end": 1.074
+        },
+        {
+          "text": "amplificano",
+          "start": 1.254,
+          "end": 1.834
+        },
+        {
+          "text": "il",
+          "start": 1.874,
+          "end": 1.934
+        },
+        {
+          "text": "rumore",
+          "start": 1.974,
+          "end": 2.234
+        },
+        {
+          "text": "ancora",
+          "start": 2.294,
+          "end": 2.634
+        },
+        {
+          "text": "più",
+          "start": 2.674,
+          "end": 2.774
+        },
+        {
+          "text": "di",
+          "start": 2.814,
+          "end": 2.894
+        },
+        {
+          "text": "una.",
+          "start": 2.995,
+          "end": 3.175
+        }
+      ]
+    },
+    {
+      "start": 3.775,
+      "end": 5.635,
+      "text": "Quindi, di nuovo, prima sfochiamo.",
+      "words": [
+        {
+          "text": "Quindi,",
+          "start": 3.775,
+          "end": 3.995
+        },
+        {
+          "text": "di",
+          "start": 4.115,
+          "end": 4.175
+        },
+        {
+          "text": "nuovo,",
+          "start": 4.215,
+          "end": 4.455
+        },
+        {
+          "text": "prima",
+          "start": 4.775,
+          "end": 5.095
+        },
+        {
+          "text": "sfochiamo.",
+          "start": 5.155,
+          "end": 5.635
+        }
+      ]
+    },
+    {
+      "start": 6.395,
+      "end": 8.355,
+      "text": "Laplaciano più gaussiana fa LoG,",
+      "words": [
+        {
+          "text": "Laplaciano",
+          "start": 6.395,
+          "end": 6.855
+        },
+        {
+          "text": "più",
+          "start": 6.915,
+          "end": 6.995
+        },
+        {
+          "text": "gaussiana",
+          "start": 7.075,
+          "end": 7.615
+        },
+        {
+          "text": "fa",
+          "start": 7.895,
+          "end": 7.975
+        },
+        {
+          "text": "LoG,",
+          "start": 8.095,
+          "end": 8.355
+        }
+      ]
+    },
+    {
+      "start": 9.016,
+      "end": 11.436,
+      "text": "un solo kernel a forma di cappello messicano:",
+      "words": [
+        {
+          "text": "un",
+          "start": 9.016,
+          "end": 9.116
+        },
+        {
+          "text": "solo",
+          "start": 9.176,
+          "end": 9.376
+        },
+        {
+          "text": "kernel",
+          "start": 9.436,
+          "end": 9.816
+        },
+        {
+          "text": "a",
+          "start": 9.976,
+          "end": 10.016
+        },
+        {
+          "text": "forma",
+          "start": 10.056,
+          "end": 10.276
+        },
+        {
+          "text": "di",
+          "start": 10.316,
+          "end": 10.376
+        },
+        {
+          "text": "cappello",
+          "start": 10.436,
+          "end": 10.876
+        },
+        {
+          "text": "messicano:",
+          "start": 10.916,
+          "end": 11.436
+        }
+      ]
+    },
+    {
+      "start": 12.076,
+      "end": 14.597,
+      "text": "un centro circondato da un anello di segno opposto.",
+      "words": [
+        {
+          "text": "un",
+          "start": 12.076,
+          "end": 12.176
+        },
+        {
+          "text": "centro",
+          "start": 12.236,
+          "end": 12.536
+        },
+        {
+          "text": "circondato",
+          "start": 12.616,
+          "end": 13.176
+        },
+        {
+          "text": "da",
+          "start": 13.216,
+          "end": 13.276
+        },
+        {
+          "text": "un",
+          "start": 13.316,
+          "end": 13.376
+        },
+        {
+          "text": "anello",
+          "start": 13.416,
+          "end": 13.716
+        },
+        {
+          "text": "di",
+          "start": 13.756,
+          "end": 13.816
+        },
+        {
+          "text": "segno",
+          "start": 13.856,
+          "end": 14.097
+        },
+        {
+          "text": "opposto.",
+          "start": 14.137,
+          "end": 14.597
+        }
+      ]
+    },
+    {
+      "start": 15.657,
+      "end": 18.177,
+      "text": "In frequenza è il prodotto di omega al quadrato,",
+      "words": [
+        {
+          "text": "In",
+          "start": 15.657,
+          "end": 15.737
+        },
+        {
+          "text": "frequenza",
+          "start": 15.777,
+          "end": 16.217
+        },
+        {
+          "text": "è",
+          "start": 16.417,
+          "end": 16.457
+        },
+        {
+          "text": "il",
+          "start": 16.537,
+          "end": 16.597
+        },
+        {
+          "text": "prodotto",
+          "start": 16.637,
+          "end": 17.037
+        },
+        {
+          "text": "di",
+          "start": 17.097,
+          "end": 17.177
+        },
+        {
+          "text": "omega",
+          "start": 17.257,
+          "end": 17.557
+        },
+        {
+          "text": "al",
+          "start": 17.577,
+          "end": 17.637
+        },
+        {
+          "text": "quadrato,",
+          "start": 17.697,
+          "end": 18.177
+        }
+      ]
+    },
+    {
+      "start": 18.457,
+      "end": 20.938,
+      "text": "che sale, per una gaussiana, che scende.",
+      "words": [
+        {
+          "text": "che",
+          "start": 18.457,
+          "end": 18.537
+        },
+        {
+          "text": "sale,",
+          "start": 18.617,
+          "end": 18.897
+        },
+        {
+          "text": "per",
+          "start": 19.297,
+          "end": 19.418
+        },
+        {
+          "text": "una",
+          "start": 19.458,
+          "end": 19.558
+        },
+        {
+          "text": "gaussiana,",
+          "start": 19.618,
+          "end": 20.198
+        },
+        {
+          "text": "che",
+          "start": 20.478,
+          "end": 20.558
+        },
+        {
+          "text": "scende.",
+          "start": 20.598,
+          "end": 20.938
+        }
+      ]
+    },
+    {
+      "start": 21.678,
+      "end": 23.838,
+      "text": "Il massimo sta a radice di due su sigma.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 21.678,
+          "end": 21.758
+        },
+        {
+          "text": "massimo",
+          "start": 21.798,
+          "end": 22.158
+        },
+        {
+          "text": "sta",
+          "start": 22.278,
+          "end": 22.398
+        },
+        {
+          "text": "a",
+          "start": 22.478,
+          "end": 22.518
+        },
+        {
+          "text": "radice",
+          "start": 22.578,
+          "end": 22.938
+        },
+        {
+          "text": "di",
+          "start": 22.978,
+          "end": 23.038
+        },
+        {
+          "text": "due",
+          "start": 23.098,
+          "end": 23.238
+        },
+        {
+          "text": "su",
+          "start": 23.298,
+          "end": 23.378
+        },
+        {
+          "text": "sigma.",
+          "start": 23.498,
+          "end": 23.838
+        }
+      ]
+    },
+    {
+      "start": 24.578,
+      "end": 29.619,
+      "text": "È un passa-banda: con sigma due risponde a strutture con un periodo di circa nove",
+      "words": [
+        {
+          "text": "È",
+          "start": 24.578,
+          "end": 24.618
+        },
+        {
+          "text": "un",
+          "start": 24.718,
+          "end": 24.798
+        },
+        {
+          "text": "passa-banda:",
+          "start": 24.899,
+          "end": 25.619
+        },
+        {
+          "text": "con",
+          "start": 26.359,
+          "end": 26.499
+        },
+        {
+          "text": "sigma",
+          "start": 26.539,
+          "end": 26.779
+        },
+        {
+          "text": "due",
+          "start": 26.939,
+          "end": 27.159
+        },
+        {
+          "text": "risponde",
+          "start": 27.419,
+          "end": 27.759
+        },
+        {
+          "text": "a",
+          "start": 27.799,
+          "end": 27.839
+        },
+        {
+          "text": "strutture",
+          "start": 27.859,
+          "end": 28.279
+        },
+        {
+          "text": "con",
+          "start": 28.339,
+          "end": 28.439
+        },
+        {
+          "text": "un",
+          "start": 28.479,
+          "end": 28.539
+        },
+        {
+          "text": "periodo",
+          "start": 28.559,
+          "end": 28.919
+        },
+        {
+          "text": "di",
+          "start": 28.979,
+          "end": 29.039
+        },
+        {
+          "text": "circa",
+          "start": 29.079,
+          "end": 29.359
+        },
+        {
+          "text": "nove",
+          "start": 29.459,
+          "end": 29.619
+        }
+      ]
+    },
+    {
+      "start": 29.659,
+      "end": 32.14,
+      "text": "pixel, con sigma quattro al doppio.",
+      "words": [
+        {
+          "text": "pixel,",
+          "start": 29.659,
+          "end": 30.059
+        },
+        {
+          "text": "con",
+          "start": 30.66,
+          "end": 30.82
+        },
+        {
+          "text": "sigma",
+          "start": 30.88,
+          "end": 31.12
+        },
+        {
+          "text": "quattro",
+          "start": 31.16,
+          "end": 31.52
+        },
+        {
+          "text": "al",
+          "start": 31.72,
+          "end": 31.8
+        },
+        {
+          "text": "doppio.",
+          "start": 31.86,
+          "end": 32.14
+        }
+      ]
+    },
+    {
+      "start": 33.0,
+      "end": 35.72,
+      "text": "Cambiando sigma cerchi macchie di taglie diverse.",
+      "words": [
+        {
+          "text": "Cambiando",
+          "start": 33.0,
+          "end": 33.34
+        },
+        {
+          "text": "sigma",
+          "start": 33.5,
+          "end": 33.84
+        },
+        {
+          "text": "cerchi",
+          "start": 34.22,
+          "end": 34.52
+        },
+        {
+          "text": "macchie",
+          "start": 34.56,
+          "end": 34.88
+        },
+        {
+          "text": "di",
+          "start": 34.9,
+          "end": 34.96
+        },
+        {
+          "text": "taglie",
+          "start": 35.0,
+          "end": 35.22
+        },
+        {
+          "text": "diverse.",
+          "start": 35.24,
+          "end": 35.72
+        }
+      ]
+    },
+    {
+      "start": 36.341,
+      "end": 38.441,
+      "text": "È l'idea dei rilevatori di blob, e di SIFT.",
+      "words": [
+        {
+          "text": "È",
+          "start": 36.341,
+          "end": 36.381
+        },
+        {
+          "text": "l'idea",
+          "start": 36.441,
+          "end": 36.701
+        },
+        {
+          "text": "dei",
+          "start": 36.761,
+          "end": 36.901
+        },
+        {
+          "text": "rilevatori",
+          "start": 36.961,
+          "end": 37.401
+        },
+        {
+          "text": "di",
+          "start": 37.441,
+          "end": 37.501
+        },
+        {
+          "text": "blob,",
+          "start": 37.541,
+          "end": 37.821
+        },
+        {
+          "text": "e",
+          "start": 37.981,
+          "end": 38.021
+        },
+        {
+          "text": "di",
+          "start": 38.061,
+          "end": 38.121
+        },
+        {
+          "text": "SIFT.",
+          "start": 38.181,
+          "end": 38.441
+        }
+      ]
+    },
+    {
+      "start": 39.361,
+      "end": 39.801,
+      "text": "E i bordi?",
+      "words": [
+        {
+          "text": "E",
+          "start": 39.361,
+          "end": 39.401
+        },
+        {
+          "text": "i",
+          "start": 39.461,
+          "end": 39.501
+        },
+        {
+          "text": "bordi?",
+          "start": 39.521,
+          "end": 39.801
+        }
+      ]
+    },
+    {
+      "start": 40.681,
+      "end": 45.182,
+      "text": "Dove la derivata prima è massima, la derivata seconda passa da positiva a negativa.",
+      "words": [
+        {
+          "text": "Dove",
+          "start": 40.681,
+          "end": 40.821
+        },
+        {
+          "text": "la",
+          "start": 40.861,
+          "end": 40.921
+        },
+        {
+          "text": "derivata",
+          "start": 40.941,
+          "end": 41.262
+        },
+        {
+          "text": "prima",
+          "start": 41.302,
+          "end": 41.502
+        },
+        {
+          "text": "è",
+          "start": 41.582,
+          "end": 41.622
+        },
+        {
+          "text": "massima,",
+          "start": 41.742,
+          "end": 42.262
+        },
+        {
+          "text": "la",
+          "start": 42.602,
+          "end": 42.682
+        },
+        {
+          "text": "derivata",
+          "start": 42.742,
+          "end": 43.082
+        },
+        {
+          "text": "seconda",
+          "start": 43.142,
+          "end": 43.442
+        },
+        {
+          "text": "passa",
+          "start": 43.482,
+          "end": 43.722
+        },
+        {
+          "text": "da",
+          "start": 43.762,
+          "end": 43.822
+        },
+        {
+          "text": "positiva",
+          "start": 43.922,
+          "end": 44.442
+        },
+        {
+          "text": "a",
+          "start": 44.642,
+          "end": 44.682
+        },
+        {
+          "text": "negativa.",
+          "start": 44.762,
+          "end": 45.182
+        }
+      ]
+    },
+    {
+      "start": 45.722,
+      "end": 48.683,
+      "text": "Quindi basta cercare i punti in cui il risultato attraversa lo zero.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 45.722,
+          "end": 45.922
+        },
+        {
+          "text": "basta",
+          "start": 45.982,
+          "end": 46.182
+        },
+        {
+          "text": "cercare",
+          "start": 46.202,
+          "end": 46.502
+        },
+        {
+          "text": "i",
+          "start": 46.562,
+          "end": 46.602
+        },
+        {
+          "text": "punti",
+          "start": 46.622,
+          "end": 46.983
+        },
+        {
+          "text": "in",
+          "start": 47.063,
+          "end": 47.103
+        },
+        {
+          "text": "cui",
+          "start": 47.143,
+          "end": 47.303
+        },
+        {
+          "text": "il",
+          "start": 47.323,
+          "end": 47.403
+        },
+        {
+          "text": "risultato",
+          "start": 47.463,
+          "end": 47.843
+        },
+        {
+          "text": "attraversa",
+          "start": 47.883,
+          "end": 48.283
+        },
+        {
+          "text": "lo",
+          "start": 48.323,
+          "end": 48.383
+        },
+        {
+          "text": "zero.",
+          "start": 48.463,
+          "end": 48.683
+        }
+      ]
+    },
+    {
+      "start": 49.483,
+      "end": 52.544,
+      "text": "Formano contorni chiusi, però non sono molto affidabili:",
+      "words": [
+        {
+          "text": "Formano",
+          "start": 49.483,
+          "end": 49.803
+        },
+        {
+          "text": "contorni",
+          "start": 49.883,
+          "end": 50.343
+        },
+        {
+          "text": "chiusi,",
+          "start": 50.403,
+          "end": 50.743
+        },
+        {
+          "text": "però",
+          "start": 51.303,
+          "end": 51.443
+        },
+        {
+          "text": "non",
+          "start": 51.523,
+          "end": 51.623
+        },
+        {
+          "text": "sono",
+          "start": 51.663,
+          "end": 51.803
+        },
+        {
+          "text": "molto",
+          "start": 51.823,
+          "end": 52.003
+        },
+        {
+          "text": "affidabili:",
+          "start": 52.043,
+          "end": 52.544
+        }
+      ]
+    },
+    {
+      "start": 53.204,
+      "end": 54.804,
+      "text": "anche il rumore crea attraversamenti.",
+      "words": [
+        {
+          "text": "anche",
+          "start": 53.204,
+          "end": 53.404
+        },
+        {
+          "text": "il",
+          "start": 53.464,
+          "end": 53.544
+        },
+        {
+          "text": "rumore",
+          "start": 53.564,
+          "end": 53.904
+        },
+        {
+          "text": "crea",
+          "start": 53.944,
+          "end": 54.104
+        },
+        {
+          "text": "attraversamenti.",
+          "start": 54.124,
+          "end": 54.804
+        }
+      ]
+    }
+  ]
+}

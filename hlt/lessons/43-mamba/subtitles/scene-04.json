@@ -1,0 +1,733 @@
+{
+  "duration": 55.61,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 1.92,
+      "text": "Il blocco completo ha due rami.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.08,
+          "end": 0.16
+        },
+        {
+          "text": "blocco",
+          "start": 0.2,
+          "end": 0.5
+        },
+        {
+          "text": "completo",
+          "start": 0.56,
+          "end": 1.04
+        },
+        {
+          "text": "ha",
+          "start": 1.22,
+          "end": 1.28
+        },
+        {
+          "text": "due",
+          "start": 1.42,
+          "end": 1.6
+        },
+        {
+          "text": "rami.",
+          "start": 1.66,
+          "end": 1.92
+        }
+      ]
+    },
+    {
+      "start": 2.36,
+      "end": 8.181,
+      "text": "In quello principale si allargano i canali, una piccola convoluzione guarda i tre token precedenti,",
+      "words": [
+        {
+          "text": "In",
+          "start": 2.36,
+          "end": 2.44
+        },
+        {
+          "text": "quello",
+          "start": 2.46,
+          "end": 2.66
+        },
+        {
+          "text": "principale",
+          "start": 2.68,
+          "end": 3.241
+        },
+        {
+          "text": "si",
+          "start": 3.441,
+          "end": 3.501
+        },
+        {
+          "text": "allargano",
+          "start": 3.561,
+          "end": 4.141
+        },
+        {
+          "text": "i",
+          "start": 4.201,
+          "end": 4.241
+        },
+        {
+          "text": "canali,",
+          "start": 4.241,
+          "end": 4.681
+        },
+        {
+          "text": "una",
+          "start": 5.121,
+          "end": 5.241
+        },
+        {
+          "text": "piccola",
+          "start": 5.261,
+          "end": 5.581
+        },
+        {
+          "text": "convoluzione",
+          "start": 5.661,
+          "end": 6.521
+        },
+        {
+          "text": "guarda",
+          "start": 6.621,
+          "end": 6.901
+        },
+        {
+          "text": "i",
+          "start": 6.961,
+          "end": 7.001
+        },
+        {
+          "text": "tre",
+          "start": 7.021,
+          "end": 7.141
+        },
+        {
+          "text": "token",
+          "start": 7.201,
+          "end": 7.461
+        },
+        {
+          "text": "precedenti,",
+          "start": 7.521,
+          "end": 8.181
+        }
+      ]
+    },
+    {
+      "start": 8.642,
+      "end": 11.902,
+      "text": "poi il modello di stato selettivo mescola tutto il passato.",
+      "words": [
+        {
+          "text": "poi",
+          "start": 8.642,
+          "end": 8.802
+        },
+        {
+          "text": "il",
+          "start": 8.982,
+          "end": 9.082
+        },
+        {
+          "text": "modello",
+          "start": 9.122,
+          "end": 9.402
+        },
+        {
+          "text": "di",
+          "start": 9.442,
+          "end": 9.522
+        },
+        {
+          "text": "stato",
+          "start": 9.562,
+          "end": 9.782
+        },
+        {
+          "text": "selettivo",
+          "start": 9.822,
+          "end": 10.262
+        },
+        {
+          "text": "mescola",
+          "start": 10.462,
+          "end": 10.882
+        },
+        {
+          "text": "tutto",
+          "start": 10.962,
+          "end": 11.242
+        },
+        {
+          "text": "il",
+          "start": 11.302,
+          "end": 11.362
+        },
+        {
+          "text": "passato.",
+          "start": 11.422,
+          "end": 11.902
+        }
+      ]
+    },
+    {
+      "start": 12.682,
+      "end": 15.723,
+      "text": "L'altro ramo fa da porta, e moltiplica il risultato.",
+      "words": [
+        {
+          "text": "L'altro",
+          "start": 12.682,
+          "end": 13.042
+        },
+        {
+          "text": "ramo",
+          "start": 13.102,
+          "end": 13.322
+        },
+        {
+          "text": "fa",
+          "start": 13.482,
+          "end": 13.562
+        },
+        {
+          "text": "da",
+          "start": 13.642,
+          "end": 13.702
+        },
+        {
+          "text": "porta,",
+          "start": 13.762,
+          "end": 14.122
+        },
+        {
+          "text": "e",
+          "start": 14.543,
+          "end": 14.583
+        },
+        {
+          "text": "moltiplica",
+          "start": 14.643,
+          "end": 15.103
+        },
+        {
+          "text": "il",
+          "start": 15.143,
+          "end": 15.183
+        },
+        {
+          "text": "risultato.",
+          "start": 15.203,
+          "end": 15.723
+        }
+      ]
+    },
+    {
+      "start": 16.523,
+      "end": 20.844,
+      "text": "La piccola convoluzione serve a un compito preciso: nel gioco di Harry,",
+      "words": [
+        {
+          "text": "La",
+          "start": 16.523,
+          "end": 16.583
+        },
+        {
+          "text": "piccola",
+          "start": 16.623,
+          "end": 16.903
+        },
+        {
+          "text": "convoluzione",
+          "start": 16.983,
+          "end": 17.803
+        },
+        {
+          "text": "serve",
+          "start": 17.943,
+          "end": 18.163
+        },
+        {
+          "text": "a",
+          "start": 18.183,
+          "end": 18.223
+        },
+        {
+          "text": "un",
+          "start": 18.223,
+          "end": 18.283
+        },
+        {
+          "text": "compito",
+          "start": 18.343,
+          "end": 18.723
+        },
+        {
+          "text": "preciso:",
+          "start": 18.783,
+          "end": 19.243
+        },
+        {
+          "text": "nel",
+          "start": 19.783,
+          "end": 19.924
+        },
+        {
+          "text": "gioco",
+          "start": 19.964,
+          "end": 20.184
+        },
+        {
+          "text": "di",
+          "start": 20.224,
+          "end": 20.304
+        },
+        {
+          "text": "Harry,",
+          "start": 20.444,
+          "end": 20.844
+        }
+      ]
+    },
+    {
+      "start": 21.044,
+      "end": 25.084,
+      "text": "quando arriva Potter, devi sapere che subito prima c'era Harry.",
+      "words": [
+        {
+          "text": "quando",
+          "start": 21.044,
+          "end": 21.224
+        },
+        {
+          "text": "arriva",
+          "start": 21.244,
+          "end": 21.464
+        },
+        {
+          "text": "Potter,",
+          "start": 21.564,
+          "end": 22.044
+        },
+        {
+          "text": "devi",
+          "start": 22.444,
+          "end": 22.604
+        },
+        {
+          "text": "sapere",
+          "start": 22.664,
+          "end": 22.944
+        },
+        {
+          "text": "che",
+          "start": 22.984,
+          "end": 23.064
+        },
+        {
+          "text": "subito",
+          "start": 23.364,
+          "end": 23.684
+        },
+        {
+          "text": "prima",
+          "start": 23.724,
+          "end": 23.944
+        },
+        {
+          "text": "c'era",
+          "start": 24.064,
+          "end": 24.384
+        },
+        {
+          "text": "Harry.",
+          "start": 24.704,
+          "end": 25.084
+        }
+      ]
+    },
+    {
+      "start": 25.965,
+      "end": 30.565,
+      "text": "E manca qualcosa: niente blocco feedforward separato, e",
+      "words": [
+        {
+          "text": "E",
+          "start": 25.965,
+          "end": 26.005
+        },
+        {
+          "text": "manca",
+          "start": 26.165,
+          "end": 26.485
+        },
+        {
+          "text": "qualcosa:",
+          "start": 26.545,
+          "end": 27.125
+        },
+        {
+          "text": "niente",
+          "start": 27.905,
+          "end": 28.305
+        },
+        {
+          "text": "blocco",
+          "start": 28.425,
+          "end": 28.785
+        },
+        {
+          "text": "feedforward",
+          "start": 28.905,
+          "end": 29.505
+        },
+        {
+          "text": "separato,",
+          "start": 29.565,
+          "end": 30.025
+        },
+        {
+          "text": "e",
+          "start": 30.525,
+          "end": 30.565
+        }
+      ]
+    },
+    {
+      "start": 31.346,
+      "end": 32.386,
+      "text": "niente posizioni.",
+      "words": [
+        {
+          "text": "niente",
+          "start": 31.346,
+          "end": 31.726
+        },
+        {
+          "text": "posizioni.",
+          "start": 31.766,
+          "end": 32.386
+        }
+      ]
+    },
+    {
+      "start": 33.026,
+      "end": 35.766,
+      "text": "Una rete che legge in fila l'ordine lo conosce già.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 33.026,
+          "end": 33.146
+        },
+        {
+          "text": "rete",
+          "start": 33.186,
+          "end": 33.366
+        },
+        {
+          "text": "che",
+          "start": 33.426,
+          "end": 33.506
+        },
+        {
+          "text": "legge",
+          "start": 33.606,
+          "end": 33.866
+        },
+        {
+          "text": "in",
+          "start": 33.926,
+          "end": 34.006
+        },
+        {
+          "text": "fila",
+          "start": 34.126,
+          "end": 34.466
+        },
+        {
+          "text": "l'ordine",
+          "start": 34.866,
+          "end": 35.186
+        },
+        {
+          "text": "lo",
+          "start": 35.226,
+          "end": 35.286
+        },
+        {
+          "text": "conosce",
+          "start": 35.326,
+          "end": 35.606
+        },
+        {
+          "text": "già.",
+          "start": 35.686,
+          "end": 35.766
+        }
+      ]
+    },
+    {
+      "start": 37.027,
+      "end": 37.527,
+      "text": "Funziona?",
+      "words": [
+        {
+          "text": "Funziona?",
+          "start": 37.027,
+          "end": 37.527
+        }
+      ]
+    },
+    {
+      "start": 38.347,
+      "end": 42.347,
+      "text": "La copia selettiva passa dal diciotto al novantanove e otto per cento.",
+      "words": [
+        {
+          "text": "La",
+          "start": 38.347,
+          "end": 38.407
+        },
+        {
+          "text": "copia",
+          "start": 38.467,
+          "end": 38.667
+        },
+        {
+          "text": "selettiva",
+          "start": 38.707,
+          "end": 39.107
+        },
+        {
+          "text": "passa",
+          "start": 39.167,
+          "end": 39.387
+        },
+        {
+          "text": "dal",
+          "start": 39.447,
+          "end": 39.567
+        },
+        {
+          "text": "diciotto",
+          "start": 39.647,
+          "end": 40.207
+        },
+        {
+          "text": "al",
+          "start": 40.407,
+          "end": 40.527
+        },
+        {
+          "text": "novantanove",
+          "start": 40.707,
+          "end": 41.507
+        },
+        {
+          "text": "e",
+          "start": 41.527,
+          "end": 41.567
+        },
+        {
+          "text": "otto",
+          "start": 41.567,
+          "end": 41.727
+        },
+        {
+          "text": "per",
+          "start": 41.767,
+          "end": 41.907
+        },
+        {
+          "text": "cento.",
+          "start": 41.967,
+          "end": 42.347
+        }
+      ]
+    },
+    {
+      "start": 43.028,
+      "end": 48.068,
+      "text": "Addestrato su sequenze brevi, ritrova Harry in testi quattromila volte più lunghi.",
+      "words": [
+        {
+          "text": "Addestrato",
+          "start": 43.028,
+          "end": 43.488
+        },
+        {
+          "text": "su",
+          "start": 43.548,
+          "end": 43.608
+        },
+        {
+          "text": "sequenze",
+          "start": 43.668,
+          "end": 44.048
+        },
+        {
+          "text": "brevi,",
+          "start": 44.088,
+          "end": 44.388
+        },
+        {
+          "text": "ritrova",
+          "start": 44.708,
+          "end": 45.068
+        },
+        {
+          "text": "Harry",
+          "start": 45.248,
+          "end": 45.628
+        },
+        {
+          "text": "in",
+          "start": 45.768,
+          "end": 45.848
+        },
+        {
+          "text": "testi",
+          "start": 45.928,
+          "end": 46.228
+        },
+        {
+          "text": "quattromila",
+          "start": 46.388,
+          "end": 47.148
+        },
+        {
+          "text": "volte",
+          "start": 47.188,
+          "end": 47.488
+        },
+        {
+          "text": "più",
+          "start": 47.528,
+          "end": 47.628
+        },
+        {
+          "text": "lunghi.",
+          "start": 47.748,
+          "end": 48.068
+        }
+      ]
+    },
+    {
+      "start": 48.689,
+      "end": 51.049,
+      "text": "E genera fino a cinque volte più veloce.",
+      "words": [
+        {
+          "text": "E",
+          "start": 48.689,
+          "end": 48.729
+        },
+        {
+          "text": "genera",
+          "start": 48.809,
+          "end": 49.149
+        },
+        {
+          "text": "fino",
+          "start": 49.189,
+          "end": 49.369
+        },
+        {
+          "text": "a",
+          "start": 49.409,
+          "end": 49.449
+        },
+        {
+          "text": "cinque",
+          "start": 49.569,
+          "end": 50.089
+        },
+        {
+          "text": "volte",
+          "start": 50.149,
+          "end": 50.489
+        },
+        {
+          "text": "più",
+          "start": 50.529,
+          "end": 50.629
+        },
+        {
+          "text": "veloce.",
+          "start": 50.689,
+          "end": 51.049
+        }
+      ]
+    },
+    {
+      "start": 51.789,
+      "end": 55.11,
+      "text": "È il primo modello senza attention a pareggiare un buon transformer.",
+      "words": [
+        {
+          "text": "È",
+          "start": 51.789,
+          "end": 51.829
+        },
+        {
+          "text": "il",
+          "start": 51.889,
+          "end": 51.969
+        },
+        {
+          "text": "primo",
+          "start": 52.029,
+          "end": 52.249
+        },
+        {
+          "text": "modello",
+          "start": 52.309,
+          "end": 52.689
+        },
+        {
+          "text": "senza",
+          "start": 52.749,
+          "end": 52.969
+        },
+        {
+          "text": "attention",
+          "start": 53.009,
+          "end": 53.469
+        },
+        {
+          "text": "a",
+          "start": 53.609,
+          "end": 53.649
+        },
+        {
+          "text": "pareggiare",
+          "start": 53.709,
+          "end": 54.07
+        },
+        {
+          "text": "un",
+          "start": 54.13,
+          "end": 54.19
+        },
+        {
+          "text": "buon",
+          "start": 54.25,
+          "end": 54.43
+        },
+        {
+          "text": "transformer.",
+          "start": 54.49,
+          "end": 55.11
+        }
+      ]
+    }
+  ]
+}

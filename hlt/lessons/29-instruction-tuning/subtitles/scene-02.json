@@ -1,0 +1,765 @@
+{
+  "duration": 50.979,
+  "segments": [
+    {
+      "start": 0.633,
+      "end": 4.913,
+      "text": "L'instruction tuning si chiama anche SFT, supervised fine-tuning.",
+      "words": [
+        {
+          "text": "L'instruction",
+          "start": 0.633,
+          "end": 1.173
+        },
+        {
+          "text": "tuning",
+          "start": 1.213,
+          "end": 1.493
+        },
+        {
+          "text": "si",
+          "start": 1.613,
+          "end": 1.673
+        },
+        {
+          "text": "chiama",
+          "start": 1.713,
+          "end": 1.893
+        },
+        {
+          "text": "anche",
+          "start": 1.973,
+          "end": 2.173
+        },
+        {
+          "text": "SFT,",
+          "start": 2.533,
+          "end": 2.993
+        },
+        {
+          "text": "supervised",
+          "start": 3.513,
+          "end": 4.173
+        },
+        {
+          "text": "fine-tuning.",
+          "start": 4.313,
+          "end": 4.913
+        }
+      ]
+    },
+    {
+      "start": 5.293,
+      "end": 9.734,
+      "text": "E non c'è niente di nuovo da inventare: è la stessa cross-entropy sul prossimo token.",
+      "words": [
+        {
+          "text": "E",
+          "start": 5.293,
+          "end": 5.333
+        },
+        {
+          "text": "non",
+          "start": 5.413,
+          "end": 5.533
+        },
+        {
+          "text": "c'è",
+          "start": 5.573,
+          "end": 5.693
+        },
+        {
+          "text": "niente",
+          "start": 5.753,
+          "end": 6.114
+        },
+        {
+          "text": "di",
+          "start": 6.154,
+          "end": 6.194
+        },
+        {
+          "text": "nuovo",
+          "start": 6.254,
+          "end": 6.474
+        },
+        {
+          "text": "da",
+          "start": 6.514,
+          "end": 6.574
+        },
+        {
+          "text": "inventare:",
+          "start": 6.614,
+          "end": 7.154
+        },
+        {
+          "text": "è",
+          "start": 7.574,
+          "end": 7.614
+        },
+        {
+          "text": "la",
+          "start": 7.674,
+          "end": 7.734
+        },
+        {
+          "text": "stessa",
+          "start": 7.774,
+          "end": 8.014
+        },
+        {
+          "text": "cross-entropy",
+          "start": 8.094,
+          "end": 8.814
+        },
+        {
+          "text": "sul",
+          "start": 8.874,
+          "end": 8.974
+        },
+        {
+          "text": "prossimo",
+          "start": 9.014,
+          "end": 9.354
+        },
+        {
+          "text": "token.",
+          "start": 9.414,
+          "end": 9.734
+        }
+      ]
+    },
+    {
+      "start": 10.254,
+      "end": 13.755,
+      "text": "Cambiano i dati, che ora sono coppie: istruzione e risposta.",
+      "words": [
+        {
+          "text": "Cambiano",
+          "start": 10.254,
+          "end": 10.574
+        },
+        {
+          "text": "i",
+          "start": 10.634,
+          "end": 10.674
+        },
+        {
+          "text": "dati,",
+          "start": 10.674,
+          "end": 10.934
+        },
+        {
+          "text": "che",
+          "start": 11.174,
+          "end": 11.234
+        },
+        {
+          "text": "ora",
+          "start": 11.274,
+          "end": 11.374
+        },
+        {
+          "text": "sono",
+          "start": 11.434,
+          "end": 11.574
+        },
+        {
+          "text": "coppie:",
+          "start": 11.614,
+          "end": 11.934
+        },
+        {
+          "text": "istruzione",
+          "start": 12.274,
+          "end": 12.934
+        },
+        {
+          "text": "e",
+          "start": 13.194,
+          "end": 13.234
+        },
+        {
+          "text": "risposta.",
+          "start": 13.274,
+          "end": 13.755
+        }
+      ]
+    },
+    {
+      "start": 14.535,
+      "end": 18.735,
+      "text": "Dei marcatori dicono chi sta parlando, e un simbolo di fine chiude il turno.",
+      "words": [
+        {
+          "text": "Dei",
+          "start": 14.535,
+          "end": 14.655
+        },
+        {
+          "text": "marcatori",
+          "start": 14.695,
+          "end": 15.195
+        },
+        {
+          "text": "dicono",
+          "start": 15.275,
+          "end": 15.575
+        },
+        {
+          "text": "chi",
+          "start": 15.635,
+          "end": 15.735
+        },
+        {
+          "text": "sta",
+          "start": 15.775,
+          "end": 15.875
+        },
+        {
+          "text": "parlando,",
+          "start": 15.935,
+          "end": 16.395
+        },
+        {
+          "text": "e",
+          "start": 16.835,
+          "end": 16.875
+        },
+        {
+          "text": "un",
+          "start": 16.955,
+          "end": 17.055
+        },
+        {
+          "text": "simbolo",
+          "start": 17.135,
+          "end": 17.515
+        },
+        {
+          "text": "di",
+          "start": 17.555,
+          "end": 17.615
+        },
+        {
+          "text": "fine",
+          "start": 17.675,
+          "end": 17.915
+        },
+        {
+          "text": "chiude",
+          "start": 18.075,
+          "end": 18.295
+        },
+        {
+          "text": "il",
+          "start": 18.315,
+          "end": 18.355
+        },
+        {
+          "text": "turno.",
+          "start": 18.415,
+          "end": 18.735
+        }
+      ]
+    },
+    {
+      "start": 19.375,
+      "end": 21.716,
+      "text": "C'è una differenza, ed è il punto da ricordare:",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 19.375,
+          "end": 19.495
+        },
+        {
+          "text": "una",
+          "start": 19.515,
+          "end": 19.615
+        },
+        {
+          "text": "differenza,",
+          "start": 19.655,
+          "end": 20.175
+        },
+        {
+          "text": "ed",
+          "start": 20.495,
+          "end": 20.575
+        },
+        {
+          "text": "è",
+          "start": 20.595,
+          "end": 20.635
+        },
+        {
+          "text": "il",
+          "start": 20.655,
+          "end": 20.715
+        },
+        {
+          "text": "punto",
+          "start": 20.795,
+          "end": 21.075
+        },
+        {
+          "text": "da",
+          "start": 21.115,
+          "end": 21.155
+        },
+        {
+          "text": "ricordare:",
+          "start": 21.195,
+          "end": 21.716
+        }
+      ]
+    },
+    {
+      "start": 22.356,
+      "end": 24.616,
+      "text": "la loss si calcola solo sulla risposta.",
+      "words": [
+        {
+          "text": "la",
+          "start": 22.356,
+          "end": 22.416
+        },
+        {
+          "text": "loss",
+          "start": 22.476,
+          "end": 22.716
+        },
+        {
+          "text": "si",
+          "start": 22.976,
+          "end": 23.056
+        },
+        {
+          "text": "calcola",
+          "start": 23.096,
+          "end": 23.456
+        },
+        {
+          "text": "solo",
+          "start": 23.596,
+          "end": 23.856
+        },
+        {
+          "text": "sulla",
+          "start": 23.896,
+          "end": 24.076
+        },
+        {
+          "text": "risposta.",
+          "start": 24.116,
+          "end": 24.616
+        }
+      ]
+    },
+    {
+      "start": 25.256,
+      "end": 26.576,
+      "text": "L'istruzione è contesto.",
+      "words": [
+        {
+          "text": "L'istruzione",
+          "start": 25.256,
+          "end": 25.776
+        },
+        {
+          "text": "è",
+          "start": 25.916,
+          "end": 25.956
+        },
+        {
+          "text": "contesto.",
+          "start": 26.036,
+          "end": 26.576
+        }
+      ]
+    },
+    {
+      "start": 27.296,
+      "end": 29.857,
+      "text": "Il modello la legge, ma non viene corretto su quella,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 27.296,
+          "end": 27.376
+        },
+        {
+          "text": "modello",
+          "start": 27.396,
+          "end": 27.696
+        },
+        {
+          "text": "la",
+          "start": 27.756,
+          "end": 27.816
+        },
+        {
+          "text": "legge,",
+          "start": 27.856,
+          "end": 28.116
+        },
+        {
+          "text": "ma",
+          "start": 28.496,
+          "end": 28.556
+        },
+        {
+          "text": "non",
+          "start": 28.616,
+          "end": 28.716
+        },
+        {
+          "text": "viene",
+          "start": 28.756,
+          "end": 28.996
+        },
+        {
+          "text": "corretto",
+          "start": 29.036,
+          "end": 29.377
+        },
+        {
+          "text": "su",
+          "start": 29.417,
+          "end": 29.497
+        },
+        {
+          "text": "quella,",
+          "start": 29.557,
+          "end": 29.857
+        }
+      ]
+    },
+    {
+      "start": 30.337,
+      "end": 33.997,
+      "text": "perché non deve imparare a fare le domande: deve imparare a rispondere.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 30.337,
+          "end": 30.537
+        },
+        {
+          "text": "non",
+          "start": 30.577,
+          "end": 30.697
+        },
+        {
+          "text": "deve",
+          "start": 30.737,
+          "end": 30.937
+        },
+        {
+          "text": "imparare",
+          "start": 30.977,
+          "end": 31.337
+        },
+        {
+          "text": "a",
+          "start": 31.357,
+          "end": 31.397
+        },
+        {
+          "text": "fare",
+          "start": 31.397,
+          "end": 31.557
+        },
+        {
+          "text": "le",
+          "start": 31.597,
+          "end": 31.657
+        },
+        {
+          "text": "domande:",
+          "start": 31.697,
+          "end": 32.097
+        },
+        {
+          "text": "deve",
+          "start": 32.537,
+          "end": 32.717
+        },
+        {
+          "text": "imparare",
+          "start": 32.757,
+          "end": 33.177
+        },
+        {
+          "text": "a",
+          "start": 33.337,
+          "end": 33.377
+        },
+        {
+          "text": "rispondere.",
+          "start": 33.457,
+          "end": 33.997
+        }
+      ]
+    },
+    {
+      "start": 34.957,
+      "end": 36.097,
+      "text": "Guarda gli ultimi tre token.",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 34.957,
+          "end": 35.197
+        },
+        {
+          "text": "gli",
+          "start": 35.217,
+          "end": 35.317
+        },
+        {
+          "text": "ultimi",
+          "start": 35.337,
+          "end": 35.577
+        },
+        {
+          "text": "tre",
+          "start": 35.617,
+          "end": 35.737
+        },
+        {
+          "text": "token.",
+          "start": 35.797,
+          "end": 36.097
+        }
+      ]
+    },
+    {
+      "start": 36.577,
+      "end": 38.478,
+      "text": "La media è zero virgola quarantadue.",
+      "words": [
+        {
+          "text": "La",
+          "start": 36.577,
+          "end": 36.637
+        },
+        {
+          "text": "media",
+          "start": 36.677,
+          "end": 36.918
+        },
+        {
+          "text": "è",
+          "start": 37.098,
+          "end": 37.138
+        },
+        {
+          "text": "zero",
+          "start": 37.278,
+          "end": 37.518
+        },
+        {
+          "text": "virgola",
+          "start": 37.558,
+          "end": 37.878
+        },
+        {
+          "text": "quarantadue.",
+          "start": 37.938,
+          "end": 38.478
+        }
+      ]
+    },
+    {
+      "start": 39.058,
+      "end": 43.758,
+      "text": "Se contassi tutto, sarebbe più del doppio, e il modello sprecherebbe forze per indovinare quale",
+      "words": [
+        {
+          "text": "Se",
+          "start": 39.058,
+          "end": 39.118
+        },
+        {
+          "text": "contassi",
+          "start": 39.178,
+          "end": 39.538
+        },
+        {
+          "text": "tutto,",
+          "start": 39.578,
+          "end": 39.838
+        },
+        {
+          "text": "sarebbe",
+          "start": 39.978,
+          "end": 40.278
+        },
+        {
+          "text": "più",
+          "start": 40.358,
+          "end": 40.458
+        },
+        {
+          "text": "del",
+          "start": 40.518,
+          "end": 40.658
+        },
+        {
+          "text": "doppio,",
+          "start": 40.698,
+          "end": 41.018
+        },
+        {
+          "text": "e",
+          "start": 41.438,
+          "end": 41.478
+        },
+        {
+          "text": "il",
+          "start": 41.518,
+          "end": 41.598
+        },
+        {
+          "text": "modello",
+          "start": 41.638,
+          "end": 41.958
+        },
+        {
+          "text": "sprecherebbe",
+          "start": 42.018,
+          "end": 42.478
+        },
+        {
+          "text": "forze",
+          "start": 42.518,
+          "end": 42.858
+        },
+        {
+          "text": "per",
+          "start": 42.898,
+          "end": 42.998
+        },
+        {
+          "text": "indovinare",
+          "start": 43.038,
+          "end": 43.498
+        },
+        {
+          "text": "quale",
+          "start": 43.538,
+          "end": 43.758
+        }
+      ]
+    },
+    {
+      "start": 43.778,
+      "end": 44.779,
+      "text": "frase volevi tradurre.",
+      "words": [
+        {
+          "text": "frase",
+          "start": 43.778,
+          "end": 44.058
+        },
+        {
+          "text": "volevi",
+          "start": 44.098,
+          "end": 44.338
+        },
+        {
+          "text": "tradurre.",
+          "start": 44.378,
+          "end": 44.779
+        }
+      ]
+    },
+    {
+      "start": 45.759,
+      "end": 48.779,
+      "text": "Attenzione: anche il simbolo di fine è allenato.",
+      "words": [
+        {
+          "text": "Attenzione:",
+          "start": 45.759,
+          "end": 46.219
+        },
+        {
+          "text": "anche",
+          "start": 46.599,
+          "end": 46.859
+        },
+        {
+          "text": "il",
+          "start": 46.899,
+          "end": 46.959
+        },
+        {
+          "text": "simbolo",
+          "start": 47.059,
+          "end": 47.459
+        },
+        {
+          "text": "di",
+          "start": 47.499,
+          "end": 47.559
+        },
+        {
+          "text": "fine",
+          "start": 47.619,
+          "end": 47.899
+        },
+        {
+          "text": "è",
+          "start": 48.239,
+          "end": 48.279
+        },
+        {
+          "text": "allenato.",
+          "start": 48.319,
+          "end": 48.779
+        }
+      ]
+    },
+    {
+      "start": 49.359,
+      "end": 50.479,
+      "text": "È così che impara a smettere.",
+      "words": [
+        {
+          "text": "È",
+          "start": 49.359,
+          "end": 49.399
+        },
+        {
+          "text": "così",
+          "start": 49.439,
+          "end": 49.619
+        },
+        {
+          "text": "che",
+          "start": 49.679,
+          "end": 49.739
+        },
+        {
+          "text": "impara",
+          "start": 49.779,
+          "end": 50.019
+        },
+        {
+          "text": "a",
+          "start": 50.039,
+          "end": 50.079
+        },
+        {
+          "text": "smettere.",
+          "start": 50.079,
+          "end": 50.479
+        }
+      ]
+    }
+  ]
+}

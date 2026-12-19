@@ -1,0 +1,957 @@
+{
+  "duration": 62.811,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 2.82,
+      "text": "Dove c'è un bordo, l'intensità cambia in fretta.",
+      "words": [
+        {
+          "text": "Dove",
+          "start": 0.06,
+          "end": 0.24
+        },
+        {
+          "text": "c'è",
+          "start": 0.3,
+          "end": 0.38
+        },
+        {
+          "text": "un",
+          "start": 0.44,
+          "end": 0.5
+        },
+        {
+          "text": "bordo,",
+          "start": 0.56,
+          "end": 0.96
+        },
+        {
+          "text": "l'intensità",
+          "start": 1.42,
+          "end": 1.96
+        },
+        {
+          "text": "cambia",
+          "start": 2.06,
+          "end": 2.34
+        },
+        {
+          "text": "in",
+          "start": 2.36,
+          "end": 2.42
+        },
+        {
+          "text": "fretta.",
+          "start": 2.46,
+          "end": 2.82
+        }
+      ]
+    },
+    {
+      "start": 3.361,
+      "end": 4.921,
+      "text": "Quindi per trovare i bordi serve",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 3.361,
+          "end": 3.581
+        },
+        {
+          "text": "per",
+          "start": 3.741,
+          "end": 3.881
+        },
+        {
+          "text": "trovare",
+          "start": 3.921,
+          "end": 4.201
+        },
+        {
+          "text": "i",
+          "start": 4.221,
+          "end": 4.261
+        },
+        {
+          "text": "bordi",
+          "start": 4.281,
+          "end": 4.561
+        },
+        {
+          "text": "serve",
+          "start": 4.621,
+          "end": 4.921
+        }
+      ]
+    },
+    {
+      "start": 5.521,
+      "end": 6.201,
+      "text": "una derivata.",
+      "words": [
+        {
+          "text": "una",
+          "start": 5.521,
+          "end": 5.661
+        },
+        {
+          "text": "derivata.",
+          "start": 5.781,
+          "end": 6.201
+        }
+      ]
+    },
+    {
+      "start": 6.721,
+      "end": 9.902,
+      "text": "Ma i pixel sono discreti, e il limite non si può fare:",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 6.721,
+          "end": 6.801
+        },
+        {
+          "text": "i",
+          "start": 6.921,
+          "end": 6.961
+        },
+        {
+          "text": "pixel",
+          "start": 7.021,
+          "end": 7.361
+        },
+        {
+          "text": "sono",
+          "start": 7.401,
+          "end": 7.581
+        },
+        {
+          "text": "discreti,",
+          "start": 7.621,
+          "end": 8.121
+        },
+        {
+          "text": "e",
+          "start": 8.522,
+          "end": 8.562
+        },
+        {
+          "text": "il",
+          "start": 8.702,
+          "end": 8.782
+        },
+        {
+          "text": "limite",
+          "start": 8.822,
+          "end": 9.102
+        },
+        {
+          "text": "non",
+          "start": 9.202,
+          "end": 9.342
+        },
+        {
+          "text": "si",
+          "start": 9.382,
+          "end": 9.462
+        },
+        {
+          "text": "può",
+          "start": 9.502,
+          "end": 9.582
+        },
+        {
+          "text": "fare:",
+          "start": 9.662,
+          "end": 9.902
+        }
+      ]
+    },
+    {
+      "start": 10.462,
+      "end": 11.582,
+      "text": "usiamo le differenze.",
+      "words": [
+        {
+          "text": "usiamo",
+          "start": 10.462,
+          "end": 10.742
+        },
+        {
+          "text": "le",
+          "start": 10.782,
+          "end": 10.862
+        },
+        {
+          "text": "differenze.",
+          "start": 10.922,
+          "end": 11.582
+        }
+      ]
+    },
+    {
+      "start": 12.602,
+      "end": 14.803,
+      "text": "La prima scelta è la differenza fra due vicini,",
+      "words": [
+        {
+          "text": "La",
+          "start": 12.602,
+          "end": 12.642
+        },
+        {
+          "text": "prima",
+          "start": 12.682,
+          "end": 12.842
+        },
+        {
+          "text": "scelta",
+          "start": 12.902,
+          "end": 13.242
+        },
+        {
+          "text": "è",
+          "start": 13.522,
+          "end": 13.562
+        },
+        {
+          "text": "la",
+          "start": 13.582,
+          "end": 13.642
+        },
+        {
+          "text": "differenza",
+          "start": 13.682,
+          "end": 14.082
+        },
+        {
+          "text": "fra",
+          "start": 14.123,
+          "end": 14.223
+        },
+        {
+          "text": "due",
+          "start": 14.263,
+          "end": 14.383
+        },
+        {
+          "text": "vicini,",
+          "start": 14.423,
+          "end": 14.803
+        }
+      ]
+    },
+    {
+      "start": 15.403,
+      "end": 15.923,
+      "text": "d zero.",
+      "words": [
+        {
+          "text": "d",
+          "start": 15.403,
+          "end": 15.443
+        },
+        {
+          "text": "zero.",
+          "start": 15.623,
+          "end": 15.923
+        }
+      ]
+    },
+    {
+      "start": 16.703,
+      "end": 20.724,
+      "text": "È la più compatta, ma il risultato cade a metà strada fra i due pixel.",
+      "words": [
+        {
+          "text": "È",
+          "start": 16.703,
+          "end": 16.743
+        },
+        {
+          "text": "la",
+          "start": 16.763,
+          "end": 16.823
+        },
+        {
+          "text": "più",
+          "start": 16.863,
+          "end": 16.943
+        },
+        {
+          "text": "compatta,",
+          "start": 17.003,
+          "end": 17.563
+        },
+        {
+          "text": "ma",
+          "start": 18.023,
+          "end": 18.083
+        },
+        {
+          "text": "il",
+          "start": 18.163,
+          "end": 18.223
+        },
+        {
+          "text": "risultato",
+          "start": 18.243,
+          "end": 18.683
+        },
+        {
+          "text": "cade",
+          "start": 18.743,
+          "end": 18.943
+        },
+        {
+          "text": "a",
+          "start": 19.203,
+          "end": 19.243
+        },
+        {
+          "text": "metà",
+          "start": 19.303,
+          "end": 19.483
+        },
+        {
+          "text": "strada",
+          "start": 19.563,
+          "end": 19.924
+        },
+        {
+          "text": "fra",
+          "start": 20.044,
+          "end": 20.144
+        },
+        {
+          "text": "i",
+          "start": 20.204,
+          "end": 20.244
+        },
+        {
+          "text": "due",
+          "start": 20.244,
+          "end": 20.344
+        },
+        {
+          "text": "pixel.",
+          "start": 20.384,
+          "end": 20.724
+        }
+      ]
+    },
+    {
+      "start": 21.844,
+      "end": 27.305,
+      "text": "La seconda è la differenza centrale, d uno: il pixel dopo meno quello prima,",
+      "words": [
+        {
+          "text": "La",
+          "start": 21.844,
+          "end": 21.904
+        },
+        {
+          "text": "seconda",
+          "start": 21.944,
+          "end": 22.264
+        },
+        {
+          "text": "è",
+          "start": 22.384,
+          "end": 22.424
+        },
+        {
+          "text": "la",
+          "start": 22.444,
+          "end": 22.504
+        },
+        {
+          "text": "differenza",
+          "start": 22.544,
+          "end": 23.004
+        },
+        {
+          "text": "centrale,",
+          "start": 23.084,
+          "end": 23.724
+        },
+        {
+          "text": "d",
+          "start": 24.144,
+          "end": 24.184
+        },
+        {
+          "text": "uno:",
+          "start": 24.364,
+          "end": 24.544
+        },
+        {
+          "text": "il",
+          "start": 25.064,
+          "end": 25.144
+        },
+        {
+          "text": "pixel",
+          "start": 25.204,
+          "end": 25.585
+        },
+        {
+          "text": "dopo",
+          "start": 25.725,
+          "end": 26.065
+        },
+        {
+          "text": "meno",
+          "start": 26.425,
+          "end": 26.605
+        },
+        {
+          "text": "quello",
+          "start": 26.645,
+          "end": 26.865
+        },
+        {
+          "text": "prima,",
+          "start": 26.925,
+          "end": 27.305
+        }
+      ]
+    },
+    {
+      "start": 27.525,
+      "end": 28.005,
+      "text": "diviso due.",
+      "words": [
+        {
+          "text": "diviso",
+          "start": 27.525,
+          "end": 27.785
+        },
+        {
+          "text": "due.",
+          "start": 27.825,
+          "end": 28.005
+        }
+      ]
+    },
+    {
+      "start": 28.745,
+      "end": 31.326,
+      "text": "È ben centrata, però ignora il pixel di mezzo.",
+      "words": [
+        {
+          "text": "È",
+          "start": 28.745,
+          "end": 28.785
+        },
+        {
+          "text": "ben",
+          "start": 28.845,
+          "end": 28.965
+        },
+        {
+          "text": "centrata,",
+          "start": 29.025,
+          "end": 29.565
+        },
+        {
+          "text": "però",
+          "start": 29.605,
+          "end": 29.765
+        },
+        {
+          "text": "ignora",
+          "start": 30.245,
+          "end": 30.545
+        },
+        {
+          "text": "il",
+          "start": 30.565,
+          "end": 30.625
+        },
+        {
+          "text": "pixel",
+          "start": 30.645,
+          "end": 30.925
+        },
+        {
+          "text": "di",
+          "start": 30.945,
+          "end": 31.005
+        },
+        {
+          "text": "mezzo.",
+          "start": 31.046,
+          "end": 31.326
+        }
+      ]
+    },
+    {
+      "start": 32.446,
+      "end": 36.046,
+      "text": "Proviamole su x al quadrato, la cui derivata è due x.",
+      "words": [
+        {
+          "text": "Proviamole",
+          "start": 32.446,
+          "end": 32.906
+        },
+        {
+          "text": "su",
+          "start": 33.026,
+          "end": 33.126
+        },
+        {
+          "text": "x",
+          "start": 33.746,
+          "end": 33.786
+        },
+        {
+          "text": "al",
+          "start": 33.906,
+          "end": 33.986
+        },
+        {
+          "text": "quadrato,",
+          "start": 34.046,
+          "end": 34.586
+        },
+        {
+          "text": "la",
+          "start": 34.906,
+          "end": 34.966
+        },
+        {
+          "text": "cui",
+          "start": 35.006,
+          "end": 35.106
+        },
+        {
+          "text": "derivata",
+          "start": 35.126,
+          "end": 35.486
+        },
+        {
+          "text": "è",
+          "start": 35.526,
+          "end": 35.566
+        },
+        {
+          "text": "due",
+          "start": 35.666,
+          "end": 35.826
+        },
+        {
+          "text": "x.",
+          "start": 36.006,
+          "end": 36.046
+        }
+      ]
+    },
+    {
+      "start": 36.947,
+      "end": 39.847,
+      "text": "La prima dà uno, tre, cinque, sette.",
+      "words": [
+        {
+          "text": "La",
+          "start": 36.947,
+          "end": 36.987
+        },
+        {
+          "text": "prima",
+          "start": 37.027,
+          "end": 37.227
+        },
+        {
+          "text": "dà",
+          "start": 37.287,
+          "end": 37.367
+        },
+        {
+          "text": "uno,",
+          "start": 37.747,
+          "end": 38.027
+        },
+        {
+          "text": "tre,",
+          "start": 38.247,
+          "end": 38.407
+        },
+        {
+          "text": "cinque,",
+          "start": 38.847,
+          "end": 39.267
+        },
+        {
+          "text": "sette.",
+          "start": 39.467,
+          "end": 39.847
+        }
+      ]
+    },
+    {
+      "start": 40.427,
+      "end": 42.628,
+      "text": "Sono i valori esatti, ma nei punti a metà:",
+      "words": [
+        {
+          "text": "Sono",
+          "start": 40.427,
+          "end": 40.567
+        },
+        {
+          "text": "i",
+          "start": 40.587,
+          "end": 40.627
+        },
+        {
+          "text": "valori",
+          "start": 40.627,
+          "end": 40.887
+        },
+        {
+          "text": "esatti,",
+          "start": 40.967,
+          "end": 41.507
+        },
+        {
+          "text": "ma",
+          "start": 41.907,
+          "end": 41.967
+        },
+        {
+          "text": "nei",
+          "start": 42.027,
+          "end": 42.147
+        },
+        {
+          "text": "punti",
+          "start": 42.167,
+          "end": 42.368
+        },
+        {
+          "text": "a",
+          "start": 42.408,
+          "end": 42.448
+        },
+        {
+          "text": "metà:",
+          "start": 42.448,
+          "end": 42.628
+        }
+      ]
+    },
+    {
+      "start": 43.188,
+      "end": 45.368,
+      "text": "zero virgola cinque, uno virgola cinque, e così via.",
+      "words": [
+        {
+          "text": "zero",
+          "start": 43.188,
+          "end": 43.328
+        },
+        {
+          "text": "virgola",
+          "start": 43.368,
+          "end": 43.628
+        },
+        {
+          "text": "cinque,",
+          "start": 43.688,
+          "end": 44.068
+        },
+        {
+          "text": "uno",
+          "start": 44.068,
+          "end": 44.168
+        },
+        {
+          "text": "virgola",
+          "start": 44.208,
+          "end": 44.488
+        },
+        {
+          "text": "cinque,",
+          "start": 44.528,
+          "end": 44.848
+        },
+        {
+          "text": "e",
+          "start": 44.928,
+          "end": 44.968
+        },
+        {
+          "text": "così",
+          "start": 45.008,
+          "end": 45.168
+        },
+        {
+          "text": "via.",
+          "start": 45.208,
+          "end": 45.368
+        }
+      ]
+    },
+    {
+      "start": 46.208,
+      "end": 48.489,
+      "text": "La seconda dà due, quattro, sei,",
+      "words": [
+        {
+          "text": "La",
+          "start": 46.208,
+          "end": 46.268
+        },
+        {
+          "text": "seconda",
+          "start": 46.308,
+          "end": 46.588
+        },
+        {
+          "text": "dà",
+          "start": 46.628,
+          "end": 46.708
+        },
+        {
+          "text": "due,",
+          "start": 47.068,
+          "end": 47.328
+        },
+        {
+          "text": "quattro,",
+          "start": 47.548,
+          "end": 48.009
+        },
+        {
+          "text": "sei,",
+          "start": 48.229,
+          "end": 48.489
+        }
+      ]
+    },
+    {
+      "start": 49.089,
+      "end": 50.349,
+      "text": "esatti e nei punti giusti.",
+      "words": [
+        {
+          "text": "esatti",
+          "start": 49.089,
+          "end": 49.569
+        },
+        {
+          "text": "e",
+          "start": 49.629,
+          "end": 49.669
+        },
+        {
+          "text": "nei",
+          "start": 49.669,
+          "end": 49.789
+        },
+        {
+          "text": "punti",
+          "start": 49.809,
+          "end": 50.009
+        },
+        {
+          "text": "giusti.",
+          "start": 50.069,
+          "end": 50.349
+        }
+      ]
+    },
+    {
+      "start": 51.129,
+      "end": 52.169,
+      "text": "Sembra vincere la seconda.",
+      "words": [
+        {
+          "text": "Sembra",
+          "start": 51.129,
+          "end": 51.329
+        },
+        {
+          "text": "vincere",
+          "start": 51.369,
+          "end": 51.649
+        },
+        {
+          "text": "la",
+          "start": 51.689,
+          "end": 51.749
+        },
+        {
+          "text": "seconda.",
+          "start": 51.789,
+          "end": 52.169
+        }
+      ]
+    },
+    {
+      "start": 52.769,
+      "end": 55.57,
+      "text": "Ma prova sul segnale che alterna uno e meno uno:",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 52.769,
+          "end": 52.829
+        },
+        {
+          "text": "prova",
+          "start": 53.009,
+          "end": 53.269
+        },
+        {
+          "text": "sul",
+          "start": 53.309,
+          "end": 53.449
+        },
+        {
+          "text": "segnale",
+          "start": 53.509,
+          "end": 53.87
+        },
+        {
+          "text": "che",
+          "start": 53.91,
+          "end": 53.97
+        },
+        {
+          "text": "alterna",
+          "start": 53.99,
+          "end": 54.37
+        },
+        {
+          "text": "uno",
+          "start": 54.67,
+          "end": 54.89
+        },
+        {
+          "text": "e",
+          "start": 55.11,
+          "end": 55.15
+        },
+        {
+          "text": "meno",
+          "start": 55.17,
+          "end": 55.33
+        },
+        {
+          "text": "uno:",
+          "start": 55.41,
+          "end": 55.57
+        }
+      ]
+    },
+    {
+      "start": 56.37,
+      "end": 59.471,
+      "text": "la differenza centrale confronta due valori uguali, e risponde zero.",
+      "words": [
+        {
+          "text": "la",
+          "start": 56.37,
+          "end": 56.41
+        },
+        {
+          "text": "differenza",
+          "start": 56.45,
+          "end": 56.81
+        },
+        {
+          "text": "centrale",
+          "start": 56.85,
+          "end": 57.23
+        },
+        {
+          "text": "confronta",
+          "start": 57.27,
+          "end": 57.67
+        },
+        {
+          "text": "due",
+          "start": 57.69,
+          "end": 57.79
+        },
+        {
+          "text": "valori",
+          "start": 57.81,
+          "end": 58.03
+        },
+        {
+          "text": "uguali,",
+          "start": 58.07,
+          "end": 58.37
+        },
+        {
+          "text": "e",
+          "start": 58.75,
+          "end": 58.79
+        },
+        {
+          "text": "risponde",
+          "start": 58.83,
+          "end": 59.15
+        },
+        {
+          "text": "zero.",
+          "start": 59.23,
+          "end": 59.471
+        }
+      ]
+    },
+    {
+      "start": 60.171,
+      "end": 62.311,
+      "text": "Non vede la variazione più forte che esista.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 60.171,
+          "end": 60.291
+        },
+        {
+          "text": "vede",
+          "start": 60.311,
+          "end": 60.471
+        },
+        {
+          "text": "la",
+          "start": 60.511,
+          "end": 60.571
+        },
+        {
+          "text": "variazione",
+          "start": 60.591,
+          "end": 60.991
+        },
+        {
+          "text": "più",
+          "start": 61.091,
+          "end": 61.211
+        },
+        {
+          "text": "forte",
+          "start": 61.371,
+          "end": 61.731
+        },
+        {
+          "text": "che",
+          "start": 61.771,
+          "end": 61.851
+        },
+        {
+          "text": "esista.",
+          "start": 61.931,
+          "end": 62.311
+        }
+      ]
+    }
+  ]
+}

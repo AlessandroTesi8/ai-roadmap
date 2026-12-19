@@ -1,0 +1,787 @@
+{
+  "duration": 52.89,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.521,
+      "text": "RLHF funziona, ma è una macchina complicata.",
+      "words": [
+        {
+          "text": "RLHF",
+          "start": 0.08,
+          "end": 0.86
+        },
+        {
+          "text": "funziona,",
+          "start": 1.0,
+          "end": 1.58
+        },
+        {
+          "text": "ma",
+          "start": 1.96,
+          "end": 2.02
+        },
+        {
+          "text": "è",
+          "start": 2.2,
+          "end": 2.24
+        },
+        {
+          "text": "una",
+          "start": 2.34,
+          "end": 2.461
+        },
+        {
+          "text": "macchina",
+          "start": 2.501,
+          "end": 2.861
+        },
+        {
+          "text": "complicata.",
+          "start": 2.901,
+          "end": 3.521
+        }
+      ]
+    },
+    {
+      "start": 4.201,
+      "end": 8.002,
+      "text": "Nel duemilaventitré arriva una scorciatoia elegante: DPO,",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 4.201,
+          "end": 4.321
+        },
+        {
+          "text": "duemilaventitré",
+          "start": 4.341,
+          "end": 5.041
+        },
+        {
+          "text": "arriva",
+          "start": 5.241,
+          "end": 5.541
+        },
+        {
+          "text": "una",
+          "start": 5.621,
+          "end": 5.741
+        },
+        {
+          "text": "scorciatoia",
+          "start": 5.801,
+          "end": 6.441
+        },
+        {
+          "text": "elegante:",
+          "start": 6.501,
+          "end": 7.081
+        },
+        {
+          "text": "DPO,",
+          "start": 7.622,
+          "end": 8.002
+        }
+      ]
+    },
+    {
+      "start": 8.662,
+      "end": 10.802,
+      "text": "ottimizzazione diretta delle preferenze.",
+      "words": [
+        {
+          "text": "ottimizzazione",
+          "start": 8.662,
+          "end": 9.462
+        },
+        {
+          "text": "diretta",
+          "start": 9.522,
+          "end": 9.922
+        },
+        {
+          "text": "delle",
+          "start": 10.002,
+          "end": 10.202
+        },
+        {
+          "text": "preferenze.",
+          "start": 10.222,
+          "end": 10.802
+        }
+      ]
+    },
+    {
+      "start": 11.502,
+      "end": 14.183,
+      "text": "La formula sembra lunga, ma ha una forma che conosci:",
+      "words": [
+        {
+          "text": "La",
+          "start": 11.502,
+          "end": 11.562
+        },
+        {
+          "text": "formula",
+          "start": 11.602,
+          "end": 11.982
+        },
+        {
+          "text": "sembra",
+          "start": 12.062,
+          "end": 12.302
+        },
+        {
+          "text": "lunga,",
+          "start": 12.342,
+          "end": 12.663
+        },
+        {
+          "text": "ma",
+          "start": 12.863,
+          "end": 12.923
+        },
+        {
+          "text": "ha",
+          "start": 13.083,
+          "end": 13.143
+        },
+        {
+          "text": "una",
+          "start": 13.203,
+          "end": 13.303
+        },
+        {
+          "text": "forma",
+          "start": 13.363,
+          "end": 13.583
+        },
+        {
+          "text": "che",
+          "start": 13.623,
+          "end": 13.703
+        },
+        {
+          "text": "conosci:",
+          "start": 13.763,
+          "end": 14.183
+        }
+      ]
+    },
+    {
+      "start": 14.843,
+      "end": 17.804,
+      "text": "meno il logaritmo della sigmoide di una differenza.",
+      "words": [
+        {
+          "text": "meno",
+          "start": 14.843,
+          "end": 15.103
+        },
+        {
+          "text": "il",
+          "start": 15.323,
+          "end": 15.383
+        },
+        {
+          "text": "logaritmo",
+          "start": 15.423,
+          "end": 15.983
+        },
+        {
+          "text": "della",
+          "start": 16.143,
+          "end": 16.303
+        },
+        {
+          "text": "sigmoide",
+          "start": 16.363,
+          "end": 16.903
+        },
+        {
+          "text": "di",
+          "start": 17.003,
+          "end": 17.063
+        },
+        {
+          "text": "una",
+          "start": 17.103,
+          "end": 17.203
+        },
+        {
+          "text": "differenza.",
+          "start": 17.243,
+          "end": 17.804
+        }
+      ]
+    },
+    {
+      "start": 18.564,
+      "end": 20.064,
+      "text": "È la loss del reward model.",
+      "words": [
+        {
+          "text": "È",
+          "start": 18.564,
+          "end": 18.604
+        },
+        {
+          "text": "la",
+          "start": 18.664,
+          "end": 18.724
+        },
+        {
+          "text": "loss",
+          "start": 18.784,
+          "end": 19.024
+        },
+        {
+          "text": "del",
+          "start": 19.204,
+          "end": 19.324
+        },
+        {
+          "text": "reward",
+          "start": 19.384,
+          "end": 19.724
+        },
+        {
+          "text": "model.",
+          "start": 19.784,
+          "end": 20.064
+        }
+      ]
+    },
+    {
+      "start": 20.764,
+      "end": 21.784,
+      "text": "Solo che il giudice non c'è.",
+      "words": [
+        {
+          "text": "Solo",
+          "start": 20.764,
+          "end": 20.944
+        },
+        {
+          "text": "che",
+          "start": 20.964,
+          "end": 21.044
+        },
+        {
+          "text": "il",
+          "start": 21.084,
+          "end": 21.144
+        },
+        {
+          "text": "giudice",
+          "start": 21.184,
+          "end": 21.484
+        },
+        {
+          "text": "non",
+          "start": 21.524,
+          "end": 21.624
+        },
+        {
+          "text": "c'è.",
+          "start": 21.664,
+          "end": 21.784
+        }
+      ]
+    },
+    {
+      "start": 22.464,
+      "end": 23.825,
+      "text": "Al suo posto c'è una domanda:",
+      "words": [
+        {
+          "text": "Al",
+          "start": 22.464,
+          "end": 22.545
+        },
+        {
+          "text": "suo",
+          "start": 22.585,
+          "end": 22.685
+        },
+        {
+          "text": "posto",
+          "start": 22.725,
+          "end": 23.045
+        },
+        {
+          "text": "c'è",
+          "start": 23.165,
+          "end": 23.285
+        },
+        {
+          "text": "una",
+          "start": 23.325,
+          "end": 23.425
+        },
+        {
+          "text": "domanda:",
+          "start": 23.445,
+          "end": 23.825
+        }
+      ]
+    },
+    {
+      "start": 24.505,
+      "end": 27.886,
+      "text": "quanto il modello rende probabile questa risposta, rispetto a prima?",
+      "words": [
+        {
+          "text": "quanto",
+          "start": 24.505,
+          "end": 24.785
+        },
+        {
+          "text": "il",
+          "start": 24.825,
+          "end": 24.905
+        },
+        {
+          "text": "modello",
+          "start": 24.945,
+          "end": 25.325
+        },
+        {
+          "text": "rende",
+          "start": 25.385,
+          "end": 25.645
+        },
+        {
+          "text": "probabile",
+          "start": 25.685,
+          "end": 26.145
+        },
+        {
+          "text": "questa",
+          "start": 26.165,
+          "end": 26.385
+        },
+        {
+          "text": "risposta,",
+          "start": 26.445,
+          "end": 26.965
+        },
+        {
+          "text": "rispetto",
+          "start": 27.185,
+          "end": 27.526
+        },
+        {
+          "text": "a",
+          "start": 27.546,
+          "end": 27.586
+        },
+        {
+          "text": "prima?",
+          "start": 27.626,
+          "end": 27.886
+        }
+      ]
+    },
+    {
+      "start": 28.746,
+      "end": 31.626,
+      "text": "Se quella scelta è salita e quella scartata è scesa,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 28.746,
+          "end": 28.826
+        },
+        {
+          "text": "quella",
+          "start": 28.866,
+          "end": 29.066
+        },
+        {
+          "text": "scelta",
+          "start": 29.126,
+          "end": 29.466
+        },
+        {
+          "text": "è",
+          "start": 29.506,
+          "end": 29.546
+        },
+        {
+          "text": "salita",
+          "start": 29.626,
+          "end": 30.026
+        },
+        {
+          "text": "e",
+          "start": 30.306,
+          "end": 30.346
+        },
+        {
+          "text": "quella",
+          "start": 30.366,
+          "end": 30.546
+        },
+        {
+          "text": "scartata",
+          "start": 30.586,
+          "end": 31.026
+        },
+        {
+          "text": "è",
+          "start": 31.086,
+          "end": 31.126
+        },
+        {
+          "text": "scesa,",
+          "start": 31.166,
+          "end": 31.626
+        }
+      ]
+    },
+    {
+      "start": 31.986,
+      "end": 32.947,
+      "text": "la loss è bassa.",
+      "words": [
+        {
+          "text": "la",
+          "start": 31.986,
+          "end": 32.066
+        },
+        {
+          "text": "loss",
+          "start": 32.106,
+          "end": 32.346
+        },
+        {
+          "text": "è",
+          "start": 32.506,
+          "end": 32.546
+        },
+        {
+          "text": "bassa.",
+          "start": 32.607,
+          "end": 32.947
+        }
+      ]
+    },
+    {
+      "start": 33.667,
+      "end": 37.207,
+      "text": "In memoria restano due modelli, quello che impara e quello di partenza.",
+      "words": [
+        {
+          "text": "In",
+          "start": 33.667,
+          "end": 33.747
+        },
+        {
+          "text": "memoria",
+          "start": 33.767,
+          "end": 34.107
+        },
+        {
+          "text": "restano",
+          "start": 34.227,
+          "end": 34.527
+        },
+        {
+          "text": "due",
+          "start": 34.607,
+          "end": 34.707
+        },
+        {
+          "text": "modelli,",
+          "start": 34.747,
+          "end": 35.167
+        },
+        {
+          "text": "quello",
+          "start": 35.467,
+          "end": 35.667
+        },
+        {
+          "text": "che",
+          "start": 35.687,
+          "end": 35.747
+        },
+        {
+          "text": "impara",
+          "start": 35.807,
+          "end": 36.207
+        },
+        {
+          "text": "e",
+          "start": 36.347,
+          "end": 36.387
+        },
+        {
+          "text": "quello",
+          "start": 36.407,
+          "end": 36.587
+        },
+        {
+          "text": "di",
+          "start": 36.607,
+          "end": 36.667
+        },
+        {
+          "text": "partenza.",
+          "start": 36.707,
+          "end": 37.207
+        }
+      ]
+    },
+    {
+      "start": 37.748,
+      "end": 40.348,
+      "text": "Non c'è bisogno di generare niente: bastano le coppie.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 37.748,
+          "end": 37.868
+        },
+        {
+          "text": "c'è",
+          "start": 37.888,
+          "end": 38.008
+        },
+        {
+          "text": "bisogno",
+          "start": 38.048,
+          "end": 38.348
+        },
+        {
+          "text": "di",
+          "start": 38.388,
+          "end": 38.448
+        },
+        {
+          "text": "generare",
+          "start": 38.488,
+          "end": 38.868
+        },
+        {
+          "text": "niente:",
+          "start": 38.908,
+          "end": 39.288
+        },
+        {
+          "text": "bastano",
+          "start": 39.588,
+          "end": 39.928
+        },
+        {
+          "text": "le",
+          "start": 39.948,
+          "end": 40.008
+        },
+        {
+          "text": "coppie.",
+          "start": 40.048,
+          "end": 40.348
+        }
+      ]
+    },
+    {
+      "start": 41.008,
+      "end": 44.829,
+      "text": "È un normale addestramento supervisionato, più semplice e più stabile.",
+      "words": [
+        {
+          "text": "È",
+          "start": 41.008,
+          "end": 41.048
+        },
+        {
+          "text": "un",
+          "start": 41.128,
+          "end": 41.208
+        },
+        {
+          "text": "normale",
+          "start": 41.248,
+          "end": 41.608
+        },
+        {
+          "text": "addestramento",
+          "start": 41.648,
+          "end": 42.188
+        },
+        {
+          "text": "supervisionato,",
+          "start": 42.228,
+          "end": 42.969
+        },
+        {
+          "text": "più",
+          "start": 43.349,
+          "end": 43.469
+        },
+        {
+          "text": "semplice",
+          "start": 43.549,
+          "end": 44.069
+        },
+        {
+          "text": "e",
+          "start": 44.229,
+          "end": 44.269
+        },
+        {
+          "text": "più",
+          "start": 44.309,
+          "end": 44.389
+        },
+        {
+          "text": "stabile.",
+          "start": 44.449,
+          "end": 44.829
+        }
+      ]
+    },
+    {
+      "start": 45.589,
+      "end": 49.13,
+      "text": "Al primo passo i due modelli sono uguali, quindi i rapporti valgono uno,",
+      "words": [
+        {
+          "text": "Al",
+          "start": 45.589,
+          "end": 45.689
+        },
+        {
+          "text": "primo",
+          "start": 45.709,
+          "end": 45.889
+        },
+        {
+          "text": "passo",
+          "start": 45.949,
+          "end": 46.229
+        },
+        {
+          "text": "i",
+          "start": 46.329,
+          "end": 46.369
+        },
+        {
+          "text": "due",
+          "start": 46.389,
+          "end": 46.509
+        },
+        {
+          "text": "modelli",
+          "start": 46.529,
+          "end": 46.809
+        },
+        {
+          "text": "sono",
+          "start": 46.869,
+          "end": 47.029
+        },
+        {
+          "text": "uguali,",
+          "start": 47.069,
+          "end": 47.409
+        },
+        {
+          "text": "quindi",
+          "start": 47.73,
+          "end": 47.95
+        },
+        {
+          "text": "i",
+          "start": 47.99,
+          "end": 48.03
+        },
+        {
+          "text": "rapporti",
+          "start": 48.03,
+          "end": 48.47
+        },
+        {
+          "text": "valgono",
+          "start": 48.51,
+          "end": 48.85
+        },
+        {
+          "text": "uno,",
+          "start": 48.95,
+          "end": 49.13
+        }
+      ]
+    },
+    {
+      "start": 49.47,
+      "end": 52.39,
+      "text": "la differenza è zero, e la loss è il logaritmo di due.",
+      "words": [
+        {
+          "text": "la",
+          "start": 49.47,
+          "end": 49.53
+        },
+        {
+          "text": "differenza",
+          "start": 49.57,
+          "end": 50.01
+        },
+        {
+          "text": "è",
+          "start": 50.07,
+          "end": 50.11
+        },
+        {
+          "text": "zero,",
+          "start": 50.19,
+          "end": 50.47
+        },
+        {
+          "text": "e",
+          "start": 50.75,
+          "end": 50.79
+        },
+        {
+          "text": "la",
+          "start": 50.81,
+          "end": 50.85
+        },
+        {
+          "text": "loss",
+          "start": 50.89,
+          "end": 51.13
+        },
+        {
+          "text": "è",
+          "start": 51.47,
+          "end": 51.51
+        },
+        {
+          "text": "il",
+          "start": 51.55,
+          "end": 51.61
+        },
+        {
+          "text": "logaritmo",
+          "start": 51.63,
+          "end": 52.07
+        },
+        {
+          "text": "di",
+          "start": 52.11,
+          "end": 52.19
+        },
+        {
+          "text": "due.",
+          "start": 52.23,
+          "end": 52.39
+        }
+      ]
+    }
+  ]
+}

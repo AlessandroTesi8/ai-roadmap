@@ -1,0 +1,769 @@
+{
+  "duration": 53.263,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 1.52,
+      "text": "BERT ha avuto molti figli.",
+      "words": [
+        {
+          "text": "BERT",
+          "start": 0.06,
+          "end": 0.34
+        },
+        {
+          "text": "ha",
+          "start": 0.48,
+          "end": 0.54
+        },
+        {
+          "text": "avuto",
+          "start": 0.6,
+          "end": 0.84
+        },
+        {
+          "text": "molti",
+          "start": 0.9,
+          "end": 1.14
+        },
+        {
+          "text": "figli.",
+          "start": 1.2,
+          "end": 1.52
+        }
+      ]
+    },
+    {
+      "start": 2.14,
+      "end": 7.041,
+      "text": "RoBERTa ha scoperto che bastava addestrarlo di più, e che il compito delle due frasi",
+      "words": [
+        {
+          "text": "RoBERTa",
+          "start": 2.14,
+          "end": 2.541
+        },
+        {
+          "text": "ha",
+          "start": 2.801,
+          "end": 2.861
+        },
+        {
+          "text": "scoperto",
+          "start": 2.921,
+          "end": 3.321
+        },
+        {
+          "text": "che",
+          "start": 3.381,
+          "end": 3.461
+        },
+        {
+          "text": "bastava",
+          "start": 3.581,
+          "end": 3.981
+        },
+        {
+          "text": "addestrarlo",
+          "start": 4.021,
+          "end": 4.621
+        },
+        {
+          "text": "di",
+          "start": 4.661,
+          "end": 4.721
+        },
+        {
+          "text": "più,",
+          "start": 4.761,
+          "end": 4.901
+        },
+        {
+          "text": "e",
+          "start": 5.361,
+          "end": 5.401
+        },
+        {
+          "text": "che",
+          "start": 5.481,
+          "end": 5.581
+        },
+        {
+          "text": "il",
+          "start": 5.661,
+          "end": 5.721
+        },
+        {
+          "text": "compito",
+          "start": 5.801,
+          "end": 6.261
+        },
+        {
+          "text": "delle",
+          "start": 6.321,
+          "end": 6.521
+        },
+        {
+          "text": "due",
+          "start": 6.561,
+          "end": 6.681
+        },
+        {
+          "text": "frasi",
+          "start": 6.721,
+          "end": 7.041
+        }
+      ]
+    },
+    {
+      "start": 7.161,
+      "end": 7.762,
+      "text": "non serviva.",
+      "words": [
+        {
+          "text": "non",
+          "start": 7.161,
+          "end": 7.281
+        },
+        {
+          "text": "serviva.",
+          "start": 7.341,
+          "end": 7.762
+        }
+      ]
+    },
+    {
+      "start": 8.582,
+      "end": 10.282,
+      "text": "ELECTRA ha risolto lo spreco:",
+      "words": [
+        {
+          "text": "ELECTRA",
+          "start": 8.582,
+          "end": 9.042
+        },
+        {
+          "text": "ha",
+          "start": 9.302,
+          "end": 9.362
+        },
+        {
+          "text": "risolto",
+          "start": 9.422,
+          "end": 9.742
+        },
+        {
+          "text": "lo",
+          "start": 9.782,
+          "end": 9.842
+        },
+        {
+          "text": "spreco:",
+          "start": 9.882,
+          "end": 10.282
+        }
+      ]
+    },
+    {
+      "start": 10.862,
+      "end": 14.503,
+      "text": "un piccolo modello sostituisce alcune parole, e quello grande dice,",
+      "words": [
+        {
+          "text": "un",
+          "start": 10.862,
+          "end": 10.962
+        },
+        {
+          "text": "piccolo",
+          "start": 11.042,
+          "end": 11.402
+        },
+        {
+          "text": "modello",
+          "start": 11.442,
+          "end": 11.822
+        },
+        {
+          "text": "sostituisce",
+          "start": 11.862,
+          "end": 12.462
+        },
+        {
+          "text": "alcune",
+          "start": 12.502,
+          "end": 12.783
+        },
+        {
+          "text": "parole,",
+          "start": 12.823,
+          "end": 13.163
+        },
+        {
+          "text": "e",
+          "start": 13.623,
+          "end": 13.663
+        },
+        {
+          "text": "quello",
+          "start": 13.723,
+          "end": 13.923
+        },
+        {
+          "text": "grande",
+          "start": 13.963,
+          "end": 14.243
+        },
+        {
+          "text": "dice,",
+          "start": 14.303,
+          "end": 14.503
+        }
+      ]
+    },
+    {
+      "start": 14.643,
+      "end": 16.243,
+      "text": "per ogni token, se è autentico.",
+      "words": [
+        {
+          "text": "per",
+          "start": 14.643,
+          "end": 14.783
+        },
+        {
+          "text": "ogni",
+          "start": 14.823,
+          "end": 15.003
+        },
+        {
+          "text": "token,",
+          "start": 15.043,
+          "end": 15.363
+        },
+        {
+          "text": "se",
+          "start": 15.483,
+          "end": 15.563
+        },
+        {
+          "text": "è",
+          "start": 15.623,
+          "end": 15.663
+        },
+        {
+          "text": "autentico.",
+          "start": 15.703,
+          "end": 16.243
+        }
+      ]
+    },
+    {
+      "start": 16.823,
+      "end": 18.584,
+      "text": "Ogni posizione torna a insegnare.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 16.823,
+          "end": 17.043
+        },
+        {
+          "text": "posizione",
+          "start": 17.123,
+          "end": 17.643
+        },
+        {
+          "text": "torna",
+          "start": 17.684,
+          "end": 17.944
+        },
+        {
+          "text": "a",
+          "start": 17.984,
+          "end": 18.024
+        },
+        {
+          "text": "insegnare.",
+          "start": 18.044,
+          "end": 18.584
+        }
+      ]
+    },
+    {
+      "start": 19.484,
+      "end": 23.905,
+      "text": "DistilBERT è un allievo che imita il maestro: quasi altrettanto bravo,",
+      "words": [
+        {
+          "text": "DistilBERT",
+          "start": 19.484,
+          "end": 20.164
+        },
+        {
+          "text": "è",
+          "start": 20.384,
+          "end": 20.424
+        },
+        {
+          "text": "un",
+          "start": 20.544,
+          "end": 20.624
+        },
+        {
+          "text": "allievo",
+          "start": 20.664,
+          "end": 21.024
+        },
+        {
+          "text": "che",
+          "start": 21.504,
+          "end": 21.584
+        },
+        {
+          "text": "imita",
+          "start": 21.684,
+          "end": 21.924
+        },
+        {
+          "text": "il",
+          "start": 21.964,
+          "end": 22.024
+        },
+        {
+          "text": "maestro:",
+          "start": 22.064,
+          "end": 22.484
+        },
+        {
+          "text": "quasi",
+          "start": 22.805,
+          "end": 23.105
+        },
+        {
+          "text": "altrettanto",
+          "start": 23.145,
+          "end": 23.585
+        },
+        {
+          "text": "bravo,",
+          "start": 23.625,
+          "end": 23.905
+        }
+      ]
+    },
+    {
+      "start": 24.165,
+      "end": 25.065,
+      "text": "molto più leggero.",
+      "words": [
+        {
+          "text": "molto",
+          "start": 24.165,
+          "end": 24.505
+        },
+        {
+          "text": "più",
+          "start": 24.565,
+          "end": 24.645
+        },
+        {
+          "text": "leggero.",
+          "start": 24.705,
+          "end": 25.065
+        }
+      ]
+    },
+    {
+      "start": 25.985,
+      "end": 28.406,
+      "text": "XLM-R parla cento lingue.",
+      "words": [
+        {
+          "text": "XLM-R",
+          "start": 25.985,
+          "end": 27.005
+        },
+        {
+          "text": "parla",
+          "start": 27.325,
+          "end": 27.585
+        },
+        {
+          "text": "cento",
+          "start": 27.685,
+          "end": 28.026
+        },
+        {
+          "text": "lingue.",
+          "start": 28.086,
+          "end": 28.406
+        }
+      ]
+    },
+    {
+      "start": 29.146,
+      "end": 31.366,
+      "text": "E qui torna un vecchio amico: se peschi a caso,",
+      "words": [
+        {
+          "text": "E",
+          "start": 29.146,
+          "end": 29.186
+        },
+        {
+          "text": "qui",
+          "start": 29.286,
+          "end": 29.406
+        },
+        {
+          "text": "torna",
+          "start": 29.446,
+          "end": 29.686
+        },
+        {
+          "text": "un",
+          "start": 29.686,
+          "end": 29.726
+        },
+        {
+          "text": "vecchio",
+          "start": 29.746,
+          "end": 29.966
+        },
+        {
+          "text": "amico:",
+          "start": 29.986,
+          "end": 30.226
+        },
+        {
+          "text": "se",
+          "start": 30.586,
+          "end": 30.646
+        },
+        {
+          "text": "peschi",
+          "start": 30.726,
+          "end": 30.946
+        },
+        {
+          "text": "a",
+          "start": 30.986,
+          "end": 31.026
+        },
+        {
+          "text": "caso,",
+          "start": 31.066,
+          "end": 31.366
+        }
+      ]
+    },
+    {
+      "start": 31.506,
+      "end": 35.887,
+      "text": "vedi solo inglese, quindi elevi le frequenze a un esponente minore di uno,",
+      "words": [
+        {
+          "text": "vedi",
+          "start": 31.506,
+          "end": 31.706
+        },
+        {
+          "text": "solo",
+          "start": 31.766,
+          "end": 31.926
+        },
+        {
+          "text": "inglese,",
+          "start": 31.966,
+          "end": 32.366
+        },
+        {
+          "text": "quindi",
+          "start": 32.767,
+          "end": 33.007
+        },
+        {
+          "text": "elevi",
+          "start": 33.287,
+          "end": 33.607
+        },
+        {
+          "text": "le",
+          "start": 33.687,
+          "end": 33.747
+        },
+        {
+          "text": "frequenze",
+          "start": 33.787,
+          "end": 34.287
+        },
+        {
+          "text": "a",
+          "start": 34.327,
+          "end": 34.367
+        },
+        {
+          "text": "un",
+          "start": 34.387,
+          "end": 34.467
+        },
+        {
+          "text": "esponente",
+          "start": 34.507,
+          "end": 35.087
+        },
+        {
+          "text": "minore",
+          "start": 35.147,
+          "end": 35.447
+        },
+        {
+          "text": "di",
+          "start": 35.507,
+          "end": 35.587
+        },
+        {
+          "text": "uno,",
+          "start": 35.707,
+          "end": 35.887
+        }
+      ]
+    },
+    {
+      "start": 36.407,
+      "end": 37.928,
+      "text": "e le lingue piccole pesano di più.",
+      "words": [
+        {
+          "text": "e",
+          "start": 36.407,
+          "end": 36.447
+        },
+        {
+          "text": "le",
+          "start": 36.547,
+          "end": 36.607
+        },
+        {
+          "text": "lingue",
+          "start": 36.647,
+          "end": 36.907
+        },
+        {
+          "text": "piccole",
+          "start": 36.947,
+          "end": 37.367
+        },
+        {
+          "text": "pesano",
+          "start": 37.407,
+          "end": 37.687
+        },
+        {
+          "text": "di",
+          "start": 37.727,
+          "end": 37.787
+        },
+        {
+          "text": "più.",
+          "start": 37.828,
+          "end": 37.928
+        }
+      ]
+    },
+    {
+      "start": 38.948,
+      "end": 42.228,
+      "text": "ModernBERT, infine, porta le novità dei grandi modelli.",
+      "words": [
+        {
+          "text": "ModernBERT,",
+          "start": 38.948,
+          "end": 39.468
+        },
+        {
+          "text": "infine,",
+          "start": 39.768,
+          "end": 40.108
+        },
+        {
+          "text": "porta",
+          "start": 40.428,
+          "end": 40.688
+        },
+        {
+          "text": "le",
+          "start": 40.788,
+          "end": 40.848
+        },
+        {
+          "text": "novità",
+          "start": 40.888,
+          "end": 41.188
+        },
+        {
+          "text": "dei",
+          "start": 41.268,
+          "end": 41.388
+        },
+        {
+          "text": "grandi",
+          "start": 41.428,
+          "end": 41.728
+        },
+        {
+          "text": "modelli.",
+          "start": 41.788,
+          "end": 42.228
+        }
+      ]
+    },
+    {
+      "start": 42.989,
+      "end": 46.169,
+      "text": "Nota le dimensioni: un centinaio di milioni di parametri.",
+      "words": [
+        {
+          "text": "Nota",
+          "start": 42.989,
+          "end": 43.209
+        },
+        {
+          "text": "le",
+          "start": 43.249,
+          "end": 43.309
+        },
+        {
+          "text": "dimensioni:",
+          "start": 43.329,
+          "end": 43.849
+        },
+        {
+          "text": "un",
+          "start": 44.229,
+          "end": 44.329
+        },
+        {
+          "text": "centinaio",
+          "start": 44.409,
+          "end": 45.069
+        },
+        {
+          "text": "di",
+          "start": 45.109,
+          "end": 45.189
+        },
+        {
+          "text": "milioni",
+          "start": 45.229,
+          "end": 45.589
+        },
+        {
+          "text": "di",
+          "start": 45.629,
+          "end": 45.689
+        },
+        {
+          "text": "parametri.",
+          "start": 45.729,
+          "end": 46.169
+        }
+      ]
+    },
+    {
+      "start": 46.989,
+      "end": 48.63,
+      "text": "Mille volte meno di GPT tre.",
+      "words": [
+        {
+          "text": "Mille",
+          "start": 46.989,
+          "end": 47.309
+        },
+        {
+          "text": "volte",
+          "start": 47.349,
+          "end": 47.649
+        },
+        {
+          "text": "meno",
+          "start": 47.709,
+          "end": 47.91
+        },
+        {
+          "text": "di",
+          "start": 47.97,
+          "end": 48.03
+        },
+        {
+          "text": "GPT",
+          "start": 48.09,
+          "end": 48.37
+        },
+        {
+          "text": "tre.",
+          "start": 48.49,
+          "end": 48.63
+        }
+      ]
+    },
+    {
+      "start": 49.47,
+      "end": 52.59,
+      "text": "Per classificare e cercare, sono ancora la scelta più pratica.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 49.47,
+          "end": 49.59
+        },
+        {
+          "text": "classificare",
+          "start": 49.63,
+          "end": 50.25
+        },
+        {
+          "text": "e",
+          "start": 50.27,
+          "end": 50.31
+        },
+        {
+          "text": "cercare,",
+          "start": 50.29,
+          "end": 50.73
+        },
+        {
+          "text": "sono",
+          "start": 50.99,
+          "end": 51.17
+        },
+        {
+          "text": "ancora",
+          "start": 51.23,
+          "end": 51.61
+        },
+        {
+          "text": "la",
+          "start": 51.67,
+          "end": 51.73
+        },
+        {
+          "text": "scelta",
+          "start": 51.75,
+          "end": 52.05
+        },
+        {
+          "text": "più",
+          "start": 52.09,
+          "end": 52.17
+        },
+        {
+          "text": "pratica.",
+          "start": 52.23,
+          "end": 52.59
+        }
+      ]
+    }
+  ]
+}

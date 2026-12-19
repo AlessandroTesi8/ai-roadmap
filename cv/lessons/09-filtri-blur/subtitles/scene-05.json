@@ -1,0 +1,825 @@
+{
+  "duration": 53.63,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.48,
+      "text": "Mettiamo i tre filtri uno accanto all'altro.",
+      "words": [
+        {
+          "text": "Mettiamo",
+          "start": 0.04,
+          "end": 0.46
+        },
+        {
+          "text": "i",
+          "start": 0.52,
+          "end": 0.56
+        },
+        {
+          "text": "tre",
+          "start": 0.62,
+          "end": 0.76
+        },
+        {
+          "text": "filtri",
+          "start": 0.84,
+          "end": 1.24
+        },
+        {
+          "text": "uno",
+          "start": 1.44,
+          "end": 1.58
+        },
+        {
+          "text": "accanto",
+          "start": 1.62,
+          "end": 1.98
+        },
+        {
+          "text": "all'altro.",
+          "start": 2.0,
+          "end": 2.48
+        }
+      ]
+    },
+    {
+      "start": 3.001,
+      "end": 5.581,
+      "text": "Il box ha un sidelobe negativo, gli altri due no.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 3.001,
+          "end": 3.101
+        },
+        {
+          "text": "box",
+          "start": 3.121,
+          "end": 3.321
+        },
+        {
+          "text": "ha",
+          "start": 3.481,
+          "end": 3.521
+        },
+        {
+          "text": "un",
+          "start": 3.601,
+          "end": 3.681
+        },
+        {
+          "text": "sidelobe",
+          "start": 3.761,
+          "end": 4.161
+        },
+        {
+          "text": "negativo,",
+          "start": 4.201,
+          "end": 4.701
+        },
+        {
+          "text": "gli",
+          "start": 4.901,
+          "end": 5.001
+        },
+        {
+          "text": "altri",
+          "start": 5.041,
+          "end": 5.261
+        },
+        {
+          "text": "due",
+          "start": 5.301,
+          "end": 5.461
+        },
+        {
+          "text": "no.",
+          "start": 5.501,
+          "end": 5.581
+        }
+      ]
+    },
+    {
+      "start": 6.341,
+      "end": 9.882,
+      "text": "Alla frequenza massima il box da tre lascia passare un terzo,",
+      "words": [
+        {
+          "text": "Alla",
+          "start": 6.341,
+          "end": 6.501
+        },
+        {
+          "text": "frequenza",
+          "start": 6.541,
+          "end": 6.921
+        },
+        {
+          "text": "massima",
+          "start": 6.981,
+          "end": 7.421
+        },
+        {
+          "text": "il",
+          "start": 7.621,
+          "end": 7.701
+        },
+        {
+          "text": "box",
+          "start": 7.761,
+          "end": 7.921
+        },
+        {
+          "text": "da",
+          "start": 8.042,
+          "end": 8.102
+        },
+        {
+          "text": "tre",
+          "start": 8.162,
+          "end": 8.282
+        },
+        {
+          "text": "lascia",
+          "start": 8.482,
+          "end": 8.702
+        },
+        {
+          "text": "passare",
+          "start": 8.762,
+          "end": 9.102
+        },
+        {
+          "text": "un",
+          "start": 9.242,
+          "end": 9.342
+        },
+        {
+          "text": "terzo,",
+          "start": 9.442,
+          "end": 9.882
+        }
+      ]
+    },
+    {
+      "start": 10.362,
+      "end": 14.603,
+      "text": "la gaussiana un residuo piccolo, il binomiale esattamente niente.",
+      "words": [
+        {
+          "text": "la",
+          "start": 10.362,
+          "end": 10.422
+        },
+        {
+          "text": "gaussiana",
+          "start": 10.462,
+          "end": 10.982
+        },
+        {
+          "text": "un",
+          "start": 11.002,
+          "end": 11.062
+        },
+        {
+          "text": "residuo",
+          "start": 11.102,
+          "end": 11.442
+        },
+        {
+          "text": "piccolo,",
+          "start": 11.502,
+          "end": 12.022
+        },
+        {
+          "text": "il",
+          "start": 12.282,
+          "end": 12.362
+        },
+        {
+          "text": "binomiale",
+          "start": 12.422,
+          "end": 12.962
+        },
+        {
+          "text": "esattamente",
+          "start": 13.182,
+          "end": 13.943
+        },
+        {
+          "text": "niente.",
+          "start": 14.163,
+          "end": 14.603
+        }
+      ]
+    },
+    {
+      "start": 15.463,
+      "end": 18.664,
+      "text": "La gaussiana è l'unica davvero uguale in tutte le direzioni.",
+      "words": [
+        {
+          "text": "La",
+          "start": 15.463,
+          "end": 15.523
+        },
+        {
+          "text": "gaussiana",
+          "start": 15.563,
+          "end": 15.983
+        },
+        {
+          "text": "è",
+          "start": 16.183,
+          "end": 16.223
+        },
+        {
+          "text": "l'unica",
+          "start": 16.323,
+          "end": 16.643
+        },
+        {
+          "text": "davvero",
+          "start": 16.743,
+          "end": 17.203
+        },
+        {
+          "text": "uguale",
+          "start": 17.263,
+          "end": 17.563
+        },
+        {
+          "text": "in",
+          "start": 17.623,
+          "end": 17.683
+        },
+        {
+          "text": "tutte",
+          "start": 17.743,
+          "end": 17.983
+        },
+        {
+          "text": "le",
+          "start": 18.023,
+          "end": 18.083
+        },
+        {
+          "text": "direzioni.",
+          "start": 18.103,
+          "end": 18.664
+        }
+      ]
+    },
+    {
+      "start": 19.264,
+      "end": 21.024,
+      "text": "Due box in fila non danno un box.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 19.264,
+          "end": 19.404
+        },
+        {
+          "text": "box",
+          "start": 19.424,
+          "end": 19.564
+        },
+        {
+          "text": "in",
+          "start": 19.664,
+          "end": 19.724
+        },
+        {
+          "text": "fila",
+          "start": 19.764,
+          "end": 19.984
+        },
+        {
+          "text": "non",
+          "start": 20.204,
+          "end": 20.344
+        },
+        {
+          "text": "danno",
+          "start": 20.384,
+          "end": 20.684
+        },
+        {
+          "text": "un",
+          "start": 20.724,
+          "end": 20.784
+        },
+        {
+          "text": "box.",
+          "start": 20.824,
+          "end": 21.024
+        }
+      ]
+    },
+    {
+      "start": 21.664,
+      "end": 26.185,
+      "text": "Due gaussiane danno una gaussiana, e con i binomiali la regola è esatta.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 21.664,
+          "end": 21.804
+        },
+        {
+          "text": "gaussiane",
+          "start": 21.844,
+          "end": 22.384
+        },
+        {
+          "text": "danno",
+          "start": 22.604,
+          "end": 22.844
+        },
+        {
+          "text": "una",
+          "start": 22.904,
+          "end": 23.024
+        },
+        {
+          "text": "gaussiana,",
+          "start": 23.064,
+          "end": 23.604
+        },
+        {
+          "text": "e",
+          "start": 24.085,
+          "end": 24.125
+        },
+        {
+          "text": "con",
+          "start": 24.185,
+          "end": 24.325
+        },
+        {
+          "text": "i",
+          "start": 24.365,
+          "end": 24.405
+        },
+        {
+          "text": "binomiali",
+          "start": 24.425,
+          "end": 24.905
+        },
+        {
+          "text": "la",
+          "start": 25.045,
+          "end": 25.105
+        },
+        {
+          "text": "regola",
+          "start": 25.165,
+          "end": 25.465
+        },
+        {
+          "text": "è",
+          "start": 25.625,
+          "end": 25.665
+        },
+        {
+          "text": "esatta.",
+          "start": 25.745,
+          "end": 26.185
+        }
+      ]
+    },
+    {
+      "start": 26.965,
+      "end": 30.626,
+      "text": "Il box però resta il più economico, e su hardware limitato si usa ancora,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 26.965,
+          "end": 27.045
+        },
+        {
+          "text": "box",
+          "start": 27.085,
+          "end": 27.225
+        },
+        {
+          "text": "però",
+          "start": 27.445,
+          "end": 27.585
+        },
+        {
+          "text": "resta",
+          "start": 27.685,
+          "end": 27.865
+        },
+        {
+          "text": "il",
+          "start": 27.905,
+          "end": 27.965
+        },
+        {
+          "text": "più",
+          "start": 27.985,
+          "end": 28.065
+        },
+        {
+          "text": "economico,",
+          "start": 28.105,
+          "end": 28.585
+        },
+        {
+          "text": "e",
+          "start": 28.945,
+          "end": 28.985
+        },
+        {
+          "text": "su",
+          "start": 29.065,
+          "end": 29.125
+        },
+        {
+          "text": "hardware",
+          "start": 29.165,
+          "end": 29.486
+        },
+        {
+          "text": "limitato",
+          "start": 29.506,
+          "end": 29.906
+        },
+        {
+          "text": "si",
+          "start": 30.006,
+          "end": 30.066
+        },
+        {
+          "text": "usa",
+          "start": 30.126,
+          "end": 30.226
+        },
+        {
+          "text": "ancora,",
+          "start": 30.286,
+          "end": 30.626
+        }
+      ]
+    },
+    {
+      "start": 30.806,
+      "end": 32.066,
+      "text": "magari ripetuto tre volte.",
+      "words": [
+        {
+          "text": "magari",
+          "start": 30.806,
+          "end": 31.086
+        },
+        {
+          "text": "ripetuto",
+          "start": 31.146,
+          "end": 31.486
+        },
+        {
+          "text": "tre",
+          "start": 31.546,
+          "end": 31.646
+        },
+        {
+          "text": "volte.",
+          "start": 31.726,
+          "end": 32.066
+        }
+      ]
+    },
+    {
+      "start": 32.786,
+      "end": 37.667,
+      "text": "Un'immagine mentale utile: sfocare con una gaussiana è come lasciar diffondere il calore.",
+      "words": [
+        {
+          "text": "Un'immagine",
+          "start": 32.786,
+          "end": 33.246
+        },
+        {
+          "text": "mentale",
+          "start": 33.286,
+          "end": 33.606
+        },
+        {
+          "text": "utile:",
+          "start": 33.666,
+          "end": 33.966
+        },
+        {
+          "text": "sfocare",
+          "start": 34.386,
+          "end": 34.907
+        },
+        {
+          "text": "con",
+          "start": 34.947,
+          "end": 35.067
+        },
+        {
+          "text": "una",
+          "start": 35.107,
+          "end": 35.207
+        },
+        {
+          "text": "gaussiana",
+          "start": 35.267,
+          "end": 35.807
+        },
+        {
+          "text": "è",
+          "start": 35.967,
+          "end": 36.007
+        },
+        {
+          "text": "come",
+          "start": 36.067,
+          "end": 36.227
+        },
+        {
+          "text": "lasciar",
+          "start": 36.287,
+          "end": 36.587
+        },
+        {
+          "text": "diffondere",
+          "start": 36.647,
+          "end": 37.167
+        },
+        {
+          "text": "il",
+          "start": 37.207,
+          "end": 37.267
+        },
+        {
+          "text": "calore.",
+          "start": 37.307,
+          "end": 37.667
+        }
+      ]
+    },
+    {
+      "start": 38.087,
+      "end": 40.728,
+      "text": "Più tempo passa, più la temperatura si uniforma.",
+      "words": [
+        {
+          "text": "Più",
+          "start": 38.087,
+          "end": 38.187
+        },
+        {
+          "text": "tempo",
+          "start": 38.247,
+          "end": 38.527
+        },
+        {
+          "text": "passa,",
+          "start": 38.567,
+          "end": 38.947
+        },
+        {
+          "text": "più",
+          "start": 39.167,
+          "end": 39.287
+        },
+        {
+          "text": "la",
+          "start": 39.367,
+          "end": 39.447
+        },
+        {
+          "text": "temperatura",
+          "start": 39.487,
+          "end": 40.068
+        },
+        {
+          "text": "si",
+          "start": 40.108,
+          "end": 40.168
+        },
+        {
+          "text": "uniforma.",
+          "start": 40.228,
+          "end": 40.728
+        }
+      ]
+    },
+    {
+      "start": 41.348,
+      "end": 43.268,
+      "text": "Questa idea tornerà quando parleremo di scale.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 41.348,
+          "end": 41.528
+        },
+        {
+          "text": "idea",
+          "start": 41.568,
+          "end": 41.728
+        },
+        {
+          "text": "tornerà",
+          "start": 41.788,
+          "end": 42.088
+        },
+        {
+          "text": "quando",
+          "start": 42.188,
+          "end": 42.408
+        },
+        {
+          "text": "parleremo",
+          "start": 42.448,
+          "end": 42.828
+        },
+        {
+          "text": "di",
+          "start": 42.868,
+          "end": 42.928
+        },
+        {
+          "text": "scale.",
+          "start": 42.968,
+          "end": 43.268
+        }
+      ]
+    },
+    {
+      "start": 43.988,
+      "end": 45.108,
+      "text": "E un consiglio per l'orale.",
+      "words": [
+        {
+          "text": "E",
+          "start": 43.988,
+          "end": 44.028
+        },
+        {
+          "text": "un",
+          "start": 44.128,
+          "end": 44.208
+        },
+        {
+          "text": "consiglio",
+          "start": 44.248,
+          "end": 44.628
+        },
+        {
+          "text": "per",
+          "start": 44.648,
+          "end": 44.728
+        },
+        {
+          "text": "l'orale.",
+          "start": 44.768,
+          "end": 45.108
+        }
+      ]
+    },
+    {
+      "start": 45.609,
+      "end": 49.069,
+      "text": "Quando ti chiedono di un filtro, descrivi sempre tutte e due le viste:",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 45.609,
+          "end": 45.829
+        },
+        {
+          "text": "ti",
+          "start": 45.909,
+          "end": 45.969
+        },
+        {
+          "text": "chiedono",
+          "start": 46.009,
+          "end": 46.309
+        },
+        {
+          "text": "di",
+          "start": 46.349,
+          "end": 46.389
+        },
+        {
+          "text": "un",
+          "start": 46.429,
+          "end": 46.489
+        },
+        {
+          "text": "filtro,",
+          "start": 46.569,
+          "end": 47.009
+        },
+        {
+          "text": "descrivi",
+          "start": 47.269,
+          "end": 47.649
+        },
+        {
+          "text": "sempre",
+          "start": 47.709,
+          "end": 47.969
+        },
+        {
+          "text": "tutte",
+          "start": 48.069,
+          "end": 48.349
+        },
+        {
+          "text": "e",
+          "start": 48.369,
+          "end": 48.409
+        },
+        {
+          "text": "due",
+          "start": 48.469,
+          "end": 48.609
+        },
+        {
+          "text": "le",
+          "start": 48.649,
+          "end": 48.709
+        },
+        {
+          "text": "viste:",
+          "start": 48.749,
+          "end": 49.069
+        }
+      ]
+    },
+    {
+      "start": 49.569,
+      "end": 53.13,
+      "text": "com'è il kernel nello spazio, e che cosa fa alle frequenze.",
+      "words": [
+        {
+          "text": "com'è",
+          "start": 49.569,
+          "end": 49.749
+        },
+        {
+          "text": "il",
+          "start": 49.849,
+          "end": 49.909
+        },
+        {
+          "text": "kernel",
+          "start": 49.969,
+          "end": 50.389
+        },
+        {
+          "text": "nello",
+          "start": 50.509,
+          "end": 50.73
+        },
+        {
+          "text": "spazio,",
+          "start": 50.77,
+          "end": 51.23
+        },
+        {
+          "text": "e",
+          "start": 51.59,
+          "end": 51.63
+        },
+        {
+          "text": "che",
+          "start": 51.69,
+          "end": 51.77
+        },
+        {
+          "text": "cosa",
+          "start": 51.87,
+          "end": 52.11
+        },
+        {
+          "text": "fa",
+          "start": 52.17,
+          "end": 52.25
+        },
+        {
+          "text": "alle",
+          "start": 52.47,
+          "end": 52.63
+        },
+        {
+          "text": "frequenze.",
+          "start": 52.67,
+          "end": 53.13
+        }
+      ]
+    }
+  ]
+}

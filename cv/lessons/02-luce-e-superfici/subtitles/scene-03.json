@@ -1,0 +1,919 @@
+{
+  "duration": 57.765,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 5.22,
+      "text": "Il modello più semplice è quello di Lambert, per le superfici perfettamente opache come il",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.06,
+          "end": 0.14
+        },
+        {
+          "text": "modello",
+          "start": 0.18,
+          "end": 0.5
+        },
+        {
+          "text": "più",
+          "start": 0.54,
+          "end": 0.64
+        },
+        {
+          "text": "semplice",
+          "start": 0.72,
+          "end": 1.2
+        },
+        {
+          "text": "è",
+          "start": 1.4,
+          "end": 1.44
+        },
+        {
+          "text": "quello",
+          "start": 1.48,
+          "end": 1.72
+        },
+        {
+          "text": "di",
+          "start": 1.78,
+          "end": 1.84
+        },
+        {
+          "text": "Lambert,",
+          "start": 1.92,
+          "end": 2.4
+        },
+        {
+          "text": "per",
+          "start": 2.76,
+          "end": 2.86
+        },
+        {
+          "text": "le",
+          "start": 2.92,
+          "end": 2.98
+        },
+        {
+          "text": "superfici",
+          "start": 3.02,
+          "end": 3.54
+        },
+        {
+          "text": "perfettamente",
+          "start": 3.66,
+          "end": 4.34
+        },
+        {
+          "text": "opache",
+          "start": 4.38,
+          "end": 4.78
+        },
+        {
+          "text": "come",
+          "start": 4.88,
+          "end": 5.08
+        },
+        {
+          "text": "il",
+          "start": 5.14,
+          "end": 5.22
+        }
+      ]
+    },
+    {
+      "start": 5.3,
+      "end": 6.241,
+      "text": "gesso o un muro.",
+      "words": [
+        {
+          "text": "gesso",
+          "start": 5.3,
+          "end": 5.68
+        },
+        {
+          "text": "o",
+          "start": 5.82,
+          "end": 5.86
+        },
+        {
+          "text": "un",
+          "start": 5.9,
+          "end": 5.961
+        },
+        {
+          "text": "muro.",
+          "start": 6.001,
+          "end": 6.241
+        }
+      ]
+    },
+    {
+      "start": 7.021,
+      "end": 10.201,
+      "text": "La luce che esce è albedo, per luce che entra,",
+      "words": [
+        {
+          "text": "La",
+          "start": 7.021,
+          "end": 7.081
+        },
+        {
+          "text": "luce",
+          "start": 7.121,
+          "end": 7.341
+        },
+        {
+          "text": "che",
+          "start": 7.361,
+          "end": 7.441
+        },
+        {
+          "text": "esce",
+          "start": 7.541,
+          "end": 7.781
+        },
+        {
+          "text": "è",
+          "start": 7.961,
+          "end": 8.001
+        },
+        {
+          "text": "albedo,",
+          "start": 8.221,
+          "end": 8.781
+        },
+        {
+          "text": "per",
+          "start": 9.021,
+          "end": 9.181
+        },
+        {
+          "text": "luce",
+          "start": 9.401,
+          "end": 9.681
+        },
+        {
+          "text": "che",
+          "start": 9.721,
+          "end": 9.821
+        },
+        {
+          "text": "entra,",
+          "start": 9.921,
+          "end": 10.201
+        }
+      ]
+    },
+    {
+      "start": 10.461,
+      "end": 12.381,
+      "text": "per il prodotto scalare fra n e p.",
+      "words": [
+        {
+          "text": "per",
+          "start": 10.461,
+          "end": 10.581
+        },
+        {
+          "text": "il",
+          "start": 10.621,
+          "end": 10.681
+        },
+        {
+          "text": "prodotto",
+          "start": 10.721,
+          "end": 11.081
+        },
+        {
+          "text": "scalare",
+          "start": 11.141,
+          "end": 11.521
+        },
+        {
+          "text": "fra",
+          "start": 11.581,
+          "end": 11.701
+        },
+        {
+          "text": "n",
+          "start": 12.021,
+          "end": 12.061
+        },
+        {
+          "text": "e",
+          "start": 12.221,
+          "end": 12.261
+        },
+        {
+          "text": "p.",
+          "start": 12.341,
+          "end": 12.381
+        }
+      ]
+    },
+    {
+      "start": 13.201,
+      "end": 16.941,
+      "text": "L'albedo dice quanto riflette il materiale: vicino a uno è bianco,",
+      "words": [
+        {
+          "text": "L'albedo",
+          "start": 13.201,
+          "end": 13.561
+        },
+        {
+          "text": "dice",
+          "start": 13.601,
+          "end": 13.801
+        },
+        {
+          "text": "quanto",
+          "start": 13.921,
+          "end": 14.241
+        },
+        {
+          "text": "riflette",
+          "start": 14.281,
+          "end": 14.621
+        },
+        {
+          "text": "il",
+          "start": 14.661,
+          "end": 14.701
+        },
+        {
+          "text": "materiale:",
+          "start": 14.741,
+          "end": 15.221
+        },
+        {
+          "text": "vicino",
+          "start": 15.621,
+          "end": 15.941
+        },
+        {
+          "text": "a",
+          "start": 15.981,
+          "end": 16.021
+        },
+        {
+          "text": "uno",
+          "start": 16.081,
+          "end": 16.261
+        },
+        {
+          "text": "è",
+          "start": 16.441,
+          "end": 16.481
+        },
+        {
+          "text": "bianco,",
+          "start": 16.541,
+          "end": 16.941
+        }
+      ]
+    },
+    {
+      "start": 17.281,
+      "end": 18.422,
+      "text": "vicino a zero è nero.",
+      "words": [
+        {
+          "text": "vicino",
+          "start": 17.281,
+          "end": 17.561
+        },
+        {
+          "text": "a",
+          "start": 17.601,
+          "end": 17.641
+        },
+        {
+          "text": "zero",
+          "start": 17.701,
+          "end": 17.922
+        },
+        {
+          "text": "è",
+          "start": 18.082,
+          "end": 18.122
+        },
+        {
+          "text": "nero.",
+          "start": 18.202,
+          "end": 18.422
+        }
+      ]
+    },
+    {
+      "start": 19.122,
+      "end": 22.962,
+      "text": "Il prodotto scalare fra due vettori unitari è il coseno dell'angolo tra loro.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 19.122,
+          "end": 19.202
+        },
+        {
+          "text": "prodotto",
+          "start": 19.242,
+          "end": 19.542
+        },
+        {
+          "text": "scalare",
+          "start": 19.582,
+          "end": 19.942
+        },
+        {
+          "text": "fra",
+          "start": 20.002,
+          "end": 20.102
+        },
+        {
+          "text": "due",
+          "start": 20.182,
+          "end": 20.282
+        },
+        {
+          "text": "vettori",
+          "start": 20.322,
+          "end": 20.622
+        },
+        {
+          "text": "unitari",
+          "start": 20.682,
+          "end": 21.162
+        },
+        {
+          "text": "è",
+          "start": 21.342,
+          "end": 21.382
+        },
+        {
+          "text": "il",
+          "start": 21.462,
+          "end": 21.542
+        },
+        {
+          "text": "coseno",
+          "start": 21.622,
+          "end": 22.042
+        },
+        {
+          "text": "dell'angolo",
+          "start": 22.082,
+          "end": 22.522
+        },
+        {
+          "text": "tra",
+          "start": 22.562,
+          "end": 22.662
+        },
+        {
+          "text": "loro.",
+          "start": 22.762,
+          "end": 22.962
+        }
+      ]
+    },
+    {
+      "start": 23.522,
+      "end": 27.122,
+      "text": "Guarda la sfera: dove la normale punta verso la luce è chiara,",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 23.522,
+          "end": 23.722
+        },
+        {
+          "text": "la",
+          "start": 23.782,
+          "end": 23.822
+        },
+        {
+          "text": "sfera:",
+          "start": 23.862,
+          "end": 24.102
+        },
+        {
+          "text": "dove",
+          "start": 24.642,
+          "end": 24.802
+        },
+        {
+          "text": "la",
+          "start": 24.882,
+          "end": 24.942
+        },
+        {
+          "text": "normale",
+          "start": 25.002,
+          "end": 25.382
+        },
+        {
+          "text": "punta",
+          "start": 25.462,
+          "end": 25.742
+        },
+        {
+          "text": "verso",
+          "start": 25.802,
+          "end": 26.062
+        },
+        {
+          "text": "la",
+          "start": 26.122,
+          "end": 26.182
+        },
+        {
+          "text": "luce",
+          "start": 26.202,
+          "end": 26.462
+        },
+        {
+          "text": "è",
+          "start": 26.622,
+          "end": 26.662
+        },
+        {
+          "text": "chiara,",
+          "start": 26.762,
+          "end": 27.122
+        }
+      ]
+    },
+    {
+      "start": 27.662,
+      "end": 32.023,
+      "text": "dove la luce arriva di taglio diventa scura, e in mezzo c'è una sfumatura morbida.",
+      "words": [
+        {
+          "text": "dove",
+          "start": 27.662,
+          "end": 27.802
+        },
+        {
+          "text": "la",
+          "start": 27.842,
+          "end": 27.882
+        },
+        {
+          "text": "luce",
+          "start": 27.922,
+          "end": 28.122
+        },
+        {
+          "text": "arriva",
+          "start": 28.182,
+          "end": 28.462
+        },
+        {
+          "text": "di",
+          "start": 28.502,
+          "end": 28.542
+        },
+        {
+          "text": "taglio",
+          "start": 28.582,
+          "end": 28.902
+        },
+        {
+          "text": "diventa",
+          "start": 29.002,
+          "end": 29.322
+        },
+        {
+          "text": "scura,",
+          "start": 29.382,
+          "end": 29.723
+        },
+        {
+          "text": "e",
+          "start": 30.163,
+          "end": 30.203
+        },
+        {
+          "text": "in",
+          "start": 30.243,
+          "end": 30.303
+        },
+        {
+          "text": "mezzo",
+          "start": 30.343,
+          "end": 30.643
+        },
+        {
+          "text": "c'è",
+          "start": 30.723,
+          "end": 30.843
+        },
+        {
+          "text": "una",
+          "start": 30.883,
+          "end": 31.003
+        },
+        {
+          "text": "sfumatura",
+          "start": 31.063,
+          "end": 31.563
+        },
+        {
+          "text": "morbida.",
+          "start": 31.603,
+          "end": 32.023
+        }
+      ]
+    },
+    {
+      "start": 32.743,
+      "end": 33.223,
+      "text": "Con i numeri.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 32.743,
+          "end": 32.863
+        },
+        {
+          "text": "i",
+          "start": 32.883,
+          "end": 32.923
+        },
+        {
+          "text": "numeri.",
+          "start": 32.943,
+          "end": 33.223
+        }
+      ]
+    },
+    {
+      "start": 33.663,
+      "end": 37.743,
+      "text": "Albedo zero virgola otto e luce cento: di fronte esce ottanta.",
+      "words": [
+        {
+          "text": "Albedo",
+          "start": 33.663,
+          "end": 33.963
+        },
+        {
+          "text": "zero",
+          "start": 34.103,
+          "end": 34.283
+        },
+        {
+          "text": "virgola",
+          "start": 34.323,
+          "end": 34.603
+        },
+        {
+          "text": "otto",
+          "start": 34.683,
+          "end": 34.903
+        },
+        {
+          "text": "e",
+          "start": 35.043,
+          "end": 35.083
+        },
+        {
+          "text": "luce",
+          "start": 35.163,
+          "end": 35.403
+        },
+        {
+          "text": "cento:",
+          "start": 35.563,
+          "end": 35.943
+        },
+        {
+          "text": "di",
+          "start": 36.303,
+          "end": 36.363
+        },
+        {
+          "text": "fronte",
+          "start": 36.403,
+          "end": 36.723
+        },
+        {
+          "text": "esce",
+          "start": 36.863,
+          "end": 37.083
+        },
+        {
+          "text": "ottanta.",
+          "start": 37.223,
+          "end": 37.743
+        }
+      ]
+    },
+    {
+      "start": 38.263,
+      "end": 41.844,
+      "text": "A sessanta gradi il coseno vale un mezzo, quindi esce quaranta.",
+      "words": [
+        {
+          "text": "A",
+          "start": 38.263,
+          "end": 38.303
+        },
+        {
+          "text": "sessanta",
+          "start": 38.343,
+          "end": 38.683
+        },
+        {
+          "text": "gradi",
+          "start": 38.743,
+          "end": 39.023
+        },
+        {
+          "text": "il",
+          "start": 39.183,
+          "end": 39.243
+        },
+        {
+          "text": "coseno",
+          "start": 39.283,
+          "end": 39.623
+        },
+        {
+          "text": "vale",
+          "start": 39.663,
+          "end": 39.843
+        },
+        {
+          "text": "un",
+          "start": 39.883,
+          "end": 39.943
+        },
+        {
+          "text": "mezzo,",
+          "start": 39.983,
+          "end": 40.303
+        },
+        {
+          "text": "quindi",
+          "start": 40.583,
+          "end": 40.823
+        },
+        {
+          "text": "esce",
+          "start": 40.943,
+          "end": 41.163
+        },
+        {
+          "text": "quaranta.",
+          "start": 41.323,
+          "end": 41.844
+        }
+      ]
+    },
+    {
+      "start": 42.464,
+      "end": 43.664,
+      "text": "A novanta gradi, zero.",
+      "words": [
+        {
+          "text": "A",
+          "start": 42.464,
+          "end": 42.504
+        },
+        {
+          "text": "novanta",
+          "start": 42.504,
+          "end": 42.864
+        },
+        {
+          "text": "gradi,",
+          "start": 42.904,
+          "end": 43.124
+        },
+        {
+          "text": "zero.",
+          "start": 43.444,
+          "end": 43.664
+        }
+      ]
+    },
+    {
+      "start": 44.344,
+      "end": 46.924,
+      "text": "Se il coseno fosse negativo, la luce arriverebbe da dietro,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 44.344,
+          "end": 44.404
+        },
+        {
+          "text": "il",
+          "start": 44.444,
+          "end": 44.504
+        },
+        {
+          "text": "coseno",
+          "start": 44.524,
+          "end": 44.804
+        },
+        {
+          "text": "fosse",
+          "start": 44.844,
+          "end": 45.044
+        },
+        {
+          "text": "negativo,",
+          "start": 45.104,
+          "end": 45.484
+        },
+        {
+          "text": "la",
+          "start": 45.684,
+          "end": 45.744
+        },
+        {
+          "text": "luce",
+          "start": 45.784,
+          "end": 45.984
+        },
+        {
+          "text": "arriverebbe",
+          "start": 46.024,
+          "end": 46.464
+        },
+        {
+          "text": "da",
+          "start": 46.484,
+          "end": 46.544
+        },
+        {
+          "text": "dietro,",
+          "start": 46.604,
+          "end": 46.924
+        }
+      ]
+    },
+    {
+      "start": 47.144,
+      "end": 47.964,
+      "text": "e si mette zero.",
+      "words": [
+        {
+          "text": "e",
+          "start": 47.144,
+          "end": 47.184
+        },
+        {
+          "text": "si",
+          "start": 47.264,
+          "end": 47.344
+        },
+        {
+          "text": "mette",
+          "start": 47.404,
+          "end": 47.624
+        },
+        {
+          "text": "zero.",
+          "start": 47.724,
+          "end": 47.964
+        }
+      ]
+    },
+    {
+      "start": 48.644,
+      "end": 52.284,
+      "text": "E guarda che cosa manca nella formula: la direzione di chi guarda.",
+      "words": [
+        {
+          "text": "E",
+          "start": 48.644,
+          "end": 48.684
+        },
+        {
+          "text": "guarda",
+          "start": 48.724,
+          "end": 48.964
+        },
+        {
+          "text": "che",
+          "start": 49.044,
+          "end": 49.124
+        },
+        {
+          "text": "cosa",
+          "start": 49.284,
+          "end": 49.544
+        },
+        {
+          "text": "manca",
+          "start": 49.604,
+          "end": 49.904
+        },
+        {
+          "text": "nella",
+          "start": 49.944,
+          "end": 50.104
+        },
+        {
+          "text": "formula:",
+          "start": 50.144,
+          "end": 50.544
+        },
+        {
+          "text": "la",
+          "start": 51.044,
+          "end": 51.104
+        },
+        {
+          "text": "direzione",
+          "start": 51.144,
+          "end": 51.624
+        },
+        {
+          "text": "di",
+          "start": 51.664,
+          "end": 51.744
+        },
+        {
+          "text": "chi",
+          "start": 51.784,
+          "end": 51.864
+        },
+        {
+          "text": "guarda.",
+          "start": 51.924,
+          "end": 52.284
+        }
+      ]
+    },
+    {
+      "start": 52.884,
+      "end": 57.265,
+      "text": "Una superficie lambertiana è ugualmente luminosa da qualunque punto la osservi.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 52.884,
+          "end": 53.004
+        },
+        {
+          "text": "superficie",
+          "start": 53.044,
+          "end": 53.525
+        },
+        {
+          "text": "lambertiana",
+          "start": 53.565,
+          "end": 54.245
+        },
+        {
+          "text": "è",
+          "start": 54.465,
+          "end": 54.505
+        },
+        {
+          "text": "ugualmente",
+          "start": 54.645,
+          "end": 55.205
+        },
+        {
+          "text": "luminosa",
+          "start": 55.265,
+          "end": 55.665
+        },
+        {
+          "text": "da",
+          "start": 55.725,
+          "end": 55.805
+        },
+        {
+          "text": "qualunque",
+          "start": 55.925,
+          "end": 56.405
+        },
+        {
+          "text": "punto",
+          "start": 56.445,
+          "end": 56.705
+        },
+        {
+          "text": "la",
+          "start": 56.765,
+          "end": 56.825
+        },
+        {
+          "text": "osservi.",
+          "start": 56.845,
+          "end": 57.265
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Le tue foto</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"></head>
+<body>
+<header><h1>Filtri e Fourier sulle tue foto</h1><p>Lezioni 3 e 4 · le foto restano in questa pagina, non vengono inviate · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Filtri su una foto</h2>
+<div class="btns"><label class="file">Carica una foto<input type="file" accept="image/*" data-slot="0"></label><button data-demo="0">Esempio: casa</button><button data-demo="1">Esempio: volto</button></div>
+<div class="row"><figure><canvas id="f0" width="256" height="256"></canvas><figcaption>Ingresso (con rumore)</figcaption></figure><figure><canvas id="f1" width="256" height="256"></canvas><figcaption id="fcap">Risultato</figcaption></figure>
+<div class="col">
+<label class="ctl"><span class="n">Filtro</span><select id="op"><option value="box">Box</option><option value="gauss">Gaussiana</option><option value="bin">Binomiale ripetuto</option><option value="sharp" selected>Sharpening</option><option value="sobel">Sobel, modulo</option><option value="lap">Laplaciano</option><option value="log">LoG</option></select></label>
+<label class="ctl"><span class="n">σ</span><input type="range" id="sig" min="0.5" max="6" step="0.1" value="1.5"><output id="sigo"></output></label>
+<label class="ctl"><span class="n">Forza sharpening</span><input type="range" id="amt" min="0" max="5" step="0.1" value="1"><output id="amto"></output></label>
+<label class="ctl"><span class="n">Rumore</span><input type="range" id="noi" min="0" max="40" value="0"><output id="noio"></output></label>
+<div class="calc" id="fc"></div></div></div>
+</section>
+<section class="card">
+<h2>2 · Scambia ampiezza e fase</h2>
+<div class="btns"><label class="file">Foto A<input type="file" accept="image/*" data-slot="0"></label><label class="file">Foto B<input type="file" accept="image/*" data-slot="1"></label></div>
+<div class="row"><figure><canvas id="pa" width="256" height="256"></canvas><figcaption>A</figcaption></figure><figure><canvas id="pb" width="256" height="256"></canvas><figcaption>B</figcaption></figure></div>
+<div class="row" style="margin-top:14px"><figure><canvas id="ab" width="256" height="256"></canvas><figcaption>Ampiezza di A + fase di B</figcaption></figure><figure><canvas id="ba" width="256" height="256"></canvas><figcaption>Ampiezza di B + fase di A</figcaption></figure></div>
+</section>
+<section class="card">
+<h2>3 · Comprimere tenendo poche frequenze</h2>
+<p class="lead">Divido l'immagine in blocchi 8×8, calcolo la DCT (come JPEG) e tengo solo i coefficienti più grandi di tutta l'immagine.</p>
+<div class="btns"><label class="file">Carica una foto<input type="file" accept="image/*" data-slot="0"></label></div>
+<div class="row"><figure><canvas id="c0" width="256" height="256"></canvas><figcaption>Originale</figcaption></figure><figure><canvas id="c1" width="256" height="256"></canvas><figcaption>Ricostruita</figcaption></figure><figure><canvas id="c2" width="256" height="256"></canvas><figcaption>Errore × 4</figcaption></figure></div>
+<label class="ctl"><span class="n">Coefficienti tenuti</span><input type="range" id="kp" min="0" max="100" value="60"><output id="kpo"></output></label>
+<div class="calc" id="cc"></div>
+</section>
+</main>
+<script>
+const N=256,$=i=>document.getElementById(i),img=[null,null];
+// immagini di esempio disegnate al momento
+function demo(k){const cv=document.createElement('canvas');cv.width=cv.height=N;const c=cv.getContext('2d',{willReadFrequently:true});const g=c.createLinearGradient(0,0,0,N);
+ if(k===0){g.addColorStop(0,'#8fb4d8');g.addColorStop(.6,'#dfe8ee');g.addColorStop(.61,'#6f8a58');g.addColorStop(1,'#42562f');c.fillStyle=g;c.fillRect(0,0,N,N);c.fillStyle='#fff6d0';c.beginPath();c.arc(205,45,18,0,7);c.fill();
+  c.fillStyle='#c9a27c';c.fillRect(55,105,125,90);for(let y=108;y<195;y+=8)for(let x=57+(y%16?0:6);x<176;x+=12){c.fillStyle='rgba(90,50,30,.35)';c.fillRect(x,y,10,6);}
+  c.fillStyle='#7a3424';c.beginPath();c.moveTo(42,108);c.lineTo(117,55);c.lineTo(193,108);c.fill();c.fillStyle='#2b2b33';c.fillRect(105,145,28,50);c.fillStyle='#dceaf5';[[68,125],[145,125]].forEach(([x,y])=>{c.fillRect(x,y,25,25);c.strokeStyle='#333';c.lineWidth=2;c.strokeRect(x,y,25,25);c.beginPath();c.moveTo(x+12,y);c.lineTo(x+12,y+25);c.moveTo(x,y+12);c.lineTo(x+25,y+12);c.stroke();});
+  for(let x=0;x<N;x+=14){c.fillStyle='#eee';c.fillRect(x,206,5,30);}c.fillRect(0,214,N,4);}
+ else{c.fillStyle='#39465a';c.fillRect(0,0,N,N);const q=c.createRadialGradient(100,90,10,128,130,120);q.addColorStop(0,'#f6dcc2');q.addColorStop(1,'#a8764f');c.fillStyle='#231812';c.beginPath();c.ellipse(128,108,88,92,0,0,7);c.fill();c.fillStyle=q;c.beginPath();c.ellipse(128,135,68,88,0,0,7);c.fill();
+  [98,158].forEach(x=>{c.fillStyle='#fff';c.beginPath();c.ellipse(x,120,15,9,0,0,7);c.fill();c.fillStyle='#1b2b3b';c.beginPath();c.arc(x,120,7,0,7);c.fill();c.strokeStyle='#231812';c.lineWidth=5;c.beginPath();c.moveTo(x-17,102);c.quadraticCurveTo(x,94,x+17,102);c.stroke();});
+  c.strokeStyle='#8a5a3c';c.lineWidth=3;c.beginPath();c.moveTo(128,122);c.lineTo(120,155);c.lineTo(134,157);c.stroke();c.strokeStyle='#8c2f33';c.lineWidth=7;c.beginPath();c.moveTo(102,178);c.quadraticCurveTo(128,198,154,178);c.stroke();}
+ return gray(cv);}
+function gray(cv){const d=cv.getContext('2d').getImageData(0,0,N,N).data,o=new Float64Array(N*N);for(let i=0;i<o.length;i++)o[i]=.299*d[4*i]+.587*d[4*i+1]+.114*d[4*i+2];return o;}
+function show(id,a,off=0,k=1){const c=$(id).getContext('2d'),m=c.createImageData(N,N);for(let i=0;i<a.length;i++){m.data[4*i]=m.data[4*i+1]=m.data[4*i+2]=a[i]*k+off;m.data[4*i+3]=255;}c.putImageData(m,0,0);}
+// filtri separabili, bordo riflesso
+const idx=i=>i<0?-i:i>=N?2*N-2-i:i;
+function sep(a,kx,ky=kx){const run=(s,k,h)=>{const o=new Float64Array(N*N),r=k.length>>1;for(let y=0;y<N;y++)for(let x=0;x<N;x++){let v=0;for(let j=-r;j<=r;j++)v+=k[j+r]*(h?s[y*N+idx(x+j)]:s[idx(y+j)*N+x]);o[y*N+x]=v;}return o;};return run(run(a,kx,true),ky,false);}
+const gk=s=>{const r=Math.ceil(3*s),k=[];for(let i=-r;i<=r;i++)k.push(Math.exp(-i*i/2/s/s));const t=k.reduce((a,b)=>a+b);return k.map(v=>v/t);};
+const lap=a=>a.map((v,i)=>{const x=i%N,y=i/N|0;return a[y*N+idx(x-1)]+a[y*N+idx(x+1)]+a[idx(y-1)*N+x]+a[idx(y+1)*N+x]-4*v;});
+const noise=Float64Array.from({length:N*N},()=>Math.sqrt(-2*Math.log(1-Math.random()))*Math.cos(2*Math.PI*Math.random()));
+function filt(){const op=$('op').value,s=+$('sig').value,am=+$('amt').value,nz=+$('noi').value;$('sigo').value=s.toFixed(1);$('amto').value=am.toFixed(1);$('noio').value=nz;
+ const a=img[0].map((v,i)=>v+nz*noise[i]);show('f0',a);let t='';
+ if(op==='box'){const r=Math.max(1,Math.round((Math.sqrt(12*s*s+1)-1)/2)),n=2*r+1;show('f1',sep(a,Array(n).fill(1/n)));t=`Box ${n}×${n}, stessa varianza di una gaussiana con σ ≈ ${Math.sqrt((n*n-1)/12).toFixed(2)}.\nRumore: varianza divisa per ${n*n}.`;}
+ if(op==='gauss'){const k=gk(s);show('f1',sep(a,k));t=`Gaussiana σ = ${s.toFixed(1)}, ${k.length} coefficienti per asse (±3σ).\nCosto separabile: ${2*k.length} prodotti per pixel invece di ${k.length**2}.`;}
+ if(op==='bin'){const n=Math.max(1,Math.round(2*s*s));let b=a;for(let i=0;i<n;i++)b=sep(b,[.25,.5,.25]);show('f1',b);t=`[1,2,1]/4 ripetuto ${n} volte: σ² = ${n}·0.5, σ = ${Math.sqrt(n/2).toFixed(2)}.`;}
+ if(op==='sharp'){const b=sep(a,gk(s));show('f1',a.map((v,i)=>v+am*(v-b[i])));t=`ℓ + ${am.toFixed(1)}·(ℓ − g∗ℓ). Con forza 1 è 2ℓ − g∗ℓ.\nGuadagno alle alte frequenze: fino a ${(1+am).toFixed(1)}×, rumore compreso.`;}
+ if(op==='sobel'){const b=sep(a,gk(s)),x=sep(b,[-1,0,1],[1,2,1]),y=sep(b,[1,2,1],[-1,0,1]);show('f1',x.map((v,i)=>Math.hypot(v,y[i])),0,.6);t=`Prima gaussiana σ = ${s.toFixed(1)}, poi Sobel. Modulo √(Gx² + Gy²).`;}
+ if(op==='lap'){show('f1',lap(a),128,2);t='Laplaciano a 5 punti. Grigio = 0, chiaro = positivo, scuro = negativo.\nσ non conta: nessuna sfocatura, quindi il rumore esplode.';}
+ if(op==='log'){show('f1',lap(sep(a,gk(s))),128,2+2*s*s);t=`LoG con σ = ${s.toFixed(1)}: risponde di più a strutture con periodo ≈ ${(2*Math.PI*s/Math.SQRT2).toFixed(1)} pixel.`;}
+ $('fc').textContent=t;$('fcap').textContent=$('op').selectedOptions[0].text;}
+// FFT 2D
+function fft(re,im,inv){const n=re.length;for(let i=1,j=0;i<n;i++){let b=n>>1;for(;j&b;b>>=1)j^=b;j^=b;if(i<j){[re[i],re[j]]=[re[j],re[i]];[im[i],im[j]]=[im[j],im[i]];}}
+ for(let l=2;l<=n;l<<=1){const a=(inv?2:-2)*Math.PI/l;for(let i=0;i<n;i+=l)for(let k=0;k<l/2;k++){const c=Math.cos(a*k),s=Math.sin(a*k),p=i+k,q=p+l/2,xr=re[q]*c-im[q]*s,xi=re[q]*s+im[q]*c;re[q]=re[p]-xr;im[q]=im[p]-xi;re[p]+=xr;im[p]+=xi;}}if(inv)for(let i=0;i<n;i++){re[i]/=n;im[i]/=n;}}
+function fft2(a,b,inv){const re=Float64Array.from(a),im=b?Float64Array.from(b):new Float64Array(N*N),r=new Float64Array(N),m=new Float64Array(N);
+ for(let y=0;y<N;y++)fft(re.subarray(y*N,y*N+N),im.subarray(y*N,y*N+N),inv);for(let x=0;x<N;x++){for(let y=0;y<N;y++){r[y]=re[y*N+x];m[y]=im[y*N+x];}fft(r,m,inv);for(let y=0;y<N;y++){re[y*N+x]=r[y];im[y*N+x]=m[y];}}return [re,im];}
+function swap(){show('pa',img[0]);show('pb',img[1]);const A=fft2(img[0]),B=fft2(img[1]);const mix=(P,Q,id)=>{const re=new Float64Array(N*N),im=new Float64Array(N*N);for(let i=0;i<re.length;i++){const m=Math.hypot(P[0][i],P[1][i]),f=Math.atan2(Q[1][i],Q[0][i]);re[i]=m*Math.cos(f);im[i]=m*Math.sin(f);}show(id,fft2(re,im,true)[0]);};mix(A,B,'ab');mix(B,A,'ba');}
+// DCT 8x8
+const C=Array.from({length:8},(_,u)=>Array.from({length:8},(_,x)=>(u?.5:Math.SQRT1_2/2)*Math.cos((2*x+1)*u*Math.PI/16)));
+function dct(a,inv){const o=new Float64Array(N*N),t=new Float64Array(64);for(let by=0;by<N;by+=8)for(let bx=0;bx<N;bx+=8){for(let y=0;y<8;y++)for(let u=0;u<8;u++){let v=0;for(let x=0;x<8;x++)v+=(inv?C[x][u]:C[u][x])*a[(by+y)*N+bx+x];t[y*8+u]=v;}
+ for(let u=0;u<8;u++)for(let w=0;w<8;w++){let v=0;for(let y=0;y<8;y++)v+=(inv?C[y][w]:C[w][y])*t[y*8+u];o[(by+w)*N+bx+u]=v;}}return o;}
+let D=null,S=null;
+function comp(){const p=Math.pow(10,(+$('kp').value-100)/50);$('kpo').value=(100*p).toFixed(1)+'%';const n=Math.max(1,Math.round(p*N*N)),th=S[n-1];let k=0;const r=dct(D.map(v=>Math.abs(v)>=th&&k<n?(k++,v):0),true);let e=0;r.forEach((v,i)=>e+=(v-img[0][i])**2);e/=N*N;show('c0',img[0]);show('c1',r);show('c2',r.map((v,i)=>Math.abs(v-img[0][i])),0,4);
+ $('cc').textContent=`Tengo ${n} coefficienti su ${N*N}.\nErrore quadratico medio: ${e.toFixed(1)}   PSNR: ${e<1e-6?'∞':(10*Math.log10(65025/e)).toFixed(1)+' dB'} (sopra 35 dB la differenza si nota poco).`;}
+function all(){filt();swap();D=dct(img[0]);S=D.map(Math.abs).sort().reverse();comp();}
+document.querySelectorAll('input[type=file]').forEach(f=>f.onchange=async()=>{const file=f.files[0];if(!file)return;try{const b=await createImageBitmap(file),s=Math.min(b.width,b.height),cv=document.createElement('canvas');cv.width=cv.height=N;cv.getContext('2d').drawImage(b,(b.width-s)/2,(b.height-s)/2,s,s,0,0,N,N);img[+f.dataset.slot]=gray(cv);all();}catch{$('fc').textContent='Non riesco ad aprire questo file: prova con un JPG o un PNG.';}});
+document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=()=>{img[0]=demo(+b.dataset.demo);all();});
+['op','sig','amt','noi'].forEach(i=>$(i).oninput=filt);$('kp').oninput=comp;
+img[0]=demo(0);img[1]=demo(1);all();
+</script></body></html>

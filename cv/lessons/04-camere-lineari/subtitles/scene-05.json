@@ -1,0 +1,693 @@
+{
+  "duration": 48.64,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.461,
+      "text": "Questo capitolo ti lascia uno schema che rivedrai per tutto il corso.",
+      "words": [
+        {
+          "text": "Questo",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "text": "capitolo",
+          "start": 0.28,
+          "end": 0.72
+        },
+        {
+          "text": "ti",
+          "start": 0.76,
+          "end": 0.84
+        },
+        {
+          "text": "lascia",
+          "start": 0.88,
+          "end": 1.16
+        },
+        {
+          "text": "uno",
+          "start": 1.221,
+          "end": 1.341
+        },
+        {
+          "text": "schema",
+          "start": 1.381,
+          "end": 1.641
+        },
+        {
+          "text": "che",
+          "start": 1.701,
+          "end": 1.781
+        },
+        {
+          "text": "rivedrai",
+          "start": 1.881,
+          "end": 2.261
+        },
+        {
+          "text": "per",
+          "start": 2.301,
+          "end": 2.421
+        },
+        {
+          "text": "tutto",
+          "start": 2.561,
+          "end": 2.881
+        },
+        {
+          "text": "il",
+          "start": 2.921,
+          "end": 2.981
+        },
+        {
+          "text": "corso.",
+          "start": 3.041,
+          "end": 3.461
+        }
+      ]
+    },
+    {
+      "start": 4.042,
+      "end": 6.803,
+      "text": "Scrivi il modello diretto, dalla scena alla misura.",
+      "words": [
+        {
+          "text": "Scrivi",
+          "start": 4.042,
+          "end": 4.342
+        },
+        {
+          "text": "il",
+          "start": 4.382,
+          "end": 4.442
+        },
+        {
+          "text": "modello",
+          "start": 4.462,
+          "end": 4.762
+        },
+        {
+          "text": "diretto,",
+          "start": 4.802,
+          "end": 5.202
+        },
+        {
+          "text": "dalla",
+          "start": 5.582,
+          "end": 5.762
+        },
+        {
+          "text": "scena",
+          "start": 5.782,
+          "end": 6.083
+        },
+        {
+          "text": "alla",
+          "start": 6.283,
+          "end": 6.443
+        },
+        {
+          "text": "misura.",
+          "start": 6.463,
+          "end": 6.803
+        }
+      ]
+    },
+    {
+      "start": 7.383,
+      "end": 9.124,
+      "text": "Ti accorgi che invertirlo è mal posto.",
+      "words": [
+        {
+          "text": "Ti",
+          "start": 7.383,
+          "end": 7.443
+        },
+        {
+          "text": "accorgi",
+          "start": 7.463,
+          "end": 7.843
+        },
+        {
+          "text": "che",
+          "start": 7.883,
+          "end": 7.963
+        },
+        {
+          "text": "invertirlo",
+          "start": 8.003,
+          "end": 8.484
+        },
+        {
+          "text": "è",
+          "start": 8.524,
+          "end": 8.564
+        },
+        {
+          "text": "mal",
+          "start": 8.604,
+          "end": 8.724
+        },
+        {
+          "text": "posto.",
+          "start": 8.784,
+          "end": 9.124
+        }
+      ]
+    },
+    {
+      "start": 9.764,
+      "end": 12.245,
+      "text": "Aggiungi un prior, e inverti in modo stabile.",
+      "words": [
+        {
+          "text": "Aggiungi",
+          "start": 9.764,
+          "end": 10.124
+        },
+        {
+          "text": "un",
+          "start": 10.204,
+          "end": 10.264
+        },
+        {
+          "text": "prior,",
+          "start": 10.304,
+          "end": 10.744
+        },
+        {
+          "text": "e",
+          "start": 11.045,
+          "end": 11.085
+        },
+        {
+          "text": "inverti",
+          "start": 11.165,
+          "end": 11.525
+        },
+        {
+          "text": "in",
+          "start": 11.585,
+          "end": 11.625
+        },
+        {
+          "text": "modo",
+          "start": 11.665,
+          "end": 11.825
+        },
+        {
+          "text": "stabile.",
+          "start": 11.885,
+          "end": 12.245
+        }
+      ]
+    },
+    {
+      "start": 13.045,
+      "end": 13.746,
+      "text": "Ripassiamo i punti.",
+      "words": [
+        {
+          "text": "Ripassiamo",
+          "start": 13.045,
+          "end": 13.386
+        },
+        {
+          "text": "i",
+          "start": 13.406,
+          "end": 13.446
+        },
+        {
+          "text": "punti.",
+          "start": 13.466,
+          "end": 13.746
+        }
+      ]
+    },
+    {
+      "start": 14.366,
+      "end": 16.547,
+      "text": "Pinhole ideale, matrice identità.",
+      "words": [
+        {
+          "text": "Pinhole",
+          "start": 14.366,
+          "end": 14.806
+        },
+        {
+          "text": "ideale,",
+          "start": 14.866,
+          "end": 15.326
+        },
+        {
+          "text": "matrice",
+          "start": 15.747,
+          "end": 16.107
+        },
+        {
+          "text": "identità.",
+          "start": 16.147,
+          "end": 16.547
+        }
+      ]
+    },
+    {
+      "start": 17.347,
+      "end": 21.369,
+      "text": "Pinhole reale, righe traslate, quindi convoluzione.",
+      "words": [
+        {
+          "text": "Pinhole",
+          "start": 17.347,
+          "end": 17.787
+        },
+        {
+          "text": "reale,",
+          "start": 17.907,
+          "end": 18.328
+        },
+        {
+          "text": "righe",
+          "start": 18.948,
+          "end": 19.148
+        },
+        {
+          "text": "traslate,",
+          "start": 19.188,
+          "end": 19.768
+        },
+        {
+          "text": "quindi",
+          "start": 20.048,
+          "end": 20.328
+        },
+        {
+          "text": "convoluzione.",
+          "start": 20.529,
+          "end": 21.369
+        }
+      ]
+    },
+    {
+      "start": 22.089,
+      "end": 26.791,
+      "text": "L'inversa esatta amplifica il rumore di un fattore uno diviso il valore singolare più piccolo.",
+      "words": [
+        {
+          "text": "L'inversa",
+          "start": 22.089,
+          "end": 22.549
+        },
+        {
+          "text": "esatta",
+          "start": 22.589,
+          "end": 22.849
+        },
+        {
+          "text": "amplifica",
+          "start": 22.91,
+          "end": 23.33
+        },
+        {
+          "text": "il",
+          "start": 23.37,
+          "end": 23.43
+        },
+        {
+          "text": "rumore",
+          "start": 23.47,
+          "end": 23.77
+        },
+        {
+          "text": "di",
+          "start": 23.81,
+          "end": 23.85
+        },
+        {
+          "text": "un",
+          "start": 23.89,
+          "end": 23.95
+        },
+        {
+          "text": "fattore",
+          "start": 23.97,
+          "end": 24.37
+        },
+        {
+          "text": "uno",
+          "start": 24.57,
+          "end": 24.77
+        },
+        {
+          "text": "diviso",
+          "start": 24.83,
+          "end": 25.13
+        },
+        {
+          "text": "il",
+          "start": 25.17,
+          "end": 25.25
+        },
+        {
+          "text": "valore",
+          "start": 25.311,
+          "end": 25.591
+        },
+        {
+          "text": "singolare",
+          "start": 25.671,
+          "end": 26.191
+        },
+        {
+          "text": "più",
+          "start": 26.231,
+          "end": 26.331
+        },
+        {
+          "text": "piccolo.",
+          "start": 26.411,
+          "end": 26.791
+        }
+      ]
+    },
+    {
+      "start": 27.451,
+      "end": 30.933,
+      "text": "Tikhonov rende la soluzione stabile, pagando con un po' di bias.",
+      "words": [
+        {
+          "text": "Tikhonov",
+          "start": 27.451,
+          "end": 27.912
+        },
+        {
+          "text": "rende",
+          "start": 28.132,
+          "end": 28.352
+        },
+        {
+          "text": "la",
+          "start": 28.392,
+          "end": 28.432
+        },
+        {
+          "text": "soluzione",
+          "start": 28.472,
+          "end": 28.912
+        },
+        {
+          "text": "stabile,",
+          "start": 28.972,
+          "end": 29.432
+        },
+        {
+          "text": "pagando",
+          "start": 29.632,
+          "end": 29.992
+        },
+        {
+          "text": "con",
+          "start": 30.032,
+          "end": 30.173
+        },
+        {
+          "text": "un",
+          "start": 30.193,
+          "end": 30.273
+        },
+        {
+          "text": "po'",
+          "start": 30.313,
+          "end": 30.373
+        },
+        {
+          "text": "di",
+          "start": 30.433,
+          "end": 30.513
+        },
+        {
+          "text": "bias.",
+          "start": 30.553,
+          "end": 30.933
+        }
+      ]
+    },
+    {
+      "start": 31.673,
+      "end": 32.173,
+      "text": "Dove serve?",
+      "words": [
+        {
+          "text": "Dove",
+          "start": 31.673,
+          "end": 31.833
+        },
+        {
+          "text": "serve?",
+          "start": 31.873,
+          "end": 32.173
+        }
+      ]
+    },
+    {
+      "start": 32.654,
+      "end": 36.435,
+      "text": "Per togliere la sfocatura da una foto, che è proprio una deconvoluzione.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 32.654,
+          "end": 32.774
+        },
+        {
+          "text": "togliere",
+          "start": 32.834,
+          "end": 33.114
+        },
+        {
+          "text": "la",
+          "start": 33.174,
+          "end": 33.234
+        },
+        {
+          "text": "sfocatura",
+          "start": 33.254,
+          "end": 33.694
+        },
+        {
+          "text": "da",
+          "start": 33.714,
+          "end": 33.774
+        },
+        {
+          "text": "una",
+          "start": 33.794,
+          "end": 33.894
+        },
+        {
+          "text": "foto,",
+          "start": 33.934,
+          "end": 34.214
+        },
+        {
+          "text": "che",
+          "start": 34.614,
+          "end": 34.694
+        },
+        {
+          "text": "è",
+          "start": 34.754,
+          "end": 34.794
+        },
+        {
+          "text": "proprio",
+          "start": 34.834,
+          "end": 35.135
+        },
+        {
+          "text": "una",
+          "start": 35.195,
+          "end": 35.315
+        },
+        {
+          "text": "deconvoluzione.",
+          "start": 35.415,
+          "end": 36.435
+        }
+      ]
+    },
+    {
+      "start": 36.975,
+      "end": 39.276,
+      "text": "Per ridurre il rumore o aumentare la risoluzione.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 36.975,
+          "end": 37.095
+        },
+        {
+          "text": "ridurre",
+          "start": 37.155,
+          "end": 37.476
+        },
+        {
+          "text": "il",
+          "start": 37.516,
+          "end": 37.556
+        },
+        {
+          "text": "rumore",
+          "start": 37.596,
+          "end": 37.916
+        },
+        {
+          "text": "o",
+          "start": 37.956,
+          "end": 37.996
+        },
+        {
+          "text": "aumentare",
+          "start": 38.036,
+          "end": 38.496
+        },
+        {
+          "text": "la",
+          "start": 38.536,
+          "end": 38.596
+        },
+        {
+          "text": "risoluzione.",
+          "start": 38.636,
+          "end": 39.276
+        }
+      ]
+    },
+    {
+      "start": 39.977,
+      "end": 44.679,
+      "text": "E nel capitolo dieci, per ricostruire un'immagine partendo solo dai suoi gradienti.",
+      "words": [
+        {
+          "text": "E",
+          "start": 39.977,
+          "end": 40.017
+        },
+        {
+          "text": "nel",
+          "start": 40.137,
+          "end": 40.277
+        },
+        {
+          "text": "capitolo",
+          "start": 40.297,
+          "end": 40.637
+        },
+        {
+          "text": "dieci,",
+          "start": 40.677,
+          "end": 40.997
+        },
+        {
+          "text": "per",
+          "start": 41.437,
+          "end": 41.557
+        },
+        {
+          "text": "ricostruire",
+          "start": 41.597,
+          "end": 42.137
+        },
+        {
+          "text": "un'immagine",
+          "start": 42.157,
+          "end": 42.738
+        },
+        {
+          "text": "partendo",
+          "start": 42.798,
+          "end": 43.258
+        },
+        {
+          "text": "solo",
+          "start": 43.398,
+          "end": 43.658
+        },
+        {
+          "text": "dai",
+          "start": 43.698,
+          "end": 43.818
+        },
+        {
+          "text": "suoi",
+          "start": 43.858,
+          "end": 44.038
+        },
+        {
+          "text": "gradienti.",
+          "start": 44.078,
+          "end": 44.679
+        }
+      ]
+    },
+    {
+      "start": 45.339,
+      "end": 48.14,
+      "text": "Cambia la matrice, ma il ragionamento è sempre lo stesso.",
+      "words": [
+        {
+          "text": "Cambia",
+          "start": 45.339,
+          "end": 45.639
+        },
+        {
+          "text": "la",
+          "start": 45.679,
+          "end": 45.719
+        },
+        {
+          "text": "matrice,",
+          "start": 45.739,
+          "end": 46.139
+        },
+        {
+          "text": "ma",
+          "start": 46.579,
+          "end": 46.639
+        },
+        {
+          "text": "il",
+          "start": 46.679,
+          "end": 46.739
+        },
+        {
+          "text": "ragionamento",
+          "start": 46.759,
+          "end": 47.26
+        },
+        {
+          "text": "è",
+          "start": 47.3,
+          "end": 47.34
+        },
+        {
+          "text": "sempre",
+          "start": 47.4,
+          "end": 47.66
+        },
+        {
+          "text": "lo",
+          "start": 47.72,
+          "end": 47.78
+        },
+        {
+          "text": "stesso.",
+          "start": 47.82,
+          "end": 48.14
+        }
+      ]
+    }
+  ]
+}

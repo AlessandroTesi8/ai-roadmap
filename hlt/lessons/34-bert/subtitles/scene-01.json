@@ -1,0 +1,757 @@
+{
+  "duration": 51.383,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 4.48,
+      "text": "Washington è una persona, una squadra o un governo?",
+      "words": [
+        {
+          "text": "Washington",
+          "start": 0.06,
+          "end": 0.76
+        },
+        {
+          "text": "è",
+          "start": 1.04,
+          "end": 1.08
+        },
+        {
+          "text": "una",
+          "start": 1.2,
+          "end": 1.34
+        },
+        {
+          "text": "persona,",
+          "start": 1.38,
+          "end": 1.96
+        },
+        {
+          "text": "una",
+          "start": 2.4,
+          "end": 2.56
+        },
+        {
+          "text": "squadra",
+          "start": 2.64,
+          "end": 3.2
+        },
+        {
+          "text": "o",
+          "start": 3.7,
+          "end": 3.74
+        },
+        {
+          "text": "un",
+          "start": 3.8,
+          "end": 3.88
+        },
+        {
+          "text": "governo?",
+          "start": 3.96,
+          "end": 4.48
+        }
+      ]
+    },
+    {
+      "start": 5.32,
+      "end": 7.44,
+      "text": "Non lo sai finché non leggi che cosa viene dopo.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 5.32,
+          "end": 5.44
+        },
+        {
+          "text": "lo",
+          "start": 5.46,
+          "end": 5.52
+        },
+        {
+          "text": "sai",
+          "start": 5.58,
+          "end": 5.74
+        },
+        {
+          "text": "finché",
+          "start": 5.78,
+          "end": 6.04
+        },
+        {
+          "text": "non",
+          "start": 6.12,
+          "end": 6.24
+        },
+        {
+          "text": "leggi",
+          "start": 6.3,
+          "end": 6.54
+        },
+        {
+          "text": "che",
+          "start": 6.6,
+          "end": 6.68
+        },
+        {
+          "text": "cosa",
+          "start": 6.74,
+          "end": 6.94
+        },
+        {
+          "text": "viene",
+          "start": 6.98,
+          "end": 7.16
+        },
+        {
+          "text": "dopo.",
+          "start": 7.2,
+          "end": 7.44
+        }
+      ]
+    },
+    {
+      "start": 8.201,
+      "end": 12.781,
+      "text": "È nato, conduce due partite a zero, ha approvato una legge.",
+      "words": [
+        {
+          "text": "È",
+          "start": 8.201,
+          "end": 8.241
+        },
+        {
+          "text": "nato,",
+          "start": 8.421,
+          "end": 8.801
+        },
+        {
+          "text": "conduce",
+          "start": 9.461,
+          "end": 9.901
+        },
+        {
+          "text": "due",
+          "start": 10.001,
+          "end": 10.161
+        },
+        {
+          "text": "partite",
+          "start": 10.241,
+          "end": 10.641
+        },
+        {
+          "text": "a",
+          "start": 10.701,
+          "end": 10.741
+        },
+        {
+          "text": "zero,",
+          "start": 10.841,
+          "end": 11.181
+        },
+        {
+          "text": "ha",
+          "start": 11.701,
+          "end": 11.761
+        },
+        {
+          "text": "approvato",
+          "start": 11.841,
+          "end": 12.281
+        },
+        {
+          "text": "una",
+          "start": 12.321,
+          "end": 12.441
+        },
+        {
+          "text": "legge.",
+          "start": 12.481,
+          "end": 12.781
+        }
+      ]
+    },
+    {
+      "start": 13.841,
+      "end": 17.061,
+      "text": "Un modello che legge solo da sinistra, quando arriva su Washington,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 13.841,
+          "end": 13.921
+        },
+        {
+          "text": "modello",
+          "start": 13.941,
+          "end": 14.241
+        },
+        {
+          "text": "che",
+          "start": 14.261,
+          "end": 14.361
+        },
+        {
+          "text": "legge",
+          "start": 14.421,
+          "end": 14.641
+        },
+        {
+          "text": "solo",
+          "start": 14.721,
+          "end": 14.901
+        },
+        {
+          "text": "da",
+          "start": 14.941,
+          "end": 15.021
+        },
+        {
+          "text": "sinistra,",
+          "start": 15.081,
+          "end": 15.581
+        },
+        {
+          "text": "quando",
+          "start": 15.741,
+          "end": 15.941
+        },
+        {
+          "text": "arriva",
+          "start": 15.961,
+          "end": 16.161
+        },
+        {
+          "text": "su",
+          "start": 16.241,
+          "end": 16.301
+        },
+        {
+          "text": "Washington,",
+          "start": 16.401,
+          "end": 17.061
+        }
+      ]
+    },
+    {
+      "start": 17.361,
+      "end": 17.921,
+      "text": "è al buio.",
+      "words": [
+        {
+          "text": "è",
+          "start": 17.361,
+          "end": 17.401
+        },
+        {
+          "text": "al",
+          "start": 17.441,
+          "end": 17.521
+        },
+        {
+          "text": "buio.",
+          "start": 17.581,
+          "end": 17.921
+        }
+      ]
+    },
+    {
+      "start": 18.721,
+      "end": 21.681,
+      "text": "Per generare non c'è alternativa: il futuro non esiste ancora.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 18.721,
+          "end": 18.841
+        },
+        {
+          "text": "generare",
+          "start": 18.921,
+          "end": 19.321
+        },
+        {
+          "text": "non",
+          "start": 19.361,
+          "end": 19.481
+        },
+        {
+          "text": "c'è",
+          "start": 19.501,
+          "end": 19.601
+        },
+        {
+          "text": "alternativa:",
+          "start": 19.621,
+          "end": 20.181
+        },
+        {
+          "text": "il",
+          "start": 20.241,
+          "end": 20.301
+        },
+        {
+          "text": "futuro",
+          "start": 20.321,
+          "end": 20.621
+        },
+        {
+          "text": "non",
+          "start": 20.841,
+          "end": 20.961
+        },
+        {
+          "text": "esiste",
+          "start": 21.001,
+          "end": 21.281
+        },
+        {
+          "text": "ancora.",
+          "start": 21.321,
+          "end": 21.681
+        }
+      ]
+    },
+    {
+      "start": 22.321,
+      "end": 25.382,
+      "text": "Ma per capire una frase già scritta, perché bendarsi?",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 22.321,
+          "end": 22.381
+        },
+        {
+          "text": "per",
+          "start": 22.481,
+          "end": 22.601
+        },
+        {
+          "text": "capire",
+          "start": 22.641,
+          "end": 22.921
+        },
+        {
+          "text": "una",
+          "start": 22.961,
+          "end": 23.041
+        },
+        {
+          "text": "frase",
+          "start": 23.081,
+          "end": 23.301
+        },
+        {
+          "text": "già",
+          "start": 23.361,
+          "end": 23.442
+        },
+        {
+          "text": "scritta,",
+          "start": 23.522,
+          "end": 24.002
+        },
+        {
+          "text": "perché",
+          "start": 24.462,
+          "end": 24.742
+        },
+        {
+          "text": "bendarsi?",
+          "start": 24.802,
+          "end": 25.382
+        }
+      ]
+    },
+    {
+      "start": 26.542,
+      "end": 29.002,
+      "text": "I decoder generano, e guardano solo indietro.",
+      "words": [
+        {
+          "text": "I",
+          "start": 26.542,
+          "end": 26.582
+        },
+        {
+          "text": "decoder",
+          "start": 26.622,
+          "end": 27.002
+        },
+        {
+          "text": "generano,",
+          "start": 27.102,
+          "end": 27.602
+        },
+        {
+          "text": "e",
+          "start": 27.842,
+          "end": 27.882
+        },
+        {
+          "text": "guardano",
+          "start": 27.982,
+          "end": 28.322
+        },
+        {
+          "text": "solo",
+          "start": 28.362,
+          "end": 28.542
+        },
+        {
+          "text": "indietro.",
+          "start": 28.582,
+          "end": 29.002
+        }
+      ]
+    },
+    {
+      "start": 29.622,
+      "end": 35.062,
+      "text": "Gli encoder non generano niente: prendono una frase intera e danno un vettore per ogni",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 29.622,
+          "end": 29.762
+        },
+        {
+          "text": "encoder",
+          "start": 29.962,
+          "end": 30.682
+        },
+        {
+          "text": "non",
+          "start": 31.122,
+          "end": 31.262
+        },
+        {
+          "text": "generano",
+          "start": 31.302,
+          "end": 31.722
+        },
+        {
+          "text": "niente:",
+          "start": 31.822,
+          "end": 32.182
+        },
+        {
+          "text": "prendono",
+          "start": 32.582,
+          "end": 32.922
+        },
+        {
+          "text": "una",
+          "start": 32.982,
+          "end": 33.062
+        },
+        {
+          "text": "frase",
+          "start": 33.102,
+          "end": 33.342
+        },
+        {
+          "text": "intera",
+          "start": 33.402,
+          "end": 33.802
+        },
+        {
+          "text": "e",
+          "start": 33.982,
+          "end": 34.022
+        },
+        {
+          "text": "danno",
+          "start": 34.062,
+          "end": 34.282
+        },
+        {
+          "text": "un",
+          "start": 34.322,
+          "end": 34.382
+        },
+        {
+          "text": "vettore",
+          "start": 34.402,
+          "end": 34.702
+        },
+        {
+          "text": "per",
+          "start": 34.742,
+          "end": 34.862
+        },
+        {
+          "text": "ogni",
+          "start": 34.902,
+          "end": 35.062
+        }
+      ]
+    },
+    {
+      "start": 35.102,
+      "end": 37.142,
+      "text": "token, che sa tutto del contesto.",
+      "words": [
+        {
+          "text": "token,",
+          "start": 35.102,
+          "end": 35.462
+        },
+        {
+          "text": "che",
+          "start": 35.622,
+          "end": 35.702
+        },
+        {
+          "text": "sa",
+          "start": 35.822,
+          "end": 35.902
+        },
+        {
+          "text": "tutto",
+          "start": 36.062,
+          "end": 36.362
+        },
+        {
+          "text": "del",
+          "start": 36.422,
+          "end": 36.542
+        },
+        {
+          "text": "contesto.",
+          "start": 36.582,
+          "end": 37.142
+        }
+      ]
+    },
+    {
+      "start": 38.002,
+      "end": 39.743,
+      "text": "E poi ci sono i modelli con tutte e due le metà,",
+      "words": [
+        {
+          "text": "E",
+          "start": 38.002,
+          "end": 38.042
+        },
+        {
+          "text": "poi",
+          "start": 38.062,
+          "end": 38.182
+        },
+        {
+          "text": "ci",
+          "start": 38.202,
+          "end": 38.282
+        },
+        {
+          "text": "sono",
+          "start": 38.322,
+          "end": 38.482
+        },
+        {
+          "text": "i",
+          "start": 38.502,
+          "end": 38.542
+        },
+        {
+          "text": "modelli",
+          "start": 38.542,
+          "end": 38.862
+        },
+        {
+          "text": "con",
+          "start": 38.922,
+          "end": 39.043
+        },
+        {
+          "text": "tutte",
+          "start": 39.103,
+          "end": 39.323
+        },
+        {
+          "text": "e",
+          "start": 39.343,
+          "end": 39.383
+        },
+        {
+          "text": "due",
+          "start": 39.363,
+          "end": 39.463
+        },
+        {
+          "text": "le",
+          "start": 39.463,
+          "end": 39.523
+        },
+        {
+          "text": "metà,",
+          "start": 39.563,
+          "end": 39.743
+        }
+      ]
+    },
+    {
+      "start": 40.083,
+      "end": 40.623,
+      "text": "per tradurre.",
+      "words": [
+        {
+          "text": "per",
+          "start": 40.083,
+          "end": 40.203
+        },
+        {
+          "text": "tradurre.",
+          "start": 40.243,
+          "end": 40.623
+        }
+      ]
+    },
+    {
+      "start": 41.883,
+      "end": 43.263,
+      "text": "La modifica è minuscola.",
+      "words": [
+        {
+          "text": "La",
+          "start": 41.883,
+          "end": 41.943
+        },
+        {
+          "text": "modifica",
+          "start": 41.983,
+          "end": 42.363
+        },
+        {
+          "text": "è",
+          "start": 42.683,
+          "end": 42.723
+        },
+        {
+          "text": "minuscola.",
+          "start": 42.783,
+          "end": 43.263
+        }
+      ]
+    },
+    {
+      "start": 43.783,
+      "end": 46.683,
+      "text": "Prendi il transformer, e cancelli la maschera causale.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 43.783,
+          "end": 44.063
+        },
+        {
+          "text": "il",
+          "start": 44.103,
+          "end": 44.163
+        },
+        {
+          "text": "transformer,",
+          "start": 44.183,
+          "end": 44.783
+        },
+        {
+          "text": "e",
+          "start": 45.123,
+          "end": 45.163
+        },
+        {
+          "text": "cancelli",
+          "start": 45.263,
+          "end": 45.663
+        },
+        {
+          "text": "la",
+          "start": 45.723,
+          "end": 45.783
+        },
+        {
+          "text": "maschera",
+          "start": 45.823,
+          "end": 46.143
+        },
+        {
+          "text": "causale.",
+          "start": 46.183,
+          "end": 46.683
+        }
+      ]
+    },
+    {
+      "start": 47.163,
+      "end": 48.203,
+      "text": "Il blocco resta identico.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 47.163,
+          "end": 47.243
+        },
+        {
+          "text": "blocco",
+          "start": 47.263,
+          "end": 47.483
+        },
+        {
+          "text": "resta",
+          "start": 47.523,
+          "end": 47.703
+        },
+        {
+          "text": "identico.",
+          "start": 47.763,
+          "end": 48.203
+        }
+      ]
+    },
+    {
+      "start": 48.943,
+      "end": 50.883,
+      "text": "Però così nasce un problema con l'addestramento.",
+      "words": [
+        {
+          "text": "Però",
+          "start": 48.943,
+          "end": 49.083
+        },
+        {
+          "text": "così",
+          "start": 49.143,
+          "end": 49.303
+        },
+        {
+          "text": "nasce",
+          "start": 49.383,
+          "end": 49.563
+        },
+        {
+          "text": "un",
+          "start": 49.603,
+          "end": 49.643
+        },
+        {
+          "text": "problema",
+          "start": 49.663,
+          "end": 50.003
+        },
+        {
+          "text": "con",
+          "start": 50.043,
+          "end": 50.143
+        },
+        {
+          "text": "l'addestramento.",
+          "start": 50.163,
+          "end": 50.883
+        }
+      ]
+    }
+  ]
+}

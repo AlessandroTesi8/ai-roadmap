@@ -1,0 +1,768 @@
+{
+  "duration": 58.779,
+  "segments": [
+    {
+      "start": 0.889,
+      "end": 1.389,
+      "text": "Riassumiamo.",
+      "words": [
+        {
+          "text": "Riassumiamo.",
+          "start": 0.889,
+          "end": 1.389
+        }
+      ]
+    },
+    {
+      "start": 2.169,
+      "end": 6.69,
+      "text": "In S4 le manopole sono fisse, in Mamba le muove il token.",
+      "words": [
+        {
+          "text": "In",
+          "start": 2.169,
+          "end": 2.289
+        },
+        {
+          "text": "S4",
+          "start": 2.409,
+          "end": 2.449
+        },
+        {
+          "text": "le",
+          "start": 3.409,
+          "end": 3.469
+        },
+        {
+          "text": "manopole",
+          "start": 3.509,
+          "end": 3.849
+        },
+        {
+          "text": "sono",
+          "start": 3.889,
+          "end": 4.069
+        },
+        {
+          "text": "fisse,",
+          "start": 4.109,
+          "end": 4.47
+        },
+        {
+          "text": "in",
+          "start": 4.95,
+          "end": 5.05
+        },
+        {
+          "text": "Mamba",
+          "start": 5.13,
+          "end": 5.47
+        },
+        {
+          "text": "le",
+          "start": 5.75,
+          "end": 5.83
+        },
+        {
+          "text": "muove",
+          "start": 5.87,
+          "end": 6.09
+        },
+        {
+          "text": "il",
+          "start": 6.13,
+          "end": 6.21
+        },
+        {
+          "text": "token.",
+          "start": 6.29,
+          "end": 6.69
+        }
+      ]
+    },
+    {
+      "start": 7.31,
+      "end": 9.99,
+      "text": "Uno usa la trasformata di Fourier, l'altro lo scan.",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 7.31,
+          "end": 7.47
+        },
+        {
+          "text": "usa",
+          "start": 7.55,
+          "end": 7.69
+        },
+        {
+          "text": "la",
+          "start": 7.75,
+          "end": 7.81
+        },
+        {
+          "text": "trasformata",
+          "start": 7.83,
+          "end": 8.31
+        },
+        {
+          "text": "di",
+          "start": 8.35,
+          "end": 8.41
+        },
+        {
+          "text": "Fourier,",
+          "start": 8.45,
+          "end": 8.77
+        },
+        {
+          "text": "l'altro",
+          "start": 9.07,
+          "end": 9.43
+        },
+        {
+          "text": "lo",
+          "start": 9.47,
+          "end": 9.55
+        },
+        {
+          "text": "scan.",
+          "start": 9.61,
+          "end": 9.99
+        }
+      ]
+    },
+    {
+      "start": 10.611,
+      "end": 13.191,
+      "text": "Uno pesa le distanze, l'altro anche il contenuto.",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 10.611,
+          "end": 10.771
+        },
+        {
+          "text": "pesa",
+          "start": 10.811,
+          "end": 11.051
+        },
+        {
+          "text": "le",
+          "start": 11.111,
+          "end": 11.171
+        },
+        {
+          "text": "distanze,",
+          "start": 11.191,
+          "end": 11.811
+        },
+        {
+          "text": "l'altro",
+          "start": 12.031,
+          "end": 12.351
+        },
+        {
+          "text": "anche",
+          "start": 12.471,
+          "end": 12.631
+        },
+        {
+          "text": "il",
+          "start": 12.671,
+          "end": 12.711
+        },
+        {
+          "text": "contenuto.",
+          "start": 12.731,
+          "end": 13.191
+        }
+      ]
+    },
+    {
+      "start": 14.011,
+      "end": 17.272,
+      "text": "E se srotoli la ricorrenza, come nel capitolo scorso,",
+      "words": [
+        {
+          "text": "E",
+          "start": 14.011,
+          "end": 14.051
+        },
+        {
+          "text": "se",
+          "start": 14.211,
+          "end": 14.291
+        },
+        {
+          "text": "srotoli",
+          "start": 14.411,
+          "end": 14.871
+        },
+        {
+          "text": "la",
+          "start": 14.911,
+          "end": 14.971
+        },
+        {
+          "text": "ricorrenza,",
+          "start": 15.011,
+          "end": 15.752
+        },
+        {
+          "text": "come",
+          "start": 16.032,
+          "end": 16.212
+        },
+        {
+          "text": "nel",
+          "start": 16.252,
+          "end": 16.372
+        },
+        {
+          "text": "capitolo",
+          "start": 16.412,
+          "end": 16.772
+        },
+        {
+          "text": "scorso,",
+          "start": 16.812,
+          "end": 17.272
+        }
+      ]
+    },
+    {
+      "start": 17.872,
+      "end": 19.132,
+      "text": "trovi una cosa curiosa.",
+      "words": [
+        {
+          "text": "trovi",
+          "start": 17.872,
+          "end": 18.092
+        },
+        {
+          "text": "una",
+          "start": 18.172,
+          "end": 18.292
+        },
+        {
+          "text": "cosa",
+          "start": 18.352,
+          "end": 18.592
+        },
+        {
+          "text": "curiosa.",
+          "start": 18.632,
+          "end": 19.132
+        }
+      ]
+    },
+    {
+      "start": 19.732,
+      "end": 22.393,
+      "text": "L'uscita è ancora una somma pesata del passato,",
+      "words": [
+        {
+          "text": "L'uscita",
+          "start": 19.732,
+          "end": 20.152
+        },
+        {
+          "text": "è",
+          "start": 20.372,
+          "end": 20.412
+        },
+        {
+          "text": "ancora",
+          "start": 20.452,
+          "end": 20.752
+        },
+        {
+          "text": "una",
+          "start": 20.792,
+          "end": 20.912
+        },
+        {
+          "text": "somma",
+          "start": 20.972,
+          "end": 21.212
+        },
+        {
+          "text": "pesata",
+          "start": 21.393,
+          "end": 21.793
+        },
+        {
+          "text": "del",
+          "start": 21.833,
+          "end": 21.933
+        },
+        {
+          "text": "passato,",
+          "start": 21.953,
+          "end": 22.393
+        }
+      ]
+    },
+    {
+      "start": 22.953,
+      "end": 24.953,
+      "text": "ma i pesi dipendono dalle parole.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 22.953,
+          "end": 23.013
+        },
+        {
+          "text": "i",
+          "start": 23.113,
+          "end": 23.153
+        },
+        {
+          "text": "pesi",
+          "start": 23.213,
+          "end": 23.573
+        },
+        {
+          "text": "dipendono",
+          "start": 23.873,
+          "end": 24.313
+        },
+        {
+          "text": "dalle",
+          "start": 24.353,
+          "end": 24.573
+        },
+        {
+          "text": "parole.",
+          "start": 24.613,
+          "end": 24.953
+        }
+      ]
+    },
+    {
+      "start": 26.253,
+      "end": 30.114,
+      "text": "È una matrice di attention, che nessuno ha mai calcolato esplicitamente.",
+      "words": [
+        {
+          "text": "È",
+          "start": 26.253,
+          "end": 26.293
+        },
+        {
+          "text": "una",
+          "start": 26.333,
+          "end": 26.453
+        },
+        {
+          "text": "matrice",
+          "start": 26.493,
+          "end": 26.813
+        },
+        {
+          "text": "di",
+          "start": 26.833,
+          "end": 26.893
+        },
+        {
+          "text": "attention,",
+          "start": 26.933,
+          "end": 27.454
+        },
+        {
+          "text": "che",
+          "start": 27.854,
+          "end": 27.934
+        },
+        {
+          "text": "nessuno",
+          "start": 28.034,
+          "end": 28.554
+        },
+        {
+          "text": "ha",
+          "start": 28.574,
+          "end": 28.634
+        },
+        {
+          "text": "mai",
+          "start": 28.714,
+          "end": 28.874
+        },
+        {
+          "text": "calcolato",
+          "start": 28.914,
+          "end": 29.354
+        },
+        {
+          "text": "esplicitamente.",
+          "start": 29.394,
+          "end": 30.114
+        }
+      ]
+    },
+    {
+      "start": 30.874,
+      "end": 32.034,
+      "text": "Si può persino disegnarla.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 30.874,
+          "end": 30.954
+        },
+        {
+          "text": "può",
+          "start": 31.014,
+          "end": 31.094
+        },
+        {
+          "text": "persino",
+          "start": 31.134,
+          "end": 31.434
+        },
+        {
+          "text": "disegnarla.",
+          "start": 31.474,
+          "end": 32.034
+        }
+      ]
+    },
+    {
+      "start": 32.755,
+      "end": 34.255,
+      "text": "Guarda chi la compone: C,",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 32.755,
+          "end": 32.995
+        },
+        {
+          "text": "chi",
+          "start": 33.035,
+          "end": 33.095
+        },
+        {
+          "text": "la",
+          "start": 33.135,
+          "end": 33.175
+        },
+        {
+          "text": "compone:",
+          "start": 33.215,
+          "end": 33.675
+        },
+        {
+          "text": "C,",
+          "start": 34.215,
+          "end": 34.255
+        }
+      ]
+    },
+    {
+      "start": 34.955,
+      "end": 36.395,
+      "text": "che decide che cosa leggere.",
+      "words": [
+        {
+          "text": "che",
+          "start": 34.955,
+          "end": 35.035
+        },
+        {
+          "text": "decide",
+          "start": 35.095,
+          "end": 35.435
+        },
+        {
+          "text": "che",
+          "start": 35.495,
+          "end": 35.595
+        },
+        {
+          "text": "cosa",
+          "start": 35.695,
+          "end": 35.935
+        },
+        {
+          "text": "leggere.",
+          "start": 35.995,
+          "end": 36.395
+        }
+      ]
+    },
+    {
+      "start": 36.995,
+      "end": 39.016,
+      "text": "B, che decide dove scrivere.",
+      "words": [
+        {
+          "text": "B,",
+          "start": 36.995,
+          "end": 37.035
+        },
+        {
+          "text": "che",
+          "start": 37.495,
+          "end": 37.575
+        },
+        {
+          "text": "decide",
+          "start": 37.635,
+          "end": 37.975
+        },
+        {
+          "text": "dove",
+          "start": 38.135,
+          "end": 38.415
+        },
+        {
+          "text": "scrivere.",
+          "start": 38.496,
+          "end": 39.016
+        }
+      ]
+    },
+    {
+      "start": 39.696,
+      "end": 40.736,
+      "text": "X, il contenuto.",
+      "words": [
+        {
+          "text": "X,",
+          "start": 39.696,
+          "end": 39.736
+        },
+        {
+          "text": "il",
+          "start": 40.096,
+          "end": 40.196
+        },
+        {
+          "text": "contenuto.",
+          "start": 40.236,
+          "end": 40.736
+        }
+      ]
+    },
+    {
+      "start": 41.496,
+      "end": 43.176,
+      "text": "Query, chiave, valore.",
+      "words": [
+        {
+          "text": "Query,",
+          "start": 41.496,
+          "end": 41.796
+        },
+        {
+          "text": "chiave,",
+          "start": 42.276,
+          "end": 42.536
+        },
+        {
+          "text": "valore.",
+          "start": 42.876,
+          "end": 43.176
+        }
+      ]
+    },
+    {
+      "start": 44.197,
+      "end": 48.137,
+      "text": "Sono due mondi nati separati, i controlli automatici e la traduzione,",
+      "words": [
+        {
+          "text": "Sono",
+          "start": 44.197,
+          "end": 44.357
+        },
+        {
+          "text": "due",
+          "start": 44.437,
+          "end": 44.557
+        },
+        {
+          "text": "mondi",
+          "start": 44.617,
+          "end": 44.857
+        },
+        {
+          "text": "nati",
+          "start": 44.897,
+          "end": 45.077
+        },
+        {
+          "text": "separati,",
+          "start": 45.157,
+          "end": 45.677
+        },
+        {
+          "text": "i",
+          "start": 45.957,
+          "end": 45.997
+        },
+        {
+          "text": "controlli",
+          "start": 46.017,
+          "end": 46.437
+        },
+        {
+          "text": "automatici",
+          "start": 46.457,
+          "end": 47.077
+        },
+        {
+          "text": "e",
+          "start": 47.257,
+          "end": 47.297
+        },
+        {
+          "text": "la",
+          "start": 47.357,
+          "end": 47.437
+        },
+        {
+          "text": "traduzione,",
+          "start": 47.477,
+          "end": 48.137
+        }
+      ]
+    },
+    {
+      "start": 48.597,
+      "end": 49.878,
+      "text": "e parlano la stessa lingua.",
+      "words": [
+        {
+          "text": "e",
+          "start": 48.597,
+          "end": 48.637
+        },
+        {
+          "text": "parlano",
+          "start": 48.737,
+          "end": 49.077
+        },
+        {
+          "text": "la",
+          "start": 49.117,
+          "end": 49.177
+        },
+        {
+          "text": "stessa",
+          "start": 49.217,
+          "end": 49.537
+        },
+        {
+          "text": "lingua.",
+          "start": 49.597,
+          "end": 49.878
+        }
+      ]
+    },
+    {
+      "start": 50.838,
+      "end": 56.299,
+      "text": "Nell'ultimo capitolo questa somiglianza diventa un teorema, e vediamo anche dove la memoria fissa,",
+      "words": [
+        {
+          "text": "Nell'ultimo",
+          "start": 50.838,
+          "end": 51.218
+        },
+        {
+          "text": "capitolo",
+          "start": 51.258,
+          "end": 51.698
+        },
+        {
+          "text": "questa",
+          "start": 51.758,
+          "end": 51.998
+        },
+        {
+          "text": "somiglianza",
+          "start": 52.118,
+          "end": 52.878
+        },
+        {
+          "text": "diventa",
+          "start": 52.978,
+          "end": 53.298
+        },
+        {
+          "text": "un",
+          "start": 53.358,
+          "end": 53.438
+        },
+        {
+          "text": "teorema,",
+          "start": 53.518,
+          "end": 54.058
+        },
+        {
+          "text": "e",
+          "start": 54.558,
+          "end": 54.598
+        },
+        {
+          "text": "vediamo",
+          "start": 54.678,
+          "end": 54.958
+        },
+        {
+          "text": "anche",
+          "start": 55.018,
+          "end": 55.178
+        },
+        {
+          "text": "dove",
+          "start": 55.258,
+          "end": 55.438
+        },
+        {
+          "text": "la",
+          "start": 55.479,
+          "end": 55.519
+        },
+        {
+          "text": "memoria",
+          "start": 55.559,
+          "end": 55.859
+        },
+        {
+          "text": "fissa,",
+          "start": 55.919,
+          "end": 56.299
+        }
+      ]
+    },
+    {
+      "start": 56.499,
+      "end": 58.279,
+      "text": "inevitabilmente, si arrende.",
+      "words": [
+        {
+          "text": "inevitabilmente,",
+          "start": 56.499,
+          "end": 57.439
+        },
+        {
+          "text": "si",
+          "start": 57.799,
+          "end": 57.859
+        },
+        {
+          "text": "arrende.",
+          "start": 57.899,
+          "end": 58.279
+        }
+      ]
+    }
+  ]
+}

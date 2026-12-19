@@ -1,0 +1,751 @@
+{
+  "duration": 58.41,
+  "segments": [
+    {
+      "start": 0.985,
+      "end": 3.845,
+      "text": "Molti compiti non hanno una sola risposta giusta.",
+      "words": [
+        {
+          "text": "Molti",
+          "start": 0.985,
+          "end": 1.285
+        },
+        {
+          "text": "compiti",
+          "start": 1.325,
+          "end": 1.745
+        },
+        {
+          "text": "non",
+          "start": 1.965,
+          "end": 2.105
+        },
+        {
+          "text": "hanno",
+          "start": 2.145,
+          "end": 2.445
+        },
+        {
+          "text": "una",
+          "start": 2.645,
+          "end": 2.825
+        },
+        {
+          "text": "sola",
+          "start": 2.885,
+          "end": 3.065
+        },
+        {
+          "text": "risposta",
+          "start": 3.105,
+          "end": 3.485
+        },
+        {
+          "text": "giusta.",
+          "start": 3.525,
+          "end": 3.845
+        }
+      ]
+    },
+    {
+      "start": 4.625,
+      "end": 6.765,
+      "text": "Una traduzione, una conversazione.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 4.625,
+          "end": 4.765
+        },
+        {
+          "text": "traduzione,",
+          "start": 4.805,
+          "end": 5.485
+        },
+        {
+          "text": "una",
+          "start": 5.885,
+          "end": 6.005
+        },
+        {
+          "text": "conversazione.",
+          "start": 6.045,
+          "end": 6.765
+        }
+      ]
+    },
+    {
+      "start": 7.606,
+      "end": 8.126,
+      "text": "Chi giudica?",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 7.606,
+          "end": 7.706
+        },
+        {
+          "text": "giudica?",
+          "start": 7.766,
+          "end": 8.126
+        }
+      ]
+    },
+    {
+      "start": 9.086,
+      "end": 12.606,
+      "text": "Le persone, con una griglia precisa: sono il riferimento,",
+      "words": [
+        {
+          "text": "Le",
+          "start": 9.086,
+          "end": 9.146
+        },
+        {
+          "text": "persone,",
+          "start": 9.186,
+          "end": 9.546
+        },
+        {
+          "text": "con",
+          "start": 10.046,
+          "end": 10.166
+        },
+        {
+          "text": "una",
+          "start": 10.206,
+          "end": 10.326
+        },
+        {
+          "text": "griglia",
+          "start": 10.366,
+          "end": 10.626
+        },
+        {
+          "text": "precisa:",
+          "start": 10.666,
+          "end": 11.066
+        },
+        {
+          "text": "sono",
+          "start": 11.546,
+          "end": 11.706
+        },
+        {
+          "text": "il",
+          "start": 11.846,
+          "end": 11.946
+        },
+        {
+          "text": "riferimento,",
+          "start": 12.006,
+          "end": 12.606
+        }
+      ]
+    },
+    {
+      "start": 13.166,
+      "end": 16.726,
+      "text": "ma costano, e leggere contenuti violenti tutto il giorno fa male.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 13.166,
+          "end": 13.226
+        },
+        {
+          "text": "costano,",
+          "start": 13.326,
+          "end": 13.766
+        },
+        {
+          "text": "e",
+          "start": 14.386,
+          "end": 14.426
+        },
+        {
+          "text": "leggere",
+          "start": 14.566,
+          "end": 14.866
+        },
+        {
+          "text": "contenuti",
+          "start": 14.886,
+          "end": 15.266
+        },
+        {
+          "text": "violenti",
+          "start": 15.306,
+          "end": 15.606
+        },
+        {
+          "text": "tutto",
+          "start": 15.666,
+          "end": 15.926
+        },
+        {
+          "text": "il",
+          "start": 15.966,
+          "end": 16.026
+        },
+        {
+          "text": "giorno",
+          "start": 16.066,
+          "end": 16.306
+        },
+        {
+          "text": "fa",
+          "start": 16.346,
+          "end": 16.406
+        },
+        {
+          "text": "male.",
+          "start": 16.486,
+          "end": 16.726
+        }
+      ]
+    },
+    {
+      "start": 17.786,
+      "end": 20.447,
+      "text": "Un altro modello, con un prompt scritto bene:",
+      "words": [
+        {
+          "text": "Un",
+          "start": 17.786,
+          "end": 17.866
+        },
+        {
+          "text": "altro",
+          "start": 17.886,
+          "end": 18.086
+        },
+        {
+          "text": "modello,",
+          "start": 18.126,
+          "end": 18.467
+        },
+        {
+          "text": "con",
+          "start": 18.927,
+          "end": 19.047
+        },
+        {
+          "text": "un",
+          "start": 19.087,
+          "end": 19.167
+        },
+        {
+          "text": "prompt",
+          "start": 19.247,
+          "end": 19.627
+        },
+        {
+          "text": "scritto",
+          "start": 19.787,
+          "end": 20.167
+        },
+        {
+          "text": "bene:",
+          "start": 20.207,
+          "end": 20.447
+        }
+      ]
+    },
+    {
+      "start": 21.247,
+      "end": 25.047,
+      "text": "comodo, purché qualcuno controlli che giudichi come un esperto.",
+      "words": [
+        {
+          "text": "comodo,",
+          "start": 21.247,
+          "end": 21.567
+        },
+        {
+          "text": "purché",
+          "start": 22.187,
+          "end": 22.427
+        },
+        {
+          "text": "qualcuno",
+          "start": 22.547,
+          "end": 23.007
+        },
+        {
+          "text": "controlli",
+          "start": 23.067,
+          "end": 23.527
+        },
+        {
+          "text": "che",
+          "start": 23.567,
+          "end": 23.647
+        },
+        {
+          "text": "giudichi",
+          "start": 23.727,
+          "end": 24.107
+        },
+        {
+          "text": "come",
+          "start": 24.187,
+          "end": 24.347
+        },
+        {
+          "text": "un",
+          "start": 24.427,
+          "end": 24.487
+        },
+        {
+          "text": "esperto.",
+          "start": 24.527,
+          "end": 25.047
+        }
+      ]
+    },
+    {
+      "start": 26.147,
+      "end": 28.727,
+      "text": "Oppure una formula che conta le parole in comune.",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 26.147,
+          "end": 26.567
+        },
+        {
+          "text": "una",
+          "start": 26.867,
+          "end": 27.007
+        },
+        {
+          "text": "formula",
+          "start": 27.047,
+          "end": 27.427
+        },
+        {
+          "text": "che",
+          "start": 27.467,
+          "end": 27.547
+        },
+        {
+          "text": "conta",
+          "start": 27.587,
+          "end": 27.847
+        },
+        {
+          "text": "le",
+          "start": 27.927,
+          "end": 27.967
+        },
+        {
+          "text": "parole",
+          "start": 28.007,
+          "end": 28.267
+        },
+        {
+          "text": "in",
+          "start": 28.287,
+          "end": 28.347
+        },
+        {
+          "text": "comune.",
+          "start": 28.387,
+          "end": 28.727
+        }
+      ]
+    },
+    {
+      "start": 29.507,
+      "end": 31.588,
+      "text": "Ma un felino sedeva sul tappeto",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 29.507,
+          "end": 29.568
+        },
+        {
+          "text": "un",
+          "start": 29.848,
+          "end": 29.948
+        },
+        {
+          "text": "felino",
+          "start": 30.028,
+          "end": 30.448
+        },
+        {
+          "text": "sedeva",
+          "start": 30.488,
+          "end": 30.788
+        },
+        {
+          "text": "sul",
+          "start": 30.848,
+          "end": 30.988
+        },
+        {
+          "text": "tappeto",
+          "start": 31.068,
+          "end": 31.588
+        }
+      ]
+    },
+    {
+      "start": 32.148,
+      "end": 34.868,
+      "text": "è una traduzione perfetta, e prende un voto pessimo.",
+      "words": [
+        {
+          "text": "è",
+          "start": 32.148,
+          "end": 32.188
+        },
+        {
+          "text": "una",
+          "start": 32.228,
+          "end": 32.328
+        },
+        {
+          "text": "traduzione",
+          "start": 32.368,
+          "end": 32.868
+        },
+        {
+          "text": "perfetta,",
+          "start": 32.908,
+          "end": 33.448
+        },
+        {
+          "text": "e",
+          "start": 33.908,
+          "end": 33.948
+        },
+        {
+          "text": "prende",
+          "start": 33.968,
+          "end": 34.188
+        },
+        {
+          "text": "un",
+          "start": 34.208,
+          "end": 34.268
+        },
+        {
+          "text": "voto",
+          "start": 34.288,
+          "end": 34.448
+        },
+        {
+          "text": "pessimo.",
+          "start": 34.488,
+          "end": 34.868
+        }
+      ]
+    },
+    {
+      "start": 35.968,
+      "end": 38.708,
+      "text": "Da qui una legge che vale ben oltre l'informatica:",
+      "words": [
+        {
+          "text": "Da",
+          "start": 35.968,
+          "end": 36.028
+        },
+        {
+          "text": "qui",
+          "start": 36.088,
+          "end": 36.188
+        },
+        {
+          "text": "una",
+          "start": 36.448,
+          "end": 36.568
+        },
+        {
+          "text": "legge",
+          "start": 36.608,
+          "end": 36.868
+        },
+        {
+          "text": "che",
+          "start": 37.008,
+          "end": 37.108
+        },
+        {
+          "text": "vale",
+          "start": 37.168,
+          "end": 37.388
+        },
+        {
+          "text": "ben",
+          "start": 37.528,
+          "end": 37.688
+        },
+        {
+          "text": "oltre",
+          "start": 37.748,
+          "end": 37.968
+        },
+        {
+          "text": "l'informatica:",
+          "start": 38.008,
+          "end": 38.708
+        }
+      ]
+    },
+    {
+      "start": 39.668,
+      "end": 42.009,
+      "text": "quando una misura diventa un obiettivo,",
+      "words": [
+        {
+          "text": "quando",
+          "start": 39.668,
+          "end": 39.968
+        },
+        {
+          "text": "una",
+          "start": 40.008,
+          "end": 40.108
+        },
+        {
+          "text": "misura",
+          "start": 40.148,
+          "end": 40.448
+        },
+        {
+          "text": "diventa",
+          "start": 40.508,
+          "end": 40.908
+        },
+        {
+          "text": "un",
+          "start": 41.129,
+          "end": 41.229
+        },
+        {
+          "text": "obiettivo,",
+          "start": 41.309,
+          "end": 42.009
+        }
+      ]
+    },
+    {
+      "start": 42.689,
+      "end": 44.509,
+      "text": "smette di essere una buona misura.",
+      "words": [
+        {
+          "text": "smette",
+          "start": 42.689,
+          "end": 43.249
+        },
+        {
+          "text": "di",
+          "start": 43.409,
+          "end": 43.469
+        },
+        {
+          "text": "essere",
+          "start": 43.549,
+          "end": 43.829
+        },
+        {
+          "text": "una",
+          "start": 43.869,
+          "end": 43.969
+        },
+        {
+          "text": "buona",
+          "start": 43.989,
+          "end": 44.169
+        },
+        {
+          "text": "misura.",
+          "start": 44.189,
+          "end": 44.509
+        }
+      ]
+    },
+    {
+      "start": 45.409,
+      "end": 47.829,
+      "text": "Se insegui il punteggio, ottieni il punteggio.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 45.409,
+          "end": 45.469
+        },
+        {
+          "text": "insegui",
+          "start": 45.509,
+          "end": 45.769
+        },
+        {
+          "text": "il",
+          "start": 45.789,
+          "end": 45.849
+        },
+        {
+          "text": "punteggio,",
+          "start": 45.889,
+          "end": 46.349
+        },
+        {
+          "text": "ottieni",
+          "start": 46.809,
+          "end": 47.229
+        },
+        {
+          "text": "il",
+          "start": 47.249,
+          "end": 47.329
+        },
+        {
+          "text": "punteggio.",
+          "start": 47.369,
+          "end": 47.829
+        }
+      ]
+    },
+    {
+      "start": 48.869,
+      "end": 50.389,
+      "text": "Ecco le formule da portare via.",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 48.869,
+          "end": 49.049
+        },
+        {
+          "text": "le",
+          "start": 49.209,
+          "end": 49.269
+        },
+        {
+          "text": "formule",
+          "start": 49.309,
+          "end": 49.669
+        },
+        {
+          "text": "da",
+          "start": 49.809,
+          "end": 49.869
+        },
+        {
+          "text": "portare",
+          "start": 49.909,
+          "end": 50.189
+        },
+        {
+          "text": "via.",
+          "start": 50.229,
+          "end": 50.389
+        }
+      ]
+    },
+    {
+      "start": 51.289,
+      "end": 52.71,
+      "text": "Ora il modello sa scrivere.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 51.289,
+          "end": 51.449
+        },
+        {
+          "text": "il",
+          "start": 51.629,
+          "end": 51.729
+        },
+        {
+          "text": "modello",
+          "start": 51.769,
+          "end": 52.129
+        },
+        {
+          "text": "sa",
+          "start": 52.169,
+          "end": 52.249
+        },
+        {
+          "text": "scrivere.",
+          "start": 52.289,
+          "end": 52.71
+        }
+      ]
+    },
+    {
+      "start": 53.67,
+      "end": 55.33,
+      "text": "Ma non sa ancora ascoltare.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 53.67,
+          "end": 53.75
+        },
+        {
+          "text": "non",
+          "start": 53.85,
+          "end": 53.99
+        },
+        {
+          "text": "sa",
+          "start": 54.13,
+          "end": 54.21
+        },
+        {
+          "text": "ancora",
+          "start": 54.31,
+          "end": 54.69
+        },
+        {
+          "text": "ascoltare.",
+          "start": 54.73,
+          "end": 55.33
+        }
+      ]
+    },
+    {
+      "start": 56.05,
+      "end": 57.91,
+      "text": "Prossima parte: insegnargli a farlo.",
+      "words": [
+        {
+          "text": "Prossima",
+          "start": 56.05,
+          "end": 56.37
+        },
+        {
+          "text": "parte:",
+          "start": 56.43,
+          "end": 56.69
+        },
+        {
+          "text": "insegnargli",
+          "start": 57.01,
+          "end": 57.51
+        },
+        {
+          "text": "a",
+          "start": 57.55,
+          "end": 57.59
+        },
+        {
+          "text": "farlo.",
+          "start": 57.63,
+          "end": 57.91
+        }
+      ]
+    }
+  ]
+}

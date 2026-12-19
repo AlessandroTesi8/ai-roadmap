@@ -1,0 +1,874 @@
+{
+  "duration": 56.471,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.32,
+      "text": "L'idea di Fourier è questa:",
+      "words": [
+        {
+          "text": "L'idea",
+          "start": 0.02,
+          "end": 0.3
+        },
+        {
+          "text": "di",
+          "start": 0.32,
+          "end": 0.38
+        },
+        {
+          "text": "Fourier",
+          "start": 0.44,
+          "end": 0.76
+        },
+        {
+          "text": "è",
+          "start": 0.86,
+          "end": 0.9
+        },
+        {
+          "text": "questa:",
+          "start": 0.96,
+          "end": 1.32
+        }
+      ]
+    },
+    {
+      "start": 1.94,
+      "end": 4.521,
+      "text": "qualunque segnale periodico è una somma di onde.",
+      "words": [
+        {
+          "text": "qualunque",
+          "start": 1.94,
+          "end": 2.32
+        },
+        {
+          "text": "segnale",
+          "start": 2.4,
+          "end": 2.761
+        },
+        {
+          "text": "periodico",
+          "start": 2.821,
+          "end": 3.361
+        },
+        {
+          "text": "è",
+          "start": 3.621,
+          "end": 3.661
+        },
+        {
+          "text": "una",
+          "start": 3.701,
+          "end": 3.801
+        },
+        {
+          "text": "somma",
+          "start": 3.861,
+          "end": 4.081
+        },
+        {
+          "text": "di",
+          "start": 4.121,
+          "end": 4.201
+        },
+        {
+          "text": "onde.",
+          "start": 4.281,
+          "end": 4.521
+        }
+      ]
+    },
+    {
+      "start": 5.141,
+      "end": 8.342,
+      "text": "Prendiamo un'onda quadra, che salta di colpo da alto a basso.",
+      "words": [
+        {
+          "text": "Prendiamo",
+          "start": 5.141,
+          "end": 5.481
+        },
+        {
+          "text": "un'onda",
+          "start": 5.521,
+          "end": 5.801
+        },
+        {
+          "text": "quadra,",
+          "start": 5.841,
+          "end": 6.201
+        },
+        {
+          "text": "che",
+          "start": 6.481,
+          "end": 6.561
+        },
+        {
+          "text": "salta",
+          "start": 6.621,
+          "end": 6.881
+        },
+        {
+          "text": "di",
+          "start": 6.921,
+          "end": 6.981
+        },
+        {
+          "text": "colpo",
+          "start": 7.021,
+          "end": 7.321
+        },
+        {
+          "text": "da",
+          "start": 7.381,
+          "end": 7.441
+        },
+        {
+          "text": "alto",
+          "start": 7.501,
+          "end": 7.781
+        },
+        {
+          "text": "a",
+          "start": 7.901,
+          "end": 7.941
+        },
+        {
+          "text": "basso.",
+          "start": 8.002,
+          "end": 8.342
+        }
+      ]
+    },
+    {
+      "start": 8.982,
+      "end": 11.482,
+      "text": "Partiamo da una sola sinusoide, la fondamentale.",
+      "words": [
+        {
+          "text": "Partiamo",
+          "start": 8.982,
+          "end": 9.302
+        },
+        {
+          "text": "da",
+          "start": 9.442,
+          "end": 9.482
+        },
+        {
+          "text": "una",
+          "start": 9.542,
+          "end": 9.662
+        },
+        {
+          "text": "sola",
+          "start": 9.722,
+          "end": 9.882
+        },
+        {
+          "text": "sinusoide,",
+          "start": 9.922,
+          "end": 10.522
+        },
+        {
+          "text": "la",
+          "start": 10.762,
+          "end": 10.822
+        },
+        {
+          "text": "fondamentale.",
+          "start": 10.862,
+          "end": 11.482
+        }
+      ]
+    },
+    {
+      "start": 12.002,
+      "end": 14.223,
+      "text": "Segue l'andamento generale, ma non i salti.",
+      "words": [
+        {
+          "text": "Segue",
+          "start": 12.002,
+          "end": 12.202
+        },
+        {
+          "text": "l'andamento",
+          "start": 12.322,
+          "end": 12.762
+        },
+        {
+          "text": "generale,",
+          "start": 12.802,
+          "end": 13.262
+        },
+        {
+          "text": "ma",
+          "start": 13.503,
+          "end": 13.583
+        },
+        {
+          "text": "non",
+          "start": 13.643,
+          "end": 13.783
+        },
+        {
+          "text": "i",
+          "start": 13.803,
+          "end": 13.843
+        },
+        {
+          "text": "salti.",
+          "start": 13.883,
+          "end": 14.223
+        }
+      ]
+    },
+    {
+      "start": 15.063,
+      "end": 19.044,
+      "text": "Aggiungiamo la terza armonica, tre volte più veloce e tre volte più piccola.",
+      "words": [
+        {
+          "text": "Aggiungiamo",
+          "start": 15.063,
+          "end": 15.543
+        },
+        {
+          "text": "la",
+          "start": 15.703,
+          "end": 15.763
+        },
+        {
+          "text": "terza",
+          "start": 15.823,
+          "end": 16.043
+        },
+        {
+          "text": "armonica,",
+          "start": 16.083,
+          "end": 16.543
+        },
+        {
+          "text": "tre",
+          "start": 16.963,
+          "end": 17.083
+        },
+        {
+          "text": "volte",
+          "start": 17.143,
+          "end": 17.363
+        },
+        {
+          "text": "più",
+          "start": 17.383,
+          "end": 17.483
+        },
+        {
+          "text": "veloce",
+          "start": 17.523,
+          "end": 17.843
+        },
+        {
+          "text": "e",
+          "start": 18.023,
+          "end": 18.063
+        },
+        {
+          "text": "tre",
+          "start": 18.123,
+          "end": 18.243
+        },
+        {
+          "text": "volte",
+          "start": 18.303,
+          "end": 18.503
+        },
+        {
+          "text": "più",
+          "start": 18.543,
+          "end": 18.644
+        },
+        {
+          "text": "piccola.",
+          "start": 18.684,
+          "end": 19.044
+        }
+      ]
+    },
+    {
+      "start": 19.584,
+      "end": 21.364,
+      "text": "Poi la quinta, la settima, e così via.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 19.584,
+          "end": 19.704
+        },
+        {
+          "text": "la",
+          "start": 19.744,
+          "end": 19.804
+        },
+        {
+          "text": "quinta,",
+          "start": 19.844,
+          "end": 20.144
+        },
+        {
+          "text": "la",
+          "start": 20.404,
+          "end": 20.464
+        },
+        {
+          "text": "settima,",
+          "start": 20.504,
+          "end": 20.864
+        },
+        {
+          "text": "e",
+          "start": 20.984,
+          "end": 21.024
+        },
+        {
+          "text": "così",
+          "start": 21.044,
+          "end": 21.184
+        },
+        {
+          "text": "via.",
+          "start": 21.244,
+          "end": 21.364
+        }
+      ]
+    },
+    {
+      "start": 22.184,
+      "end": 27.045,
+      "text": "Questa è la formula: solo armoniche dispari, con ampiezze che calano come uno su k.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 22.184,
+          "end": 22.384
+        },
+        {
+          "text": "è",
+          "start": 22.504,
+          "end": 22.544
+        },
+        {
+          "text": "la",
+          "start": 22.584,
+          "end": 22.644
+        },
+        {
+          "text": "formula:",
+          "start": 22.684,
+          "end": 23.084
+        },
+        {
+          "text": "solo",
+          "start": 23.604,
+          "end": 23.784
+        },
+        {
+          "text": "armoniche",
+          "start": 23.885,
+          "end": 24.305
+        },
+        {
+          "text": "dispari,",
+          "start": 24.365,
+          "end": 24.785
+        },
+        {
+          "text": "con",
+          "start": 25.025,
+          "end": 25.165
+        },
+        {
+          "text": "ampiezze",
+          "start": 25.185,
+          "end": 25.565
+        },
+        {
+          "text": "che",
+          "start": 25.625,
+          "end": 25.705
+        },
+        {
+          "text": "calano",
+          "start": 25.845,
+          "end": 26.185
+        },
+        {
+          "text": "come",
+          "start": 26.225,
+          "end": 26.405
+        },
+        {
+          "text": "uno",
+          "start": 26.585,
+          "end": 26.765
+        },
+        {
+          "text": "su",
+          "start": 26.845,
+          "end": 26.925
+        },
+        {
+          "text": "k.",
+          "start": 27.005,
+          "end": 27.045
+        }
+      ]
+    },
+    {
+      "start": 28.225,
+      "end": 30.086,
+      "text": "Da qui un'intuizione che userai sempre.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 28.225,
+          "end": 28.285
+        },
+        {
+          "text": "qui",
+          "start": 28.345,
+          "end": 28.445
+        },
+        {
+          "text": "un'intuizione",
+          "start": 28.645,
+          "end": 29.186
+        },
+        {
+          "text": "che",
+          "start": 29.226,
+          "end": 29.306
+        },
+        {
+          "text": "userai",
+          "start": 29.326,
+          "end": 29.626
+        },
+        {
+          "text": "sempre.",
+          "start": 29.686,
+          "end": 30.086
+        }
+      ]
+    },
+    {
+      "start": 30.806,
+      "end": 34.386,
+      "text": "Le basse frequenze descrivono le forme grandi e le variazioni lente.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 30.806,
+          "end": 30.866
+        },
+        {
+          "text": "basse",
+          "start": 30.926,
+          "end": 31.166
+        },
+        {
+          "text": "frequenze",
+          "start": 31.206,
+          "end": 31.746
+        },
+        {
+          "text": "descrivono",
+          "start": 31.886,
+          "end": 32.366
+        },
+        {
+          "text": "le",
+          "start": 32.426,
+          "end": 32.486
+        },
+        {
+          "text": "forme",
+          "start": 32.526,
+          "end": 32.766
+        },
+        {
+          "text": "grandi",
+          "start": 32.826,
+          "end": 33.246
+        },
+        {
+          "text": "e",
+          "start": 33.386,
+          "end": 33.426
+        },
+        {
+          "text": "le",
+          "start": 33.466,
+          "end": 33.526
+        },
+        {
+          "text": "variazioni",
+          "start": 33.546,
+          "end": 33.966
+        },
+        {
+          "text": "lente.",
+          "start": 34.026,
+          "end": 34.386
+        }
+      ]
+    },
+    {
+      "start": 34.987,
+      "end": 39.107,
+      "text": "Le alte frequenze descrivono bordi netti, dettagli fini e rumore.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 34.987,
+          "end": 35.067
+        },
+        {
+          "text": "alte",
+          "start": 35.147,
+          "end": 35.427
+        },
+        {
+          "text": "frequenze",
+          "start": 35.467,
+          "end": 36.007
+        },
+        {
+          "text": "descrivono",
+          "start": 36.127,
+          "end": 36.607
+        },
+        {
+          "text": "bordi",
+          "start": 36.707,
+          "end": 37.007
+        },
+        {
+          "text": "netti,",
+          "start": 37.047,
+          "end": 37.407
+        },
+        {
+          "text": "dettagli",
+          "start": 37.587,
+          "end": 37.967
+        },
+        {
+          "text": "fini",
+          "start": 38.047,
+          "end": 38.327
+        },
+        {
+          "text": "e",
+          "start": 38.687,
+          "end": 38.727
+        },
+        {
+          "text": "rumore.",
+          "start": 38.787,
+          "end": 39.107
+        }
+      ]
+    },
+    {
+      "start": 40.408,
+      "end": 41.288,
+      "text": "C'è un limite curioso.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 40.408,
+          "end": 40.508
+        },
+        {
+          "text": "un",
+          "start": 40.508,
+          "end": 40.568
+        },
+        {
+          "text": "limite",
+          "start": 40.588,
+          "end": 40.828
+        },
+        {
+          "text": "curioso.",
+          "start": 40.868,
+          "end": 41.288
+        }
+      ]
+    },
+    {
+      "start": 41.768,
+      "end": 44.688,
+      "text": "Vicino a un salto l'approssimazione supera sempre il valore giusto,",
+      "words": [
+        {
+          "text": "Vicino",
+          "start": 41.768,
+          "end": 42.028
+        },
+        {
+          "text": "a",
+          "start": 42.068,
+          "end": 42.108
+        },
+        {
+          "text": "un",
+          "start": 42.128,
+          "end": 42.188
+        },
+        {
+          "text": "salto",
+          "start": 42.248,
+          "end": 42.608
+        },
+        {
+          "text": "l'approssimazione",
+          "start": 42.668,
+          "end": 43.328
+        },
+        {
+          "text": "supera",
+          "start": 43.368,
+          "end": 43.648
+        },
+        {
+          "text": "sempre",
+          "start": 43.748,
+          "end": 44.008
+        },
+        {
+          "text": "il",
+          "start": 44.028,
+          "end": 44.088
+        },
+        {
+          "text": "valore",
+          "start": 44.108,
+          "end": 44.348
+        },
+        {
+          "text": "giusto,",
+          "start": 44.388,
+          "end": 44.688
+        }
+      ]
+    },
+    {
+      "start": 44.928,
+      "end": 46.669,
+      "text": "di circa il nove per cento del salto.",
+      "words": [
+        {
+          "text": "di",
+          "start": 44.928,
+          "end": 44.988
+        },
+        {
+          "text": "circa",
+          "start": 45.028,
+          "end": 45.289
+        },
+        {
+          "text": "il",
+          "start": 45.469,
+          "end": 45.549
+        },
+        {
+          "text": "nove",
+          "start": 45.589,
+          "end": 45.749
+        },
+        {
+          "text": "per",
+          "start": 45.789,
+          "end": 45.889
+        },
+        {
+          "text": "cento",
+          "start": 45.929,
+          "end": 46.149
+        },
+        {
+          "text": "del",
+          "start": 46.189,
+          "end": 46.309
+        },
+        {
+          "text": "salto.",
+          "start": 46.349,
+          "end": 46.669
+        }
+      ]
+    },
+    {
+      "start": 47.329,
+      "end": 50.71,
+      "text": "Aggiungendo armoniche la sporgenza si stringe, ma non si abbassa.",
+      "words": [
+        {
+          "text": "Aggiungendo",
+          "start": 47.329,
+          "end": 47.749
+        },
+        {
+          "text": "armoniche",
+          "start": 47.809,
+          "end": 48.349
+        },
+        {
+          "text": "la",
+          "start": 48.469,
+          "end": 48.529
+        },
+        {
+          "text": "sporgenza",
+          "start": 48.569,
+          "end": 49.029
+        },
+        {
+          "text": "si",
+          "start": 49.129,
+          "end": 49.209
+        },
+        {
+          "text": "stringe,",
+          "start": 49.309,
+          "end": 49.789
+        },
+        {
+          "text": "ma",
+          "start": 50.029,
+          "end": 50.089
+        },
+        {
+          "text": "non",
+          "start": 50.129,
+          "end": 50.229
+        },
+        {
+          "text": "si",
+          "start": 50.249,
+          "end": 50.309
+        },
+        {
+          "text": "abbassa.",
+          "start": 50.349,
+          "end": 50.71
+        }
+      ]
+    },
+    {
+      "start": 51.23,
+      "end": 55.23,
+      "text": "È il fenomeno di Gibbs, e spiega gli aloni vicino ai bordi quando tagli le",
+      "words": [
+        {
+          "text": "È",
+          "start": 51.23,
+          "end": 51.27
+        },
+        {
+          "text": "il",
+          "start": 51.31,
+          "end": 51.37
+        },
+        {
+          "text": "fenomeno",
+          "start": 51.39,
+          "end": 51.75
+        },
+        {
+          "text": "di",
+          "start": 51.79,
+          "end": 51.87
+        },
+        {
+          "text": "Gibbs,",
+          "start": 51.93,
+          "end": 52.21
+        },
+        {
+          "text": "e",
+          "start": 52.73,
+          "end": 52.77
+        },
+        {
+          "text": "spiega",
+          "start": 52.77,
+          "end": 53.01
+        },
+        {
+          "text": "gli",
+          "start": 53.09,
+          "end": 53.21
+        },
+        {
+          "text": "aloni",
+          "start": 53.25,
+          "end": 53.59
+        },
+        {
+          "text": "vicino",
+          "start": 53.65,
+          "end": 53.93
+        },
+        {
+          "text": "ai",
+          "start": 53.95,
+          "end": 54.03
+        },
+        {
+          "text": "bordi",
+          "start": 54.07,
+          "end": 54.43
+        },
+        {
+          "text": "quando",
+          "start": 54.51,
+          "end": 54.77
+        },
+        {
+          "text": "tagli",
+          "start": 54.83,
+          "end": 55.13
+        },
+        {
+          "text": "le",
+          "start": 55.17,
+          "end": 55.23
+        }
+      ]
+    },
+    {
+      "start": 55.27,
+      "end": 55.971,
+      "text": "alte frequenze.",
+      "words": [
+        {
+          "text": "alte",
+          "start": 55.27,
+          "end": 55.45
+        },
+        {
+          "text": "frequenze.",
+          "start": 55.49,
+          "end": 55.971
+        }
+      ]
+    }
+  ]
+}

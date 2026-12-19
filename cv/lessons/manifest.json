@@ -1,0 +1,154 @@
+{
+  "course": {
+    "title": "Computer Vision",
+    "code": "cv-unipi",
+    "university": "Università di Pisa",
+    "academic_year": "2026/27",
+    "professor": "Antonio Carta"
+  },
+  "parts": [
+    {
+      "id": "parte-1",
+      "label": "Parte I",
+      "title": "Cos'è la visione"
+    },
+    {
+      "id": "parte-2",
+      "label": "Parte II",
+      "title": "Come nasce un'immagine"
+    },
+    {
+      "id": "parte-3",
+      "label": "Parte III",
+      "title": "Immagini come segnali"
+    },
+    {
+      "id": "parte-4",
+      "label": "Parte IV",
+      "title": "Filtri lineari"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "01-cose-la-visione",
+      "chapter": 1,
+      "part": "parte-1",
+      "icon": "roadmap",
+      "title": "Cos'è la Computer Vision e perché è difficile",
+      "summary": "I tre livelli della visione, il problema inverso, i prior, la percezione umana e i quattro temi che tengono insieme tutto il corso.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 6
+    },
+    {
+      "id": "02-luce-e-superfici",
+      "chapter": 2,
+      "part": "parte-2",
+      "icon": "curve",
+      "title": "Luce e superfici",
+      "summary": "Dalla sorgente al pixel: la pipeline, la BRDF, il modello di Lambert e quello di Phong, con i numeri calcolati passo per passo.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 5
+    },
+    {
+      "id": "03-pinhole-e-prospettiva",
+      "chapter": 3,
+      "part": "parte-2",
+      "icon": "formula",
+      "title": "Pinhole e proiezione prospettica",
+      "summary": "Perché serve un foro, la formula x = fX/Z dai triangoli simili, punto di fuga, pixel, e il confronto con la proiezione ortografica.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 6
+    },
+    {
+      "id": "04-camere-lineari",
+      "chapter": 4,
+      "part": "parte-2",
+      "icon": "matrix",
+      "title": "La camera come sistema lineare",
+      "summary": "Ogni camera è una matrice A. Perché l'inversa esatta esplode con il rumore e come la regolarizzazione di Tikhonov la rende stabile.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 5
+    },
+    {
+      "id": "05-colore",
+      "chapter": 5,
+      "part": "parte-2",
+      "icon": "layers",
+      "title": "Colore",
+      "summary": "Lo spettro della luce, illuminante per materiale, color constancy, i coni come mappa lineare e i metameri.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 5
+    },
+    {
+      "id": "06-convoluzione",
+      "chapter": 6,
+      "part": "parte-3",
+      "icon": "flow",
+      "title": "Convoluzione",
+      "summary": "Sistemi lineari e invarianti alla traslazione, convoluzione a mano in 1D e 2D, proprietà, filtri separabili, bordi e matrici circolanti.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 6
+    },
+    {
+      "id": "07-fourier",
+      "chapter": 7,
+      "part": "parte-3",
+      "icon": "curve",
+      "title": "La trasformata di Fourier",
+      "summary": "Ogni segnale è una somma di onde. Esponenziali complessi, DFT calcolata a mano, trasformate da conoscere, ampiezza e fase, spettro 2D.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 6
+    },
+    {
+      "id": "08-teorema-convoluzione",
+      "chapter": 8,
+      "part": "parte-3",
+      "icon": "graph",
+      "title": "Il teorema di convoluzione",
+      "summary": "Convolvere nello spazio è moltiplicare in frequenza. Dimostrazione, verifica coi numeri, FFT e zero-padding, filtri passa-basso, alto e banda, JPEG e CNN.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 5
+    },
+    {
+      "id": "09-filtri-blur",
+      "chapter": 9,
+      "part": "parte-4",
+      "icon": "bars",
+      "title": "Filtri di blur",
+      "summary": "Box, gaussiana e binomiale a confronto, nello spazio e in frequenza. Sidelobe, somma delle varianze, limiti della versione discreta.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 5
+    },
+    {
+      "id": "10-derivate-e-gradiente",
+      "chapter": 10,
+      "part": "parte-4",
+      "icon": "tree",
+      "title": "Derivate e gradiente",
+      "summary": "Differenze finite, risposta in frequenza, ricostruire l'immagine dai gradienti, derivate di gaussiana, Sobel, modulo e orientazione del gradiente.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 6
+    },
+    {
+      "id": "11-laplaciano-e-sharpening",
+      "chapter": 11,
+      "part": "parte-4",
+      "icon": "code",
+      "title": "Laplaciano, visione umana e sharpening",
+      "summary": "Derivata seconda, LoG come passa-banda, zero-crossing, curva di sensibilità al contrasto e come rendere più nitida una foto.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 5
+    }
+  ]
+}

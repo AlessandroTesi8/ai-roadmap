@@ -1,0 +1,748 @@
+{
+  "duration": 53.237,
+  "segments": [
+    {
+      "start": 0.17,
+      "end": 2.311,
+      "text": "Si guarda la media su tutte le posizioni.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 0.17,
+          "end": 0.23
+        },
+        {
+          "text": "guarda",
+          "start": 0.29,
+          "end": 0.53
+        },
+        {
+          "text": "la",
+          "start": 0.61,
+          "end": 0.65
+        },
+        {
+          "text": "media",
+          "start": 0.69,
+          "end": 0.97
+        },
+        {
+          "text": "su",
+          "start": 1.15,
+          "end": 1.23
+        },
+        {
+          "text": "tutte",
+          "start": 1.35,
+          "end": 1.61
+        },
+        {
+          "text": "le",
+          "start": 1.65,
+          "end": 1.71
+        },
+        {
+          "text": "posizioni.",
+          "start": 1.73,
+          "end": 2.311
+        }
+      ]
+    },
+    {
+      "start": 3.031,
+      "end": 7.071,
+      "text": "Cinque token, cinque loss, e la media è zero virgola ottantacinque.",
+      "words": [
+        {
+          "text": "Cinque",
+          "start": 3.031,
+          "end": 3.311
+        },
+        {
+          "text": "token,",
+          "start": 3.351,
+          "end": 3.651
+        },
+        {
+          "text": "cinque",
+          "start": 3.991,
+          "end": 4.351
+        },
+        {
+          "text": "loss,",
+          "start": 4.411,
+          "end": 4.691
+        },
+        {
+          "text": "e",
+          "start": 5.091,
+          "end": 5.131
+        },
+        {
+          "text": "la",
+          "start": 5.191,
+          "end": 5.251
+        },
+        {
+          "text": "media",
+          "start": 5.291,
+          "end": 5.531
+        },
+        {
+          "text": "è",
+          "start": 5.591,
+          "end": 5.631
+        },
+        {
+          "text": "zero",
+          "start": 5.771,
+          "end": 5.991
+        },
+        {
+          "text": "virgola",
+          "start": 6.031,
+          "end": 6.351
+        },
+        {
+          "text": "ottantacinque.",
+          "start": 6.411,
+          "end": 7.071
+        }
+      ]
+    },
+    {
+      "start": 7.751,
+      "end": 11.212,
+      "text": "Questo numero è ciò che la discesa del gradiente cerca di abbassare.",
+      "words": [
+        {
+          "text": "Questo",
+          "start": 7.751,
+          "end": 8.011
+        },
+        {
+          "text": "numero",
+          "start": 8.071,
+          "end": 8.331
+        },
+        {
+          "text": "è",
+          "start": 8.511,
+          "end": 8.551
+        },
+        {
+          "text": "ciò",
+          "start": 8.631,
+          "end": 8.731
+        },
+        {
+          "text": "che",
+          "start": 8.771,
+          "end": 8.851
+        },
+        {
+          "text": "la",
+          "start": 8.891,
+          "end": 8.951
+        },
+        {
+          "text": "discesa",
+          "start": 8.991,
+          "end": 9.391
+        },
+        {
+          "text": "del",
+          "start": 9.411,
+          "end": 9.531
+        },
+        {
+          "text": "gradiente",
+          "start": 9.571,
+          "end": 10.051
+        },
+        {
+          "text": "cerca",
+          "start": 10.152,
+          "end": 10.452
+        },
+        {
+          "text": "di",
+          "start": 10.512,
+          "end": 10.572
+        },
+        {
+          "text": "abbassare.",
+          "start": 10.612,
+          "end": 11.212
+        }
+      ]
+    },
+    {
+      "start": 12.012,
+      "end": 14.552,
+      "text": "E adesso si capisce quanto vale la maschera causale.",
+      "words": [
+        {
+          "text": "E",
+          "start": 12.012,
+          "end": 12.052
+        },
+        {
+          "text": "adesso",
+          "start": 12.092,
+          "end": 12.372
+        },
+        {
+          "text": "si",
+          "start": 12.432,
+          "end": 12.512
+        },
+        {
+          "text": "capisce",
+          "start": 12.552,
+          "end": 12.892
+        },
+        {
+          "text": "quanto",
+          "start": 13.012,
+          "end": 13.352
+        },
+        {
+          "text": "vale",
+          "start": 13.392,
+          "end": 13.592
+        },
+        {
+          "text": "la",
+          "start": 13.632,
+          "end": 13.692
+        },
+        {
+          "text": "maschera",
+          "start": 13.752,
+          "end": 14.072
+        },
+        {
+          "text": "causale.",
+          "start": 14.132,
+          "end": 14.552
+        }
+      ]
+    },
+    {
+      "start": 15.052,
+      "end": 20.173,
+      "text": "Siccome nessuna posizione può sbirciare la propria risposta, puoi correggerle tutte insieme,",
+      "words": [
+        {
+          "text": "Siccome",
+          "start": 15.052,
+          "end": 15.352
+        },
+        {
+          "text": "nessuna",
+          "start": 15.452,
+          "end": 15.792
+        },
+        {
+          "text": "posizione",
+          "start": 15.832,
+          "end": 16.432
+        },
+        {
+          "text": "può",
+          "start": 16.552,
+          "end": 16.652
+        },
+        {
+          "text": "sbirciare",
+          "start": 16.712,
+          "end": 17.272
+        },
+        {
+          "text": "la",
+          "start": 17.312,
+          "end": 17.372
+        },
+        {
+          "text": "propria",
+          "start": 17.392,
+          "end": 17.672
+        },
+        {
+          "text": "risposta,",
+          "start": 17.712,
+          "end": 18.233
+        },
+        {
+          "text": "puoi",
+          "start": 18.573,
+          "end": 18.713
+        },
+        {
+          "text": "correggerle",
+          "start": 18.753,
+          "end": 19.293
+        },
+        {
+          "text": "tutte",
+          "start": 19.393,
+          "end": 19.673
+        },
+        {
+          "text": "insieme,",
+          "start": 19.733,
+          "end": 20.173
+        }
+      ]
+    },
+    {
+      "start": 20.393,
+      "end": 21.313,
+      "text": "in un passaggio solo.",
+      "words": [
+        {
+          "text": "in",
+          "start": 20.393,
+          "end": 20.473
+        },
+        {
+          "text": "un",
+          "start": 20.493,
+          "end": 20.553
+        },
+        {
+          "text": "passaggio",
+          "start": 20.593,
+          "end": 20.973
+        },
+        {
+          "text": "solo.",
+          "start": 21.053,
+          "end": 21.313
+        }
+      ]
+    },
+    {
+      "start": 22.013,
+      "end": 25.873,
+      "text": "Una finestra di duemila token sono duemila esercizi contemporanei.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 22.013,
+          "end": 22.133
+        },
+        {
+          "text": "finestra",
+          "start": 22.173,
+          "end": 22.553
+        },
+        {
+          "text": "di",
+          "start": 22.613,
+          "end": 22.673
+        },
+        {
+          "text": "duemila",
+          "start": 22.733,
+          "end": 23.033
+        },
+        {
+          "text": "token",
+          "start": 23.073,
+          "end": 23.373
+        },
+        {
+          "text": "sono",
+          "start": 23.513,
+          "end": 23.693
+        },
+        {
+          "text": "duemila",
+          "start": 23.813,
+          "end": 24.313
+        },
+        {
+          "text": "esercizi",
+          "start": 24.413,
+          "end": 24.993
+        },
+        {
+          "text": "contemporanei.",
+          "start": 25.073,
+          "end": 25.873
+        }
+      ]
+    },
+    {
+      "start": 26.554,
+      "end": 28.354,
+      "text": "Una rete ricorrente doveva farli in fila.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 26.554,
+          "end": 26.674
+        },
+        {
+          "text": "rete",
+          "start": 26.714,
+          "end": 26.894
+        },
+        {
+          "text": "ricorrente",
+          "start": 26.934,
+          "end": 27.394
+        },
+        {
+          "text": "doveva",
+          "start": 27.434,
+          "end": 27.674
+        },
+        {
+          "text": "farli",
+          "start": 27.734,
+          "end": 27.974
+        },
+        {
+          "text": "in",
+          "start": 28.014,
+          "end": 28.074
+        },
+        {
+          "text": "fila.",
+          "start": 28.114,
+          "end": 28.354
+        }
+      ]
+    },
+    {
+      "start": 29.354,
+      "end": 32.514,
+      "text": "È questa la ragione pratica per cui i transformer hanno vinto.",
+      "words": [
+        {
+          "text": "È",
+          "start": 29.354,
+          "end": 29.394
+        },
+        {
+          "text": "questa",
+          "start": 29.494,
+          "end": 29.854
+        },
+        {
+          "text": "la",
+          "start": 30.074,
+          "end": 30.134
+        },
+        {
+          "text": "ragione",
+          "start": 30.174,
+          "end": 30.454
+        },
+        {
+          "text": "pratica",
+          "start": 30.534,
+          "end": 30.974
+        },
+        {
+          "text": "per",
+          "start": 31.154,
+          "end": 31.274
+        },
+        {
+          "text": "cui",
+          "start": 31.334,
+          "end": 31.474
+        },
+        {
+          "text": "i",
+          "start": 31.494,
+          "end": 31.534
+        },
+        {
+          "text": "transformer",
+          "start": 31.534,
+          "end": 32.034
+        },
+        {
+          "text": "hanno",
+          "start": 32.034,
+          "end": 32.194
+        },
+        {
+          "text": "vinto.",
+          "start": 32.234,
+          "end": 32.514
+        }
+      ]
+    },
+    {
+      "start": 33.654,
+      "end": 37.875,
+      "text": "Le finestre si riempiono fino all'orlo, incollando documenti corti uno dopo l'altro,",
+      "words": [
+        {
+          "text": "Le",
+          "start": 33.654,
+          "end": 33.714
+        },
+        {
+          "text": "finestre",
+          "start": 33.734,
+          "end": 34.094
+        },
+        {
+          "text": "si",
+          "start": 34.174,
+          "end": 34.234
+        },
+        {
+          "text": "riempiono",
+          "start": 34.274,
+          "end": 34.635
+        },
+        {
+          "text": "fino",
+          "start": 34.715,
+          "end": 34.875
+        },
+        {
+          "text": "all'orlo,",
+          "start": 34.915,
+          "end": 35.355
+        },
+        {
+          "text": "incollando",
+          "start": 35.675,
+          "end": 36.115
+        },
+        {
+          "text": "documenti",
+          "start": 36.155,
+          "end": 36.555
+        },
+        {
+          "text": "corti",
+          "start": 36.635,
+          "end": 37.015
+        },
+        {
+          "text": "uno",
+          "start": 37.135,
+          "end": 37.275
+        },
+        {
+          "text": "dopo",
+          "start": 37.315,
+          "end": 37.495
+        },
+        {
+          "text": "l'altro,",
+          "start": 37.535,
+          "end": 37.875
+        }
+      ]
+    },
+    {
+      "start": 38.375,
+      "end": 42.015,
+      "text": "e in GPT tre ogni passo vedeva tre milioni di token.",
+      "words": [
+        {
+          "text": "e",
+          "start": 38.375,
+          "end": 38.415
+        },
+        {
+          "text": "in",
+          "start": 38.495,
+          "end": 38.555
+        },
+        {
+          "text": "GPT",
+          "start": 38.595,
+          "end": 38.875
+        },
+        {
+          "text": "tre",
+          "start": 38.955,
+          "end": 39.095
+        },
+        {
+          "text": "ogni",
+          "start": 39.355,
+          "end": 39.615
+        },
+        {
+          "text": "passo",
+          "start": 39.775,
+          "end": 40.175
+        },
+        {
+          "text": "vedeva",
+          "start": 40.375,
+          "end": 40.675
+        },
+        {
+          "text": "tre",
+          "start": 40.795,
+          "end": 40.955
+        },
+        {
+          "text": "milioni",
+          "start": 41.075,
+          "end": 41.515
+        },
+        {
+          "text": "di",
+          "start": 41.555,
+          "end": 41.635
+        },
+        {
+          "text": "token.",
+          "start": 41.675,
+          "end": 42.015
+        }
+      ]
+    },
+    {
+      "start": 42.956,
+      "end": 45.656,
+      "text": "Nel frattempo si aggiustano tutti i pesi, anche gli embedding.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 42.956,
+          "end": 43.076
+        },
+        {
+          "text": "frattempo",
+          "start": 43.096,
+          "end": 43.436
+        },
+        {
+          "text": "si",
+          "start": 43.496,
+          "end": 43.556
+        },
+        {
+          "text": "aggiustano",
+          "start": 43.596,
+          "end": 43.976
+        },
+        {
+          "text": "tutti",
+          "start": 44.056,
+          "end": 44.296
+        },
+        {
+          "text": "i",
+          "start": 44.336,
+          "end": 44.376
+        },
+        {
+          "text": "pesi,",
+          "start": 44.396,
+          "end": 44.656
+        },
+        {
+          "text": "anche",
+          "start": 44.896,
+          "end": 45.056
+        },
+        {
+          "text": "gli",
+          "start": 45.096,
+          "end": 45.176
+        },
+        {
+          "text": "embedding.",
+          "start": 45.196,
+          "end": 45.656
+        }
+      ]
+    },
+    {
+      "start": 46.576,
+      "end": 50.737,
+      "text": "E l'esponenziale della loss media, lo riconosci, è la perplexity:",
+      "words": [
+        {
+          "text": "E",
+          "start": 46.576,
+          "end": 46.616
+        },
+        {
+          "text": "l'esponenziale",
+          "start": 46.736,
+          "end": 47.556
+        },
+        {
+          "text": "della",
+          "start": 47.716,
+          "end": 47.916
+        },
+        {
+          "text": "loss",
+          "start": 47.956,
+          "end": 48.116
+        },
+        {
+          "text": "media,",
+          "start": 48.196,
+          "end": 48.496
+        },
+        {
+          "text": "lo",
+          "start": 48.796,
+          "end": 48.856
+        },
+        {
+          "text": "riconosci,",
+          "start": 48.896,
+          "end": 49.356
+        },
+        {
+          "text": "è",
+          "start": 49.776,
+          "end": 49.816
+        },
+        {
+          "text": "la",
+          "start": 49.876,
+          "end": 49.956
+        },
+        {
+          "text": "perplexity:",
+          "start": 50.036,
+          "end": 50.737
+        }
+      ]
+    },
+    {
+      "start": 51.377,
+      "end": 52.737,
+      "text": "due virgola trentacinque.",
+      "words": [
+        {
+          "text": "due",
+          "start": 51.377,
+          "end": 51.577
+        },
+        {
+          "text": "virgola",
+          "start": 51.777,
+          "end": 52.137
+        },
+        {
+          "text": "trentacinque.",
+          "start": 52.177,
+          "end": 52.737
+        }
+      ]
+    }
+  ]
+}

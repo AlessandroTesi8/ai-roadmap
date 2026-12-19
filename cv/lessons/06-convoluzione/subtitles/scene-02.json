@@ -1,0 +1,865 @@
+{
+  "duration": 57.464,
+  "segments": [
+    {
+      "start": 0.739,
+      "end": 2.139,
+      "text": "Facciamo una convoluzione a mano.",
+      "words": [
+        {
+          "text": "Facciamo",
+          "start": 0.739,
+          "end": 1.019
+        },
+        {
+          "text": "una",
+          "start": 1.059,
+          "end": 1.159
+        },
+        {
+          "text": "convoluzione",
+          "start": 1.199,
+          "end": 1.759
+        },
+        {
+          "text": "a",
+          "start": 1.799,
+          "end": 1.839
+        },
+        {
+          "text": "mano.",
+          "start": 1.899,
+          "end": 2.139
+        }
+      ]
+    },
+    {
+      "start": 2.879,
+      "end": 6.719,
+      "text": "La formula sembra complicata, ma sono quattro gesti: ribalta il kernel,",
+      "words": [
+        {
+          "text": "La",
+          "start": 2.879,
+          "end": 2.939
+        },
+        {
+          "text": "formula",
+          "start": 2.979,
+          "end": 3.319
+        },
+        {
+          "text": "sembra",
+          "start": 3.399,
+          "end": 3.619
+        },
+        {
+          "text": "complicata,",
+          "start": 3.659,
+          "end": 4.219
+        },
+        {
+          "text": "ma",
+          "start": 4.259,
+          "end": 4.319
+        },
+        {
+          "text": "sono",
+          "start": 4.379,
+          "end": 4.519
+        },
+        {
+          "text": "quattro",
+          "start": 4.579,
+          "end": 4.879
+        },
+        {
+          "text": "gesti:",
+          "start": 4.939,
+          "end": 5.279
+        },
+        {
+          "text": "ribalta",
+          "start": 5.779,
+          "end": 6.119
+        },
+        {
+          "text": "il",
+          "start": 6.179,
+          "end": 6.239
+        },
+        {
+          "text": "kernel,",
+          "start": 6.299,
+          "end": 6.719
+        }
+      ]
+    },
+    {
+      "start": 6.979,
+      "end": 9.4,
+      "text": "fallo scorrere, moltiplica, somma.",
+      "words": [
+        {
+          "text": "fallo",
+          "start": 6.979,
+          "end": 7.2
+        },
+        {
+          "text": "scorrere,",
+          "start": 7.26,
+          "end": 7.78
+        },
+        {
+          "text": "moltiplica,",
+          "start": 8.1,
+          "end": 8.78
+        },
+        {
+          "text": "somma.",
+          "start": 9.1,
+          "end": 9.4
+        }
+      ]
+    },
+    {
+      "start": 10.26,
+      "end": 12.8,
+      "text": "Il segnale è uno, due, tre, quattro.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 10.26,
+          "end": 10.34
+        },
+        {
+          "text": "segnale",
+          "start": 10.38,
+          "end": 10.74
+        },
+        {
+          "text": "è",
+          "start": 10.86,
+          "end": 10.9
+        },
+        {
+          "text": "uno,",
+          "start": 11.12,
+          "end": 11.32
+        },
+        {
+          "text": "due,",
+          "start": 11.52,
+          "end": 11.74
+        },
+        {
+          "text": "tre,",
+          "start": 11.94,
+          "end": 12.08
+        },
+        {
+          "text": "quattro.",
+          "start": 12.38,
+          "end": 12.8
+        }
+      ]
+    },
+    {
+      "start": 13.3,
+      "end": 15.76,
+      "text": "Il kernel è uno, zero, meno uno.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 13.3,
+          "end": 13.38
+        },
+        {
+          "text": "kernel",
+          "start": 13.46,
+          "end": 13.88
+        },
+        {
+          "text": "è",
+          "start": 14.02,
+          "end": 14.06
+        },
+        {
+          "text": "uno,",
+          "start": 14.28,
+          "end": 14.54
+        },
+        {
+          "text": "zero,",
+          "start": 14.78,
+          "end": 15.04
+        },
+        {
+          "text": "meno",
+          "start": 15.26,
+          "end": 15.46
+        },
+        {
+          "text": "uno.",
+          "start": 15.58,
+          "end": 15.76
+        }
+      ]
+    },
+    {
+      "start": 16.28,
+      "end": 18.701,
+      "text": "Ribaltato diventa meno uno, zero, uno.",
+      "words": [
+        {
+          "text": "Ribaltato",
+          "start": 16.28,
+          "end": 16.7
+        },
+        {
+          "text": "diventa",
+          "start": 16.74,
+          "end": 17.08
+        },
+        {
+          "text": "meno",
+          "start": 17.32,
+          "end": 17.52
+        },
+        {
+          "text": "uno,",
+          "start": 17.62,
+          "end": 17.78
+        },
+        {
+          "text": "zero,",
+          "start": 18.0,
+          "end": 18.24
+        },
+        {
+          "text": "uno.",
+          "start": 18.521,
+          "end": 18.701
+        }
+      ]
+    },
+    {
+      "start": 19.221,
+      "end": 22.381,
+      "text": "E il risultato completo è lungo quattro più tre meno uno,",
+      "words": [
+        {
+          "text": "E",
+          "start": 19.221,
+          "end": 19.261
+        },
+        {
+          "text": "il",
+          "start": 19.301,
+          "end": 19.361
+        },
+        {
+          "text": "risultato",
+          "start": 19.381,
+          "end": 19.761
+        },
+        {
+          "text": "completo",
+          "start": 19.801,
+          "end": 20.161
+        },
+        {
+          "text": "è",
+          "start": 20.201,
+          "end": 20.241
+        },
+        {
+          "text": "lungo",
+          "start": 20.321,
+          "end": 20.581
+        },
+        {
+          "text": "quattro",
+          "start": 20.741,
+          "end": 21.121
+        },
+        {
+          "text": "più",
+          "start": 21.281,
+          "end": 21.381
+        },
+        {
+          "text": "tre",
+          "start": 21.501,
+          "end": 21.641
+        },
+        {
+          "text": "meno",
+          "start": 21.941,
+          "end": 22.121
+        },
+        {
+          "text": "uno,",
+          "start": 22.201,
+          "end": 22.381
+        }
+      ]
+    },
+    {
+      "start": 22.621,
+      "end": 23.221,
+      "text": "cioè sei.",
+      "words": [
+        {
+          "text": "cioè",
+          "start": 22.621,
+          "end": 22.761
+        },
+        {
+          "text": "sei.",
+          "start": 23.001,
+          "end": 23.221
+        }
+      ]
+    },
+    {
+      "start": 23.961,
+      "end": 27.601,
+      "text": "All'inizio il kernel tocca solo il primo campione: esce uno.",
+      "words": [
+        {
+          "text": "All'inizio",
+          "start": 23.961,
+          "end": 24.401
+        },
+        {
+          "text": "il",
+          "start": 24.481,
+          "end": 24.561
+        },
+        {
+          "text": "kernel",
+          "start": 24.621,
+          "end": 24.961
+        },
+        {
+          "text": "tocca",
+          "start": 25.021,
+          "end": 25.261
+        },
+        {
+          "text": "solo",
+          "start": 25.421,
+          "end": 25.661
+        },
+        {
+          "text": "il",
+          "start": 25.761,
+          "end": 25.841
+        },
+        {
+          "text": "primo",
+          "start": 25.881,
+          "end": 26.081
+        },
+        {
+          "text": "campione:",
+          "start": 26.121,
+          "end": 26.601
+        },
+        {
+          "text": "esce",
+          "start": 26.981,
+          "end": 27.201
+        },
+        {
+          "text": "uno.",
+          "start": 27.401,
+          "end": 27.601
+        }
+      ]
+    },
+    {
+      "start": 28.121,
+      "end": 29.402,
+      "text": "Al passo dopo esce due.",
+      "words": [
+        {
+          "text": "Al",
+          "start": 28.121,
+          "end": 28.201
+        },
+        {
+          "text": "passo",
+          "start": 28.241,
+          "end": 28.441
+        },
+        {
+          "text": "dopo",
+          "start": 28.481,
+          "end": 28.681
+        },
+        {
+          "text": "esce",
+          "start": 28.801,
+          "end": 29.021
+        },
+        {
+          "text": "due.",
+          "start": 29.221,
+          "end": 29.402
+        }
+      ]
+    },
+    {
+      "start": 30.302,
+      "end": 33.682,
+      "text": "Quando il kernel è tutto dentro, calcola tre meno uno,",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 30.302,
+          "end": 30.482
+        },
+        {
+          "text": "il",
+          "start": 30.522,
+          "end": 30.582
+        },
+        {
+          "text": "kernel",
+          "start": 30.622,
+          "end": 31.002
+        },
+        {
+          "text": "è",
+          "start": 31.102,
+          "end": 31.142
+        },
+        {
+          "text": "tutto",
+          "start": 31.282,
+          "end": 31.582
+        },
+        {
+          "text": "dentro,",
+          "start": 31.622,
+          "end": 32.042
+        },
+        {
+          "text": "calcola",
+          "start": 32.262,
+          "end": 32.642
+        },
+        {
+          "text": "tre",
+          "start": 32.822,
+          "end": 32.962
+        },
+        {
+          "text": "meno",
+          "start": 33.202,
+          "end": 33.382
+        },
+        {
+          "text": "uno,",
+          "start": 33.502,
+          "end": 33.682
+        }
+      ]
+    },
+    {
+      "start": 34.162,
+      "end": 34.382,
+      "text": "due.",
+      "words": [
+        {
+          "text": "due.",
+          "start": 34.162,
+          "end": 34.382
+        }
+      ]
+    },
+    {
+      "start": 34.962,
+      "end": 36.942,
+      "text": "E poi quattro meno due, ancora due.",
+      "words": [
+        {
+          "text": "E",
+          "start": 34.962,
+          "end": 35.002
+        },
+        {
+          "text": "poi",
+          "start": 35.042,
+          "end": 35.202
+        },
+        {
+          "text": "quattro",
+          "start": 35.322,
+          "end": 35.662
+        },
+        {
+          "text": "meno",
+          "start": 35.682,
+          "end": 35.842
+        },
+        {
+          "text": "due,",
+          "start": 35.882,
+          "end": 36.082
+        },
+        {
+          "text": "ancora",
+          "start": 36.442,
+          "end": 36.742
+        },
+        {
+          "text": "due.",
+          "start": 36.782,
+          "end": 36.942
+        }
+      ]
+    },
+    {
+      "start": 37.502,
+      "end": 40.222,
+      "text": "Alla fine il kernel esce dal segnale: meno tre,",
+      "words": [
+        {
+          "text": "Alla",
+          "start": 37.502,
+          "end": 37.642
+        },
+        {
+          "text": "fine",
+          "start": 37.682,
+          "end": 37.862
+        },
+        {
+          "text": "il",
+          "start": 37.962,
+          "end": 38.042
+        },
+        {
+          "text": "kernel",
+          "start": 38.102,
+          "end": 38.442
+        },
+        {
+          "text": "esce",
+          "start": 38.602,
+          "end": 38.842
+        },
+        {
+          "text": "dal",
+          "start": 38.882,
+          "end": 39.002
+        },
+        {
+          "text": "segnale:",
+          "start": 39.062,
+          "end": 39.462
+        },
+        {
+          "text": "meno",
+          "start": 39.822,
+          "end": 40.042
+        },
+        {
+          "text": "tre,",
+          "start": 40.102,
+          "end": 40.222
+        }
+      ]
+    },
+    {
+      "start": 40.543,
+      "end": 41.163,
+      "text": "e meno quattro.",
+      "words": [
+        {
+          "text": "e",
+          "start": 40.543,
+          "end": 40.583
+        },
+        {
+          "text": "meno",
+          "start": 40.623,
+          "end": 40.783
+        },
+        {
+          "text": "quattro.",
+          "start": 40.823,
+          "end": 41.163
+        }
+      ]
+    },
+    {
+      "start": 41.923,
+      "end": 42.623,
+      "text": "Che cosa ci dice?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 41.923,
+          "end": 41.983
+        },
+        {
+          "text": "cosa",
+          "start": 42.043,
+          "end": 42.223
+        },
+        {
+          "text": "ci",
+          "start": 42.263,
+          "end": 42.363
+        },
+        {
+          "text": "dice?",
+          "start": 42.403,
+          "end": 42.623
+        }
+      ]
+    },
+    {
+      "start": 43.283,
+      "end": 46.043,
+      "text": "Al centro il risultato è la differenza fra campioni vicini:",
+      "words": [
+        {
+          "text": "Al",
+          "start": 43.283,
+          "end": 43.363
+        },
+        {
+          "text": "centro",
+          "start": 43.403,
+          "end": 43.683
+        },
+        {
+          "text": "il",
+          "start": 43.803,
+          "end": 43.863
+        },
+        {
+          "text": "risultato",
+          "start": 43.883,
+          "end": 44.283
+        },
+        {
+          "text": "è",
+          "start": 44.323,
+          "end": 44.363
+        },
+        {
+          "text": "la",
+          "start": 44.383,
+          "end": 44.443
+        },
+        {
+          "text": "differenza",
+          "start": 44.463,
+          "end": 45.063
+        },
+        {
+          "text": "fra",
+          "start": 45.103,
+          "end": 45.203
+        },
+        {
+          "text": "campioni",
+          "start": 45.263,
+          "end": 45.603
+        },
+        {
+          "text": "vicini:",
+          "start": 45.643,
+          "end": 46.043
+        }
+      ]
+    },
+    {
+      "start": 46.403,
+      "end": 49.163,
+      "text": "questo kernel misura la pendenza, è una derivata.",
+      "words": [
+        {
+          "text": "questo",
+          "start": 46.403,
+          "end": 46.623
+        },
+        {
+          "text": "kernel",
+          "start": 46.663,
+          "end": 47.003
+        },
+        {
+          "text": "misura",
+          "start": 47.063,
+          "end": 47.343
+        },
+        {
+          "text": "la",
+          "start": 47.503,
+          "end": 47.583
+        },
+        {
+          "text": "pendenza,",
+          "start": 47.643,
+          "end": 48.243
+        },
+        {
+          "text": "è",
+          "start": 48.463,
+          "end": 48.503
+        },
+        {
+          "text": "una",
+          "start": 48.543,
+          "end": 48.663
+        },
+        {
+          "text": "derivata.",
+          "start": 48.703,
+          "end": 49.163
+        }
+      ]
+    },
+    {
+      "start": 49.743,
+      "end": 52.124,
+      "text": "I valori negativi in fondo non sono veri bordi:",
+      "words": [
+        {
+          "text": "I",
+          "start": 49.743,
+          "end": 49.783
+        },
+        {
+          "text": "valori",
+          "start": 49.823,
+          "end": 50.083
+        },
+        {
+          "text": "negativi",
+          "start": 50.163,
+          "end": 50.603
+        },
+        {
+          "text": "in",
+          "start": 50.683,
+          "end": 50.743
+        },
+        {
+          "text": "fondo",
+          "start": 50.783,
+          "end": 51.003
+        },
+        {
+          "text": "non",
+          "start": 51.063,
+          "end": 51.183
+        },
+        {
+          "text": "sono",
+          "start": 51.263,
+          "end": 51.483
+        },
+        {
+          "text": "veri",
+          "start": 51.544,
+          "end": 51.744
+        },
+        {
+          "text": "bordi:",
+          "start": 51.784,
+          "end": 52.124
+        }
+      ]
+    },
+    {
+      "start": 52.484,
+      "end": 56.964,
+      "text": "compaiono perché fuori dal segnale abbiamo messo zero, e il segnale sembra crollare di colpo.",
+      "words": [
+        {
+          "text": "compaiono",
+          "start": 52.484,
+          "end": 52.904
+        },
+        {
+          "text": "perché",
+          "start": 52.944,
+          "end": 53.144
+        },
+        {
+          "text": "fuori",
+          "start": 53.224,
+          "end": 53.464
+        },
+        {
+          "text": "dal",
+          "start": 53.504,
+          "end": 53.624
+        },
+        {
+          "text": "segnale",
+          "start": 53.664,
+          "end": 54.024
+        },
+        {
+          "text": "abbiamo",
+          "start": 54.064,
+          "end": 54.264
+        },
+        {
+          "text": "messo",
+          "start": 54.304,
+          "end": 54.524
+        },
+        {
+          "text": "zero,",
+          "start": 54.624,
+          "end": 54.844
+        },
+        {
+          "text": "e",
+          "start": 55.144,
+          "end": 55.184
+        },
+        {
+          "text": "il",
+          "start": 55.204,
+          "end": 55.264
+        },
+        {
+          "text": "segnale",
+          "start": 55.304,
+          "end": 55.624
+        },
+        {
+          "text": "sembra",
+          "start": 55.664,
+          "end": 55.904
+        },
+        {
+          "text": "crollare",
+          "start": 56.044,
+          "end": 56.524
+        },
+        {
+          "text": "di",
+          "start": 56.564,
+          "end": 56.624
+        },
+        {
+          "text": "colpo.",
+          "start": 56.684,
+          "end": 56.964
+        }
+      ]
+    }
+  ]
+}

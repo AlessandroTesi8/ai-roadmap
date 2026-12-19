@@ -1,0 +1,831 @@
+{
+  "duration": 58.03,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.341,
+      "text": "Questo è il risultato più importante della parte sui segnali.",
+      "words": [
+        {
+          "text": "Questo",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "text": "è",
+          "start": 0.44,
+          "end": 0.48
+        },
+        {
+          "text": "il",
+          "start": 0.52,
+          "end": 0.58
+        },
+        {
+          "text": "risultato",
+          "start": 0.66,
+          "end": 1.18
+        },
+        {
+          "text": "più",
+          "start": 1.24,
+          "end": 1.36
+        },
+        {
+          "text": "importante",
+          "start": 1.42,
+          "end": 2.12
+        },
+        {
+          "text": "della",
+          "start": 2.16,
+          "end": 2.38
+        },
+        {
+          "text": "parte",
+          "start": 2.42,
+          "end": 2.66
+        },
+        {
+          "text": "sui",
+          "start": 2.72,
+          "end": 2.84
+        },
+        {
+          "text": "segnali.",
+          "start": 2.88,
+          "end": 3.341
+        }
+      ]
+    },
+    {
+      "start": 4.261,
+      "end": 7.941,
+      "text": "La trasformata di una convoluzione è il prodotto delle trasformate.",
+      "words": [
+        {
+          "text": "La",
+          "start": 4.261,
+          "end": 4.321
+        },
+        {
+          "text": "trasformata",
+          "start": 4.381,
+          "end": 4.981
+        },
+        {
+          "text": "di",
+          "start": 5.001,
+          "end": 5.061
+        },
+        {
+          "text": "una",
+          "start": 5.081,
+          "end": 5.181
+        },
+        {
+          "text": "convoluzione",
+          "start": 5.241,
+          "end": 5.961
+        },
+        {
+          "text": "è",
+          "start": 6.181,
+          "end": 6.221
+        },
+        {
+          "text": "il",
+          "start": 6.281,
+          "end": 6.341
+        },
+        {
+          "text": "prodotto",
+          "start": 6.421,
+          "end": 6.961
+        },
+        {
+          "text": "delle",
+          "start": 7.041,
+          "end": 7.261
+        },
+        {
+          "text": "trasformate.",
+          "start": 7.301,
+          "end": 7.941
+        }
+      ]
+    },
+    {
+      "start": 8.721,
+      "end": 13.522,
+      "text": "Un'operazione complicata nello spazio diventa una moltiplicazione, frequenza per frequenza.",
+      "words": [
+        {
+          "text": "Un'operazione",
+          "start": 8.721,
+          "end": 9.242
+        },
+        {
+          "text": "complicata",
+          "start": 9.282,
+          "end": 9.802
+        },
+        {
+          "text": "nello",
+          "start": 9.862,
+          "end": 10.042
+        },
+        {
+          "text": "spazio",
+          "start": 10.082,
+          "end": 10.542
+        },
+        {
+          "text": "diventa",
+          "start": 10.682,
+          "end": 11.002
+        },
+        {
+          "text": "una",
+          "start": 11.042,
+          "end": 11.142
+        },
+        {
+          "text": "moltiplicazione,",
+          "start": 11.182,
+          "end": 12.002
+        },
+        {
+          "text": "frequenza",
+          "start": 12.182,
+          "end": 12.742
+        },
+        {
+          "text": "per",
+          "start": 12.842,
+          "end": 12.962
+        },
+        {
+          "text": "frequenza.",
+          "start": 13.022,
+          "end": 13.522
+        }
+      ]
+    },
+    {
+      "start": 14.462,
+      "end": 16.603,
+      "text": "La dimostrazione è breve, vale la pena saperla.",
+      "words": [
+        {
+          "text": "La",
+          "start": 14.462,
+          "end": 14.522
+        },
+        {
+          "text": "dimostrazione",
+          "start": 14.562,
+          "end": 15.143
+        },
+        {
+          "text": "è",
+          "start": 15.203,
+          "end": 15.243
+        },
+        {
+          "text": "breve,",
+          "start": 15.263,
+          "end": 15.583
+        },
+        {
+          "text": "vale",
+          "start": 15.703,
+          "end": 15.883
+        },
+        {
+          "text": "la",
+          "start": 15.903,
+          "end": 15.983
+        },
+        {
+          "text": "pena",
+          "start": 16.023,
+          "end": 16.163
+        },
+        {
+          "text": "saperla.",
+          "start": 16.203,
+          "end": 16.603
+        }
+      ]
+    },
+    {
+      "start": 17.323,
+      "end": 19.183,
+      "text": "Scrivi la trasformata della convoluzione:",
+      "words": [
+        {
+          "text": "Scrivi",
+          "start": 17.323,
+          "end": 17.603
+        },
+        {
+          "text": "la",
+          "start": 17.663,
+          "end": 17.703
+        },
+        {
+          "text": "trasformata",
+          "start": 17.743,
+          "end": 18.263
+        },
+        {
+          "text": "della",
+          "start": 18.303,
+          "end": 18.463
+        },
+        {
+          "text": "convoluzione:",
+          "start": 18.503,
+          "end": 19.183
+        }
+      ]
+    },
+    {
+      "start": 19.743,
+      "end": 21.264,
+      "text": "due somme una dentro l'altra.",
+      "words": [
+        {
+          "text": "due",
+          "start": 19.743,
+          "end": 19.903
+        },
+        {
+          "text": "somme",
+          "start": 19.963,
+          "end": 20.283
+        },
+        {
+          "text": "una",
+          "start": 20.463,
+          "end": 20.603
+        },
+        {
+          "text": "dentro",
+          "start": 20.663,
+          "end": 20.904
+        },
+        {
+          "text": "l'altra.",
+          "start": 20.964,
+          "end": 21.264
+        }
+      ]
+    },
+    {
+      "start": 22.124,
+      "end": 24.564,
+      "text": "Chiama k la differenza fra n e i.",
+      "words": [
+        {
+          "text": "Chiama",
+          "start": 22.124,
+          "end": 22.324
+        },
+        {
+          "text": "k",
+          "start": 22.464,
+          "end": 22.504
+        },
+        {
+          "text": "la",
+          "start": 22.984,
+          "end": 23.044
+        },
+        {
+          "text": "differenza",
+          "start": 23.104,
+          "end": 23.584
+        },
+        {
+          "text": "fra",
+          "start": 23.624,
+          "end": 23.724
+        },
+        {
+          "text": "n",
+          "start": 24.064,
+          "end": 24.104
+        },
+        {
+          "text": "e",
+          "start": 24.384,
+          "end": 24.424
+        },
+        {
+          "text": "i.",
+          "start": 24.524,
+          "end": 24.564
+        }
+      ]
+    },
+    {
+      "start": 25.464,
+      "end": 28.785,
+      "text": "L'esponenziale di una somma si spezza nel prodotto di due esponenziali.",
+      "words": [
+        {
+          "text": "L'esponenziale",
+          "start": 25.464,
+          "end": 26.084
+        },
+        {
+          "text": "di",
+          "start": 26.124,
+          "end": 26.164
+        },
+        {
+          "text": "una",
+          "start": 26.184,
+          "end": 26.284
+        },
+        {
+          "text": "somma",
+          "start": 26.344,
+          "end": 26.624
+        },
+        {
+          "text": "si",
+          "start": 26.765,
+          "end": 26.825
+        },
+        {
+          "text": "spezza",
+          "start": 26.885,
+          "end": 27.185
+        },
+        {
+          "text": "nel",
+          "start": 27.225,
+          "end": 27.365
+        },
+        {
+          "text": "prodotto",
+          "start": 27.405,
+          "end": 27.845
+        },
+        {
+          "text": "di",
+          "start": 27.885,
+          "end": 27.945
+        },
+        {
+          "text": "due",
+          "start": 28.025,
+          "end": 28.165
+        },
+        {
+          "text": "esponenziali.",
+          "start": 28.185,
+          "end": 28.785
+        }
+      ]
+    },
+    {
+      "start": 29.725,
+      "end": 31.445,
+      "text": "Ora le due somme si separano:",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 29.725,
+          "end": 29.845
+        },
+        {
+          "text": "le",
+          "start": 30.005,
+          "end": 30.085
+        },
+        {
+          "text": "due",
+          "start": 30.185,
+          "end": 30.345
+        },
+        {
+          "text": "somme",
+          "start": 30.425,
+          "end": 30.745
+        },
+        {
+          "text": "si",
+          "start": 30.885,
+          "end": 30.965
+        },
+        {
+          "text": "separano:",
+          "start": 31.025,
+          "end": 31.445
+        }
+      ]
+    },
+    {
+      "start": 32.145,
+      "end": 35.286,
+      "text": "una è la trasformata del segnale, l'altra quella del kernel.",
+      "words": [
+        {
+          "text": "una",
+          "start": 32.145,
+          "end": 32.285
+        },
+        {
+          "text": "è",
+          "start": 32.425,
+          "end": 32.465
+        },
+        {
+          "text": "la",
+          "start": 32.505,
+          "end": 32.565
+        },
+        {
+          "text": "trasformata",
+          "start": 32.605,
+          "end": 33.106
+        },
+        {
+          "text": "del",
+          "start": 33.146,
+          "end": 33.266
+        },
+        {
+          "text": "segnale,",
+          "start": 33.326,
+          "end": 33.746
+        },
+        {
+          "text": "l'altra",
+          "start": 34.206,
+          "end": 34.526
+        },
+        {
+          "text": "quella",
+          "start": 34.566,
+          "end": 34.766
+        },
+        {
+          "text": "del",
+          "start": 34.786,
+          "end": 34.906
+        },
+        {
+          "text": "kernel.",
+          "start": 34.926,
+          "end": 35.286
+        }
+      ]
+    },
+    {
+      "start": 35.966,
+      "end": 36.166,
+      "text": "Fine.",
+      "words": [
+        {
+          "text": "Fine.",
+          "start": 35.966,
+          "end": 36.166
+        }
+      ]
+    },
+    {
+      "start": 37.306,
+      "end": 38.707,
+      "text": "C'è anche una lettura con le matrici.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 37.306,
+          "end": 37.386
+        },
+        {
+          "text": "anche",
+          "start": 37.426,
+          "end": 37.566
+        },
+        {
+          "text": "una",
+          "start": 37.586,
+          "end": 37.686
+        },
+        {
+          "text": "lettura",
+          "start": 37.726,
+          "end": 38.046
+        },
+        {
+          "text": "con",
+          "start": 38.086,
+          "end": 38.186
+        },
+        {
+          "text": "le",
+          "start": 38.226,
+          "end": 38.286
+        },
+        {
+          "text": "matrici.",
+          "start": 38.306,
+          "end": 38.707
+        }
+      ]
+    },
+    {
+      "start": 39.387,
+      "end": 42.627,
+      "text": "Se mandi un'onda pura dentro un filtro lineare e invariante,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 39.387,
+          "end": 39.447
+        },
+        {
+          "text": "mandi",
+          "start": 39.507,
+          "end": 39.727
+        },
+        {
+          "text": "un'onda",
+          "start": 39.887,
+          "end": 40.247
+        },
+        {
+          "text": "pura",
+          "start": 40.307,
+          "end": 40.587
+        },
+        {
+          "text": "dentro",
+          "start": 40.687,
+          "end": 40.967
+        },
+        {
+          "text": "un",
+          "start": 41.007,
+          "end": 41.067
+        },
+        {
+          "text": "filtro",
+          "start": 41.127,
+          "end": 41.447
+        },
+        {
+          "text": "lineare",
+          "start": 41.507,
+          "end": 41.927
+        },
+        {
+          "text": "e",
+          "start": 41.947,
+          "end": 41.987
+        },
+        {
+          "text": "invariante,",
+          "start": 41.987,
+          "end": 42.627
+        }
+      ]
+    },
+    {
+      "start": 43.027,
+      "end": 46.128,
+      "text": "esce la stessa onda, solo più forte o più debole,",
+      "words": [
+        {
+          "text": "esce",
+          "start": 43.027,
+          "end": 43.227
+        },
+        {
+          "text": "la",
+          "start": 43.367,
+          "end": 43.447
+        },
+        {
+          "text": "stessa",
+          "start": 43.507,
+          "end": 43.827
+        },
+        {
+          "text": "onda,",
+          "start": 43.927,
+          "end": 44.167
+        },
+        {
+          "text": "solo",
+          "start": 44.548,
+          "end": 44.728
+        },
+        {
+          "text": "più",
+          "start": 44.808,
+          "end": 44.908
+        },
+        {
+          "text": "forte",
+          "start": 44.988,
+          "end": 45.348
+        },
+        {
+          "text": "o",
+          "start": 45.528,
+          "end": 45.568
+        },
+        {
+          "text": "più",
+          "start": 45.628,
+          "end": 45.728
+        },
+        {
+          "text": "debole,",
+          "start": 45.788,
+          "end": 46.128
+        }
+      ]
+    },
+    {
+      "start": 46.388,
+      "end": 47.248,
+      "text": "e magari sfasata.",
+      "words": [
+        {
+          "text": "e",
+          "start": 46.388,
+          "end": 46.428
+        },
+        {
+          "text": "magari",
+          "start": 46.468,
+          "end": 46.708
+        },
+        {
+          "text": "sfasata.",
+          "start": 46.808,
+          "end": 47.248
+        }
+      ]
+    },
+    {
+      "start": 48.288,
+      "end": 51.549,
+      "text": "Le onde sono gli autovettori di tutte le convoluzioni,",
+      "words": [
+        {
+          "text": "Le",
+          "start": 48.288,
+          "end": 48.368
+        },
+        {
+          "text": "onde",
+          "start": 48.448,
+          "end": 48.708
+        },
+        {
+          "text": "sono",
+          "start": 48.888,
+          "end": 49.068
+        },
+        {
+          "text": "gli",
+          "start": 49.128,
+          "end": 49.268
+        },
+        {
+          "text": "autovettori",
+          "start": 49.348,
+          "end": 50.128
+        },
+        {
+          "text": "di",
+          "start": 50.168,
+          "end": 50.248
+        },
+        {
+          "text": "tutte",
+          "start": 50.348,
+          "end": 50.669
+        },
+        {
+          "text": "le",
+          "start": 50.709,
+          "end": 50.769
+        },
+        {
+          "text": "convoluzioni,",
+          "start": 50.789,
+          "end": 51.549
+        }
+      ]
+    },
+    {
+      "start": 52.109,
+      "end": 54.529,
+      "text": "e gli autovalori sono la trasformata del kernel.",
+      "words": [
+        {
+          "text": "e",
+          "start": 52.109,
+          "end": 52.149
+        },
+        {
+          "text": "gli",
+          "start": 52.169,
+          "end": 52.249
+        },
+        {
+          "text": "autovalori",
+          "start": 52.289,
+          "end": 52.869
+        },
+        {
+          "text": "sono",
+          "start": 53.009,
+          "end": 53.209
+        },
+        {
+          "text": "la",
+          "start": 53.269,
+          "end": 53.329
+        },
+        {
+          "text": "trasformata",
+          "start": 53.369,
+          "end": 53.989
+        },
+        {
+          "text": "del",
+          "start": 54.029,
+          "end": 54.129
+        },
+        {
+          "text": "kernel.",
+          "start": 54.169,
+          "end": 54.529
+        }
+      ]
+    },
+    {
+      "start": 55.349,
+      "end": 57.53,
+      "text": "Per questo la base di Fourier è quella giusta.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 55.349,
+          "end": 55.449
+        },
+        {
+          "text": "questo",
+          "start": 55.489,
+          "end": 55.709
+        },
+        {
+          "text": "la",
+          "start": 55.849,
+          "end": 55.909
+        },
+        {
+          "text": "base",
+          "start": 55.949,
+          "end": 56.149
+        },
+        {
+          "text": "di",
+          "start": 56.189,
+          "end": 56.249
+        },
+        {
+          "text": "Fourier",
+          "start": 56.309,
+          "end": 56.67
+        },
+        {
+          "text": "è",
+          "start": 56.87,
+          "end": 56.91
+        },
+        {
+          "text": "quella",
+          "start": 56.97,
+          "end": 57.17
+        },
+        {
+          "text": "giusta.",
+          "start": 57.21,
+          "end": 57.53
+        }
+      ]
+    }
+  ]
+}

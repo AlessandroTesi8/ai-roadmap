@@ -1,0 +1,787 @@
+{
+  "duration": 55.275,
+  "segments": [
+    {
+      "start": 0.79,
+      "end": 3.05,
+      "text": "Ecco la ricetta completa per trovare i contorni.",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 0.79,
+          "end": 0.97
+        },
+        {
+          "text": "la",
+          "start": 1.07,
+          "end": 1.11
+        },
+        {
+          "text": "ricetta",
+          "start": 1.15,
+          "end": 1.45
+        },
+        {
+          "text": "completa",
+          "start": 1.53,
+          "end": 1.99
+        },
+        {
+          "text": "per",
+          "start": 2.11,
+          "end": 2.23
+        },
+        {
+          "text": "trovare",
+          "start": 2.27,
+          "end": 2.53
+        },
+        {
+          "text": "i",
+          "start": 2.57,
+          "end": 2.61
+        },
+        {
+          "text": "contorni.",
+          "start": 2.61,
+          "end": 3.05
+        }
+      ]
+    },
+    {
+      "start": 3.931,
+      "end": 5.391,
+      "text": "Sfochi, scegliendo la scala.",
+      "words": [
+        {
+          "text": "Sfochi,",
+          "start": 3.931,
+          "end": 4.371
+        },
+        {
+          "text": "scegliendo",
+          "start": 4.591,
+          "end": 4.951
+        },
+        {
+          "text": "la",
+          "start": 4.991,
+          "end": 5.051
+        },
+        {
+          "text": "scala.",
+          "start": 5.091,
+          "end": 5.391
+        }
+      ]
+    },
+    {
+      "start": 5.991,
+      "end": 7.971,
+      "text": "Derivi in orizzontale e in verticale.",
+      "words": [
+        {
+          "text": "Derivi",
+          "start": 5.991,
+          "end": 6.311
+        },
+        {
+          "text": "in",
+          "start": 6.431,
+          "end": 6.511
+        },
+        {
+          "text": "orizzontale",
+          "start": 6.551,
+          "end": 7.191
+        },
+        {
+          "text": "e",
+          "start": 7.291,
+          "end": 7.331
+        },
+        {
+          "text": "in",
+          "start": 7.371,
+          "end": 7.431
+        },
+        {
+          "text": "verticale.",
+          "start": 7.451,
+          "end": 7.971
+        }
+      ]
+    },
+    {
+      "start": 8.711,
+      "end": 11.571,
+      "text": "Calcoli il modulo, che dice quanto è forte il bordo.",
+      "words": [
+        {
+          "text": "Calcoli",
+          "start": 8.711,
+          "end": 9.071
+        },
+        {
+          "text": "il",
+          "start": 9.091,
+          "end": 9.171
+        },
+        {
+          "text": "modulo,",
+          "start": 9.231,
+          "end": 9.571
+        },
+        {
+          "text": "che",
+          "start": 9.951,
+          "end": 10.031
+        },
+        {
+          "text": "dice",
+          "start": 10.071,
+          "end": 10.291
+        },
+        {
+          "text": "quanto",
+          "start": 10.411,
+          "end": 10.691
+        },
+        {
+          "text": "è",
+          "start": 10.731,
+          "end": 10.771
+        },
+        {
+          "text": "forte",
+          "start": 10.811,
+          "end": 11.071
+        },
+        {
+          "text": "il",
+          "start": 11.111,
+          "end": 11.171
+        },
+        {
+          "text": "bordo.",
+          "start": 11.231,
+          "end": 11.571
+        }
+      ]
+    },
+    {
+      "start": 11.771,
+      "end": 14.551,
+      "text": "E l'orientazione, che è perpendicolare al bordo.",
+      "words": [
+        {
+          "text": "E",
+          "start": 11.771,
+          "end": 11.811
+        },
+        {
+          "text": "l'orientazione,",
+          "start": 11.871,
+          "end": 12.871
+        },
+        {
+          "text": "che",
+          "start": 13.151,
+          "end": 13.231
+        },
+        {
+          "text": "è",
+          "start": 13.271,
+          "end": 13.311
+        },
+        {
+          "text": "perpendicolare",
+          "start": 13.371,
+          "end": 14.111
+        },
+        {
+          "text": "al",
+          "start": 14.131,
+          "end": 14.211
+        },
+        {
+          "text": "bordo.",
+          "start": 14.251,
+          "end": 14.551
+        }
+      ]
+    },
+    {
+      "start": 15.171,
+      "end": 17.872,
+      "text": "Questi due numeri sono la base di tanti descrittori classici,",
+      "words": [
+        {
+          "text": "Questi",
+          "start": 15.171,
+          "end": 15.392
+        },
+        {
+          "text": "due",
+          "start": 15.432,
+          "end": 15.552
+        },
+        {
+          "text": "numeri",
+          "start": 15.592,
+          "end": 15.832
+        },
+        {
+          "text": "sono",
+          "start": 15.892,
+          "end": 16.072
+        },
+        {
+          "text": "la",
+          "start": 16.112,
+          "end": 16.172
+        },
+        {
+          "text": "base",
+          "start": 16.212,
+          "end": 16.412
+        },
+        {
+          "text": "di",
+          "start": 16.452,
+          "end": 16.532
+        },
+        {
+          "text": "tanti",
+          "start": 16.612,
+          "end": 16.852
+        },
+        {
+          "text": "descrittori",
+          "start": 16.892,
+          "end": 17.352
+        },
+        {
+          "text": "classici,",
+          "start": 17.372,
+          "end": 17.872
+        }
+      ]
+    },
+    {
+      "start": 18.132,
+      "end": 18.872,
+      "text": "come SIFT.",
+      "words": [
+        {
+          "text": "come",
+          "start": 18.132,
+          "end": 18.312
+        },
+        {
+          "text": "SIFT.",
+          "start": 18.612,
+          "end": 18.872
+        }
+      ]
+    },
+    {
+      "start": 20.352,
+      "end": 24.952,
+      "text": "Ricorda: la differenza fra vicini è precisa, ma cade a metà pixel.",
+      "words": [
+        {
+          "text": "Ricorda:",
+          "start": 20.352,
+          "end": 20.712
+        },
+        {
+          "text": "la",
+          "start": 21.472,
+          "end": 21.532
+        },
+        {
+          "text": "differenza",
+          "start": 21.572,
+          "end": 21.992
+        },
+        {
+          "text": "fra",
+          "start": 22.032,
+          "end": 22.132
+        },
+        {
+          "text": "vicini",
+          "start": 22.172,
+          "end": 22.532
+        },
+        {
+          "text": "è",
+          "start": 22.712,
+          "end": 22.752
+        },
+        {
+          "text": "precisa,",
+          "start": 22.912,
+          "end": 23.432
+        },
+        {
+          "text": "ma",
+          "start": 23.652,
+          "end": 23.712
+        },
+        {
+          "text": "cade",
+          "start": 23.792,
+          "end": 24.012
+        },
+        {
+          "text": "a",
+          "start": 24.152,
+          "end": 24.192
+        },
+        {
+          "text": "metà",
+          "start": 24.272,
+          "end": 24.472
+        },
+        {
+          "text": "pixel.",
+          "start": 24.572,
+          "end": 24.952
+        }
+      ]
+    },
+    {
+      "start": 25.592,
+      "end": 28.893,
+      "text": "Quella centrale è al posto giusto, ma non vede la frequenza massima.",
+      "words": [
+        {
+          "text": "Quella",
+          "start": 25.592,
+          "end": 25.792
+        },
+        {
+          "text": "centrale",
+          "start": 25.832,
+          "end": 26.292
+        },
+        {
+          "text": "è",
+          "start": 26.352,
+          "end": 26.392
+        },
+        {
+          "text": "al",
+          "start": 26.432,
+          "end": 26.512
+        },
+        {
+          "text": "posto",
+          "start": 26.553,
+          "end": 26.793
+        },
+        {
+          "text": "giusto,",
+          "start": 26.833,
+          "end": 27.133
+        },
+        {
+          "text": "ma",
+          "start": 27.333,
+          "end": 27.393
+        },
+        {
+          "text": "non",
+          "start": 27.493,
+          "end": 27.633
+        },
+        {
+          "text": "vede",
+          "start": 27.733,
+          "end": 27.973
+        },
+        {
+          "text": "la",
+          "start": 28.013,
+          "end": 28.073
+        },
+        {
+          "text": "frequenza",
+          "start": 28.093,
+          "end": 28.473
+        },
+        {
+          "text": "massima.",
+          "start": 28.513,
+          "end": 28.893
+        }
+      ]
+    },
+    {
+      "start": 29.733,
+      "end": 32.833,
+      "text": "Derivare amplifica il rumore, quindi si sfoca sempre prima.",
+      "words": [
+        {
+          "text": "Derivare",
+          "start": 29.733,
+          "end": 30.113
+        },
+        {
+          "text": "amplifica",
+          "start": 30.153,
+          "end": 30.573
+        },
+        {
+          "text": "il",
+          "start": 30.613,
+          "end": 30.673
+        },
+        {
+          "text": "rumore,",
+          "start": 30.713,
+          "end": 31.093
+        },
+        {
+          "text": "quindi",
+          "start": 31.373,
+          "end": 31.613
+        },
+        {
+          "text": "si",
+          "start": 31.673,
+          "end": 31.733
+        },
+        {
+          "text": "sfoca",
+          "start": 31.793,
+          "end": 32.073
+        },
+        {
+          "text": "sempre",
+          "start": 32.173,
+          "end": 32.533
+        },
+        {
+          "text": "prima.",
+          "start": 32.573,
+          "end": 32.833
+        }
+      ]
+    },
+    {
+      "start": 33.633,
+      "end": 36.553,
+      "text": "E dai gradienti puoi ricostruire tutto, tranne la media.",
+      "words": [
+        {
+          "text": "E",
+          "start": 33.633,
+          "end": 33.673
+        },
+        {
+          "text": "dai",
+          "start": 33.733,
+          "end": 33.853
+        },
+        {
+          "text": "gradienti",
+          "start": 33.893,
+          "end": 34.333
+        },
+        {
+          "text": "puoi",
+          "start": 34.413,
+          "end": 34.533
+        },
+        {
+          "text": "ricostruire",
+          "start": 34.573,
+          "end": 35.113
+        },
+        {
+          "text": "tutto,",
+          "start": 35.213,
+          "end": 35.573
+        },
+        {
+          "text": "tranne",
+          "start": 35.913,
+          "end": 36.153
+        },
+        {
+          "text": "la",
+          "start": 36.213,
+          "end": 36.253
+        },
+        {
+          "text": "media.",
+          "start": 36.293,
+          "end": 36.553
+        }
+      ]
+    },
+    {
+      "start": 37.513,
+      "end": 41.054,
+      "text": "Infine un avviso sui segni, che nelle slide può confondere.",
+      "words": [
+        {
+          "text": "Infine",
+          "start": 37.513,
+          "end": 37.833
+        },
+        {
+          "text": "un",
+          "start": 37.954,
+          "end": 38.034
+        },
+        {
+          "text": "avviso",
+          "start": 38.074,
+          "end": 38.334
+        },
+        {
+          "text": "sui",
+          "start": 38.394,
+          "end": 38.534
+        },
+        {
+          "text": "segni,",
+          "start": 38.594,
+          "end": 38.934
+        },
+        {
+          "text": "che",
+          "start": 39.374,
+          "end": 39.474
+        },
+        {
+          "text": "nelle",
+          "start": 39.654,
+          "end": 39.854
+        },
+        {
+          "text": "slide",
+          "start": 39.914,
+          "end": 40.254
+        },
+        {
+          "text": "può",
+          "start": 40.334,
+          "end": 40.434
+        },
+        {
+          "text": "confondere.",
+          "start": 40.514,
+          "end": 41.054
+        }
+      ]
+    },
+    {
+      "start": 41.994,
+      "end": 46.274,
+      "text": "La matrice di Sobel con i meno a sinistra è pensata per la correlazione,",
+      "words": [
+        {
+          "text": "La",
+          "start": 41.994,
+          "end": 42.054
+        },
+        {
+          "text": "matrice",
+          "start": 42.114,
+          "end": 42.434
+        },
+        {
+          "text": "di",
+          "start": 42.474,
+          "end": 42.514
+        },
+        {
+          "text": "Sobel",
+          "start": 42.574,
+          "end": 42.894
+        },
+        {
+          "text": "con",
+          "start": 43.254,
+          "end": 43.374
+        },
+        {
+          "text": "i",
+          "start": 43.394,
+          "end": 43.434
+        },
+        {
+          "text": "meno",
+          "start": 43.454,
+          "end": 43.594
+        },
+        {
+          "text": "a",
+          "start": 43.634,
+          "end": 43.674
+        },
+        {
+          "text": "sinistra",
+          "start": 43.734,
+          "end": 44.214
+        },
+        {
+          "text": "è",
+          "start": 44.614,
+          "end": 44.654
+        },
+        {
+          "text": "pensata",
+          "start": 44.694,
+          "end": 45.034
+        },
+        {
+          "text": "per",
+          "start": 45.074,
+          "end": 45.194
+        },
+        {
+          "text": "la",
+          "start": 45.254,
+          "end": 45.314
+        },
+        {
+          "text": "correlazione,",
+          "start": 45.394,
+          "end": 46.274
+        }
+      ]
+    },
+    {
+      "start": 46.534,
+      "end": 47.474,
+      "text": "senza ribaltare.",
+      "words": [
+        {
+          "text": "senza",
+          "start": 46.534,
+          "end": 46.834
+        },
+        {
+          "text": "ribaltare.",
+          "start": 46.894,
+          "end": 47.474
+        }
+      ]
+    },
+    {
+      "start": 48.134,
+      "end": 50.835,
+      "text": "Se fai una convoluzione vera, il segno si inverte.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 48.134,
+          "end": 48.194
+        },
+        {
+          "text": "fai",
+          "start": 48.254,
+          "end": 48.374
+        },
+        {
+          "text": "una",
+          "start": 48.414,
+          "end": 48.514
+        },
+        {
+          "text": "convoluzione",
+          "start": 48.574,
+          "end": 49.175
+        },
+        {
+          "text": "vera,",
+          "start": 49.215,
+          "end": 49.495
+        },
+        {
+          "text": "il",
+          "start": 49.735,
+          "end": 49.815
+        },
+        {
+          "text": "segno",
+          "start": 49.875,
+          "end": 50.115
+        },
+        {
+          "text": "si",
+          "start": 50.195,
+          "end": 50.275
+        },
+        {
+          "text": "inverte.",
+          "start": 50.335,
+          "end": 50.835
+        }
+      ]
+    },
+    {
+      "start": 51.275,
+      "end": 54.775,
+      "text": "Il modulo non cambia, la direzione sì, di centottanta gradi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 51.275,
+          "end": 51.355
+        },
+        {
+          "text": "modulo",
+          "start": 51.415,
+          "end": 51.735
+        },
+        {
+          "text": "non",
+          "start": 51.775,
+          "end": 51.895
+        },
+        {
+          "text": "cambia,",
+          "start": 51.955,
+          "end": 52.355
+        },
+        {
+          "text": "la",
+          "start": 52.735,
+          "end": 52.795
+        },
+        {
+          "text": "direzione",
+          "start": 52.855,
+          "end": 53.295
+        },
+        {
+          "text": "sì,",
+          "start": 53.375,
+          "end": 53.475
+        },
+        {
+          "text": "di",
+          "start": 53.855,
+          "end": 53.935
+        },
+        {
+          "text": "centottanta",
+          "start": 53.995,
+          "end": 54.495
+        },
+        {
+          "text": "gradi.",
+          "start": 54.535,
+          "end": 54.775
+        }
+      ]
+    }
+  ]
+}

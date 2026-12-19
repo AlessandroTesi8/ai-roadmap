@@ -1,0 +1,715 @@
+{
+  "duration": 48.993,
+  "segments": [
+    {
+      "start": 0.629,
+      "end": 1.509,
+      "text": "Seguiamolo mentre lavora.",
+      "words": [
+        {
+          "text": "Seguiamolo",
+          "start": 0.629,
+          "end": 0.989
+        },
+        {
+          "text": "mentre",
+          "start": 1.009,
+          "end": 1.209
+        },
+        {
+          "text": "lavora.",
+          "start": 1.289,
+          "end": 1.509
+        }
+      ]
+    },
+    {
+      "start": 2.149,
+      "end": 4.069,
+      "text": "L'encoder legge parola per parola.",
+      "words": [
+        {
+          "text": "L'encoder",
+          "start": 2.149,
+          "end": 2.709
+        },
+        {
+          "text": "legge",
+          "start": 2.929,
+          "end": 3.249
+        },
+        {
+          "text": "parola",
+          "start": 3.309,
+          "end": 3.529
+        },
+        {
+          "text": "per",
+          "start": 3.569,
+          "end": 3.689
+        },
+        {
+          "text": "parola.",
+          "start": 3.729,
+          "end": 4.069
+        }
+      ]
+    },
+    {
+      "start": 4.55,
+      "end": 8.91,
+      "text": "Potrebbe dare delle uscite, ma non interessano: ci interessa il suo stato finale.",
+      "words": [
+        {
+          "text": "Potrebbe",
+          "start": 4.55,
+          "end": 4.89
+        },
+        {
+          "text": "dare",
+          "start": 4.95,
+          "end": 5.11
+        },
+        {
+          "text": "delle",
+          "start": 5.15,
+          "end": 5.33
+        },
+        {
+          "text": "uscite,",
+          "start": 5.35,
+          "end": 5.73
+        },
+        {
+          "text": "ma",
+          "start": 5.93,
+          "end": 6.01
+        },
+        {
+          "text": "non",
+          "start": 6.09,
+          "end": 6.19
+        },
+        {
+          "text": "interessano:",
+          "start": 6.23,
+          "end": 6.79
+        },
+        {
+          "text": "ci",
+          "start": 7.21,
+          "end": 7.31
+        },
+        {
+          "text": "interessa",
+          "start": 7.37,
+          "end": 7.91
+        },
+        {
+          "text": "il",
+          "start": 8.09,
+          "end": 8.15
+        },
+        {
+          "text": "suo",
+          "start": 8.17,
+          "end": 8.27
+        },
+        {
+          "text": "stato",
+          "start": 8.31,
+          "end": 8.53
+        },
+        {
+          "text": "finale.",
+          "start": 8.57,
+          "end": 8.91
+        }
+      ]
+    },
+    {
+      "start": 9.71,
+      "end": 14.19,
+      "text": "Arriva un simbolo separatore, ed è il segnale: adesso tocca al decoder.",
+      "words": [
+        {
+          "text": "Arriva",
+          "start": 9.71,
+          "end": 9.97
+        },
+        {
+          "text": "un",
+          "start": 10.03,
+          "end": 10.09
+        },
+        {
+          "text": "simbolo",
+          "start": 10.13,
+          "end": 10.43
+        },
+        {
+          "text": "separatore,",
+          "start": 10.47,
+          "end": 10.99
+        },
+        {
+          "text": "ed",
+          "start": 11.41,
+          "end": 11.49
+        },
+        {
+          "text": "è",
+          "start": 11.53,
+          "end": 11.57
+        },
+        {
+          "text": "il",
+          "start": 11.63,
+          "end": 11.71
+        },
+        {
+          "text": "segnale:",
+          "start": 11.79,
+          "end": 12.27
+        },
+        {
+          "text": "adesso",
+          "start": 12.81,
+          "end": 13.27
+        },
+        {
+          "text": "tocca",
+          "start": 13.43,
+          "end": 13.67
+        },
+        {
+          "text": "al",
+          "start": 13.69,
+          "end": 13.75
+        },
+        {
+          "text": "decoder.",
+          "start": 13.79,
+          "end": 14.19
+        }
+      ]
+    },
+    {
+      "start": 14.71,
+      "end": 16.47,
+      "text": "Parte dallo stato lasciato dall'encoder,",
+      "words": [
+        {
+          "text": "Parte",
+          "start": 14.71,
+          "end": 14.97
+        },
+        {
+          "text": "dallo",
+          "start": 15.01,
+          "end": 15.21
+        },
+        {
+          "text": "stato",
+          "start": 15.25,
+          "end": 15.49
+        },
+        {
+          "text": "lasciato",
+          "start": 15.53,
+          "end": 15.83
+        },
+        {
+          "text": "dall'encoder,",
+          "start": 15.87,
+          "end": 16.47
+        }
+      ]
+    },
+    {
+      "start": 17.03,
+      "end": 19.551,
+      "text": "e quel contesto gli viene riproposto a ogni passo,",
+      "words": [
+        {
+          "text": "e",
+          "start": 17.03,
+          "end": 17.07
+        },
+        {
+          "text": "quel",
+          "start": 17.11,
+          "end": 17.25
+        },
+        {
+          "text": "contesto",
+          "start": 17.27,
+          "end": 17.75
+        },
+        {
+          "text": "gli",
+          "start": 17.77,
+          "end": 17.87
+        },
+        {
+          "text": "viene",
+          "start": 17.89,
+          "end": 18.09
+        },
+        {
+          "text": "riproposto",
+          "start": 18.15,
+          "end": 18.77
+        },
+        {
+          "text": "a",
+          "start": 18.81,
+          "end": 18.85
+        },
+        {
+          "text": "ogni",
+          "start": 18.931,
+          "end": 19.131
+        },
+        {
+          "text": "passo,",
+          "start": 19.191,
+          "end": 19.551
+        }
+      ]
+    },
+    {
+      "start": 19.731,
+      "end": 20.791,
+      "text": "così non se lo dimentica.",
+      "words": [
+        {
+          "text": "così",
+          "start": 19.731,
+          "end": 19.911
+        },
+        {
+          "text": "non",
+          "start": 20.011,
+          "end": 20.131
+        },
+        {
+          "text": "se",
+          "start": 20.191,
+          "end": 20.251
+        },
+        {
+          "text": "lo",
+          "start": 20.271,
+          "end": 20.331
+        },
+        {
+          "text": "dimentica.",
+          "start": 20.371,
+          "end": 20.791
+        }
+      ]
+    },
+    {
+      "start": 21.271,
+      "end": 25.291,
+      "text": "Da qui è generazione normale: una parola, poi la rimetti dentro,",
+      "words": [
+        {
+          "text": "Da",
+          "start": 21.271,
+          "end": 21.331
+        },
+        {
+          "text": "qui",
+          "start": 21.391,
+          "end": 21.511
+        },
+        {
+          "text": "è",
+          "start": 21.791,
+          "end": 21.831
+        },
+        {
+          "text": "generazione",
+          "start": 22.151,
+          "end": 22.671
+        },
+        {
+          "text": "normale:",
+          "start": 22.711,
+          "end": 23.111
+        },
+        {
+          "text": "una",
+          "start": 23.611,
+          "end": 23.751
+        },
+        {
+          "text": "parola,",
+          "start": 23.771,
+          "end": 24.071
+        },
+        {
+          "text": "poi",
+          "start": 24.331,
+          "end": 24.491
+        },
+        {
+          "text": "la",
+          "start": 24.551,
+          "end": 24.611
+        },
+        {
+          "text": "rimetti",
+          "start": 24.651,
+          "end": 24.931
+        },
+        {
+          "text": "dentro,",
+          "start": 24.971,
+          "end": 25.291
+        }
+      ]
+    },
+    {
+      "start": 25.571,
+      "end": 26.591,
+      "text": "fino al simbolo di fine.",
+      "words": [
+        {
+          "text": "fino",
+          "start": 25.571,
+          "end": 25.791
+        },
+        {
+          "text": "al",
+          "start": 25.811,
+          "end": 25.891
+        },
+        {
+          "text": "simbolo",
+          "start": 25.931,
+          "end": 26.251
+        },
+        {
+          "text": "di",
+          "start": 26.271,
+          "end": 26.331
+        },
+        {
+          "text": "fine.",
+          "start": 26.371,
+          "end": 26.591
+        }
+      ]
+    },
+    {
+      "start": 27.571,
+      "end": 30.311,
+      "text": "Si addestra tutto insieme, su coppie di frasi.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 27.571,
+          "end": 27.631
+        },
+        {
+          "text": "addestra",
+          "start": 27.691,
+          "end": 28.131
+        },
+        {
+          "text": "tutto",
+          "start": 28.231,
+          "end": 28.551
+        },
+        {
+          "text": "insieme,",
+          "start": 28.631,
+          "end": 29.151
+        },
+        {
+          "text": "su",
+          "start": 29.431,
+          "end": 29.511
+        },
+        {
+          "text": "coppie",
+          "start": 29.611,
+          "end": 29.871
+        },
+        {
+          "text": "di",
+          "start": 29.911,
+          "end": 29.971
+        },
+        {
+          "text": "frasi.",
+          "start": 29.991,
+          "end": 30.311
+        }
+      ]
+    },
+    {
+      "start": 30.931,
+      "end": 33.832,
+      "text": "E nel decoder si usa la parola giusta, non quella che ha predetto:",
+      "words": [
+        {
+          "text": "E",
+          "start": 30.931,
+          "end": 30.971
+        },
+        {
+          "text": "nel",
+          "start": 31.131,
+          "end": 31.251
+        },
+        {
+          "text": "decoder",
+          "start": 31.271,
+          "end": 31.631
+        },
+        {
+          "text": "si",
+          "start": 31.711,
+          "end": 31.771
+        },
+        {
+          "text": "usa",
+          "start": 31.811,
+          "end": 31.931
+        },
+        {
+          "text": "la",
+          "start": 31.971,
+          "end": 32.031
+        },
+        {
+          "text": "parola",
+          "start": 32.051,
+          "end": 32.291
+        },
+        {
+          "text": "giusta,",
+          "start": 32.331,
+          "end": 32.631
+        },
+        {
+          "text": "non",
+          "start": 32.891,
+          "end": 33.011
+        },
+        {
+          "text": "quella",
+          "start": 33.031,
+          "end": 33.231
+        },
+        {
+          "text": "che",
+          "start": 33.251,
+          "end": 33.331
+        },
+        {
+          "text": "ha",
+          "start": 33.331,
+          "end": 33.371
+        },
+        {
+          "text": "predetto:",
+          "start": 33.411,
+          "end": 33.832
+        }
+      ]
+    },
+    {
+      "start": 34.152,
+      "end": 35.612,
+      "text": "l'ennesimo teacher forcing.",
+      "words": [
+        {
+          "text": "l'ennesimo",
+          "start": 34.152,
+          "end": 34.732
+        },
+        {
+          "text": "teacher",
+          "start": 34.852,
+          "end": 35.152
+        },
+        {
+          "text": "forcing.",
+          "start": 35.192,
+          "end": 35.612
+        }
+      ]
+    },
+    {
+      "start": 36.652,
+      "end": 42.912,
+      "text": "Nel duemilaquattordici questa idea, con le LSTM, ha superato sistemi di traduzione costruiti in anni",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 36.652,
+          "end": 36.772
+        },
+        {
+          "text": "duemilaquattordici",
+          "start": 36.792,
+          "end": 37.632
+        },
+        {
+          "text": "questa",
+          "start": 37.772,
+          "end": 38.032
+        },
+        {
+          "text": "idea,",
+          "start": 38.072,
+          "end": 38.352
+        },
+        {
+          "text": "con",
+          "start": 38.572,
+          "end": 38.712
+        },
+        {
+          "text": "le",
+          "start": 38.772,
+          "end": 38.852
+        },
+        {
+          "text": "LSTM,",
+          "start": 39.132,
+          "end": 39.792
+        },
+        {
+          "text": "ha",
+          "start": 40.292,
+          "end": 40.352
+        },
+        {
+          "text": "superato",
+          "start": 40.412,
+          "end": 40.752
+        },
+        {
+          "text": "sistemi",
+          "start": 40.832,
+          "end": 41.172
+        },
+        {
+          "text": "di",
+          "start": 41.212,
+          "end": 41.272
+        },
+        {
+          "text": "traduzione",
+          "start": 41.332,
+          "end": 41.892
+        },
+        {
+          "text": "costruiti",
+          "start": 41.952,
+          "end": 42.452
+        },
+        {
+          "text": "in",
+          "start": 42.512,
+          "end": 42.592
+        },
+        {
+          "text": "anni",
+          "start": 42.672,
+          "end": 42.912
+        }
+      ]
+    },
+    {
+      "start": 42.972,
+      "end": 43.432,
+      "text": "di lavoro.",
+      "words": [
+        {
+          "text": "di",
+          "start": 42.972,
+          "end": 43.052
+        },
+        {
+          "text": "lavoro.",
+          "start": 43.112,
+          "end": 43.432
+        }
+      ]
+    },
+    {
+      "start": 44.072,
+      "end": 48.493,
+      "text": "Con una curiosità: funzionava meglio leggendo la frase di partenza al contrario.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 44.072,
+          "end": 44.192
+        },
+        {
+          "text": "una",
+          "start": 44.212,
+          "end": 44.332
+        },
+        {
+          "text": "curiosità:",
+          "start": 44.372,
+          "end": 44.792
+        },
+        {
+          "text": "funzionava",
+          "start": 45.372,
+          "end": 45.812
+        },
+        {
+          "text": "meglio",
+          "start": 45.912,
+          "end": 46.272
+        },
+        {
+          "text": "leggendo",
+          "start": 46.492,
+          "end": 46.992
+        },
+        {
+          "text": "la",
+          "start": 47.032,
+          "end": 47.092
+        },
+        {
+          "text": "frase",
+          "start": 47.112,
+          "end": 47.312
+        },
+        {
+          "text": "di",
+          "start": 47.352,
+          "end": 47.412
+        },
+        {
+          "text": "partenza",
+          "start": 47.432,
+          "end": 47.872
+        },
+        {
+          "text": "al",
+          "start": 47.892,
+          "end": 47.972
+        },
+        {
+          "text": "contrario.",
+          "start": 48.012,
+          "end": 48.493
+        }
+      ]
+    }
+  ]
+}

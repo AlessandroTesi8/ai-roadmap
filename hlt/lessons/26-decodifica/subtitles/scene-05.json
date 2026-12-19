@@ -1,0 +1,695 @@
+{
+  "duration": 46.505,
+  "segments": [
+    {
+      "start": 0.696,
+      "end": 1.536,
+      "text": "Mettiamoli in fila.",
+      "words": [
+        {
+          "text": "Mettiamoli",
+          "start": 0.696,
+          "end": 1.156
+        },
+        {
+          "text": "in",
+          "start": 1.176,
+          "end": 1.216
+        },
+        {
+          "text": "fila.",
+          "start": 1.276,
+          "end": 1.536
+        }
+      ]
+    },
+    {
+      "start": 2.176,
+      "end": 4.076,
+      "text": "Greedy: sempre il massimo, sempre uguale.",
+      "words": [
+        {
+          "text": "Greedy:",
+          "start": 2.176,
+          "end": 2.456
+        },
+        {
+          "text": "sempre",
+          "start": 2.756,
+          "end": 2.996
+        },
+        {
+          "text": "il",
+          "start": 3.036,
+          "end": 3.076
+        },
+        {
+          "text": "massimo,",
+          "start": 3.116,
+          "end": 3.476
+        },
+        {
+          "text": "sempre",
+          "start": 3.516,
+          "end": 3.716
+        },
+        {
+          "text": "uguale.",
+          "start": 3.756,
+          "end": 4.076
+        }
+      ]
+    },
+    {
+      "start": 4.697,
+      "end": 8.117,
+      "text": "Beam: qualche strada in più, utile quando c'è una risposta giusta.",
+      "words": [
+        {
+          "text": "Beam:",
+          "start": 4.697,
+          "end": 4.897
+        },
+        {
+          "text": "qualche",
+          "start": 5.317,
+          "end": 5.597
+        },
+        {
+          "text": "strada",
+          "start": 5.637,
+          "end": 5.917
+        },
+        {
+          "text": "in",
+          "start": 5.957,
+          "end": 6.017
+        },
+        {
+          "text": "più,",
+          "start": 6.057,
+          "end": 6.177
+        },
+        {
+          "text": "utile",
+          "start": 6.677,
+          "end": 6.937
+        },
+        {
+          "text": "quando",
+          "start": 6.977,
+          "end": 7.177
+        },
+        {
+          "text": "c'è",
+          "start": 7.217,
+          "end": 7.317
+        },
+        {
+          "text": "una",
+          "start": 7.317,
+          "end": 7.417
+        },
+        {
+          "text": "risposta",
+          "start": 7.437,
+          "end": 7.777
+        },
+        {
+          "text": "giusta.",
+          "start": 7.817,
+          "end": 8.117
+        }
+      ]
+    },
+    {
+      "start": 8.757,
+      "end": 10.718,
+      "text": "Caso puro: varietà, ma deraglia.",
+      "words": [
+        {
+          "text": "Caso",
+          "start": 8.757,
+          "end": 9.017
+        },
+        {
+          "text": "puro:",
+          "start": 9.078,
+          "end": 9.358
+        },
+        {
+          "text": "varietà,",
+          "start": 9.618,
+          "end": 9.978
+        },
+        {
+          "text": "ma",
+          "start": 10.198,
+          "end": 10.258
+        },
+        {
+          "text": "deraglia.",
+          "start": 10.318,
+          "end": 10.718
+        }
+      ]
+    },
+    {
+      "start": 11.418,
+      "end": 14.139,
+      "text": "Temperatura: cambia il carattere, ma non vieta niente.",
+      "words": [
+        {
+          "text": "Temperatura:",
+          "start": 11.418,
+          "end": 11.958
+        },
+        {
+          "text": "cambia",
+          "start": 12.398,
+          "end": 12.678
+        },
+        {
+          "text": "il",
+          "start": 12.718,
+          "end": 12.778
+        },
+        {
+          "text": "carattere,",
+          "start": 12.798,
+          "end": 13.278
+        },
+        {
+          "text": "ma",
+          "start": 13.418,
+          "end": 13.478
+        },
+        {
+          "text": "non",
+          "start": 13.498,
+          "end": 13.598
+        },
+        {
+          "text": "vieta",
+          "start": 13.618,
+          "end": 13.798
+        },
+        {
+          "text": "niente.",
+          "start": 13.838,
+          "end": 14.139
+        }
+      ]
+    },
+    {
+      "start": 14.779,
+      "end": 16.779,
+      "text": "Top-k: taglia un numero fisso.",
+      "words": [
+        {
+          "text": "Top-k:",
+          "start": 14.779,
+          "end": 15.039
+        },
+        {
+          "text": "taglia",
+          "start": 15.739,
+          "end": 16.019
+        },
+        {
+          "text": "un",
+          "start": 16.079,
+          "end": 16.139
+        },
+        {
+          "text": "numero",
+          "start": 16.199,
+          "end": 16.439
+        },
+        {
+          "text": "fisso.",
+          "start": 16.479,
+          "end": 16.779
+        }
+      ]
+    },
+    {
+      "start": 17.419,
+      "end": 20.1,
+      "text": "Top-p: taglia secondo la sicurezza del modello.",
+      "words": [
+        {
+          "text": "Top-p:",
+          "start": 17.419,
+          "end": 17.699
+        },
+        {
+          "text": "taglia",
+          "start": 18.219,
+          "end": 18.539
+        },
+        {
+          "text": "secondo",
+          "start": 18.619,
+          "end": 19.04
+        },
+        {
+          "text": "la",
+          "start": 19.08,
+          "end": 19.14
+        },
+        {
+          "text": "sicurezza",
+          "start": 19.18,
+          "end": 19.6
+        },
+        {
+          "text": "del",
+          "start": 19.64,
+          "end": 19.74
+        },
+        {
+          "text": "modello.",
+          "start": 19.78,
+          "end": 20.1
+        }
+      ]
+    },
+    {
+      "start": 20.88,
+      "end": 24.061,
+      "text": "Nota che in tutto il capitolo non abbiamo toccato un solo peso.",
+      "words": [
+        {
+          "text": "Nota",
+          "start": 20.88,
+          "end": 21.06
+        },
+        {
+          "text": "che",
+          "start": 21.14,
+          "end": 21.22
+        },
+        {
+          "text": "in",
+          "start": 21.26,
+          "end": 21.32
+        },
+        {
+          "text": "tutto",
+          "start": 21.36,
+          "end": 21.58
+        },
+        {
+          "text": "il",
+          "start": 21.6,
+          "end": 21.66
+        },
+        {
+          "text": "capitolo",
+          "start": 21.68,
+          "end": 22.16
+        },
+        {
+          "text": "non",
+          "start": 22.42,
+          "end": 22.52
+        },
+        {
+          "text": "abbiamo",
+          "start": 22.54,
+          "end": 22.78
+        },
+        {
+          "text": "toccato",
+          "start": 22.84,
+          "end": 23.22
+        },
+        {
+          "text": "un",
+          "start": 23.36,
+          "end": 23.46
+        },
+        {
+          "text": "solo",
+          "start": 23.58,
+          "end": 23.78
+        },
+        {
+          "text": "peso.",
+          "start": 23.82,
+          "end": 24.061
+        }
+      ]
+    },
+    {
+      "start": 24.641,
+      "end": 26.821,
+      "text": "Il modello è identico, la distribuzione è quella.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 24.641,
+          "end": 24.701
+        },
+        {
+          "text": "modello",
+          "start": 24.721,
+          "end": 24.981
+        },
+        {
+          "text": "è",
+          "start": 25.021,
+          "end": 25.061
+        },
+        {
+          "text": "identico,",
+          "start": 25.101,
+          "end": 25.561
+        },
+        {
+          "text": "la",
+          "start": 25.761,
+          "end": 25.841
+        },
+        {
+          "text": "distribuzione",
+          "start": 25.861,
+          "end": 26.381
+        },
+        {
+          "text": "è",
+          "start": 26.441,
+          "end": 26.481
+        },
+        {
+          "text": "quella.",
+          "start": 26.521,
+          "end": 26.821
+        }
+      ]
+    },
+    {
+      "start": 27.361,
+      "end": 31.722,
+      "text": "Quando due assistenti sembrano avere caratteri diversi, a volte è solo questo cursore.",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 27.361,
+          "end": 27.581
+        },
+        {
+          "text": "due",
+          "start": 27.621,
+          "end": 27.741
+        },
+        {
+          "text": "assistenti",
+          "start": 27.761,
+          "end": 28.241
+        },
+        {
+          "text": "sembrano",
+          "start": 28.301,
+          "end": 28.601
+        },
+        {
+          "text": "avere",
+          "start": 28.621,
+          "end": 28.802
+        },
+        {
+          "text": "caratteri",
+          "start": 28.862,
+          "end": 29.262
+        },
+        {
+          "text": "diversi,",
+          "start": 29.302,
+          "end": 29.762
+        },
+        {
+          "text": "a",
+          "start": 30.062,
+          "end": 30.102
+        },
+        {
+          "text": "volte",
+          "start": 30.162,
+          "end": 30.402
+        },
+        {
+          "text": "è",
+          "start": 30.562,
+          "end": 30.602
+        },
+        {
+          "text": "solo",
+          "start": 30.802,
+          "end": 31.022
+        },
+        {
+          "text": "questo",
+          "start": 31.062,
+          "end": 31.282
+        },
+        {
+          "text": "cursore.",
+          "start": 31.322,
+          "end": 31.722
+        }
+      ]
+    },
+    {
+      "start": 32.442,
+      "end": 34.703,
+      "text": "E quando la stessa domanda ti dà due risposte diverse,",
+      "words": [
+        {
+          "text": "E",
+          "start": 32.442,
+          "end": 32.482
+        },
+        {
+          "text": "quando",
+          "start": 32.522,
+          "end": 32.722
+        },
+        {
+          "text": "la",
+          "start": 32.762,
+          "end": 32.822
+        },
+        {
+          "text": "stessa",
+          "start": 32.862,
+          "end": 33.102
+        },
+        {
+          "text": "domanda",
+          "start": 33.142,
+          "end": 33.422
+        },
+        {
+          "text": "ti",
+          "start": 33.462,
+          "end": 33.522
+        },
+        {
+          "text": "dà",
+          "start": 33.562,
+          "end": 33.622
+        },
+        {
+          "text": "due",
+          "start": 33.682,
+          "end": 33.823
+        },
+        {
+          "text": "risposte",
+          "start": 33.843,
+          "end": 34.223
+        },
+        {
+          "text": "diverse,",
+          "start": 34.263,
+          "end": 34.703
+        }
+      ]
+    },
+    {
+      "start": 35.143,
+      "end": 35.663,
+      "text": "ora sai perché.",
+      "words": [
+        {
+          "text": "ora",
+          "start": 35.143,
+          "end": 35.263
+        },
+        {
+          "text": "sai",
+          "start": 35.303,
+          "end": 35.423
+        },
+        {
+          "text": "perché.",
+          "start": 35.443,
+          "end": 35.663
+        }
+      ]
+    },
+    {
+      "start": 36.643,
+      "end": 38.984,
+      "text": "Resta da capire da dove viene quella distribuzione.",
+      "words": [
+        {
+          "text": "Resta",
+          "start": 36.643,
+          "end": 36.863
+        },
+        {
+          "text": "da",
+          "start": 36.903,
+          "end": 36.963
+        },
+        {
+          "text": "capire",
+          "start": 37.003,
+          "end": 37.283
+        },
+        {
+          "text": "da",
+          "start": 37.563,
+          "end": 37.623
+        },
+        {
+          "text": "dove",
+          "start": 37.723,
+          "end": 37.883
+        },
+        {
+          "text": "viene",
+          "start": 37.923,
+          "end": 38.143
+        },
+        {
+          "text": "quella",
+          "start": 38.163,
+          "end": 38.343
+        },
+        {
+          "text": "distribuzione.",
+          "start": 38.363,
+          "end": 38.984
+        }
+      ]
+    },
+    {
+      "start": 39.524,
+      "end": 43.064,
+      "text": "Come si addestra un modello da centinaia di miliardi di parametri,",
+      "words": [
+        {
+          "text": "Come",
+          "start": 39.524,
+          "end": 39.724
+        },
+        {
+          "text": "si",
+          "start": 39.784,
+          "end": 39.844
+        },
+        {
+          "text": "addestra",
+          "start": 39.884,
+          "end": 40.404
+        },
+        {
+          "text": "un",
+          "start": 40.464,
+          "end": 40.524
+        },
+        {
+          "text": "modello",
+          "start": 40.544,
+          "end": 40.904
+        },
+        {
+          "text": "da",
+          "start": 40.944,
+          "end": 41.004
+        },
+        {
+          "text": "centinaia",
+          "start": 41.064,
+          "end": 41.804
+        },
+        {
+          "text": "di",
+          "start": 41.844,
+          "end": 41.924
+        },
+        {
+          "text": "miliardi",
+          "start": 41.964,
+          "end": 42.404
+        },
+        {
+          "text": "di",
+          "start": 42.444,
+          "end": 42.524
+        },
+        {
+          "text": "parametri,",
+          "start": 42.564,
+          "end": 43.064
+        }
+      ]
+    },
+    {
+      "start": 43.584,
+      "end": 46.005,
+      "text": "su quali dati, e con quale bolletta?",
+      "words": [
+        {
+          "text": "su",
+          "start": 43.584,
+          "end": 43.645
+        },
+        {
+          "text": "quali",
+          "start": 43.725,
+          "end": 44.005
+        },
+        {
+          "text": "dati,",
+          "start": 44.045,
+          "end": 44.365
+        },
+        {
+          "text": "e",
+          "start": 44.805,
+          "end": 44.845
+        },
+        {
+          "text": "con",
+          "start": 45.005,
+          "end": 45.205
+        },
+        {
+          "text": "quale",
+          "start": 45.285,
+          "end": 45.525
+        },
+        {
+          "text": "bolletta?",
+          "start": 45.585,
+          "end": 46.005
+        }
+      ]
+    }
+  ]
+}

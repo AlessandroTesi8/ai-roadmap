@@ -1,0 +1,783 @@
+{
+  "duration": 48.786,
+  "segments": [
+    {
+      "start": 0.201,
+      "end": 3.541,
+      "text": "Una superficie riceve un raggio di luce e ne rimanda una parte.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.201,
+          "end": 0.301
+        },
+        {
+          "text": "superficie",
+          "start": 0.341,
+          "end": 0.861
+        },
+        {
+          "text": "riceve",
+          "start": 1.061,
+          "end": 1.381
+        },
+        {
+          "text": "un",
+          "start": 1.461,
+          "end": 1.541
+        },
+        {
+          "text": "raggio",
+          "start": 1.601,
+          "end": 1.841
+        },
+        {
+          "text": "di",
+          "start": 1.881,
+          "end": 1.941
+        },
+        {
+          "text": "luce",
+          "start": 2.001,
+          "end": 2.281
+        },
+        {
+          "text": "e",
+          "start": 2.481,
+          "end": 2.521
+        },
+        {
+          "text": "ne",
+          "start": 2.581,
+          "end": 2.641
+        },
+        {
+          "text": "rimanda",
+          "start": 2.681,
+          "end": 3.001
+        },
+        {
+          "text": "una",
+          "start": 3.021,
+          "end": 3.141
+        },
+        {
+          "text": "parte.",
+          "start": 3.181,
+          "end": 3.541
+        }
+      ]
+    },
+    {
+      "start": 4.201,
+      "end": 5.502,
+      "text": "Quanta, e verso dove?",
+      "words": [
+        {
+          "text": "Quanta,",
+          "start": 4.201,
+          "end": 4.642
+        },
+        {
+          "text": "e",
+          "start": 4.902,
+          "end": 4.942
+        },
+        {
+          "text": "verso",
+          "start": 4.982,
+          "end": 5.242
+        },
+        {
+          "text": "dove?",
+          "start": 5.282,
+          "end": 5.502
+        }
+      ]
+    },
+    {
+      "start": 6.202,
+      "end": 8.202,
+      "text": "La risposta è in una funzione con un nome lungo,",
+      "words": [
+        {
+          "text": "La",
+          "start": 6.202,
+          "end": 6.262
+        },
+        {
+          "text": "risposta",
+          "start": 6.302,
+          "end": 6.642
+        },
+        {
+          "text": "è",
+          "start": 6.702,
+          "end": 6.742
+        },
+        {
+          "text": "in",
+          "start": 6.742,
+          "end": 6.822
+        },
+        {
+          "text": "una",
+          "start": 6.842,
+          "end": 6.942
+        },
+        {
+          "text": "funzione",
+          "start": 6.982,
+          "end": 7.282
+        },
+        {
+          "text": "con",
+          "start": 7.382,
+          "end": 7.502
+        },
+        {
+          "text": "un",
+          "start": 7.542,
+          "end": 7.602
+        },
+        {
+          "text": "nome",
+          "start": 7.622,
+          "end": 7.802
+        },
+        {
+          "text": "lungo,",
+          "start": 7.862,
+          "end": 8.202
+        }
+      ]
+    },
+    {
+      "start": 8.522,
+      "end": 9.602,
+      "text": "la BRDF.",
+      "words": [
+        {
+          "text": "la",
+          "start": 8.522,
+          "end": 8.602
+        },
+        {
+          "text": "BRDF.",
+          "start": 8.722,
+          "end": 9.602
+        }
+      ]
+    },
+    {
+      "start": 10.162,
+      "end": 15.043,
+      "text": "Dice quanta luce esce, data quella che entra, e dipende dal materiale e dalle direzioni.",
+      "words": [
+        {
+          "text": "Dice",
+          "start": 10.162,
+          "end": 10.382
+        },
+        {
+          "text": "quanta",
+          "start": 10.482,
+          "end": 10.882
+        },
+        {
+          "text": "luce",
+          "start": 10.922,
+          "end": 11.142
+        },
+        {
+          "text": "esce,",
+          "start": 11.242,
+          "end": 11.522
+        },
+        {
+          "text": "data",
+          "start": 11.722,
+          "end": 11.922
+        },
+        {
+          "text": "quella",
+          "start": 11.942,
+          "end": 12.122
+        },
+        {
+          "text": "che",
+          "start": 12.162,
+          "end": 12.242
+        },
+        {
+          "text": "entra,",
+          "start": 12.322,
+          "end": 12.562
+        },
+        {
+          "text": "e",
+          "start": 13.082,
+          "end": 13.122
+        },
+        {
+          "text": "dipende",
+          "start": 13.162,
+          "end": 13.482
+        },
+        {
+          "text": "dal",
+          "start": 13.522,
+          "end": 13.622
+        },
+        {
+          "text": "materiale",
+          "start": 13.662,
+          "end": 14.163
+        },
+        {
+          "text": "e",
+          "start": 14.263,
+          "end": 14.303
+        },
+        {
+          "text": "dalle",
+          "start": 14.343,
+          "end": 14.503
+        },
+        {
+          "text": "direzioni.",
+          "start": 14.543,
+          "end": 15.043
+        }
+      ]
+    },
+    {
+      "start": 15.663,
+      "end": 18.703,
+      "text": "La normale n è perpendicolare alla superficie.",
+      "words": [
+        {
+          "text": "La",
+          "start": 15.663,
+          "end": 15.723
+        },
+        {
+          "text": "normale",
+          "start": 15.763,
+          "end": 16.143
+        },
+        {
+          "text": "n",
+          "start": 16.503,
+          "end": 16.543
+        },
+        {
+          "text": "è",
+          "start": 16.863,
+          "end": 16.903
+        },
+        {
+          "text": "perpendicolare",
+          "start": 17.043,
+          "end": 17.983
+        },
+        {
+          "text": "alla",
+          "start": 18.023,
+          "end": 18.163
+        },
+        {
+          "text": "superficie.",
+          "start": 18.203,
+          "end": 18.703
+        }
+      ]
+    },
+    {
+      "start": 19.303,
+      "end": 22.923,
+      "text": "Il vettore p punta verso la luce, il vettore q punta verso chi guarda.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 19.303,
+          "end": 19.383
+        },
+        {
+          "text": "vettore",
+          "start": 19.403,
+          "end": 19.683
+        },
+        {
+          "text": "p",
+          "start": 19.803,
+          "end": 19.843
+        },
+        {
+          "text": "punta",
+          "start": 20.123,
+          "end": 20.383
+        },
+        {
+          "text": "verso",
+          "start": 20.423,
+          "end": 20.663
+        },
+        {
+          "text": "la",
+          "start": 20.723,
+          "end": 20.783
+        },
+        {
+          "text": "luce,",
+          "start": 20.823,
+          "end": 21.083
+        },
+        {
+          "text": "il",
+          "start": 21.363,
+          "end": 21.443
+        },
+        {
+          "text": "vettore",
+          "start": 21.463,
+          "end": 21.723
+        },
+        {
+          "text": "q",
+          "start": 21.783,
+          "end": 21.823
+        },
+        {
+          "text": "punta",
+          "start": 21.983,
+          "end": 22.203
+        },
+        {
+          "text": "verso",
+          "start": 22.243,
+          "end": 22.463
+        },
+        {
+          "text": "chi",
+          "start": 22.503,
+          "end": 22.583
+        },
+        {
+          "text": "guarda.",
+          "start": 22.623,
+          "end": 22.923
+        }
+      ]
+    },
+    {
+      "start": 23.463,
+      "end": 27.824,
+      "text": "Infine c'è la lunghezza d'onda, perché un materiale può riflettere bene il rosso e male",
+      "words": [
+        {
+          "text": "Infine",
+          "start": 23.463,
+          "end": 23.803
+        },
+        {
+          "text": "c'è",
+          "start": 23.924,
+          "end": 24.024
+        },
+        {
+          "text": "la",
+          "start": 24.084,
+          "end": 24.144
+        },
+        {
+          "text": "lunghezza",
+          "start": 24.164,
+          "end": 24.544
+        },
+        {
+          "text": "d'onda,",
+          "start": 24.604,
+          "end": 24.924
+        },
+        {
+          "text": "perché",
+          "start": 25.324,
+          "end": 25.544
+        },
+        {
+          "text": "un",
+          "start": 25.584,
+          "end": 25.644
+        },
+        {
+          "text": "materiale",
+          "start": 25.664,
+          "end": 26.084
+        },
+        {
+          "text": "può",
+          "start": 26.124,
+          "end": 26.204
+        },
+        {
+          "text": "riflettere",
+          "start": 26.264,
+          "end": 26.704
+        },
+        {
+          "text": "bene",
+          "start": 26.744,
+          "end": 26.924
+        },
+        {
+          "text": "il",
+          "start": 26.984,
+          "end": 27.064
+        },
+        {
+          "text": "rosso",
+          "start": 27.104,
+          "end": 27.444
+        },
+        {
+          "text": "e",
+          "start": 27.524,
+          "end": 27.564
+        },
+        {
+          "text": "male",
+          "start": 27.624,
+          "end": 27.824
+        }
+      ]
+    },
+    {
+      "start": 27.844,
+      "end": 28.044,
+      "text": "il blu.",
+      "words": [
+        {
+          "text": "il",
+          "start": 27.844,
+          "end": 27.904
+        },
+        {
+          "text": "blu.",
+          "start": 27.924,
+          "end": 28.044
+        }
+      ]
+    },
+    {
+      "start": 28.764,
+      "end": 32.424,
+      "text": "Una proprietà che useremo continuamente: la luce è lineare.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 28.764,
+          "end": 28.884
+        },
+        {
+          "text": "proprietà",
+          "start": 28.924,
+          "end": 29.284
+        },
+        {
+          "text": "che",
+          "start": 29.364,
+          "end": 29.464
+        },
+        {
+          "text": "useremo",
+          "start": 29.484,
+          "end": 29.784
+        },
+        {
+          "text": "continuamente:",
+          "start": 29.844,
+          "end": 30.544
+        },
+        {
+          "text": "la",
+          "start": 31.044,
+          "end": 31.084
+        },
+        {
+          "text": "luce",
+          "start": 31.144,
+          "end": 31.404
+        },
+        {
+          "text": "è",
+          "start": 31.544,
+          "end": 31.584
+        },
+        {
+          "text": "lineare.",
+          "start": 31.884,
+          "end": 32.424
+        }
+      ]
+    },
+    {
+      "start": 32.944,
+      "end": 36.565,
+      "text": "Se accendi due lampade, la luce che esce è la somma di quella che otterresti",
+      "words": [
+        {
+          "text": "Se",
+          "start": 32.944,
+          "end": 33.004
+        },
+        {
+          "text": "accendi",
+          "start": 33.024,
+          "end": 33.344
+        },
+        {
+          "text": "due",
+          "start": 33.384,
+          "end": 33.524
+        },
+        {
+          "text": "lampade,",
+          "start": 33.564,
+          "end": 33.965
+        },
+        {
+          "text": "la",
+          "start": 34.225,
+          "end": 34.285
+        },
+        {
+          "text": "luce",
+          "start": 34.325,
+          "end": 34.545
+        },
+        {
+          "text": "che",
+          "start": 34.605,
+          "end": 34.685
+        },
+        {
+          "text": "esce",
+          "start": 34.785,
+          "end": 35.085
+        },
+        {
+          "text": "è",
+          "start": 35.245,
+          "end": 35.285
+        },
+        {
+          "text": "la",
+          "start": 35.345,
+          "end": 35.385
+        },
+        {
+          "text": "somma",
+          "start": 35.445,
+          "end": 35.645
+        },
+        {
+          "text": "di",
+          "start": 35.685,
+          "end": 35.745
+        },
+        {
+          "text": "quella",
+          "start": 35.765,
+          "end": 35.965
+        },
+        {
+          "text": "che",
+          "start": 36.005,
+          "end": 36.065
+        },
+        {
+          "text": "otterresti",
+          "start": 36.105,
+          "end": 36.565
+        }
+      ]
+    },
+    {
+      "start": 36.605,
+      "end": 38.385,
+      "text": "accendendole una alla volta.",
+      "words": [
+        {
+          "text": "accendendole",
+          "start": 36.605,
+          "end": 37.245
+        },
+        {
+          "text": "una",
+          "start": 37.485,
+          "end": 37.685
+        },
+        {
+          "text": "alla",
+          "start": 37.845,
+          "end": 38.005
+        },
+        {
+          "text": "volta.",
+          "start": 38.045,
+          "end": 38.385
+        }
+      ]
+    },
+    {
+      "start": 38.985,
+      "end": 43.546,
+      "text": "Per questo possiamo scomporre un'illuminazione complicata in pezzi semplici e sommare gli effetti.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 38.985,
+          "end": 39.085
+        },
+        {
+          "text": "questo",
+          "start": 39.105,
+          "end": 39.325
+        },
+        {
+          "text": "possiamo",
+          "start": 39.365,
+          "end": 39.645
+        },
+        {
+          "text": "scomporre",
+          "start": 39.685,
+          "end": 40.105
+        },
+        {
+          "text": "un'illuminazione",
+          "start": 40.165,
+          "end": 40.805
+        },
+        {
+          "text": "complicata",
+          "start": 40.865,
+          "end": 41.485
+        },
+        {
+          "text": "in",
+          "start": 41.545,
+          "end": 41.605
+        },
+        {
+          "text": "pezzi",
+          "start": 41.645,
+          "end": 41.885
+        },
+        {
+          "text": "semplici",
+          "start": 41.945,
+          "end": 42.425
+        },
+        {
+          "text": "e",
+          "start": 42.625,
+          "end": 42.665
+        },
+        {
+          "text": "sommare",
+          "start": 42.725,
+          "end": 43.025
+        },
+        {
+          "text": "gli",
+          "start": 43.045,
+          "end": 43.145
+        },
+        {
+          "text": "effetti.",
+          "start": 43.165,
+          "end": 43.546
+        }
+      ]
+    },
+    {
+      "start": 44.206,
+      "end": 48.286,
+      "text": "E nei modelli che vediamo adesso, tutto si gioca sugli angoli rispetto alla normale.",
+      "words": [
+        {
+          "text": "E",
+          "start": 44.206,
+          "end": 44.246
+        },
+        {
+          "text": "nei",
+          "start": 44.326,
+          "end": 44.466
+        },
+        {
+          "text": "modelli",
+          "start": 44.506,
+          "end": 44.786
+        },
+        {
+          "text": "che",
+          "start": 44.806,
+          "end": 44.886
+        },
+        {
+          "text": "vediamo",
+          "start": 44.926,
+          "end": 45.166
+        },
+        {
+          "text": "adesso,",
+          "start": 45.206,
+          "end": 45.526
+        },
+        {
+          "text": "tutto",
+          "start": 45.826,
+          "end": 46.126
+        },
+        {
+          "text": "si",
+          "start": 46.166,
+          "end": 46.246
+        },
+        {
+          "text": "gioca",
+          "start": 46.306,
+          "end": 46.506
+        },
+        {
+          "text": "sugli",
+          "start": 46.566,
+          "end": 46.806
+        },
+        {
+          "text": "angoli",
+          "start": 46.866,
+          "end": 47.206
+        },
+        {
+          "text": "rispetto",
+          "start": 47.346,
+          "end": 47.706
+        },
+        {
+          "text": "alla",
+          "start": 47.726,
+          "end": 47.866
+        },
+        {
+          "text": "normale.",
+          "start": 47.886,
+          "end": 48.286
+        }
+      ]
+    }
+  ]
+}

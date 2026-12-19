@@ -1,0 +1,727 @@
+{
+  "duration": 49.537,
+  "segments": [
+    {
+      "start": 0.691,
+      "end": 3.111,
+      "text": "Durante l'addestramento i token passano tutti insieme.",
+      "words": [
+        {
+          "text": "Durante",
+          "start": 0.691,
+          "end": 0.971
+        },
+        {
+          "text": "l'addestramento",
+          "start": 1.011,
+          "end": 1.651
+        },
+        {
+          "text": "i",
+          "start": 1.731,
+          "end": 1.7710000000000001
+        },
+        {
+          "text": "token",
+          "start": 1.791,
+          "end": 2.091
+        },
+        {
+          "text": "passano",
+          "start": 2.211,
+          "end": 2.511
+        },
+        {
+          "text": "tutti",
+          "start": 2.551,
+          "end": 2.711
+        },
+        {
+          "text": "insieme.",
+          "start": 2.751,
+          "end": 3.111
+        }
+      ]
+    },
+    {
+      "start": 3.751,
+      "end": 5.691,
+      "text": "Quando generi, ne arriva uno alla volta.",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 3.751,
+          "end": 3.971
+        },
+        {
+          "text": "generi,",
+          "start": 4.031,
+          "end": 4.371
+        },
+        {
+          "text": "ne",
+          "start": 4.471,
+          "end": 4.551
+        },
+        {
+          "text": "arriva",
+          "start": 4.591,
+          "end": 4.851
+        },
+        {
+          "text": "uno",
+          "start": 5.031,
+          "end": 5.171
+        },
+        {
+          "text": "alla",
+          "start": 5.211,
+          "end": 5.351
+        },
+        {
+          "text": "volta.",
+          "start": 5.391,
+          "end": 5.691
+        }
+      ]
+    },
+    {
+      "start": 6.311,
+      "end": 7.251,
+      "text": "E qui c'è uno spreco.",
+      "words": [
+        {
+          "text": "E",
+          "start": 6.311,
+          "end": 6.351
+        },
+        {
+          "text": "qui",
+          "start": 6.391,
+          "end": 6.511
+        },
+        {
+          "text": "c'è",
+          "start": 6.571,
+          "end": 6.671
+        },
+        {
+          "text": "uno",
+          "start": 6.711,
+          "end": 6.811
+        },
+        {
+          "text": "spreco.",
+          "start": 6.851,
+          "end": 7.251
+        }
+      ]
+    },
+    {
+      "start": 8.171,
+      "end": 11.652,
+      "text": "Per il centesimo token servono key e value dei novantanove prima,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 8.171,
+          "end": 8.291
+        },
+        {
+          "text": "il",
+          "start": 8.311,
+          "end": 8.391
+        },
+        {
+          "text": "centesimo",
+          "start": 8.432,
+          "end": 8.892
+        },
+        {
+          "text": "token",
+          "start": 8.932,
+          "end": 9.312
+        },
+        {
+          "text": "servono",
+          "start": 9.532,
+          "end": 9.852
+        },
+        {
+          "text": "key",
+          "start": 9.932,
+          "end": 10.052
+        },
+        {
+          "text": "e",
+          "start": 10.252,
+          "end": 10.292
+        },
+        {
+          "text": "value",
+          "start": 10.372,
+          "end": 10.692
+        },
+        {
+          "text": "dei",
+          "start": 10.712,
+          "end": 10.852
+        },
+        {
+          "text": "novantanove",
+          "start": 10.892,
+          "end": 11.372
+        },
+        {
+          "text": "prima,",
+          "start": 11.392,
+          "end": 11.652
+        }
+      ]
+    },
+    {
+      "start": 12.152,
+      "end": 15.392,
+      "text": "che avevi già calcolato al passo precedente, e a quello prima ancora.",
+      "words": [
+        {
+          "text": "che",
+          "start": 12.152,
+          "end": 12.232
+        },
+        {
+          "text": "avevi",
+          "start": 12.252,
+          "end": 12.472
+        },
+        {
+          "text": "già",
+          "start": 12.552,
+          "end": 12.652
+        },
+        {
+          "text": "calcolato",
+          "start": 12.732,
+          "end": 13.232
+        },
+        {
+          "text": "al",
+          "start": 13.332,
+          "end": 13.392
+        },
+        {
+          "text": "passo",
+          "start": 13.432,
+          "end": 13.632
+        },
+        {
+          "text": "precedente,",
+          "start": 13.652,
+          "end": 14.152
+        },
+        {
+          "text": "e",
+          "start": 14.492,
+          "end": 14.532
+        },
+        {
+          "text": "a",
+          "start": 14.592,
+          "end": 14.632
+        },
+        {
+          "text": "quello",
+          "start": 14.672,
+          "end": 14.872
+        },
+        {
+          "text": "prima",
+          "start": 14.892,
+          "end": 15.052
+        },
+        {
+          "text": "ancora.",
+          "start": 15.092,
+          "end": 15.392
+        }
+      ]
+    },
+    {
+      "start": 16.212,
+      "end": 17.473,
+      "text": "Allora li conservi.",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 16.212,
+          "end": 16.453
+        },
+        {
+          "text": "li",
+          "start": 16.733,
+          "end": 16.813
+        },
+        {
+          "text": "conservi.",
+          "start": 16.853,
+          "end": 17.473
+        }
+      ]
+    },
+    {
+      "start": 18.013,
+      "end": 19.273,
+      "text": "Si chiama KV cache.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 18.013,
+          "end": 18.093
+        },
+        {
+          "text": "chiama",
+          "start": 18.113,
+          "end": 18.293
+        },
+        {
+          "text": "KV",
+          "start": 18.453,
+          "end": 18.753
+        },
+        {
+          "text": "cache.",
+          "start": 18.893,
+          "end": 19.273
+        }
+      ]
+    },
+    {
+      "start": 19.733,
+      "end": 22.573,
+      "text": "La query invece no: ognuno ne usa una sola volta,",
+      "words": [
+        {
+          "text": "La",
+          "start": 19.733,
+          "end": 19.793
+        },
+        {
+          "text": "query",
+          "start": 19.853,
+          "end": 20.053
+        },
+        {
+          "text": "invece",
+          "start": 20.133,
+          "end": 20.413
+        },
+        {
+          "text": "no:",
+          "start": 20.473,
+          "end": 20.533
+        },
+        {
+          "text": "ognuno",
+          "start": 20.913,
+          "end": 21.213
+        },
+        {
+          "text": "ne",
+          "start": 21.333,
+          "end": 21.393
+        },
+        {
+          "text": "usa",
+          "start": 21.473,
+          "end": 21.633
+        },
+        {
+          "text": "una",
+          "start": 21.813,
+          "end": 21.973
+        },
+        {
+          "text": "sola",
+          "start": 22.073,
+          "end": 22.253
+        },
+        {
+          "text": "volta,",
+          "start": 22.293,
+          "end": 22.573
+        }
+      ]
+    },
+    {
+      "start": 22.773,
+      "end": 23.073,
+      "text": "la sua.",
+      "words": [
+        {
+          "text": "la",
+          "start": 22.773,
+          "end": 22.833
+        },
+        {
+          "text": "sua.",
+          "start": 22.893,
+          "end": 23.073
+        }
+      ]
+    },
+    {
+      "start": 24.093,
+      "end": 25.314,
+      "text": "Il prezzo è la memoria.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 24.093,
+          "end": 24.173
+        },
+        {
+          "text": "prezzo",
+          "start": 24.213,
+          "end": 24.514
+        },
+        {
+          "text": "è",
+          "start": 24.654,
+          "end": 24.694
+        },
+        {
+          "text": "la",
+          "start": 24.774,
+          "end": 24.834
+        },
+        {
+          "text": "memoria.",
+          "start": 24.894,
+          "end": 25.314
+        }
+      ]
+    },
+    {
+      "start": 26.094,
+      "end": 29.434,
+      "text": "Per ogni token, in ogni strato, due vettori lunghi d.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 26.094,
+          "end": 26.214
+        },
+        {
+          "text": "ogni",
+          "start": 26.274,
+          "end": 26.434
+        },
+        {
+          "text": "token,",
+          "start": 26.494,
+          "end": 26.854
+        },
+        {
+          "text": "in",
+          "start": 27.034,
+          "end": 27.114
+        },
+        {
+          "text": "ogni",
+          "start": 27.174,
+          "end": 27.354
+        },
+        {
+          "text": "strato,",
+          "start": 27.414,
+          "end": 27.814
+        },
+        {
+          "text": "due",
+          "start": 28.154,
+          "end": 28.294
+        },
+        {
+          "text": "vettori",
+          "start": 28.334,
+          "end": 28.734
+        },
+        {
+          "text": "lunghi",
+          "start": 28.814,
+          "end": 29.114
+        },
+        {
+          "text": "d.",
+          "start": 29.394,
+          "end": 29.434
+        }
+      ]
+    },
+    {
+      "start": 30.454,
+      "end": 33.195,
+      "text": "In GPT tre fanno quasi cinque megabyte per token.",
+      "words": [
+        {
+          "text": "In",
+          "start": 30.454,
+          "end": 30.534
+        },
+        {
+          "text": "GPT",
+          "start": 30.574,
+          "end": 30.794
+        },
+        {
+          "text": "tre",
+          "start": 30.894,
+          "end": 31.014
+        },
+        {
+          "text": "fanno",
+          "start": 31.134,
+          "end": 31.334
+        },
+        {
+          "text": "quasi",
+          "start": 31.374,
+          "end": 31.574
+        },
+        {
+          "text": "cinque",
+          "start": 31.714,
+          "end": 32.114
+        },
+        {
+          "text": "megabyte",
+          "start": 32.154,
+          "end": 32.635
+        },
+        {
+          "text": "per",
+          "start": 32.675,
+          "end": 32.795
+        },
+        {
+          "text": "token.",
+          "start": 32.835,
+          "end": 33.195
+        }
+      ]
+    },
+    {
+      "start": 33.835,
+      "end": 36.795,
+      "text": "Una conversazione di duemila token ne occupa quasi dieci giga.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 33.835,
+          "end": 33.935
+        },
+        {
+          "text": "conversazione",
+          "start": 33.975,
+          "end": 34.595
+        },
+        {
+          "text": "di",
+          "start": 34.635,
+          "end": 34.695
+        },
+        {
+          "text": "duemila",
+          "start": 34.735,
+          "end": 35.015
+        },
+        {
+          "text": "token",
+          "start": 35.055,
+          "end": 35.335
+        },
+        {
+          "text": "ne",
+          "start": 35.455,
+          "end": 35.515
+        },
+        {
+          "text": "occupa",
+          "start": 35.575,
+          "end": 35.815
+        },
+        {
+          "text": "quasi",
+          "start": 35.895,
+          "end": 36.115
+        },
+        {
+          "text": "dieci",
+          "start": 36.235,
+          "end": 36.495
+        },
+        {
+          "text": "giga.",
+          "start": 36.555,
+          "end": 36.795
+        }
+      ]
+    },
+    {
+      "start": 37.415,
+      "end": 39.995,
+      "text": "E se servi mille utenti insieme, moltiplica.",
+      "words": [
+        {
+          "text": "E",
+          "start": 37.415,
+          "end": 37.455
+        },
+        {
+          "text": "se",
+          "start": 37.475,
+          "end": 37.555
+        },
+        {
+          "text": "servi",
+          "start": 37.615,
+          "end": 37.855
+        },
+        {
+          "text": "mille",
+          "start": 37.975,
+          "end": 38.215
+        },
+        {
+          "text": "utenti",
+          "start": 38.275,
+          "end": 38.555
+        },
+        {
+          "text": "insieme,",
+          "start": 38.595,
+          "end": 38.995
+        },
+        {
+          "text": "moltiplica.",
+          "start": 39.415,
+          "end": 39.995
+        }
+      ]
+    },
+    {
+      "start": 41.156,
+      "end": 45.036,
+      "text": "Per questo nei modelli moderni gruppi di teste condividono key e value.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 41.156,
+          "end": 41.256
+        },
+        {
+          "text": "questo",
+          "start": 41.276,
+          "end": 41.556
+        },
+        {
+          "text": "nei",
+          "start": 41.776,
+          "end": 41.936
+        },
+        {
+          "text": "modelli",
+          "start": 41.996,
+          "end": 42.276
+        },
+        {
+          "text": "moderni",
+          "start": 42.296,
+          "end": 42.676
+        },
+        {
+          "text": "gruppi",
+          "start": 42.816,
+          "end": 43.096
+        },
+        {
+          "text": "di",
+          "start": 43.156,
+          "end": 43.216
+        },
+        {
+          "text": "teste",
+          "start": 43.256,
+          "end": 43.516
+        },
+        {
+          "text": "condividono",
+          "start": 43.576,
+          "end": 44.076
+        },
+        {
+          "text": "key",
+          "start": 44.196,
+          "end": 44.296
+        },
+        {
+          "text": "e",
+          "start": 44.556,
+          "end": 44.596
+        },
+        {
+          "text": "value.",
+          "start": 44.656,
+          "end": 45.036
+        }
+      ]
+    },
+    {
+      "start": 45.756,
+      "end": 49.037,
+      "text": "Meno calcolo, più memoria: un classico baratto dell'informatica.",
+      "words": [
+        {
+          "text": "Meno",
+          "start": 45.756,
+          "end": 45.936
+        },
+        {
+          "text": "calcolo,",
+          "start": 45.976,
+          "end": 46.356
+        },
+        {
+          "text": "più",
+          "start": 46.496,
+          "end": 46.596
+        },
+        {
+          "text": "memoria:",
+          "start": 46.636,
+          "end": 46.996
+        },
+        {
+          "text": "un",
+          "start": 47.496,
+          "end": 47.616
+        },
+        {
+          "text": "classico",
+          "start": 47.676,
+          "end": 48.037
+        },
+        {
+          "text": "baratto",
+          "start": 48.077,
+          "end": 48.337
+        },
+        {
+          "text": "dell'informatica.",
+          "start": 48.377,
+          "end": 49.037
+        }
+      ]
+    }
+  ]
+}

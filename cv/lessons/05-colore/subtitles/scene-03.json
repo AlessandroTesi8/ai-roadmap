@@ -1,0 +1,856 @@
+{
+  "duration": 60.083,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 1.82,
+      "text": "Anche l'occhio è un sistema lineare.",
+      "words": [
+        {
+          "text": "Anche",
+          "start": 0.04,
+          "end": 0.22
+        },
+        {
+          "text": "l'occhio",
+          "start": 0.28,
+          "end": 0.68
+        },
+        {
+          "text": "è",
+          "start": 0.76,
+          "end": 0.8
+        },
+        {
+          "text": "un",
+          "start": 0.84,
+          "end": 0.92
+        },
+        {
+          "text": "sistema",
+          "start": 0.98,
+          "end": 1.32
+        },
+        {
+          "text": "lineare.",
+          "start": 1.38,
+          "end": 1.82
+        }
+      ]
+    },
+    {
+      "start": 2.46,
+      "end": 6.161,
+      "text": "Nella retina ci sono tre tipi di coni, sensibili alle onde lunghe,",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 2.46,
+          "end": 2.64
+        },
+        {
+          "text": "retina",
+          "start": 2.68,
+          "end": 2.941
+        },
+        {
+          "text": "ci",
+          "start": 3.001,
+          "end": 3.081
+        },
+        {
+          "text": "sono",
+          "start": 3.121,
+          "end": 3.321
+        },
+        {
+          "text": "tre",
+          "start": 3.461,
+          "end": 3.561
+        },
+        {
+          "text": "tipi",
+          "start": 3.661,
+          "end": 3.881
+        },
+        {
+          "text": "di",
+          "start": 3.921,
+          "end": 3.981
+        },
+        {
+          "text": "coni,",
+          "start": 4.021,
+          "end": 4.321
+        },
+        {
+          "text": "sensibili",
+          "start": 4.721,
+          "end": 5.201
+        },
+        {
+          "text": "alle",
+          "start": 5.321,
+          "end": 5.481
+        },
+        {
+          "text": "onde",
+          "start": 5.541,
+          "end": 5.721
+        },
+        {
+          "text": "lunghe,",
+          "start": 5.781,
+          "end": 6.161
+        }
+      ]
+    },
+    {
+      "start": 6.421,
+      "end": 7.901,
+      "text": "a quelle medie e a quelle corte.",
+      "words": [
+        {
+          "text": "a",
+          "start": 6.421,
+          "end": 6.461
+        },
+        {
+          "text": "quelle",
+          "start": 6.501,
+          "end": 6.701
+        },
+        {
+          "text": "medie",
+          "start": 6.741,
+          "end": 7.041
+        },
+        {
+          "text": "e",
+          "start": 7.221,
+          "end": 7.261
+        },
+        {
+          "text": "a",
+          "start": 7.301,
+          "end": 7.341
+        },
+        {
+          "text": "quelle",
+          "start": 7.361,
+          "end": 7.561
+        },
+        {
+          "text": "corte.",
+          "start": 7.581,
+          "end": 7.901
+        }
+      ]
+    },
+    {
+      "start": 8.822,
+      "end": 13.562,
+      "text": "Ogni cono somma lo spettro che riceve, pesandolo con la sua curva di sensibilità.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 8.822,
+          "end": 8.982
+        },
+        {
+          "text": "cono",
+          "start": 9.042,
+          "end": 9.342
+        },
+        {
+          "text": "somma",
+          "start": 9.542,
+          "end": 9.782
+        },
+        {
+          "text": "lo",
+          "start": 9.882,
+          "end": 9.962
+        },
+        {
+          "text": "spettro",
+          "start": 10.042,
+          "end": 10.482
+        },
+        {
+          "text": "che",
+          "start": 10.522,
+          "end": 10.602
+        },
+        {
+          "text": "riceve,",
+          "start": 10.642,
+          "end": 11.062
+        },
+        {
+          "text": "pesandolo",
+          "start": 11.422,
+          "end": 12.082
+        },
+        {
+          "text": "con",
+          "start": 12.202,
+          "end": 12.322
+        },
+        {
+          "text": "la",
+          "start": 12.342,
+          "end": 12.402
+        },
+        {
+          "text": "sua",
+          "start": 12.442,
+          "end": 12.542
+        },
+        {
+          "text": "curva",
+          "start": 12.582,
+          "end": 12.842
+        },
+        {
+          "text": "di",
+          "start": 12.882,
+          "end": 12.942
+        },
+        {
+          "text": "sensibilità.",
+          "start": 13.002,
+          "end": 13.562
+        }
+      ]
+    },
+    {
+      "start": 14.383,
+      "end": 16.283,
+      "text": "Mettendo le tre curve come righe,",
+      "words": [
+        {
+          "text": "Mettendo",
+          "start": 14.383,
+          "end": 14.743
+        },
+        {
+          "text": "le",
+          "start": 14.823,
+          "end": 14.883
+        },
+        {
+          "text": "tre",
+          "start": 14.923,
+          "end": 15.043
+        },
+        {
+          "text": "curve",
+          "start": 15.103,
+          "end": 15.503
+        },
+        {
+          "text": "come",
+          "start": 15.823,
+          "end": 15.963
+        },
+        {
+          "text": "righe,",
+          "start": 16.023,
+          "end": 16.283
+        }
+      ]
+    },
+    {
+      "start": 16.863,
+      "end": 20.804,
+      "text": "otteniamo una matrice con tre righe e tantissime colonne,",
+      "words": [
+        {
+          "text": "otteniamo",
+          "start": 16.863,
+          "end": 17.223
+        },
+        {
+          "text": "una",
+          "start": 17.263,
+          "end": 17.363
+        },
+        {
+          "text": "matrice",
+          "start": 17.403,
+          "end": 17.763
+        },
+        {
+          "text": "con",
+          "start": 17.883,
+          "end": 18.063
+        },
+        {
+          "text": "tre",
+          "start": 18.163,
+          "end": 18.303
+        },
+        {
+          "text": "righe",
+          "start": 18.423,
+          "end": 18.743
+        },
+        {
+          "text": "e",
+          "start": 19.203,
+          "end": 19.243
+        },
+        {
+          "text": "tantissime",
+          "start": 19.543,
+          "end": 20.324
+        },
+        {
+          "text": "colonne,",
+          "start": 20.364,
+          "end": 20.804
+        }
+      ]
+    },
+    {
+      "start": 21.284,
+      "end": 22.684,
+      "text": "una per ogni lunghezza d'onda.",
+      "words": [
+        {
+          "text": "una",
+          "start": 21.284,
+          "end": 21.464
+        },
+        {
+          "text": "per",
+          "start": 21.624,
+          "end": 21.744
+        },
+        {
+          "text": "ogni",
+          "start": 21.804,
+          "end": 21.984
+        },
+        {
+          "text": "lunghezza",
+          "start": 22.024,
+          "end": 22.384
+        },
+        {
+          "text": "d'onda.",
+          "start": 22.424,
+          "end": 22.684
+        }
+      ]
+    },
+    {
+      "start": 23.484,
+      "end": 25.724,
+      "text": "È la stessa idea della camera del capitolo quattro,",
+      "words": [
+        {
+          "text": "È",
+          "start": 23.484,
+          "end": 23.524
+        },
+        {
+          "text": "la",
+          "start": 23.624,
+          "end": 23.704
+        },
+        {
+          "text": "stessa",
+          "start": 23.764,
+          "end": 24.064
+        },
+        {
+          "text": "idea",
+          "start": 24.124,
+          "end": 24.304
+        },
+        {
+          "text": "della",
+          "start": 24.344,
+          "end": 24.504
+        },
+        {
+          "text": "camera",
+          "start": 24.544,
+          "end": 24.824
+        },
+        {
+          "text": "del",
+          "start": 24.844,
+          "end": 24.944
+        },
+        {
+          "text": "capitolo",
+          "start": 24.984,
+          "end": 25.324
+        },
+        {
+          "text": "quattro,",
+          "start": 25.364,
+          "end": 25.724
+        }
+      ]
+    },
+    {
+      "start": 26.085,
+      "end": 27.285,
+      "text": "ma molto più drastica:",
+      "words": [
+        {
+          "text": "ma",
+          "start": 26.085,
+          "end": 26.145
+        },
+        {
+          "text": "molto",
+          "start": 26.325,
+          "end": 26.665
+        },
+        {
+          "text": "più",
+          "start": 26.705,
+          "end": 26.785
+        },
+        {
+          "text": "drastica:",
+          "start": 26.825,
+          "end": 27.285
+        }
+      ]
+    },
+    {
+      "start": 27.965,
+      "end": 29.585,
+      "text": "da centinaia di numeri a tre.",
+      "words": [
+        {
+          "text": "da",
+          "start": 27.965,
+          "end": 28.025
+        },
+        {
+          "text": "centinaia",
+          "start": 28.105,
+          "end": 28.685
+        },
+        {
+          "text": "di",
+          "start": 28.725,
+          "end": 28.785
+        },
+        {
+          "text": "numeri",
+          "start": 28.825,
+          "end": 29.125
+        },
+        {
+          "text": "a",
+          "start": 29.365,
+          "end": 29.405
+        },
+        {
+          "text": "tre.",
+          "start": 29.465,
+          "end": 29.585
+        }
+      ]
+    },
+    {
+      "start": 31.445,
+      "end": 34.146,
+      "text": "Una matrice così ha uno spazio nullo enorme.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 31.445,
+          "end": 31.565
+        },
+        {
+          "text": "matrice",
+          "start": 31.586,
+          "end": 31.886
+        },
+        {
+          "text": "così",
+          "start": 31.946,
+          "end": 32.166
+        },
+        {
+          "text": "ha",
+          "start": 32.486,
+          "end": 32.526
+        },
+        {
+          "text": "uno",
+          "start": 32.606,
+          "end": 32.726
+        },
+        {
+          "text": "spazio",
+          "start": 32.766,
+          "end": 33.086
+        },
+        {
+          "text": "nullo",
+          "start": 33.126,
+          "end": 33.366
+        },
+        {
+          "text": "enorme.",
+          "start": 33.646,
+          "end": 34.146
+        }
+      ]
+    },
+    {
+      "start": 34.846,
+      "end": 39.787,
+      "text": "Cioè esistono tantissime modifiche dello spettro che non cambiano nessuna delle tre risposte.",
+      "words": [
+        {
+          "text": "Cioè",
+          "start": 34.846,
+          "end": 34.986
+        },
+        {
+          "text": "esistono",
+          "start": 35.086,
+          "end": 35.466
+        },
+        {
+          "text": "tantissime",
+          "start": 35.526,
+          "end": 36.026
+        },
+        {
+          "text": "modifiche",
+          "start": 36.086,
+          "end": 36.486
+        },
+        {
+          "text": "dello",
+          "start": 36.526,
+          "end": 36.726
+        },
+        {
+          "text": "spettro",
+          "start": 36.786,
+          "end": 37.286
+        },
+        {
+          "text": "che",
+          "start": 37.387,
+          "end": 37.487
+        },
+        {
+          "text": "non",
+          "start": 37.627,
+          "end": 37.807
+        },
+        {
+          "text": "cambiano",
+          "start": 37.907,
+          "end": 38.407
+        },
+        {
+          "text": "nessuna",
+          "start": 38.487,
+          "end": 38.867
+        },
+        {
+          "text": "delle",
+          "start": 38.927,
+          "end": 39.107
+        },
+        {
+          "text": "tre",
+          "start": 39.127,
+          "end": 39.247
+        },
+        {
+          "text": "risposte.",
+          "start": 39.307,
+          "end": 39.787
+        }
+      ]
+    },
+    {
+      "start": 40.927,
+      "end": 44.188,
+      "text": "Due spettri diversi che danno le stesse tre risposte",
+      "words": [
+        {
+          "text": "Due",
+          "start": 40.927,
+          "end": 41.087
+        },
+        {
+          "text": "spettri",
+          "start": 41.147,
+          "end": 41.487
+        },
+        {
+          "text": "diversi",
+          "start": 41.527,
+          "end": 42.087
+        },
+        {
+          "text": "che",
+          "start": 42.407,
+          "end": 42.507
+        },
+        {
+          "text": "danno",
+          "start": 42.547,
+          "end": 42.747
+        },
+        {
+          "text": "le",
+          "start": 42.827,
+          "end": 42.887
+        },
+        {
+          "text": "stesse",
+          "start": 42.967,
+          "end": 43.368
+        },
+        {
+          "text": "tre",
+          "start": 43.408,
+          "end": 43.528
+        },
+        {
+          "text": "risposte",
+          "start": 43.628,
+          "end": 44.188
+        }
+      ]
+    },
+    {
+      "start": 44.748,
+      "end": 45.808,
+      "text": "si chiamano metameri.",
+      "words": [
+        {
+          "text": "si",
+          "start": 44.748,
+          "end": 44.828
+        },
+        {
+          "text": "chiamano",
+          "start": 44.868,
+          "end": 45.148
+        },
+        {
+          "text": "metameri.",
+          "start": 45.268,
+          "end": 45.808
+        }
+      ]
+    },
+    {
+      "start": 46.668,
+      "end": 48.388,
+      "text": "Per noi sono lo stesso identico colore.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 46.668,
+          "end": 46.768
+        },
+        {
+          "text": "noi",
+          "start": 46.808,
+          "end": 46.928
+        },
+        {
+          "text": "sono",
+          "start": 47.048,
+          "end": 47.208
+        },
+        {
+          "text": "lo",
+          "start": 47.268,
+          "end": 47.328
+        },
+        {
+          "text": "stesso",
+          "start": 47.368,
+          "end": 47.628
+        },
+        {
+          "text": "identico",
+          "start": 47.668,
+          "end": 48.028
+        },
+        {
+          "text": "colore.",
+          "start": 48.088,
+          "end": 48.388
+        }
+      ]
+    },
+    {
+      "start": 49.009,
+      "end": 51.489,
+      "text": "Ed è una fortuna: gli schermi funzionano proprio così.",
+      "words": [
+        {
+          "text": "Ed",
+          "start": 49.009,
+          "end": 49.069
+        },
+        {
+          "text": "è",
+          "start": 49.109,
+          "end": 49.149
+        },
+        {
+          "text": "una",
+          "start": 49.169,
+          "end": 49.249
+        },
+        {
+          "text": "fortuna:",
+          "start": 49.289,
+          "end": 49.649
+        },
+        {
+          "text": "gli",
+          "start": 50.089,
+          "end": 50.189
+        },
+        {
+          "text": "schermi",
+          "start": 50.229,
+          "end": 50.509
+        },
+        {
+          "text": "funzionano",
+          "start": 50.549,
+          "end": 50.969
+        },
+        {
+          "text": "proprio",
+          "start": 51.029,
+          "end": 51.269
+        },
+        {
+          "text": "così.",
+          "start": 51.309,
+          "end": 51.489
+        }
+      ]
+    },
+    {
+      "start": 52.349,
+      "end": 54.249,
+      "text": "Non riproducono lo spettro di una mela,",
+      "words": [
+        {
+          "text": "Non",
+          "start": 52.349,
+          "end": 52.469
+        },
+        {
+          "text": "riproducono",
+          "start": 52.489,
+          "end": 53.009
+        },
+        {
+          "text": "lo",
+          "start": 53.109,
+          "end": 53.169
+        },
+        {
+          "text": "spettro",
+          "start": 53.229,
+          "end": 53.689
+        },
+        {
+          "text": "di",
+          "start": 53.749,
+          "end": 53.789
+        },
+        {
+          "text": "una",
+          "start": 53.849,
+          "end": 53.949
+        },
+        {
+          "text": "mela,",
+          "start": 53.989,
+          "end": 54.249
+        }
+      ]
+    },
+    {
+      "start": 54.81,
+      "end": 58.17,
+      "text": "ma solo tre luci che eccitano i coni allo stesso modo.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 54.81,
+          "end": 54.87
+        },
+        {
+          "text": "solo",
+          "start": 55.01,
+          "end": 55.21
+        },
+        {
+          "text": "tre",
+          "start": 55.33,
+          "end": 55.47
+        },
+        {
+          "text": "luci",
+          "start": 55.65,
+          "end": 56.03
+        },
+        {
+          "text": "che",
+          "start": 56.43,
+          "end": 56.53
+        },
+        {
+          "text": "eccitano",
+          "start": 56.61,
+          "end": 57.03
+        },
+        {
+          "text": "i",
+          "start": 57.09,
+          "end": 57.13
+        },
+        {
+          "text": "coni",
+          "start": 57.15,
+          "end": 57.41
+        },
+        {
+          "text": "allo",
+          "start": 57.49,
+          "end": 57.63
+        },
+        {
+          "text": "stesso",
+          "start": 57.65,
+          "end": 57.91
+        },
+        {
+          "text": "modo.",
+          "start": 57.95,
+          "end": 58.17
+        }
+      ]
+    }
+  ]
+}

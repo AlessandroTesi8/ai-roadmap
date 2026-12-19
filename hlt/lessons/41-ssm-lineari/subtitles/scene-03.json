@@ -1,0 +1,806 @@
+{
+  "duration": 54.071,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 4.501,
+      "text": "La soluzione viene dalla teoria dei controlli, quella di razzi e termostati.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.08,
+          "end": 0.16
+        },
+        {
+          "text": "soluzione",
+          "start": 0.22,
+          "end": 0.82
+        },
+        {
+          "text": "viene",
+          "start": 1.08,
+          "end": 1.28
+        },
+        {
+          "text": "dalla",
+          "start": 1.34,
+          "end": 1.56
+        },
+        {
+          "text": "teoria",
+          "start": 1.6,
+          "end": 1.88
+        },
+        {
+          "text": "dei",
+          "start": 1.9,
+          "end": 2.0
+        },
+        {
+          "text": "controlli,",
+          "start": 2.04,
+          "end": 2.56
+        },
+        {
+          "text": "quella",
+          "start": 3.041,
+          "end": 3.241
+        },
+        {
+          "text": "di",
+          "start": 3.281,
+          "end": 3.341
+        },
+        {
+          "text": "razzi",
+          "start": 3.421,
+          "end": 3.781
+        },
+        {
+          "text": "e",
+          "start": 3.881,
+          "end": 3.921
+        },
+        {
+          "text": "termostati.",
+          "start": 3.961,
+          "end": 4.501
+        }
+      ]
+    },
+    {
+      "start": 5.541,
+      "end": 7.281,
+      "text": "Immagina un secchio con un buco.",
+      "words": [
+        {
+          "text": "Immagina",
+          "start": 5.541,
+          "end": 5.981
+        },
+        {
+          "text": "un",
+          "start": 6.041,
+          "end": 6.101
+        },
+        {
+          "text": "secchio",
+          "start": 6.181,
+          "end": 6.581
+        },
+        {
+          "text": "con",
+          "start": 6.661,
+          "end": 6.801
+        },
+        {
+          "text": "un",
+          "start": 6.861,
+          "end": 6.941
+        },
+        {
+          "text": "buco.",
+          "start": 7.001,
+          "end": 7.281
+        }
+      ]
+    },
+    {
+      "start": 8.222,
+      "end": 9.482,
+      "text": "L'acqua che arriva è l'ingresso,",
+      "words": [
+        {
+          "text": "L'acqua",
+          "start": 8.222,
+          "end": 8.442
+        },
+        {
+          "text": "che",
+          "start": 8.502,
+          "end": 8.562
+        },
+        {
+          "text": "arriva",
+          "start": 8.602,
+          "end": 8.862
+        },
+        {
+          "text": "è",
+          "start": 8.902,
+          "end": 8.942
+        },
+        {
+          "text": "l'ingresso,",
+          "start": 9.002,
+          "end": 9.482
+        }
+      ]
+    },
+    {
+      "start": 10.142,
+      "end": 11.482,
+      "text": "il livello è lo stato,",
+      "words": [
+        {
+          "text": "il",
+          "start": 10.142,
+          "end": 10.202
+        },
+        {
+          "text": "livello",
+          "start": 10.242,
+          "end": 10.622
+        },
+        {
+          "text": "è",
+          "start": 10.802,
+          "end": 10.842
+        },
+        {
+          "text": "lo",
+          "start": 10.942,
+          "end": 11.022
+        },
+        {
+          "text": "stato,",
+          "start": 11.082,
+          "end": 11.482
+        }
+      ]
+    },
+    {
+      "start": 12.062,
+      "end": 14.123,
+      "text": "e il buco fa scendere il livello da solo.",
+      "words": [
+        {
+          "text": "e",
+          "start": 12.062,
+          "end": 12.102
+        },
+        {
+          "text": "il",
+          "start": 12.222,
+          "end": 12.302
+        },
+        {
+          "text": "buco",
+          "start": 12.402,
+          "end": 12.722
+        },
+        {
+          "text": "fa",
+          "start": 12.942,
+          "end": 13.022
+        },
+        {
+          "text": "scendere",
+          "start": 13.062,
+          "end": 13.403
+        },
+        {
+          "text": "il",
+          "start": 13.423,
+          "end": 13.463
+        },
+        {
+          "text": "livello",
+          "start": 13.483,
+          "end": 13.763
+        },
+        {
+          "text": "da",
+          "start": 13.783,
+          "end": 13.843
+        },
+        {
+          "text": "solo.",
+          "start": 13.903,
+          "end": 14.123
+        }
+      ]
+    },
+    {
+      "start": 15.123,
+      "end": 17.443,
+      "text": "A dice come evolve lo stato lasciato a sé,",
+      "words": [
+        {
+          "text": "A",
+          "start": 15.123,
+          "end": 15.163
+        },
+        {
+          "text": "dice",
+          "start": 15.563,
+          "end": 15.803
+        },
+        {
+          "text": "come",
+          "start": 15.923,
+          "end": 16.163
+        },
+        {
+          "text": "evolve",
+          "start": 16.223,
+          "end": 16.543
+        },
+        {
+          "text": "lo",
+          "start": 16.583,
+          "end": 16.643
+        },
+        {
+          "text": "stato",
+          "start": 16.683,
+          "end": 16.923
+        },
+        {
+          "text": "lasciato",
+          "start": 16.963,
+          "end": 17.243
+        },
+        {
+          "text": "a",
+          "start": 17.283,
+          "end": 17.323
+        },
+        {
+          "text": "sé,",
+          "start": 17.363,
+          "end": 17.443
+        }
+      ]
+    },
+    {
+      "start": 18.263,
+      "end": 19.764,
+      "text": "B come entra l'ingresso,",
+      "words": [
+        {
+          "text": "B",
+          "start": 18.263,
+          "end": 18.303
+        },
+        {
+          "text": "come",
+          "start": 18.664,
+          "end": 18.844
+        },
+        {
+          "text": "entra",
+          "start": 18.924,
+          "end": 19.144
+        },
+        {
+          "text": "l'ingresso,",
+          "start": 19.204,
+          "end": 19.764
+        }
+      ]
+    },
+    {
+      "start": 20.344,
+      "end": 21.724,
+      "text": "C come si legge l'uscita.",
+      "words": [
+        {
+          "text": "C",
+          "start": 20.344,
+          "end": 20.384
+        },
+        {
+          "text": "come",
+          "start": 20.764,
+          "end": 20.944
+        },
+        {
+          "text": "si",
+          "start": 20.984,
+          "end": 21.044
+        },
+        {
+          "text": "legge",
+          "start": 21.084,
+          "end": 21.284
+        },
+        {
+          "text": "l'uscita.",
+          "start": 21.304,
+          "end": 21.724
+        }
+      ]
+    },
+    {
+      "start": 22.744,
+      "end": 26.845,
+      "text": "Con un solo numero: versi un bicchiere, e il livello sale e poi cala.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 22.744,
+          "end": 22.864
+        },
+        {
+          "text": "un",
+          "start": 22.924,
+          "end": 23.004
+        },
+        {
+          "text": "solo",
+          "start": 23.084,
+          "end": 23.324
+        },
+        {
+          "text": "numero:",
+          "start": 23.384,
+          "end": 23.724
+        },
+        {
+          "text": "versi",
+          "start": 24.225,
+          "end": 24.465
+        },
+        {
+          "text": "un",
+          "start": 24.505,
+          "end": 24.545
+        },
+        {
+          "text": "bicchiere,",
+          "start": 24.585,
+          "end": 25.045
+        },
+        {
+          "text": "e",
+          "start": 25.285,
+          "end": 25.325
+        },
+        {
+          "text": "il",
+          "start": 25.365,
+          "end": 25.425
+        },
+        {
+          "text": "livello",
+          "start": 25.465,
+          "end": 25.805
+        },
+        {
+          "text": "sale",
+          "start": 25.905,
+          "end": 26.205
+        },
+        {
+          "text": "e",
+          "start": 26.345,
+          "end": 26.385
+        },
+        {
+          "text": "poi",
+          "start": 26.425,
+          "end": 26.545
+        },
+        {
+          "text": "cala.",
+          "start": 26.605,
+          "end": 26.845
+        }
+      ]
+    },
+    {
+      "start": 27.485,
+      "end": 29.046,
+      "text": "Buco grande, si svuota subito.",
+      "words": [
+        {
+          "text": "Buco",
+          "start": 27.485,
+          "end": 27.665
+        },
+        {
+          "text": "grande,",
+          "start": 27.725,
+          "end": 28.085
+        },
+        {
+          "text": "si",
+          "start": 28.345,
+          "end": 28.405
+        },
+        {
+          "text": "svuota",
+          "start": 28.465,
+          "end": 28.685
+        },
+        {
+          "text": "subito.",
+          "start": 28.725,
+          "end": 29.046
+        }
+      ]
+    },
+    {
+      "start": 29.566,
+      "end": 31.246,
+      "text": "Buco piccolo, ricorda a lungo.",
+      "words": [
+        {
+          "text": "Buco",
+          "start": 29.566,
+          "end": 29.746
+        },
+        {
+          "text": "piccolo,",
+          "start": 29.766,
+          "end": 30.186
+        },
+        {
+          "text": "ricorda",
+          "start": 30.506,
+          "end": 30.866
+        },
+        {
+          "text": "a",
+          "start": 30.886,
+          "end": 30.926
+        },
+        {
+          "text": "lungo.",
+          "start": 30.986,
+          "end": 31.246
+        }
+      ]
+    },
+    {
+      "start": 32.126,
+      "end": 34.066,
+      "text": "Il tempo di memoria è uno diviso a.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 32.126,
+          "end": 32.206
+        },
+        {
+          "text": "tempo",
+          "start": 32.226,
+          "end": 32.446
+        },
+        {
+          "text": "di",
+          "start": 32.486,
+          "end": 32.526
+        },
+        {
+          "text": "memoria",
+          "start": 32.566,
+          "end": 32.906
+        },
+        {
+          "text": "è",
+          "start": 33.066,
+          "end": 33.106
+        },
+        {
+          "text": "uno",
+          "start": 33.306,
+          "end": 33.546
+        },
+        {
+          "text": "diviso",
+          "start": 33.626,
+          "end": 33.946
+        },
+        {
+          "text": "a.",
+          "start": 34.026,
+          "end": 34.066
+        }
+      ]
+    },
+    {
+      "start": 35.147,
+      "end": 39.087,
+      "text": "Lo stato è una media del passato, dove le cose vecchie pesano sempre meno.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 35.147,
+          "end": 35.207
+        },
+        {
+          "text": "stato",
+          "start": 35.247,
+          "end": 35.507
+        },
+        {
+          "text": "è",
+          "start": 35.907,
+          "end": 35.947
+        },
+        {
+          "text": "una",
+          "start": 36.027,
+          "end": 36.147
+        },
+        {
+          "text": "media",
+          "start": 36.187,
+          "end": 36.387
+        },
+        {
+          "text": "del",
+          "start": 36.407,
+          "end": 36.527
+        },
+        {
+          "text": "passato,",
+          "start": 36.567,
+          "end": 37.007
+        },
+        {
+          "text": "dove",
+          "start": 37.047,
+          "end": 37.207
+        },
+        {
+          "text": "le",
+          "start": 37.327,
+          "end": 37.387
+        },
+        {
+          "text": "cose",
+          "start": 37.447,
+          "end": 37.667
+        },
+        {
+          "text": "vecchie",
+          "start": 37.707,
+          "end": 38.027
+        },
+        {
+          "text": "pesano",
+          "start": 38.067,
+          "end": 38.347
+        },
+        {
+          "text": "sempre",
+          "start": 38.467,
+          "end": 38.807
+        },
+        {
+          "text": "meno.",
+          "start": 38.847,
+          "end": 39.087
+        }
+      ]
+    },
+    {
+      "start": 39.988,
+      "end": 43.248,
+      "text": "Con tanti secchi, ognuno col suo buco, hai tante memorie:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 39.988,
+          "end": 40.128
+        },
+        {
+          "text": "tanti",
+          "start": 40.168,
+          "end": 40.428
+        },
+        {
+          "text": "secchi,",
+          "start": 40.468,
+          "end": 40.828
+        },
+        {
+          "text": "ognuno",
+          "start": 41.048,
+          "end": 41.308
+        },
+        {
+          "text": "col",
+          "start": 41.348,
+          "end": 41.468
+        },
+        {
+          "text": "suo",
+          "start": 41.528,
+          "end": 41.648
+        },
+        {
+          "text": "buco,",
+          "start": 41.688,
+          "end": 41.948
+        },
+        {
+          "text": "hai",
+          "start": 42.328,
+          "end": 42.468
+        },
+        {
+          "text": "tante",
+          "start": 42.548,
+          "end": 42.828
+        },
+        {
+          "text": "memorie:",
+          "start": 42.868,
+          "end": 43.248
+        }
+      ]
+    },
+    {
+      "start": 43.808,
+      "end": 45.629,
+      "text": "alcune brevi, altre lunghissime.",
+      "words": [
+        {
+          "text": "alcune",
+          "start": 43.808,
+          "end": 44.088
+        },
+        {
+          "text": "brevi,",
+          "start": 44.128,
+          "end": 44.428
+        },
+        {
+          "text": "altre",
+          "start": 44.688,
+          "end": 44.929
+        },
+        {
+          "text": "lunghissime.",
+          "start": 44.989,
+          "end": 45.629
+        }
+      ]
+    },
+    {
+      "start": 46.489,
+      "end": 49.629,
+      "text": "Quello che conta sono gli autovalori: parte reale negativa,",
+      "words": [
+        {
+          "text": "Quello",
+          "start": 46.489,
+          "end": 46.689
+        },
+        {
+          "text": "che",
+          "start": 46.709,
+          "end": 46.789
+        },
+        {
+          "text": "conta",
+          "start": 46.829,
+          "end": 47.109
+        },
+        {
+          "text": "sono",
+          "start": 47.229,
+          "end": 47.389
+        },
+        {
+          "text": "gli",
+          "start": 47.429,
+          "end": 47.529
+        },
+        {
+          "text": "autovalori:",
+          "start": 47.569,
+          "end": 48.069
+        },
+        {
+          "text": "parte",
+          "start": 48.509,
+          "end": 48.809
+        },
+        {
+          "text": "reale",
+          "start": 48.869,
+          "end": 49.089
+        },
+        {
+          "text": "negativa,",
+          "start": 49.149,
+          "end": 49.629
+        }
+      ]
+    },
+    {
+      "start": 49.929,
+      "end": 50.83,
+      "text": "o il sistema esplode.",
+      "words": [
+        {
+          "text": "o",
+          "start": 49.929,
+          "end": 49.969
+        },
+        {
+          "text": "il",
+          "start": 50.049,
+          "end": 50.109
+        },
+        {
+          "text": "sistema",
+          "start": 50.15,
+          "end": 50.43
+        },
+        {
+          "text": "esplode.",
+          "start": 50.45,
+          "end": 50.83
+        }
+      ]
+    },
+    {
+      "start": 51.35,
+      "end": 53.45,
+      "text": "E vicina a zero, se vuoi ricordare.",
+      "words": [
+        {
+          "text": "E",
+          "start": 51.35,
+          "end": 51.39
+        },
+        {
+          "text": "vicina",
+          "start": 51.53,
+          "end": 51.85
+        },
+        {
+          "text": "a",
+          "start": 51.89,
+          "end": 51.93
+        },
+        {
+          "text": "zero,",
+          "start": 52.03,
+          "end": 52.35
+        },
+        {
+          "text": "se",
+          "start": 52.71,
+          "end": 52.77
+        },
+        {
+          "text": "vuoi",
+          "start": 52.81,
+          "end": 52.93
+        },
+        {
+          "text": "ricordare.",
+          "start": 52.97,
+          "end": 53.45
+        }
+      ]
+    }
+  ]
+}

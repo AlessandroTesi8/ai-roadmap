@@ -1,0 +1,977 @@
+{
+  "duration": 67.69,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 2.76,
+      "text": "Dove finisce sull'immagine un punto della scena?",
+      "words": [
+        {
+          "text": "Dove",
+          "start": 0.06,
+          "end": 0.24
+        },
+        {
+          "text": "finisce",
+          "start": 0.28,
+          "end": 0.72
+        },
+        {
+          "text": "sull'immagine",
+          "start": 0.84,
+          "end": 1.62
+        },
+        {
+          "text": "un",
+          "start": 1.8,
+          "end": 1.88
+        },
+        {
+          "text": "punto",
+          "start": 1.92,
+          "end": 2.16
+        },
+        {
+          "text": "della",
+          "start": 2.22,
+          "end": 2.38
+        },
+        {
+          "text": "scena?",
+          "start": 2.42,
+          "end": 2.76
+        }
+      ]
+    },
+    {
+      "start": 3.581,
+      "end": 7.341,
+      "text": "Mettiamo il pinhole nell'origine e l'asse Z verso la scena.",
+      "words": [
+        {
+          "text": "Mettiamo",
+          "start": 3.581,
+          "end": 3.941
+        },
+        {
+          "text": "il",
+          "start": 4.001,
+          "end": 4.061
+        },
+        {
+          "text": "pinhole",
+          "start": 4.121,
+          "end": 4.521
+        },
+        {
+          "text": "nell'origine",
+          "start": 4.641,
+          "end": 5.281
+        },
+        {
+          "text": "e",
+          "start": 5.661,
+          "end": 5.701
+        },
+        {
+          "text": "l'asse",
+          "start": 5.841,
+          "end": 6.041
+        },
+        {
+          "text": "Z",
+          "start": 6.161,
+          "end": 6.201
+        },
+        {
+          "text": "verso",
+          "start": 6.621,
+          "end": 6.881
+        },
+        {
+          "text": "la",
+          "start": 6.921,
+          "end": 6.981
+        },
+        {
+          "text": "scena.",
+          "start": 7.021,
+          "end": 7.341
+        }
+      ]
+    },
+    {
+      "start": 8.101,
+      "end": 10.242,
+      "text": "C'è un triangolo grande, con base Z,",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 8.101,
+          "end": 8.221
+        },
+        {
+          "text": "un",
+          "start": 8.261,
+          "end": 8.321
+        },
+        {
+          "text": "triangolo",
+          "start": 8.361,
+          "end": 8.801
+        },
+        {
+          "text": "grande,",
+          "start": 8.841,
+          "end": 9.241
+        },
+        {
+          "text": "con",
+          "start": 9.601,
+          "end": 9.722
+        },
+        {
+          "text": "base",
+          "start": 9.742,
+          "end": 9.962
+        },
+        {
+          "text": "Z,",
+          "start": 10.202,
+          "end": 10.242
+        }
+      ]
+    },
+    {
+      "start": 10.822,
+      "end": 14.042,
+      "text": "la profondità, e altezza Y, l'altezza del punto.",
+      "words": [
+        {
+          "text": "la",
+          "start": 10.822,
+          "end": 10.902
+        },
+        {
+          "text": "profondità,",
+          "start": 10.942,
+          "end": 11.442
+        },
+        {
+          "text": "e",
+          "start": 11.822,
+          "end": 11.862
+        },
+        {
+          "text": "altezza",
+          "start": 11.882,
+          "end": 12.242
+        },
+        {
+          "text": "Y,",
+          "start": 12.722,
+          "end": 12.762
+        },
+        {
+          "text": "l'altezza",
+          "start": 13.182,
+          "end": 13.542
+        },
+        {
+          "text": "del",
+          "start": 13.602,
+          "end": 13.702
+        },
+        {
+          "text": "punto.",
+          "start": 13.762,
+          "end": 14.042
+        }
+      ]
+    },
+    {
+      "start": 14.662,
+      "end": 17.843,
+      "text": "E c'è un triangolo piccolo, con base f, la focale,",
+      "words": [
+        {
+          "text": "E",
+          "start": 14.662,
+          "end": 14.702
+        },
+        {
+          "text": "c'è",
+          "start": 14.782,
+          "end": 14.882
+        },
+        {
+          "text": "un",
+          "start": 14.902,
+          "end": 14.962
+        },
+        {
+          "text": "triangolo",
+          "start": 14.982,
+          "end": 15.342
+        },
+        {
+          "text": "piccolo,",
+          "start": 15.382,
+          "end": 15.782
+        },
+        {
+          "text": "con",
+          "start": 16.203,
+          "end": 16.303
+        },
+        {
+          "text": "base",
+          "start": 16.343,
+          "end": 16.603
+        },
+        {
+          "text": "f,",
+          "start": 17.003,
+          "end": 17.043
+        },
+        {
+          "text": "la",
+          "start": 17.343,
+          "end": 17.403
+        },
+        {
+          "text": "focale,",
+          "start": 17.443,
+          "end": 17.843
+        }
+      ]
+    },
+    {
+      "start": 18.223,
+      "end": 21.003,
+      "text": "e altezza y piccolo, la posizione sull'immagine.",
+      "words": [
+        {
+          "text": "e",
+          "start": 18.223,
+          "end": 18.263
+        },
+        {
+          "text": "altezza",
+          "start": 18.323,
+          "end": 18.683
+        },
+        {
+          "text": "y",
+          "start": 19.103,
+          "end": 19.143
+        },
+        {
+          "text": "piccolo,",
+          "start": 19.343,
+          "end": 19.723
+        },
+        {
+          "text": "la",
+          "start": 19.903,
+          "end": 19.963
+        },
+        {
+          "text": "posizione",
+          "start": 20.003,
+          "end": 20.403
+        },
+        {
+          "text": "sull'immagine.",
+          "start": 20.443,
+          "end": 21.003
+        }
+      ]
+    },
+    {
+      "start": 21.763,
+      "end": 23.844,
+      "text": "Hanno gli stessi angoli, quindi sono simili.",
+      "words": [
+        {
+          "text": "Hanno",
+          "start": 21.763,
+          "end": 21.943
+        },
+        {
+          "text": "gli",
+          "start": 21.963,
+          "end": 22.063
+        },
+        {
+          "text": "stessi",
+          "start": 22.103,
+          "end": 22.303
+        },
+        {
+          "text": "angoli,",
+          "start": 22.383,
+          "end": 22.684
+        },
+        {
+          "text": "quindi",
+          "start": 22.884,
+          "end": 23.144
+        },
+        {
+          "text": "sono",
+          "start": 23.324,
+          "end": 23.484
+        },
+        {
+          "text": "simili.",
+          "start": 23.544,
+          "end": 23.844
+        }
+      ]
+    },
+    {
+      "start": 24.504,
+      "end": 26.084,
+      "text": "Allora i lati sono in proporzione:",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 24.504,
+          "end": 24.744
+        },
+        {
+          "text": "i",
+          "start": 24.864,
+          "end": 24.904
+        },
+        {
+          "text": "lati",
+          "start": 24.944,
+          "end": 25.184
+        },
+        {
+          "text": "sono",
+          "start": 25.224,
+          "end": 25.364
+        },
+        {
+          "text": "in",
+          "start": 25.384,
+          "end": 25.444
+        },
+        {
+          "text": "proporzione:",
+          "start": 25.464,
+          "end": 26.084
+        }
+      ]
+    },
+    {
+      "start": 26.824,
+      "end": 30.045,
+      "text": "y piccolo su f è uguale a Y grande su Z.",
+      "words": [
+        {
+          "text": "y",
+          "start": 26.824,
+          "end": 26.864
+        },
+        {
+          "text": "piccolo",
+          "start": 27.064,
+          "end": 27.464
+        },
+        {
+          "text": "su",
+          "start": 27.524,
+          "end": 27.624
+        },
+        {
+          "text": "f",
+          "start": 27.884,
+          "end": 27.924
+        },
+        {
+          "text": "è",
+          "start": 28.324,
+          "end": 28.364
+        },
+        {
+          "text": "uguale",
+          "start": 28.384,
+          "end": 28.624
+        },
+        {
+          "text": "a",
+          "start": 28.664,
+          "end": 28.704
+        },
+        {
+          "text": "Y",
+          "start": 28.985,
+          "end": 29.025
+        },
+        {
+          "text": "grande",
+          "start": 29.205,
+          "end": 29.565
+        },
+        {
+          "text": "su",
+          "start": 29.805,
+          "end": 29.885
+        },
+        {
+          "text": "Z.",
+          "start": 30.005,
+          "end": 30.045
+        }
+      ]
+    },
+    {
+      "start": 31.185,
+      "end": 34.545,
+      "text": "Da qui la formula più importante della geometria della visione:",
+      "words": [
+        {
+          "text": "Da",
+          "start": 31.185,
+          "end": 31.265
+        },
+        {
+          "text": "qui",
+          "start": 31.365,
+          "end": 31.485
+        },
+        {
+          "text": "la",
+          "start": 31.705,
+          "end": 31.765
+        },
+        {
+          "text": "formula",
+          "start": 31.805,
+          "end": 32.145
+        },
+        {
+          "text": "più",
+          "start": 32.205,
+          "end": 32.285
+        },
+        {
+          "text": "importante",
+          "start": 32.345,
+          "end": 33.085
+        },
+        {
+          "text": "della",
+          "start": 33.245,
+          "end": 33.445
+        },
+        {
+          "text": "geometria",
+          "start": 33.505,
+          "end": 33.925
+        },
+        {
+          "text": "della",
+          "start": 33.945,
+          "end": 34.125
+        },
+        {
+          "text": "visione:",
+          "start": 34.165,
+          "end": 34.545
+        }
+      ]
+    },
+    {
+      "start": 35.366,
+      "end": 37.766,
+      "text": "x uguale f per X fratto Z,",
+      "words": [
+        {
+          "text": "x",
+          "start": 35.366,
+          "end": 35.406
+        },
+        {
+          "text": "uguale",
+          "start": 35.546,
+          "end": 35.966
+        },
+        {
+          "text": "f",
+          "start": 36.426,
+          "end": 36.466
+        },
+        {
+          "text": "per",
+          "start": 36.766,
+          "end": 36.926
+        },
+        {
+          "text": "X",
+          "start": 37.066,
+          "end": 37.106
+        },
+        {
+          "text": "fratto",
+          "start": 37.326,
+          "end": 37.626
+        },
+        {
+          "text": "Z,",
+          "start": 37.726,
+          "end": 37.766
+        }
+      ]
+    },
+    {
+      "start": 38.366,
+      "end": 39.226,
+      "text": "e lo stesso per y.",
+      "words": [
+        {
+          "text": "e",
+          "start": 38.366,
+          "end": 38.406
+        },
+        {
+          "text": "lo",
+          "start": 38.446,
+          "end": 38.506
+        },
+        {
+          "text": "stesso",
+          "start": 38.546,
+          "end": 38.806
+        },
+        {
+          "text": "per",
+          "start": 38.866,
+          "end": 38.966
+        },
+        {
+          "text": "y.",
+          "start": 39.186,
+          "end": 39.226
+        }
+      ]
+    },
+    {
+      "start": 40.306,
+      "end": 40.846,
+      "text": "Un dettaglio.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 40.306,
+          "end": 40.386
+        },
+        {
+          "text": "dettaglio.",
+          "start": 40.426,
+          "end": 40.846
+        }
+      ]
+    },
+    {
+      "start": 41.406,
+      "end": 46.207,
+      "text": "Sul piano vero, dietro il foro, l'immagine è capovolta e comparirebbe un segno meno.",
+      "words": [
+        {
+          "text": "Sul",
+          "start": 41.406,
+          "end": 41.566
+        },
+        {
+          "text": "piano",
+          "start": 41.627,
+          "end": 41.867
+        },
+        {
+          "text": "vero,",
+          "start": 41.907,
+          "end": 42.227
+        },
+        {
+          "text": "dietro",
+          "start": 42.507,
+          "end": 42.727
+        },
+        {
+          "text": "il",
+          "start": 42.787,
+          "end": 42.847
+        },
+        {
+          "text": "foro,",
+          "start": 42.907,
+          "end": 43.227
+        },
+        {
+          "text": "l'immagine",
+          "start": 43.367,
+          "end": 43.767
+        },
+        {
+          "text": "è",
+          "start": 43.807,
+          "end": 43.847
+        },
+        {
+          "text": "capovolta",
+          "start": 43.887,
+          "end": 44.507
+        },
+        {
+          "text": "e",
+          "start": 44.747,
+          "end": 44.787
+        },
+        {
+          "text": "comparirebbe",
+          "start": 44.887,
+          "end": 45.427
+        },
+        {
+          "text": "un",
+          "start": 45.487,
+          "end": 45.567
+        },
+        {
+          "text": "segno",
+          "start": 45.627,
+          "end": 45.867
+        },
+        {
+          "text": "meno.",
+          "start": 45.907,
+          "end": 46.207
+        }
+      ]
+    },
+    {
+      "start": 46.727,
+      "end": 49.648,
+      "text": "Per comodità usiamo un piano virtuale davanti al foro,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 46.727,
+          "end": 46.847
+        },
+        {
+          "text": "comodità",
+          "start": 46.887,
+          "end": 47.247
+        },
+        {
+          "text": "usiamo",
+          "start": 47.427,
+          "end": 47.667
+        },
+        {
+          "text": "un",
+          "start": 47.707,
+          "end": 47.747
+        },
+        {
+          "text": "piano",
+          "start": 47.767,
+          "end": 47.987
+        },
+        {
+          "text": "virtuale",
+          "start": 48.128,
+          "end": 48.728
+        },
+        {
+          "text": "davanti",
+          "start": 48.908,
+          "end": 49.228
+        },
+        {
+          "text": "al",
+          "start": 49.268,
+          "end": 49.328
+        },
+        {
+          "text": "foro,",
+          "start": 49.388,
+          "end": 49.648
+        }
+      ]
+    },
+    {
+      "start": 49.908,
+      "end": 50.848,
+      "text": "e il segno sparisce.",
+      "words": [
+        {
+          "text": "e",
+          "start": 49.908,
+          "end": 49.948
+        },
+        {
+          "text": "il",
+          "start": 50.068,
+          "end": 50.148
+        },
+        {
+          "text": "segno",
+          "start": 50.188,
+          "end": 50.388
+        },
+        {
+          "text": "sparisce.",
+          "start": 50.408,
+          "end": 50.848
+        }
+      ]
+    },
+    {
+      "start": 51.428,
+      "end": 53.168,
+      "text": "È la convenzione di quasi tutti i software.",
+      "words": [
+        {
+          "text": "È",
+          "start": 51.428,
+          "end": 51.468
+        },
+        {
+          "text": "la",
+          "start": 51.508,
+          "end": 51.568
+        },
+        {
+          "text": "convenzione",
+          "start": 51.608,
+          "end": 52.048
+        },
+        {
+          "text": "di",
+          "start": 52.088,
+          "end": 52.128
+        },
+        {
+          "text": "quasi",
+          "start": 52.168,
+          "end": 52.388
+        },
+        {
+          "text": "tutti",
+          "start": 52.428,
+          "end": 52.648
+        },
+        {
+          "text": "i",
+          "start": 52.688,
+          "end": 52.728
+        },
+        {
+          "text": "software.",
+          "start": 52.748,
+          "end": 53.168
+        }
+      ]
+    },
+    {
+      "start": 54.128,
+      "end": 54.629,
+      "text": "Un esempio.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 54.128,
+          "end": 54.228
+        },
+        {
+          "text": "esempio.",
+          "start": 54.268,
+          "end": 54.629
+        }
+      ]
+    },
+    {
+      "start": 55.349,
+      "end": 58.629,
+      "text": "Una persona alta un metro e ottanta, a dieci metri,",
+      "words": [
+        {
+          "text": "Una",
+          "start": 55.349,
+          "end": 55.469
+        },
+        {
+          "text": "persona",
+          "start": 55.489,
+          "end": 55.789
+        },
+        {
+          "text": "alta",
+          "start": 55.949,
+          "end": 56.209
+        },
+        {
+          "text": "un",
+          "start": 56.369,
+          "end": 56.469
+        },
+        {
+          "text": "metro",
+          "start": 56.529,
+          "end": 56.789
+        },
+        {
+          "text": "e",
+          "start": 56.809,
+          "end": 56.849
+        },
+        {
+          "text": "ottanta,",
+          "start": 56.889,
+          "end": 57.389
+        },
+        {
+          "text": "a",
+          "start": 57.729,
+          "end": 57.769
+        },
+        {
+          "text": "dieci",
+          "start": 57.889,
+          "end": 58.209
+        },
+        {
+          "text": "metri,",
+          "start": 58.269,
+          "end": 58.629
+        }
+      ]
+    },
+    {
+      "start": 58.929,
+      "end": 63.35,
+      "text": "con focale cinquanta millimetri: sul sensore è alta nove millimetri.",
+      "words": [
+        {
+          "text": "con",
+          "start": 58.929,
+          "end": 59.069
+        },
+        {
+          "text": "focale",
+          "start": 59.089,
+          "end": 59.449
+        },
+        {
+          "text": "cinquanta",
+          "start": 59.549,
+          "end": 60.069
+        },
+        {
+          "text": "millimetri:",
+          "start": 60.109,
+          "end": 60.629
+        },
+        {
+          "text": "sul",
+          "start": 61.11,
+          "end": 61.27
+        },
+        {
+          "text": "sensore",
+          "start": 61.33,
+          "end": 61.81
+        },
+        {
+          "text": "è",
+          "start": 61.95,
+          "end": 61.99
+        },
+        {
+          "text": "alta",
+          "start": 62.01,
+          "end": 62.21
+        },
+        {
+          "text": "nove",
+          "start": 62.49,
+          "end": 62.75
+        },
+        {
+          "text": "millimetri.",
+          "start": 62.81,
+          "end": 63.35
+        }
+      ]
+    },
+    {
+      "start": 63.85,
+      "end": 67.19,
+      "text": "I metri si semplificano, e il risultato ha l'unità della focale.",
+      "words": [
+        {
+          "text": "I",
+          "start": 63.85,
+          "end": 63.89
+        },
+        {
+          "text": "metri",
+          "start": 63.93,
+          "end": 64.15
+        },
+        {
+          "text": "si",
+          "start": 64.27,
+          "end": 64.33
+        },
+        {
+          "text": "semplificano,",
+          "start": 64.39,
+          "end": 65.11
+        },
+        {
+          "text": "e",
+          "start": 65.29,
+          "end": 65.33000000000001
+        },
+        {
+          "text": "il",
+          "start": 65.39,
+          "end": 65.45
+        },
+        {
+          "text": "risultato",
+          "start": 65.49,
+          "end": 65.97
+        },
+        {
+          "text": "ha",
+          "start": 65.99,
+          "end": 66.03
+        },
+        {
+          "text": "l'unità",
+          "start": 66.09,
+          "end": 66.43
+        },
+        {
+          "text": "della",
+          "start": 66.65,
+          "end": 66.83
+        },
+        {
+          "text": "focale.",
+          "start": 66.85,
+          "end": 67.19
+        }
+      ]
+    }
+  ]
+}

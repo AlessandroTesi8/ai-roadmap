@@ -1,0 +1,804 @@
+{
+  "duration": 53.63,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.04,
+      "text": "Passiamo alle immagini.",
+      "words": [
+        {
+          "text": "Passiamo",
+          "start": 0.02,
+          "end": 0.32
+        },
+        {
+          "text": "alle",
+          "start": 0.36,
+          "end": 0.52
+        },
+        {
+          "text": "immagini.",
+          "start": 0.56,
+          "end": 1.04
+        }
+      ]
+    },
+    {
+      "start": 1.48,
+      "end": 6.141,
+      "text": "La formula è la stessa, con due frequenze: u in orizzontale e v in verticale.",
+      "words": [
+        {
+          "text": "La",
+          "start": 1.48,
+          "end": 1.54
+        },
+        {
+          "text": "formula",
+          "start": 1.58,
+          "end": 1.88
+        },
+        {
+          "text": "è",
+          "start": 1.92,
+          "end": 1.96
+        },
+        {
+          "text": "la",
+          "start": 1.98,
+          "end": 2.04
+        },
+        {
+          "text": "stessa,",
+          "start": 2.1,
+          "end": 2.5
+        },
+        {
+          "text": "con",
+          "start": 2.781,
+          "end": 2.881
+        },
+        {
+          "text": "due",
+          "start": 2.901,
+          "end": 3.001
+        },
+        {
+          "text": "frequenze:",
+          "start": 3.041,
+          "end": 3.541
+        },
+        {
+          "text": "u",
+          "start": 3.961,
+          "end": 4.001
+        },
+        {
+          "text": "in",
+          "start": 4.161,
+          "end": 4.221
+        },
+        {
+          "text": "orizzontale",
+          "start": 4.261,
+          "end": 4.901
+        },
+        {
+          "text": "e",
+          "start": 5.121,
+          "end": 5.1610000000000005
+        },
+        {
+          "text": "v",
+          "start": 5.281,
+          "end": 5.321
+        },
+        {
+          "text": "in",
+          "start": 5.461,
+          "end": 5.541
+        },
+        {
+          "text": "verticale.",
+          "start": 5.581,
+          "end": 6.141
+        }
+      ]
+    },
+    {
+      "start": 6.661,
+      "end": 9.502,
+      "text": "Lo spettro si disegna spostando la frequenza zero al centro.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 6.661,
+          "end": 6.741
+        },
+        {
+          "text": "spettro",
+          "start": 6.781,
+          "end": 7.141
+        },
+        {
+          "text": "si",
+          "start": 7.181,
+          "end": 7.261
+        },
+        {
+          "text": "disegna",
+          "start": 7.301,
+          "end": 7.601
+        },
+        {
+          "text": "spostando",
+          "start": 7.641,
+          "end": 8.081
+        },
+        {
+          "text": "la",
+          "start": 8.122,
+          "end": 8.162
+        },
+        {
+          "text": "frequenza",
+          "start": 8.202,
+          "end": 8.582
+        },
+        {
+          "text": "zero",
+          "start": 8.702,
+          "end": 8.922
+        },
+        {
+          "text": "al",
+          "start": 8.942,
+          "end": 9.042
+        },
+        {
+          "text": "centro.",
+          "start": 9.102,
+          "end": 9.502
+        }
+      ]
+    },
+    {
+      "start": 9.942,
+      "end": 12.402,
+      "text": "In Python lo fa la funzione fftshift.",
+      "words": [
+        {
+          "text": "In",
+          "start": 9.942,
+          "end": 10.002
+        },
+        {
+          "text": "Python",
+          "start": 10.062,
+          "end": 10.362
+        },
+        {
+          "text": "lo",
+          "start": 10.422,
+          "end": 10.482
+        },
+        {
+          "text": "fa",
+          "start": 10.522,
+          "end": 10.582
+        },
+        {
+          "text": "la",
+          "start": 10.642,
+          "end": 10.682
+        },
+        {
+          "text": "funzione",
+          "start": 10.722,
+          "end": 11.142
+        },
+        {
+          "text": "fftshift.",
+          "start": 11.482,
+          "end": 12.402
+        }
+      ]
+    },
+    {
+      "start": 13.302,
+      "end": 14.263,
+      "text": "Al centro c'è il DC,",
+      "words": [
+        {
+          "text": "Al",
+          "start": 13.302,
+          "end": 13.402
+        },
+        {
+          "text": "centro",
+          "start": 13.462,
+          "end": 13.743
+        },
+        {
+          "text": "c'è",
+          "start": 13.783,
+          "end": 13.883
+        },
+        {
+          "text": "il",
+          "start": 13.923,
+          "end": 14.003
+        },
+        {
+          "text": "DC,",
+          "start": 14.063,
+          "end": 14.263
+        }
+      ]
+    },
+    {
+      "start": 14.883,
+      "end": 15.843,
+      "text": "la luminosità media.",
+      "words": [
+        {
+          "text": "la",
+          "start": 14.883,
+          "end": 14.943
+        },
+        {
+          "text": "luminosità",
+          "start": 15.003,
+          "end": 15.483
+        },
+        {
+          "text": "media.",
+          "start": 15.563,
+          "end": 15.843
+        }
+      ]
+    },
+    {
+      "start": 16.563,
+      "end": 19.004,
+      "text": "Allontanandoti dal centro, la frequenza aumenta.",
+      "words": [
+        {
+          "text": "Allontanandoti",
+          "start": 16.563,
+          "end": 17.203
+        },
+        {
+          "text": "dal",
+          "start": 17.243,
+          "end": 17.363
+        },
+        {
+          "text": "centro,",
+          "start": 17.423,
+          "end": 17.843
+        },
+        {
+          "text": "la",
+          "start": 18.003,
+          "end": 18.063
+        },
+        {
+          "text": "frequenza",
+          "start": 18.083,
+          "end": 18.503
+        },
+        {
+          "text": "aumenta.",
+          "start": 18.563,
+          "end": 19.004
+        }
+      ]
+    },
+    {
+      "start": 19.684,
+      "end": 22.084,
+      "text": "E la direzione dice lungo quale asse varia l'onda.",
+      "words": [
+        {
+          "text": "E",
+          "start": 19.684,
+          "end": 19.724
+        },
+        {
+          "text": "la",
+          "start": 19.804,
+          "end": 19.864
+        },
+        {
+          "text": "direzione",
+          "start": 19.904,
+          "end": 20.324
+        },
+        {
+          "text": "dice",
+          "start": 20.364,
+          "end": 20.544
+        },
+        {
+          "text": "lungo",
+          "start": 20.624,
+          "end": 20.844
+        },
+        {
+          "text": "quale",
+          "start": 20.944,
+          "end": 21.224
+        },
+        {
+          "text": "asse",
+          "start": 21.284,
+          "end": 21.524
+        },
+        {
+          "text": "varia",
+          "start": 21.564,
+          "end": 21.744
+        },
+        {
+          "text": "l'onda.",
+          "start": 21.784,
+          "end": 22.084
+        }
+      ]
+    },
+    {
+      "start": 22.864,
+      "end": 27.465,
+      "text": "Due punti sull'asse orizzontale sono strisce verticali, perché la luce cambia andando a destra.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 22.864,
+          "end": 22.984
+        },
+        {
+          "text": "punti",
+          "start": 23.004,
+          "end": 23.224
+        },
+        {
+          "text": "sull'asse",
+          "start": 23.264,
+          "end": 23.544
+        },
+        {
+          "text": "orizzontale",
+          "start": 23.584,
+          "end": 24.164
+        },
+        {
+          "text": "sono",
+          "start": 24.224,
+          "end": 24.405
+        },
+        {
+          "text": "strisce",
+          "start": 24.465,
+          "end": 24.825
+        },
+        {
+          "text": "verticali,",
+          "start": 24.845,
+          "end": 25.445
+        },
+        {
+          "text": "perché",
+          "start": 25.785,
+          "end": 26.005
+        },
+        {
+          "text": "la",
+          "start": 26.045,
+          "end": 26.105
+        },
+        {
+          "text": "luce",
+          "start": 26.125,
+          "end": 26.325
+        },
+        {
+          "text": "cambia",
+          "start": 26.385,
+          "end": 26.685
+        },
+        {
+          "text": "andando",
+          "start": 26.725,
+          "end": 26.985
+        },
+        {
+          "text": "a",
+          "start": 27.025,
+          "end": 27.065
+        },
+        {
+          "text": "destra.",
+          "start": 27.105,
+          "end": 27.465
+        }
+      ]
+    },
+    {
+      "start": 28.125,
+      "end": 32.486,
+      "text": "Due punti lontani, in verticale, sono strisce orizzontali molto fitte.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 28.125,
+          "end": 28.245
+        },
+        {
+          "text": "punti",
+          "start": 28.265,
+          "end": 28.505
+        },
+        {
+          "text": "lontani,",
+          "start": 28.545,
+          "end": 29.065
+        },
+        {
+          "text": "in",
+          "start": 29.305,
+          "end": 29.385
+        },
+        {
+          "text": "verticale,",
+          "start": 29.405,
+          "end": 29.986
+        },
+        {
+          "text": "sono",
+          "start": 30.266,
+          "end": 30.426
+        },
+        {
+          "text": "strisce",
+          "start": 30.486,
+          "end": 30.846
+        },
+        {
+          "text": "orizzontali",
+          "start": 30.906,
+          "end": 31.486
+        },
+        {
+          "text": "molto",
+          "start": 31.906,
+          "end": 32.166
+        },
+        {
+          "text": "fitte.",
+          "start": 32.206,
+          "end": 32.486
+        }
+      ]
+    },
+    {
+      "start": 33.086,
+      "end": 34.106,
+      "text": "È un classico tranello.",
+      "words": [
+        {
+          "text": "È",
+          "start": 33.086,
+          "end": 33.126
+        },
+        {
+          "text": "un",
+          "start": 33.226,
+          "end": 33.286
+        },
+        {
+          "text": "classico",
+          "start": 33.306,
+          "end": 33.646
+        },
+        {
+          "text": "tranello.",
+          "start": 33.686,
+          "end": 34.106
+        }
+      ]
+    },
+    {
+      "start": 34.786,
+      "end": 38.007,
+      "text": "I punti sono sempre a coppie simmetriche, perché l'immagine è reale.",
+      "words": [
+        {
+          "text": "I",
+          "start": 34.786,
+          "end": 34.826
+        },
+        {
+          "text": "punti",
+          "start": 34.846,
+          "end": 35.067
+        },
+        {
+          "text": "sono",
+          "start": 35.107,
+          "end": 35.267
+        },
+        {
+          "text": "sempre",
+          "start": 35.327,
+          "end": 35.587
+        },
+        {
+          "text": "a",
+          "start": 35.607,
+          "end": 35.647
+        },
+        {
+          "text": "coppie",
+          "start": 35.687,
+          "end": 35.967
+        },
+        {
+          "text": "simmetriche,",
+          "start": 36.007,
+          "end": 36.647
+        },
+        {
+          "text": "perché",
+          "start": 36.687,
+          "end": 36.947
+        },
+        {
+          "text": "l'immagine",
+          "start": 36.987,
+          "end": 37.447
+        },
+        {
+          "text": "è",
+          "start": 37.507,
+          "end": 37.547
+        },
+        {
+          "text": "reale.",
+          "start": 37.627,
+          "end": 38.007
+        }
+      ]
+    },
+    {
+      "start": 38.727,
+      "end": 42.208,
+      "text": "Un esempio minuscolo: l'immagine uno, due, tre, quattro.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 38.727,
+          "end": 38.807
+        },
+        {
+          "text": "esempio",
+          "start": 38.847,
+          "end": 39.147
+        },
+        {
+          "text": "minuscolo:",
+          "start": 39.187,
+          "end": 39.647
+        },
+        {
+          "text": "l'immagine",
+          "start": 40.127,
+          "end": 40.588
+        },
+        {
+          "text": "uno,",
+          "start": 40.868,
+          "end": 41.068
+        },
+        {
+          "text": "due,",
+          "start": 41.228,
+          "end": 41.448
+        },
+        {
+          "text": "tre,",
+          "start": 41.568,
+          "end": 41.688
+        },
+        {
+          "text": "quattro.",
+          "start": 41.848,
+          "end": 42.208
+        }
+      ]
+    },
+    {
+      "start": 42.928,
+      "end": 44.528,
+      "text": "Il DC è la somma, dieci.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 42.928,
+          "end": 43.008
+        },
+        {
+          "text": "DC",
+          "start": 43.028,
+          "end": 43.168
+        },
+        {
+          "text": "è",
+          "start": 43.428,
+          "end": 43.468
+        },
+        {
+          "text": "la",
+          "start": 43.508,
+          "end": 43.568
+        },
+        {
+          "text": "somma,",
+          "start": 43.608,
+          "end": 43.868
+        },
+        {
+          "text": "dieci.",
+          "start": 44.248,
+          "end": 44.528
+        }
+      ]
+    },
+    {
+      "start": 45.288,
+      "end": 47.049,
+      "text": "La variazione orizzontale dà meno due.",
+      "words": [
+        {
+          "text": "La",
+          "start": 45.288,
+          "end": 45.368
+        },
+        {
+          "text": "variazione",
+          "start": 45.428,
+          "end": 45.869
+        },
+        {
+          "text": "orizzontale",
+          "start": 45.909,
+          "end": 46.429
+        },
+        {
+          "text": "dà",
+          "start": 46.489,
+          "end": 46.549
+        },
+        {
+          "text": "meno",
+          "start": 46.649,
+          "end": 46.809
+        },
+        {
+          "text": "due.",
+          "start": 46.869,
+          "end": 47.049
+        }
+      ]
+    },
+    {
+      "start": 47.629,
+      "end": 51.47,
+      "text": "Quella verticale dà meno quattro, più grande, perché fra le righe cambia di più.",
+      "words": [
+        {
+          "text": "Quella",
+          "start": 47.629,
+          "end": 47.809
+        },
+        {
+          "text": "verticale",
+          "start": 47.829,
+          "end": 48.309
+        },
+        {
+          "text": "dà",
+          "start": 48.349,
+          "end": 48.409
+        },
+        {
+          "text": "meno",
+          "start": 48.609,
+          "end": 48.769
+        },
+        {
+          "text": "quattro,",
+          "start": 48.809,
+          "end": 49.209
+        },
+        {
+          "text": "più",
+          "start": 49.549,
+          "end": 49.669
+        },
+        {
+          "text": "grande,",
+          "start": 49.769,
+          "end": 50.149
+        },
+        {
+          "text": "perché",
+          "start": 50.189,
+          "end": 50.409
+        },
+        {
+          "text": "fra",
+          "start": 50.489,
+          "end": 50.589
+        },
+        {
+          "text": "le",
+          "start": 50.649,
+          "end": 50.709
+        },
+        {
+          "text": "righe",
+          "start": 50.749,
+          "end": 50.949
+        },
+        {
+          "text": "cambia",
+          "start": 50.989,
+          "end": 51.229
+        },
+        {
+          "text": "di",
+          "start": 51.27,
+          "end": 51.33
+        },
+        {
+          "text": "più.",
+          "start": 51.37,
+          "end": 51.47
+        }
+      ]
+    },
+    {
+      "start": 52.17,
+      "end": 53.13,
+      "text": "E la scacchiera dà zero.",
+      "words": [
+        {
+          "text": "E",
+          "start": 52.17,
+          "end": 52.21
+        },
+        {
+          "text": "la",
+          "start": 52.25,
+          "end": 52.31
+        },
+        {
+          "text": "scacchiera",
+          "start": 52.35,
+          "end": 52.73
+        },
+        {
+          "text": "dà",
+          "start": 52.77,
+          "end": 52.83
+        },
+        {
+          "text": "zero.",
+          "start": 52.91,
+          "end": 53.13
+        }
+      ]
+    }
+  ]
+}

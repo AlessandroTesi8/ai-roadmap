@@ -1,0 +1,752 @@
+{
+  "duration": 50.442,
+  "segments": [
+    {
+      "start": 0.277,
+      "end": 1.457,
+      "text": "Resta la domanda più scomoda:",
+      "words": [
+        {
+          "text": "Resta",
+          "start": 0.277,
+          "end": 0.497
+        },
+        {
+          "text": "la",
+          "start": 0.537,
+          "end": 0.597
+        },
+        {
+          "text": "domanda",
+          "start": 0.617,
+          "end": 0.877
+        },
+        {
+          "text": "più",
+          "start": 0.917,
+          "end": 0.997
+        },
+        {
+          "text": "scomoda:",
+          "start": 1.037,
+          "end": 1.457
+        }
+      ]
+    },
+    {
+      "start": 2.057,
+      "end": 3.338,
+      "text": "di chi è quel testo?",
+      "words": [
+        {
+          "text": "di",
+          "start": 2.057,
+          "end": 2.137
+        },
+        {
+          "text": "chi",
+          "start": 2.217,
+          "end": 2.357
+        },
+        {
+          "text": "è",
+          "start": 2.477,
+          "end": 2.517
+        },
+        {
+          "text": "quel",
+          "start": 2.658,
+          "end": 2.858
+        },
+        {
+          "text": "testo?",
+          "start": 2.958,
+          "end": 3.338
+        }
+      ]
+    },
+    {
+      "start": 4.278,
+      "end": 5.558,
+      "text": "Molto è protetto da copyright.",
+      "words": [
+        {
+          "text": "Molto",
+          "start": 4.278,
+          "end": 4.498
+        },
+        {
+          "text": "è",
+          "start": 4.538,
+          "end": 4.578
+        },
+        {
+          "text": "protetto",
+          "start": 4.598,
+          "end": 4.938
+        },
+        {
+          "text": "da",
+          "start": 4.978,
+          "end": 5.038
+        },
+        {
+          "text": "copyright.",
+          "start": 5.078,
+          "end": 5.558
+        }
+      ]
+    },
+    {
+      "start": 6.098,
+      "end": 9.238,
+      "text": "Le slide riportano alcune cause: in una, negli Stati Uniti,",
+      "words": [
+        {
+          "text": "Le",
+          "start": 6.098,
+          "end": 6.158
+        },
+        {
+          "text": "slide",
+          "start": 6.218,
+          "end": 6.518
+        },
+        {
+          "text": "riportano",
+          "start": 6.578,
+          "end": 6.958
+        },
+        {
+          "text": "alcune",
+          "start": 7.018,
+          "end": 7.258
+        },
+        {
+          "text": "cause:",
+          "start": 7.298,
+          "end": 7.618
+        },
+        {
+          "text": "in",
+          "start": 8.138,
+          "end": 8.218
+        },
+        {
+          "text": "una,",
+          "start": 8.278,
+          "end": 8.458
+        },
+        {
+          "text": "negli",
+          "start": 8.538,
+          "end": 8.738
+        },
+        {
+          "text": "Stati",
+          "start": 8.758,
+          "end": 8.938
+        },
+        {
+          "text": "Uniti,",
+          "start": 8.978,
+          "end": 9.238
+        }
+      ]
+    },
+    {
+      "start": 9.478,
+      "end": 14.099,
+      "text": "addestrare su libri è stato ritenuto lecito, ma scaricarli da siti pirata no.",
+      "words": [
+        {
+          "text": "addestrare",
+          "start": 9.478,
+          "end": 9.998
+        },
+        {
+          "text": "su",
+          "start": 10.058,
+          "end": 10.158
+        },
+        {
+          "text": "libri",
+          "start": 10.238,
+          "end": 10.558
+        },
+        {
+          "text": "è",
+          "start": 10.678,
+          "end": 10.718
+        },
+        {
+          "text": "stato",
+          "start": 10.798,
+          "end": 11.018
+        },
+        {
+          "text": "ritenuto",
+          "start": 11.078,
+          "end": 11.438
+        },
+        {
+          "text": "lecito,",
+          "start": 11.478,
+          "end": 11.838
+        },
+        {
+          "text": "ma",
+          "start": 12.318,
+          "end": 12.378
+        },
+        {
+          "text": "scaricarli",
+          "start": 12.518,
+          "end": 13.118
+        },
+        {
+          "text": "da",
+          "start": 13.178,
+          "end": 13.239
+        },
+        {
+          "text": "siti",
+          "start": 13.299,
+          "end": 13.519
+        },
+        {
+          "text": "pirata",
+          "start": 13.559,
+          "end": 13.899
+        },
+        {
+          "text": "no.",
+          "start": 13.999,
+          "end": 14.099
+        }
+      ]
+    },
+    {
+      "start": 14.959,
+      "end": 19.519,
+      "text": "In un'altra, in Germania, il problema è che il modello ripeteva testi di canzoni quasi",
+      "words": [
+        {
+          "text": "In",
+          "start": 14.959,
+          "end": 15.039
+        },
+        {
+          "text": "un'altra,",
+          "start": 15.059,
+          "end": 15.439
+        },
+        {
+          "text": "in",
+          "start": 15.499,
+          "end": 15.539
+        },
+        {
+          "text": "Germania,",
+          "start": 15.579,
+          "end": 16.059
+        },
+        {
+          "text": "il",
+          "start": 16.519,
+          "end": 16.619
+        },
+        {
+          "text": "problema",
+          "start": 16.639,
+          "end": 16.959
+        },
+        {
+          "text": "è",
+          "start": 16.999,
+          "end": 17.039
+        },
+        {
+          "text": "che",
+          "start": 17.039,
+          "end": 17.139
+        },
+        {
+          "text": "il",
+          "start": 17.159,
+          "end": 17.219
+        },
+        {
+          "text": "modello",
+          "start": 17.259,
+          "end": 17.579
+        },
+        {
+          "text": "ripeteva",
+          "start": 17.679,
+          "end": 18.059
+        },
+        {
+          "text": "testi",
+          "start": 18.159,
+          "end": 18.459
+        },
+        {
+          "text": "di",
+          "start": 18.499,
+          "end": 18.559
+        },
+        {
+          "text": "canzoni",
+          "start": 18.619,
+          "end": 19.079
+        },
+        {
+          "text": "quasi",
+          "start": 19.179,
+          "end": 19.519
+        }
+      ]
+    },
+    {
+      "start": 19.599,
+      "end": 20.479,
+      "text": "parola per parola.",
+      "words": [
+        {
+          "text": "parola",
+          "start": 19.599,
+          "end": 19.919
+        },
+        {
+          "text": "per",
+          "start": 19.959,
+          "end": 20.079
+        },
+        {
+          "text": "parola.",
+          "start": 20.119,
+          "end": 20.479
+        }
+      ]
+    },
+    {
+      "start": 21.119,
+      "end": 23.72,
+      "text": "Imparare è una cosa, ricopiare un'altra.",
+      "words": [
+        {
+          "text": "Imparare",
+          "start": 21.119,
+          "end": 21.619
+        },
+        {
+          "text": "è",
+          "start": 21.679,
+          "end": 21.719
+        },
+        {
+          "text": "una",
+          "start": 21.759,
+          "end": 21.879
+        },
+        {
+          "text": "cosa,",
+          "start": 21.919,
+          "end": 22.239
+        },
+        {
+          "text": "ricopiare",
+          "start": 22.699,
+          "end": 23.239
+        },
+        {
+          "text": "un'altra.",
+          "start": 23.279,
+          "end": 23.72
+        }
+      ]
+    },
+    {
+      "start": 24.52,
+      "end": 27.62,
+      "text": "Sono questioni in movimento, e cambiano da paese a paese.",
+      "words": [
+        {
+          "text": "Sono",
+          "start": 24.52,
+          "end": 24.7
+        },
+        {
+          "text": "questioni",
+          "start": 24.78,
+          "end": 25.1
+        },
+        {
+          "text": "in",
+          "start": 25.12,
+          "end": 25.16
+        },
+        {
+          "text": "movimento,",
+          "start": 25.18,
+          "end": 25.68
+        },
+        {
+          "text": "e",
+          "start": 26.2,
+          "end": 26.24
+        },
+        {
+          "text": "cambiano",
+          "start": 26.36,
+          "end": 26.7
+        },
+        {
+          "text": "da",
+          "start": 26.74,
+          "end": 26.8
+        },
+        {
+          "text": "paese",
+          "start": 26.86,
+          "end": 27.14
+        },
+        {
+          "text": "a",
+          "start": 27.18,
+          "end": 27.22
+        },
+        {
+          "text": "paese.",
+          "start": 27.26,
+          "end": 27.62
+        }
+      ]
+    },
+    {
+      "start": 28.38,
+      "end": 32.0,
+      "text": "C'è la privacy: numeri di telefono che nessun filtro ha visto.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 28.38,
+          "end": 28.48
+        },
+        {
+          "text": "la",
+          "start": 28.52,
+          "end": 28.58
+        },
+        {
+          "text": "privacy:",
+          "start": 28.62,
+          "end": 29.08
+        },
+        {
+          "text": "numeri",
+          "start": 29.7,
+          "end": 29.98
+        },
+        {
+          "text": "di",
+          "start": 30.02,
+          "end": 30.08
+        },
+        {
+          "text": "telefono",
+          "start": 30.12,
+          "end": 30.56
+        },
+        {
+          "text": "che",
+          "start": 30.62,
+          "end": 30.7
+        },
+        {
+          "text": "nessun",
+          "start": 30.8,
+          "end": 31.14
+        },
+        {
+          "text": "filtro",
+          "start": 31.18,
+          "end": 31.46
+        },
+        {
+          "text": "ha",
+          "start": 31.48,
+          "end": 31.54
+        },
+        {
+          "text": "visto.",
+          "start": 31.64,
+          "end": 32.0
+        }
+      ]
+    },
+    {
+      "start": 32.7,
+      "end": 34.22,
+      "text": "C'è chi non voleva essere raccolto.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 32.7,
+          "end": 32.78
+        },
+        {
+          "text": "chi",
+          "start": 32.82,
+          "end": 32.9
+        },
+        {
+          "text": "non",
+          "start": 32.98,
+          "end": 33.1
+        },
+        {
+          "text": "voleva",
+          "start": 33.14,
+          "end": 33.38
+        },
+        {
+          "text": "essere",
+          "start": 33.44,
+          "end": 33.72
+        },
+        {
+          "text": "raccolto.",
+          "start": 33.76,
+          "end": 34.22
+        }
+      ]
+    },
+    {
+      "start": 34.961,
+      "end": 39.181,
+      "text": "E c'è lo squilibrio: alcune parti del mondo scrivono molto più di altre sul web,",
+      "words": [
+        {
+          "text": "E",
+          "start": 34.961,
+          "end": 35.001
+        },
+        {
+          "text": "c'è",
+          "start": 35.081,
+          "end": 35.201
+        },
+        {
+          "text": "lo",
+          "start": 35.241,
+          "end": 35.301
+        },
+        {
+          "text": "squilibrio:",
+          "start": 35.341,
+          "end": 35.821
+        },
+        {
+          "text": "alcune",
+          "start": 36.341,
+          "end": 36.601
+        },
+        {
+          "text": "parti",
+          "start": 36.641,
+          "end": 36.861
+        },
+        {
+          "text": "del",
+          "start": 36.901,
+          "end": 37.021
+        },
+        {
+          "text": "mondo",
+          "start": 37.061,
+          "end": 37.301
+        },
+        {
+          "text": "scrivono",
+          "start": 37.361,
+          "end": 37.741
+        },
+        {
+          "text": "molto",
+          "start": 37.861,
+          "end": 38.201
+        },
+        {
+          "text": "più",
+          "start": 38.221,
+          "end": 38.341
+        },
+        {
+          "text": "di",
+          "start": 38.381,
+          "end": 38.441
+        },
+        {
+          "text": "altre",
+          "start": 38.501,
+          "end": 38.741
+        },
+        {
+          "text": "sul",
+          "start": 38.781,
+          "end": 38.941
+        },
+        {
+          "text": "web,",
+          "start": 38.981,
+          "end": 39.181
+        }
+      ]
+    },
+    {
+      "start": 39.641,
+      "end": 41.901,
+      "text": "e il modello eredita il loro punto di vista.",
+      "words": [
+        {
+          "text": "e",
+          "start": 39.641,
+          "end": 39.681
+        },
+        {
+          "text": "il",
+          "start": 39.741,
+          "end": 39.821
+        },
+        {
+          "text": "modello",
+          "start": 39.861,
+          "end": 40.221
+        },
+        {
+          "text": "eredita",
+          "start": 40.361,
+          "end": 40.781
+        },
+        {
+          "text": "il",
+          "start": 40.841,
+          "end": 40.901
+        },
+        {
+          "text": "loro",
+          "start": 40.941,
+          "end": 41.101
+        },
+        {
+          "text": "punto",
+          "start": 41.161,
+          "end": 41.421
+        },
+        {
+          "text": "di",
+          "start": 41.461,
+          "end": 41.521
+        },
+        {
+          "text": "vista.",
+          "start": 41.561,
+          "end": 41.901
+        }
+      ]
+    },
+    {
+      "start": 42.821,
+      "end": 43.941,
+      "text": "Ecco l'essenziale.",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 42.821,
+          "end": 42.961
+        },
+        {
+          "text": "l'essenziale.",
+          "start": 43.321,
+          "end": 43.941
+        }
+      ]
+    },
+    {
+      "start": 44.501,
+      "end": 46.222,
+      "text": "Nel prossimo capitolo facciamo i conti:",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 44.501,
+          "end": 44.621
+        },
+        {
+          "text": "prossimo",
+          "start": 44.661,
+          "end": 45.002
+        },
+        {
+          "text": "capitolo",
+          "start": 45.042,
+          "end": 45.422
+        },
+        {
+          "text": "facciamo",
+          "start": 45.562,
+          "end": 45.842
+        },
+        {
+          "text": "i",
+          "start": 45.882,
+          "end": 45.922
+        },
+        {
+          "text": "conti:",
+          "start": 45.942,
+          "end": 46.222
+        }
+      ]
+    },
+    {
+      "start": 46.782,
+      "end": 49.942,
+      "text": "parametri, memoria, e quanto conviene crescere.",
+      "words": [
+        {
+          "text": "parametri,",
+          "start": 46.782,
+          "end": 47.302
+        },
+        {
+          "text": "memoria,",
+          "start": 47.622,
+          "end": 48.102
+        },
+        {
+          "text": "e",
+          "start": 48.622,
+          "end": 48.662
+        },
+        {
+          "text": "quanto",
+          "start": 48.762,
+          "end": 49.082
+        },
+        {
+          "text": "conviene",
+          "start": 49.122,
+          "end": 49.482
+        },
+        {
+          "text": "crescere.",
+          "start": 49.522,
+          "end": 49.942
+        }
+      ]
+    }
+  ]
+}

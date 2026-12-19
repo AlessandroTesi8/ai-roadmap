@@ -1,0 +1,990 @@
+{
+  "duration": 70.753,
+  "segments": [
+    {
+      "start": 0.909,
+      "end": 3.549,
+      "text": "Nella prospettiva tutti i raggi passano per un punto,",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 0.909,
+          "end": 1.069
+        },
+        {
+          "text": "prospettiva",
+          "start": 1.109,
+          "end": 1.588
+        },
+        {
+          "text": "tutti",
+          "start": 2.008,
+          "end": 2.269
+        },
+        {
+          "text": "i",
+          "start": 2.329,
+          "end": 2.369
+        },
+        {
+          "text": "raggi",
+          "start": 2.368,
+          "end": 2.629
+        },
+        {
+          "text": "passano",
+          "start": 2.669,
+          "end": 2.989
+        },
+        {
+          "text": "per",
+          "start": 3.008,
+          "end": 3.109
+        },
+        {
+          "text": "un",
+          "start": 3.148,
+          "end": 3.209
+        },
+        {
+          "text": "punto,",
+          "start": 3.228,
+          "end": 3.549
+        }
+      ]
+    },
+    {
+      "start": 3.928,
+      "end": 6.008,
+      "text": "quindi la dimensione dipende dalla distanza.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 3.928,
+          "end": 4.129
+        },
+        {
+          "text": "la",
+          "start": 4.288,
+          "end": 4.349
+        },
+        {
+          "text": "dimensione",
+          "start": 4.389,
+          "end": 4.909
+        },
+        {
+          "text": "dipende",
+          "start": 4.948,
+          "end": 5.269
+        },
+        {
+          "text": "dalla",
+          "start": 5.308,
+          "end": 5.489
+        },
+        {
+          "text": "distanza.",
+          "start": 5.508,
+          "end": 6.008
+        }
+      ]
+    },
+    {
+      "start": 6.669,
+      "end": 8.85,
+      "text": "Ma è una scelta, non una legge di natura.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 6.669,
+          "end": 6.728
+        },
+        {
+          "text": "è",
+          "start": 6.868,
+          "end": 6.909
+        },
+        {
+          "text": "una",
+          "start": 6.969,
+          "end": 7.088
+        },
+        {
+          "text": "scelta,",
+          "start": 7.129,
+          "end": 7.508
+        },
+        {
+          "text": "non",
+          "start": 7.849,
+          "end": 7.989
+        },
+        {
+          "text": "una",
+          "start": 8.029,
+          "end": 8.13
+        },
+        {
+          "text": "legge",
+          "start": 8.169,
+          "end": 8.389
+        },
+        {
+          "text": "di",
+          "start": 8.43,
+          "end": 8.49
+        },
+        {
+          "text": "natura.",
+          "start": 8.529,
+          "end": 8.85
+        }
+      ]
+    },
+    {
+      "start": 9.529,
+      "end": 14.21,
+      "text": "Se accettiamo solo i raggi perpendicolari al piano, otteniamo la proiezione ortografica:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 9.529,
+          "end": 9.59
+        },
+        {
+          "text": "accettiamo",
+          "start": 9.609,
+          "end": 9.969
+        },
+        {
+          "text": "solo",
+          "start": 10.09,
+          "end": 10.29
+        },
+        {
+          "text": "i",
+          "start": 10.329,
+          "end": 10.37
+        },
+        {
+          "text": "raggi",
+          "start": 10.389,
+          "end": 10.609
+        },
+        {
+          "text": "perpendicolari",
+          "start": 10.669,
+          "end": 11.43
+        },
+        {
+          "text": "al",
+          "start": 11.469,
+          "end": 11.55
+        },
+        {
+          "text": "piano,",
+          "start": 11.59,
+          "end": 11.93
+        },
+        {
+          "text": "otteniamo",
+          "start": 12.189,
+          "end": 12.59
+        },
+        {
+          "text": "la",
+          "start": 12.65,
+          "end": 12.71
+        },
+        {
+          "text": "proiezione",
+          "start": 12.73,
+          "end": 13.29
+        },
+        {
+          "text": "ortografica:",
+          "start": 13.45,
+          "end": 14.21
+        }
+      ]
+    },
+    {
+      "start": 14.77,
+      "end": 16.31,
+      "text": "x uguale k per X.",
+      "words": [
+        {
+          "text": "x",
+          "start": 14.77,
+          "end": 14.81
+        },
+        {
+          "text": "uguale",
+          "start": 14.93,
+          "end": 15.189
+        },
+        {
+          "text": "k",
+          "start": 15.249,
+          "end": 15.29
+        },
+        {
+          "text": "per",
+          "start": 15.41,
+          "end": 15.889
+        },
+        {
+          "text": "X.",
+          "start": 16.27,
+          "end": 16.31
+        }
+      ]
+    },
+    {
+      "start": 17.329,
+      "end": 18.389,
+      "text": "La Z non compare più.",
+      "words": [
+        {
+          "text": "La",
+          "start": 17.329,
+          "end": 17.41
+        },
+        {
+          "text": "Z",
+          "start": 17.469,
+          "end": 17.51
+        },
+        {
+          "text": "non",
+          "start": 17.809,
+          "end": 17.93
+        },
+        {
+          "text": "compare",
+          "start": 17.95,
+          "end": 18.249
+        },
+        {
+          "text": "più.",
+          "start": 18.29,
+          "end": 18.389
+        }
+      ]
+    },
+    {
+      "start": 19.09,
+      "end": 24.071,
+      "text": "Puoi immaginarla come un fascio di cannucce parallele, dove ogni pixel guarda dritto davanti a",
+      "words": [
+        {
+          "text": "Puoi",
+          "start": 19.09,
+          "end": 19.23
+        },
+        {
+          "text": "immaginarla",
+          "start": 19.27,
+          "end": 19.809
+        },
+        {
+          "text": "come",
+          "start": 19.87,
+          "end": 20.029
+        },
+        {
+          "text": "un",
+          "start": 20.09,
+          "end": 20.169
+        },
+        {
+          "text": "fascio",
+          "start": 20.23,
+          "end": 20.55
+        },
+        {
+          "text": "di",
+          "start": 20.59,
+          "end": 20.63
+        },
+        {
+          "text": "cannucce",
+          "start": 20.669,
+          "end": 21.05
+        },
+        {
+          "text": "parallele,",
+          "start": 21.09,
+          "end": 21.57
+        },
+        {
+          "text": "dove",
+          "start": 21.91,
+          "end": 22.07
+        },
+        {
+          "text": "ogni",
+          "start": 22.21,
+          "end": 22.451
+        },
+        {
+          "text": "pixel",
+          "start": 22.49,
+          "end": 22.85
+        },
+        {
+          "text": "guarda",
+          "start": 22.871,
+          "end": 23.151
+        },
+        {
+          "text": "dritto",
+          "start": 23.27,
+          "end": 23.671
+        },
+        {
+          "text": "davanti",
+          "start": 23.691,
+          "end": 23.99
+        },
+        {
+          "text": "a",
+          "start": 24.031,
+          "end": 24.071
+        }
+      ]
+    },
+    {
+      "start": 24.13,
+      "end": 24.21,
+      "text": "sé.",
+      "words": [
+        {
+          "text": "sé.",
+          "start": 24.13,
+          "end": 24.21
+        }
+      ]
+    },
+    {
+      "start": 25.111,
+      "end": 28.451,
+      "text": "Un oggetto vicino e uno lontano, se hanno la stessa dimensione,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 25.111,
+          "end": 25.191
+        },
+        {
+          "text": "oggetto",
+          "start": 25.21,
+          "end": 25.49
+        },
+        {
+          "text": "vicino",
+          "start": 25.531,
+          "end": 25.91
+        },
+        {
+          "text": "e",
+          "start": 26.13,
+          "end": 26.171
+        },
+        {
+          "text": "uno",
+          "start": 26.231,
+          "end": 26.371
+        },
+        {
+          "text": "lontano,",
+          "start": 26.41,
+          "end": 26.93
+        },
+        {
+          "text": "se",
+          "start": 27.231,
+          "end": 27.291
+        },
+        {
+          "text": "hanno",
+          "start": 27.311,
+          "end": 27.49
+        },
+        {
+          "text": "la",
+          "start": 27.531,
+          "end": 27.611
+        },
+        {
+          "text": "stessa",
+          "start": 27.63,
+          "end": 27.871
+        },
+        {
+          "text": "dimensione,",
+          "start": 27.91,
+          "end": 28.451
+        }
+      ]
+    },
+    {
+      "start": 28.85,
+      "end": 29.811,
+      "text": "appaiono uguali.",
+      "words": [
+        {
+          "text": "appaiono",
+          "start": 28.85,
+          "end": 29.231
+        },
+        {
+          "text": "uguali.",
+          "start": 29.371,
+          "end": 29.811
+        }
+      ]
+    },
+    {
+      "start": 30.331,
+      "end": 31.171,
+      "text": "Niente punto di fuga.",
+      "words": [
+        {
+          "text": "Niente",
+          "start": 30.331,
+          "end": 30.591
+        },
+        {
+          "text": "punto",
+          "start": 30.63,
+          "end": 30.831
+        },
+        {
+          "text": "di",
+          "start": 30.871,
+          "end": 30.911
+        },
+        {
+          "text": "fuga.",
+          "start": 30.951,
+          "end": 31.171
+        }
+      ]
+    },
+    {
+      "start": 32.171,
+      "end": 36.852,
+      "text": "L'ambiguità sparisce, ma insieme sparisce anche ogni informazione sulla profondità.",
+      "words": [
+        {
+          "text": "L'ambiguità",
+          "start": 32.171,
+          "end": 32.591
+        },
+        {
+          "text": "sparisce,",
+          "start": 32.671,
+          "end": 33.151
+        },
+        {
+          "text": "ma",
+          "start": 33.611,
+          "end": 33.671
+        },
+        {
+          "text": "insieme",
+          "start": 33.811,
+          "end": 34.291
+        },
+        {
+          "text": "sparisce",
+          "start": 34.35,
+          "end": 34.751
+        },
+        {
+          "text": "anche",
+          "start": 34.811,
+          "end": 34.99
+        },
+        {
+          "text": "ogni",
+          "start": 35.171,
+          "end": 35.35
+        },
+        {
+          "text": "informazione",
+          "start": 35.41,
+          "end": 36.112
+        },
+        {
+          "text": "sulla",
+          "start": 36.151,
+          "end": 36.332
+        },
+        {
+          "text": "profondità.",
+          "start": 36.371,
+          "end": 36.852
+        }
+      ]
+    },
+    {
+      "start": 37.852,
+      "end": 40.212,
+      "text": "Le due si incontrano quando l'oggetto è lontanissimo.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 37.852,
+          "end": 37.912
+        },
+        {
+          "text": "due",
+          "start": 37.951,
+          "end": 38.052
+        },
+        {
+          "text": "si",
+          "start": 38.072,
+          "end": 38.132
+        },
+        {
+          "text": "incontrano",
+          "start": 38.172,
+          "end": 38.612
+        },
+        {
+          "text": "quando",
+          "start": 38.651,
+          "end": 38.852
+        },
+        {
+          "text": "l'oggetto",
+          "start": 38.871,
+          "end": 39.212
+        },
+        {
+          "text": "è",
+          "start": 39.252,
+          "end": 39.292
+        },
+        {
+          "text": "lontanissimo.",
+          "start": 39.352,
+          "end": 40.212
+        }
+      ]
+    },
+    {
+      "start": 40.772,
+      "end": 43.291,
+      "text": "Se la sua profondità è piccola rispetto alla distanza,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 40.772,
+          "end": 40.832
+        },
+        {
+          "text": "la",
+          "start": 40.892,
+          "end": 40.951
+        },
+        {
+          "text": "sua",
+          "start": 40.972,
+          "end": 41.091
+        },
+        {
+          "text": "profondità",
+          "start": 41.132,
+          "end": 41.591
+        },
+        {
+          "text": "è",
+          "start": 41.672,
+          "end": 41.712
+        },
+        {
+          "text": "piccola",
+          "start": 41.772,
+          "end": 42.212
+        },
+        {
+          "text": "rispetto",
+          "start": 42.252,
+          "end": 42.572
+        },
+        {
+          "text": "alla",
+          "start": 42.591,
+          "end": 42.712
+        },
+        {
+          "text": "distanza,",
+          "start": 42.752,
+          "end": 43.291
+        }
+      ]
+    },
+    {
+      "start": 43.752,
+      "end": 48.912,
+      "text": "la prospettiva diventa quasi ortografica, con k uguale focale diviso distanza media.",
+      "words": [
+        {
+          "text": "la",
+          "start": 43.752,
+          "end": 43.811
+        },
+        {
+          "text": "prospettiva",
+          "start": 43.832,
+          "end": 44.272
+        },
+        {
+          "text": "diventa",
+          "start": 44.311,
+          "end": 44.651
+        },
+        {
+          "text": "quasi",
+          "start": 44.772,
+          "end": 45.151
+        },
+        {
+          "text": "ortografica,",
+          "start": 45.212,
+          "end": 45.912
+        },
+        {
+          "text": "con",
+          "start": 46.371,
+          "end": 46.511
+        },
+        {
+          "text": "k",
+          "start": 46.591,
+          "end": 46.632
+        },
+        {
+          "text": "uguale",
+          "start": 46.871,
+          "end": 47.192
+        },
+        {
+          "text": "focale",
+          "start": 47.272,
+          "end": 47.712
+        },
+        {
+          "text": "diviso",
+          "start": 47.871,
+          "end": 48.172
+        },
+        {
+          "text": "distanza",
+          "start": 48.212,
+          "end": 48.591
+        },
+        {
+          "text": "media.",
+          "start": 48.651,
+          "end": 48.912
+        }
+      ]
+    },
+    {
+      "start": 49.593,
+      "end": 52.853,
+      "text": "È quello che succede fotografando un palazzo da lontano con un teleobiettivo.",
+      "words": [
+        {
+          "text": "È",
+          "start": 49.593,
+          "end": 49.633
+        },
+        {
+          "text": "quello",
+          "start": 49.672,
+          "end": 49.832
+        },
+        {
+          "text": "che",
+          "start": 49.853,
+          "end": 49.933
+        },
+        {
+          "text": "succede",
+          "start": 49.953,
+          "end": 50.233
+        },
+        {
+          "text": "fotografando",
+          "start": 50.273,
+          "end": 50.832
+        },
+        {
+          "text": "un",
+          "start": 50.873,
+          "end": 50.953
+        },
+        {
+          "text": "palazzo",
+          "start": 51.013,
+          "end": 51.392
+        },
+        {
+          "text": "da",
+          "start": 51.433,
+          "end": 51.493
+        },
+        {
+          "text": "lontano",
+          "start": 51.532,
+          "end": 51.933
+        },
+        {
+          "text": "con",
+          "start": 51.972,
+          "end": 52.093
+        },
+        {
+          "text": "un",
+          "start": 52.133,
+          "end": 52.192
+        },
+        {
+          "text": "teleobiettivo.",
+          "start": 52.213,
+          "end": 52.853
+        }
+      ]
+    },
+    {
+      "start": 53.812,
+      "end": 57.373,
+      "text": "Ricorda: dai triangoli simili nasce f per X fratto Z.",
+      "words": [
+        {
+          "text": "Ricorda:",
+          "start": 53.812,
+          "end": 54.192
+        },
+        {
+          "text": "dai",
+          "start": 54.633,
+          "end": 54.773
+        },
+        {
+          "text": "triangoli",
+          "start": 54.793,
+          "end": 55.192
+        },
+        {
+          "text": "simili",
+          "start": 55.252,
+          "end": 55.573
+        },
+        {
+          "text": "nasce",
+          "start": 55.713,
+          "end": 55.972
+        },
+        {
+          "text": "f",
+          "start": 56.413,
+          "end": 56.453
+        },
+        {
+          "text": "per",
+          "start": 56.573,
+          "end": 56.692
+        },
+        {
+          "text": "X",
+          "start": 56.812,
+          "end": 56.853
+        },
+        {
+          "text": "fratto",
+          "start": 56.972,
+          "end": 57.252
+        },
+        {
+          "text": "Z.",
+          "start": 57.332,
+          "end": 57.373
+        }
+      ]
+    },
+    {
+      "start": 58.032,
+      "end": 62.013,
+      "text": "Conta solo il rapporto, quindi dimensione e distanza si confondono.",
+      "words": [
+        {
+          "text": "Conta",
+          "start": 58.032,
+          "end": 58.273
+        },
+        {
+          "text": "solo",
+          "start": 58.392,
+          "end": 58.612
+        },
+        {
+          "text": "il",
+          "start": 58.653,
+          "end": 58.713
+        },
+        {
+          "text": "rapporto,",
+          "start": 58.752,
+          "end": 59.213
+        },
+        {
+          "text": "quindi",
+          "start": 59.672,
+          "end": 59.872
+        },
+        {
+          "text": "dimensione",
+          "start": 59.992,
+          "end": 60.593
+        },
+        {
+          "text": "e",
+          "start": 60.633,
+          "end": 60.673
+        },
+        {
+          "text": "distanza",
+          "start": 60.672,
+          "end": 61.172
+        },
+        {
+          "text": "si",
+          "start": 61.332,
+          "end": 61.413
+        },
+        {
+          "text": "confondono.",
+          "start": 61.453,
+          "end": 62.013
+        }
+      ]
+    },
+    {
+      "start": 62.712,
+      "end": 64.993,
+      "text": "E le rette parallele convergono nel punto di fuga.",
+      "words": [
+        {
+          "text": "E",
+          "start": 62.712,
+          "end": 62.753
+        },
+        {
+          "text": "le",
+          "start": 62.813,
+          "end": 62.892
+        },
+        {
+          "text": "rette",
+          "start": 62.932,
+          "end": 63.152
+        },
+        {
+          "text": "parallele",
+          "start": 63.172,
+          "end": 63.574
+        },
+        {
+          "text": "convergono",
+          "start": 63.753,
+          "end": 64.253
+        },
+        {
+          "text": "nel",
+          "start": 64.313,
+          "end": 64.414
+        },
+        {
+          "text": "punto",
+          "start": 64.454,
+          "end": 64.653
+        },
+        {
+          "text": "di",
+          "start": 64.694,
+          "end": 64.753
+        },
+        {
+          "text": "fuga.",
+          "start": 64.794,
+          "end": 64.993
+        }
+      ]
+    },
+    {
+      "start": 65.674,
+      "end": 70.253,
+      "text": "Nessuna delle due proiezioni è più giusta: conservano informazioni diverse.",
+      "words": [
+        {
+          "text": "Nessuna",
+          "start": 65.674,
+          "end": 66.093
+        },
+        {
+          "text": "delle",
+          "start": 66.134,
+          "end": 66.334
+        },
+        {
+          "text": "due",
+          "start": 66.354,
+          "end": 66.474
+        },
+        {
+          "text": "proiezioni",
+          "start": 66.514,
+          "end": 67.114
+        },
+        {
+          "text": "è",
+          "start": 67.194,
+          "end": 67.23400000000001
+        },
+        {
+          "text": "più",
+          "start": 67.454,
+          "end": 67.593
+        },
+        {
+          "text": "giusta:",
+          "start": 67.713,
+          "end": 68.134
+        },
+        {
+          "text": "conservano",
+          "start": 68.553,
+          "end": 69.114
+        },
+        {
+          "text": "informazioni",
+          "start": 69.174,
+          "end": 69.794
+        },
+        {
+          "text": "diverse.",
+          "start": 69.834,
+          "end": 70.253
+        }
+      ]
+    }
+  ]
+}

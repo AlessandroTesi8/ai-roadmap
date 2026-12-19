@@ -1,0 +1,881 @@
+{
+  "duration": 54.836,
+  "segments": [
+    {
+      "start": 0.586,
+      "end": 4.287,
+      "text": "Ogni coefficiente è un numero complesso, quindi ha un'ampiezza e una fase.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 0.586,
+          "end": 0.746
+        },
+        {
+          "text": "coefficiente",
+          "start": 0.786,
+          "end": 1.326
+        },
+        {
+          "text": "è",
+          "start": 1.366,
+          "end": 1.4060000000000001
+        },
+        {
+          "text": "un",
+          "start": 1.406,
+          "end": 1.466
+        },
+        {
+          "text": "numero",
+          "start": 1.506,
+          "end": 1.726
+        },
+        {
+          "text": "complesso,",
+          "start": 1.766,
+          "end": 2.346
+        },
+        {
+          "text": "quindi",
+          "start": 2.506,
+          "end": 2.706
+        },
+        {
+          "text": "ha",
+          "start": 2.726,
+          "end": 2.786
+        },
+        {
+          "text": "un'ampiezza",
+          "start": 2.826,
+          "end": 3.507
+        },
+        {
+          "text": "e",
+          "start": 3.707,
+          "end": 3.747
+        },
+        {
+          "text": "una",
+          "start": 3.807,
+          "end": 3.927
+        },
+        {
+          "text": "fase.",
+          "start": 3.987,
+          "end": 4.287
+        }
+      ]
+    },
+    {
+      "start": 5.047,
+      "end": 6.987,
+      "text": "L'ampiezza dice quanto è forte un'onda.",
+      "words": [
+        {
+          "text": "L'ampiezza",
+          "start": 5.047,
+          "end": 5.487
+        },
+        {
+          "text": "dice",
+          "start": 5.547,
+          "end": 5.727
+        },
+        {
+          "text": "quanto",
+          "start": 5.847,
+          "end": 6.147
+        },
+        {
+          "text": "è",
+          "start": 6.187,
+          "end": 6.227
+        },
+        {
+          "text": "forte",
+          "start": 6.287,
+          "end": 6.587
+        },
+        {
+          "text": "un'onda.",
+          "start": 6.627,
+          "end": 6.987
+        }
+      ]
+    },
+    {
+      "start": 7.547,
+      "end": 10.728,
+      "text": "La fase dice dove comincia, cioè dove le onde si allineano.",
+      "words": [
+        {
+          "text": "La",
+          "start": 7.547,
+          "end": 7.587
+        },
+        {
+          "text": "fase",
+          "start": 7.627,
+          "end": 7.827
+        },
+        {
+          "text": "dice",
+          "start": 7.867,
+          "end": 8.047
+        },
+        {
+          "text": "dove",
+          "start": 8.087,
+          "end": 8.247
+        },
+        {
+          "text": "comincia,",
+          "start": 8.287,
+          "end": 8.688
+        },
+        {
+          "text": "cioè",
+          "start": 9.128,
+          "end": 9.268
+        },
+        {
+          "text": "dove",
+          "start": 9.328,
+          "end": 9.488
+        },
+        {
+          "text": "le",
+          "start": 9.548,
+          "end": 9.628
+        },
+        {
+          "text": "onde",
+          "start": 9.708,
+          "end": 9.968
+        },
+        {
+          "text": "si",
+          "start": 10.068,
+          "end": 10.128
+        },
+        {
+          "text": "allineano.",
+          "start": 10.188,
+          "end": 10.728
+        }
+      ]
+    },
+    {
+      "start": 11.348,
+      "end": 13.268,
+      "text": "E dove si allineano nascono i bordi.",
+      "words": [
+        {
+          "text": "E",
+          "start": 11.348,
+          "end": 11.388
+        },
+        {
+          "text": "dove",
+          "start": 11.408,
+          "end": 11.568
+        },
+        {
+          "text": "si",
+          "start": 11.648,
+          "end": 11.708
+        },
+        {
+          "text": "allineano",
+          "start": 11.768,
+          "end": 12.328
+        },
+        {
+          "text": "nascono",
+          "start": 12.588,
+          "end": 12.908
+        },
+        {
+          "text": "i",
+          "start": 12.928,
+          "end": 12.968
+        },
+        {
+          "text": "bordi.",
+          "start": 12.968,
+          "end": 13.268
+        }
+      ]
+    },
+    {
+      "start": 14.109,
+      "end": 15.109,
+      "text": "Quale conta di più per noi?",
+      "words": [
+        {
+          "text": "Quale",
+          "start": 14.109,
+          "end": 14.289
+        },
+        {
+          "text": "conta",
+          "start": 14.309,
+          "end": 14.529
+        },
+        {
+          "text": "di",
+          "start": 14.569,
+          "end": 14.609
+        },
+        {
+          "text": "più",
+          "start": 14.649,
+          "end": 14.729
+        },
+        {
+          "text": "per",
+          "start": 14.789,
+          "end": 14.889
+        },
+        {
+          "text": "noi?",
+          "start": 14.949,
+          "end": 15.109
+        }
+      ]
+    },
+    {
+      "start": 15.849,
+      "end": 18.909,
+      "text": "Prova a prendere l'ampiezza di una foto, e la fase di un'altra.",
+      "words": [
+        {
+          "text": "Prova",
+          "start": 15.849,
+          "end": 16.029
+        },
+        {
+          "text": "a",
+          "start": 16.069,
+          "end": 16.109
+        },
+        {
+          "text": "prendere",
+          "start": 16.129,
+          "end": 16.409
+        },
+        {
+          "text": "l'ampiezza",
+          "start": 16.449,
+          "end": 16.929
+        },
+        {
+          "text": "di",
+          "start": 16.989,
+          "end": 17.029
+        },
+        {
+          "text": "una",
+          "start": 17.089,
+          "end": 17.229
+        },
+        {
+          "text": "foto,",
+          "start": 17.309,
+          "end": 17.669
+        },
+        {
+          "text": "e",
+          "start": 18.009,
+          "end": 18.049
+        },
+        {
+          "text": "la",
+          "start": 18.069,
+          "end": 18.129
+        },
+        {
+          "text": "fase",
+          "start": 18.149,
+          "end": 18.349
+        },
+        {
+          "text": "di",
+          "start": 18.409,
+          "end": 18.449
+        },
+        {
+          "text": "un'altra.",
+          "start": 18.489,
+          "end": 18.909
+        }
+      ]
+    },
+    {
+      "start": 19.69,
+      "end": 22.23,
+      "text": "Nell'immagine ricostruita riconosci quella che ha dato la fase.",
+      "words": [
+        {
+          "text": "Nell'immagine",
+          "start": 19.69,
+          "end": 20.19
+        },
+        {
+          "text": "ricostruita",
+          "start": 20.23,
+          "end": 20.73
+        },
+        {
+          "text": "riconosci",
+          "start": 20.79,
+          "end": 21.17
+        },
+        {
+          "text": "quella",
+          "start": 21.21,
+          "end": 21.39
+        },
+        {
+          "text": "che",
+          "start": 21.41,
+          "end": 21.49
+        },
+        {
+          "text": "ha",
+          "start": 21.49,
+          "end": 21.55
+        },
+        {
+          "text": "dato",
+          "start": 21.59,
+          "end": 21.75
+        },
+        {
+          "text": "la",
+          "start": 21.79,
+          "end": 21.85
+        },
+        {
+          "text": "fase.",
+          "start": 21.89,
+          "end": 22.23
+        }
+      ]
+    },
+    {
+      "start": 22.61,
+      "end": 23.43,
+      "text": "La struttura sta lì.",
+      "words": [
+        {
+          "text": "La",
+          "start": 22.61,
+          "end": 22.67
+        },
+        {
+          "text": "struttura",
+          "start": 22.73,
+          "end": 23.09
+        },
+        {
+          "text": "sta",
+          "start": 23.15,
+          "end": 23.25
+        },
+        {
+          "text": "lì.",
+          "start": 23.35,
+          "end": 23.43
+        }
+      ]
+    },
+    {
+      "start": 24.39,
+      "end": 25.971,
+      "text": "Per tornare indietro si usa l'inversa.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 24.39,
+          "end": 24.49
+        },
+        {
+          "text": "tornare",
+          "start": 24.53,
+          "end": 24.831
+        },
+        {
+          "text": "indietro",
+          "start": 24.871,
+          "end": 25.191
+        },
+        {
+          "text": "si",
+          "start": 25.231,
+          "end": 25.291
+        },
+        {
+          "text": "usa",
+          "start": 25.331,
+          "end": 25.431
+        },
+        {
+          "text": "l'inversa.",
+          "start": 25.491,
+          "end": 25.971
+        }
+      ]
+    },
+    {
+      "start": 26.411,
+      "end": 29.191,
+      "text": "È quasi identica, ma la freccia gira nell'altro verso,",
+      "words": [
+        {
+          "text": "È",
+          "start": 26.411,
+          "end": 26.451
+        },
+        {
+          "text": "quasi",
+          "start": 26.531,
+          "end": 26.771
+        },
+        {
+          "text": "identica,",
+          "start": 26.831,
+          "end": 27.411
+        },
+        {
+          "text": "ma",
+          "start": 27.451,
+          "end": 27.531
+        },
+        {
+          "text": "la",
+          "start": 27.591,
+          "end": 27.651
+        },
+        {
+          "text": "freccia",
+          "start": 27.691,
+          "end": 28.031
+        },
+        {
+          "text": "gira",
+          "start": 28.091,
+          "end": 28.271
+        },
+        {
+          "text": "nell'altro",
+          "start": 28.311,
+          "end": 28.811
+        },
+        {
+          "text": "verso,",
+          "start": 28.831,
+          "end": 29.191
+        }
+      ]
+    },
+    {
+      "start": 29.511,
+      "end": 30.732,
+      "text": "e davanti c'è uno su N.",
+      "words": [
+        {
+          "text": "e",
+          "start": 29.511,
+          "end": 29.551
+        },
+        {
+          "text": "davanti",
+          "start": 29.591,
+          "end": 29.871
+        },
+        {
+          "text": "c'è",
+          "start": 29.931,
+          "end": 30.071
+        },
+        {
+          "text": "uno",
+          "start": 30.212,
+          "end": 30.352
+        },
+        {
+          "text": "su",
+          "start": 30.432,
+          "end": 30.512
+        },
+        {
+          "text": "N.",
+          "start": 30.692,
+          "end": 30.732
+        }
+      ]
+    },
+    {
+      "start": 31.672,
+      "end": 35.633,
+      "text": "Occhio a quel fattore: cambia secondo la convenzione, e molti testi lo spostano.",
+      "words": [
+        {
+          "text": "Occhio",
+          "start": 31.672,
+          "end": 31.872
+        },
+        {
+          "text": "a",
+          "start": 31.872,
+          "end": 31.912
+        },
+        {
+          "text": "quel",
+          "start": 31.912,
+          "end": 32.052
+        },
+        {
+          "text": "fattore:",
+          "start": 32.072,
+          "end": 32.432
+        },
+        {
+          "text": "cambia",
+          "start": 32.812,
+          "end": 33.052
+        },
+        {
+          "text": "secondo",
+          "start": 33.112,
+          "end": 33.392
+        },
+        {
+          "text": "la",
+          "start": 33.432,
+          "end": 33.492
+        },
+        {
+          "text": "convenzione,",
+          "start": 33.512,
+          "end": 34.172
+        },
+        {
+          "text": "e",
+          "start": 34.292,
+          "end": 34.332
+        },
+        {
+          "text": "molti",
+          "start": 34.472,
+          "end": 34.752
+        },
+        {
+          "text": "testi",
+          "start": 34.792,
+          "end": 35.052
+        },
+        {
+          "text": "lo",
+          "start": 35.092,
+          "end": 35.152
+        },
+        {
+          "text": "spostano.",
+          "start": 35.192,
+          "end": 35.633
+        }
+      ]
+    },
+    {
+      "start": 36.633,
+      "end": 37.253,
+      "text": "Ricapitoliamo.",
+      "words": [
+        {
+          "text": "Ricapitoliamo.",
+          "start": 36.633,
+          "end": 37.253
+        }
+      ]
+    },
+    {
+      "start": 37.913,
+      "end": 42.134,
+      "text": "La DFT è un cambio di base, cioè un prodotto per la matrice di Fourier.",
+      "words": [
+        {
+          "text": "La",
+          "start": 37.913,
+          "end": 37.973
+        },
+        {
+          "text": "DFT",
+          "start": 38.133,
+          "end": 38.593
+        },
+        {
+          "text": "è",
+          "start": 38.793,
+          "end": 38.833
+        },
+        {
+          "text": "un",
+          "start": 38.893,
+          "end": 38.973
+        },
+        {
+          "text": "cambio",
+          "start": 39.053,
+          "end": 39.373
+        },
+        {
+          "text": "di",
+          "start": 39.433,
+          "end": 39.493
+        },
+        {
+          "text": "base,",
+          "start": 39.553,
+          "end": 39.873
+        },
+        {
+          "text": "cioè",
+          "start": 40.233,
+          "end": 40.373
+        },
+        {
+          "text": "un",
+          "start": 40.433,
+          "end": 40.513
+        },
+        {
+          "text": "prodotto",
+          "start": 40.573,
+          "end": 40.974
+        },
+        {
+          "text": "per",
+          "start": 41.014,
+          "end": 41.114
+        },
+        {
+          "text": "la",
+          "start": 41.174,
+          "end": 41.234
+        },
+        {
+          "text": "matrice",
+          "start": 41.294,
+          "end": 41.654
+        },
+        {
+          "text": "di",
+          "start": 41.694,
+          "end": 41.754
+        },
+        {
+          "text": "Fourier.",
+          "start": 41.794,
+          "end": 42.134
+        }
+      ]
+    },
+    {
+      "start": 42.754,
+      "end": 44.894,
+      "text": "La sua inversa è la coniugata, divisa per N.",
+      "words": [
+        {
+          "text": "La",
+          "start": 42.754,
+          "end": 42.814
+        },
+        {
+          "text": "sua",
+          "start": 42.834,
+          "end": 42.934
+        },
+        {
+          "text": "inversa",
+          "start": 42.954,
+          "end": 43.254
+        },
+        {
+          "text": "è",
+          "start": 43.314,
+          "end": 43.354
+        },
+        {
+          "text": "la",
+          "start": 43.354,
+          "end": 43.414
+        },
+        {
+          "text": "coniugata,",
+          "start": 43.454,
+          "end": 43.974
+        },
+        {
+          "text": "divisa",
+          "start": 44.314,
+          "end": 44.574
+        },
+        {
+          "text": "per",
+          "start": 44.614,
+          "end": 44.734
+        },
+        {
+          "text": "N.",
+          "start": 44.854,
+          "end": 44.894
+        }
+      ]
+    },
+    {
+      "start": 45.954,
+      "end": 48.995,
+      "text": "La FFT calcola la stessa cosa molto più in fretta:",
+      "words": [
+        {
+          "text": "La",
+          "start": 45.954,
+          "end": 46.014
+        },
+        {
+          "text": "FFT",
+          "start": 46.154,
+          "end": 46.555
+        },
+        {
+          "text": "calcola",
+          "start": 46.675,
+          "end": 47.095
+        },
+        {
+          "text": "la",
+          "start": 47.175,
+          "end": 47.235
+        },
+        {
+          "text": "stessa",
+          "start": 47.335,
+          "end": 47.715
+        },
+        {
+          "text": "cosa",
+          "start": 47.775,
+          "end": 47.995
+        },
+        {
+          "text": "molto",
+          "start": 48.115,
+          "end": 48.415
+        },
+        {
+          "text": "più",
+          "start": 48.455,
+          "end": 48.535
+        },
+        {
+          "text": "in",
+          "start": 48.575,
+          "end": 48.635
+        },
+        {
+          "text": "fretta:",
+          "start": 48.655,
+          "end": 48.995
+        }
+      ]
+    },
+    {
+      "start": 49.415,
+      "end": 51.655,
+      "text": "con mille campioni, circa cento volte meno operazioni.",
+      "words": [
+        {
+          "text": "con",
+          "start": 49.415,
+          "end": 49.515
+        },
+        {
+          "text": "mille",
+          "start": 49.535,
+          "end": 49.715
+        },
+        {
+          "text": "campioni,",
+          "start": 49.755,
+          "end": 50.095
+        },
+        {
+          "text": "circa",
+          "start": 50.135,
+          "end": 50.355
+        },
+        {
+          "text": "cento",
+          "start": 50.435,
+          "end": 50.695
+        },
+        {
+          "text": "volte",
+          "start": 50.735,
+          "end": 50.955
+        },
+        {
+          "text": "meno",
+          "start": 50.995,
+          "end": 51.115
+        },
+        {
+          "text": "operazioni.",
+          "start": 51.135,
+          "end": 51.655
+        }
+      ]
+    },
+    {
+      "start": 52.496,
+      "end": 54.336,
+      "text": "E traslare cambia solo la fase.",
+      "words": [
+        {
+          "text": "E",
+          "start": 52.496,
+          "end": 52.536
+        },
+        {
+          "text": "traslare",
+          "start": 52.656,
+          "end": 53.196
+        },
+        {
+          "text": "cambia",
+          "start": 53.576,
+          "end": 53.776
+        },
+        {
+          "text": "solo",
+          "start": 53.816,
+          "end": 53.976
+        },
+        {
+          "text": "la",
+          "start": 54.016,
+          "end": 54.076
+        },
+        {
+          "text": "fase.",
+          "start": 54.116,
+          "end": 54.336
+        }
+      ]
+    }
+  ]
+}

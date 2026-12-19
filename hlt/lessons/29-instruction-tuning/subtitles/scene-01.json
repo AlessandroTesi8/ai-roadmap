@@ -1,0 +1,755 @@
+{
+  "duration": 51.974,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 3.86,
+      "text": "Hai davanti un modello che ha letto quindicimila miliardi di token.",
+      "words": [
+        {
+          "text": "Hai",
+          "start": 0.02,
+          "end": 0.14
+        },
+        {
+          "text": "davanti",
+          "start": 0.22,
+          "end": 0.68
+        },
+        {
+          "text": "un",
+          "start": 0.74,
+          "end": 0.8
+        },
+        {
+          "text": "modello",
+          "start": 0.86,
+          "end": 1.32
+        },
+        {
+          "text": "che",
+          "start": 1.46,
+          "end": 1.54
+        },
+        {
+          "text": "ha",
+          "start": 1.54,
+          "end": 1.6
+        },
+        {
+          "text": "letto",
+          "start": 1.64,
+          "end": 1.9
+        },
+        {
+          "text": "quindicimila",
+          "start": 2.0,
+          "end": 2.84
+        },
+        {
+          "text": "miliardi",
+          "start": 2.88,
+          "end": 3.32
+        },
+        {
+          "text": "di",
+          "start": 3.36,
+          "end": 3.44
+        },
+        {
+          "text": "token.",
+          "start": 3.48,
+          "end": 3.86
+        }
+      ]
+    },
+    {
+      "start": 4.401,
+      "end": 7.761,
+      "text": "Gli chiedi: spiega lo sbarco sulla Luna a un bambino di sei anni.",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 4.401,
+          "end": 4.541
+        },
+        {
+          "text": "chiedi:",
+          "start": 4.581,
+          "end": 4.841
+        },
+        {
+          "text": "spiega",
+          "start": 5.301,
+          "end": 5.641
+        },
+        {
+          "text": "lo",
+          "start": 5.681,
+          "end": 5.741
+        },
+        {
+          "text": "sbarco",
+          "start": 5.781,
+          "end": 6.081
+        },
+        {
+          "text": "sulla",
+          "start": 6.141,
+          "end": 6.341
+        },
+        {
+          "text": "Luna",
+          "start": 6.381,
+          "end": 6.581
+        },
+        {
+          "text": "a",
+          "start": 6.601,
+          "end": 6.641
+        },
+        {
+          "text": "un",
+          "start": 6.661,
+          "end": 6.721
+        },
+        {
+          "text": "bambino",
+          "start": 6.741,
+          "end": 7.061
+        },
+        {
+          "text": "di",
+          "start": 7.101,
+          "end": 7.161
+        },
+        {
+          "text": "sei",
+          "start": 7.241,
+          "end": 7.401
+        },
+        {
+          "text": "anni.",
+          "start": 7.481,
+          "end": 7.761
+        }
+      ]
+    },
+    {
+      "start": 8.281,
+      "end": 11.882,
+      "text": "E lui risponde: spiega la teoria della gravità a un bambino di sei anni.",
+      "words": [
+        {
+          "text": "E",
+          "start": 8.281,
+          "end": 8.321
+        },
+        {
+          "text": "lui",
+          "start": 8.361,
+          "end": 8.461
+        },
+        {
+          "text": "risponde:",
+          "start": 8.501,
+          "end": 8.881
+        },
+        {
+          "text": "spiega",
+          "start": 9.221,
+          "end": 9.601
+        },
+        {
+          "text": "la",
+          "start": 9.641,
+          "end": 9.681
+        },
+        {
+          "text": "teoria",
+          "start": 9.721,
+          "end": 9.961
+        },
+        {
+          "text": "della",
+          "start": 10.001,
+          "end": 10.161
+        },
+        {
+          "text": "gravità",
+          "start": 10.201,
+          "end": 10.521
+        },
+        {
+          "text": "a",
+          "start": 10.741,
+          "end": 10.781
+        },
+        {
+          "text": "un",
+          "start": 10.841,
+          "end": 10.901
+        },
+        {
+          "text": "bambino",
+          "start": 10.921,
+          "end": 11.281
+        },
+        {
+          "text": "di",
+          "start": 11.321,
+          "end": 11.401
+        },
+        {
+          "text": "sei",
+          "start": 11.461,
+          "end": 11.602
+        },
+        {
+          "text": "anni.",
+          "start": 11.682,
+          "end": 11.882
+        }
+      ]
+    },
+    {
+      "start": 12.482,
+      "end": 13.142,
+      "text": "Non è stupido.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 12.482,
+          "end": 12.622
+        },
+        {
+          "text": "è",
+          "start": 12.662,
+          "end": 12.702
+        },
+        {
+          "text": "stupido.",
+          "start": 12.762,
+          "end": 13.142
+        }
+      ]
+    },
+    {
+      "start": 13.602,
+      "end": 16.542,
+      "text": "Sta facendo esattamente quello per cui è stato addestrato:",
+      "words": [
+        {
+          "text": "Sta",
+          "start": 13.602,
+          "end": 13.722
+        },
+        {
+          "text": "facendo",
+          "start": 13.782,
+          "end": 14.122
+        },
+        {
+          "text": "esattamente",
+          "start": 14.282,
+          "end": 15.022
+        },
+        {
+          "text": "quello",
+          "start": 15.062,
+          "end": 15.362
+        },
+        {
+          "text": "per",
+          "start": 15.402,
+          "end": 15.502
+        },
+        {
+          "text": "cui",
+          "start": 15.542,
+          "end": 15.682
+        },
+        {
+          "text": "è",
+          "start": 15.722,
+          "end": 15.762
+        },
+        {
+          "text": "stato",
+          "start": 15.782,
+          "end": 15.982
+        },
+        {
+          "text": "addestrato:",
+          "start": 16.002,
+          "end": 16.542
+        }
+      ]
+    },
+    {
+      "start": 16.942,
+      "end": 18.482,
+      "text": "continuare il testo.",
+      "words": [
+        {
+          "text": "continuare",
+          "start": 16.942,
+          "end": 17.722
+        },
+        {
+          "text": "il",
+          "start": 17.942,
+          "end": 18.042
+        },
+        {
+          "text": "testo.",
+          "start": 18.122,
+          "end": 18.482
+        }
+      ]
+    },
+    {
+      "start": 19.102,
+      "end": 22.263,
+      "text": "E una lista di compiti, di solito, continua con un altro compito.",
+      "words": [
+        {
+          "text": "E",
+          "start": 19.102,
+          "end": 19.142
+        },
+        {
+          "text": "una",
+          "start": 19.222,
+          "end": 19.343
+        },
+        {
+          "text": "lista",
+          "start": 19.403,
+          "end": 19.623
+        },
+        {
+          "text": "di",
+          "start": 19.643,
+          "end": 19.703
+        },
+        {
+          "text": "compiti,",
+          "start": 19.743,
+          "end": 20.163
+        },
+        {
+          "text": "di",
+          "start": 20.203,
+          "end": 20.263
+        },
+        {
+          "text": "solito,",
+          "start": 20.323,
+          "end": 20.683
+        },
+        {
+          "text": "continua",
+          "start": 20.783,
+          "end": 21.143
+        },
+        {
+          "text": "con",
+          "start": 21.183,
+          "end": 21.323
+        },
+        {
+          "text": "un",
+          "start": 21.363,
+          "end": 21.463
+        },
+        {
+          "text": "altro",
+          "start": 21.523,
+          "end": 21.803
+        },
+        {
+          "text": "compito.",
+          "start": 21.843,
+          "end": 22.263
+        }
+      ]
+    },
+    {
+      "start": 23.123,
+      "end": 25.883,
+      "text": "L'obiettivo del pretraining non è quello che vogliamo noi.",
+      "words": [
+        {
+          "text": "L'obiettivo",
+          "start": 23.123,
+          "end": 23.523
+        },
+        {
+          "text": "del",
+          "start": 23.543,
+          "end": 23.663
+        },
+        {
+          "text": "pretraining",
+          "start": 23.703,
+          "end": 24.223
+        },
+        {
+          "text": "non",
+          "start": 24.503,
+          "end": 24.663
+        },
+        {
+          "text": "è",
+          "start": 24.743,
+          "end": 24.783
+        },
+        {
+          "text": "quello",
+          "start": 24.943,
+          "end": 25.163
+        },
+        {
+          "text": "che",
+          "start": 25.183,
+          "end": 25.263
+        },
+        {
+          "text": "vogliamo",
+          "start": 25.303,
+          "end": 25.623
+        },
+        {
+          "text": "noi.",
+          "start": 25.683,
+          "end": 25.883
+        }
+      ]
+    },
+    {
+      "start": 26.403,
+      "end": 28.764,
+      "text": "Non è utilità, e non è nemmeno sicurezza.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 26.403,
+          "end": 26.523
+        },
+        {
+          "text": "è",
+          "start": 26.563,
+          "end": 26.603
+        },
+        {
+          "text": "utilità,",
+          "start": 26.703,
+          "end": 27.104
+        },
+        {
+          "text": "e",
+          "start": 27.544,
+          "end": 27.584
+        },
+        {
+          "text": "non",
+          "start": 27.704,
+          "end": 27.824
+        },
+        {
+          "text": "è",
+          "start": 27.864,
+          "end": 27.904
+        },
+        {
+          "text": "nemmeno",
+          "start": 27.944,
+          "end": 28.204
+        },
+        {
+          "text": "sicurezza.",
+          "start": 28.264,
+          "end": 28.764
+        }
+      ]
+    },
+    {
+      "start": 29.444,
+      "end": 32.004,
+      "text": "Servono altre tappe, dette post-training.",
+      "words": [
+        {
+          "text": "Servono",
+          "start": 29.444,
+          "end": 29.764
+        },
+        {
+          "text": "altre",
+          "start": 29.824,
+          "end": 30.064
+        },
+        {
+          "text": "tappe,",
+          "start": 30.104,
+          "end": 30.424
+        },
+        {
+          "text": "dette",
+          "start": 30.764,
+          "end": 30.984
+        },
+        {
+          "text": "post-training.",
+          "start": 31.144,
+          "end": 32.004
+        }
+      ]
+    },
+    {
+      "start": 32.784,
+      "end": 35.965,
+      "text": "Prima, imparare a seguire istruzioni: è questo capitolo.",
+      "words": [
+        {
+          "text": "Prima,",
+          "start": 32.784,
+          "end": 33.024
+        },
+        {
+          "text": "imparare",
+          "start": 33.444,
+          "end": 33.844
+        },
+        {
+          "text": "a",
+          "start": 33.884,
+          "end": 33.924
+        },
+        {
+          "text": "seguire",
+          "start": 33.984,
+          "end": 34.284
+        },
+        {
+          "text": "istruzioni:",
+          "start": 34.324,
+          "end": 34.905
+        },
+        {
+          "text": "è",
+          "start": 35.205,
+          "end": 35.245
+        },
+        {
+          "text": "questo",
+          "start": 35.305,
+          "end": 35.505
+        },
+        {
+          "text": "capitolo.",
+          "start": 35.545,
+          "end": 35.965
+        }
+      ]
+    },
+    {
+      "start": 36.625,
+      "end": 39.865,
+      "text": "Poi, imparare quale fra due risposte le persone preferiscono.",
+      "words": [
+        {
+          "text": "Poi,",
+          "start": 36.625,
+          "end": 36.845
+        },
+        {
+          "text": "imparare",
+          "start": 37.085,
+          "end": 37.545
+        },
+        {
+          "text": "quale",
+          "start": 37.625,
+          "end": 37.905
+        },
+        {
+          "text": "fra",
+          "start": 37.945,
+          "end": 38.045
+        },
+        {
+          "text": "due",
+          "start": 38.105,
+          "end": 38.205
+        },
+        {
+          "text": "risposte",
+          "start": 38.245,
+          "end": 38.725
+        },
+        {
+          "text": "le",
+          "start": 38.805,
+          "end": 38.865
+        },
+        {
+          "text": "persone",
+          "start": 38.905,
+          "end": 39.245
+        },
+        {
+          "text": "preferiscono.",
+          "start": 39.285,
+          "end": 39.865
+        }
+      ]
+    },
+    {
+      "start": 40.565,
+      "end": 44.886,
+      "text": "Infine, per i modelli che ragionano, premi su problemi con soluzione verificabile.",
+      "words": [
+        {
+          "text": "Infine,",
+          "start": 40.565,
+          "end": 40.885
+        },
+        {
+          "text": "per",
+          "start": 41.225,
+          "end": 41.325
+        },
+        {
+          "text": "i",
+          "start": 41.365,
+          "end": 41.405
+        },
+        {
+          "text": "modelli",
+          "start": 41.425,
+          "end": 41.705
+        },
+        {
+          "text": "che",
+          "start": 41.725,
+          "end": 41.805
+        },
+        {
+          "text": "ragionano,",
+          "start": 41.845,
+          "end": 42.265
+        },
+        {
+          "text": "premi",
+          "start": 42.506,
+          "end": 42.866
+        },
+        {
+          "text": "su",
+          "start": 43.026,
+          "end": 43.086
+        },
+        {
+          "text": "problemi",
+          "start": 43.126,
+          "end": 43.526
+        },
+        {
+          "text": "con",
+          "start": 43.586,
+          "end": 43.726
+        },
+        {
+          "text": "soluzione",
+          "start": 43.786,
+          "end": 44.206
+        },
+        {
+          "text": "verificabile.",
+          "start": 44.246,
+          "end": 44.886
+        }
+      ]
+    },
+    {
+      "start": 45.546,
+      "end": 48.766,
+      "text": "Una frase da ricordare: il pretraining dà la conoscenza,",
+      "words": [
+        {
+          "text": "Una",
+          "start": 45.546,
+          "end": 45.666
+        },
+        {
+          "text": "frase",
+          "start": 45.686,
+          "end": 45.906
+        },
+        {
+          "text": "da",
+          "start": 45.946,
+          "end": 45.986
+        },
+        {
+          "text": "ricordare:",
+          "start": 46.026,
+          "end": 46.486
+        },
+        {
+          "text": "il",
+          "start": 46.966,
+          "end": 47.066
+        },
+        {
+          "text": "pretraining",
+          "start": 47.146,
+          "end": 47.766
+        },
+        {
+          "text": "dà",
+          "start": 47.926,
+          "end": 47.986
+        },
+        {
+          "text": "la",
+          "start": 48.066,
+          "end": 48.126
+        },
+        {
+          "text": "conoscenza,",
+          "start": 48.166,
+          "end": 48.766
+        }
+      ]
+    },
+    {
+      "start": 49.246,
+      "end": 51.347,
+      "text": "il post-training il comportamento.",
+      "words": [
+        {
+          "text": "il",
+          "start": 49.246,
+          "end": 49.346
+        },
+        {
+          "text": "post-training",
+          "start": 49.446,
+          "end": 50.287
+        },
+        {
+          "text": "il",
+          "start": 50.567,
+          "end": 50.647
+        },
+        {
+          "text": "comportamento.",
+          "start": 50.687,
+          "end": 51.347
+        }
+      ]
+    }
+  ]
+}

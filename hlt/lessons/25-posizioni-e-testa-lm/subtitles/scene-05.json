@@ -1,0 +1,724 @@
+{
+  "duration": 49.653,
+  "segments": [
+    {
+      "start": 0.323,
+      "end": 2.684,
+      "text": "Rivediamo tutta la macchina, dal basso in alto.",
+      "words": [
+        {
+          "text": "Rivediamo",
+          "start": 0.323,
+          "end": 0.683
+        },
+        {
+          "text": "tutta",
+          "start": 0.723,
+          "end": 0.923
+        },
+        {
+          "text": "la",
+          "start": 0.943,
+          "end": 1.003
+        },
+        {
+          "text": "macchina,",
+          "start": 1.023,
+          "end": 1.384
+        },
+        {
+          "text": "dal",
+          "start": 1.564,
+          "end": 1.704
+        },
+        {
+          "text": "basso",
+          "start": 1.764,
+          "end": 2.084
+        },
+        {
+          "text": "in",
+          "start": 2.284,
+          "end": 2.364
+        },
+        {
+          "text": "alto.",
+          "start": 2.424,
+          "end": 2.684
+        }
+      ]
+    },
+    {
+      "start": 3.544,
+      "end": 5.544,
+      "text": "Embedding del token, con la posizione.",
+      "words": [
+        {
+          "text": "Embedding",
+          "start": 3.544,
+          "end": 4.084
+        },
+        {
+          "text": "del",
+          "start": 4.124,
+          "end": 4.244
+        },
+        {
+          "text": "token,",
+          "start": 4.324,
+          "end": 4.644
+        },
+        {
+          "text": "con",
+          "start": 4.764,
+          "end": 4.884
+        },
+        {
+          "text": "la",
+          "start": 4.904,
+          "end": 4.964
+        },
+        {
+          "text": "posizione.",
+          "start": 5.004,
+          "end": 5.544
+        }
+      ]
+    },
+    {
+      "start": 5.984,
+      "end": 9.185,
+      "text": "Poi gli strati: normalizza, attention, somma;",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 5.984,
+          "end": 6.124
+        },
+        {
+          "text": "gli",
+          "start": 6.184,
+          "end": 6.305
+        },
+        {
+          "text": "strati:",
+          "start": 6.365,
+          "end": 6.705
+        },
+        {
+          "text": "normalizza,",
+          "start": 7.145,
+          "end": 7.685
+        },
+        {
+          "text": "attention,",
+          "start": 8.025,
+          "end": 8.565
+        },
+        {
+          "text": "somma;",
+          "start": 8.925,
+          "end": 9.185
+        }
+      ]
+    },
+    {
+      "start": 9.745,
+      "end": 11.826,
+      "text": "normalizza, feedforward, somma.",
+      "words": [
+        {
+          "text": "normalizza,",
+          "start": 9.745,
+          "end": 10.305
+        },
+        {
+          "text": "feedforward,",
+          "start": 10.645,
+          "end": 11.306
+        },
+        {
+          "text": "somma.",
+          "start": 11.586,
+          "end": 11.826
+        }
+      ]
+    },
+    {
+      "start": 12.586,
+      "end": 16.467,
+      "text": "Un'ultima normalizzazione, il prodotto con gli embedding, la softmax.",
+      "words": [
+        {
+          "text": "Un'ultima",
+          "start": 12.586,
+          "end": 13.046
+        },
+        {
+          "text": "normalizzazione,",
+          "start": 13.106,
+          "end": 13.906
+        },
+        {
+          "text": "il",
+          "start": 14.326,
+          "end": 14.406
+        },
+        {
+          "text": "prodotto",
+          "start": 14.466,
+          "end": 14.846
+        },
+        {
+          "text": "con",
+          "start": 14.886,
+          "end": 14.986
+        },
+        {
+          "text": "gli",
+          "start": 15.006,
+          "end": 15.066
+        },
+        {
+          "text": "embedding,",
+          "start": 15.106,
+          "end": 15.566
+        },
+        {
+          "text": "la",
+          "start": 15.946,
+          "end": 16.026
+        },
+        {
+          "text": "softmax.",
+          "start": 16.066,
+          "end": 16.467
+        }
+      ]
+    },
+    {
+      "start": 17.347,
+      "end": 20.087,
+      "text": "Se sai disegnare questo schema a memoria, con le dimensioni,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 17.347,
+          "end": 17.407
+        },
+        {
+          "text": "sai",
+          "start": 17.507,
+          "end": 17.627
+        },
+        {
+          "text": "disegnare",
+          "start": 17.647,
+          "end": 18.087
+        },
+        {
+          "text": "questo",
+          "start": 18.127,
+          "end": 18.347
+        },
+        {
+          "text": "schema",
+          "start": 18.387,
+          "end": 18.627
+        },
+        {
+          "text": "a",
+          "start": 18.647,
+          "end": 18.687
+        },
+        {
+          "text": "memoria,",
+          "start": 18.687,
+          "end": 19.087
+        },
+        {
+          "text": "con",
+          "start": 19.207,
+          "end": 19.327
+        },
+        {
+          "text": "le",
+          "start": 19.367,
+          "end": 19.447
+        },
+        {
+          "text": "dimensioni,",
+          "start": 19.487,
+          "end": 20.087
+        }
+      ]
+    },
+    {
+      "start": 20.427,
+      "end": 21.468,
+      "text": "hai capito un transformer.",
+      "words": [
+        {
+          "text": "hai",
+          "start": 20.427,
+          "end": 20.527
+        },
+        {
+          "text": "capito",
+          "start": 20.567,
+          "end": 20.827
+        },
+        {
+          "text": "un",
+          "start": 20.847,
+          "end": 20.907
+        },
+        {
+          "text": "transformer.",
+          "start": 20.927,
+          "end": 21.468
+        }
+      ]
+    },
+    {
+      "start": 22.228,
+      "end": 25.108,
+      "text": "Il transformer del duemiladiciassette ne aveva due, in realtà:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 22.228,
+          "end": 22.308
+        },
+        {
+          "text": "transformer",
+          "start": 22.348,
+          "end": 22.848
+        },
+        {
+          "text": "del",
+          "start": 22.908,
+          "end": 23.008
+        },
+        {
+          "text": "duemiladiciassette",
+          "start": 23.008,
+          "end": 23.928
+        },
+        {
+          "text": "ne",
+          "start": 24.128,
+          "end": 24.208
+        },
+        {
+          "text": "aveva",
+          "start": 24.228,
+          "end": 24.428
+        },
+        {
+          "text": "due,",
+          "start": 24.488,
+          "end": 24.668
+        },
+        {
+          "text": "in",
+          "start": 24.708,
+          "end": 24.768
+        },
+        {
+          "text": "realtà:",
+          "start": 24.808,
+          "end": 25.108
+        }
+      ]
+    },
+    {
+      "start": 25.628,
+      "end": 29.809,
+      "text": "un encoder che legge tutta la frase straniera, e un decoder che scrive la traduzione",
+      "words": [
+        {
+          "text": "un",
+          "start": 25.628,
+          "end": 25.708
+        },
+        {
+          "text": "encoder",
+          "start": 25.768,
+          "end": 26.268
+        },
+        {
+          "text": "che",
+          "start": 26.328,
+          "end": 26.408
+        },
+        {
+          "text": "legge",
+          "start": 26.449,
+          "end": 26.669
+        },
+        {
+          "text": "tutta",
+          "start": 26.729,
+          "end": 26.989
+        },
+        {
+          "text": "la",
+          "start": 27.029,
+          "end": 27.089
+        },
+        {
+          "text": "frase",
+          "start": 27.109,
+          "end": 27.349
+        },
+        {
+          "text": "straniera,",
+          "start": 27.389,
+          "end": 27.869
+        },
+        {
+          "text": "e",
+          "start": 28.229,
+          "end": 28.269
+        },
+        {
+          "text": "un",
+          "start": 28.309,
+          "end": 28.369
+        },
+        {
+          "text": "decoder",
+          "start": 28.409,
+          "end": 28.789
+        },
+        {
+          "text": "che",
+          "start": 28.849,
+          "end": 28.929
+        },
+        {
+          "text": "scrive",
+          "start": 28.969,
+          "end": 29.229
+        },
+        {
+          "text": "la",
+          "start": 29.269,
+          "end": 29.329
+        },
+        {
+          "text": "traduzione",
+          "start": 29.349,
+          "end": 29.809
+        }
+      ]
+    },
+    {
+      "start": 29.869,
+      "end": 30.409,
+      "text": "guardandolo.",
+      "words": [
+        {
+          "text": "guardandolo.",
+          "start": 29.869,
+          "end": 30.409
+        }
+      ]
+    },
+    {
+      "start": 31.149,
+      "end": 33.75,
+      "text": "I modelli linguistici di oggi sono solo la seconda metà:",
+      "words": [
+        {
+          "text": "I",
+          "start": 31.149,
+          "end": 31.189
+        },
+        {
+          "text": "modelli",
+          "start": 31.229,
+          "end": 31.53
+        },
+        {
+          "text": "linguistici",
+          "start": 31.57,
+          "end": 32.09
+        },
+        {
+          "text": "di",
+          "start": 32.13,
+          "end": 32.19
+        },
+        {
+          "text": "oggi",
+          "start": 32.27,
+          "end": 32.45
+        },
+        {
+          "text": "sono",
+          "start": 32.57,
+          "end": 32.75
+        },
+        {
+          "text": "solo",
+          "start": 32.87,
+          "end": 33.05
+        },
+        {
+          "text": "la",
+          "start": 33.09,
+          "end": 33.15
+        },
+        {
+          "text": "seconda",
+          "start": 33.19,
+          "end": 33.51
+        },
+        {
+          "text": "metà:",
+          "start": 33.55,
+          "end": 33.75
+        }
+      ]
+    },
+    {
+      "start": 34.13,
+      "end": 34.79,
+      "text": "decoder-only.",
+      "words": [
+        {
+          "text": "decoder-only.",
+          "start": 34.13,
+          "end": 34.79
+        }
+      ]
+    },
+    {
+      "start": 35.55,
+      "end": 39.611,
+      "text": "Tieni a mente: l'attention è cieca all'ordine, RoPE le dà le distanze,",
+      "words": [
+        {
+          "text": "Tieni",
+          "start": 35.55,
+          "end": 35.71
+        },
+        {
+          "text": "a",
+          "start": 35.75,
+          "end": 35.79
+        },
+        {
+          "text": "mente:",
+          "start": 35.83,
+          "end": 36.09
+        },
+        {
+          "text": "l'attention",
+          "start": 36.45,
+          "end": 36.991
+        },
+        {
+          "text": "è",
+          "start": 37.131,
+          "end": 37.171
+        },
+        {
+          "text": "cieca",
+          "start": 37.231,
+          "end": 37.431
+        },
+        {
+          "text": "all'ordine,",
+          "start": 37.451,
+          "end": 37.891
+        },
+        {
+          "text": "RoPE",
+          "start": 38.371,
+          "end": 38.651
+        },
+        {
+          "text": "le",
+          "start": 38.811,
+          "end": 38.891
+        },
+        {
+          "text": "dà",
+          "start": 38.911,
+          "end": 38.991
+        },
+        {
+          "text": "le",
+          "start": 39.031,
+          "end": 39.091
+        },
+        {
+          "text": "distanze,",
+          "start": 39.111,
+          "end": 39.611
+        }
+      ]
+    },
+    {
+      "start": 40.151,
+      "end": 41.712,
+      "text": "e il logit è una somiglianza.",
+      "words": [
+        {
+          "text": "e",
+          "start": 40.151,
+          "end": 40.191
+        },
+        {
+          "text": "il",
+          "start": 40.251,
+          "end": 40.311
+        },
+        {
+          "text": "logit",
+          "start": 40.331,
+          "end": 40.691
+        },
+        {
+          "text": "è",
+          "start": 40.931,
+          "end": 40.971
+        },
+        {
+          "text": "una",
+          "start": 41.011,
+          "end": 41.111
+        },
+        {
+          "text": "somiglianza.",
+          "start": 41.151,
+          "end": 41.712
+        }
+      ]
+    },
+    {
+      "start": 42.652,
+      "end": 45.032,
+      "text": "Adesso abbiamo in mano una distribuzione sul prossimo token.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 42.652,
+          "end": 42.892
+        },
+        {
+          "text": "abbiamo",
+          "start": 42.912,
+          "end": 43.112
+        },
+        {
+          "text": "in",
+          "start": 43.152,
+          "end": 43.192
+        },
+        {
+          "text": "mano",
+          "start": 43.232,
+          "end": 43.392
+        },
+        {
+          "text": "una",
+          "start": 43.432,
+          "end": 43.532
+        },
+        {
+          "text": "distribuzione",
+          "start": 43.572,
+          "end": 44.152
+        },
+        {
+          "text": "sul",
+          "start": 44.172,
+          "end": 44.292
+        },
+        {
+          "text": "prossimo",
+          "start": 44.332,
+          "end": 44.652
+        },
+        {
+          "text": "token.",
+          "start": 44.692,
+          "end": 45.032
+        }
+      ]
+    },
+    {
+      "start": 45.592,
+      "end": 47.673,
+      "text": "Ma una distribuzione non è ancora una parola.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 45.592,
+          "end": 45.652
+        },
+        {
+          "text": "una",
+          "start": 45.792,
+          "end": 45.892
+        },
+        {
+          "text": "distribuzione",
+          "start": 45.932,
+          "end": 46.572
+        },
+        {
+          "text": "non",
+          "start": 46.692,
+          "end": 46.853
+        },
+        {
+          "text": "è",
+          "start": 46.893,
+          "end": 46.933
+        },
+        {
+          "text": "ancora",
+          "start": 46.953,
+          "end": 47.193
+        },
+        {
+          "text": "una",
+          "start": 47.233,
+          "end": 47.333
+        },
+        {
+          "text": "parola.",
+          "start": 47.373,
+          "end": 47.673
+        }
+      ]
+    },
+    {
+      "start": 48.553,
+      "end": 49.153,
+      "text": "Come si sceglie?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 48.553,
+          "end": 48.693
+        },
+        {
+          "text": "si",
+          "start": 48.733,
+          "end": 48.813
+        },
+        {
+          "text": "sceglie?",
+          "start": 48.853,
+          "end": 49.153
+        }
+      ]
+    }
+  ]
+}

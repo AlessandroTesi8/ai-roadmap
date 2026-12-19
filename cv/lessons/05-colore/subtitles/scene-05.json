@@ -1,0 +1,810 @@
+{
+  "duration": 52.78,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 3.741,
+      "text": "Chiudiamo la parte sulla formazione dell'immagine con una tabella sola.",
+      "words": [
+        {
+          "text": "Chiudiamo",
+          "start": 0.06,
+          "end": 0.44
+        },
+        {
+          "text": "la",
+          "start": 0.5,
+          "end": 0.56
+        },
+        {
+          "text": "parte",
+          "start": 0.6,
+          "end": 0.88
+        },
+        {
+          "text": "sulla",
+          "start": 0.98,
+          "end": 1.22
+        },
+        {
+          "text": "formazione",
+          "start": 1.28,
+          "end": 1.901
+        },
+        {
+          "text": "dell'immagine",
+          "start": 1.941,
+          "end": 2.561
+        },
+        {
+          "text": "con",
+          "start": 2.701,
+          "end": 2.841
+        },
+        {
+          "text": "una",
+          "start": 2.881,
+          "end": 3.001
+        },
+        {
+          "text": "tabella",
+          "start": 3.101,
+          "end": 3.441
+        },
+        {
+          "text": "sola.",
+          "start": 3.501,
+          "end": 3.741
+        }
+      ]
+    },
+    {
+      "start": 4.582,
+      "end": 7.523,
+      "text": "La geometria confonde dimensione e profondità.",
+      "words": [
+        {
+          "text": "La",
+          "start": 4.582,
+          "end": 4.642
+        },
+        {
+          "text": "geometria",
+          "start": 4.702,
+          "end": 5.242
+        },
+        {
+          "text": "confonde",
+          "start": 5.542,
+          "end": 5.982
+        },
+        {
+          "text": "dimensione",
+          "start": 6.102,
+          "end": 6.743
+        },
+        {
+          "text": "e",
+          "start": 6.883,
+          "end": 6.923
+        },
+        {
+          "text": "profondità.",
+          "start": 6.983,
+          "end": 7.523
+        }
+      ]
+    },
+    {
+      "start": 8.363,
+      "end": 10.804,
+      "text": "La camera mescola le direzioni della luce.",
+      "words": [
+        {
+          "text": "La",
+          "start": 8.363,
+          "end": 8.423
+        },
+        {
+          "text": "camera",
+          "start": 8.483,
+          "end": 8.903
+        },
+        {
+          "text": "mescola",
+          "start": 9.164,
+          "end": 9.544
+        },
+        {
+          "text": "le",
+          "start": 9.684,
+          "end": 9.764
+        },
+        {
+          "text": "direzioni",
+          "start": 9.804,
+          "end": 10.304
+        },
+        {
+          "text": "della",
+          "start": 10.344,
+          "end": 10.524
+        },
+        {
+          "text": "luce.",
+          "start": 10.564,
+          "end": 10.804
+        }
+      ]
+    },
+    {
+      "start": 11.684,
+      "end": 16.946,
+      "text": "Il colore confonde illuminante e materiale, e riduce uno spettro intero a tre numeri.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 11.684,
+          "end": 11.785
+        },
+        {
+          "text": "colore",
+          "start": 11.845,
+          "end": 12.225
+        },
+        {
+          "text": "confonde",
+          "start": 12.505,
+          "end": 12.925
+        },
+        {
+          "text": "illuminante",
+          "start": 12.985,
+          "end": 13.645
+        },
+        {
+          "text": "e",
+          "start": 13.785,
+          "end": 13.825
+        },
+        {
+          "text": "materiale,",
+          "start": 13.925,
+          "end": 14.506
+        },
+        {
+          "text": "e",
+          "start": 14.866,
+          "end": 14.906
+        },
+        {
+          "text": "riduce",
+          "start": 15.046,
+          "end": 15.346
+        },
+        {
+          "text": "uno",
+          "start": 15.386,
+          "end": 15.486
+        },
+        {
+          "text": "spettro",
+          "start": 15.546,
+          "end": 15.886
+        },
+        {
+          "text": "intero",
+          "start": 15.926,
+          "end": 16.266
+        },
+        {
+          "text": "a",
+          "start": 16.386,
+          "end": 16.426
+        },
+        {
+          "text": "tre",
+          "start": 16.466,
+          "end": 16.586
+        },
+        {
+          "text": "numeri.",
+          "start": 16.646,
+          "end": 16.946
+        }
+      ]
+    },
+    {
+      "start": 17.747,
+      "end": 19.668,
+      "text": "In tutti e tre i casi la via d'uscita è la stessa:",
+      "words": [
+        {
+          "text": "In",
+          "start": 17.747,
+          "end": 17.827
+        },
+        {
+          "text": "tutti",
+          "start": 17.867,
+          "end": 18.047
+        },
+        {
+          "text": "e",
+          "start": 18.087,
+          "end": 18.127
+        },
+        {
+          "text": "tre",
+          "start": 18.127,
+          "end": 18.227
+        },
+        {
+          "text": "i",
+          "start": 18.267,
+          "end": 18.307
+        },
+        {
+          "text": "casi",
+          "start": 18.307,
+          "end": 18.547
+        },
+        {
+          "text": "la",
+          "start": 18.647,
+          "end": 18.727
+        },
+        {
+          "text": "via",
+          "start": 18.767,
+          "end": 18.847
+        },
+        {
+          "text": "d'uscita",
+          "start": 18.867,
+          "end": 19.167
+        },
+        {
+          "text": "è",
+          "start": 19.207,
+          "end": 19.247
+        },
+        {
+          "text": "la",
+          "start": 19.287,
+          "end": 19.327
+        },
+        {
+          "text": "stessa:",
+          "start": 19.367,
+          "end": 19.668
+        }
+      ]
+    },
+    {
+      "start": 20.148,
+      "end": 24.369,
+      "text": "più misure, oppure un prior, scritto a mano o imparato dai dati.",
+      "words": [
+        {
+          "text": "più",
+          "start": 20.148,
+          "end": 20.248
+        },
+        {
+          "text": "misure,",
+          "start": 20.388,
+          "end": 20.768
+        },
+        {
+          "text": "oppure",
+          "start": 21.128,
+          "end": 21.428
+        },
+        {
+          "text": "un",
+          "start": 21.628,
+          "end": 21.728
+        },
+        {
+          "text": "prior,",
+          "start": 21.788,
+          "end": 22.249
+        },
+        {
+          "text": "scritto",
+          "start": 22.589,
+          "end": 22.889
+        },
+        {
+          "text": "a",
+          "start": 22.929,
+          "end": 22.969
+        },
+        {
+          "text": "mano",
+          "start": 23.009,
+          "end": 23.249
+        },
+        {
+          "text": "o",
+          "start": 23.489,
+          "end": 23.529
+        },
+        {
+          "text": "imparato",
+          "start": 23.609,
+          "end": 23.969
+        },
+        {
+          "text": "dai",
+          "start": 24.009,
+          "end": 24.109
+        },
+        {
+          "text": "dati.",
+          "start": 24.129,
+          "end": 24.369
+        }
+      ]
+    },
+    {
+      "start": 25.19,
+      "end": 26.39,
+      "text": "E c'è anche un lato positivo.",
+      "words": [
+        {
+          "text": "E",
+          "start": 25.19,
+          "end": 25.23
+        },
+        {
+          "text": "c'è",
+          "start": 25.29,
+          "end": 25.41
+        },
+        {
+          "text": "anche",
+          "start": 25.45,
+          "end": 25.61
+        },
+        {
+          "text": "un",
+          "start": 25.63,
+          "end": 25.69
+        },
+        {
+          "text": "lato",
+          "start": 25.73,
+          "end": 25.89
+        },
+        {
+          "text": "positivo.",
+          "start": 25.95,
+          "end": 26.39
+        }
+      ]
+    },
+    {
+      "start": 26.93,
+      "end": 29.971,
+      "text": "Il nostro occhio vede i dettagli fini nella luminosità,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 26.93,
+          "end": 27.01
+        },
+        {
+          "text": "nostro",
+          "start": 27.07,
+          "end": 27.35
+        },
+        {
+          "text": "occhio",
+          "start": 27.43,
+          "end": 27.711
+        },
+        {
+          "text": "vede",
+          "start": 27.871,
+          "end": 28.051
+        },
+        {
+          "text": "i",
+          "start": 28.111,
+          "end": 28.151
+        },
+        {
+          "text": "dettagli",
+          "start": 28.171,
+          "end": 28.631
+        },
+        {
+          "text": "fini",
+          "start": 28.711,
+          "end": 28.991
+        },
+        {
+          "text": "nella",
+          "start": 29.051,
+          "end": 29.291
+        },
+        {
+          "text": "luminosità,",
+          "start": 29.391,
+          "end": 29.971
+        }
+      ]
+    },
+    {
+      "start": 30.432,
+      "end": 31.512,
+      "text": "molto meno nel colore.",
+      "words": [
+        {
+          "text": "molto",
+          "start": 30.432,
+          "end": 30.772
+        },
+        {
+          "text": "meno",
+          "start": 30.812,
+          "end": 30.972
+        },
+        {
+          "text": "nel",
+          "start": 31.032,
+          "end": 31.152
+        },
+        {
+          "text": "colore.",
+          "start": 31.192,
+          "end": 31.512
+        }
+      ]
+    },
+    {
+      "start": 32.192,
+      "end": 36.094,
+      "text": "Per questo video e immagini compresse tengono la luminanza a piena risoluzione,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 32.192,
+          "end": 32.292
+        },
+        {
+          "text": "questo",
+          "start": 32.312,
+          "end": 32.572
+        },
+        {
+          "text": "video",
+          "start": 32.733,
+          "end": 32.993
+        },
+        {
+          "text": "e",
+          "start": 33.033,
+          "end": 33.073
+        },
+        {
+          "text": "immagini",
+          "start": 33.073,
+          "end": 33.433
+        },
+        {
+          "text": "compresse",
+          "start": 33.473,
+          "end": 33.953
+        },
+        {
+          "text": "tengono",
+          "start": 34.053,
+          "end": 34.413
+        },
+        {
+          "text": "la",
+          "start": 34.533,
+          "end": 34.593
+        },
+        {
+          "text": "luminanza",
+          "start": 34.653,
+          "end": 35.153
+        },
+        {
+          "text": "a",
+          "start": 35.173,
+          "end": 35.213
+        },
+        {
+          "text": "piena",
+          "start": 35.253,
+          "end": 35.454
+        },
+        {
+          "text": "risoluzione,",
+          "start": 35.494,
+          "end": 36.094
+        }
+      ]
+    },
+    {
+      "start": 36.454,
+      "end": 39.035,
+      "text": "e riducono i due canali di colore a un quarto.",
+      "words": [
+        {
+          "text": "e",
+          "start": 36.454,
+          "end": 36.494
+        },
+        {
+          "text": "riducono",
+          "start": 36.654,
+          "end": 37.074
+        },
+        {
+          "text": "i",
+          "start": 37.134,
+          "end": 37.174
+        },
+        {
+          "text": "due",
+          "start": 37.234,
+          "end": 37.394
+        },
+        {
+          "text": "canali",
+          "start": 37.454,
+          "end": 37.754
+        },
+        {
+          "text": "di",
+          "start": 37.794,
+          "end": 37.874
+        },
+        {
+          "text": "colore",
+          "start": 37.914,
+          "end": 38.255
+        },
+        {
+          "text": "a",
+          "start": 38.415,
+          "end": 38.455
+        },
+        {
+          "text": "un",
+          "start": 38.515,
+          "end": 38.575
+        },
+        {
+          "text": "quarto.",
+          "start": 38.635,
+          "end": 39.035
+        }
+      ]
+    },
+    {
+      "start": 39.775,
+      "end": 43.237,
+      "text": "Per ogni quadrato di quattro pixel servono sei numeri invece di dodici:",
+      "words": [
+        {
+          "text": "Per",
+          "start": 39.775,
+          "end": 39.895
+        },
+        {
+          "text": "ogni",
+          "start": 39.915,
+          "end": 40.055
+        },
+        {
+          "text": "quadrato",
+          "start": 40.115,
+          "end": 40.495
+        },
+        {
+          "text": "di",
+          "start": 40.535,
+          "end": 40.596
+        },
+        {
+          "text": "quattro",
+          "start": 40.656,
+          "end": 40.916
+        },
+        {
+          "text": "pixel",
+          "start": 40.956,
+          "end": 41.316
+        },
+        {
+          "text": "servono",
+          "start": 41.476,
+          "end": 41.776
+        },
+        {
+          "text": "sei",
+          "start": 41.936,
+          "end": 42.076
+        },
+        {
+          "text": "numeri",
+          "start": 42.116,
+          "end": 42.376
+        },
+        {
+          "text": "invece",
+          "start": 42.476,
+          "end": 42.756
+        },
+        {
+          "text": "di",
+          "start": 42.796,
+          "end": 42.856
+        },
+        {
+          "text": "dodici:",
+          "start": 42.876,
+          "end": 43.237
+        }
+      ]
+    },
+    {
+      "start": 43.617,
+      "end": 45.878,
+      "text": "metà dei dati, e quasi nessuno se ne accorge.",
+      "words": [
+        {
+          "text": "metà",
+          "start": 43.617,
+          "end": 43.837
+        },
+        {
+          "text": "dei",
+          "start": 43.877,
+          "end": 43.997
+        },
+        {
+          "text": "dati,",
+          "start": 44.017,
+          "end": 44.277
+        },
+        {
+          "text": "e",
+          "start": 44.517,
+          "end": 44.557
+        },
+        {
+          "text": "quasi",
+          "start": 44.657,
+          "end": 44.897
+        },
+        {
+          "text": "nessuno",
+          "start": 44.937,
+          "end": 45.257
+        },
+        {
+          "text": "se",
+          "start": 45.297,
+          "end": 45.357
+        },
+        {
+          "text": "ne",
+          "start": 45.397,
+          "end": 45.437
+        },
+        {
+          "text": "accorge.",
+          "start": 45.477,
+          "end": 45.878
+        }
+      ]
+    },
+    {
+      "start": 46.878,
+      "end": 48.619,
+      "text": "Da qui in poi cambiamo punto di vista.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 46.878,
+          "end": 46.938
+        },
+        {
+          "text": "qui",
+          "start": 46.998,
+          "end": 47.098
+        },
+        {
+          "text": "in",
+          "start": 47.118,
+          "end": 47.158
+        },
+        {
+          "text": "poi",
+          "start": 47.178,
+          "end": 47.338
+        },
+        {
+          "text": "cambiamo",
+          "start": 47.518,
+          "end": 47.938
+        },
+        {
+          "text": "punto",
+          "start": 47.998,
+          "end": 48.218
+        },
+        {
+          "text": "di",
+          "start": 48.258,
+          "end": 48.318
+        },
+        {
+          "text": "vista.",
+          "start": 48.358,
+          "end": 48.619
+        }
+      ]
+    },
+    {
+      "start": 49.139,
+      "end": 52.28,
+      "text": "Un'immagine non sarà più una scena, ma un segnale.",
+      "words": [
+        {
+          "text": "Un'immagine",
+          "start": 49.139,
+          "end": 49.679
+        },
+        {
+          "text": "non",
+          "start": 49.879,
+          "end": 50.019
+        },
+        {
+          "text": "sarà",
+          "start": 50.059,
+          "end": 50.239
+        },
+        {
+          "text": "più",
+          "start": 50.339,
+          "end": 50.459
+        },
+        {
+          "text": "una",
+          "start": 50.519,
+          "end": 50.639
+        },
+        {
+          "text": "scena,",
+          "start": 50.719,
+          "end": 51.06
+        },
+        {
+          "text": "ma",
+          "start": 51.56,
+          "end": 51.62
+        },
+        {
+          "text": "un",
+          "start": 51.68,
+          "end": 51.76
+        },
+        {
+          "text": "segnale.",
+          "start": 51.84,
+          "end": 52.28
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><title>Convoluzione passo per passo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><script src="embed.js"></script><link rel="stylesheet" href="stile.css"></head>
+<body>
+<header><h1>Convoluzione passo per passo</h1>
+<p>Lezione 3 · (f ∗ h)[n] = Σ<sub>i</sub> f[i]·h[n−i] · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Convoluzione 1D: il kernel ribaltato che scorre</h2>
+<div class="row"><div class="col">
+<label>Segnale f <input type="text" id="fin" value="1, 2, 3, 4"></label>
+<label>Kernel h <input type="text" id="hin" value="1, 0, -1"></label>
+<div class="btns" id="modes"><button data-m="full" class="on">full (zero-pad)</button><button data-m="same">same</button><button data-m="circ">circolare</button></div>
+<div class="btns" id="ops"><button data-o="conv" class="on">Convoluzione (con flip)</button><button data-o="corr">Cross-correlazione (senza flip)</button></div>
+<div class="btns" id="pres"><button data-f="1,2,3,4" data-h="1,0,-1">Esempio slide (derivata)</button><button data-f="0,0,4,0,0" data-h="0.5,0.5">Impulso × [½,½]</button><button data-f="0,0,0,10,10,10" data-h="0.25,0.5,0.25">Gradino × binomiale</button><button data-f="1,2,3,4" data-h="1,-1,0,0" data-c="1">Slide 29 (circolare)</button><button data-f="1,-1,1,-1,1,-1" data-h="1,1,1">Nyquist × box</button></div>
+<label class="ctl"><span class="n">Posizione n dell'output</span><input type="range" id="n" min="0" max="5" value="2"><output id="no"></output></label>
+<div class="btns"><button id="play">▶ Anima</button></div>
+</div>
+<div class="col" style="flex:2 1 560px"><canvas id="c1" width="720" height="250"></canvas>
+<div class="calc" id="t1"></div></div></div>
+<div id="circbox" style="margin-top:12px"></div>
+</section>
+
+<section class="card">
+<h2>2 · Convoluzione 2D su un'immagine</h2>
+<p class="lead">Clicca o trascina sull'<b>immagine di sinistra</b> per dipingere (valore del pennello sotto). Clicca su un pixel dell'<b>output</b> (a destra) per vedere il calcolo completo: vicinato × kernel, prodotti, somma.</p>
+<div class="row">
+<div class="col" style="flex:0 0 auto"><div><b>Input</b></div><canvas id="inp" width="320" height="320"></canvas>
+<label class="ctl"><span class="n">pennello</span><input type="range" id="brush" min="0" max="9" value="9"><output id="brusho"></output></label>
+<div class="btns" id="ipres"><button data-p="square">Quadrato</button><button data-p="edge">Bordo</button><button data-p="dot">Punto</button><button data-p="noise">Rumore</button><button data-p="checker">Scacchiera</button><button data-p="clear">Pulisci</button></div></div>
+<div class="col" style="flex:0 0 auto"><div><b>Output</b> <span class="hint" id="orange"></span></div><canvas id="out" width="320" height="320"></canvas></div>
+<div class="col">
+<div><b>Kernel</b></div>
+<select id="ksel"><option value="id">Identità</option><option value="box" selected>Box 3×3 (1/9)</option><option value="bin">Binomiale 3×3 (1/16)</option><option value="gauss5">Gaussiana 5×5</option><option value="sobx">Sobel x</option><option value="soby">Sobel y</option><option value="lap">Laplaciano 5 punti</option><option value="sharp">Sharpening (2δ − binomiale)</option><option value="custom">Personalizzato 3×3</option></select>
+<label class="ctl"><span class="n">σ (gaussiana)</span><input type="range" id="sig" min="0.3" max="2.5" step="0.1" value="1"><output id="sigo"></output></label>
+<div id="kgrid" style="margin:6px 0"></div>
+<div><b>Padding</b></div><div class="btns" id="pads"><button data-p="zero" class="on">zero</button><button data-p="rep">replicate</button><button data-p="ref">reflect</button><button data-p="wrap">circolare</button></div>
+<div class="btns" id="ops2"><button data-o="conv" class="on">Convoluzione</button><button data-o="corr">Correlazione</button></div>
+<div class="calc" id="t2">Clicca su un pixel dell'output.</div>
+</div></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const parse=s=>s.split(/[,\s;]+/).filter(x=>x!=='').map(Number).filter(x=>!isNaN(x));
+const fm=v=>{const r=Math.round(v*1000)/1000;return (Object.is(r,-0)?0:r).toString();};
+let mode='full',op='conv',timer=null;
+function compute(){const f=parse($('fin').value),h=parse($('hin').value),L=f.length,K=h.length;
+ const kk=op=='conv'?h.slice().reverse():h.slice(); // kernel as laid under f (left to right)
+ let outLen,terms=[];
+ if(mode=='circ'){outLen=L;for(let n=0;n<L;n++){const t=[];for(let j=0;j<K;j++){const i=op=='conv'?((n-j)%L+L)%L:((n+j)%L);t.push({i,fi:f[i],hv:h[j],hidx:j});}terms.push(t);}}
+ else{const full=L+K-1;const off=mode=='same'?Math.floor((K-1)/2):0;outLen=mode=='same'?L:full;
+  for(let o=0;o<outLen;o++){const n=o+off,t=[];for(let s=0;s<K;s++){const i=n-(K-1)+s;const hv=kk[s];const hidx=op=='conv'?K-1-s:s;t.push({i,fi:(i>=0&&i<L)?f[i]:0,hv,hidx,pad:!(i>=0&&i<L)});}terms.push(t);}}
+ return {f,h,L,K,outLen,terms,y:terms.map(t=>t.reduce((s,x)=>s+x.fi*x.hv,0))};}
+function draw1(){const R=compute();const nS=$('n');nS.max=R.outLen-1;if(+nS.value>R.outLen-1)nS.value=R.outLen-1;const n=+nS.value;$('no').value=n;
+ const c=$('c1').getContext('2d'),W=720,H=250;c.clearRect(0,0,W,H);
+ const pad=mode=='circ'?0:R.K-1,cells=R.L+2*pad,bw=Math.min(58,(W-80)/cells),x0=70,xi=i=>x0+(i+pad)*bw;
+ c.font='13px ui-monospace,Menlo,monospace';c.textAlign='center';
+ const box=(x,y,v,fill,stroke,txt)=>{c.fillStyle=fill;c.fillRect(x+2,y,bw-4,34);c.strokeStyle=stroke;c.strokeRect(x+2,y,bw-4,34);c.fillStyle=txt||'#111';c.fillText(fm(v),x+bw/2,y+22);};
+ c.textAlign='left';c.fillStyle='#555';c.fillText('f',10,52);c.fillText(op=='conv'?'h ribaltato':'h',10,118);c.fillText('prodotti',10,170);c.fillText('y',10,228);c.textAlign='center';
+ for(let i=-pad;i<R.L+pad;i++){const inside=i>=0&&i<R.L;box(xi(i),30,inside?R.f[i]:0,inside?'#eaf1fb':'#f3f3f3',inside?'#2a6fdb':'#ccc',inside?'#111':'#aaa');c.fillStyle='#999';c.font='10px sans-serif';c.fillText(i,xi(i)+bw/2,26);c.font='13px ui-monospace,Menlo,monospace';}
+ const T=R.terms[n];
+ T.forEach(t=>{box(xi(t.i),96,t.hv,'#fdeee6','#d9622b');c.fillStyle='#d9622b';c.font='10px sans-serif';c.fillText('h['+t.hidx+']',xi(t.i)+bw/2,142);c.font='13px ui-monospace,Menlo,monospace';
+  c.fillStyle=t.fi*t.hv?'#111':'#aaa';c.fillText(fm(t.fi*t.hv),xi(t.i)+bw/2,172);c.strokeStyle='rgba(217,98,43,.35)';c.beginPath();c.moveTo(xi(t.i)+bw/2,64);c.lineTo(xi(t.i)+bw/2,96);c.stroke();});
+ // output row
+ const ob=Math.min(58,(W-80)/R.outLen);R.y.forEach((v,o)=>{const x=x0+o*ob;c.fillStyle=o==n?'#d9622b':o<n?'#e8f6ef':'#f6f6f6';c.fillRect(x+2,200,ob-4,34);c.strokeStyle=o==n?'#d9622b':'#bbb';c.strokeRect(x+2,200,ob-4,34);c.fillStyle=o==n?'#fff':o<n?'#111':'#bbb';c.fillText(o<=n?fm(v):'?',x+ob/2,222);c.fillStyle='#999';c.font='10px sans-serif';c.fillText(o,x+ob/2,246);c.font='13px ui-monospace,Menlo,monospace';});
+ const txt=T.map(t=>`${fm(t.fi)}·${fm(t.hv)}`).join(' + ');
+ $('t1').innerHTML=`${op=='conv'?'Convoluzione':'Correlazione'}, modalità <b>${mode}</b>, lunghezza output = ${mode=='full'?`L + K − 1 = ${R.L} + ${R.K} − 1 = ${R.outLen}`:R.outLen}\n\ny[${n}] = ${T.map(t=>`f[${t.i}]·h[${t.hidx}]`).join(' + ')}\n     = ${txt}\n     = <b>${fm(R.y[n])}</b>\n\ny completo = [${R.y.map(fm).join(', ')}]`+(T.some(t=>t.pad)?`\n(i valori grigi sono lo zero-padding fuori dal segnale)`:'');
+ // circulant matrix
+ if(mode=='circ'){const L=R.L,hh=R.h.concat(new Array(Math.max(0,L-R.K)).fill(0)).slice(0,L);let s='<b>Matrice circolante</b> H<sub>ij</sub> = h[(i − j) mod N]'+(op=='corr'?' (per la correlazione: h[(j − i) mod N])':'')+'<br><table class="t"><tr><th></th>'+R.f.map((_,j)=>'<th>j='+j+'</th>').join('')+'<th></th><th>x</th><th></th><th>Hx</th></tr>';
+  for(let i=0;i<L;i++){s+='<tr><th>i='+i+'</th>';for(let j=0;j<L;j++){const v=op=='conv'?hh[((i-j)%L+L)%L]:hh[((j-i)%L+L)%L];s+=`<td style="${i==n?'background:#fdeee6':''}">${fm(v)}</td>`;}s+=`<td>${i==Math.floor(L/2)?'·':''}</td><td>${fm(R.f[i])}</td><td>${i==Math.floor(L/2)?'=':''}</td><td style="${i==n?'background:#d9622b;color:#fff':''}">${fm(R.y[i])}</td></tr>`;}
+  $('circbox').innerHTML=s+'</table>';} else $('circbox').innerHTML='';}
+function grp(id,key,cb){document.querySelectorAll('#'+id+' button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#'+id+' button').forEach(x=>x.classList.toggle('on',x==b));cb(b.dataset[key]);});}
+grp('modes','m',v=>{mode=v;draw1();});grp('ops','o',v=>{op=v;draw1();});
+document.querySelectorAll('#pres button').forEach(b=>b.onclick=()=>{$('fin').value=b.dataset.f.replace(/,/g,', ');$('hin').value=b.dataset.h.replace(/,/g,', ');if(b.dataset.c){mode='circ';document.querySelectorAll('#modes button').forEach(x=>x.classList.toggle('on',x.dataset.m=='circ'));}$('n').value=0;draw1();});
+$('fin').oninput=draw1;$('hin').oninput=draw1;$('n').oninput=draw1;
+$('play').onclick=()=>{if(timer){clearInterval(timer);timer=null;$('play').textContent='▶ Anima';return;}$('play').textContent='■ Stop';$('n').value=0;draw1();timer=setInterval(()=>{const s=$('n');if(+s.value>=+s.max){clearInterval(timer);timer=null;$('play').textContent='▶ Anima';return;}s.value=+s.value+1;draw1();},900);};
+draw1();
+
+// ---------------- 2D
+const NI=16;let img=Array.from({length:NI},()=>new Array(NI).fill(0)),padm='zero',op2='conv',sel=[8,8];
+function preset(p){for(let m=0;m<NI;m++)for(let n=0;n<NI;n++){let v=0;
+ if(p=='square')v=(m>=5&&m<11&&n>=5&&n<11)?9:0;if(p=='edge')v=n>=8?9:0;if(p=='dot')v=(m==8&&n==8)?9:0;if(p=='noise')v=Math.round(4.5+2.5*Math.sin(m*12.9898+n*78.233)*Math.cos(n*4.1+m)*1.6);if(p=='checker')v=(m+n)%2?9:0;
+ img[m][n]=Math.max(0,Math.min(9,v));}draw2();}
+const KER={id:[[0,0,0],[0,1,0],[0,0,0]],box:[[1,1,1],[1,1,1],[1,1,1]].map(r=>r.map(x=>x/9)),bin:[[1,2,1],[2,4,2],[1,2,1]].map(r=>r.map(x=>x/16)),
+ sobx:[[-1,0,1],[-2,0,2],[-1,0,1]],soby:[[-1,-2,-1],[0,0,0],[1,2,1]],lap:[[0,1,0],[1,-4,1],[0,1,0]],sharp:[[1,2,1],[2,4,2],[1,2,1]].map((r,i)=>r.map((x,j)=>(i==1&&j==1?2:0)-x/16)),custom:[[0,-1,0],[-1,5,-1],[0,-1,0]]};
+function kernel(){const k=$('ksel').value;if(k=='gauss5'){const s=+$('sig').value;let g=[],t=0;for(let i=-2;i<=2;i++){const r=[];for(let j=-2;j<=2;j++){const v=Math.exp(-(i*i+j*j)/(2*s*s));r.push(v);t+=v;}g.push(r);}return g.map(r=>r.map(v=>v/t));}
+ if(k=='custom')return KER.custom;return KER[k];}
+function kgridUI(){const K=kernel(),ed=$('ksel').value=='custom';let s='<table class="t">';K.forEach((r,i)=>{s+='<tr>'+r.map((v,j)=>ed?`<td><input data-i="${i}" data-j="${j}" value="${fm(v)}" style="width:46px;font:inherit;text-align:right"></td>`:`<td>${fm(v)}</td>`).join('')+'</tr>';});
+ $('kgrid').innerHTML=s+'</table>'+`<div class="hint">somma dei pesi (DC gain) = ${fm(K.flat().reduce((a,b)=>a+b,0))}</div>`;
+ if(ed)$('kgrid').querySelectorAll('input').forEach(inp=>inp.oninput=()=>{const v=parseFloat(inp.value);if(!isNaN(v)){KER.custom[+inp.dataset.i][+inp.dataset.j]=v;draw2(false);}});}
+function px(m,n){const P=padm;if(m>=0&&m<NI&&n>=0&&n<NI)return img[m][n];
+ if(P=='zero')return 0;const cl=x=>Math.max(0,Math.min(NI-1,x)),rf=x=>x<0?-x:x>=NI?2*NI-2-x:x,wr=x=>((x%NI)+NI)%NI;
+ if(P=='rep')return img[cl(m)][cl(n)];if(P=='ref')return img[rf(m)][rf(n)];return img[wr(m)][wr(n)];}
+function conv2(){const K=kernel(),k=K.length,r=(k-1)/2;const out=Array.from({length:NI},()=>new Array(NI).fill(0));
+ for(let m=0;m<NI;m++)for(let n=0;n<NI;n++){let s=0;for(let a=-r;a<=r;a++)for(let b=-r;b<=r;b++){const w=op2=='conv'?K[r-a][r-b]:K[r+a][r+b];s+=w*px(m+a,n+b);}out[m][n]=s;}return out;}
+function paint(cv,A,signed,lo,hi,mark){const c=cv.getContext('2d'),s=320/NI;for(let m=0;m<NI;m++)for(let n=0;n<NI;n++){const v=A[m][n];let col;
+ if(signed){const t=Math.max(-1,Math.min(1,v/Math.max(Math.abs(lo),Math.abs(hi),1e-9)));const R=t>0?255:Math.round(255*(1+t)),B=t<0?255:Math.round(255*(1-t)),G=Math.round(255*(1-Math.abs(t)));col=`rgb(${R},${G},${B})`;}
+ else{const g=Math.round(255*Math.max(0,Math.min(1,(v-lo)/((hi-lo)||1))));col=`rgb(${g},${g},${g})`;}
+ c.fillStyle=col;c.fillRect(n*s,m*s,s,s);}
+ c.strokeStyle='rgba(0,0,0,.08)';for(let i=0;i<=NI;i++){c.beginPath();c.moveTo(i*s,0);c.lineTo(i*s,320);c.moveTo(0,i*s);c.lineTo(320,i*s);c.stroke();}
+ if(mark){const k=kernel().length,r=(k-1)/2;c.strokeStyle='#d9622b';c.lineWidth=2;c.strokeRect((mark[1]-r)*s,(mark[0]-r)*s,k*s,k*s);c.lineWidth=1;}}
+function draw2(rebuild=true){$('brusho').value=$('brush').value;$('sigo').value=$('sig').value;if(rebuild)kgridUI();
+ const O=conv2(),fl=O.flat(),lo=Math.min(...fl),hi=Math.max(...fl);const signed=lo<-1e-9;
+ paint($('inp'),img,false,0,9,sel);paint($('out'),O,signed,lo,hi,null);const c=$('out').getContext('2d'),s=320/NI;c.strokeStyle='#d9622b';c.lineWidth=2;c.strokeRect(sel[1]*s,sel[0]*s,s,s);c.lineWidth=1;
+ $('orange').textContent=`(min ${fm(lo)}, max ${fm(hi)}${signed?'; rosso +, blu −':''})`;
+ // detail
+ const K=kernel(),k=K.length,r=(k-1)/2,[m,n]=sel;let rows=[],tot=0,terms=[];
+ for(let a=-r;a<=r;a++){const row=[];for(let b=-r;b<=r;b++){const w=op2=='conv'?K[r-a][r-b]:K[r+a][r+b];const v=px(m+a,n+b);row.push([v,w]);if(w!==0){terms.push(`${fm(v)}·${fm(w)}`);}tot+=v*w;}rows.push(row);}
+ let s2=`Pixel (riga ${m}, colonna ${n})\n${op2=='conv'?'kernel RIBALTATO (180°) sovrapposto al vicinato:':'kernel sovrapposto (senza flip):'}\n\nvicinato        pesi\n`;
+ rows.forEach(row=>{s2+=row.map(([v])=>fm(v).padStart(4)).join(' ')+'   |  '+row.map(([,w])=>fm(w).padStart(7)).join(' ')+'\n';});
+ s2+=`\nsomma dei prodotti (solo pesi ≠ 0):\n${terms.join(' + ')||'0'}\n= <b>${fm(tot)}</b>`;
+ if(['sobx','soby','sharp','custom'].includes($('ksel').value))s2+=`\n\n(kernel non simmetrico: convoluzione e correlazione danno segni/valori diversi)`;
+ $('t2').innerHTML=s2;}
+let painting=false;
+function paintEv(e){const r=$('inp').getBoundingClientRect(),n=Math.floor((e.clientX-r.left)/r.width*NI),m=Math.floor((e.clientY-r.top)/r.height*NI);if(m>=0&&m<NI&&n>=0&&n<NI){img[m][n]=+$('brush').value;draw2(false);}}
+$('inp').onpointerdown=e=>{painting=true;$('inp').setPointerCapture(e.pointerId);paintEv(e);};$('inp').onpointermove=e=>{if(painting)paintEv(e);};$('inp').onpointerup=()=>painting=false;
+$('out').onpointerdown=e=>{const r=$('out').getBoundingClientRect();sel=[Math.floor((e.clientY-r.top)/r.height*NI),Math.floor((e.clientX-r.left)/r.width*NI)];draw2(false);};
+document.querySelectorAll('#ipres button').forEach(b=>b.onclick=()=>preset(b.dataset.p));
+grp('pads','p',v=>{padm=v;draw2(false);});grp('ops2','o',v=>{op2=v;draw2(false);});
+$('ksel').onchange=()=>draw2();$('sig').oninput=()=>draw2();$('brush').oninput=()=>$('brusho').value=$('brush').value;
+sel=[5,5];preset('square');
+</script></body></html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><title>Fourier: serie, DFT, 2D, teorema di convoluzione</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><script src="embed.js"></script><link rel="stylesheet" href="stile.css"></head>
+<body>
+<header><h1>Fourier: dalla serie alla DFT 2D</h1>
+<p>Lezione 3 · X[u] = Σ<sub>n</sub> x[n]·e<sup>−2πj·un/N</sup> · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Serie di Fourier: somma di sinusoidi (e Gibbs)</h2>
+<div class="row"><div class="col">
+<div class="btns" id="wtype"><button data-w="sq" class="on">Onda quadra</button><button data-w="saw">Dente di sega</button><button data-w="tri">Triangolare</button></div>
+<label class="ctl"><span class="n">Numero di armoniche K</span><input type="range" id="K" min="1" max="60" value="3"><output id="Ko"></output></label>
+<label class="ctl"><span class="n">Punto t (in unità di π)</span><input type="range" id="tt" min="-1" max="1" step="0.01" value="0.5"><output id="tto"></output></label>
+<div class="calc" id="fs"></div></div>
+<div class="col" style="flex:2 1 560px"><canvas id="cfs" width="720" height="300"></canvas><canvas id="cfb" width="720" height="110"></canvas>
+<div class="legend"><span><i style="background:#2a6fdb"></i>segnale vero</span><span><i style="background:#d9622b"></i>somma parziale</span><span><i style="background:#bbb"></i>ultima armonica aggiunta</span></div></div></div>
+</section>
+
+<section class="card">
+<h2>2 · DFT 1D passo per passo</h2>
+<p class="lead">Scrivi i tuoi numeri (fino a 16). Per la frequenza u scelta vedi ogni termine x[n]·e<sup>−2πjun/N</sup>: è x[n] moltiplicato per un punto sul cerchio unitario. Sul piano complesso i termini sono frecce messe in fila: dove arriva l'ultima freccia c'è X[u].</p>
+<div class="row"><div class="col">
+<label>Segnale x <input type="text" id="xin" value="1, 2, 3, 4"></label>
+<div class="btns" id="xp"><button data-x="1,2,3,4">[1,2,3,4]</button><button data-x="1,0,0,0">impulso</button><button data-x="0,1,0,0">impulso traslato</button><button data-x="1,1,1,1">costante</button><button data-x="1,0,-1,0">coseno</button><button data-x="0,1,0,-1">seno</button><button data-x="1,1,1,1,-1,-1,-1,-1">quadra N=8</button><button data-x="0,0,0,1,1,0,0,0">rettangolo</button><button data-x="1,-1,1,-1,1,-1,1,-1">Nyquist</button></div>
+<label class="ctl"><span class="n">Frequenza u</span><input type="range" id="u" min="0" max="3" value="1"><output id="uo"></output></label>
+<div id="dtab"></div>
+<div class="calc" id="dres" style="margin-top:8px"></div></div>
+<div class="col" style="flex:0 0 auto"><canvas id="cplane" width="360" height="360"></canvas></div>
+<div class="col"><div><b>Spettro</b> <label style="font-size:13px"><input type="checkbox" id="shift"> fftshift (DC al centro)</label></div><canvas id="spec" width="380" height="330"></canvas></div>
+</div>
+</section>
+
+<section class="card">
+<h2>3 · Teorema di convoluzione: 𝓕{f ⊛ h} = F · H</h2>
+<div class="row"><div class="col">
+<label>f <input type="text" id="cf" value="1, 2, 3, 4"></label>
+<label>h (circolare, completato con zeri fino a N) <input type="text" id="ch" value="1, -1"></label>
+<div class="hint">Esempio della slide 29: f = [1,2,3,4], h = [1,−1,0,0].</div></div>
+<div class="col" style="flex:2 1 600px"><div id="ctab"></div></div></div>
+</section>
+
+<section class="card">
+<h2>4 · Onde 2D e spettro 2D</h2>
+<p class="lead">s[m,n] = cos(2π(u·n/N + v·m/M)), N = M = 32. Lo spettro di un coseno puro è una coppia di punti simmetrici: (u, v) e (−u, −v).</p>
+<div class="row"><div class="col">
+<label class="ctl"><span class="n">u (orizzontale)</span><input type="range" id="u2" min="-16" max="16" value="3"><output id="u2o"></output></label>
+<label class="ctl"><span class="n">v (verticale)</span><input type="range" id="v2" min="-16" max="16" value="1"><output id="v2o"></output></label>
+<label class="ctl"><span class="n">aggiungi 2ª onda (u=−5, v=6)</span><input type="checkbox" id="w2"></label>
+<div class="hint">Prova u = 16: è la frequenza di Nyquist (righe alternate). Con N = 32, una frequenza u = 20 sarebbe identica a u = −12 (aliasing), quindi non serve oltre ±16.</div></div>
+<div class="col" style="flex:0 0 auto"><div>Immagine</div><canvas id="w2d" width="256" height="256"></canvas></div>
+<div class="col" style="flex:0 0 auto"><div>|DFT| centrata</div><canvas id="w2f" width="256" height="256"></canvas></div></div>
+</section>
+
+<section class="card">
+<h2>5 · Filtrare un'immagine in frequenza</h2>
+<p class="lead">Calcolo la DFT 2D (64×64), moltiplico per una maschera (passa-basso, passa-alto o passa-banda) e torno indietro con la IDFT. Il passa-basso sfoca, il passa-alto lascia i bordi. Con una maschera netta compare il <i>ringing</i> (Gibbs in 2D); la maschera gaussiana non lo produce.</p>
+<div class="row"><div class="col">
+<div class="btns" id="imgs"><button data-i="shapes" class="on">Forme</button><button data-i="stripes">Righe + cerchio</button><button data-i="text">Scacchi + rumore</button></div>
+<div class="btns" id="filt"><button data-f="lp" class="on">Passa-basso</button><button data-f="hp">Passa-alto</button><button data-f="bp">Passa-banda</button></div>
+<div class="btns" id="shape"><button data-s="ideal" class="on">Maschera netta</button><button data-s="gauss">Maschera gaussiana</button></div>
+<label class="ctl"><span class="n">raggio r</span><input type="range" id="rad" min="1" max="32" value="8"><output id="rado"></output></label>
+<div class="calc" id="fres"></div></div>
+<div class="col" style="flex:0 0 auto"><div>Originale</div><canvas id="i0" width="192" height="192"></canvas></div>
+<div class="col" style="flex:0 0 auto"><div>log|DFT| × maschera</div><canvas id="i1" width="192" height="192"></canvas></div>
+<div class="col" style="flex:0 0 auto"><div>Risultato (IDFT)</div><canvas id="i2" width="192" height="192"></canvas></div></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const parse=s=>s.split(/[,\s;]+/).filter(x=>x!=='').map(Number).filter(x=>!isNaN(x));
+const f3=v=>{const r=Math.round(v*1000)/1000;return (Object.is(r,-0)?0:r)};
+const cfmt=([a,b])=>{a=f3(a);b=f3(b);if(b===0)return ''+a;if(a===0)return (b===1?'':b===-1?'−':b)+'j';return `${a} ${b<0?'−':'+'} ${Math.abs(b)===1?'':Math.abs(b)}j`;};
+const cmul=([a,b],[c,d])=>[a*c-b*d,a*d+b*c];
+function dft(x,inv=false){const N=x.length,s=inv?1:-1;return Array.from({length:N},(_,u)=>{let re=0,im=0;for(let n=0;n<N;n++){const a=s*2*Math.PI*u*n/N,[xr,xi]=Array.isArray(x[n])?x[n]:[x[n],0];re+=xr*Math.cos(a)-xi*Math.sin(a);im+=xr*Math.sin(a)+xi*Math.cos(a);}return inv?[re/N,im/N]:[re,im];});}
+function grp(id,key,cb){document.querySelectorAll('#'+id+' button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#'+id+' button').forEach(x=>x.classList.toggle('on',x==b));cb(b.dataset[key]);});}
+// ---------- 1 Fourier series
+let wt='sq';
+const WAVES={sq:{f:t=>Math.sign(Math.sin(t))||0,b:k=>k%2?4/(Math.PI*k):0,name:'quadra',form:'b_k = 4/(πk) per k dispari, 0 per k pari'},
+ saw:{f:t=>{let x=((t+Math.PI)%(2*Math.PI)+2*Math.PI)%(2*Math.PI)-Math.PI;return x/Math.PI;},b:k=>2*((k%2)?1:-1)/(Math.PI*k),name:'dente di sega',form:'b_k = 2(−1)^(k+1)/(πk)'},
+ tri:{f:t=>{let x=((t+Math.PI)%(2*Math.PI)+2*Math.PI)%(2*Math.PI)-Math.PI;return Math.abs(x)<=Math.PI/2?2*x/Math.PI:2*(Math.sign(x)*Math.PI-x)/Math.PI;},b:k=>k%2?8/(Math.PI*Math.PI*k*k)*(((k-1)/2)%2?-1:1):0,name:'triangolare',form:'b_k = ±8/(π²k²) per k dispari (decade come 1/k²)'}};
+function drawFS(){const K=+$('K').value,tp=+$('tt').value;$('Ko').value=K;$('tto').value=tp+'π';const w=WAVES[wt];
+ const c=$('cfs').getContext('2d'),W=720,H=300;c.clearRect(0,0,W,H);const X=t=>20+(t+Math.PI)/(2*Math.PI)*(W-40),Y=v=>H/2-v*(H/2-25);
+ c.strokeStyle='#e5e5e5';[-1,0,1].forEach(v=>{c.beginPath();c.moveTo(20,Y(v));c.lineTo(W-20,Y(v));c.stroke();});
+ const S=t=>{let s=0;for(let k=1;k<=K;k++)s+=w.b(k)*Math.sin(k*t);return s;};
+ let lastK=0;for(let k=K;k>=1;k--)if(w.b(k)){lastK=k;break;}
+ const plotF=(fn,col,lw)=>{c.strokeStyle=col;c.lineWidth=lw;c.beginPath();for(let i=0;i<=900;i++){const t=-Math.PI+2*Math.PI*i/900;i?c.lineTo(X(t),Y(fn(t))):c.moveTo(X(t),Y(fn(t)));}c.stroke();};
+ if(lastK)plotF(t=>w.b(lastK)*Math.sin(lastK*t),'#bbb',1);plotF(w.f,'#2a6fdb',2);plotF(S,'#d9622b',2.2);
+ const t0=tp*Math.PI;c.fillStyle='#111';c.beginPath();c.arc(X(t0),Y(S(t0)),4,0,7);c.fill();c.strokeStyle='#999';c.setLineDash([3,3]);c.beginPath();c.moveTo(X(t0),15);c.lineTo(X(t0),H-10);c.stroke();c.setLineDash([]);
+ let mx=-9;for(let i=0;i<=3000;i++){const t=-Math.PI+2*Math.PI*i/3000;mx=Math.max(mx,S(t));}
+ const b=$('cfb').getContext('2d');b.clearRect(0,0,720,110);const bw=(700)/60;for(let k=1;k<=60;k++){const v=w.b(k);b.fillStyle=k<=K?'#d9622b':'#ddd';b.fillRect(10+(k-1)*bw,55-v*40,bw-2,v*40);}b.fillStyle='#777';b.font='11px sans-serif';b.fillText('coefficienti b_k (k = 1…60); arancioni = quelli usati',12,105);
+ let rows=[],acc=0;for(let k=1;k<=Math.min(K,8);k++){const v=w.b(k)*Math.sin(k*t0);acc+=v;if(w.b(k))rows.push(`k=${k}: ${f3(w.b(k))}·sin(${k}·${tp}π) = ${f3(v)}   somma = ${f3(acc)}`);}
+ $('fs').innerHTML=`Onda ${w.name}: ${w.form}\n\nIn t = ${tp}π  (valore vero ${f3(w.f(t0))}):\n${rows.join('\n')}${K>8?`\n… (altri ${K-8} termini)`:''}\nsomma parziale con K=${K}: <b>${f3(S(t0))}</b>\n\nmassimo della somma parziale: ${f3(mx)}${wt=='sq'?` (overshoot ${f3((mx-1)*100)}%; aumentando K scende verso ≈ 9% ma non sparisce: Gibbs)`:''}`;}
+grp('wtype','w',v=>{wt=v;drawFS();});$('K').oninput=drawFS;$('tt').oninput=drawFS;drawFS();
+// ---------- 2 DFT step by step
+function drawDFT(){const x=parse($('xin').value).slice(0,16);if(!x.length)return;const N=x.length;const us=$('u');us.max=N-1;if(+us.value>N-1)us.value=N-1;const u=+us.value;$('uo').value=u;
+ const terms=x.map((v,n)=>{const a=-2*Math.PI*u*n/N;const e=[Math.cos(a),Math.sin(a)];return {n,v,a,e,p:[v*e[0],v*e[1]]};});
+ let s='<table class="t"><tr><th>n</th><th>x[n]</th><th>angolo −2πun/N</th><th>e^{…} = cos + j·sin</th><th>x[n]·e^{…}</th></tr>';
+ terms.forEach(t=>{s+=`<tr><td>${t.n}</td><td>${f3(t.v)}</td><td>${f3(t.a*180/Math.PI)}°</td><td>${cfmt(t.e)}</td><td>${cfmt(t.p)}</td></tr>`;});
+ const X=dft(x);const Xu=X[u];s+=`<tr><th colspan="4" style="text-align:right">X[${u}] = somma</th><th>${cfmt(Xu)}</th></tr></table>`;$('dtab').innerHTML=s;
+ const mag=Math.hypot(...Xu),ph=Math.atan2(Xu[1],Xu[0])*180/Math.PI;
+ const xr=dft(X,true);
+ $('dres').innerHTML=`X[${u}] = <b>${cfmt(Xu)}</b>\n|X[${u}]| = ${f3(mag)},  fase = ${f3(mag<1e-9?0:ph)}°\n${u?`frequenza ${u<=N/2?u:u-N} (${u>N/2?'negativa, = N−u':u==N/2?'Nyquist':'positiva'})`:'u = 0: DC = somma = N·media = '+f3(x.reduce((a,b)=>a+b,0))}\n${u&&u!=N/2?`simmetria coniugata: X[${N-u}] = ${cfmt(X[N-u])} = conj(X[${u}])`:''}\n\nX completo = [${X.map(cfmt).join(',  ')}]\nIDFT(X) = [${xr.map(z=>f3(z[0])).join(', ')}]  ✓`;
+ // complex plane
+ const c=$('cplane').getContext('2d'),W=360,C=180;c.clearRect(0,0,W,W);let lim=Math.max(1,...terms.reduce((acc,t)=>{const l=acc.length?acc[acc.length-1]:[0,0];acc.push([l[0]+t.p[0],l[1]+t.p[1]]);return acc;},[]).map(p=>Math.max(Math.abs(p[0]),Math.abs(p[1]))),...x.map(Math.abs));
+ const sc=150/lim,P=([a,b])=>[C+a*sc,C-b*sc];
+ c.strokeStyle='#ddd';c.beginPath();c.moveTo(0,C);c.lineTo(W,C);c.moveTo(C,0);c.lineTo(C,W);c.stroke();c.fillStyle='#999';c.font='11px sans-serif';c.fillText('Re',W-20,C-5);c.fillText('Im',C+5,12);
+ c.strokeStyle='#eee';c.beginPath();c.arc(C,C,sc,0,7);c.stroke();c.fillText('|z|=1',C+sc*0.72,C-sc*0.72);
+ const cols=['#2a6fdb','#1f9d6b','#8a4fd1','#d9622b','#c49000','#d23c3c','#555','#0aa'];let cur=[0,0];
+ terms.forEach((t,i)=>{const a=P(cur),nx=[cur[0]+t.p[0],cur[1]+t.p[1]],b=P(nx);c.strokeStyle=cols[i%8];c.lineWidth=2.2;c.beginPath();c.moveTo(...a);c.lineTo(...b);c.stroke();
+  const ang=Math.atan2(b[1]-a[1],b[0]-a[0]);if(Math.hypot(b[0]-a[0],b[1]-a[1])>4){c.beginPath();c.moveTo(...b);c.lineTo(b[0]-8*Math.cos(ang-0.4),b[1]-8*Math.sin(ang-0.4));c.lineTo(b[0]-8*Math.cos(ang+0.4),b[1]-8*Math.sin(ang+0.4));c.fillStyle=cols[i%8];c.fill();}
+  c.fillStyle=cols[i%8];c.fillText('n='+i,(a[0]+b[0])/2+4,(a[1]+b[1])/2-4);cur=nx;});
+ c.fillStyle='#111';c.beginPath();c.arc(...P(cur),5,0,7);c.fill();c.fillText('X['+u+']',P(cur)[0]+7,P(cur)[1]+14);
+ // spectrum
+ const sp=$('spec').getContext('2d'),SW=380,SH=330;sp.clearRect(0,0,SW,SH);const sh=$('shift').checked;const idx=[...Array(N).keys()].map(k=>sh?(k+Math.ceil(N/2))%N:k);
+ const mags=X.map(z=>Math.hypot(...z)),mm=Math.max(1e-9,...mags),bw=(SW-40)/N;
+ sp.fillStyle='#555';sp.font='11px sans-serif';sp.fillText('|X[u]|',4,14);sp.fillText('fase (gradi)',4,196);
+ idx.forEach((k,i)=>{const h=mags[k]/mm*140;sp.fillStyle=k==u?'#d9622b':'#2a6fdb';sp.fillRect(30+i*bw+2,165-h,bw-4,h);sp.fillStyle='#333';sp.fillText(f3(mags[k]),30+i*bw+2,160-h);
+  const lab=sh?(k<=N/2-1||N%2&&k<=N/2?k:k-N):k;sp.fillText(lab,30+i*bw+bw/2-4,180);
+  const ph=mags[k]<1e-9?0:Math.atan2(X[k][1],X[k][0]);const hp=ph/Math.PI*55;sp.fillStyle=k==u?'#d9622b':'#8a4fd1';sp.fillRect(30+i*bw+2,265-Math.max(0,hp),bw-4,Math.abs(hp));});
+ sp.strokeStyle='#ccc';sp.beginPath();sp.moveTo(30,165);sp.lineTo(SW-5,165);sp.moveTo(30,265);sp.lineTo(SW-5,265);sp.stroke();sp.fillStyle='#999';sp.fillText('+180',2,215);sp.fillText('−180',2,322);sp.fillText(sh?'frequenza (centrata)':'indice u',SW-110,180);}
+document.querySelectorAll('#xp button').forEach(b=>b.onclick=()=>{$('xin').value=b.dataset.x.replace(/,/g,', ');drawDFT();});
+$('xin').oninput=drawDFT;$('u').oninput=drawDFT;$('shift').onchange=drawDFT;drawDFT();
+// ---------- 3 convolution theorem
+function drawCT(){const f=parse($('cf').value);let h=parse($('ch').value);const N=f.length;if(!N)return;h=h.concat(new Array(Math.max(0,N-h.length)).fill(0)).slice(0,N);
+ const F=dft(f),H=dft(h),P=F.map((z,i)=>cmul(z,H[i])),y=dft(P,true);const yd=f.map((_,n)=>h.reduce((s,hv,j)=>s+hv*f[((n-j)%N+N)%N],0));
+ let s='<table class="t"><tr><th>u / n</th>'+f.map((_,i)=>'<th>'+i+'</th>').join('')+'</tr>';
+ const row=(lab,arr,fn,st='')=>`<tr><th style="${st}">${lab}</th>${arr.map(v=>`<td style="${st}">${fn(v)}</td>`).join('')}</tr>`;
+ s+=row('f[n]',f,f3)+row('h[n]',h,f3)+row('F[u] = DFT(f)',F,cfmt)+row('H[u] = DFT(h)',H,cfmt)+row('F·H (punto a punto)',P,cfmt,'background:#fdeee6')+row('IDFT(F·H)',y,z=>f3(z[0]),'background:#e8f6ef')+row('f ⊛ h diretto',yd,f3,'background:#e8f6ef')+'</table>';
+ const ok=yd.every((v,i)=>Math.abs(v-y[i][0])<1e-9);
+ s+=`<div class="calc" style="margin-top:8px">${ok?'✓ Le ultime due righe coincidono: convolvere nello spazio = moltiplicare in frequenza.':'✗'}\n|H[u]| = [${H.map(z=>f3(Math.hypot(...z))).join(', ')}]  → ${Math.hypot(...H[0])<1e-9?'H[0]=0: il filtro cancella la media (passa-alto/derivata)':Math.abs(Math.hypot(...H[0])-1)<1e-9?'H[0]=1: conserva la media':'H[0] = '+f3(Math.hypot(...H[0]))}\nEsempio u=1: (${cfmt(F[1]||[0,0])}) · (${cfmt(H[1]||[0,0])}) = ${cfmt(P[1]||[0,0])}</div>`;
+ $('ctab').innerHTML=s;}
+$('cf').oninput=drawCT;$('ch').oninput=drawCT;drawCT();
+// ---------- 2D helpers
+function dft2(A,inv=false){const M=A.length,N=A[0].length;let R=A.map(r=>dft(r,inv));const out=Array.from({length:M},()=>new Array(N));
+ for(let n=0;n<N;n++){const col=dft(R.map(r=>r[n]),inv);for(let m=0;m<M;m++)out[m][n]=col[m];}return out;}
+function show(cv,A,mode){const M=A.length,N=A[0].length,c=cv.getContext('2d'),W=cv.width,s=W/N;let lo=Infinity,hi=-Infinity;A.flat().forEach(v=>{lo=Math.min(lo,v);hi=Math.max(hi,v);});
+ for(let m=0;m<M;m++)for(let n=0;n<N;n++){let t=(A[m][n]-lo)/((hi-lo)||1);if(mode=='mag')t=Math.pow(t,0.8);const g=Math.round(255*t);c.fillStyle=mode=='mag'?`rgb(${g},${Math.round(g*0.75)},${Math.round(80+g*0.4)})`:`rgb(${g},${g},${g})`;c.fillRect(n*s,m*s,s+0.5,s+0.5);}}
+const center=A=>{const M=A.length,N=A[0].length;return A.map((r,m)=>r.map((_,n)=>A[(m+M/2)%M][(n+N/2)%N]));};
+function drawW2(){const u=+$('u2').value,v=+$('v2').value;$('u2o').value=u;$('v2o').value=v;const N=32;
+ const A=Array.from({length:N},(_,m)=>Array.from({length:N},(_,n)=>Math.cos(2*Math.PI*(u*n/N+v*m/N))+($('w2').checked?0.6*Math.cos(2*Math.PI*(-5*n/N+6*m/N)):0)));
+ show($('w2d'),A);const F=center(dft2(A).map(r=>r.map(z=>Math.hypot(...z))));show($('w2f'),F,'mag');
+ const c=$('w2f').getContext('2d');c.strokeStyle='rgba(255,255,255,.3)';c.beginPath();c.moveTo(128,0);c.lineTo(128,256);c.moveTo(0,128);c.lineTo(256,128);c.stroke();c.fillStyle='#fff';c.font='11px sans-serif';c.fillText('(0,0)',131,124);}
+['u2','v2','w2'].forEach(i=>$(i).oninput=drawW2);drawW2();
+// ---------- 5 filtering
+let imgType='shapes',ftype='lp',fshape='ideal';const NI=64;
+function makeImg(){return Array.from({length:NI},(_,m)=>Array.from({length:NI},(_,n)=>{let v=0.15;
+ if(imgType=='shapes'){if(m>10&&m<30&&n>8&&n<30)v=0.9;if((m-42)**2+(n-42)**2<120)v=0.6;if(n>45&&n<50&&m>5&&m<35)v=1;}
+ if(imgType=='stripes'){v=0.5+0.4*Math.sin(2*Math.PI*n/6);if((m-40)**2+(n-24)**2<150)v=1;}
+ if(imgType=='text'){v=((m>>3)+(n>>3))%2?0.8:0.2;v+=0.25*Math.sin(m*12.99+n*78.23)*Math.cos(m*3.1-n*7.7);}
+ return v;}));}
+function drawFilt(){const r=+$('rad').value;$('rado').value=r;const A=makeImg();const F=dft2(A);
+ const mask=(m,n)=>{const fm=m<NI/2?m:m-NI,fn=n<NI/2?n:n-NI,d=Math.hypot(fm,fn);let lp;
+  if(fshape=='ideal')lp=d<=r?1:0;else lp=Math.exp(-d*d/(2*r*r));
+  if(ftype=='lp')return lp;if(ftype=='hp')return 1-lp;const r2=r*0.5;const lp2=fshape=='ideal'?(d<=r2?1:0):Math.exp(-d*d/(2*r2*r2));return Math.max(0,lp-lp2);};
+ const G=F.map((row,m)=>row.map((z,n)=>[z[0]*mask(m,n),z[1]*mask(m,n)]));const B=dft2(G,true).map(r=>r.map(z=>z[0]));
+ show($('i0'),A);show($('i1'),center(G.map(r=>r.map(z=>Math.log(1+Math.hypot(...z))))),'mag');show($('i2'),B);
+ let kept=0,tot=0,ek=0,et=0;F.forEach((row,m)=>row.forEach((z,n)=>{const mk=mask(m,n),e=z[0]**2+z[1]**2;tot++;if(mk>0.5)kept++;et+=e;ek+=e*mk*mk;}));
+ $('fres').innerHTML=`coefficienti con maschera > 0.5: ${kept} su ${tot} (${f3(kept/tot*100)}%)\nenergia conservata: ${f3(ek/et*100)}%\nDC (media) ${ftype=='lp'?'conservato':'rimosso'} → ${ftype=='lp'?'luminosità media uguale':'il risultato oscilla attorno a 0 (qui riscalato)'}`;}
+grp('imgs','i',v=>{imgType=v;drawFilt();});grp('filt','f',v=>{ftype=v;drawFilt();});grp('shape','s',v=>{fshape=v;drawFilt();});$('rad').oninput=drawFilt;drawFilt();
+</script></body></html>

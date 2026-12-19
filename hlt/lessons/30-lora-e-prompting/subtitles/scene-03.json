@@ -1,0 +1,767 @@
+{
+  "duration": 55.113,
+  "segments": [
+    {
+      "start": 0.57,
+      "end": 1.79,
+      "text": "Si può stringere ancora.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 0.57,
+          "end": 0.65
+        },
+        {
+          "text": "può",
+          "start": 0.71,
+          "end": 0.79
+        },
+        {
+          "text": "stringere",
+          "start": 0.85,
+          "end": 1.31
+        },
+        {
+          "text": "ancora.",
+          "start": 1.37,
+          "end": 1.79
+        }
+      ]
+    },
+    {
+      "start": 2.51,
+      "end": 5.95,
+      "text": "I pesi congelati nessuno li aggiorna, devono solo stare lì.",
+      "words": [
+        {
+          "text": "I",
+          "start": 2.51,
+          "end": 2.55
+        },
+        {
+          "text": "pesi",
+          "start": 2.59,
+          "end": 2.83
+        },
+        {
+          "text": "congelati",
+          "start": 2.87,
+          "end": 3.49
+        },
+        {
+          "text": "nessuno",
+          "start": 3.71,
+          "end": 4.13
+        },
+        {
+          "text": "li",
+          "start": 4.17,
+          "end": 4.23
+        },
+        {
+          "text": "aggiorna,",
+          "start": 4.27,
+          "end": 4.71
+        },
+        {
+          "text": "devono",
+          "start": 5.15,
+          "end": 5.41
+        },
+        {
+          "text": "solo",
+          "start": 5.45,
+          "end": 5.61
+        },
+        {
+          "text": "stare",
+          "start": 5.65,
+          "end": 5.83
+        },
+        {
+          "text": "lì.",
+          "start": 5.87,
+          "end": 5.95
+        }
+      ]
+    },
+    {
+      "start": 6.49,
+      "end": 9.23,
+      "text": "E allora che bisogno c'è di sedici bit l'uno?",
+      "words": [
+        {
+          "text": "E",
+          "start": 6.49,
+          "end": 6.53
+        },
+        {
+          "text": "allora",
+          "start": 6.59,
+          "end": 6.87
+        },
+        {
+          "text": "che",
+          "start": 7.17,
+          "end": 7.25
+        },
+        {
+          "text": "bisogno",
+          "start": 7.35,
+          "end": 7.67
+        },
+        {
+          "text": "c'è",
+          "start": 7.73,
+          "end": 7.83
+        },
+        {
+          "text": "di",
+          "start": 7.89,
+          "end": 7.97
+        },
+        {
+          "text": "sedici",
+          "start": 8.19,
+          "end": 8.61
+        },
+        {
+          "text": "bit",
+          "start": 8.67,
+          "end": 8.85
+        },
+        {
+          "text": "l'uno?",
+          "start": 8.97,
+          "end": 9.23
+        }
+      ]
+    },
+    {
+      "start": 9.87,
+      "end": 12.81,
+      "text": "Con quattro bit hai solo sedici valori possibili:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 9.87,
+          "end": 10.03
+        },
+        {
+          "text": "quattro",
+          "start": 10.11,
+          "end": 10.45
+        },
+        {
+          "text": "bit",
+          "start": 10.51,
+          "end": 10.73
+        },
+        {
+          "text": "hai",
+          "start": 11.01,
+          "end": 11.13
+        },
+        {
+          "text": "solo",
+          "start": 11.19,
+          "end": 11.37
+        },
+        {
+          "text": "sedici",
+          "start": 11.51,
+          "end": 11.91
+        },
+        {
+          "text": "valori",
+          "start": 11.97,
+          "end": 12.21
+        },
+        {
+          "text": "possibili:",
+          "start": 12.27,
+          "end": 12.81
+        }
+      ]
+    },
+    {
+      "start": 13.39,
+      "end": 16.391,
+      "text": "arrotondi ogni peso al più vicino, e ti segni quale.",
+      "words": [
+        {
+          "text": "arrotondi",
+          "start": 13.39,
+          "end": 13.81
+        },
+        {
+          "text": "ogni",
+          "start": 13.93,
+          "end": 14.11
+        },
+        {
+          "text": "peso",
+          "start": 14.19,
+          "end": 14.43
+        },
+        {
+          "text": "al",
+          "start": 14.47,
+          "end": 14.53
+        },
+        {
+          "text": "più",
+          "start": 14.59,
+          "end": 14.67
+        },
+        {
+          "text": "vicino,",
+          "start": 14.75,
+          "end": 15.17
+        },
+        {
+          "text": "e",
+          "start": 15.55,
+          "end": 15.59
+        },
+        {
+          "text": "ti",
+          "start": 15.75,
+          "end": 15.83
+        },
+        {
+          "text": "segni",
+          "start": 15.89,
+          "end": 16.111
+        },
+        {
+          "text": "quale.",
+          "start": 16.151,
+          "end": 16.391
+        }
+      ]
+    },
+    {
+      "start": 16.971,
+      "end": 18.371,
+      "text": "Un po' come le taglie dei vestiti.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 16.971,
+          "end": 17.071
+        },
+        {
+          "text": "po'",
+          "start": 17.131,
+          "end": 17.211
+        },
+        {
+          "text": "come",
+          "start": 17.271,
+          "end": 17.431
+        },
+        {
+          "text": "le",
+          "start": 17.511,
+          "end": 17.551
+        },
+        {
+          "text": "taglie",
+          "start": 17.611,
+          "end": 17.811
+        },
+        {
+          "text": "dei",
+          "start": 17.851,
+          "end": 17.931
+        },
+        {
+          "text": "vestiti.",
+          "start": 17.951,
+          "end": 18.371
+        }
+      ]
+    },
+    {
+      "start": 19.251,
+      "end": 21.151,
+      "text": "Il trucco è scegliere bene le taglie:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 19.251,
+          "end": 19.331
+        },
+        {
+          "text": "trucco",
+          "start": 19.371,
+          "end": 19.671
+        },
+        {
+          "text": "è",
+          "start": 19.871,
+          "end": 19.911
+        },
+        {
+          "text": "scegliere",
+          "start": 19.971,
+          "end": 20.371
+        },
+        {
+          "text": "bene",
+          "start": 20.411,
+          "end": 20.591
+        },
+        {
+          "text": "le",
+          "start": 20.651,
+          "end": 20.711
+        },
+        {
+          "text": "taglie:",
+          "start": 20.751,
+          "end": 21.151
+        }
+      ]
+    },
+    {
+      "start": 21.791,
+      "end": 25.511,
+      "text": "i pesi sono quasi tutti vicini a zero, quindi più livelli lì,",
+      "words": [
+        {
+          "text": "i",
+          "start": 21.791,
+          "end": 21.831
+        },
+        {
+          "text": "pesi",
+          "start": 21.851,
+          "end": 22.051
+        },
+        {
+          "text": "sono",
+          "start": 22.111,
+          "end": 22.271
+        },
+        {
+          "text": "quasi",
+          "start": 22.391,
+          "end": 22.711
+        },
+        {
+          "text": "tutti",
+          "start": 22.811,
+          "end": 23.131
+        },
+        {
+          "text": "vicini",
+          "start": 23.171,
+          "end": 23.491
+        },
+        {
+          "text": "a",
+          "start": 23.571,
+          "end": 23.611
+        },
+        {
+          "text": "zero,",
+          "start": 23.671,
+          "end": 23.971
+        },
+        {
+          "text": "quindi",
+          "start": 24.331,
+          "end": 24.551
+        },
+        {
+          "text": "più",
+          "start": 24.771,
+          "end": 24.891
+        },
+        {
+          "text": "livelli",
+          "start": 25.011,
+          "end": 25.331
+        },
+        {
+          "text": "lì,",
+          "start": 25.411,
+          "end": 25.511
+        }
+      ]
+    },
+    {
+      "start": 25.891,
+      "end": 26.831,
+      "text": "pochi agli estremi.",
+      "words": [
+        {
+          "text": "pochi",
+          "start": 25.891,
+          "end": 26.211
+        },
+        {
+          "text": "agli",
+          "start": 26.271,
+          "end": 26.431
+        },
+        {
+          "text": "estremi.",
+          "start": 26.451,
+          "end": 26.831
+        }
+      ]
+    },
+    {
+      "start": 27.951,
+      "end": 31.692,
+      "text": "Fine-tuning completo di un sette miliardi: centododici giga.",
+      "words": [
+        {
+          "text": "Fine-tuning",
+          "start": 27.951,
+          "end": 28.531
+        },
+        {
+          "text": "completo",
+          "start": 28.571,
+          "end": 29.091
+        },
+        {
+          "text": "di",
+          "start": 29.111,
+          "end": 29.171
+        },
+        {
+          "text": "un",
+          "start": 29.211,
+          "end": 29.291
+        },
+        {
+          "text": "sette",
+          "start": 29.371,
+          "end": 29.611
+        },
+        {
+          "text": "miliardi:",
+          "start": 29.651,
+          "end": 30.151
+        },
+        {
+          "text": "centododici",
+          "start": 30.551,
+          "end": 31.351
+        },
+        {
+          "text": "giga.",
+          "start": 31.432,
+          "end": 31.692
+        }
+      ]
+    },
+    {
+      "start": 32.492,
+      "end": 36.672,
+      "text": "Con LoRA quattordici: spariti gradienti e contabilità di Adam.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 32.492,
+          "end": 32.632
+        },
+        {
+          "text": "LoRA",
+          "start": 32.712,
+          "end": 32.992
+        },
+        {
+          "text": "quattordici:",
+          "start": 33.472,
+          "end": 34.132
+        },
+        {
+          "text": "spariti",
+          "start": 34.652,
+          "end": 35.052
+        },
+        {
+          "text": "gradienti",
+          "start": 35.132,
+          "end": 35.632
+        },
+        {
+          "text": "e",
+          "start": 35.672,
+          "end": 35.712
+        },
+        {
+          "text": "contabilità",
+          "start": 35.712,
+          "end": 36.252
+        },
+        {
+          "text": "di",
+          "start": 36.312,
+          "end": 36.372
+        },
+        {
+          "text": "Adam.",
+          "start": 36.452,
+          "end": 36.672
+        }
+      ]
+    },
+    {
+      "start": 37.452,
+      "end": 39.472,
+      "text": "Con QLoRA tre e mezzo.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 37.452,
+          "end": 37.592
+        },
+        {
+          "text": "QLoRA",
+          "start": 37.632,
+          "end": 38.072
+        },
+        {
+          "text": "tre",
+          "start": 38.452,
+          "end": 38.652
+        },
+        {
+          "text": "e",
+          "start": 38.932,
+          "end": 38.972
+        },
+        {
+          "text": "mezzo.",
+          "start": 39.092,
+          "end": 39.472
+        }
+      ]
+    },
+    {
+      "start": 40.332,
+      "end": 43.072,
+      "text": "Da un armadio di server a una scheda da videogiochi.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 40.332,
+          "end": 40.392
+        },
+        {
+          "text": "un",
+          "start": 40.452,
+          "end": 40.532
+        },
+        {
+          "text": "armadio",
+          "start": 40.572,
+          "end": 40.972
+        },
+        {
+          "text": "di",
+          "start": 41.012,
+          "end": 41.052
+        },
+        {
+          "text": "server",
+          "start": 41.112,
+          "end": 41.532
+        },
+        {
+          "text": "a",
+          "start": 41.772,
+          "end": 41.812
+        },
+        {
+          "text": "una",
+          "start": 41.852,
+          "end": 41.972
+        },
+        {
+          "text": "scheda",
+          "start": 42.052,
+          "end": 42.372
+        },
+        {
+          "text": "da",
+          "start": 42.412,
+          "end": 42.472
+        },
+        {
+          "text": "videogiochi.",
+          "start": 42.512,
+          "end": 43.072
+        }
+      ]
+    },
+    {
+      "start": 44.092,
+      "end": 48.133,
+      "text": "Solo le matrici piccole restano a sedici bit, perché loro devono imparare,",
+      "words": [
+        {
+          "text": "Solo",
+          "start": 44.092,
+          "end": 44.272
+        },
+        {
+          "text": "le",
+          "start": 44.312,
+          "end": 44.372
+        },
+        {
+          "text": "matrici",
+          "start": 44.412,
+          "end": 44.732
+        },
+        {
+          "text": "piccole",
+          "start": 44.772,
+          "end": 45.112
+        },
+        {
+          "text": "restano",
+          "start": 45.172,
+          "end": 45.472
+        },
+        {
+          "text": "a",
+          "start": 45.512,
+          "end": 45.552
+        },
+        {
+          "text": "sedici",
+          "start": 45.592,
+          "end": 45.892
+        },
+        {
+          "text": "bit,",
+          "start": 45.952,
+          "end": 46.172
+        },
+        {
+          "text": "perché",
+          "start": 46.592,
+          "end": 46.792
+        },
+        {
+          "text": "loro",
+          "start": 46.993,
+          "end": 47.313
+        },
+        {
+          "text": "devono",
+          "start": 47.433,
+          "end": 47.673
+        },
+        {
+          "text": "imparare,",
+          "start": 47.713,
+          "end": 48.133
+        }
+      ]
+    },
+    {
+      "start": 48.433,
+      "end": 49.913,
+      "text": "e imparare richiede passi fini.",
+      "words": [
+        {
+          "text": "e",
+          "start": 48.433,
+          "end": 48.473
+        },
+        {
+          "text": "imparare",
+          "start": 48.513,
+          "end": 48.953
+        },
+        {
+          "text": "richiede",
+          "start": 49.013,
+          "end": 49.333
+        },
+        {
+          "text": "passi",
+          "start": 49.393,
+          "end": 49.613
+        },
+        {
+          "text": "fini.",
+          "start": 49.673,
+          "end": 49.913
+        }
+      ]
+    },
+    {
+      "start": 51.033,
+      "end": 54.613,
+      "text": "Questi numeri sono senza le attivazioni, che nella pratica si aggiungono.",
+      "words": [
+        {
+          "text": "Questi",
+          "start": 51.033,
+          "end": 51.253
+        },
+        {
+          "text": "numeri",
+          "start": 51.293,
+          "end": 51.553
+        },
+        {
+          "text": "sono",
+          "start": 51.733,
+          "end": 51.913
+        },
+        {
+          "text": "senza",
+          "start": 51.993,
+          "end": 52.293
+        },
+        {
+          "text": "le",
+          "start": 52.353,
+          "end": 52.393
+        },
+        {
+          "text": "attivazioni,",
+          "start": 52.433,
+          "end": 53.093
+        },
+        {
+          "text": "che",
+          "start": 53.433,
+          "end": 53.513
+        },
+        {
+          "text": "nella",
+          "start": 53.553,
+          "end": 53.713
+        },
+        {
+          "text": "pratica",
+          "start": 53.733,
+          "end": 54.073
+        },
+        {
+          "text": "si",
+          "start": 54.113,
+          "end": 54.173
+        },
+        {
+          "text": "aggiungono.",
+          "start": 54.193,
+          "end": 54.613
+        }
+      ]
+    }
+  ]
+}

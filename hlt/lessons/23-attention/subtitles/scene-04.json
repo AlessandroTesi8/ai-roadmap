@@ -1,0 +1,826 @@
+{
+  "duration": 52.903,
+  "segments": [
+    {
+      "start": 1.118,
+      "end": 3.118,
+      "text": "Rifacciamo i conti, stavolta con le matrici.",
+      "words": [
+        {
+          "text": "Rifacciamo",
+          "start": 1.118,
+          "end": 1.538
+        },
+        {
+          "text": "i",
+          "start": 1.598,
+          "end": 1.6380000000000001
+        },
+        {
+          "text": "conti,",
+          "start": 1.658,
+          "end": 1.998
+        },
+        {
+          "text": "stavolta",
+          "start": 2.158,
+          "end": 2.478
+        },
+        {
+          "text": "con",
+          "start": 2.538,
+          "end": 2.638
+        },
+        {
+          "text": "le",
+          "start": 2.658,
+          "end": 2.718
+        },
+        {
+          "text": "matrici.",
+          "start": 2.758,
+          "end": 3.118
+        }
+      ]
+    },
+    {
+      "start": 3.818,
+      "end": 7.539,
+      "text": "Moltiplicare un vettore per una matrice vuol dire sommare le sue righe,",
+      "words": [
+        {
+          "text": "Moltiplicare",
+          "start": 3.818,
+          "end": 4.519
+        },
+        {
+          "text": "un",
+          "start": 4.559,
+          "end": 4.599
+        },
+        {
+          "text": "vettore",
+          "start": 4.639,
+          "end": 4.979
+        },
+        {
+          "text": "per",
+          "start": 5.019,
+          "end": 5.139
+        },
+        {
+          "text": "una",
+          "start": 5.179,
+          "end": 5.279
+        },
+        {
+          "text": "matrice",
+          "start": 5.319,
+          "end": 5.739
+        },
+        {
+          "text": "vuol",
+          "start": 5.999,
+          "end": 6.119
+        },
+        {
+          "text": "dire",
+          "start": 6.139,
+          "end": 6.299
+        },
+        {
+          "text": "sommare",
+          "start": 6.419,
+          "end": 6.919
+        },
+        {
+          "text": "le",
+          "start": 6.999,
+          "end": 7.059
+        },
+        {
+          "text": "sue",
+          "start": 7.099,
+          "end": 7.279
+        },
+        {
+          "text": "righe,",
+          "start": 7.319,
+          "end": 7.539
+        }
+      ]
+    },
+    {
+      "start": 7.879,
+      "end": 8.319,
+      "text": "pesate.",
+      "words": [
+        {
+          "text": "pesate.",
+          "start": 7.879,
+          "end": 8.319
+        }
+      ]
+    },
+    {
+      "start": 9.219,
+      "end": 13.579,
+      "text": "It vale uno, uno, uno: quindi la sua query è la somma delle tre righe",
+      "words": [
+        {
+          "text": "It",
+          "start": 9.219,
+          "end": 9.399
+        },
+        {
+          "text": "vale",
+          "start": 9.639,
+          "end": 9.859
+        },
+        {
+          "text": "uno,",
+          "start": 10.019,
+          "end": 10.219
+        },
+        {
+          "text": "uno,",
+          "start": 10.459,
+          "end": 10.619
+        },
+        {
+          "text": "uno:",
+          "start": 10.859,
+          "end": 11.039
+        },
+        {
+          "text": "quindi",
+          "start": 11.499,
+          "end": 11.699
+        },
+        {
+          "text": "la",
+          "start": 11.779,
+          "end": 11.819
+        },
+        {
+          "text": "sua",
+          "start": 11.879,
+          "end": 11.979
+        },
+        {
+          "text": "query",
+          "start": 12.019,
+          "end": 12.239
+        },
+        {
+          "text": "è",
+          "start": 12.299,
+          "end": 12.339
+        },
+        {
+          "text": "la",
+          "start": 12.379,
+          "end": 12.439
+        },
+        {
+          "text": "somma",
+          "start": 12.539,
+          "end": 12.839
+        },
+        {
+          "text": "delle",
+          "start": 12.899,
+          "end": 13.099
+        },
+        {
+          "text": "tre",
+          "start": 13.159,
+          "end": 13.299
+        },
+        {
+          "text": "righe",
+          "start": 13.379,
+          "end": 13.579
+        }
+      ]
+    },
+    {
+      "start": 13.619,
+      "end": 15.8,
+      "text": "della prima matrice, due e meno uno.",
+      "words": [
+        {
+          "text": "della",
+          "start": 13.619,
+          "end": 13.779
+        },
+        {
+          "text": "prima",
+          "start": 13.819,
+          "end": 13.979
+        },
+        {
+          "text": "matrice,",
+          "start": 14.039,
+          "end": 14.419
+        },
+        {
+          "text": "due",
+          "start": 14.88,
+          "end": 15.06
+        },
+        {
+          "text": "e",
+          "start": 15.34,
+          "end": 15.38
+        },
+        {
+          "text": "meno",
+          "start": 15.4,
+          "end": 15.58
+        },
+        {
+          "text": "uno.",
+          "start": 15.64,
+          "end": 15.8
+        }
+      ]
+    },
+    {
+      "start": 16.72,
+      "end": 19.52,
+      "text": "La key di chicken è uno, zero: il prodotto fa due.",
+      "words": [
+        {
+          "text": "La",
+          "start": 16.72,
+          "end": 16.78
+        },
+        {
+          "text": "key",
+          "start": 16.84,
+          "end": 16.92
+        },
+        {
+          "text": "di",
+          "start": 16.96,
+          "end": 17.02
+        },
+        {
+          "text": "chicken",
+          "start": 17.08,
+          "end": 17.38
+        },
+        {
+          "text": "è",
+          "start": 17.48,
+          "end": 17.52
+        },
+        {
+          "text": "uno,",
+          "start": 17.7,
+          "end": 17.86
+        },
+        {
+          "text": "zero:",
+          "start": 17.98,
+          "end": 18.22
+        },
+        {
+          "text": "il",
+          "start": 18.74,
+          "end": 18.82
+        },
+        {
+          "text": "prodotto",
+          "start": 18.84,
+          "end": 19.16
+        },
+        {
+          "text": "fa",
+          "start": 19.2,
+          "end": 19.28
+        },
+        {
+          "text": "due.",
+          "start": 19.36,
+          "end": 19.52
+        }
+      ]
+    },
+    {
+      "start": 20.14,
+      "end": 21.3,
+      "text": "Con road, meno uno.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 20.14,
+          "end": 20.3
+        },
+        {
+          "text": "road,",
+          "start": 20.36,
+          "end": 20.6
+        },
+        {
+          "text": "meno",
+          "start": 20.86,
+          "end": 21.04
+        },
+        {
+          "text": "uno.",
+          "start": 21.14,
+          "end": 21.3
+        }
+      ]
+    },
+    {
+      "start": 21.78,
+      "end": 22.94,
+      "text": "Con sé stesso, uno.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 21.78,
+          "end": 21.92
+        },
+        {
+          "text": "sé",
+          "start": 21.96,
+          "end": 22.02
+        },
+        {
+          "text": "stesso,",
+          "start": 22.08,
+          "end": 22.38
+        },
+        {
+          "text": "uno.",
+          "start": 22.76,
+          "end": 22.94
+        }
+      ]
+    },
+    {
+      "start": 23.8,
+      "end": 27.681,
+      "text": "Dividi per radice di due, passa nella softmax: sessantadue,",
+      "words": [
+        {
+          "text": "Dividi",
+          "start": 23.8,
+          "end": 24.12
+        },
+        {
+          "text": "per",
+          "start": 24.18,
+          "end": 24.3
+        },
+        {
+          "text": "radice",
+          "start": 24.34,
+          "end": 24.62
+        },
+        {
+          "text": "di",
+          "start": 24.66,
+          "end": 24.72
+        },
+        {
+          "text": "due,",
+          "start": 24.76,
+          "end": 24.96
+        },
+        {
+          "text": "passa",
+          "start": 25.38,
+          "end": 25.701
+        },
+        {
+          "text": "nella",
+          "start": 25.761,
+          "end": 25.941
+        },
+        {
+          "text": "softmax:",
+          "start": 26.001,
+          "end": 26.461
+        },
+        {
+          "text": "sessantadue,",
+          "start": 26.981,
+          "end": 27.681
+        }
+      ]
+    },
+    {
+      "start": 28.041,
+      "end": 29.501,
+      "text": "sette, trentuno per cento.",
+      "words": [
+        {
+          "text": "sette,",
+          "start": 28.041,
+          "end": 28.381
+        },
+        {
+          "text": "trentuno",
+          "start": 28.561,
+          "end": 28.961
+        },
+        {
+          "text": "per",
+          "start": 29.001,
+          "end": 29.121
+        },
+        {
+          "text": "cento.",
+          "start": 29.161,
+          "end": 29.501
+        }
+      ]
+    },
+    {
+      "start": 30.361,
+      "end": 31.221,
+      "text": "Vedi che cosa è cambiato?",
+      "words": [
+        {
+          "text": "Vedi",
+          "start": 30.361,
+          "end": 30.501
+        },
+        {
+          "text": "che",
+          "start": 30.541,
+          "end": 30.601
+        },
+        {
+          "text": "cosa",
+          "start": 30.641,
+          "end": 30.781
+        },
+        {
+          "text": "è",
+          "start": 30.821,
+          "end": 30.861
+        },
+        {
+          "text": "cambiato?",
+          "start": 30.861,
+          "end": 31.221
+        }
+      ]
+    },
+    {
+      "start": 31.901,
+      "end": 33.941,
+      "text": "Prima it guardava soprattutto sé stesso.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 31.901,
+          "end": 32.121
+        },
+        {
+          "text": "it",
+          "start": 32.201,
+          "end": 32.361
+        },
+        {
+          "text": "guardava",
+          "start": 32.501,
+          "end": 32.821
+        },
+        {
+          "text": "soprattutto",
+          "start": 32.881,
+          "end": 33.361
+        },
+        {
+          "text": "sé",
+          "start": 33.421,
+          "end": 33.501
+        },
+        {
+          "text": "stesso.",
+          "start": 33.561,
+          "end": 33.941
+        }
+      ]
+    },
+    {
+      "start": 34.481,
+      "end": 35.481,
+      "text": "Adesso guarda il pollo.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 34.481,
+          "end": 34.721
+        },
+        {
+          "text": "guarda",
+          "start": 34.761,
+          "end": 34.961
+        },
+        {
+          "text": "il",
+          "start": 35.001,
+          "end": 35.061
+        },
+        {
+          "text": "pollo.",
+          "start": 35.121,
+          "end": 35.481
+        }
+      ]
+    },
+    {
+      "start": 36.322,
+      "end": 40.762,
+      "text": "I tre vettori di partenza sono identici: sono le matrici ad aver cambiato la domanda.",
+      "words": [
+        {
+          "text": "I",
+          "start": 36.322,
+          "end": 36.362
+        },
+        {
+          "text": "tre",
+          "start": 36.382,
+          "end": 36.482
+        },
+        {
+          "text": "vettori",
+          "start": 36.522,
+          "end": 36.822
+        },
+        {
+          "text": "di",
+          "start": 36.862,
+          "end": 36.922
+        },
+        {
+          "text": "partenza",
+          "start": 36.962,
+          "end": 37.362
+        },
+        {
+          "text": "sono",
+          "start": 37.422,
+          "end": 37.582
+        },
+        {
+          "text": "identici:",
+          "start": 37.622,
+          "end": 38.142
+        },
+        {
+          "text": "sono",
+          "start": 38.522,
+          "end": 38.702
+        },
+        {
+          "text": "le",
+          "start": 38.742,
+          "end": 38.822
+        },
+        {
+          "text": "matrici",
+          "start": 38.862,
+          "end": 39.302
+        },
+        {
+          "text": "ad",
+          "start": 39.602,
+          "end": 39.682
+        },
+        {
+          "text": "aver",
+          "start": 39.702,
+          "end": 39.862
+        },
+        {
+          "text": "cambiato",
+          "start": 39.902,
+          "end": 40.242
+        },
+        {
+          "text": "la",
+          "start": 40.302,
+          "end": 40.362
+        },
+        {
+          "text": "domanda.",
+          "start": 40.382,
+          "end": 40.762
+        }
+      ]
+    },
+    {
+      "start": 41.482,
+      "end": 43.022,
+      "text": "Poi mescoli i value con quei pesi.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 41.482,
+          "end": 41.622
+        },
+        {
+          "text": "mescoli",
+          "start": 41.662,
+          "end": 41.942
+        },
+        {
+          "text": "i",
+          "start": 41.982,
+          "end": 42.022
+        },
+        {
+          "text": "value",
+          "start": 42.042,
+          "end": 42.342
+        },
+        {
+          "text": "con",
+          "start": 42.442,
+          "end": 42.562
+        },
+        {
+          "text": "quei",
+          "start": 42.602,
+          "end": 42.742
+        },
+        {
+          "text": "pesi.",
+          "start": 42.782,
+          "end": 43.022
+        }
+      ]
+    },
+    {
+      "start": 43.762,
+      "end": 48.243,
+      "text": "Un consiglio per l'esame: calcola una query sola, quella della riga richiesta,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 43.762,
+          "end": 43.842
+        },
+        {
+          "text": "consiglio",
+          "start": 43.862,
+          "end": 44.222
+        },
+        {
+          "text": "per",
+          "start": 44.242,
+          "end": 44.362
+        },
+        {
+          "text": "l'esame:",
+          "start": 44.402,
+          "end": 44.742
+        },
+        {
+          "text": "calcola",
+          "start": 45.262,
+          "end": 45.662
+        },
+        {
+          "text": "una",
+          "start": 45.702,
+          "end": 45.842
+        },
+        {
+          "text": "query",
+          "start": 45.922,
+          "end": 46.202
+        },
+        {
+          "text": "sola,",
+          "start": 46.282,
+          "end": 46.602
+        },
+        {
+          "text": "quella",
+          "start": 46.962,
+          "end": 47.203
+        },
+        {
+          "text": "della",
+          "start": 47.263,
+          "end": 47.443
+        },
+        {
+          "text": "riga",
+          "start": 47.503,
+          "end": 47.683
+        },
+        {
+          "text": "richiesta,",
+          "start": 47.723,
+          "end": 48.243
+        }
+      ]
+    },
+    {
+      "start": 48.603,
+      "end": 50.843,
+      "text": "e key e value per tutti i token fino a lì.",
+      "words": [
+        {
+          "text": "e",
+          "start": 48.603,
+          "end": 48.643
+        },
+        {
+          "text": "key",
+          "start": 48.763,
+          "end": 48.883
+        },
+        {
+          "text": "e",
+          "start": 48.983,
+          "end": 49.023
+        },
+        {
+          "text": "value",
+          "start": 49.103,
+          "end": 49.463
+        },
+        {
+          "text": "per",
+          "start": 49.543,
+          "end": 49.683
+        },
+        {
+          "text": "tutti",
+          "start": 49.763,
+          "end": 50.003
+        },
+        {
+          "text": "i",
+          "start": 50.063,
+          "end": 50.103
+        },
+        {
+          "text": "token",
+          "start": 50.103,
+          "end": 50.403
+        },
+        {
+          "text": "fino",
+          "start": 50.463,
+          "end": 50.663
+        },
+        {
+          "text": "a",
+          "start": 50.703,
+          "end": 50.743
+        },
+        {
+          "text": "lì.",
+          "start": 50.763,
+          "end": 50.843
+        }
+      ]
+    },
+    {
+      "start": 51.363,
+      "end": 52.403,
+      "text": "Di più è tempo perso.",
+      "words": [
+        {
+          "text": "Di",
+          "start": 51.363,
+          "end": 51.423
+        },
+        {
+          "text": "più",
+          "start": 51.463,
+          "end": 51.563
+        },
+        {
+          "text": "è",
+          "start": 51.763,
+          "end": 51.803
+        },
+        {
+          "text": "tempo",
+          "start": 51.883,
+          "end": 52.083
+        },
+        {
+          "text": "perso.",
+          "start": 52.123,
+          "end": 52.403
+        }
+      ]
+    }
+  ]
+}

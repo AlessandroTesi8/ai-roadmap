@@ -1,0 +1,873 @@
+{
+  "duration": 62.46,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 3.181,
+      "text": "A che cosa serve tutto questo, oltre ai filtri?",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.04,
+          "end": 0.08
+        },
+        {
+          "text": "che",
+          "start": 0.1,
+          "end": 0.2
+        },
+        {
+          "text": "cosa",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "text": "serve",
+          "start": 0.64,
+          "end": 1.04
+        },
+        {
+          "text": "tutto",
+          "start": 1.12,
+          "end": 1.36
+        },
+        {
+          "text": "questo,",
+          "start": 1.42,
+          "end": 1.841
+        },
+        {
+          "text": "oltre",
+          "start": 2.241,
+          "end": 2.521
+        },
+        {
+          "text": "ai",
+          "start": 2.641,
+          "end": 2.741
+        },
+        {
+          "text": "filtri?",
+          "start": 2.801,
+          "end": 3.181
+        }
+      ]
+    },
+    {
+      "start": 3.941,
+      "end": 5.202,
+      "text": "Per esempio a comprimere.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 3.941,
+          "end": 4.041
+        },
+        {
+          "text": "esempio",
+          "start": 4.061,
+          "end": 4.421
+        },
+        {
+          "text": "a",
+          "start": 4.521,
+          "end": 4.561
+        },
+        {
+          "text": "comprimere.",
+          "start": 4.662,
+          "end": 5.202
+        }
+      ]
+    },
+    {
+      "start": 5.842,
+      "end": 10.303,
+      "text": "JPEG divide l'immagine in blocchi otto per otto, li trasforma in frequenze,",
+      "words": [
+        {
+          "text": "JPEG",
+          "start": 5.842,
+          "end": 6.282
+        },
+        {
+          "text": "divide",
+          "start": 6.502,
+          "end": 6.782
+        },
+        {
+          "text": "l'immagine",
+          "start": 6.822,
+          "end": 7.302
+        },
+        {
+          "text": "in",
+          "start": 7.342,
+          "end": 7.402
+        },
+        {
+          "text": "blocchi",
+          "start": 7.422,
+          "end": 7.742
+        },
+        {
+          "text": "otto",
+          "start": 7.823,
+          "end": 8.063
+        },
+        {
+          "text": "per",
+          "start": 8.103,
+          "end": 8.243
+        },
+        {
+          "text": "otto,",
+          "start": 8.303,
+          "end": 8.583
+        },
+        {
+          "text": "li",
+          "start": 8.863,
+          "end": 8.943
+        },
+        {
+          "text": "trasforma",
+          "start": 8.983,
+          "end": 9.523
+        },
+        {
+          "text": "in",
+          "start": 9.563,
+          "end": 9.643
+        },
+        {
+          "text": "frequenze,",
+          "start": 9.703,
+          "end": 10.303
+        }
+      ]
+    },
+    {
+      "start": 10.543,
+      "end": 12.324,
+      "text": "e arrotonda molto quelle alte.",
+      "words": [
+        {
+          "text": "e",
+          "start": 10.543,
+          "end": 10.583
+        },
+        {
+          "text": "arrotonda",
+          "start": 10.623,
+          "end": 11.124
+        },
+        {
+          "text": "molto",
+          "start": 11.304,
+          "end": 11.684
+        },
+        {
+          "text": "quelle",
+          "start": 11.724,
+          "end": 11.964
+        },
+        {
+          "text": "alte.",
+          "start": 12.044,
+          "end": 12.324
+        }
+      ]
+    },
+    {
+      "start": 13.044,
+      "end": 16.825,
+      "text": "Nelle foto naturali quasi tutta l'energia sta nelle basse frequenze,",
+      "words": [
+        {
+          "text": "Nelle",
+          "start": 13.044,
+          "end": 13.224
+        },
+        {
+          "text": "foto",
+          "start": 13.244,
+          "end": 13.424
+        },
+        {
+          "text": "naturali",
+          "start": 13.464,
+          "end": 13.944
+        },
+        {
+          "text": "quasi",
+          "start": 14.185,
+          "end": 14.525
+        },
+        {
+          "text": "tutta",
+          "start": 14.605,
+          "end": 14.865
+        },
+        {
+          "text": "l'energia",
+          "start": 14.905,
+          "end": 15.465
+        },
+        {
+          "text": "sta",
+          "start": 15.625,
+          "end": 15.725
+        },
+        {
+          "text": "nelle",
+          "start": 15.805,
+          "end": 15.985
+        },
+        {
+          "text": "basse",
+          "start": 16.005,
+          "end": 16.265
+        },
+        {
+          "text": "frequenze,",
+          "start": 16.305,
+          "end": 16.825
+        }
+      ]
+    },
+    {
+      "start": 17.206,
+      "end": 17.986,
+      "text": "quindi perdi poco.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 17.206,
+          "end": 17.426
+        },
+        {
+          "text": "perdi",
+          "start": 17.506,
+          "end": 17.726
+        },
+        {
+          "text": "poco.",
+          "start": 17.746,
+          "end": 17.986
+        }
+      ]
+    },
+    {
+      "start": 18.946,
+      "end": 20.947,
+      "text": "Anche le reti convoluzionali si leggono così.",
+      "words": [
+        {
+          "text": "Anche",
+          "start": 18.946,
+          "end": 19.126
+        },
+        {
+          "text": "le",
+          "start": 19.166,
+          "end": 19.226
+        },
+        {
+          "text": "reti",
+          "start": 19.286,
+          "end": 19.446
+        },
+        {
+          "text": "convoluzionali",
+          "start": 19.506,
+          "end": 20.227
+        },
+        {
+          "text": "si",
+          "start": 20.327,
+          "end": 20.387
+        },
+        {
+          "text": "leggono",
+          "start": 20.427,
+          "end": 20.707
+        },
+        {
+          "text": "così.",
+          "start": 20.747,
+          "end": 20.947
+        }
+      ]
+    },
+    {
+      "start": 21.627,
+      "end": 26.549,
+      "text": "Ogni kernel ha una sua risposta in frequenza, e i primi strati imparano spesso filtri",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 21.627,
+          "end": 21.847
+        },
+        {
+          "text": "kernel",
+          "start": 21.947,
+          "end": 22.387
+        },
+        {
+          "text": "ha",
+          "start": 22.587,
+          "end": 22.627
+        },
+        {
+          "text": "una",
+          "start": 22.707,
+          "end": 22.807
+        },
+        {
+          "text": "sua",
+          "start": 22.867,
+          "end": 22.987
+        },
+        {
+          "text": "risposta",
+          "start": 23.007,
+          "end": 23.388
+        },
+        {
+          "text": "in",
+          "start": 23.448,
+          "end": 23.488
+        },
+        {
+          "text": "frequenza,",
+          "start": 23.528,
+          "end": 24.068
+        },
+        {
+          "text": "e",
+          "start": 24.588,
+          "end": 24.628
+        },
+        {
+          "text": "i",
+          "start": 24.708,
+          "end": 24.748
+        },
+        {
+          "text": "primi",
+          "start": 24.768,
+          "end": 24.968
+        },
+        {
+          "text": "strati",
+          "start": 25.028,
+          "end": 25.368
+        },
+        {
+          "text": "imparano",
+          "start": 25.428,
+          "end": 25.768
+        },
+        {
+          "text": "spesso",
+          "start": 25.808,
+          "end": 26.088
+        },
+        {
+          "text": "filtri",
+          "start": 26.168,
+          "end": 26.549
+        }
+      ]
+    },
+    {
+      "start": 26.649,
+      "end": 29.73,
+      "text": "orientati, che scelgono una banda e una direzione.",
+      "words": [
+        {
+          "text": "orientati,",
+          "start": 26.649,
+          "end": 27.329
+        },
+        {
+          "text": "che",
+          "start": 27.669,
+          "end": 27.749
+        },
+        {
+          "text": "scelgono",
+          "start": 27.769,
+          "end": 28.109
+        },
+        {
+          "text": "una",
+          "start": 28.169,
+          "end": 28.289
+        },
+        {
+          "text": "banda",
+          "start": 28.349,
+          "end": 28.669
+        },
+        {
+          "text": "e",
+          "start": 28.949,
+          "end": 28.989
+        },
+        {
+          "text": "una",
+          "start": 29.029,
+          "end": 29.129
+        },
+        {
+          "text": "direzione.",
+          "start": 29.189,
+          "end": 29.73
+        }
+      ]
+    },
+    {
+      "start": 30.65,
+      "end": 31.11,
+      "text": "Ripassiamo.",
+      "words": [
+        {
+          "text": "Ripassiamo.",
+          "start": 30.65,
+          "end": 31.11
+        }
+      ]
+    },
+    {
+      "start": 31.73,
+      "end": 34.611,
+      "text": "Convoluzione nello spazio, prodotto in frequenza.",
+      "words": [
+        {
+          "text": "Convoluzione",
+          "start": 31.73,
+          "end": 32.23
+        },
+        {
+          "text": "nello",
+          "start": 32.25,
+          "end": 32.41
+        },
+        {
+          "text": "spazio,",
+          "start": 32.43,
+          "end": 32.811
+        },
+        {
+          "text": "prodotto",
+          "start": 33.251,
+          "end": 33.771
+        },
+        {
+          "text": "in",
+          "start": 33.951,
+          "end": 34.031
+        },
+        {
+          "text": "frequenza.",
+          "start": 34.071,
+          "end": 34.611
+        }
+      ]
+    },
+    {
+      "start": 35.371,
+      "end": 38.332,
+      "text": "Con la DFT vale per la versione circolare.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 35.371,
+          "end": 35.511
+        },
+        {
+          "text": "la",
+          "start": 35.531,
+          "end": 35.611
+        },
+        {
+          "text": "DFT",
+          "start": 35.692,
+          "end": 36.232
+        },
+        {
+          "text": "vale",
+          "start": 36.852,
+          "end": 37.032
+        },
+        {
+          "text": "per",
+          "start": 37.072,
+          "end": 37.172
+        },
+        {
+          "text": "la",
+          "start": 37.212,
+          "end": 37.272
+        },
+        {
+          "text": "versione",
+          "start": 37.292,
+          "end": 37.632
+        },
+        {
+          "text": "circolare.",
+          "start": 37.692,
+          "end": 38.332
+        }
+      ]
+    },
+    {
+      "start": 38.933,
+      "end": 42.854,
+      "text": "Per quella lineare, allunga con gli zeri fino a L più K",
+      "words": [
+        {
+          "text": "Per",
+          "start": 38.933,
+          "end": 39.033
+        },
+        {
+          "text": "quella",
+          "start": 39.073,
+          "end": 39.253
+        },
+        {
+          "text": "lineare,",
+          "start": 39.313,
+          "end": 39.773
+        },
+        {
+          "text": "allunga",
+          "start": 40.113,
+          "end": 40.413
+        },
+        {
+          "text": "con",
+          "start": 40.473,
+          "end": 40.573
+        },
+        {
+          "text": "gli",
+          "start": 40.573,
+          "end": 40.713
+        },
+        {
+          "text": "zeri",
+          "start": 40.793,
+          "end": 41.093
+        },
+        {
+          "text": "fino",
+          "start": 41.393,
+          "end": 41.593
+        },
+        {
+          "text": "a",
+          "start": 41.633,
+          "end": 41.673
+        },
+        {
+          "text": "L",
+          "start": 42.154,
+          "end": 42.194
+        },
+        {
+          "text": "più",
+          "start": 42.534,
+          "end": 42.674
+        },
+        {
+          "text": "K",
+          "start": 42.814,
+          "end": 42.854
+        }
+      ]
+    },
+    {
+      "start": 43.454,
+      "end": 43.894,
+      "text": "meno uno.",
+      "words": [
+        {
+          "text": "meno",
+          "start": 43.454,
+          "end": 43.654
+        },
+        {
+          "text": "uno.",
+          "start": 43.734,
+          "end": 43.894
+        }
+      ]
+    },
+    {
+      "start": 44.834,
+      "end": 47.575,
+      "text": "La risposta a frequenza zero è la somma del kernel:",
+      "words": [
+        {
+          "text": "La",
+          "start": 44.834,
+          "end": 44.894
+        },
+        {
+          "text": "risposta",
+          "start": 44.934,
+          "end": 45.335
+        },
+        {
+          "text": "a",
+          "start": 45.395,
+          "end": 45.435
+        },
+        {
+          "text": "frequenza",
+          "start": 45.495,
+          "end": 45.875
+        },
+        {
+          "text": "zero",
+          "start": 45.995,
+          "end": 46.235
+        },
+        {
+          "text": "è",
+          "start": 46.515,
+          "end": 46.555
+        },
+        {
+          "text": "la",
+          "start": 46.595,
+          "end": 46.655
+        },
+        {
+          "text": "somma",
+          "start": 46.715,
+          "end": 46.935
+        },
+        {
+          "text": "del",
+          "start": 46.995,
+          "end": 47.115
+        },
+        {
+          "text": "kernel:",
+          "start": 47.175,
+          "end": 47.575
+        }
+      ]
+    },
+    {
+      "start": 48.156,
+      "end": 50.696,
+      "text": "se fa uno, la luminosità media si conserva.",
+      "words": [
+        {
+          "text": "se",
+          "start": 48.156,
+          "end": 48.236
+        },
+        {
+          "text": "fa",
+          "start": 48.316,
+          "end": 48.416
+        },
+        {
+          "text": "uno,",
+          "start": 48.536,
+          "end": 48.716
+        },
+        {
+          "text": "la",
+          "start": 49.016,
+          "end": 49.076
+        },
+        {
+          "text": "luminosità",
+          "start": 49.136,
+          "end": 49.596
+        },
+        {
+          "text": "media",
+          "start": 49.736,
+          "end": 49.996
+        },
+        {
+          "text": "si",
+          "start": 50.056,
+          "end": 50.116
+        },
+        {
+          "text": "conserva.",
+          "start": 50.176,
+          "end": 50.696
+        }
+      ]
+    },
+    {
+      "start": 51.517,
+      "end": 53.877,
+      "text": "Filtri in fila, risposte moltiplicate.",
+      "words": [
+        {
+          "text": "Filtri",
+          "start": 51.517,
+          "end": 51.837
+        },
+        {
+          "text": "in",
+          "start": 51.877,
+          "end": 51.937
+        },
+        {
+          "text": "fila,",
+          "start": 52.017,
+          "end": 52.317
+        },
+        {
+          "text": "risposte",
+          "start": 52.717,
+          "end": 53.177
+        },
+        {
+          "text": "moltiplicate.",
+          "start": 53.217,
+          "end": 53.877
+        }
+      ]
+    },
+    {
+      "start": 54.538,
+      "end": 58.239,
+      "text": "Nel prossimo capitolo useremo questa lente per giudicare i filtri di sfocatura.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 54.538,
+          "end": 54.658
+        },
+        {
+          "text": "prossimo",
+          "start": 54.678,
+          "end": 55.018
+        },
+        {
+          "text": "capitolo",
+          "start": 55.058,
+          "end": 55.458
+        },
+        {
+          "text": "useremo",
+          "start": 55.618,
+          "end": 55.958
+        },
+        {
+          "text": "questa",
+          "start": 56.018,
+          "end": 56.238
+        },
+        {
+          "text": "lente",
+          "start": 56.278,
+          "end": 56.498
+        },
+        {
+          "text": "per",
+          "start": 56.538,
+          "end": 56.638
+        },
+        {
+          "text": "giudicare",
+          "start": 56.698,
+          "end": 57.098
+        },
+        {
+          "text": "i",
+          "start": 57.138,
+          "end": 57.178
+        },
+        {
+          "text": "filtri",
+          "start": 57.218,
+          "end": 57.539
+        },
+        {
+          "text": "di",
+          "start": 57.579,
+          "end": 57.659
+        },
+        {
+          "text": "sfocatura.",
+          "start": 57.699,
+          "end": 58.239
+        }
+      ]
+    },
+    {
+      "start": 58.799,
+      "end": 61.96,
+      "text": "E scopriremo che il più semplice ha un difetto nascosto.",
+      "words": [
+        {
+          "text": "E",
+          "start": 58.799,
+          "end": 58.839
+        },
+        {
+          "text": "scopriremo",
+          "start": 58.899,
+          "end": 59.359
+        },
+        {
+          "text": "che",
+          "start": 59.419,
+          "end": 59.499
+        },
+        {
+          "text": "il",
+          "start": 59.559,
+          "end": 59.639
+        },
+        {
+          "text": "più",
+          "start": 59.739,
+          "end": 59.859
+        },
+        {
+          "text": "semplice",
+          "start": 60.039,
+          "end": 60.62
+        },
+        {
+          "text": "ha",
+          "start": 61.02,
+          "end": 61.08
+        },
+        {
+          "text": "un",
+          "start": 61.14,
+          "end": 61.2
+        },
+        {
+          "text": "difetto",
+          "start": 61.22,
+          "end": 61.52
+        },
+        {
+          "text": "nascosto.",
+          "start": 61.56,
+          "end": 61.96
+        }
+      ]
+    }
+  ]
+}

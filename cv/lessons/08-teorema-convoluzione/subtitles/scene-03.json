@@ -1,0 +1,786 @@
+{
+  "duration": 52.29,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.0,
+      "text": "Il teorema è anche un algoritmo.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.04,
+          "end": 0.14
+        },
+        {
+          "text": "teorema",
+          "start": 0.2,
+          "end": 0.72
+        },
+        {
+          "text": "è",
+          "start": 1.14,
+          "end": 1.18
+        },
+        {
+          "text": "anche",
+          "start": 1.24,
+          "end": 1.4
+        },
+        {
+          "text": "un",
+          "start": 1.44,
+          "end": 1.5
+        },
+        {
+          "text": "algoritmo.",
+          "start": 1.52,
+          "end": 2.0
+        }
+      ]
+    },
+    {
+      "start": 2.661,
+      "end": 4.941,
+      "text": "Allunghi segnale e kernel con degli zeri.",
+      "words": [
+        {
+          "text": "Allunghi",
+          "start": 2.661,
+          "end": 3.061
+        },
+        {
+          "text": "segnale",
+          "start": 3.141,
+          "end": 3.561
+        },
+        {
+          "text": "e",
+          "start": 3.581,
+          "end": 3.621
+        },
+        {
+          "text": "kernel",
+          "start": 3.641,
+          "end": 4.101
+        },
+        {
+          "text": "con",
+          "start": 4.201,
+          "end": 4.321
+        },
+        {
+          "text": "degli",
+          "start": 4.341,
+          "end": 4.561
+        },
+        {
+          "text": "zeri.",
+          "start": 4.641,
+          "end": 4.941
+        }
+      ]
+    },
+    {
+      "start": 5.281,
+      "end": 7.221,
+      "text": "Fai la FFT di entrambi.",
+      "words": [
+        {
+          "text": "Fai",
+          "start": 5.281,
+          "end": 5.501
+        },
+        {
+          "text": "la",
+          "start": 5.561,
+          "end": 5.641
+        },
+        {
+          "text": "FFT",
+          "start": 5.981,
+          "end": 6.461
+        },
+        {
+          "text": "di",
+          "start": 6.601,
+          "end": 6.661
+        },
+        {
+          "text": "entrambi.",
+          "start": 6.721,
+          "end": 7.221
+        }
+      ]
+    },
+    {
+      "start": 7.722,
+      "end": 8.962,
+      "text": "Moltiplichi punto a punto.",
+      "words": [
+        {
+          "text": "Moltiplichi",
+          "start": 7.722,
+          "end": 8.242
+        },
+        {
+          "text": "punto",
+          "start": 8.282,
+          "end": 8.522
+        },
+        {
+          "text": "a",
+          "start": 8.562,
+          "end": 8.602
+        },
+        {
+          "text": "punto.",
+          "start": 8.642,
+          "end": 8.962
+        }
+      ]
+    },
+    {
+      "start": 9.222,
+      "end": 11.402,
+      "text": "E torni indietro con la FFT inversa.",
+      "words": [
+        {
+          "text": "E",
+          "start": 9.222,
+          "end": 9.262
+        },
+        {
+          "text": "torni",
+          "start": 9.342,
+          "end": 9.562
+        },
+        {
+          "text": "indietro",
+          "start": 9.602,
+          "end": 9.942
+        },
+        {
+          "text": "con",
+          "start": 10.002,
+          "end": 10.122
+        },
+        {
+          "text": "la",
+          "start": 10.162,
+          "end": 10.242
+        },
+        {
+          "text": "FFT",
+          "start": 10.462,
+          "end": 10.842
+        },
+        {
+          "text": "inversa.",
+          "start": 10.982,
+          "end": 11.402
+        }
+      ]
+    },
+    {
+      "start": 12.102,
+      "end": 13.143,
+      "text": "Perché servono gli zeri?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 12.102,
+          "end": 12.322
+        },
+        {
+          "text": "servono",
+          "start": 12.403,
+          "end": 12.703
+        },
+        {
+          "text": "gli",
+          "start": 12.723,
+          "end": 12.843
+        },
+        {
+          "text": "zeri?",
+          "start": 12.903,
+          "end": 13.143
+        }
+      ]
+    },
+    {
+      "start": 13.823,
+      "end": 19.624,
+      "text": "Perché la DFT vede i segnali come periodici, quindi calcola una convoluzione circolare.",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 13.823,
+          "end": 14.123
+        },
+        {
+          "text": "la",
+          "start": 14.243,
+          "end": 14.303
+        },
+        {
+          "text": "DFT",
+          "start": 14.423,
+          "end": 14.963
+        },
+        {
+          "text": "vede",
+          "start": 15.443,
+          "end": 15.623
+        },
+        {
+          "text": "i",
+          "start": 15.683,
+          "end": 15.723
+        },
+        {
+          "text": "segnali",
+          "start": 15.743,
+          "end": 16.143
+        },
+        {
+          "text": "come",
+          "start": 16.223,
+          "end": 16.403
+        },
+        {
+          "text": "periodici,",
+          "start": 16.443,
+          "end": 17.043
+        },
+        {
+          "text": "quindi",
+          "start": 17.424,
+          "end": 17.644
+        },
+        {
+          "text": "calcola",
+          "start": 17.684,
+          "end": 18.044
+        },
+        {
+          "text": "una",
+          "start": 18.184,
+          "end": 18.324
+        },
+        {
+          "text": "convoluzione",
+          "start": 18.424,
+          "end": 19.084
+        },
+        {
+          "text": "circolare.",
+          "start": 19.124,
+          "end": 19.624
+        }
+      ]
+    },
+    {
+      "start": 20.284,
+      "end": 23.585,
+      "text": "Riprendiamo l'esempio del capitolo sei: il risultato vero è lungo sei.",
+      "words": [
+        {
+          "text": "Riprendiamo",
+          "start": 20.284,
+          "end": 20.664
+        },
+        {
+          "text": "l'esempio",
+          "start": 20.704,
+          "end": 21.044
+        },
+        {
+          "text": "del",
+          "start": 21.064,
+          "end": 21.164
+        },
+        {
+          "text": "capitolo",
+          "start": 21.204,
+          "end": 21.544
+        },
+        {
+          "text": "sei:",
+          "start": 21.584,
+          "end": 21.784
+        },
+        {
+          "text": "il",
+          "start": 22.184,
+          "end": 22.284
+        },
+        {
+          "text": "risultato",
+          "start": 22.325,
+          "end": 22.745
+        },
+        {
+          "text": "vero",
+          "start": 22.785,
+          "end": 22.965
+        },
+        {
+          "text": "è",
+          "start": 23.005,
+          "end": 23.045
+        },
+        {
+          "text": "lungo",
+          "start": 23.105,
+          "end": 23.325
+        },
+        {
+          "text": "sei.",
+          "start": 23.405,
+          "end": 23.585
+        }
+      ]
+    },
+    {
+      "start": 24.185,
+      "end": 27.185,
+      "text": "Se usi solo quattro punti, gli ultimi due valori non ci stanno.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 24.185,
+          "end": 24.245
+        },
+        {
+          "text": "usi",
+          "start": 24.325,
+          "end": 24.445
+        },
+        {
+          "text": "solo",
+          "start": 24.505,
+          "end": 24.665
+        },
+        {
+          "text": "quattro",
+          "start": 24.705,
+          "end": 24.965
+        },
+        {
+          "text": "punti,",
+          "start": 25.005,
+          "end": 25.365
+        },
+        {
+          "text": "gli",
+          "start": 25.525,
+          "end": 25.625
+        },
+        {
+          "text": "ultimi",
+          "start": 25.645,
+          "end": 25.885
+        },
+        {
+          "text": "due",
+          "start": 25.925,
+          "end": 26.025
+        },
+        {
+          "text": "valori",
+          "start": 26.045,
+          "end": 26.345
+        },
+        {
+          "text": "non",
+          "start": 26.465,
+          "end": 26.585
+        },
+        {
+          "text": "ci",
+          "start": 26.625,
+          "end": 26.725
+        },
+        {
+          "text": "stanno.",
+          "start": 26.805,
+          "end": 27.185
+        }
+      ]
+    },
+    {
+      "start": 27.586,
+      "end": 29.766,
+      "text": "Rientrano dall'inizio, e si sommano ai primi due.",
+      "words": [
+        {
+          "text": "Rientrano",
+          "start": 27.586,
+          "end": 28.046
+        },
+        {
+          "text": "dall'inizio,",
+          "start": 28.086,
+          "end": 28.626
+        },
+        {
+          "text": "e",
+          "start": 28.726,
+          "end": 28.766
+        },
+        {
+          "text": "si",
+          "start": 28.846,
+          "end": 28.906
+        },
+        {
+          "text": "sommano",
+          "start": 28.966,
+          "end": 29.246
+        },
+        {
+          "text": "ai",
+          "start": 29.286,
+          "end": 29.326
+        },
+        {
+          "text": "primi",
+          "start": 29.346,
+          "end": 29.546
+        },
+        {
+          "text": "due.",
+          "start": 29.586,
+          "end": 29.766
+        }
+      ]
+    },
+    {
+      "start": 30.206,
+      "end": 31.626,
+      "text": "Il risultato è sbagliato.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 30.206,
+          "end": 30.286
+        },
+        {
+          "text": "risultato",
+          "start": 30.326,
+          "end": 30.806
+        },
+        {
+          "text": "è",
+          "start": 30.986,
+          "end": 31.026
+        },
+        {
+          "text": "sbagliato.",
+          "start": 31.086,
+          "end": 31.626
+        }
+      ]
+    },
+    {
+      "start": 32.227,
+      "end": 36.167,
+      "text": "La regola è semplice: lunghezza almeno L più K meno uno.",
+      "words": [
+        {
+          "text": "La",
+          "start": 32.227,
+          "end": 32.287
+        },
+        {
+          "text": "regola",
+          "start": 32.307,
+          "end": 32.527
+        },
+        {
+          "text": "è",
+          "start": 32.547,
+          "end": 32.587
+        },
+        {
+          "text": "semplice:",
+          "start": 32.607,
+          "end": 33.007
+        },
+        {
+          "text": "lunghezza",
+          "start": 33.467,
+          "end": 33.947
+        },
+        {
+          "text": "almeno",
+          "start": 33.987,
+          "end": 34.307
+        },
+        {
+          "text": "L",
+          "start": 34.747,
+          "end": 34.787
+        },
+        {
+          "text": "più",
+          "start": 34.967,
+          "end": 35.087
+        },
+        {
+          "text": "K",
+          "start": 35.227,
+          "end": 35.267
+        },
+        {
+          "text": "meno",
+          "start": 35.727,
+          "end": 35.927
+        },
+        {
+          "text": "uno.",
+          "start": 36.007,
+          "end": 36.167
+        }
+      ]
+    },
+    {
+      "start": 37.288,
+      "end": 38.068,
+      "text": "E quando conviene?",
+      "words": [
+        {
+          "text": "E",
+          "start": 37.288,
+          "end": 37.328
+        },
+        {
+          "text": "quando",
+          "start": 37.428,
+          "end": 37.648
+        },
+        {
+          "text": "conviene?",
+          "start": 37.668,
+          "end": 38.068
+        }
+      ]
+    },
+    {
+      "start": 38.808,
+      "end": 41.988,
+      "text": "La convoluzione diretta costa in proporzione alla dimensione del kernel.",
+      "words": [
+        {
+          "text": "La",
+          "start": 38.808,
+          "end": 38.868
+        },
+        {
+          "text": "convoluzione",
+          "start": 38.928,
+          "end": 39.468
+        },
+        {
+          "text": "diretta",
+          "start": 39.488,
+          "end": 39.788
+        },
+        {
+          "text": "costa",
+          "start": 39.848,
+          "end": 40.068
+        },
+        {
+          "text": "in",
+          "start": 40.108,
+          "end": 40.148
+        },
+        {
+          "text": "proporzione",
+          "start": 40.188,
+          "end": 40.728
+        },
+        {
+          "text": "alla",
+          "start": 40.768,
+          "end": 40.908
+        },
+        {
+          "text": "dimensione",
+          "start": 40.948,
+          "end": 41.388
+        },
+        {
+          "text": "del",
+          "start": 41.428,
+          "end": 41.528
+        },
+        {
+          "text": "kernel.",
+          "start": 41.568,
+          "end": 41.988
+        }
+      ]
+    },
+    {
+      "start": 42.509,
+      "end": 44.029,
+      "text": "Quella con la FFT no.",
+      "words": [
+        {
+          "text": "Quella",
+          "start": 42.509,
+          "end": 42.729
+        },
+        {
+          "text": "con",
+          "start": 42.789,
+          "end": 42.909
+        },
+        {
+          "text": "la",
+          "start": 42.949,
+          "end": 43.009
+        },
+        {
+          "text": "FFT",
+          "start": 43.149,
+          "end": 43.509
+        },
+        {
+          "text": "no.",
+          "start": 43.929,
+          "end": 44.029
+        }
+      ]
+    },
+    {
+      "start": 44.689,
+      "end": 46.869,
+      "text": "Con un kernel tre per tre vince quella diretta.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 44.689,
+          "end": 44.789
+        },
+        {
+          "text": "un",
+          "start": 44.809,
+          "end": 44.889
+        },
+        {
+          "text": "kernel",
+          "start": 44.909,
+          "end": 45.249
+        },
+        {
+          "text": "tre",
+          "start": 45.309,
+          "end": 45.409
+        },
+        {
+          "text": "per",
+          "start": 45.469,
+          "end": 45.569
+        },
+        {
+          "text": "tre",
+          "start": 45.629,
+          "end": 45.749
+        },
+        {
+          "text": "vince",
+          "start": 46.069,
+          "end": 46.289
+        },
+        {
+          "text": "quella",
+          "start": 46.329,
+          "end": 46.509
+        },
+        {
+          "text": "diretta.",
+          "start": 46.529,
+          "end": 46.869
+        }
+      ]
+    },
+    {
+      "start": 47.31,
+      "end": 49.89,
+      "text": "Con un kernel enorme vince la FFT.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 47.31,
+          "end": 47.43
+        },
+        {
+          "text": "un",
+          "start": 47.47,
+          "end": 47.55
+        },
+        {
+          "text": "kernel",
+          "start": 47.59,
+          "end": 47.99
+        },
+        {
+          "text": "enorme",
+          "start": 48.15,
+          "end": 48.69
+        },
+        {
+          "text": "vince",
+          "start": 48.95,
+          "end": 49.27
+        },
+        {
+          "text": "la",
+          "start": 49.31,
+          "end": 49.37
+        },
+        {
+          "text": "FFT.",
+          "start": 49.53,
+          "end": 49.89
+        }
+      ]
+    },
+    {
+      "start": 50.43,
+      "end": 51.79,
+      "text": "Molte librerie scelgono da sole.",
+      "words": [
+        {
+          "text": "Molte",
+          "start": 50.43,
+          "end": 50.65
+        },
+        {
+          "text": "librerie",
+          "start": 50.69,
+          "end": 51.07
+        },
+        {
+          "text": "scelgono",
+          "start": 51.07,
+          "end": 51.41
+        },
+        {
+          "text": "da",
+          "start": 51.43,
+          "end": 51.49
+        },
+        {
+          "text": "sole.",
+          "start": 51.55,
+          "end": 51.79
+        }
+      ]
+    }
+  ]
+}

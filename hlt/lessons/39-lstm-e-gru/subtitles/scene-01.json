@@ -1,0 +1,757 @@
+{
+  "duration": 49.783,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.8,
+      "text": "Hai presente il telefono senza fili?",
+      "words": [
+        {
+          "text": "Hai",
+          "start": 0.02,
+          "end": 0.12
+        },
+        {
+          "text": "presente",
+          "start": 0.16,
+          "end": 0.58
+        },
+        {
+          "text": "il",
+          "start": 0.64,
+          "end": 0.7
+        },
+        {
+          "text": "telefono",
+          "start": 0.76,
+          "end": 1.16
+        },
+        {
+          "text": "senza",
+          "start": 1.22,
+          "end": 1.46
+        },
+        {
+          "text": "fili?",
+          "start": 1.52,
+          "end": 1.8
+        }
+      ]
+    },
+    {
+      "start": 2.68,
+      "end": 7.42,
+      "text": "A ogni passaggio la frase perde un pezzo, e all'ultimo bambino arriva un'altra cosa.",
+      "words": [
+        {
+          "text": "A",
+          "start": 2.68,
+          "end": 2.72
+        },
+        {
+          "text": "ogni",
+          "start": 2.8,
+          "end": 2.98
+        },
+        {
+          "text": "passaggio",
+          "start": 3.02,
+          "end": 3.5
+        },
+        {
+          "text": "la",
+          "start": 3.64,
+          "end": 3.7
+        },
+        {
+          "text": "frase",
+          "start": 3.74,
+          "end": 4.0
+        },
+        {
+          "text": "perde",
+          "start": 4.1,
+          "end": 4.44
+        },
+        {
+          "text": "un",
+          "start": 4.5,
+          "end": 4.56
+        },
+        {
+          "text": "pezzo,",
+          "start": 4.64,
+          "end": 5.04
+        },
+        {
+          "text": "e",
+          "start": 5.46,
+          "end": 5.5
+        },
+        {
+          "text": "all'ultimo",
+          "start": 5.56,
+          "end": 6.0
+        },
+        {
+          "text": "bambino",
+          "start": 6.06,
+          "end": 6.4
+        },
+        {
+          "text": "arriva",
+          "start": 6.44,
+          "end": 6.72
+        },
+        {
+          "text": "un'altra",
+          "start": 6.78,
+          "end": 7.1
+        },
+        {
+          "text": "cosa.",
+          "start": 7.14,
+          "end": 7.42
+        }
+      ]
+    },
+    {
+      "start": 8.241,
+      "end": 9.541,
+      "text": "Al gradiente succede lo stesso.",
+      "words": [
+        {
+          "text": "Al",
+          "start": 8.241,
+          "end": 8.341
+        },
+        {
+          "text": "gradiente",
+          "start": 8.381,
+          "end": 8.741
+        },
+        {
+          "text": "succede",
+          "start": 8.781,
+          "end": 9.081
+        },
+        {
+          "text": "lo",
+          "start": 9.141,
+          "end": 9.181
+        },
+        {
+          "text": "stesso.",
+          "start": 9.201,
+          "end": 9.541
+        }
+      ]
+    },
+    {
+      "start": 10.441,
+      "end": 13.241,
+      "text": "Per insegnare alla rete che la prima parola contava,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 10.441,
+          "end": 10.561
+        },
+        {
+          "text": "insegnare",
+          "start": 10.621,
+          "end": 11.061
+        },
+        {
+          "text": "alla",
+          "start": 11.101,
+          "end": 11.221
+        },
+        {
+          "text": "rete",
+          "start": 11.261,
+          "end": 11.481
+        },
+        {
+          "text": "che",
+          "start": 11.561,
+          "end": 11.641
+        },
+        {
+          "text": "la",
+          "start": 11.701,
+          "end": 11.761
+        },
+        {
+          "text": "prima",
+          "start": 11.841,
+          "end": 12.201
+        },
+        {
+          "text": "parola",
+          "start": 12.261,
+          "end": 12.561
+        },
+        {
+          "text": "contava,",
+          "start": 12.641,
+          "end": 13.241
+        }
+      ]
+    },
+    {
+      "start": 13.801,
+      "end": 16.501,
+      "text": "il segnale di errore deve tornare indietro passo per passo.",
+      "words": [
+        {
+          "text": "il",
+          "start": 13.801,
+          "end": 13.881
+        },
+        {
+          "text": "segnale",
+          "start": 13.921,
+          "end": 14.221
+        },
+        {
+          "text": "di",
+          "start": 14.261,
+          "end": 14.301
+        },
+        {
+          "text": "errore",
+          "start": 14.341,
+          "end": 14.601
+        },
+        {
+          "text": "deve",
+          "start": 14.641,
+          "end": 14.821
+        },
+        {
+          "text": "tornare",
+          "start": 14.901,
+          "end": 15.201
+        },
+        {
+          "text": "indietro",
+          "start": 15.241,
+          "end": 15.581
+        },
+        {
+          "text": "passo",
+          "start": 15.681,
+          "end": 15.921
+        },
+        {
+          "text": "per",
+          "start": 15.961,
+          "end": 16.081
+        },
+        {
+          "text": "passo.",
+          "start": 16.141,
+          "end": 16.501
+        }
+      ]
+    },
+    {
+      "start": 17.141,
+      "end": 18.301,
+      "text": "E ogni passo moltiplica:",
+      "words": [
+        {
+          "text": "E",
+          "start": 17.141,
+          "end": 17.181
+        },
+        {
+          "text": "ogni",
+          "start": 17.221,
+          "end": 17.381
+        },
+        {
+          "text": "passo",
+          "start": 17.441,
+          "end": 17.721
+        },
+        {
+          "text": "moltiplica:",
+          "start": 17.781,
+          "end": 18.301
+        }
+      ]
+    },
+    {
+      "start": 19.021,
+      "end": 19.621,
+      "text": "per il peso u,",
+      "words": [
+        {
+          "text": "per",
+          "start": 19.021,
+          "end": 19.141
+        },
+        {
+          "text": "il",
+          "start": 19.181,
+          "end": 19.261
+        },
+        {
+          "text": "peso",
+          "start": 19.301,
+          "end": 19.501
+        },
+        {
+          "text": "u,",
+          "start": 19.581,
+          "end": 19.621
+        }
+      ]
+    },
+    {
+      "start": 20.201,
+      "end": 23.682,
+      "text": "e per la derivata della tangente iperbolica, che sta fra zero e uno.",
+      "words": [
+        {
+          "text": "e",
+          "start": 20.201,
+          "end": 20.241
+        },
+        {
+          "text": "per",
+          "start": 20.281,
+          "end": 20.401
+        },
+        {
+          "text": "la",
+          "start": 20.441,
+          "end": 20.501
+        },
+        {
+          "text": "derivata",
+          "start": 20.561,
+          "end": 21.001
+        },
+        {
+          "text": "della",
+          "start": 21.061,
+          "end": 21.261
+        },
+        {
+          "text": "tangente",
+          "start": 21.321,
+          "end": 21.781
+        },
+        {
+          "text": "iperbolica,",
+          "start": 21.821,
+          "end": 22.461
+        },
+        {
+          "text": "che",
+          "start": 22.781,
+          "end": 22.861
+        },
+        {
+          "text": "sta",
+          "start": 22.901,
+          "end": 22.981
+        },
+        {
+          "text": "fra",
+          "start": 23.041,
+          "end": 23.141
+        },
+        {
+          "text": "zero",
+          "start": 23.241,
+          "end": 23.402
+        },
+        {
+          "text": "e",
+          "start": 23.442,
+          "end": 23.482
+        },
+        {
+          "text": "uno.",
+          "start": 23.522,
+          "end": 23.682
+        }
+      ]
+    },
+    {
+      "start": 24.622,
+      "end": 27.662,
+      "text": "Se il fattore è un mezzo, dopo dieci passi resta un millesimo.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 24.622,
+          "end": 24.682
+        },
+        {
+          "text": "il",
+          "start": 24.722,
+          "end": 24.782
+        },
+        {
+          "text": "fattore",
+          "start": 24.782,
+          "end": 25.062
+        },
+        {
+          "text": "è",
+          "start": 25.082,
+          "end": 25.122
+        },
+        {
+          "text": "un",
+          "start": 25.122,
+          "end": 25.182
+        },
+        {
+          "text": "mezzo,",
+          "start": 25.222,
+          "end": 25.522
+        },
+        {
+          "text": "dopo",
+          "start": 25.982,
+          "end": 26.162
+        },
+        {
+          "text": "dieci",
+          "start": 26.202,
+          "end": 26.422
+        },
+        {
+          "text": "passi",
+          "start": 26.442,
+          "end": 26.702
+        },
+        {
+          "text": "resta",
+          "start": 26.762,
+          "end": 26.982
+        },
+        {
+          "text": "un",
+          "start": 27.022,
+          "end": 27.082
+        },
+        {
+          "text": "millesimo.",
+          "start": 27.122,
+          "end": 27.662
+        }
+      ]
+    },
+    {
+      "start": 28.142,
+      "end": 29.702,
+      "text": "Dopo venti, un milionesimo.",
+      "words": [
+        {
+          "text": "Dopo",
+          "start": 28.142,
+          "end": 28.322
+        },
+        {
+          "text": "venti,",
+          "start": 28.382,
+          "end": 28.662
+        },
+        {
+          "text": "un",
+          "start": 28.802,
+          "end": 28.902
+        },
+        {
+          "text": "milionesimo.",
+          "start": 28.982,
+          "end": 29.702
+        }
+      ]
+    },
+    {
+      "start": 30.142,
+      "end": 30.522,
+      "text": "Svanito.",
+      "words": [
+        {
+          "text": "Svanito.",
+          "start": 30.142,
+          "end": 30.522
+        }
+      ]
+    },
+    {
+      "start": 31.502,
+      "end": 34.602,
+      "text": "Se è uno e mezzo, dopo venti passi sei oltre tremila.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 31.502,
+          "end": 31.582
+        },
+        {
+          "text": "è",
+          "start": 31.622,
+          "end": 31.662
+        },
+        {
+          "text": "uno",
+          "start": 31.722,
+          "end": 31.842
+        },
+        {
+          "text": "e",
+          "start": 31.882,
+          "end": 31.922
+        },
+        {
+          "text": "mezzo,",
+          "start": 32.002,
+          "end": 32.362
+        },
+        {
+          "text": "dopo",
+          "start": 32.802,
+          "end": 32.962
+        },
+        {
+          "text": "venti",
+          "start": 33.022,
+          "end": 33.222
+        },
+        {
+          "text": "passi",
+          "start": 33.262,
+          "end": 33.542
+        },
+        {
+          "text": "sei",
+          "start": 33.622,
+          "end": 33.782
+        },
+        {
+          "text": "oltre",
+          "start": 33.842,
+          "end": 34.102
+        },
+        {
+          "text": "tremila.",
+          "start": 34.162,
+          "end": 34.602
+        }
+      ]
+    },
+    {
+      "start": 35.262,
+      "end": 35.642,
+      "text": "Esploso.",
+      "words": [
+        {
+          "text": "Esploso.",
+          "start": 35.262,
+          "end": 35.642
+        }
+      ]
+    },
+    {
+      "start": 37.002,
+      "end": 40.143,
+      "text": "Solo uno esatto funziona, e nessuno te lo garantisce.",
+      "words": [
+        {
+          "text": "Solo",
+          "start": 37.002,
+          "end": 37.242
+        },
+        {
+          "text": "uno",
+          "start": 37.382,
+          "end": 37.582
+        },
+        {
+          "text": "esatto",
+          "start": 37.722,
+          "end": 38.102
+        },
+        {
+          "text": "funziona,",
+          "start": 38.142,
+          "end": 38.662
+        },
+        {
+          "text": "e",
+          "start": 38.983,
+          "end": 39.023
+        },
+        {
+          "text": "nessuno",
+          "start": 39.063,
+          "end": 39.363
+        },
+        {
+          "text": "te",
+          "start": 39.403,
+          "end": 39.463
+        },
+        {
+          "text": "lo",
+          "start": 39.503,
+          "end": 39.563
+        },
+        {
+          "text": "garantisce.",
+          "start": 39.603,
+          "end": 40.143
+        }
+      ]
+    },
+    {
+      "start": 41.303,
+      "end": 43.883,
+      "text": "Con i vettori i fattori sono matrici, ma la storia non cambia:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 41.303,
+          "end": 41.423
+        },
+        {
+          "text": "i",
+          "start": 41.443,
+          "end": 41.483
+        },
+        {
+          "text": "vettori",
+          "start": 41.503,
+          "end": 41.803
+        },
+        {
+          "text": "i",
+          "start": 41.923,
+          "end": 41.963
+        },
+        {
+          "text": "fattori",
+          "start": 41.983,
+          "end": 42.283
+        },
+        {
+          "text": "sono",
+          "start": 42.323,
+          "end": 42.463
+        },
+        {
+          "text": "matrici,",
+          "start": 42.503,
+          "end": 42.883
+        },
+        {
+          "text": "ma",
+          "start": 42.923,
+          "end": 42.983
+        },
+        {
+          "text": "la",
+          "start": 43.023,
+          "end": 43.063
+        },
+        {
+          "text": "storia",
+          "start": 43.103,
+          "end": 43.383
+        },
+        {
+          "text": "non",
+          "start": 43.423,
+          "end": 43.543
+        },
+        {
+          "text": "cambia:",
+          "start": 43.583,
+          "end": 43.883
+        }
+      ]
+    },
+    {
+      "start": 44.323,
+      "end": 49.283,
+      "text": "moltiplicare tante volte la stessa cosa porta quasi sempre a zero o all'infinito.",
+      "words": [
+        {
+          "text": "moltiplicare",
+          "start": 44.323,
+          "end": 44.883
+        },
+        {
+          "text": "tante",
+          "start": 45.023,
+          "end": 45.383
+        },
+        {
+          "text": "volte",
+          "start": 45.423,
+          "end": 45.663
+        },
+        {
+          "text": "la",
+          "start": 45.703,
+          "end": 45.763
+        },
+        {
+          "text": "stessa",
+          "start": 45.843,
+          "end": 46.223
+        },
+        {
+          "text": "cosa",
+          "start": 46.283,
+          "end": 46.563
+        },
+        {
+          "text": "porta",
+          "start": 46.903,
+          "end": 47.143
+        },
+        {
+          "text": "quasi",
+          "start": 47.203,
+          "end": 47.403
+        },
+        {
+          "text": "sempre",
+          "start": 47.443,
+          "end": 47.743
+        },
+        {
+          "text": "a",
+          "start": 47.803,
+          "end": 47.843
+        },
+        {
+          "text": "zero",
+          "start": 47.923,
+          "end": 48.163
+        },
+        {
+          "text": "o",
+          "start": 48.663,
+          "end": 48.703
+        },
+        {
+          "text": "all'infinito.",
+          "start": 48.743,
+          "end": 49.283
+        }
+      ]
+    }
+  ]
+}

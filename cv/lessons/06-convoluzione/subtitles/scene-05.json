@@ -1,0 +1,893 @@
+{
+  "duration": 64.116,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.42,
+      "text": "Che cosa c'è fuori dall'immagine?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 0.0,
+          "end": 0.08
+        },
+        {
+          "text": "cosa",
+          "start": 0.12,
+          "end": 0.32
+        },
+        {
+          "text": "c'è",
+          "start": 0.36,
+          "end": 0.48
+        },
+        {
+          "text": "fuori",
+          "start": 0.56,
+          "end": 0.76
+        },
+        {
+          "text": "dall'immagine?",
+          "start": 0.78,
+          "end": 1.42
+        }
+      ]
+    },
+    {
+      "start": 2.0,
+      "end": 4.161,
+      "text": "Niente, quindi bisogna inventarlo.",
+      "words": [
+        {
+          "text": "Niente,",
+          "start": 2.0,
+          "end": 2.32
+        },
+        {
+          "text": "quindi",
+          "start": 2.86,
+          "end": 3.161
+        },
+        {
+          "text": "bisogna",
+          "start": 3.261,
+          "end": 3.581
+        },
+        {
+          "text": "inventarlo.",
+          "start": 3.621,
+          "end": 4.161
+        }
+      ]
+    },
+    {
+      "start": 5.021,
+      "end": 8.141,
+      "text": "Con gli zeri è semplicissimo, ma i bordi si scuriscono.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 5.021,
+          "end": 5.121
+        },
+        {
+          "text": "gli",
+          "start": 5.121,
+          "end": 5.241
+        },
+        {
+          "text": "zeri",
+          "start": 5.341,
+          "end": 5.601
+        },
+        {
+          "text": "è",
+          "start": 5.641,
+          "end": 5.681
+        },
+        {
+          "text": "semplicissimo,",
+          "start": 5.721,
+          "end": 6.381
+        },
+        {
+          "text": "ma",
+          "start": 6.901,
+          "end": 6.961
+        },
+        {
+          "text": "i",
+          "start": 7.061,
+          "end": 7.101
+        },
+        {
+          "text": "bordi",
+          "start": 7.141,
+          "end": 7.441
+        },
+        {
+          "text": "si",
+          "start": 7.501,
+          "end": 7.561
+        },
+        {
+          "text": "scuriscono.",
+          "start": 7.621,
+          "end": 8.141
+        }
+      ]
+    },
+    {
+      "start": 8.741,
+      "end": 11.702,
+      "text": "Qui il primo valore, invece di circa cinque,",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 8.741,
+          "end": 8.861
+        },
+        {
+          "text": "il",
+          "start": 9.001,
+          "end": 9.081
+        },
+        {
+          "text": "primo",
+          "start": 9.121,
+          "end": 9.342
+        },
+        {
+          "text": "valore,",
+          "start": 9.382,
+          "end": 9.722
+        },
+        {
+          "text": "invece",
+          "start": 9.822,
+          "end": 10.202
+        },
+        {
+          "text": "di",
+          "start": 10.482,
+          "end": 10.562
+        },
+        {
+          "text": "circa",
+          "start": 10.682,
+          "end": 11.022
+        },
+        {
+          "text": "cinque,",
+          "start": 11.142,
+          "end": 11.702
+        }
+      ]
+    },
+    {
+      "start": 12.262,
+      "end": 14.042,
+      "text": "diventa tre e sessantasette.",
+      "words": [
+        {
+          "text": "diventa",
+          "start": 12.262,
+          "end": 12.682
+        },
+        {
+          "text": "tre",
+          "start": 12.942,
+          "end": 13.102
+        },
+        {
+          "text": "e",
+          "start": 13.242,
+          "end": 13.282
+        },
+        {
+          "text": "sessantasette.",
+          "start": 13.342,
+          "end": 14.042
+        }
+      ]
+    },
+    {
+      "start": 15.162,
+      "end": 17.283,
+      "text": "Replicate ripete l'ultimo pixel.",
+      "words": [
+        {
+          "text": "Replicate",
+          "start": 15.162,
+          "end": 15.823
+        },
+        {
+          "text": "ripete",
+          "start": 16.103,
+          "end": 16.403
+        },
+        {
+          "text": "l'ultimo",
+          "start": 16.483,
+          "end": 16.863
+        },
+        {
+          "text": "pixel.",
+          "start": 16.903,
+          "end": 17.283
+        }
+      ]
+    },
+    {
+      "start": 18.123,
+      "end": 22.684,
+      "text": "Reflect riflette l'immagine come uno specchio, e di solito è la scelta migliore.",
+      "words": [
+        {
+          "text": "Reflect",
+          "start": 18.123,
+          "end": 18.663
+        },
+        {
+          "text": "riflette",
+          "start": 19.083,
+          "end": 19.443
+        },
+        {
+          "text": "l'immagine",
+          "start": 19.483,
+          "end": 20.003
+        },
+        {
+          "text": "come",
+          "start": 20.143,
+          "end": 20.303
+        },
+        {
+          "text": "uno",
+          "start": 20.343,
+          "end": 20.463
+        },
+        {
+          "text": "specchio,",
+          "start": 20.503,
+          "end": 20.883
+        },
+        {
+          "text": "e",
+          "start": 21.383,
+          "end": 21.423
+        },
+        {
+          "text": "di",
+          "start": 21.504,
+          "end": 21.564
+        },
+        {
+          "text": "solito",
+          "start": 21.624,
+          "end": 21.904
+        },
+        {
+          "text": "è",
+          "start": 21.924,
+          "end": 21.964
+        },
+        {
+          "text": "la",
+          "start": 21.984,
+          "end": 22.044
+        },
+        {
+          "text": "scelta",
+          "start": 22.044,
+          "end": 22.304
+        },
+        {
+          "text": "migliore.",
+          "start": 22.344,
+          "end": 22.684
+        }
+      ]
+    },
+    {
+      "start": 23.444,
+      "end": 27.444,
+      "text": "Circular fa rientrare il lato opposto, come se l'immagine fosse su una ciambella.",
+      "words": [
+        {
+          "text": "Circular",
+          "start": 23.444,
+          "end": 23.884
+        },
+        {
+          "text": "fa",
+          "start": 24.024,
+          "end": 24.104
+        },
+        {
+          "text": "rientrare",
+          "start": 24.144,
+          "end": 24.584
+        },
+        {
+          "text": "il",
+          "start": 24.624,
+          "end": 24.684
+        },
+        {
+          "text": "lato",
+          "start": 24.724,
+          "end": 24.924
+        },
+        {
+          "text": "opposto,",
+          "start": 24.964,
+          "end": 25.424
+        },
+        {
+          "text": "come",
+          "start": 25.744,
+          "end": 25.904
+        },
+        {
+          "text": "se",
+          "start": 25.944,
+          "end": 26.024
+        },
+        {
+          "text": "l'immagine",
+          "start": 26.064,
+          "end": 26.464
+        },
+        {
+          "text": "fosse",
+          "start": 26.504,
+          "end": 26.704
+        },
+        {
+          "text": "su",
+          "start": 26.744,
+          "end": 26.804
+        },
+        {
+          "text": "una",
+          "start": 26.844,
+          "end": 26.944
+        },
+        {
+          "text": "ciambella.",
+          "start": 26.984,
+          "end": 27.444
+        }
+      ]
+    },
+    {
+      "start": 28.125,
+      "end": 30.945,
+      "text": "Sembra strano, ma è quello che fa la trasformata di Fourier.",
+      "words": [
+        {
+          "text": "Sembra",
+          "start": 28.125,
+          "end": 28.365
+        },
+        {
+          "text": "strano,",
+          "start": 28.385,
+          "end": 28.685
+        },
+        {
+          "text": "ma",
+          "start": 28.745,
+          "end": 28.825
+        },
+        {
+          "text": "è",
+          "start": 28.985,
+          "end": 29.025
+        },
+        {
+          "text": "quello",
+          "start": 29.165,
+          "end": 29.425
+        },
+        {
+          "text": "che",
+          "start": 29.465,
+          "end": 29.545
+        },
+        {
+          "text": "fa",
+          "start": 29.625,
+          "end": 29.705
+        },
+        {
+          "text": "la",
+          "start": 29.905,
+          "end": 29.965
+        },
+        {
+          "text": "trasformata",
+          "start": 30.005,
+          "end": 30.545
+        },
+        {
+          "text": "di",
+          "start": 30.585,
+          "end": 30.645
+        },
+        {
+          "text": "Fourier.",
+          "start": 30.665,
+          "end": 30.945
+        }
+      ]
+    },
+    {
+      "start": 32.065,
+      "end": 35.646,
+      "text": "Con il bordo circolare, la convoluzione diventa una matrice molto speciale,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 32.065,
+          "end": 32.185
+        },
+        {
+          "text": "il",
+          "start": 32.225,
+          "end": 32.305
+        },
+        {
+          "text": "bordo",
+          "start": 32.345,
+          "end": 32.545
+        },
+        {
+          "text": "circolare,",
+          "start": 32.585,
+          "end": 33.105
+        },
+        {
+          "text": "la",
+          "start": 33.225,
+          "end": 33.285
+        },
+        {
+          "text": "convoluzione",
+          "start": 33.325,
+          "end": 33.906
+        },
+        {
+          "text": "diventa",
+          "start": 33.946,
+          "end": 34.226
+        },
+        {
+          "text": "una",
+          "start": 34.266,
+          "end": 34.386
+        },
+        {
+          "text": "matrice",
+          "start": 34.406,
+          "end": 34.766
+        },
+        {
+          "text": "molto",
+          "start": 34.866,
+          "end": 35.106
+        },
+        {
+          "text": "speciale,",
+          "start": 35.166,
+          "end": 35.646
+        }
+      ]
+    },
+    {
+      "start": 36.106,
+      "end": 36.846,
+      "text": "la circolante.",
+      "words": [
+        {
+          "text": "la",
+          "start": 36.106,
+          "end": 36.166
+        },
+        {
+          "text": "circolante.",
+          "start": 36.226,
+          "end": 36.846
+        }
+      ]
+    },
+    {
+      "start": 37.786,
+      "end": 41.487,
+      "text": "La prima colonna è il kernel, e ogni colonna successiva è quella prima,",
+      "words": [
+        {
+          "text": "La",
+          "start": 37.786,
+          "end": 37.846
+        },
+        {
+          "text": "prima",
+          "start": 37.866,
+          "end": 38.046
+        },
+        {
+          "text": "colonna",
+          "start": 38.086,
+          "end": 38.426
+        },
+        {
+          "text": "è",
+          "start": 38.546,
+          "end": 38.586
+        },
+        {
+          "text": "il",
+          "start": 38.626,
+          "end": 38.686
+        },
+        {
+          "text": "kernel,",
+          "start": 38.726,
+          "end": 39.126
+        },
+        {
+          "text": "e",
+          "start": 39.506,
+          "end": 39.546
+        },
+        {
+          "text": "ogni",
+          "start": 39.606,
+          "end": 39.746
+        },
+        {
+          "text": "colonna",
+          "start": 39.806,
+          "end": 40.087
+        },
+        {
+          "text": "successiva",
+          "start": 40.127,
+          "end": 40.687
+        },
+        {
+          "text": "è",
+          "start": 40.847,
+          "end": 40.887
+        },
+        {
+          "text": "quella",
+          "start": 40.947,
+          "end": 41.167
+        },
+        {
+          "text": "prima,",
+          "start": 41.207,
+          "end": 41.487
+        }
+      ]
+    },
+    {
+      "start": 41.667,
+      "end": 42.547,
+      "text": "scesa di un posto.",
+      "words": [
+        {
+          "text": "scesa",
+          "start": 41.667,
+          "end": 41.967
+        },
+        {
+          "text": "di",
+          "start": 42.007,
+          "end": 42.067
+        },
+        {
+          "text": "un",
+          "start": 42.107,
+          "end": 42.167
+        },
+        {
+          "text": "posto.",
+          "start": 42.227,
+          "end": 42.547
+        }
+      ]
+    },
+    {
+      "start": 43.447,
+      "end": 44.927,
+      "text": "In formula, l'elemento i j",
+      "words": [
+        {
+          "text": "In",
+          "start": 43.447,
+          "end": 43.527
+        },
+        {
+          "text": "formula,",
+          "start": 43.587,
+          "end": 44.007
+        },
+        {
+          "text": "l'elemento",
+          "start": 44.107,
+          "end": 44.527
+        },
+        {
+          "text": "i",
+          "start": 44.707,
+          "end": 44.747
+        },
+        {
+          "text": "j",
+          "start": 44.887,
+          "end": 44.927
+        }
+      ]
+    },
+    {
+      "start": 45.527,
+      "end": 48.708,
+      "text": "è il kernel in posizione i meno j, modulo N.",
+      "words": [
+        {
+          "text": "è",
+          "start": 45.527,
+          "end": 45.567
+        },
+        {
+          "text": "il",
+          "start": 45.667,
+          "end": 45.747
+        },
+        {
+          "text": "kernel",
+          "start": 45.847,
+          "end": 46.248
+        },
+        {
+          "text": "in",
+          "start": 46.308,
+          "end": 46.368
+        },
+        {
+          "text": "posizione",
+          "start": 46.408,
+          "end": 46.868
+        },
+        {
+          "text": "i",
+          "start": 47.108,
+          "end": 47.148
+        },
+        {
+          "text": "meno",
+          "start": 47.428,
+          "end": 47.608
+        },
+        {
+          "text": "j,",
+          "start": 47.668,
+          "end": 47.708
+        },
+        {
+          "text": "modulo",
+          "start": 48.128,
+          "end": 48.448
+        },
+        {
+          "text": "N.",
+          "start": 48.668,
+          "end": 48.708
+        }
+      ]
+    },
+    {
+      "start": 49.888,
+      "end": 52.129,
+      "text": "Applicata a uno, due, tre, quattro,",
+      "words": [
+        {
+          "text": "Applicata",
+          "start": 49.888,
+          "end": 50.328
+        },
+        {
+          "text": "a",
+          "start": 50.368,
+          "end": 50.408
+        },
+        {
+          "text": "uno,",
+          "start": 50.508,
+          "end": 50.708
+        },
+        {
+          "text": "due,",
+          "start": 50.908,
+          "end": 51.148
+        },
+        {
+          "text": "tre,",
+          "start": 51.308,
+          "end": 51.468
+        },
+        {
+          "text": "quattro,",
+          "start": 51.668,
+          "end": 52.129
+        }
+      ]
+    },
+    {
+      "start": 52.709,
+      "end": 54.929,
+      "text": "dà meno tre, uno, uno, uno.",
+      "words": [
+        {
+          "text": "dà",
+          "start": 52.709,
+          "end": 52.789
+        },
+        {
+          "text": "meno",
+          "start": 53.109,
+          "end": 53.309
+        },
+        {
+          "text": "tre,",
+          "start": 53.349,
+          "end": 53.469
+        },
+        {
+          "text": "uno,",
+          "start": 53.889,
+          "end": 54.069
+        },
+        {
+          "text": "uno,",
+          "start": 54.349,
+          "end": 54.529
+        },
+        {
+          "text": "uno.",
+          "start": 54.769,
+          "end": 54.929
+        }
+      ]
+    },
+    {
+      "start": 55.709,
+      "end": 58.39,
+      "text": "Il meno tre nasce dal rientro: uno meno quattro.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 55.709,
+          "end": 55.809
+        },
+        {
+          "text": "meno",
+          "start": 55.849,
+          "end": 56.009
+        },
+        {
+          "text": "tre",
+          "start": 56.049,
+          "end": 56.129
+        },
+        {
+          "text": "nasce",
+          "start": 56.229,
+          "end": 56.469
+        },
+        {
+          "text": "dal",
+          "start": 56.509,
+          "end": 56.629
+        },
+        {
+          "text": "rientro:",
+          "start": 56.689,
+          "end": 57.089
+        },
+        {
+          "text": "uno",
+          "start": 57.529,
+          "end": 57.729
+        },
+        {
+          "text": "meno",
+          "start": 57.869,
+          "end": 58.029
+        },
+        {
+          "text": "quattro.",
+          "start": 58.069,
+          "end": 58.39
+        }
+      ]
+    },
+    {
+      "start": 59.47,
+      "end": 62.99,
+      "text": "Tieni a mente questo risultato: nel capitolo otto lo ritroveremo passando dalle frequenze.",
+      "words": [
+        {
+          "text": "Tieni",
+          "start": 59.47,
+          "end": 59.61
+        },
+        {
+          "text": "a",
+          "start": 59.63,
+          "end": 59.67
+        },
+        {
+          "text": "mente",
+          "start": 59.69,
+          "end": 59.85
+        },
+        {
+          "text": "questo",
+          "start": 59.89,
+          "end": 60.07
+        },
+        {
+          "text": "risultato:",
+          "start": 60.11,
+          "end": 60.55
+        },
+        {
+          "text": "nel",
+          "start": 60.59,
+          "end": 60.71
+        },
+        {
+          "text": "capitolo",
+          "start": 60.73,
+          "end": 61.09
+        },
+        {
+          "text": "otto",
+          "start": 61.13,
+          "end": 61.33
+        },
+        {
+          "text": "lo",
+          "start": 61.35,
+          "end": 61.41
+        },
+        {
+          "text": "ritroveremo",
+          "start": 61.45,
+          "end": 61.91
+        },
+        {
+          "text": "passando",
+          "start": 61.97,
+          "end": 62.33
+        },
+        {
+          "text": "dalle",
+          "start": 62.35,
+          "end": 62.51
+        },
+        {
+          "text": "frequenze.",
+          "start": 62.53,
+          "end": 62.99
+        }
+      ]
+    }
+  ]
+}

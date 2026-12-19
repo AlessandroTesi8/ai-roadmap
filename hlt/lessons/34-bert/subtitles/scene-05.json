@@ -1,0 +1,710 @@
+{
+  "duration": 47.997,
+  "segments": [
+    {
+      "start": 0.248,
+      "end": 1.488,
+      "text": "Mettiamoli fianco a fianco.",
+      "words": [
+        {
+          "text": "Mettiamoli",
+          "start": 0.248,
+          "end": 0.748
+        },
+        {
+          "text": "fianco",
+          "start": 0.788,
+          "end": 1.048
+        },
+        {
+          "text": "a",
+          "start": 1.088,
+          "end": 1.1280000000000001
+        },
+        {
+          "text": "fianco.",
+          "start": 1.168,
+          "end": 1.488
+        }
+      ]
+    },
+    {
+      "start": 2.388,
+      "end": 4.809,
+      "text": "Il modello causale ha la maschera nell'attention,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 2.388,
+          "end": 2.468
+        },
+        {
+          "text": "modello",
+          "start": 2.508,
+          "end": 2.828
+        },
+        {
+          "text": "causale",
+          "start": 2.868,
+          "end": 3.428
+        },
+        {
+          "text": "ha",
+          "start": 3.628,
+          "end": 3.688
+        },
+        {
+          "text": "la",
+          "start": 3.748,
+          "end": 3.808
+        },
+        {
+          "text": "maschera",
+          "start": 3.828,
+          "end": 4.188
+        },
+        {
+          "text": "nell'attention,",
+          "start": 4.228,
+          "end": 4.809
+        }
+      ]
+    },
+    {
+      "start": 5.369,
+      "end": 6.209,
+      "text": "quello mascherato no.",
+      "words": [
+        {
+          "text": "quello",
+          "start": 5.369,
+          "end": 5.569
+        },
+        {
+          "text": "mascherato",
+          "start": 5.609,
+          "end": 6.049
+        },
+        {
+          "text": "no.",
+          "start": 6.129,
+          "end": 6.209
+        }
+      ]
+    },
+    {
+      "start": 7.029,
+      "end": 9.189,
+      "text": "Sì, i nomi sembrano fatti apposta per confondere.",
+      "words": [
+        {
+          "text": "Sì,",
+          "start": 7.029,
+          "end": 7.109
+        },
+        {
+          "text": "i",
+          "start": 7.249,
+          "end": 7.289
+        },
+        {
+          "text": "nomi",
+          "start": 7.309,
+          "end": 7.489
+        },
+        {
+          "text": "sembrano",
+          "start": 7.629,
+          "end": 7.969
+        },
+        {
+          "text": "fatti",
+          "start": 8.009,
+          "end": 8.189
+        },
+        {
+          "text": "apposta",
+          "start": 8.209,
+          "end": 8.509
+        },
+        {
+          "text": "per",
+          "start": 8.549,
+          "end": 8.629
+        },
+        {
+          "text": "confondere.",
+          "start": 8.669,
+          "end": 9.189
+        }
+      ]
+    },
+    {
+      "start": 9.91,
+      "end": 11.17,
+      "text": "Il primo legge il testo com'è,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 9.91,
+          "end": 9.97
+        },
+        {
+          "text": "primo",
+          "start": 10.03,
+          "end": 10.25
+        },
+        {
+          "text": "legge",
+          "start": 10.31,
+          "end": 10.51
+        },
+        {
+          "text": "il",
+          "start": 10.55,
+          "end": 10.61
+        },
+        {
+          "text": "testo",
+          "start": 10.65,
+          "end": 10.91
+        },
+        {
+          "text": "com'è,",
+          "start": 10.97,
+          "end": 11.17
+        }
+      ]
+    },
+    {
+      "start": 11.83,
+      "end": 13.27,
+      "text": "il secondo lo legge rovinato.",
+      "words": [
+        {
+          "text": "il",
+          "start": 11.83,
+          "end": 11.91
+        },
+        {
+          "text": "secondo",
+          "start": 11.97,
+          "end": 12.37
+        },
+        {
+          "text": "lo",
+          "start": 12.41,
+          "end": 12.47
+        },
+        {
+          "text": "legge",
+          "start": 12.51,
+          "end": 12.73
+        },
+        {
+          "text": "rovinato.",
+          "start": 12.77,
+          "end": 13.27
+        }
+      ]
+    },
+    {
+      "start": 13.89,
+      "end": 17.551,
+      "text": "Il primo indovina che cosa viene dopo, il secondo che cosa c'era.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 13.89,
+          "end": 13.97
+        },
+        {
+          "text": "primo",
+          "start": 14.03,
+          "end": 14.27
+        },
+        {
+          "text": "indovina",
+          "start": 14.49,
+          "end": 15.031
+        },
+        {
+          "text": "che",
+          "start": 15.111,
+          "end": 15.191
+        },
+        {
+          "text": "cosa",
+          "start": 15.231,
+          "end": 15.431
+        },
+        {
+          "text": "viene",
+          "start": 15.471,
+          "end": 15.651
+        },
+        {
+          "text": "dopo,",
+          "start": 15.691,
+          "end": 15.931
+        },
+        {
+          "text": "il",
+          "start": 16.271,
+          "end": 16.371
+        },
+        {
+          "text": "secondo",
+          "start": 16.451,
+          "end": 16.851
+        },
+        {
+          "text": "che",
+          "start": 16.891,
+          "end": 16.971
+        },
+        {
+          "text": "cosa",
+          "start": 17.011,
+          "end": 17.211
+        },
+        {
+          "text": "c'era.",
+          "start": 17.271,
+          "end": 17.551
+        }
+      ]
+    },
+    {
+      "start": 18.331,
+      "end": 22.372,
+      "text": "Il primo impara da ogni posizione, il secondo da una su sette.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 18.331,
+          "end": 18.411
+        },
+        {
+          "text": "primo",
+          "start": 18.451,
+          "end": 18.691
+        },
+        {
+          "text": "impara",
+          "start": 18.791,
+          "end": 19.311
+        },
+        {
+          "text": "da",
+          "start": 19.371,
+          "end": 19.431
+        },
+        {
+          "text": "ogni",
+          "start": 19.511,
+          "end": 19.691
+        },
+        {
+          "text": "posizione,",
+          "start": 19.751,
+          "end": 20.392
+        },
+        {
+          "text": "il",
+          "start": 20.872,
+          "end": 20.952
+        },
+        {
+          "text": "secondo",
+          "start": 21.032,
+          "end": 21.432
+        },
+        {
+          "text": "da",
+          "start": 21.592,
+          "end": 21.652
+        },
+        {
+          "text": "una",
+          "start": 21.732,
+          "end": 21.852
+        },
+        {
+          "text": "su",
+          "start": 21.912,
+          "end": 21.972
+        },
+        {
+          "text": "sette.",
+          "start": 22.052,
+          "end": 22.372
+        }
+      ]
+    },
+    {
+      "start": 23.172,
+      "end": 25.073,
+      "text": "E soprattutto: il primo scrive,",
+      "words": [
+        {
+          "text": "E",
+          "start": 23.172,
+          "end": 23.212
+        },
+        {
+          "text": "soprattutto:",
+          "start": 23.272,
+          "end": 23.772
+        },
+        {
+          "text": "il",
+          "start": 24.252,
+          "end": 24.332
+        },
+        {
+          "text": "primo",
+          "start": 24.392,
+          "end": 24.632
+        },
+        {
+          "text": "scrive,",
+          "start": 24.692,
+          "end": 25.073
+        }
+      ]
+    },
+    {
+      "start": 25.633,
+      "end": 26.593,
+      "text": "il secondo capisce.",
+      "words": [
+        {
+          "text": "il",
+          "start": 25.633,
+          "end": 25.713
+        },
+        {
+          "text": "secondo",
+          "start": 25.773,
+          "end": 26.153
+        },
+        {
+          "text": "capisce.",
+          "start": 26.213,
+          "end": 26.593
+        }
+      ]
+    },
+    {
+      "start": 27.813,
+      "end": 31.314,
+      "text": "All'inizio del corso avevamo un vettore per ogni parola del dizionario.",
+      "words": [
+        {
+          "text": "All'inizio",
+          "start": 27.813,
+          "end": 28.233
+        },
+        {
+          "text": "del",
+          "start": 28.253,
+          "end": 28.353
+        },
+        {
+          "text": "corso",
+          "start": 28.393,
+          "end": 28.673
+        },
+        {
+          "text": "avevamo",
+          "start": 28.793,
+          "end": 29.133
+        },
+        {
+          "text": "un",
+          "start": 29.213,
+          "end": 29.293
+        },
+        {
+          "text": "vettore",
+          "start": 29.353,
+          "end": 29.873
+        },
+        {
+          "text": "per",
+          "start": 29.913,
+          "end": 30.034
+        },
+        {
+          "text": "ogni",
+          "start": 30.074,
+          "end": 30.214
+        },
+        {
+          "text": "parola",
+          "start": 30.274,
+          "end": 30.574
+        },
+        {
+          "text": "del",
+          "start": 30.614,
+          "end": 30.734
+        },
+        {
+          "text": "dizionario.",
+          "start": 30.754,
+          "end": 31.314
+        }
+      ]
+    },
+    {
+      "start": 31.794,
+      "end": 34.854,
+      "text": "Ora ne abbiamo uno per ogni volta che una parola viene usata.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 31.794,
+          "end": 31.934
+        },
+        {
+          "text": "ne",
+          "start": 31.974,
+          "end": 32.034
+        },
+        {
+          "text": "abbiamo",
+          "start": 32.074,
+          "end": 32.354
+        },
+        {
+          "text": "uno",
+          "start": 32.574,
+          "end": 32.774
+        },
+        {
+          "text": "per",
+          "start": 32.874,
+          "end": 32.994
+        },
+        {
+          "text": "ogni",
+          "start": 33.034,
+          "end": 33.214
+        },
+        {
+          "text": "volta",
+          "start": 33.334,
+          "end": 33.714
+        },
+        {
+          "text": "che",
+          "start": 33.774,
+          "end": 33.854
+        },
+        {
+          "text": "una",
+          "start": 33.894,
+          "end": 33.994
+        },
+        {
+          "text": "parola",
+          "start": 34.034,
+          "end": 34.294
+        },
+        {
+          "text": "viene",
+          "start": 34.314,
+          "end": 34.494
+        },
+        {
+          "text": "usata.",
+          "start": 34.534,
+          "end": 34.854
+        }
+      ]
+    },
+    {
+      "start": 35.555,
+      "end": 39.275,
+      "text": "Bank sulla riva del fiume e bank in centro non sono più lo stesso punto.",
+      "words": [
+        {
+          "text": "Bank",
+          "start": 35.555,
+          "end": 35.795
+        },
+        {
+          "text": "sulla",
+          "start": 35.915,
+          "end": 36.095
+        },
+        {
+          "text": "riva",
+          "start": 36.135,
+          "end": 36.275
+        },
+        {
+          "text": "del",
+          "start": 36.315,
+          "end": 36.435
+        },
+        {
+          "text": "fiume",
+          "start": 36.475,
+          "end": 36.755
+        },
+        {
+          "text": "e",
+          "start": 36.915,
+          "end": 36.955
+        },
+        {
+          "text": "bank",
+          "start": 37.015,
+          "end": 37.255
+        },
+        {
+          "text": "in",
+          "start": 37.355,
+          "end": 37.415
+        },
+        {
+          "text": "centro",
+          "start": 37.495,
+          "end": 37.875
+        },
+        {
+          "text": "non",
+          "start": 37.955,
+          "end": 38.115
+        },
+        {
+          "text": "sono",
+          "start": 38.215,
+          "end": 38.415
+        },
+        {
+          "text": "più",
+          "start": 38.455,
+          "end": 38.575
+        },
+        {
+          "text": "lo",
+          "start": 38.615,
+          "end": 38.695
+        },
+        {
+          "text": "stesso",
+          "start": 38.715,
+          "end": 38.955
+        },
+        {
+          "text": "punto.",
+          "start": 38.995,
+          "end": 39.275
+        }
+      ]
+    },
+    {
+      "start": 40.276,
+      "end": 42.956,
+      "text": "Nel prossimo capitolo mettiamo questi vettori al lavoro:",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 40.276,
+          "end": 40.396
+        },
+        {
+          "text": "prossimo",
+          "start": 40.416,
+          "end": 40.716
+        },
+        {
+          "text": "capitolo",
+          "start": 40.776,
+          "end": 41.156
+        },
+        {
+          "text": "mettiamo",
+          "start": 41.296,
+          "end": 41.656
+        },
+        {
+          "text": "questi",
+          "start": 41.716,
+          "end": 41.996
+        },
+        {
+          "text": "vettori",
+          "start": 42.036,
+          "end": 42.456
+        },
+        {
+          "text": "al",
+          "start": 42.516,
+          "end": 42.576
+        },
+        {
+          "text": "lavoro:",
+          "start": 42.616,
+          "end": 42.956
+        }
+      ]
+    },
+    {
+      "start": 43.576,
+      "end": 47.497,
+      "text": "distinguere i sensi, classificare recensioni, trovare i nomi propri.",
+      "words": [
+        {
+          "text": "distinguere",
+          "start": 43.576,
+          "end": 44.036
+        },
+        {
+          "text": "i",
+          "start": 44.076,
+          "end": 44.116
+        },
+        {
+          "text": "sensi,",
+          "start": 44.136,
+          "end": 44.596
+        },
+        {
+          "text": "classificare",
+          "start": 44.816,
+          "end": 45.477
+        },
+        {
+          "text": "recensioni,",
+          "start": 45.577,
+          "end": 46.297
+        },
+        {
+          "text": "trovare",
+          "start": 46.637,
+          "end": 46.977
+        },
+        {
+          "text": "i",
+          "start": 47.017,
+          "end": 47.057
+        },
+        {
+          "text": "nomi",
+          "start": 47.057,
+          "end": 47.197
+        },
+        {
+          "text": "propri.",
+          "start": 47.257,
+          "end": 47.497
+        }
+      ]
+    }
+  ]
+}

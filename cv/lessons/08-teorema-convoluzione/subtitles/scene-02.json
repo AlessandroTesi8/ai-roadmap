@@ -1,0 +1,874 @@
+{
+  "duration": 61.221,
+  "segments": [
+    {
+      "start": 0.891,
+      "end": 1.871,
+      "text": "Non fidarti, controlliamo.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 0.891,
+          "end": 0.991
+        },
+        {
+          "text": "fidarti,",
+          "start": 1.011,
+          "end": 1.351
+        },
+        {
+          "text": "controlliamo.",
+          "start": 1.391,
+          "end": 1.871
+        }
+      ]
+    },
+    {
+      "start": 2.551,
+      "end": 5.372,
+      "text": "Il segnale uno, due, tre, quattro lo conosci già,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 2.551,
+          "end": 2.631
+        },
+        {
+          "text": "segnale",
+          "start": 2.671,
+          "end": 3.011
+        },
+        {
+          "text": "uno,",
+          "start": 3.211,
+          "end": 3.431
+        },
+        {
+          "text": "due,",
+          "start": 3.611,
+          "end": 3.831
+        },
+        {
+          "text": "tre,",
+          "start": 3.931,
+          "end": 4.051
+        },
+        {
+          "text": "quattro",
+          "start": 4.151,
+          "end": 4.592
+        },
+        {
+          "text": "lo",
+          "start": 4.772,
+          "end": 4.852
+        },
+        {
+          "text": "conosci",
+          "start": 4.892,
+          "end": 5.212
+        },
+        {
+          "text": "già,",
+          "start": 5.272,
+          "end": 5.372
+        }
+      ]
+    },
+    {
+      "start": 5.792,
+      "end": 6.852,
+      "text": "e anche la sua trasformata.",
+      "words": [
+        {
+          "text": "e",
+          "start": 5.792,
+          "end": 5.832
+        },
+        {
+          "text": "anche",
+          "start": 5.852,
+          "end": 6.012
+        },
+        {
+          "text": "la",
+          "start": 6.072,
+          "end": 6.112
+        },
+        {
+          "text": "sua",
+          "start": 6.152,
+          "end": 6.252
+        },
+        {
+          "text": "trasformata.",
+          "start": 6.272,
+          "end": 6.852
+        }
+      ]
+    },
+    {
+      "start": 7.792,
+      "end": 10.232,
+      "text": "Il kernel è uno, meno uno, zero, zero.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 7.792,
+          "end": 7.872
+        },
+        {
+          "text": "kernel",
+          "start": 7.932,
+          "end": 8.252
+        },
+        {
+          "text": "è",
+          "start": 8.392,
+          "end": 8.432
+        },
+        {
+          "text": "uno,",
+          "start": 8.692,
+          "end": 8.892
+        },
+        {
+          "text": "meno",
+          "start": 9.092,
+          "end": 9.272
+        },
+        {
+          "text": "uno,",
+          "start": 9.352,
+          "end": 9.512
+        },
+        {
+          "text": "zero,",
+          "start": 9.772,
+          "end": 9.952
+        },
+        {
+          "text": "zero.",
+          "start": 10.012,
+          "end": 10.232
+        }
+      ]
+    },
+    {
+      "start": 11.013,
+      "end": 13.093,
+      "text": "La sua trasformata è uno meno la freccia,",
+      "words": [
+        {
+          "text": "La",
+          "start": 11.013,
+          "end": 11.073
+        },
+        {
+          "text": "sua",
+          "start": 11.113,
+          "end": 11.233
+        },
+        {
+          "text": "trasformata",
+          "start": 11.253,
+          "end": 11.813
+        },
+        {
+          "text": "è",
+          "start": 11.933,
+          "end": 11.973
+        },
+        {
+          "text": "uno",
+          "start": 12.213,
+          "end": 12.393
+        },
+        {
+          "text": "meno",
+          "start": 12.493,
+          "end": 12.653
+        },
+        {
+          "text": "la",
+          "start": 12.693,
+          "end": 12.753
+        },
+        {
+          "text": "freccia,",
+          "start": 12.773,
+          "end": 13.093
+        }
+      ]
+    },
+    {
+      "start": 13.813,
+      "end": 15.293,
+      "text": "cioè zero, uno più j,",
+      "words": [
+        {
+          "text": "cioè",
+          "start": 13.813,
+          "end": 13.973
+        },
+        {
+          "text": "zero,",
+          "start": 14.193,
+          "end": 14.433
+        },
+        {
+          "text": "uno",
+          "start": 14.893,
+          "end": 15.033
+        },
+        {
+          "text": "più",
+          "start": 15.073,
+          "end": 15.173
+        },
+        {
+          "text": "j,",
+          "start": 15.253,
+          "end": 15.293
+        }
+      ]
+    },
+    {
+      "start": 16.033,
+      "end": 17.174,
+      "text": "due, uno meno j.",
+      "words": [
+        {
+          "text": "due,",
+          "start": 16.033,
+          "end": 16.253
+        },
+        {
+          "text": "uno",
+          "start": 16.734,
+          "end": 16.894
+        },
+        {
+          "text": "meno",
+          "start": 16.934,
+          "end": 17.094
+        },
+        {
+          "text": "j.",
+          "start": 17.134,
+          "end": 17.174
+        }
+      ]
+    },
+    {
+      "start": 18.414,
+      "end": 20.454,
+      "text": "Ora moltiplichiamo, frequenza per frequenza.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 18.414,
+          "end": 18.534
+        },
+        {
+          "text": "moltiplichiamo,",
+          "start": 18.634,
+          "end": 19.254
+        },
+        {
+          "text": "frequenza",
+          "start": 19.434,
+          "end": 19.854
+        },
+        {
+          "text": "per",
+          "start": 19.874,
+          "end": 19.974
+        },
+        {
+          "text": "frequenza.",
+          "start": 20.014,
+          "end": 20.454
+        }
+      ]
+    },
+    {
+      "start": 21.354,
+      "end": 22.655,
+      "text": "Dieci per zero fa zero.",
+      "words": [
+        {
+          "text": "Dieci",
+          "start": 21.354,
+          "end": 21.634
+        },
+        {
+          "text": "per",
+          "start": 21.694,
+          "end": 21.814
+        },
+        {
+          "text": "zero",
+          "start": 21.874,
+          "end": 22.094
+        },
+        {
+          "text": "fa",
+          "start": 22.275,
+          "end": 22.355
+        },
+        {
+          "text": "zero.",
+          "start": 22.435,
+          "end": 22.655
+        }
+      ]
+    },
+    {
+      "start": 23.755,
+      "end": 25.975,
+      "text": "Meno due più due j, per uno più j:",
+      "words": [
+        {
+          "text": "Meno",
+          "start": 23.755,
+          "end": 23.935
+        },
+        {
+          "text": "due",
+          "start": 23.995,
+          "end": 24.175
+        },
+        {
+          "text": "più",
+          "start": 24.235,
+          "end": 24.315
+        },
+        {
+          "text": "due",
+          "start": 24.415,
+          "end": 24.555
+        },
+        {
+          "text": "j,",
+          "start": 24.655,
+          "end": 24.695
+        },
+        {
+          "text": "per",
+          "start": 25.195,
+          "end": 25.335
+        },
+        {
+          "text": "uno",
+          "start": 25.515,
+          "end": 25.695
+        },
+        {
+          "text": "più",
+          "start": 25.755,
+          "end": 25.855
+        },
+        {
+          "text": "j:",
+          "start": 25.935,
+          "end": 25.975
+        }
+      ]
+    },
+    {
+      "start": 26.715,
+      "end": 29.396,
+      "text": "i termini immaginari si cancellano, e resta meno quattro.",
+      "words": [
+        {
+          "text": "i",
+          "start": 26.715,
+          "end": 26.755
+        },
+        {
+          "text": "termini",
+          "start": 26.775,
+          "end": 27.055
+        },
+        {
+          "text": "immaginari",
+          "start": 27.095,
+          "end": 27.555
+        },
+        {
+          "text": "si",
+          "start": 27.615,
+          "end": 27.695
+        },
+        {
+          "text": "cancellano,",
+          "start": 27.735,
+          "end": 28.336
+        },
+        {
+          "text": "e",
+          "start": 28.436,
+          "end": 28.476
+        },
+        {
+          "text": "resta",
+          "start": 28.536,
+          "end": 28.736
+        },
+        {
+          "text": "meno",
+          "start": 28.836,
+          "end": 28.996
+        },
+        {
+          "text": "quattro.",
+          "start": 29.036,
+          "end": 29.396
+        }
+      ]
+    },
+    {
+      "start": 30.596,
+      "end": 32.216,
+      "text": "Meno due per due, meno quattro.",
+      "words": [
+        {
+          "text": "Meno",
+          "start": 30.596,
+          "end": 30.756
+        },
+        {
+          "text": "due",
+          "start": 30.816,
+          "end": 30.976
+        },
+        {
+          "text": "per",
+          "start": 31.036,
+          "end": 31.156
+        },
+        {
+          "text": "due,",
+          "start": 31.216,
+          "end": 31.376
+        },
+        {
+          "text": "meno",
+          "start": 31.676,
+          "end": 31.836
+        },
+        {
+          "text": "quattro.",
+          "start": 31.896,
+          "end": 32.216
+        }
+      ]
+    },
+    {
+      "start": 33.136,
+      "end": 36.337,
+      "text": "E l'ultimo è il coniugato del secondo: di nuovo meno quattro.",
+      "words": [
+        {
+          "text": "E",
+          "start": 33.136,
+          "end": 33.176
+        },
+        {
+          "text": "l'ultimo",
+          "start": 33.236,
+          "end": 33.576
+        },
+        {
+          "text": "è",
+          "start": 33.676,
+          "end": 33.716
+        },
+        {
+          "text": "il",
+          "start": 33.756,
+          "end": 33.816
+        },
+        {
+          "text": "coniugato",
+          "start": 33.856,
+          "end": 34.317
+        },
+        {
+          "text": "del",
+          "start": 34.357,
+          "end": 34.477
+        },
+        {
+          "text": "secondo:",
+          "start": 34.517,
+          "end": 34.917
+        },
+        {
+          "text": "di",
+          "start": 35.277,
+          "end": 35.337
+        },
+        {
+          "text": "nuovo",
+          "start": 35.377,
+          "end": 35.597
+        },
+        {
+          "text": "meno",
+          "start": 35.777,
+          "end": 35.957
+        },
+        {
+          "text": "quattro.",
+          "start": 35.997,
+          "end": 36.337
+        }
+      ]
+    },
+    {
+      "start": 37.557,
+      "end": 41.918,
+      "text": "Nel capitolo sei avevamo calcolato la stessa convoluzione con la matrice circolante:",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 37.557,
+          "end": 37.677
+        },
+        {
+          "text": "capitolo",
+          "start": 37.697,
+          "end": 38.037
+        },
+        {
+          "text": "sei",
+          "start": 38.097,
+          "end": 38.357
+        },
+        {
+          "text": "avevamo",
+          "start": 38.717,
+          "end": 39.017
+        },
+        {
+          "text": "calcolato",
+          "start": 39.077,
+          "end": 39.517
+        },
+        {
+          "text": "la",
+          "start": 39.597,
+          "end": 39.657
+        },
+        {
+          "text": "stessa",
+          "start": 39.697,
+          "end": 39.997
+        },
+        {
+          "text": "convoluzione",
+          "start": 40.038,
+          "end": 40.698
+        },
+        {
+          "text": "con",
+          "start": 40.758,
+          "end": 40.838
+        },
+        {
+          "text": "la",
+          "start": 40.878,
+          "end": 40.938
+        },
+        {
+          "text": "matrice",
+          "start": 40.938,
+          "end": 41.238
+        },
+        {
+          "text": "circolante:",
+          "start": 41.298,
+          "end": 41.918
+        }
+      ]
+    },
+    {
+      "start": 42.598,
+      "end": 44.558,
+      "text": "meno tre, uno, uno, uno.",
+      "words": [
+        {
+          "text": "meno",
+          "start": 42.598,
+          "end": 42.758
+        },
+        {
+          "text": "tre,",
+          "start": 42.798,
+          "end": 42.938
+        },
+        {
+          "text": "uno,",
+          "start": 43.398,
+          "end": 43.558
+        },
+        {
+          "text": "uno,",
+          "start": 43.898,
+          "end": 44.058
+        },
+        {
+          "text": "uno.",
+          "start": 44.378,
+          "end": 44.558
+        }
+      ]
+    },
+    {
+      "start": 45.598,
+      "end": 48.799,
+      "text": "La sua trasformata è zero, meno quattro, meno quattro,",
+      "words": [
+        {
+          "text": "La",
+          "start": 45.598,
+          "end": 45.658
+        },
+        {
+          "text": "sua",
+          "start": 45.698,
+          "end": 45.798
+        },
+        {
+          "text": "trasformata",
+          "start": 45.838,
+          "end": 46.379
+        },
+        {
+          "text": "è",
+          "start": 46.559,
+          "end": 46.599
+        },
+        {
+          "text": "zero,",
+          "start": 46.879,
+          "end": 47.139
+        },
+        {
+          "text": "meno",
+          "start": 47.479,
+          "end": 47.659
+        },
+        {
+          "text": "quattro,",
+          "start": 47.699,
+          "end": 48.059
+        },
+        {
+          "text": "meno",
+          "start": 48.279,
+          "end": 48.439
+        },
+        {
+          "text": "quattro,",
+          "start": 48.479,
+          "end": 48.799
+        }
+      ]
+    },
+    {
+      "start": 48.919,
+      "end": 49.439,
+      "text": "meno quattro.",
+      "words": [
+        {
+          "text": "meno",
+          "start": 48.919,
+          "end": 49.079
+        },
+        {
+          "text": "quattro.",
+          "start": 49.119,
+          "end": 49.439
+        }
+      ]
+    },
+    {
+      "start": 49.999,
+      "end": 50.279,
+      "text": "Torna.",
+      "words": [
+        {
+          "text": "Torna.",
+          "start": 49.999,
+          "end": 50.279
+        }
+      ]
+    },
+    {
+      "start": 51.279,
+      "end": 53.64,
+      "text": "E guarda che cosa ci racconta la trasformata del kernel.",
+      "words": [
+        {
+          "text": "E",
+          "start": 51.279,
+          "end": 51.319
+        },
+        {
+          "text": "guarda",
+          "start": 51.379,
+          "end": 51.599
+        },
+        {
+          "text": "che",
+          "start": 51.639,
+          "end": 51.699
+        },
+        {
+          "text": "cosa",
+          "start": 51.739,
+          "end": 51.92
+        },
+        {
+          "text": "ci",
+          "start": 51.96,
+          "end": 52.04
+        },
+        {
+          "text": "racconta",
+          "start": 52.08,
+          "end": 52.44
+        },
+        {
+          "text": "la",
+          "start": 52.48,
+          "end": 52.52
+        },
+        {
+          "text": "trasformata",
+          "start": 52.54,
+          "end": 53.04
+        },
+        {
+          "text": "del",
+          "start": 53.08,
+          "end": 53.2
+        },
+        {
+          "text": "kernel.",
+          "start": 53.24,
+          "end": 53.64
+        }
+      ]
+    },
+    {
+      "start": 54.28,
+      "end": 57.28,
+      "text": "A frequenza zero vale zero: questo filtro cancella la media.",
+      "words": [
+        {
+          "text": "A",
+          "start": 54.28,
+          "end": 54.32
+        },
+        {
+          "text": "frequenza",
+          "start": 54.34,
+          "end": 54.7
+        },
+        {
+          "text": "zero",
+          "start": 54.78,
+          "end": 54.98
+        },
+        {
+          "text": "vale",
+          "start": 55.02,
+          "end": 55.18
+        },
+        {
+          "text": "zero:",
+          "start": 55.28,
+          "end": 55.56
+        },
+        {
+          "text": "questo",
+          "start": 56.02,
+          "end": 56.22
+        },
+        {
+          "text": "filtro",
+          "start": 56.26,
+          "end": 56.5
+        },
+        {
+          "text": "cancella",
+          "start": 56.52,
+          "end": 56.9
+        },
+        {
+          "text": "la",
+          "start": 56.94,
+          "end": 56.98
+        },
+        {
+          "text": "media.",
+          "start": 57.0,
+          "end": 57.28
+        }
+      ]
+    },
+    {
+      "start": 57.841,
+      "end": 58.341,
+      "text": "Poi cresce.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 57.841,
+          "end": 57.961
+        },
+        {
+          "text": "cresce.",
+          "start": 57.981,
+          "end": 58.341
+        }
+      ]
+    },
+    {
+      "start": 58.921,
+      "end": 60.721,
+      "text": "È un passa-alto, una derivata.",
+      "words": [
+        {
+          "text": "È",
+          "start": 58.921,
+          "end": 58.961
+        },
+        {
+          "text": "un",
+          "start": 59.001,
+          "end": 59.061
+        },
+        {
+          "text": "passa-alto,",
+          "start": 59.101,
+          "end": 59.701
+        },
+        {
+          "text": "una",
+          "start": 60.161,
+          "end": 60.281
+        },
+        {
+          "text": "derivata.",
+          "start": 60.321,
+          "end": 60.721
+        }
+      ]
+    }
+  ]
+}

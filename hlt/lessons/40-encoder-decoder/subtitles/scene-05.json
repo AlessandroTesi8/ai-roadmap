@@ -1,0 +1,791 @@
+{
+  "duration": 52.551,
+  "segments": [
+    {
+      "start": 0.981,
+      "end": 2.161,
+      "text": "Ora la storia è completa.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 0.981,
+          "end": 1.101
+        },
+        {
+          "text": "la",
+          "start": 1.361,
+          "end": 1.421
+        },
+        {
+          "text": "storia",
+          "start": 1.461,
+          "end": 1.681
+        },
+        {
+          "text": "è",
+          "start": 1.701,
+          "end": 1.741
+        },
+        {
+          "text": "completa.",
+          "start": 1.761,
+          "end": 2.161
+        }
+      ]
+    },
+    {
+      "start": 3.001,
+      "end": 4.062,
+      "text": "Una rete con uno stato.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 3.001,
+          "end": 3.122
+        },
+        {
+          "text": "rete",
+          "start": 3.162,
+          "end": 3.362
+        },
+        {
+          "text": "con",
+          "start": 3.422,
+          "end": 3.542
+        },
+        {
+          "text": "uno",
+          "start": 3.562,
+          "end": 3.682
+        },
+        {
+          "text": "stato.",
+          "start": 3.742,
+          "end": 4.062
+        }
+      ]
+    },
+    {
+      "start": 4.822,
+      "end": 6.442,
+      "text": "Le porte, per non dimenticare.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 4.822,
+          "end": 4.882
+        },
+        {
+          "text": "porte,",
+          "start": 4.942,
+          "end": 5.322
+        },
+        {
+          "text": "per",
+          "start": 5.582,
+          "end": 5.702
+        },
+        {
+          "text": "non",
+          "start": 5.742,
+          "end": 5.842
+        },
+        {
+          "text": "dimenticare.",
+          "start": 5.862,
+          "end": 6.442
+        }
+      ]
+    },
+    {
+      "start": 7.082,
+      "end": 8.623,
+      "text": "Due reti, per tradurre.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 7.082,
+          "end": 7.262
+        },
+        {
+          "text": "reti,",
+          "start": 7.342,
+          "end": 7.662
+        },
+        {
+          "text": "per",
+          "start": 8.042,
+          "end": 8.162
+        },
+        {
+          "text": "tradurre.",
+          "start": 8.203,
+          "end": 8.623
+        }
+      ]
+    },
+    {
+      "start": 9.503,
+      "end": 11.883,
+      "text": "L'attention, per togliere il collo di bottiglia.",
+      "words": [
+        {
+          "text": "L'attention,",
+          "start": 9.503,
+          "end": 10.103
+        },
+        {
+          "text": "per",
+          "start": 10.423,
+          "end": 10.543
+        },
+        {
+          "text": "togliere",
+          "start": 10.583,
+          "end": 10.883
+        },
+        {
+          "text": "il",
+          "start": 10.923,
+          "end": 10.983
+        },
+        {
+          "text": "collo",
+          "start": 11.043,
+          "end": 11.283
+        },
+        {
+          "text": "di",
+          "start": 11.323,
+          "end": 11.383
+        },
+        {
+          "text": "bottiglia.",
+          "start": 11.423,
+          "end": 11.883
+        }
+      ]
+    },
+    {
+      "start": 12.503,
+      "end": 14.684,
+      "text": "E infine qualcuno che dice: teniamo solo quella.",
+      "words": [
+        {
+          "text": "E",
+          "start": 12.503,
+          "end": 12.543
+        },
+        {
+          "text": "infine",
+          "start": 12.563,
+          "end": 12.823
+        },
+        {
+          "text": "qualcuno",
+          "start": 12.843,
+          "end": 13.163
+        },
+        {
+          "text": "che",
+          "start": 13.183,
+          "end": 13.263
+        },
+        {
+          "text": "dice:",
+          "start": 13.303,
+          "end": 13.504
+        },
+        {
+          "text": "teniamo",
+          "start": 13.784,
+          "end": 14.084
+        },
+        {
+          "text": "solo",
+          "start": 14.184,
+          "end": 14.364
+        },
+        {
+          "text": "quella.",
+          "start": 14.404,
+          "end": 14.684
+        }
+      ]
+    },
+    {
+      "start": 15.884,
+      "end": 17.584,
+      "text": "Della formula ricorda anche la variante.",
+      "words": [
+        {
+          "text": "Della",
+          "start": 15.884,
+          "end": 16.044
+        },
+        {
+          "text": "formula",
+          "start": 16.064,
+          "end": 16.404
+        },
+        {
+          "text": "ricorda",
+          "start": 16.524,
+          "end": 16.844
+        },
+        {
+          "text": "anche",
+          "start": 16.884,
+          "end": 17.044
+        },
+        {
+          "text": "la",
+          "start": 17.084,
+          "end": 17.144
+        },
+        {
+          "text": "variante.",
+          "start": 17.164,
+          "end": 17.584
+        }
+      ]
+    },
+    {
+      "start": 18.404,
+      "end": 22.685,
+      "text": "Il prodotto scalare non ha parametri, ma vuole due vettori della stessa dimensione.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 18.404,
+          "end": 18.484
+        },
+        {
+          "text": "prodotto",
+          "start": 18.524,
+          "end": 18.865
+        },
+        {
+          "text": "scalare",
+          "start": 18.905,
+          "end": 19.305
+        },
+        {
+          "text": "non",
+          "start": 19.445,
+          "end": 19.585
+        },
+        {
+          "text": "ha",
+          "start": 19.605,
+          "end": 19.645
+        },
+        {
+          "text": "parametri,",
+          "start": 19.705,
+          "end": 20.185
+        },
+        {
+          "text": "ma",
+          "start": 20.625,
+          "end": 20.685
+        },
+        {
+          "text": "vuole",
+          "start": 20.765,
+          "end": 20.965
+        },
+        {
+          "text": "due",
+          "start": 21.065,
+          "end": 21.205
+        },
+        {
+          "text": "vettori",
+          "start": 21.245,
+          "end": 21.605
+        },
+        {
+          "text": "della",
+          "start": 21.645,
+          "end": 21.825
+        },
+        {
+          "text": "stessa",
+          "start": 21.865,
+          "end": 22.105
+        },
+        {
+          "text": "dimensione.",
+          "start": 22.145,
+          "end": 22.685
+        }
+      ]
+    },
+    {
+      "start": 23.525,
+      "end": 28.186,
+      "text": "Con una matrice in mezzo, il modello impara da solo che cosa vuol dire somigliarsi.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 23.525,
+          "end": 23.665
+        },
+        {
+          "text": "una",
+          "start": 23.685,
+          "end": 23.806
+        },
+        {
+          "text": "matrice",
+          "start": 23.886,
+          "end": 24.286
+        },
+        {
+          "text": "in",
+          "start": 24.326,
+          "end": 24.386
+        },
+        {
+          "text": "mezzo,",
+          "start": 24.446,
+          "end": 24.846
+        },
+        {
+          "text": "il",
+          "start": 25.386,
+          "end": 25.466
+        },
+        {
+          "text": "modello",
+          "start": 25.506,
+          "end": 25.786
+        },
+        {
+          "text": "impara",
+          "start": 25.846,
+          "end": 26.146
+        },
+        {
+          "text": "da",
+          "start": 26.186,
+          "end": 26.266
+        },
+        {
+          "text": "solo",
+          "start": 26.346,
+          "end": 26.586
+        },
+        {
+          "text": "che",
+          "start": 26.746,
+          "end": 26.826
+        },
+        {
+          "text": "cosa",
+          "start": 26.906,
+          "end": 27.086
+        },
+        {
+          "text": "vuol",
+          "start": 27.126,
+          "end": 27.286
+        },
+        {
+          "text": "dire",
+          "start": 27.326,
+          "end": 27.506
+        },
+        {
+          "text": "somigliarsi.",
+          "start": 27.546,
+          "end": 28.186
+        }
+      ]
+    },
+    {
+      "start": 29.347,
+      "end": 31.307,
+      "text": "E adesso la domanda che apre le ultime lezioni.",
+      "words": [
+        {
+          "text": "E",
+          "start": 29.347,
+          "end": 29.387
+        },
+        {
+          "text": "adesso",
+          "start": 29.427,
+          "end": 29.667
+        },
+        {
+          "text": "la",
+          "start": 29.727,
+          "end": 29.787
+        },
+        {
+          "text": "domanda",
+          "start": 29.827,
+          "end": 30.087
+        },
+        {
+          "text": "che",
+          "start": 30.127,
+          "end": 30.207
+        },
+        {
+          "text": "apre",
+          "start": 30.247,
+          "end": 30.407
+        },
+        {
+          "text": "le",
+          "start": 30.467,
+          "end": 30.527
+        },
+        {
+          "text": "ultime",
+          "start": 30.567,
+          "end": 30.827
+        },
+        {
+          "text": "lezioni.",
+          "start": 30.867,
+          "end": 31.307
+        }
+      ]
+    },
+    {
+      "start": 32.507,
+      "end": 33.687,
+      "text": "Uno ha la memoria piccola,",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 32.507,
+          "end": 32.667
+        },
+        {
+          "text": "ha",
+          "start": 32.827,
+          "end": 32.887
+        },
+        {
+          "text": "la",
+          "start": 32.947,
+          "end": 33.007
+        },
+        {
+          "text": "memoria",
+          "start": 33.047,
+          "end": 33.327
+        },
+        {
+          "text": "piccola,",
+          "start": 33.347,
+          "end": 33.687
+        }
+      ]
+    },
+    {
+      "start": 34.348,
+      "end": 35.708,
+      "text": "l'altro si addestra in fretta.",
+      "words": [
+        {
+          "text": "l'altro",
+          "start": 34.348,
+          "end": 34.688
+        },
+        {
+          "text": "si",
+          "start": 34.848,
+          "end": 34.908
+        },
+        {
+          "text": "addestra",
+          "start": 34.948,
+          "end": 35.268
+        },
+        {
+          "text": "in",
+          "start": 35.308,
+          "end": 35.348
+        },
+        {
+          "text": "fretta.",
+          "start": 35.388,
+          "end": 35.708
+        }
+      ]
+    },
+    {
+      "start": 36.388,
+      "end": 37.708,
+      "text": "Si possono avere tutte e due le cose?",
+      "words": [
+        {
+          "text": "Si",
+          "start": 36.388,
+          "end": 36.448
+        },
+        {
+          "text": "possono",
+          "start": 36.488,
+          "end": 36.748
+        },
+        {
+          "text": "avere",
+          "start": 36.768,
+          "end": 36.968
+        },
+        {
+          "text": "tutte",
+          "start": 37.008,
+          "end": 37.228
+        },
+        {
+          "text": "e",
+          "start": 37.248,
+          "end": 37.288
+        },
+        {
+          "text": "due",
+          "start": 37.288,
+          "end": 37.388
+        },
+        {
+          "text": "le",
+          "start": 37.408,
+          "end": 37.468
+        },
+        {
+          "text": "cose?",
+          "start": 37.488,
+          "end": 37.708
+        }
+      ]
+    },
+    {
+      "start": 38.828,
+      "end": 40.649,
+      "text": "Il problema è la tangente iperbolica:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 38.828,
+          "end": 38.908
+        },
+        {
+          "text": "problema",
+          "start": 38.928,
+          "end": 39.269
+        },
+        {
+          "text": "è",
+          "start": 39.369,
+          "end": 39.409
+        },
+        {
+          "text": "la",
+          "start": 39.429,
+          "end": 39.509
+        },
+        {
+          "text": "tangente",
+          "start": 39.549,
+          "end": 39.989
+        },
+        {
+          "text": "iperbolica:",
+          "start": 40.049,
+          "end": 40.649
+        }
+      ]
+    },
+    {
+      "start": 41.249,
+      "end": 43.169,
+      "text": "è lei che ti obbliga ad andare in fila.",
+      "words": [
+        {
+          "text": "è",
+          "start": 41.249,
+          "end": 41.289
+        },
+        {
+          "text": "lei",
+          "start": 41.349,
+          "end": 41.489
+        },
+        {
+          "text": "che",
+          "start": 41.529,
+          "end": 41.609
+        },
+        {
+          "text": "ti",
+          "start": 41.689,
+          "end": 41.749
+        },
+        {
+          "text": "obbliga",
+          "start": 41.809,
+          "end": 42.109
+        },
+        {
+          "text": "ad",
+          "start": 42.209,
+          "end": 42.309
+        },
+        {
+          "text": "andare",
+          "start": 42.349,
+          "end": 42.669
+        },
+        {
+          "text": "in",
+          "start": 42.729,
+          "end": 42.789
+        },
+        {
+          "text": "fila.",
+          "start": 42.889,
+          "end": 43.169
+        }
+      ]
+    },
+    {
+      "start": 44.209,
+      "end": 46.31,
+      "text": "Se la togli, succede qualcosa di sorprendente.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 44.209,
+          "end": 44.289
+        },
+        {
+          "text": "la",
+          "start": 44.329,
+          "end": 44.39
+        },
+        {
+          "text": "togli,",
+          "start": 44.43,
+          "end": 44.73
+        },
+        {
+          "text": "succede",
+          "start": 44.93,
+          "end": 45.21
+        },
+        {
+          "text": "qualcosa",
+          "start": 45.23,
+          "end": 45.55
+        },
+        {
+          "text": "di",
+          "start": 45.59,
+          "end": 45.63
+        },
+        {
+          "text": "sorprendente.",
+          "start": 45.67,
+          "end": 46.31
+        }
+      ]
+    },
+    {
+      "start": 46.97,
+      "end": 49.19,
+      "text": "Vuol dire tornare a un oggetto degli anni sessanta,",
+      "words": [
+        {
+          "text": "Vuol",
+          "start": 46.97,
+          "end": 47.11
+        },
+        {
+          "text": "dire",
+          "start": 47.13,
+          "end": 47.29
+        },
+        {
+          "text": "tornare",
+          "start": 47.37,
+          "end": 47.77
+        },
+        {
+          "text": "a",
+          "start": 47.83,
+          "end": 47.87
+        },
+        {
+          "text": "un",
+          "start": 47.89,
+          "end": 47.97
+        },
+        {
+          "text": "oggetto",
+          "start": 48.01,
+          "end": 48.31
+        },
+        {
+          "text": "degli",
+          "start": 48.35,
+          "end": 48.49
+        },
+        {
+          "text": "anni",
+          "start": 48.51,
+          "end": 48.65
+        },
+        {
+          "text": "sessanta,",
+          "start": 48.69,
+          "end": 49.19
+        }
+      ]
+    },
+    {
+      "start": 49.37,
+      "end": 52.051,
+      "text": "caro agli ingegneri: il sistema lineare.",
+      "words": [
+        {
+          "text": "caro",
+          "start": 49.37,
+          "end": 49.651
+        },
+        {
+          "text": "agli",
+          "start": 49.691,
+          "end": 49.831
+        },
+        {
+          "text": "ingegneri:",
+          "start": 49.871,
+          "end": 50.351
+        },
+        {
+          "text": "il",
+          "start": 50.951,
+          "end": 51.051
+        },
+        {
+          "text": "sistema",
+          "start": 51.151,
+          "end": 51.591
+        },
+        {
+          "text": "lineare.",
+          "start": 51.651,
+          "end": 52.051
+        }
+      ]
+    }
+  ]
+}

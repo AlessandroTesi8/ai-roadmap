@@ -1,0 +1,747 @@
+{
+  "duration": 51.117,
+  "segments": [
+    {
+      "start": 0.431,
+      "end": 3.911,
+      "text": "Nel RAG la ricerca la fai partire tu, una volta.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 0.431,
+          "end": 0.611
+        },
+        {
+          "text": "RAG",
+          "start": 0.731,
+          "end": 1.031
+        },
+        {
+          "text": "la",
+          "start": 1.671,
+          "end": 1.731
+        },
+        {
+          "text": "ricerca",
+          "start": 1.771,
+          "end": 2.111
+        },
+        {
+          "text": "la",
+          "start": 2.151,
+          "end": 2.211
+        },
+        {
+          "text": "fai",
+          "start": 2.251,
+          "end": 2.351
+        },
+        {
+          "text": "partire",
+          "start": 2.391,
+          "end": 2.751
+        },
+        {
+          "text": "tu,",
+          "start": 2.851,
+          "end": 2.951
+        },
+        {
+          "text": "una",
+          "start": 3.411,
+          "end": 3.531
+        },
+        {
+          "text": "volta.",
+          "start": 3.571,
+          "end": 3.911
+        }
+      ]
+    },
+    {
+      "start": 4.631,
+      "end": 7.492,
+      "text": "E se fosse il modello a decidere quando cercare,",
+      "words": [
+        {
+          "text": "E",
+          "start": 4.631,
+          "end": 4.671
+        },
+        {
+          "text": "se",
+          "start": 4.851,
+          "end": 4.931
+        },
+        {
+          "text": "fosse",
+          "start": 4.991,
+          "end": 5.251
+        },
+        {
+          "text": "il",
+          "start": 5.291,
+          "end": 5.351
+        },
+        {
+          "text": "modello",
+          "start": 5.391,
+          "end": 5.831
+        },
+        {
+          "text": "a",
+          "start": 5.891,
+          "end": 5.931
+        },
+        {
+          "text": "decidere",
+          "start": 5.951,
+          "end": 6.371
+        },
+        {
+          "text": "quando",
+          "start": 6.571,
+          "end": 6.932
+        },
+        {
+          "text": "cercare,",
+          "start": 6.992,
+          "end": 7.492
+        }
+      ]
+    },
+    {
+      "start": 7.652,
+      "end": 8.252,
+      "text": "e che cosa?",
+      "words": [
+        {
+          "text": "e",
+          "start": 7.652,
+          "end": 7.692
+        },
+        {
+          "text": "che",
+          "start": 7.712,
+          "end": 7.812
+        },
+        {
+          "text": "cosa?",
+          "start": 7.912,
+          "end": 8.252
+        }
+      ]
+    },
+    {
+      "start": 9.092,
+      "end": 13.312,
+      "text": "Allora si parla di agenti: modelli che possono chiamare altri programmi.",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 9.092,
+          "end": 9.332
+        },
+        {
+          "text": "si",
+          "start": 9.492,
+          "end": 9.592
+        },
+        {
+          "text": "parla",
+          "start": 9.632,
+          "end": 9.912
+        },
+        {
+          "text": "di",
+          "start": 9.972,
+          "end": 10.032
+        },
+        {
+          "text": "agenti:",
+          "start": 10.232,
+          "end": 10.832
+        },
+        {
+          "text": "modelli",
+          "start": 11.312,
+          "end": 11.632
+        },
+        {
+          "text": "che",
+          "start": 11.672,
+          "end": 11.752
+        },
+        {
+          "text": "possono",
+          "start": 11.792,
+          "end": 12.052
+        },
+        {
+          "text": "chiamare",
+          "start": 12.092,
+          "end": 12.412
+        },
+        {
+          "text": "altri",
+          "start": 12.572,
+          "end": 12.832
+        },
+        {
+          "text": "programmi.",
+          "start": 12.872,
+          "end": 13.312
+        }
+      ]
+    },
+    {
+      "start": 14.052,
+      "end": 17.133,
+      "text": "Lo schema classico si chiama ReAct, e alterna tre momenti:",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 14.052,
+          "end": 14.112
+        },
+        {
+          "text": "schema",
+          "start": 14.132,
+          "end": 14.332
+        },
+        {
+          "text": "classico",
+          "start": 14.372,
+          "end": 14.732
+        },
+        {
+          "text": "si",
+          "start": 14.793,
+          "end": 14.853
+        },
+        {
+          "text": "chiama",
+          "start": 14.893,
+          "end": 15.093
+        },
+        {
+          "text": "ReAct,",
+          "start": 15.253,
+          "end": 15.713
+        },
+        {
+          "text": "e",
+          "start": 16.173,
+          "end": 16.213
+        },
+        {
+          "text": "alterna",
+          "start": 16.253,
+          "end": 16.553
+        },
+        {
+          "text": "tre",
+          "start": 16.593,
+          "end": 16.693
+        },
+        {
+          "text": "momenti:",
+          "start": 16.753,
+          "end": 17.133
+        }
+      ]
+    },
+    {
+      "start": 17.593,
+      "end": 20.213,
+      "text": "pensiero, azione, osservazione.",
+      "words": [
+        {
+          "text": "pensiero,",
+          "start": 17.593,
+          "end": 18.073
+        },
+        {
+          "text": "azione,",
+          "start": 18.573,
+          "end": 19.033
+        },
+        {
+          "text": "osservazione.",
+          "start": 19.513,
+          "end": 20.213
+        }
+      ]
+    },
+    {
+      "start": 21.213,
+      "end": 22.153,
+      "text": "Una domanda in due passi.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 21.213,
+          "end": 21.333
+        },
+        {
+          "text": "domanda",
+          "start": 21.373,
+          "end": 21.633
+        },
+        {
+          "text": "in",
+          "start": 21.653,
+          "end": 21.713
+        },
+        {
+          "text": "due",
+          "start": 21.713,
+          "end": 21.813
+        },
+        {
+          "text": "passi.",
+          "start": 21.853,
+          "end": 22.153
+        }
+      ]
+    },
+    {
+      "start": 22.673,
+      "end": 25.294,
+      "text": "Il modello pensa: devo cercare Apple Remote.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 22.673,
+          "end": 22.754
+        },
+        {
+          "text": "modello",
+          "start": 22.794,
+          "end": 23.054
+        },
+        {
+          "text": "pensa:",
+          "start": 23.094,
+          "end": 23.374
+        },
+        {
+          "text": "devo",
+          "start": 23.834,
+          "end": 24.014
+        },
+        {
+          "text": "cercare",
+          "start": 24.074,
+          "end": 24.454
+        },
+        {
+          "text": "Apple",
+          "start": 24.594,
+          "end": 24.874
+        },
+        {
+          "text": "Remote.",
+          "start": 24.914,
+          "end": 25.294
+        }
+      ]
+    },
+    {
+      "start": 25.914,
+      "end": 27.134,
+      "text": "E chiede la ricerca.",
+      "words": [
+        {
+          "text": "E",
+          "start": 25.914,
+          "end": 25.954
+        },
+        {
+          "text": "chiede",
+          "start": 26.014,
+          "end": 26.294
+        },
+        {
+          "text": "la",
+          "start": 26.534,
+          "end": 26.614
+        },
+        {
+          "text": "ricerca.",
+          "start": 26.654,
+          "end": 27.134
+        }
+      ]
+    },
+    {
+      "start": 27.774,
+      "end": 30.875,
+      "text": "Arriva il risultato: serviva per un programma di nome Front Row.",
+      "words": [
+        {
+          "text": "Arriva",
+          "start": 27.774,
+          "end": 27.994
+        },
+        {
+          "text": "il",
+          "start": 28.014,
+          "end": 28.054
+        },
+        {
+          "text": "risultato:",
+          "start": 28.054,
+          "end": 28.534
+        },
+        {
+          "text": "serviva",
+          "start": 28.934,
+          "end": 29.254
+        },
+        {
+          "text": "per",
+          "start": 29.314,
+          "end": 29.414
+        },
+        {
+          "text": "un",
+          "start": 29.434,
+          "end": 29.494
+        },
+        {
+          "text": "programma",
+          "start": 29.514,
+          "end": 29.854
+        },
+        {
+          "text": "di",
+          "start": 29.894,
+          "end": 29.974
+        },
+        {
+          "text": "nome",
+          "start": 30.014,
+          "end": 30.214
+        },
+        {
+          "text": "Front",
+          "start": 30.354,
+          "end": 30.654
+        },
+        {
+          "text": "Row.",
+          "start": 30.715,
+          "end": 30.875
+        }
+      ]
+    },
+    {
+      "start": 31.595,
+      "end": 33.575,
+      "text": "Cerca Front Row, e non lo trova.",
+      "words": [
+        {
+          "text": "Cerca",
+          "start": 31.595,
+          "end": 31.875
+        },
+        {
+          "text": "Front",
+          "start": 31.995,
+          "end": 32.255
+        },
+        {
+          "text": "Row,",
+          "start": 32.295,
+          "end": 32.515
+        },
+        {
+          "text": "e",
+          "start": 33.035,
+          "end": 33.075
+        },
+        {
+          "text": "non",
+          "start": 33.115,
+          "end": 33.215
+        },
+        {
+          "text": "lo",
+          "start": 33.235,
+          "end": 33.295
+        },
+        {
+          "text": "trova.",
+          "start": 33.315,
+          "end": 33.575
+        }
+      ]
+    },
+    {
+      "start": 34.195,
+      "end": 36.915,
+      "text": "Ma legge i suggerimenti, e riprova con il nome completo.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 34.195,
+          "end": 34.255
+        },
+        {
+          "text": "legge",
+          "start": 34.415,
+          "end": 34.615
+        },
+        {
+          "text": "i",
+          "start": 34.655,
+          "end": 34.695
+        },
+        {
+          "text": "suggerimenti,",
+          "start": 34.715,
+          "end": 35.315
+        },
+        {
+          "text": "e",
+          "start": 35.435,
+          "end": 35.475
+        },
+        {
+          "text": "riprova",
+          "start": 35.555,
+          "end": 35.915
+        },
+        {
+          "text": "con",
+          "start": 35.955,
+          "end": 36.095
+        },
+        {
+          "text": "il",
+          "start": 36.135,
+          "end": 36.215
+        },
+        {
+          "text": "nome",
+          "start": 36.235,
+          "end": 36.395
+        },
+        {
+          "text": "completo.",
+          "start": 36.455,
+          "end": 36.915
+        }
+      ]
+    },
+    {
+      "start": 37.755,
+      "end": 40.136,
+      "text": "Alla fine risponde: i tasti funzione della tastiera.",
+      "words": [
+        {
+          "text": "Alla",
+          "start": 37.755,
+          "end": 37.895
+        },
+        {
+          "text": "fine",
+          "start": 37.915,
+          "end": 38.075
+        },
+        {
+          "text": "risponde:",
+          "start": 38.115,
+          "end": 38.455
+        },
+        {
+          "text": "i",
+          "start": 38.756,
+          "end": 38.796
+        },
+        {
+          "text": "tasti",
+          "start": 38.816,
+          "end": 39.076
+        },
+        {
+          "text": "funzione",
+          "start": 39.136,
+          "end": 39.496
+        },
+        {
+          "text": "della",
+          "start": 39.536,
+          "end": 39.676
+        },
+        {
+          "text": "tastiera.",
+          "start": 39.716,
+          "end": 40.136
+        }
+      ]
+    },
+    {
+      "start": 41.076,
+      "end": 42.276,
+      "text": "Guarda che cosa è successo.",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 41.076,
+          "end": 41.336
+        },
+        {
+          "text": "che",
+          "start": 41.376,
+          "end": 41.456
+        },
+        {
+          "text": "cosa",
+          "start": 41.516,
+          "end": 41.676
+        },
+        {
+          "text": "è",
+          "start": 41.696,
+          "end": 41.736
+        },
+        {
+          "text": "successo.",
+          "start": 41.776,
+          "end": 42.276
+        }
+      ]
+    },
+    {
+      "start": 42.696,
+      "end": 46.897,
+      "text": "La seconda ricerca dipendeva dalla prima, e un errore è stato corretto per strada.",
+      "words": [
+        {
+          "text": "La",
+          "start": 42.696,
+          "end": 42.756
+        },
+        {
+          "text": "seconda",
+          "start": 42.816,
+          "end": 43.116
+        },
+        {
+          "text": "ricerca",
+          "start": 43.156,
+          "end": 43.536
+        },
+        {
+          "text": "dipendeva",
+          "start": 43.656,
+          "end": 44.236
+        },
+        {
+          "text": "dalla",
+          "start": 44.296,
+          "end": 44.496
+        },
+        {
+          "text": "prima,",
+          "start": 44.536,
+          "end": 44.796
+        },
+        {
+          "text": "e",
+          "start": 45.176,
+          "end": 45.216
+        },
+        {
+          "text": "un",
+          "start": 45.256,
+          "end": 45.316
+        },
+        {
+          "text": "errore",
+          "start": 45.356,
+          "end": 45.656
+        },
+        {
+          "text": "è",
+          "start": 45.836,
+          "end": 45.876
+        },
+        {
+          "text": "stato",
+          "start": 45.876,
+          "end": 46.076
+        },
+        {
+          "text": "corretto",
+          "start": 46.116,
+          "end": 46.416
+        },
+        {
+          "text": "per",
+          "start": 46.456,
+          "end": 46.556
+        },
+        {
+          "text": "strada.",
+          "start": 46.596,
+          "end": 46.897
+        }
+      ]
+    },
+    {
+      "start": 47.777,
+      "end": 50.617,
+      "text": "Con una sola ricerca iniziale non ci saresti arrivato.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 47.777,
+          "end": 47.897
+        },
+        {
+          "text": "una",
+          "start": 47.937,
+          "end": 48.057
+        },
+        {
+          "text": "sola",
+          "start": 48.177,
+          "end": 48.397
+        },
+        {
+          "text": "ricerca",
+          "start": 48.437,
+          "end": 48.757
+        },
+        {
+          "text": "iniziale",
+          "start": 48.797,
+          "end": 49.257
+        },
+        {
+          "text": "non",
+          "start": 49.557,
+          "end": 49.717
+        },
+        {
+          "text": "ci",
+          "start": 49.777,
+          "end": 49.877
+        },
+        {
+          "text": "saresti",
+          "start": 49.917,
+          "end": 50.237
+        },
+        {
+          "text": "arrivato.",
+          "start": 50.257,
+          "end": 50.617
+        }
+      ]
+    }
+  ]
+}

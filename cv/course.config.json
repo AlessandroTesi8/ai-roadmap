@@ -1,0 +1,47 @@
+{
+  "slug": "cv-unipi",
+  "title": "Computer Vision",
+  "subtitle": "Videolezioni, esperimenti e ripasso",
+  "eyebrow": [
+    "Università di Pisa",
+    "Computer Vision",
+    "2026/27"
+  ],
+  "language": "it",
+  "default_theme": "studio",
+  "tutor_avatar": {
+    "enabled": true,
+    "name": "Lia",
+    "spritesheet": "assets/lia-spritesheet.png",
+    "description": ""
+  },
+  "author": {
+    "name": "Alessandro Tesi",
+    "label_prefix": "Appunti di",
+    "github_username": "",
+    "avatar": ""
+  },
+  "professor": {
+    "name": "Antonio Carta",
+    "role": "Docente del corso",
+    "url": "",
+    "avatar": ""
+  },
+  "github": {
+    "repo": "",
+    "pages_url": "https://alessandrotesi8.github.io/lezioni-cv/",
+    "show_star_button": false,
+    "enable_issue_reporter": false
+  },
+  "noindex": true,
+  "search": {
+    "suggested_queries": [
+      "convoluzione",
+      "pinhole",
+      "DFT",
+      "gaussiana",
+      "Laplaciano"
+    ]
+  },
+  "math_macros": {}
+}

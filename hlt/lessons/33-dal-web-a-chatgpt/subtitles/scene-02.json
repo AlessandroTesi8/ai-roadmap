@@ -1,0 +1,831 @@
+{
+  "duration": 53.485,
+  "segments": [
+    {
+      "start": 0.82,
+      "end": 6.841,
+      "text": "Dopo l'SFT il modello imita una persona precisa: l'esperto che scriveva le risposte di esempio.",
+      "words": [
+        {
+          "text": "Dopo",
+          "start": 0.82,
+          "end": 1.04
+        },
+        {
+          "text": "l'SFT",
+          "start": 1.2,
+          "end": 1.88
+        },
+        {
+          "text": "il",
+          "start": 2.4,
+          "end": 2.48
+        },
+        {
+          "text": "modello",
+          "start": 2.52,
+          "end": 2.88
+        },
+        {
+          "text": "imita",
+          "start": 3.08,
+          "end": 3.38
+        },
+        {
+          "text": "una",
+          "start": 3.44,
+          "end": 3.54
+        },
+        {
+          "text": "persona",
+          "start": 3.56,
+          "end": 3.88
+        },
+        {
+          "text": "precisa:",
+          "start": 3.9,
+          "end": 4.36
+        },
+        {
+          "text": "l'esperto",
+          "start": 4.74,
+          "end": 5.3
+        },
+        {
+          "text": "che",
+          "start": 5.36,
+          "end": 5.42
+        },
+        {
+          "text": "scriveva",
+          "start": 5.46,
+          "end": 5.8
+        },
+        {
+          "text": "le",
+          "start": 5.84,
+          "end": 5.9
+        },
+        {
+          "text": "risposte",
+          "start": 5.92,
+          "end": 6.301
+        },
+        {
+          "text": "di",
+          "start": 6.341,
+          "end": 6.381
+        },
+        {
+          "text": "esempio.",
+          "start": 6.421,
+          "end": 6.841
+        }
+      ]
+    },
+    {
+      "start": 7.661,
+      "end": 9.301,
+      "text": "E gli esperti scrivono con sicurezza.",
+      "words": [
+        {
+          "text": "E",
+          "start": 7.661,
+          "end": 7.701
+        },
+        {
+          "text": "gli",
+          "start": 7.721,
+          "end": 7.821
+        },
+        {
+          "text": "esperti",
+          "start": 7.841,
+          "end": 8.161
+        },
+        {
+          "text": "scrivono",
+          "start": 8.221,
+          "end": 8.581
+        },
+        {
+          "text": "con",
+          "start": 8.621,
+          "end": 8.741
+        },
+        {
+          "text": "sicurezza.",
+          "start": 8.801,
+          "end": 9.301
+        }
+      ]
+    },
+    {
+      "start": 10.241,
+      "end": 12.161,
+      "text": "Così, se chiedi di una persona che non esiste,",
+      "words": [
+        {
+          "text": "Così,",
+          "start": 10.241,
+          "end": 10.421
+        },
+        {
+          "text": "se",
+          "start": 10.561,
+          "end": 10.641
+        },
+        {
+          "text": "chiedi",
+          "start": 10.681,
+          "end": 10.901
+        },
+        {
+          "text": "di",
+          "start": 10.921,
+          "end": 10.961
+        },
+        {
+          "text": "una",
+          "start": 11.001,
+          "end": 11.101
+        },
+        {
+          "text": "persona",
+          "start": 11.121,
+          "end": 11.441
+        },
+        {
+          "text": "che",
+          "start": 11.501,
+          "end": 11.581
+        },
+        {
+          "text": "non",
+          "start": 11.601,
+          "end": 11.721
+        },
+        {
+          "text": "esiste,",
+          "start": 11.761,
+          "end": 12.161
+        }
+      ]
+    },
+    {
+      "start": 12.561,
+      "end": 14.621,
+      "text": "ti arriva una biografia impeccabile.",
+      "words": [
+        {
+          "text": "ti",
+          "start": 12.561,
+          "end": 12.621
+        },
+        {
+          "text": "arriva",
+          "start": 12.661,
+          "end": 12.901
+        },
+        {
+          "text": "una",
+          "start": 12.961,
+          "end": 13.081
+        },
+        {
+          "text": "biografia",
+          "start": 13.141,
+          "end": 13.661
+        },
+        {
+          "text": "impeccabile.",
+          "start": 13.821,
+          "end": 14.621
+        }
+      ]
+    },
+    {
+      "start": 15.321,
+      "end": 17.722,
+      "text": "Ha imparato lo stile anche dove mancano i fatti.",
+      "words": [
+        {
+          "text": "Ha",
+          "start": 15.321,
+          "end": 15.381
+        },
+        {
+          "text": "imparato",
+          "start": 15.421,
+          "end": 15.781
+        },
+        {
+          "text": "lo",
+          "start": 15.801,
+          "end": 15.881
+        },
+        {
+          "text": "stile",
+          "start": 15.921,
+          "end": 16.181
+        },
+        {
+          "text": "anche",
+          "start": 16.381,
+          "end": 16.702
+        },
+        {
+          "text": "dove",
+          "start": 16.742,
+          "end": 16.922
+        },
+        {
+          "text": "mancano",
+          "start": 16.962,
+          "end": 17.302
+        },
+        {
+          "text": "i",
+          "start": 17.322,
+          "end": 17.362
+        },
+        {
+          "text": "fatti.",
+          "start": 17.402,
+          "end": 17.722
+        }
+      ]
+    },
+    {
+      "start": 18.462,
+      "end": 20.342,
+      "text": "La scioltezza non è conoscenza.",
+      "words": [
+        {
+          "text": "La",
+          "start": 18.462,
+          "end": 18.522
+        },
+        {
+          "text": "scioltezza",
+          "start": 18.562,
+          "end": 19.142
+        },
+        {
+          "text": "non",
+          "start": 19.362,
+          "end": 19.522
+        },
+        {
+          "text": "è",
+          "start": 19.562,
+          "end": 19.602
+        },
+        {
+          "text": "conoscenza.",
+          "start": 19.682,
+          "end": 20.342
+        }
+      ]
+    },
+    {
+      "start": 21.302,
+      "end": 23.222,
+      "text": "Un rimedio è scoprire che cosa non sa.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 21.302,
+          "end": 21.382
+        },
+        {
+          "text": "rimedio",
+          "start": 21.422,
+          "end": 21.802
+        },
+        {
+          "text": "è",
+          "start": 21.922,
+          "end": 21.962
+        },
+        {
+          "text": "scoprire",
+          "start": 22.002,
+          "end": 22.362
+        },
+        {
+          "text": "che",
+          "start": 22.422,
+          "end": 22.502
+        },
+        {
+          "text": "cosa",
+          "start": 22.562,
+          "end": 22.782
+        },
+        {
+          "text": "non",
+          "start": 22.882,
+          "end": 23.042
+        },
+        {
+          "text": "sa.",
+          "start": 23.122,
+          "end": 23.222
+        }
+      ]
+    },
+    {
+      "start": 23.862,
+      "end": 26.322,
+      "text": "Si prendono brani veri e se ne ricavano domande.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 23.862,
+          "end": 23.942
+        },
+        {
+          "text": "prendono",
+          "start": 23.982,
+          "end": 24.302
+        },
+        {
+          "text": "brani",
+          "start": 24.342,
+          "end": 24.582
+        },
+        {
+          "text": "veri",
+          "start": 24.642,
+          "end": 24.922
+        },
+        {
+          "text": "e",
+          "start": 25.222,
+          "end": 25.262
+        },
+        {
+          "text": "se",
+          "start": 25.302,
+          "end": 25.382
+        },
+        {
+          "text": "ne",
+          "start": 25.422,
+          "end": 25.482
+        },
+        {
+          "text": "ricavano",
+          "start": 25.522,
+          "end": 25.882
+        },
+        {
+          "text": "domande.",
+          "start": 25.922,
+          "end": 26.322
+        }
+      ]
+    },
+    {
+      "start": 26.982,
+      "end": 28.223,
+      "text": "Lo si interroga più volte.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 26.982,
+          "end": 27.043
+        },
+        {
+          "text": "si",
+          "start": 27.083,
+          "end": 27.123
+        },
+        {
+          "text": "interroga",
+          "start": 27.163,
+          "end": 27.543
+        },
+        {
+          "text": "più",
+          "start": 27.623,
+          "end": 27.743
+        },
+        {
+          "text": "volte.",
+          "start": 27.843,
+          "end": 28.223
+        }
+      ]
+    },
+    {
+      "start": 28.843,
+      "end": 32.383,
+      "text": "Dove sbaglia sempre, si aggiunge un esempio in cui la risposta giusta è:",
+      "words": [
+        {
+          "text": "Dove",
+          "start": 28.843,
+          "end": 29.023
+        },
+        {
+          "text": "sbaglia",
+          "start": 29.063,
+          "end": 29.383
+        },
+        {
+          "text": "sempre,",
+          "start": 29.463,
+          "end": 29.863
+        },
+        {
+          "text": "si",
+          "start": 30.203,
+          "end": 30.263
+        },
+        {
+          "text": "aggiunge",
+          "start": 30.303,
+          "end": 30.603
+        },
+        {
+          "text": "un",
+          "start": 30.643,
+          "end": 30.723
+        },
+        {
+          "text": "esempio",
+          "start": 30.783,
+          "end": 31.243
+        },
+        {
+          "text": "in",
+          "start": 31.283,
+          "end": 31.343
+        },
+        {
+          "text": "cui",
+          "start": 31.383,
+          "end": 31.483
+        },
+        {
+          "text": "la",
+          "start": 31.503,
+          "end": 31.563
+        },
+        {
+          "text": "risposta",
+          "start": 31.583,
+          "end": 31.923
+        },
+        {
+          "text": "giusta",
+          "start": 31.983,
+          "end": 32.243
+        },
+        {
+          "text": "è:",
+          "start": 32.343,
+          "end": 32.383
+        }
+      ]
+    },
+    {
+      "start": 32.823,
+      "end": 33.203,
+      "text": "non lo so.",
+      "words": [
+        {
+          "text": "non",
+          "start": 32.823,
+          "end": 32.963
+        },
+        {
+          "text": "lo",
+          "start": 32.983,
+          "end": 33.043
+        },
+        {
+          "text": "so.",
+          "start": 33.103,
+          "end": 33.203
+        }
+      ]
+    },
+    {
+      "start": 34.383,
+      "end": 36.543,
+      "text": "Il secondo rimedio parte da una differenza.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 34.383,
+          "end": 34.463
+        },
+        {
+          "text": "secondo",
+          "start": 34.543,
+          "end": 34.923
+        },
+        {
+          "text": "rimedio",
+          "start": 34.963,
+          "end": 35.343
+        },
+        {
+          "text": "parte",
+          "start": 35.503,
+          "end": 35.763
+        },
+        {
+          "text": "da",
+          "start": 35.803,
+          "end": 35.843
+        },
+        {
+          "text": "una",
+          "start": 35.903,
+          "end": 35.983
+        },
+        {
+          "text": "differenza.",
+          "start": 36.023,
+          "end": 36.543
+        }
+      ]
+    },
+    {
+      "start": 37.163,
+      "end": 38.764,
+      "text": "I parametri sono un ricordo vago.",
+      "words": [
+        {
+          "text": "I",
+          "start": 37.163,
+          "end": 37.203
+        },
+        {
+          "text": "parametri",
+          "start": 37.263,
+          "end": 37.704
+        },
+        {
+          "text": "sono",
+          "start": 37.824,
+          "end": 37.984
+        },
+        {
+          "text": "un",
+          "start": 38.024,
+          "end": 38.084
+        },
+        {
+          "text": "ricordo",
+          "start": 38.104,
+          "end": 38.464
+        },
+        {
+          "text": "vago.",
+          "start": 38.504,
+          "end": 38.764
+        }
+      ]
+    },
+    {
+      "start": 39.304,
+      "end": 41.424,
+      "text": "Il contesto è il foglio che hai davanti.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 39.304,
+          "end": 39.404
+        },
+        {
+          "text": "contesto",
+          "start": 39.484,
+          "end": 40.124
+        },
+        {
+          "text": "è",
+          "start": 40.284,
+          "end": 40.324
+        },
+        {
+          "text": "il",
+          "start": 40.384,
+          "end": 40.464
+        },
+        {
+          "text": "foglio",
+          "start": 40.524,
+          "end": 40.784
+        },
+        {
+          "text": "che",
+          "start": 40.824,
+          "end": 40.884
+        },
+        {
+          "text": "hai",
+          "start": 40.904,
+          "end": 40.984
+        },
+        {
+          "text": "davanti.",
+          "start": 41.004,
+          "end": 41.424
+        }
+      ]
+    },
+    {
+      "start": 42.264,
+      "end": 46.184,
+      "text": "Allora si insegna al modello a cercare: un token speciale apre la ricerca,",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 42.264,
+          "end": 42.504
+        },
+        {
+          "text": "si",
+          "start": 42.604,
+          "end": 42.664
+        },
+        {
+          "text": "insegna",
+          "start": 42.704,
+          "end": 43.004
+        },
+        {
+          "text": "al",
+          "start": 43.024,
+          "end": 43.084
+        },
+        {
+          "text": "modello",
+          "start": 43.104,
+          "end": 43.384
+        },
+        {
+          "text": "a",
+          "start": 43.424,
+          "end": 43.464
+        },
+        {
+          "text": "cercare:",
+          "start": 43.484,
+          "end": 43.964
+        },
+        {
+          "text": "un",
+          "start": 44.424,
+          "end": 44.504
+        },
+        {
+          "text": "token",
+          "start": 44.544,
+          "end": 44.784
+        },
+        {
+          "text": "speciale",
+          "start": 44.804,
+          "end": 45.244
+        },
+        {
+          "text": "apre",
+          "start": 45.384,
+          "end": 45.584
+        },
+        {
+          "text": "la",
+          "start": 45.644,
+          "end": 45.684
+        },
+        {
+          "text": "ricerca,",
+          "start": 45.724,
+          "end": 46.184
+        }
+      ]
+    },
+    {
+      "start": 46.664,
+      "end": 49.625,
+      "text": "il risultato viene incollato nel contesto, e lui lo legge.",
+      "words": [
+        {
+          "text": "il",
+          "start": 46.664,
+          "end": 46.764
+        },
+        {
+          "text": "risultato",
+          "start": 46.784,
+          "end": 47.244
+        },
+        {
+          "text": "viene",
+          "start": 47.284,
+          "end": 47.484
+        },
+        {
+          "text": "incollato",
+          "start": 47.664,
+          "end": 48.225
+        },
+        {
+          "text": "nel",
+          "start": 48.265,
+          "end": 48.365
+        },
+        {
+          "text": "contesto,",
+          "start": 48.405,
+          "end": 48.885
+        },
+        {
+          "text": "e",
+          "start": 49.025,
+          "end": 49.065
+        },
+        {
+          "text": "lui",
+          "start": 49.105,
+          "end": 49.225
+        },
+        {
+          "text": "lo",
+          "start": 49.245,
+          "end": 49.305
+        },
+        {
+          "text": "legge.",
+          "start": 49.345,
+          "end": 49.625
+        }
+      ]
+    },
+    {
+      "start": 50.185,
+      "end": 51.345,
+      "text": "Ti serve una risposta precisa?",
+      "words": [
+        {
+          "text": "Ti",
+          "start": 50.185,
+          "end": 50.245
+        },
+        {
+          "text": "serve",
+          "start": 50.285,
+          "end": 50.485
+        },
+        {
+          "text": "una",
+          "start": 50.505,
+          "end": 50.605
+        },
+        {
+          "text": "risposta",
+          "start": 50.625,
+          "end": 50.945
+        },
+        {
+          "text": "precisa?",
+          "start": 50.985,
+          "end": 51.345
+        }
+      ]
+    },
+    {
+      "start": 51.765,
+      "end": 52.985,
+      "text": "Mettigli la fonte davanti.",
+      "words": [
+        {
+          "text": "Mettigli",
+          "start": 51.765,
+          "end": 52.205
+        },
+        {
+          "text": "la",
+          "start": 52.245,
+          "end": 52.305
+        },
+        {
+          "text": "fonte",
+          "start": 52.345,
+          "end": 52.585
+        },
+        {
+          "text": "davanti.",
+          "start": 52.625,
+          "end": 52.985
+        }
+      ]
+    }
+  ]
+}

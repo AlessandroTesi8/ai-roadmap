@@ -1,0 +1,886 @@
+{
+  "duration": 64.568,
+  "segments": [
+    {
+      "start": 0.763,
+      "end": 2.463,
+      "text": "Chiudiamo con un trucco elegante:",
+      "words": [
+        {
+          "text": "Chiudiamo",
+          "start": 0.763,
+          "end": 1.163
+        },
+        {
+          "text": "con",
+          "start": 1.243,
+          "end": 1.383
+        },
+        {
+          "text": "un",
+          "start": 1.423,
+          "end": 1.523
+        },
+        {
+          "text": "trucco",
+          "start": 1.583,
+          "end": 1.883
+        },
+        {
+          "text": "elegante:",
+          "start": 1.943,
+          "end": 2.463
+        }
+      ]
+    },
+    {
+      "start": 3.183,
+      "end": 6.163,
+      "text": "rendere più nitida una foto usando la sfocatura.",
+      "words": [
+        {
+          "text": "rendere",
+          "start": 3.183,
+          "end": 3.503
+        },
+        {
+          "text": "più",
+          "start": 3.543,
+          "end": 3.683
+        },
+        {
+          "text": "nitida",
+          "start": 3.803,
+          "end": 4.163
+        },
+        {
+          "text": "una",
+          "start": 4.223,
+          "end": 4.343
+        },
+        {
+          "text": "foto",
+          "start": 4.403,
+          "end": 4.703
+        },
+        {
+          "text": "usando",
+          "start": 5.143,
+          "end": 5.503
+        },
+        {
+          "text": "la",
+          "start": 5.543,
+          "end": 5.603
+        },
+        {
+          "text": "sfocatura.",
+          "start": 5.643,
+          "end": 6.163
+        }
+      ]
+    },
+    {
+      "start": 7.383,
+      "end": 11.184,
+      "text": "Se dall'originale togli la versione sfocata, restano solo i dettagli.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 7.383,
+          "end": 7.463
+        },
+        {
+          "text": "dall'originale",
+          "start": 7.523,
+          "end": 8.163
+        },
+        {
+          "text": "togli",
+          "start": 8.303,
+          "end": 8.563
+        },
+        {
+          "text": "la",
+          "start": 8.623,
+          "end": 8.683
+        },
+        {
+          "text": "versione",
+          "start": 8.723,
+          "end": 9.084
+        },
+        {
+          "text": "sfocata,",
+          "start": 9.144,
+          "end": 9.684
+        },
+        {
+          "text": "restano",
+          "start": 10.144,
+          "end": 10.444
+        },
+        {
+          "text": "solo",
+          "start": 10.504,
+          "end": 10.644
+        },
+        {
+          "text": "i",
+          "start": 10.684,
+          "end": 10.724
+        },
+        {
+          "text": "dettagli.",
+          "start": 10.724,
+          "end": 11.184
+        }
+      ]
+    },
+    {
+      "start": 11.924,
+      "end": 15.944,
+      "text": "Se quei dettagli li aggiungi di nuovo all'originale, li hai rinforzati.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 11.924,
+          "end": 12.004
+        },
+        {
+          "text": "quei",
+          "start": 12.084,
+          "end": 12.224
+        },
+        {
+          "text": "dettagli",
+          "start": 12.244,
+          "end": 12.724
+        },
+        {
+          "text": "li",
+          "start": 12.804,
+          "end": 12.864
+        },
+        {
+          "text": "aggiungi",
+          "start": 12.904,
+          "end": 13.264
+        },
+        {
+          "text": "di",
+          "start": 13.384,
+          "end": 13.464
+        },
+        {
+          "text": "nuovo",
+          "start": 13.544,
+          "end": 13.944
+        },
+        {
+          "text": "all'originale,",
+          "start": 14.164,
+          "end": 14.844
+        },
+        {
+          "text": "li",
+          "start": 15.264,
+          "end": 15.304
+        },
+        {
+          "text": "hai",
+          "start": 15.324,
+          "end": 15.404
+        },
+        {
+          "text": "rinforzati.",
+          "start": 15.424,
+          "end": 15.944
+        }
+      ]
+    },
+    {
+      "start": 16.564,
+      "end": 20.144,
+      "text": "In totale: due volte l'originale, meno la versione sfocata.",
+      "words": [
+        {
+          "text": "In",
+          "start": 16.564,
+          "end": 16.644
+        },
+        {
+          "text": "totale:",
+          "start": 16.664,
+          "end": 17.024
+        },
+        {
+          "text": "due",
+          "start": 17.444,
+          "end": 17.604
+        },
+        {
+          "text": "volte",
+          "start": 17.644,
+          "end": 17.924
+        },
+        {
+          "text": "l'originale,",
+          "start": 17.964,
+          "end": 18.564
+        },
+        {
+          "text": "meno",
+          "start": 18.984,
+          "end": 19.204
+        },
+        {
+          "text": "la",
+          "start": 19.244,
+          "end": 19.324
+        },
+        {
+          "text": "versione",
+          "start": 19.344,
+          "end": 19.684
+        },
+        {
+          "text": "sfocata.",
+          "start": 19.724,
+          "end": 20.144
+        }
+      ]
+    },
+    {
+      "start": 21.104,
+      "end": 23.245,
+      "text": "Proviamo su un gradino, da zero a dieci.",
+      "words": [
+        {
+          "text": "Proviamo",
+          "start": 21.104,
+          "end": 21.405
+        },
+        {
+          "text": "su",
+          "start": 21.545,
+          "end": 21.605
+        },
+        {
+          "text": "un",
+          "start": 21.645,
+          "end": 21.705
+        },
+        {
+          "text": "gradino,",
+          "start": 21.745,
+          "end": 22.125
+        },
+        {
+          "text": "da",
+          "start": 22.545,
+          "end": 22.605
+        },
+        {
+          "text": "zero",
+          "start": 22.685,
+          "end": 22.865
+        },
+        {
+          "text": "a",
+          "start": 22.885,
+          "end": 22.925
+        },
+        {
+          "text": "dieci.",
+          "start": 22.965,
+          "end": 23.245
+        }
+      ]
+    },
+    {
+      "start": 24.065,
+      "end": 27.285,
+      "text": "Sfocato con uno, due, uno, diventa una rampa morbida.",
+      "words": [
+        {
+          "text": "Sfocato",
+          "start": 24.065,
+          "end": 24.485
+        },
+        {
+          "text": "con",
+          "start": 24.525,
+          "end": 24.685
+        },
+        {
+          "text": "uno,",
+          "start": 24.865,
+          "end": 25.085
+        },
+        {
+          "text": "due,",
+          "start": 25.165,
+          "end": 25.345
+        },
+        {
+          "text": "uno,",
+          "start": 25.465,
+          "end": 25.665
+        },
+        {
+          "text": "diventa",
+          "start": 25.965,
+          "end": 26.285
+        },
+        {
+          "text": "una",
+          "start": 26.365,
+          "end": 26.485
+        },
+        {
+          "text": "rampa",
+          "start": 26.545,
+          "end": 26.805
+        },
+        {
+          "text": "morbida.",
+          "start": 26.865,
+          "end": 27.285
+        }
+      ]
+    },
+    {
+      "start": 28.025,
+      "end": 30.245,
+      "text": "La differenza vale meno due e mezzo da una parte,",
+      "words": [
+        {
+          "text": "La",
+          "start": 28.025,
+          "end": 28.085
+        },
+        {
+          "text": "differenza",
+          "start": 28.125,
+          "end": 28.545
+        },
+        {
+          "text": "vale",
+          "start": 28.605,
+          "end": 28.805
+        },
+        {
+          "text": "meno",
+          "start": 28.985,
+          "end": 29.165
+        },
+        {
+          "text": "due",
+          "start": 29.205,
+          "end": 29.325
+        },
+        {
+          "text": "e",
+          "start": 29.345,
+          "end": 29.385
+        },
+        {
+          "text": "mezzo",
+          "start": 29.385,
+          "end": 29.585
+        },
+        {
+          "text": "da",
+          "start": 29.625,
+          "end": 29.685
+        },
+        {
+          "text": "una",
+          "start": 29.725,
+          "end": 29.825
+        },
+        {
+          "text": "parte,",
+          "start": 29.865,
+          "end": 30.245
+        }
+      ]
+    },
+    {
+      "start": 30.665,
+      "end": 31.905,
+      "text": "e più due e mezzo dall'altra.",
+      "words": [
+        {
+          "text": "e",
+          "start": 30.665,
+          "end": 30.705
+        },
+        {
+          "text": "più",
+          "start": 30.845,
+          "end": 30.945
+        },
+        {
+          "text": "due",
+          "start": 31.005,
+          "end": 31.085
+        },
+        {
+          "text": "e",
+          "start": 31.105,
+          "end": 31.145
+        },
+        {
+          "text": "mezzo",
+          "start": 31.185,
+          "end": 31.385
+        },
+        {
+          "text": "dall'altra.",
+          "start": 31.425,
+          "end": 31.905
+        }
+      ]
+    },
+    {
+      "start": 32.585,
+      "end": 35.486,
+      "text": "Sommandola, il salto passa da dieci a quindici.",
+      "words": [
+        {
+          "text": "Sommandola,",
+          "start": 32.585,
+          "end": 33.125
+        },
+        {
+          "text": "il",
+          "start": 33.345,
+          "end": 33.425
+        },
+        {
+          "text": "salto",
+          "start": 33.486,
+          "end": 33.726
+        },
+        {
+          "text": "passa",
+          "start": 33.766,
+          "end": 34.046
+        },
+        {
+          "text": "da",
+          "start": 34.106,
+          "end": 34.186
+        },
+        {
+          "text": "dieci",
+          "start": 34.266,
+          "end": 34.646
+        },
+        {
+          "text": "a",
+          "start": 34.966,
+          "end": 35.006
+        },
+        {
+          "text": "quindici.",
+          "start": 35.066,
+          "end": 35.486
+        }
+      ]
+    },
+    {
+      "start": 36.586,
+      "end": 40.146,
+      "text": "Il bordo sembra più netto, perché lo scuro è più scuro e il chiaro è",
+      "words": [
+        {
+          "text": "Il",
+          "start": 36.586,
+          "end": 36.646
+        },
+        {
+          "text": "bordo",
+          "start": 36.686,
+          "end": 36.906
+        },
+        {
+          "text": "sembra",
+          "start": 36.966,
+          "end": 37.166
+        },
+        {
+          "text": "più",
+          "start": 37.206,
+          "end": 37.286
+        },
+        {
+          "text": "netto,",
+          "start": 37.366,
+          "end": 37.626
+        },
+        {
+          "text": "perché",
+          "start": 37.986,
+          "end": 38.206
+        },
+        {
+          "text": "lo",
+          "start": 38.306,
+          "end": 38.366
+        },
+        {
+          "text": "scuro",
+          "start": 38.406,
+          "end": 38.706
+        },
+        {
+          "text": "è",
+          "start": 38.766,
+          "end": 38.806
+        },
+        {
+          "text": "più",
+          "start": 38.826,
+          "end": 38.906
+        },
+        {
+          "text": "scuro",
+          "start": 38.966,
+          "end": 39.286
+        },
+        {
+          "text": "e",
+          "start": 39.586,
+          "end": 39.626
+        },
+        {
+          "text": "il",
+          "start": 39.686,
+          "end": 39.766
+        },
+        {
+          "text": "chiaro",
+          "start": 39.826,
+          "end": 40.066
+        },
+        {
+          "text": "è",
+          "start": 40.106,
+          "end": 40.146
+        }
+      ]
+    },
+    {
+      "start": 40.166,
+      "end": 40.606,
+      "text": "più chiaro.",
+      "words": [
+        {
+          "text": "più",
+          "start": 40.166,
+          "end": 40.246
+        },
+        {
+          "text": "chiaro.",
+          "start": 40.306,
+          "end": 40.606
+        }
+      ]
+    },
+    {
+      "start": 41.526,
+      "end": 43.786,
+      "text": "In frequenza: la media resta uguale,",
+      "words": [
+        {
+          "text": "In",
+          "start": 41.526,
+          "end": 41.606
+        },
+        {
+          "text": "frequenza:",
+          "start": 41.646,
+          "end": 42.206
+        },
+        {
+          "text": "la",
+          "start": 42.766,
+          "end": 42.826
+        },
+        {
+          "text": "media",
+          "start": 42.886,
+          "end": 43.106
+        },
+        {
+          "text": "resta",
+          "start": 43.186,
+          "end": 43.366
+        },
+        {
+          "text": "uguale,",
+          "start": 43.426,
+          "end": 43.786
+        }
+      ]
+    },
+    {
+      "start": 44.486,
+      "end": 46.867,
+      "text": "le frequenze alte arrivano fino al doppio.",
+      "words": [
+        {
+          "text": "le",
+          "start": 44.486,
+          "end": 44.546
+        },
+        {
+          "text": "frequenze",
+          "start": 44.566,
+          "end": 45.026
+        },
+        {
+          "text": "alte",
+          "start": 45.146,
+          "end": 45.426
+        },
+        {
+          "text": "arrivano",
+          "start": 45.606,
+          "end": 45.987
+        },
+        {
+          "text": "fino",
+          "start": 46.127,
+          "end": 46.367
+        },
+        {
+          "text": "al",
+          "start": 46.407,
+          "end": 46.487
+        },
+        {
+          "text": "doppio.",
+          "start": 46.527,
+          "end": 46.867
+        }
+      ]
+    },
+    {
+      "start": 47.747,
+      "end": 50.647,
+      "text": "Ma il filtro non distingue i dettagli dal rumore,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 47.747,
+          "end": 47.807
+        },
+        {
+          "text": "il",
+          "start": 47.907,
+          "end": 47.967
+        },
+        {
+          "text": "filtro",
+          "start": 47.987,
+          "end": 48.387
+        },
+        {
+          "text": "non",
+          "start": 48.587,
+          "end": 48.727
+        },
+        {
+          "text": "distingue",
+          "start": 48.747,
+          "end": 49.207
+        },
+        {
+          "text": "i",
+          "start": 49.287,
+          "end": 49.327
+        },
+        {
+          "text": "dettagli",
+          "start": 49.367,
+          "end": 49.947
+        },
+        {
+          "text": "dal",
+          "start": 50.127,
+          "end": 50.247
+        },
+        {
+          "text": "rumore,",
+          "start": 50.287,
+          "end": 50.647
+        }
+      ]
+    },
+    {
+      "start": 51.147,
+      "end": 52.387,
+      "text": "e raddoppia anche quello.",
+      "words": [
+        {
+          "text": "e",
+          "start": 51.147,
+          "end": 51.187
+        },
+        {
+          "text": "raddoppia",
+          "start": 51.267,
+          "end": 51.647
+        },
+        {
+          "text": "anche",
+          "start": 51.787,
+          "end": 52.007
+        },
+        {
+          "text": "quello.",
+          "start": 52.047,
+          "end": 52.387
+        }
+      ]
+    },
+    {
+      "start": 53.147,
+      "end": 56.667,
+      "text": "E le sporgenze ai bordi, se esageri, diventano aloni visibili.",
+      "words": [
+        {
+          "text": "E",
+          "start": 53.147,
+          "end": 53.187
+        },
+        {
+          "text": "le",
+          "start": 53.287,
+          "end": 53.367
+        },
+        {
+          "text": "sporgenze",
+          "start": 53.387,
+          "end": 53.807
+        },
+        {
+          "text": "ai",
+          "start": 53.847,
+          "end": 53.907
+        },
+        {
+          "text": "bordi,",
+          "start": 53.947,
+          "end": 54.307
+        },
+        {
+          "text": "se",
+          "start": 54.407,
+          "end": 54.487
+        },
+        {
+          "text": "esageri,",
+          "start": 54.567,
+          "end": 55.047
+        },
+        {
+          "text": "diventano",
+          "start": 55.467,
+          "end": 55.847
+        },
+        {
+          "text": "aloni",
+          "start": 55.907,
+          "end": 56.167
+        },
+        {
+          "text": "visibili.",
+          "start": 56.227,
+          "end": 56.667
+        }
+      ]
+    },
+    {
+      "start": 57.747,
+      "end": 64.068,
+      "text": "Nota bene: lo sharpening non recupera informazione persa, aumenta il contrasto di quella rimasta.",
+      "words": [
+        {
+          "text": "Nota",
+          "start": 57.747,
+          "end": 57.907
+        },
+        {
+          "text": "bene:",
+          "start": 57.947,
+          "end": 58.148
+        },
+        {
+          "text": "lo",
+          "start": 58.708,
+          "end": 58.768
+        },
+        {
+          "text": "sharpening",
+          "start": 58.848,
+          "end": 59.468
+        },
+        {
+          "text": "non",
+          "start": 59.748,
+          "end": 59.948
+        },
+        {
+          "text": "recupera",
+          "start": 60.008,
+          "end": 60.488
+        },
+        {
+          "text": "informazione",
+          "start": 60.548,
+          "end": 61.088
+        },
+        {
+          "text": "persa,",
+          "start": 61.128,
+          "end": 61.488
+        },
+        {
+          "text": "aumenta",
+          "start": 61.988,
+          "end": 62.388
+        },
+        {
+          "text": "il",
+          "start": 62.428,
+          "end": 62.508
+        },
+        {
+          "text": "contrasto",
+          "start": 62.568,
+          "end": 63.248
+        },
+        {
+          "text": "di",
+          "start": 63.308,
+          "end": 63.368
+        },
+        {
+          "text": "quella",
+          "start": 63.408,
+          "end": 63.628
+        },
+        {
+          "text": "rimasta.",
+          "start": 63.668,
+          "end": 64.068
+        }
+      ]
+    }
+  ]
+}

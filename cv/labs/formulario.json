@@ -1,0 +1,127 @@
+[
+ [
+  "Lambert",
+  "\\(l_{out} = a\\,l_{in}\\,(\\mathbf n\\cdot\\mathbf p)\\)",
+  "non dipende da chi guarda"
+ ],
+ [
+  "Phong",
+  "\\(k_a + a\\,l_{in}(\\mathbf n\\cdot\\mathbf p) + k_s(\\mathbf r\\cdot\\mathbf q)^\\alpha l_{in}\\)",
+  "\\(\\alpha\\) ↑ riflesso più piccolo"
+ ],
+ [
+  "Prospettiva",
+  "\\(x = fX/Z,\\; y = fY/Z\\)",
+  "\\((X, Z)\\) e \\((kX, kZ)\\) danno lo stesso \\(x\\)"
+ ],
+ [
+  "Pixel",
+  "\\(n = -ax + n_0,\\; m = -ay + m_0\\)",
+  "\\((n_0, m_0)\\) = punto principale"
+ ],
+ [
+  "Ortografica",
+  "\\(x = kX,\\; y = kY\\)",
+  "niente dipendenza da \\(Z\\)"
+ ],
+ [
+  "Camera lineare",
+  "\\(l_s = A l_w\\)",
+  "pinhole ideale: \\(A = I\\)"
+ ],
+ [
+  "Tikhonov",
+  "\\(l_w = (A^TA + \\lambda I)^{-1}A^Tl_s\\)",
+  "\\(\\lambda\\): stabilità contro bias"
+ ],
+ [
+  "Colore",
+  "\\(r(\\lambda) = k\\,l_{in}(\\lambda)s(\\lambda)\\)",
+  "color constancy mal posto"
+ ],
+ [
+  "Coni",
+  "\\([L, M, S]^T = C_{eye}\\,l(\\lambda)\\)",
+  "metameri = spazio nullo"
+ ],
+ [
+  "Convoluzione",
+  "\\((f*h)[n] = \\sum_i f[i]h[n-i]\\)",
+  "full: lunghezza \\(L + K - 1\\)"
+ ],
+ [
+  "Circolante",
+  "\\(H_{ij} = h[(i-j)\\bmod N]\\)",
+  ""
+ ],
+ [
+  "DFT 1D",
+  "\\(X[u] = \\sum_n x[n]e^{-2\\pi jun/N}\\)",
+  "\\(X[0]\\) = somma"
+ ],
+ [
+  "IDFT",
+  "\\(x[n] = \\frac1N\\sum_u X[u]e^{2\\pi jun/N}\\)",
+  ""
+ ],
+ [
+  "Shift",
+  "\\(x[n-n_0] \\to X[u]e^{-2\\pi jun_0/N}\\)",
+  "cambia solo la fase"
+ ],
+ [
+  "Conv. theorem",
+  "\\(\\mathcal F\\{f*h\\} = F\\cdot H\\)",
+  ""
+ ],
+ [
+  "Gaussiana",
+  "\\(g = \\frac{1}{2\\pi\\sigma^2}e^{-(x^2+y^2)/2\\sigma^2}\\); \\(\\hat g = e^{-\\omega^2\\sigma^2/2}\\)",
+  "\\(\\sigma_3^2 = \\sigma_1^2 + \\sigma_2^2\\)"
+ ],
+ [
+  "Binomiale",
+  "\\(b_n = \\binom nk/2^n\\)",
+  "\\(\\sigma^2 = n/4\\), \\(\\lvert H\\rvert = \\cos^n(\\omega/2)\\)"
+ ],
+ [
+  "Box \\([1,1,1]/3\\)",
+  "\\(H = (1 + 2\\cos\\omega)/3\\)",
+  "sidelobe −1/3 al Nyquist"
+ ],
+ [
+  "Derivate",
+  "\\(d_0 = [1,-1]\\), \\(d_1 = \\frac12[1,0,-1]\\)",
+  "\\(\\lvert H_0\\rvert = 2\\sin\\frac\\omega2\\), \\(\\lvert H_1\\rvert = \\sin\\omega\\)"
+ ],
+ [
+  "Deriv. gauss.",
+  "\\(g' = -\\frac{x}{\\sigma^2}g\\), \\(g'' = (\\frac{x^2}{\\sigma^4} - \\frac1{\\sigma^2})g\\)",
+  ""
+ ],
+ [
+  "Sobel",
+  "\\([1,2,1]^T * [1,0,-1]\\)",
+  ""
+ ],
+ [
+  "Laplaciano",
+  "\\([1,-2,1]\\); 5 punti \\(\\begin{smallmatrix}0&1&0\\\\1&-4&1\\\\0&1&0\\end{smallmatrix}\\)",
+  "0 sulle rampe"
+ ],
+ [
+  "LoG",
+  "\\(\\nabla^2 g_\\sigma\\), picco a \\(\\omega = \\sqrt2/\\sigma\\)",
+  "passa-banda"
+ ],
+ [
+  "Sharpening",
+  "\\(2l - g_\\sigma * l\\)",
+  "\\(H = 2 - \\hat g\\)"
+ ],
+ [
+  "Rumore dopo filtro",
+  "\\(\\sigma_{out}^2 = \\sigma^2\\sum h^2\\)",
+  "\\(d_0\\): \\(2\\sigma^2\\)"
+ ]
+]

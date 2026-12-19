@@ -1,0 +1,949 @@
+{
+  "duration": 68.711,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.181,
+      "text": "Facciamo una DFT a mano, perché all'esame può capitare.",
+      "words": [
+        {
+          "text": "Facciamo",
+          "start": 0.08,
+          "end": 0.4
+        },
+        {
+          "text": "una",
+          "start": 0.44,
+          "end": 0.56
+        },
+        {
+          "text": "DFT",
+          "start": 0.64,
+          "end": 1.02
+        },
+        {
+          "text": "a",
+          "start": 1.14,
+          "end": 1.18
+        },
+        {
+          "text": "mano,",
+          "start": 1.22,
+          "end": 1.44
+        },
+        {
+          "text": "perché",
+          "start": 1.78,
+          "end": 2.0
+        },
+        {
+          "text": "all'esame",
+          "start": 2.02,
+          "end": 2.4
+        },
+        {
+          "text": "può",
+          "start": 2.58,
+          "end": 2.68
+        },
+        {
+          "text": "capitare.",
+          "start": 2.74,
+          "end": 3.181
+        }
+      ]
+    },
+    {
+      "start": 4.041,
+      "end": 5.241,
+      "text": "Per ogni frequenza u",
+      "words": [
+        {
+          "text": "Per",
+          "start": 4.041,
+          "end": 4.161
+        },
+        {
+          "text": "ogni",
+          "start": 4.201,
+          "end": 4.381
+        },
+        {
+          "text": "frequenza",
+          "start": 4.441,
+          "end": 4.941
+        },
+        {
+          "text": "u",
+          "start": 5.201,
+          "end": 5.241
+        }
+      ]
+    },
+    {
+      "start": 5.821,
+      "end": 8.701,
+      "text": "sommi i campioni, ciascuno moltiplicato per una freccia.",
+      "words": [
+        {
+          "text": "sommi",
+          "start": 5.821,
+          "end": 6.061
+        },
+        {
+          "text": "i",
+          "start": 6.101,
+          "end": 6.141
+        },
+        {
+          "text": "campioni,",
+          "start": 6.161,
+          "end": 6.641
+        },
+        {
+          "text": "ciascuno",
+          "start": 7.001,
+          "end": 7.361
+        },
+        {
+          "text": "moltiplicato",
+          "start": 7.421,
+          "end": 8.021
+        },
+        {
+          "text": "per",
+          "start": 8.081,
+          "end": 8.181
+        },
+        {
+          "text": "una",
+          "start": 8.221,
+          "end": 8.341
+        },
+        {
+          "text": "freccia.",
+          "start": 8.361,
+          "end": 8.701
+        }
+      ]
+    },
+    {
+      "start": 9.602,
+      "end": 12.942,
+      "text": "Con N uguale quattro le frecce sono solo potenze di meno j:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 9.602,
+          "end": 9.742
+        },
+        {
+          "text": "N",
+          "start": 9.922,
+          "end": 9.962
+        },
+        {
+          "text": "uguale",
+          "start": 10.062,
+          "end": 10.322
+        },
+        {
+          "text": "quattro",
+          "start": 10.362,
+          "end": 10.742
+        },
+        {
+          "text": "le",
+          "start": 11.002,
+          "end": 11.062
+        },
+        {
+          "text": "frecce",
+          "start": 11.102,
+          "end": 11.382
+        },
+        {
+          "text": "sono",
+          "start": 11.462,
+          "end": 11.622
+        },
+        {
+          "text": "solo",
+          "start": 11.782,
+          "end": 12.022
+        },
+        {
+          "text": "potenze",
+          "start": 12.082,
+          "end": 12.502
+        },
+        {
+          "text": "di",
+          "start": 12.562,
+          "end": 12.622
+        },
+        {
+          "text": "meno",
+          "start": 12.682,
+          "end": 12.842
+        },
+        {
+          "text": "j:",
+          "start": 12.902,
+          "end": 12.942
+        }
+      ]
+    },
+    {
+      "start": 14.022,
+      "end": 16.583,
+      "text": "uno, meno j, meno uno,",
+      "words": [
+        {
+          "text": "uno,",
+          "start": 14.022,
+          "end": 14.202
+        },
+        {
+          "text": "meno",
+          "start": 14.862,
+          "end": 15.042
+        },
+        {
+          "text": "j,",
+          "start": 15.122,
+          "end": 15.162
+        },
+        {
+          "text": "meno",
+          "start": 16.123,
+          "end": 16.323
+        },
+        {
+          "text": "uno,",
+          "start": 16.403,
+          "end": 16.583
+        }
+      ]
+    },
+    {
+      "start": 17.263,
+      "end": 17.303,
+      "text": "j.",
+      "words": [
+        {
+          "text": "j.",
+          "start": 17.263,
+          "end": 17.303
+        }
+      ]
+    },
+    {
+      "start": 18.543,
+      "end": 21.384,
+      "text": "Frequenza zero: tutte le frecce valgono uno.",
+      "words": [
+        {
+          "text": "Frequenza",
+          "start": 18.543,
+          "end": 18.923
+        },
+        {
+          "text": "zero:",
+          "start": 19.003,
+          "end": 19.223
+        },
+        {
+          "text": "tutte",
+          "start": 20.223,
+          "end": 20.463
+        },
+        {
+          "text": "le",
+          "start": 20.503,
+          "end": 20.563
+        },
+        {
+          "text": "frecce",
+          "start": 20.583,
+          "end": 20.843
+        },
+        {
+          "text": "valgono",
+          "start": 20.883,
+          "end": 21.183
+        },
+        {
+          "text": "uno.",
+          "start": 21.263,
+          "end": 21.384
+        }
+      ]
+    },
+    {
+      "start": 21.964,
+      "end": 23.624,
+      "text": "È la somma, dieci.",
+      "words": [
+        {
+          "text": "È",
+          "start": 21.964,
+          "end": 22.004
+        },
+        {
+          "text": "la",
+          "start": 22.044,
+          "end": 22.084
+        },
+        {
+          "text": "somma,",
+          "start": 22.144,
+          "end": 22.424
+        },
+        {
+          "text": "dieci.",
+          "start": 23.304,
+          "end": 23.624
+        }
+      ]
+    },
+    {
+      "start": 24.784,
+      "end": 27.745,
+      "text": "Frequenza uno: i pesi sono uno, meno j,",
+      "words": [
+        {
+          "text": "Frequenza",
+          "start": 24.784,
+          "end": 25.164
+        },
+        {
+          "text": "uno:",
+          "start": 25.244,
+          "end": 25.384
+        },
+        {
+          "text": "i",
+          "start": 26.084,
+          "end": 26.124
+        },
+        {
+          "text": "pesi",
+          "start": 26.164,
+          "end": 26.364
+        },
+        {
+          "text": "sono",
+          "start": 26.404,
+          "end": 26.564
+        },
+        {
+          "text": "uno,",
+          "start": 26.764,
+          "end": 26.984
+        },
+        {
+          "text": "meno",
+          "start": 27.465,
+          "end": 27.645
+        },
+        {
+          "text": "j,",
+          "start": 27.705,
+          "end": 27.745
+        }
+      ]
+    },
+    {
+      "start": 28.485,
+      "end": 29.565,
+      "text": "meno uno, j.",
+      "words": [
+        {
+          "text": "meno",
+          "start": 28.485,
+          "end": 28.645
+        },
+        {
+          "text": "uno,",
+          "start": 28.745,
+          "end": 28.885
+        },
+        {
+          "text": "j.",
+          "start": 29.525,
+          "end": 29.565
+        }
+      ]
+    },
+    {
+      "start": 30.605,
+      "end": 32.005,
+      "text": "Uno meno tre fa meno due.",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 30.605,
+          "end": 30.765
+        },
+        {
+          "text": "meno",
+          "start": 30.825,
+          "end": 30.965
+        },
+        {
+          "text": "tre",
+          "start": 31.025,
+          "end": 31.145
+        },
+        {
+          "text": "fa",
+          "start": 31.465,
+          "end": 31.525
+        },
+        {
+          "text": "meno",
+          "start": 31.605,
+          "end": 31.745
+        },
+        {
+          "text": "due.",
+          "start": 31.805,
+          "end": 32.005
+        }
+      ]
+    },
+    {
+      "start": 32.765,
+      "end": 35.486,
+      "text": "Meno due j più quattro j fa due j.",
+      "words": [
+        {
+          "text": "Meno",
+          "start": 32.765,
+          "end": 32.945
+        },
+        {
+          "text": "due",
+          "start": 33.005,
+          "end": 33.125
+        },
+        {
+          "text": "j",
+          "start": 33.165,
+          "end": 33.205
+        },
+        {
+          "text": "più",
+          "start": 33.566,
+          "end": 33.686
+        },
+        {
+          "text": "quattro",
+          "start": 33.826,
+          "end": 34.146
+        },
+        {
+          "text": "j",
+          "start": 34.186,
+          "end": 34.226
+        },
+        {
+          "text": "fa",
+          "start": 34.746,
+          "end": 34.826
+        },
+        {
+          "text": "due",
+          "start": 35.246,
+          "end": 35.406
+        },
+        {
+          "text": "j.",
+          "start": 35.446,
+          "end": 35.486
+        }
+      ]
+    },
+    {
+      "start": 36.646,
+      "end": 39.847,
+      "text": "Frequenza due: pesi alternati, uno e meno uno.",
+      "words": [
+        {
+          "text": "Frequenza",
+          "start": 36.646,
+          "end": 37.006
+        },
+        {
+          "text": "due:",
+          "start": 37.066,
+          "end": 37.226
+        },
+        {
+          "text": "pesi",
+          "start": 37.666,
+          "end": 37.866
+        },
+        {
+          "text": "alternati,",
+          "start": 37.926,
+          "end": 38.446
+        },
+        {
+          "text": "uno",
+          "start": 38.946,
+          "end": 39.146
+        },
+        {
+          "text": "e",
+          "start": 39.386,
+          "end": 39.426
+        },
+        {
+          "text": "meno",
+          "start": 39.486,
+          "end": 39.647
+        },
+        {
+          "text": "uno.",
+          "start": 39.727,
+          "end": 39.847
+        }
+      ]
+    },
+    {
+      "start": 40.847,
+      "end": 42.967,
+      "text": "Uno meno due, più tre, meno quattro:",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 40.847,
+          "end": 41.047
+        },
+        {
+          "text": "meno",
+          "start": 41.087,
+          "end": 41.247
+        },
+        {
+          "text": "due,",
+          "start": 41.307,
+          "end": 41.507
+        },
+        {
+          "text": "più",
+          "start": 41.787,
+          "end": 41.887
+        },
+        {
+          "text": "tre,",
+          "start": 41.947,
+          "end": 42.067
+        },
+        {
+          "text": "meno",
+          "start": 42.407,
+          "end": 42.547
+        },
+        {
+          "text": "quattro:",
+          "start": 42.587,
+          "end": 42.967
+        }
+      ]
+    },
+    {
+      "start": 43.527,
+      "end": 43.867,
+      "text": "meno due.",
+      "words": [
+        {
+          "text": "meno",
+          "start": 43.527,
+          "end": 43.687
+        },
+        {
+          "text": "due.",
+          "start": 43.727,
+          "end": 43.867
+        }
+      ]
+    },
+    {
+      "start": 44.907,
+      "end": 48.448,
+      "text": "Frequenza tre: è come la uno, ma la freccia gira al contrario.",
+      "words": [
+        {
+          "text": "Frequenza",
+          "start": 44.907,
+          "end": 45.267
+        },
+        {
+          "text": "tre:",
+          "start": 45.307,
+          "end": 45.427
+        },
+        {
+          "text": "è",
+          "start": 46.088,
+          "end": 46.128
+        },
+        {
+          "text": "come",
+          "start": 46.208,
+          "end": 46.368
+        },
+        {
+          "text": "la",
+          "start": 46.408,
+          "end": 46.468
+        },
+        {
+          "text": "uno,",
+          "start": 46.568,
+          "end": 46.728
+        },
+        {
+          "text": "ma",
+          "start": 46.888,
+          "end": 46.948
+        },
+        {
+          "text": "la",
+          "start": 47.008,
+          "end": 47.068
+        },
+        {
+          "text": "freccia",
+          "start": 47.108,
+          "end": 47.388
+        },
+        {
+          "text": "gira",
+          "start": 47.448,
+          "end": 47.668
+        },
+        {
+          "text": "al",
+          "start": 47.708,
+          "end": 47.788
+        },
+        {
+          "text": "contrario.",
+          "start": 47.848,
+          "end": 48.448
+        }
+      ]
+    },
+    {
+      "start": 48.988,
+      "end": 50.608,
+      "text": "Viene meno due, meno due j.",
+      "words": [
+        {
+          "text": "Viene",
+          "start": 48.988,
+          "end": 49.208
+        },
+        {
+          "text": "meno",
+          "start": 49.368,
+          "end": 49.568
+        },
+        {
+          "text": "due,",
+          "start": 49.628,
+          "end": 49.828
+        },
+        {
+          "text": "meno",
+          "start": 50.188,
+          "end": 50.368
+        },
+        {
+          "text": "due",
+          "start": 50.408,
+          "end": 50.528
+        },
+        {
+          "text": "j.",
+          "start": 50.568,
+          "end": 50.608
+        }
+      ]
+    },
+    {
+      "start": 52.389,
+      "end": 53.549,
+      "text": "Due osservazioni da esame.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 52.389,
+          "end": 52.549
+        },
+        {
+          "text": "osservazioni",
+          "start": 52.589,
+          "end": 53.109
+        },
+        {
+          "text": "da",
+          "start": 53.149,
+          "end": 53.209
+        },
+        {
+          "text": "esame.",
+          "start": 53.269,
+          "end": 53.549
+        }
+      ]
+    },
+    {
+      "start": 54.409,
+      "end": 56.329,
+      "text": "Il termine a frequenza zero, il DC,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 54.409,
+          "end": 54.509
+        },
+        {
+          "text": "termine",
+          "start": 54.569,
+          "end": 54.889
+        },
+        {
+          "text": "a",
+          "start": 54.929,
+          "end": 54.969
+        },
+        {
+          "text": "frequenza",
+          "start": 54.989,
+          "end": 55.349
+        },
+        {
+          "text": "zero,",
+          "start": 55.449,
+          "end": 55.689
+        },
+        {
+          "text": "il",
+          "start": 56.049,
+          "end": 56.129
+        },
+        {
+          "text": "DC,",
+          "start": 56.169,
+          "end": 56.329
+        }
+      ]
+    },
+    {
+      "start": 56.929,
+      "end": 59.49,
+      "text": "è la somma dei valori, cioè N volte la media.",
+      "words": [
+        {
+          "text": "è",
+          "start": 56.929,
+          "end": 56.969
+        },
+        {
+          "text": "la",
+          "start": 57.029,
+          "end": 57.089
+        },
+        {
+          "text": "somma",
+          "start": 57.149,
+          "end": 57.429
+        },
+        {
+          "text": "dei",
+          "start": 57.489,
+          "end": 57.609
+        },
+        {
+          "text": "valori,",
+          "start": 57.649,
+          "end": 57.97
+        },
+        {
+          "text": "cioè",
+          "start": 58.33,
+          "end": 58.49
+        },
+        {
+          "text": "N",
+          "start": 58.79,
+          "end": 58.83
+        },
+        {
+          "text": "volte",
+          "start": 58.91,
+          "end": 59.13
+        },
+        {
+          "text": "la",
+          "start": 59.17,
+          "end": 59.21
+        },
+        {
+          "text": "media.",
+          "start": 59.25,
+          "end": 59.49
+        }
+      ]
+    },
+    {
+      "start": 60.29,
+      "end": 64.251,
+      "text": "E se il segnale è reale, la frequenza tre è il coniugato della uno.",
+      "words": [
+        {
+          "text": "E",
+          "start": 60.29,
+          "end": 60.33
+        },
+        {
+          "text": "se",
+          "start": 60.41,
+          "end": 60.49
+        },
+        {
+          "text": "il",
+          "start": 60.55,
+          "end": 60.61
+        },
+        {
+          "text": "segnale",
+          "start": 60.65,
+          "end": 61.03
+        },
+        {
+          "text": "è",
+          "start": 61.11,
+          "end": 61.15
+        },
+        {
+          "text": "reale,",
+          "start": 61.23,
+          "end": 61.63
+        },
+        {
+          "text": "la",
+          "start": 62.07,
+          "end": 62.13
+        },
+        {
+          "text": "frequenza",
+          "start": 62.17,
+          "end": 62.53
+        },
+        {
+          "text": "tre",
+          "start": 62.59,
+          "end": 62.71
+        },
+        {
+          "text": "è",
+          "start": 62.93,
+          "end": 62.97
+        },
+        {
+          "text": "il",
+          "start": 63.03,
+          "end": 63.11
+        },
+        {
+          "text": "coniugato",
+          "start": 63.19,
+          "end": 63.75
+        },
+        {
+          "text": "della",
+          "start": 63.79,
+          "end": 63.971
+        },
+        {
+          "text": "uno.",
+          "start": 64.091,
+          "end": 64.251
+        }
+      ]
+    },
+    {
+      "start": 64.811,
+      "end": 68.211,
+      "text": "Metà dello spettro è gratis, e puoi usarla per controllare i conti.",
+      "words": [
+        {
+          "text": "Metà",
+          "start": 64.811,
+          "end": 64.991
+        },
+        {
+          "text": "dello",
+          "start": 65.031,
+          "end": 65.191
+        },
+        {
+          "text": "spettro",
+          "start": 65.231,
+          "end": 65.511
+        },
+        {
+          "text": "è",
+          "start": 65.571,
+          "end": 65.611
+        },
+        {
+          "text": "gratis,",
+          "start": 65.631,
+          "end": 66.011
+        },
+        {
+          "text": "e",
+          "start": 66.511,
+          "end": 66.551
+        },
+        {
+          "text": "puoi",
+          "start": 66.651,
+          "end": 66.771
+        },
+        {
+          "text": "usarla",
+          "start": 66.811,
+          "end": 67.131
+        },
+        {
+          "text": "per",
+          "start": 67.171,
+          "end": 67.291
+        },
+        {
+          "text": "controllare",
+          "start": 67.331,
+          "end": 67.811
+        },
+        {
+          "text": "i",
+          "start": 67.811,
+          "end": 67.85100000000001
+        },
+        {
+          "text": "conti.",
+          "start": 67.891,
+          "end": 68.211
+        }
+      ]
+    }
+  ]
+}

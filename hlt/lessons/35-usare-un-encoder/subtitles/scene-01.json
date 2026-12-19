@@ -1,0 +1,752 @@
+{
+  "duration": 53.907,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.38,
+      "text": "Prendi la parola die, d, i, e.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "text": "la",
+          "start": 0.36,
+          "end": 0.42
+        },
+        {
+          "text": "parola",
+          "start": 0.48,
+          "end": 0.76
+        },
+        {
+          "text": "die,",
+          "start": 0.94,
+          "end": 1.2
+        },
+        {
+          "text": "d,",
+          "start": 1.66,
+          "end": 1.7
+        },
+        {
+          "text": "i,",
+          "start": 2.04,
+          "end": 2.08
+        },
+        {
+          "text": "e.",
+          "start": 2.34,
+          "end": 2.38
+        }
+      ]
+    },
+    {
+      "start": 3.36,
+      "end": 6.381,
+      "text": "Passa a BERT centinaia di frasi che la contengono,",
+      "words": [
+        {
+          "text": "Passa",
+          "start": 3.36,
+          "end": 3.62
+        },
+        {
+          "text": "a",
+          "start": 3.68,
+          "end": 3.72
+        },
+        {
+          "text": "BERT",
+          "start": 3.76,
+          "end": 4.04
+        },
+        {
+          "text": "centinaia",
+          "start": 4.2,
+          "end": 4.901
+        },
+        {
+          "text": "di",
+          "start": 4.941,
+          "end": 5.001
+        },
+        {
+          "text": "frasi",
+          "start": 5.061,
+          "end": 5.461
+        },
+        {
+          "text": "che",
+          "start": 5.561,
+          "end": 5.641
+        },
+        {
+          "text": "la",
+          "start": 5.681,
+          "end": 5.741
+        },
+        {
+          "text": "contengono,",
+          "start": 5.781,
+          "end": 6.381
+        }
+      ]
+    },
+    {
+      "start": 6.801,
+      "end": 8.821,
+      "text": "e disegna il vettore di ogni occorrenza.",
+      "words": [
+        {
+          "text": "e",
+          "start": 6.801,
+          "end": 6.841
+        },
+        {
+          "text": "disegna",
+          "start": 6.961,
+          "end": 7.241
+        },
+        {
+          "text": "il",
+          "start": 7.301,
+          "end": 7.361
+        },
+        {
+          "text": "vettore",
+          "start": 7.401,
+          "end": 7.761
+        },
+        {
+          "text": "di",
+          "start": 7.841,
+          "end": 7.921
+        },
+        {
+          "text": "ogni",
+          "start": 8.001,
+          "end": 8.181
+        },
+        {
+          "text": "occorrenza.",
+          "start": 8.221,
+          "end": 8.821
+        }
+      ]
+    },
+    {
+      "start": 9.441,
+      "end": 14.342,
+      "text": "Si formano nuvole: qui l'articolo tedesco, là il verbo inglese morire,",
+      "words": [
+        {
+          "text": "Si",
+          "start": 9.441,
+          "end": 9.501
+        },
+        {
+          "text": "formano",
+          "start": 9.541,
+          "end": 9.841
+        },
+        {
+          "text": "nuvole:",
+          "start": 9.921,
+          "end": 10.321
+        },
+        {
+          "text": "qui",
+          "start": 11.041,
+          "end": 11.181
+        },
+        {
+          "text": "l'articolo",
+          "start": 11.381,
+          "end": 11.841
+        },
+        {
+          "text": "tedesco,",
+          "start": 11.881,
+          "end": 12.341
+        },
+        {
+          "text": "là",
+          "start": 12.842,
+          "end": 12.942
+        },
+        {
+          "text": "il",
+          "start": 13.082,
+          "end": 13.142
+        },
+        {
+          "text": "verbo",
+          "start": 13.182,
+          "end": 13.402
+        },
+        {
+          "text": "inglese",
+          "start": 13.442,
+          "end": 13.802
+        },
+        {
+          "text": "morire,",
+          "start": 13.922,
+          "end": 14.342
+        }
+      ]
+    },
+    {
+      "start": 14.902,
+      "end": 17.522,
+      "text": "più sotto il singolare di dice, il dado.",
+      "words": [
+        {
+          "text": "più",
+          "start": 14.902,
+          "end": 14.982
+        },
+        {
+          "text": "sotto",
+          "start": 15.062,
+          "end": 15.282
+        },
+        {
+          "text": "il",
+          "start": 15.342,
+          "end": 15.402
+        },
+        {
+          "text": "singolare",
+          "start": 15.462,
+          "end": 15.902
+        },
+        {
+          "text": "di",
+          "start": 15.942,
+          "end": 16.022
+        },
+        {
+          "text": "dice,",
+          "start": 16.262,
+          "end": 16.702
+        },
+        {
+          "text": "il",
+          "start": 17.122,
+          "end": 17.202
+        },
+        {
+          "text": "dado.",
+          "start": 17.242,
+          "end": 17.522
+        }
+      ]
+    },
+    {
+      "start": 18.622,
+      "end": 21.302,
+      "text": "Nessuno ha detto al modello che erano tre cose diverse.",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 18.622,
+          "end": 18.962
+        },
+        {
+          "text": "ha",
+          "start": 18.962,
+          "end": 19.022
+        },
+        {
+          "text": "detto",
+          "start": 19.062,
+          "end": 19.262
+        },
+        {
+          "text": "al",
+          "start": 19.282,
+          "end": 19.342
+        },
+        {
+          "text": "modello",
+          "start": 19.382,
+          "end": 19.702
+        },
+        {
+          "text": "che",
+          "start": 19.762,
+          "end": 19.842
+        },
+        {
+          "text": "erano",
+          "start": 19.882,
+          "end": 20.102
+        },
+        {
+          "text": "tre",
+          "start": 20.222,
+          "end": 20.422
+        },
+        {
+          "text": "cose",
+          "start": 20.522,
+          "end": 20.782
+        },
+        {
+          "text": "diverse.",
+          "start": 20.822,
+          "end": 21.302
+        }
+      ]
+    },
+    {
+      "start": 21.903,
+      "end": 24.303,
+      "text": "È la differenza fra statico e contestuale:",
+      "words": [
+        {
+          "text": "È",
+          "start": 21.903,
+          "end": 21.943
+        },
+        {
+          "text": "la",
+          "start": 21.983,
+          "end": 22.043
+        },
+        {
+          "text": "differenza",
+          "start": 22.063,
+          "end": 22.483
+        },
+        {
+          "text": "fra",
+          "start": 22.523,
+          "end": 22.623
+        },
+        {
+          "text": "statico",
+          "start": 22.743,
+          "end": 23.263
+        },
+        {
+          "text": "e",
+          "start": 23.483,
+          "end": 23.523
+        },
+        {
+          "text": "contestuale:",
+          "start": 23.563,
+          "end": 24.303
+        }
+      ]
+    },
+    {
+      "start": 24.983,
+      "end": 28.603,
+      "text": "prima un punto per parola, ora un punto per ogni uso.",
+      "words": [
+        {
+          "text": "prima",
+          "start": 24.983,
+          "end": 25.203
+        },
+        {
+          "text": "un",
+          "start": 25.403,
+          "end": 25.503
+        },
+        {
+          "text": "punto",
+          "start": 25.603,
+          "end": 25.943
+        },
+        {
+          "text": "per",
+          "start": 25.983,
+          "end": 26.083
+        },
+        {
+          "text": "parola,",
+          "start": 26.143,
+          "end": 26.523
+        },
+        {
+          "text": "ora",
+          "start": 26.883,
+          "end": 27.043
+        },
+        {
+          "text": "un",
+          "start": 27.203,
+          "end": 27.303
+        },
+        {
+          "text": "punto",
+          "start": 27.443,
+          "end": 27.883
+        },
+        {
+          "text": "per",
+          "start": 27.963,
+          "end": 28.083
+        },
+        {
+          "text": "ogni",
+          "start": 28.123,
+          "end": 28.303
+        },
+        {
+          "text": "uso.",
+          "start": 28.403,
+          "end": 28.603
+        }
+      ]
+    },
+    {
+      "start": 29.583,
+      "end": 30.464,
+      "text": "Quale strato si usa?",
+      "words": [
+        {
+          "text": "Quale",
+          "start": 29.583,
+          "end": 29.783
+        },
+        {
+          "text": "strato",
+          "start": 29.823,
+          "end": 30.084
+        },
+        {
+          "text": "si",
+          "start": 30.144,
+          "end": 30.204
+        },
+        {
+          "text": "usa?",
+          "start": 30.284,
+          "end": 30.464
+        }
+      ]
+    },
+    {
+      "start": 31.164,
+      "end": 32.844,
+      "text": "Spesso una media degli ultimi quattro.",
+      "words": [
+        {
+          "text": "Spesso",
+          "start": 31.164,
+          "end": 31.444
+        },
+        {
+          "text": "una",
+          "start": 31.584,
+          "end": 31.724
+        },
+        {
+          "text": "media",
+          "start": 31.764,
+          "end": 32.004
+        },
+        {
+          "text": "degli",
+          "start": 32.024,
+          "end": 32.204
+        },
+        {
+          "text": "ultimi",
+          "start": 32.224,
+          "end": 32.464
+        },
+        {
+          "text": "quattro.",
+          "start": 32.504,
+          "end": 32.844
+        }
+      ]
+    },
+    {
+      "start": 34.484,
+      "end": 37.304,
+      "text": "I vocabolari invece dividono le parole in sensi numerati:",
+      "words": [
+        {
+          "text": "I",
+          "start": 34.484,
+          "end": 34.524
+        },
+        {
+          "text": "vocabolari",
+          "start": 34.544,
+          "end": 35.024
+        },
+        {
+          "text": "invece",
+          "start": 35.064,
+          "end": 35.344
+        },
+        {
+          "text": "dividono",
+          "start": 35.404,
+          "end": 35.824
+        },
+        {
+          "text": "le",
+          "start": 35.864,
+          "end": 35.944
+        },
+        {
+          "text": "parole",
+          "start": 35.964,
+          "end": 36.244
+        },
+        {
+          "text": "in",
+          "start": 36.304,
+          "end": 36.384
+        },
+        {
+          "text": "sensi",
+          "start": 36.484,
+          "end": 36.804
+        },
+        {
+          "text": "numerati:",
+          "start": 36.844,
+          "end": 37.304
+        }
+      ]
+    },
+    {
+      "start": 37.804,
+      "end": 39.185,
+      "text": "mouse uno, mouse due.",
+      "words": [
+        {
+          "text": "mouse",
+          "start": 37.804,
+          "end": 38.164
+        },
+        {
+          "text": "uno,",
+          "start": 38.204,
+          "end": 38.405
+        },
+        {
+          "text": "mouse",
+          "start": 38.725,
+          "end": 38.965
+        },
+        {
+          "text": "due.",
+          "start": 39.005,
+          "end": 39.185
+        }
+      ]
+    },
+    {
+      "start": 39.865,
+      "end": 42.525,
+      "text": "È comodo, ma le nuvole raccontano altro:",
+      "words": [
+        {
+          "text": "È",
+          "start": 39.865,
+          "end": 39.905
+        },
+        {
+          "text": "comodo,",
+          "start": 39.985,
+          "end": 40.385
+        },
+        {
+          "text": "ma",
+          "start": 40.765,
+          "end": 40.825
+        },
+        {
+          "text": "le",
+          "start": 40.945,
+          "end": 41.025
+        },
+        {
+          "text": "nuvole",
+          "start": 41.065,
+          "end": 41.385
+        },
+        {
+          "text": "raccontano",
+          "start": 41.605,
+          "end": 42.065
+        },
+        {
+          "text": "altro:",
+          "start": 42.185,
+          "end": 42.525
+        }
+      ]
+    },
+    {
+      "start": 43.145,
+      "end": 46.145,
+      "text": "i confini sono sfumati, ci sono usi intermedi.",
+      "words": [
+        {
+          "text": "i",
+          "start": 43.145,
+          "end": 43.185
+        },
+        {
+          "text": "confini",
+          "start": 43.205,
+          "end": 43.525
+        },
+        {
+          "text": "sono",
+          "start": 43.605,
+          "end": 43.765
+        },
+        {
+          "text": "sfumati,",
+          "start": 43.845,
+          "end": 44.525
+        },
+        {
+          "text": "ci",
+          "start": 44.825,
+          "end": 44.905
+        },
+        {
+          "text": "sono",
+          "start": 44.945,
+          "end": 45.105
+        },
+        {
+          "text": "usi",
+          "start": 45.225,
+          "end": 45.405
+        },
+        {
+          "text": "intermedi.",
+          "start": 45.465,
+          "end": 46.145
+        }
+      ]
+    },
+    {
+      "start": 46.185,
+      "end": 49.526,
+      "text": "Il significato sembra più un continuo che un elenco.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 46.185,
+          "end": 46.986
+        },
+        {
+          "text": "significato",
+          "start": 47.026,
+          "end": 47.506
+        },
+        {
+          "text": "sembra",
+          "start": 47.566,
+          "end": 47.806
+        },
+        {
+          "text": "più",
+          "start": 47.886,
+          "end": 48.006
+        },
+        {
+          "text": "un",
+          "start": 48.086,
+          "end": 48.166
+        },
+        {
+          "text": "continuo",
+          "start": 48.226,
+          "end": 48.846
+        },
+        {
+          "text": "che",
+          "start": 48.906,
+          "end": 48.986
+        },
+        {
+          "text": "un",
+          "start": 49.046,
+          "end": 49.106
+        },
+        {
+          "text": "elenco.",
+          "start": 49.146,
+          "end": 49.526
+        }
+      ]
+    },
+    {
+      "start": 50.346,
+      "end": 53.206,
+      "text": "Però l'elenco ci serve, per dare un compito al computer.",
+      "words": [
+        {
+          "text": "Però",
+          "start": 50.346,
+          "end": 50.506
+        },
+        {
+          "text": "l'elenco",
+          "start": 50.566,
+          "end": 50.886
+        },
+        {
+          "text": "ci",
+          "start": 50.926,
+          "end": 50.986
+        },
+        {
+          "text": "serve,",
+          "start": 51.046,
+          "end": 51.386
+        },
+        {
+          "text": "per",
+          "start": 51.826,
+          "end": 51.946
+        },
+        {
+          "text": "dare",
+          "start": 51.986,
+          "end": 52.126
+        },
+        {
+          "text": "un",
+          "start": 52.166,
+          "end": 52.226
+        },
+        {
+          "text": "compito",
+          "start": 52.266,
+          "end": 52.626
+        },
+        {
+          "text": "al",
+          "start": 52.646,
+          "end": 52.726
+        },
+        {
+          "text": "computer.",
+          "start": 52.746,
+          "end": 53.206
+        }
+      ]
+    }
+  ]
+}

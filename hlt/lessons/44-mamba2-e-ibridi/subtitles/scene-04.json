@@ -1,0 +1,734 @@
+{
+  "duration": 52.228,
+  "segments": [
+    {
+      "start": 0.121,
+      "end": 2.241,
+      "text": "Ti avevo chiesto di ricordare un indizio:",
+      "words": [
+        {
+          "text": "Ti",
+          "start": 0.121,
+          "end": 0.181
+        },
+        {
+          "text": "avevo",
+          "start": 0.221,
+          "end": 0.421
+        },
+        {
+          "text": "chiesto",
+          "start": 0.481,
+          "end": 0.741
+        },
+        {
+          "text": "di",
+          "start": 0.801,
+          "end": 0.861
+        },
+        {
+          "text": "ricordare",
+          "start": 0.921,
+          "end": 1.401
+        },
+        {
+          "text": "un",
+          "start": 1.541,
+          "end": 1.641
+        },
+        {
+          "text": "indizio:",
+          "start": 1.701,
+          "end": 2.241
+        }
+      ]
+    },
+    {
+      "start": 2.902,
+      "end": 6.222,
+      "text": "due strati di attention bastavano a superare il transformer.",
+      "words": [
+        {
+          "text": "due",
+          "start": 2.902,
+          "end": 3.082
+        },
+        {
+          "text": "strati",
+          "start": 3.142,
+          "end": 3.482
+        },
+        {
+          "text": "di",
+          "start": 3.522,
+          "end": 3.582
+        },
+        {
+          "text": "attention",
+          "start": 3.642,
+          "end": 4.262
+        },
+        {
+          "text": "bastavano",
+          "start": 4.622,
+          "end": 5.042
+        },
+        {
+          "text": "a",
+          "start": 5.082,
+          "end": 5.122
+        },
+        {
+          "text": "superare",
+          "start": 5.182,
+          "end": 5.542
+        },
+        {
+          "text": "il",
+          "start": 5.562,
+          "end": 5.622
+        },
+        {
+          "text": "transformer.",
+          "start": 5.642,
+          "end": 6.222
+        }
+      ]
+    },
+    {
+      "start": 7.122,
+      "end": 8.182,
+      "text": "Ecco la versione moderna.",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 7.122,
+          "end": 7.322
+        },
+        {
+          "text": "la",
+          "start": 7.382,
+          "end": 7.422
+        },
+        {
+          "text": "versione",
+          "start": 7.462,
+          "end": 7.762
+        },
+        {
+          "text": "moderna.",
+          "start": 7.802,
+          "end": 8.182
+        }
+      ]
+    },
+    {
+      "start": 8.882,
+      "end": 10.623,
+      "text": "Quarantotto strati di Mamba due:",
+      "words": [
+        {
+          "text": "Quarantotto",
+          "start": 8.882,
+          "end": 9.462
+        },
+        {
+          "text": "strati",
+          "start": 9.542,
+          "end": 9.882
+        },
+        {
+          "text": "di",
+          "start": 9.942,
+          "end": 10.002
+        },
+        {
+          "text": "Mamba",
+          "start": 10.082,
+          "end": 10.342
+        },
+        {
+          "text": "due:",
+          "start": 10.423,
+          "end": 10.623
+        }
+      ]
+    },
+    {
+      "start": 11.363,
+      "end": 12.443,
+      "text": "otto e sessanta.",
+      "words": [
+        {
+          "text": "otto",
+          "start": 11.363,
+          "end": 11.663
+        },
+        {
+          "text": "e",
+          "start": 11.863,
+          "end": 11.903
+        },
+        {
+          "text": "sessanta.",
+          "start": 11.963,
+          "end": 12.443
+        }
+      ]
+    },
+    {
+      "start": 13.343,
+      "end": 15.203,
+      "text": "Ne sostituisci sei con l'attention:",
+      "words": [
+        {
+          "text": "Ne",
+          "start": 13.343,
+          "end": 13.403
+        },
+        {
+          "text": "sostituisci",
+          "start": 13.483,
+          "end": 13.983
+        },
+        {
+          "text": "sei",
+          "start": 14.123,
+          "end": 14.343
+        },
+        {
+          "text": "con",
+          "start": 14.503,
+          "end": 14.623
+        },
+        {
+          "text": "l'attention:",
+          "start": 14.663,
+          "end": 15.203
+        }
+      ]
+    },
+    {
+      "start": 16.003,
+      "end": 20.044,
+      "text": "otto e ventisei, meglio sia del modello puro sia del transformer.",
+      "words": [
+        {
+          "text": "otto",
+          "start": 16.003,
+          "end": 16.343
+        },
+        {
+          "text": "e",
+          "start": 16.543,
+          "end": 16.583
+        },
+        {
+          "text": "ventisei,",
+          "start": 16.703,
+          "end": 17.363
+        },
+        {
+          "text": "meglio",
+          "start": 17.863,
+          "end": 18.124
+        },
+        {
+          "text": "sia",
+          "start": 18.204,
+          "end": 18.364
+        },
+        {
+          "text": "del",
+          "start": 18.404,
+          "end": 18.504
+        },
+        {
+          "text": "modello",
+          "start": 18.544,
+          "end": 18.804
+        },
+        {
+          "text": "puro",
+          "start": 18.844,
+          "end": 19.044
+        },
+        {
+          "text": "sia",
+          "start": 19.204,
+          "end": 19.324
+        },
+        {
+          "text": "del",
+          "start": 19.344,
+          "end": 19.464
+        },
+        {
+          "text": "transformer.",
+          "start": 19.484,
+          "end": 20.044
+        }
+      ]
+    },
+    {
+      "start": 20.984,
+      "end": 22.244,
+      "text": "Aggiungerne altri non aiuta.",
+      "words": [
+        {
+          "text": "Aggiungerne",
+          "start": 20.984,
+          "end": 21.464
+        },
+        {
+          "text": "altri",
+          "start": 21.524,
+          "end": 21.784
+        },
+        {
+          "text": "non",
+          "start": 21.824,
+          "end": 21.964
+        },
+        {
+          "text": "aiuta.",
+          "start": 21.984,
+          "end": 22.244
+        }
+      ]
+    },
+    {
+      "start": 22.964,
+      "end": 23.804,
+      "text": "Il perché ora lo sai.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 22.964,
+          "end": 23.044
+        },
+        {
+          "text": "perché",
+          "start": 23.084,
+          "end": 23.304
+        },
+        {
+          "text": "ora",
+          "start": 23.384,
+          "end": 23.484
+        },
+        {
+          "text": "lo",
+          "start": 23.524,
+          "end": 23.584
+        },
+        {
+          "text": "sai.",
+          "start": 23.624,
+          "end": 23.804
+        }
+      ]
+    },
+    {
+      "start": 24.724,
+      "end": 28.145,
+      "text": "La memoria riassunta fa il grosso del lavoro, a basso costo.",
+      "words": [
+        {
+          "text": "La",
+          "start": 24.724,
+          "end": 24.784
+        },
+        {
+          "text": "memoria",
+          "start": 24.824,
+          "end": 25.144
+        },
+        {
+          "text": "riassunta",
+          "start": 25.204,
+          "end": 25.925
+        },
+        {
+          "text": "fa",
+          "start": 26.205,
+          "end": 26.265
+        },
+        {
+          "text": "il",
+          "start": 26.305,
+          "end": 26.365
+        },
+        {
+          "text": "grosso",
+          "start": 26.385,
+          "end": 26.685
+        },
+        {
+          "text": "del",
+          "start": 26.725,
+          "end": 26.805
+        },
+        {
+          "text": "lavoro,",
+          "start": 26.845,
+          "end": 27.145
+        },
+        {
+          "text": "a",
+          "start": 27.505,
+          "end": 27.545
+        },
+        {
+          "text": "basso",
+          "start": 27.585,
+          "end": 27.805
+        },
+        {
+          "text": "costo.",
+          "start": 27.845,
+          "end": 28.145
+        }
+      ]
+    },
+    {
+      "start": 28.885,
+      "end": 33.225,
+      "text": "Ogni tanto serve la citazione esatta, e allora interviene chi ha il libro davanti.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 28.885,
+          "end": 29.045
+        },
+        {
+          "text": "tanto",
+          "start": 29.085,
+          "end": 29.305
+        },
+        {
+          "text": "serve",
+          "start": 29.345,
+          "end": 29.605
+        },
+        {
+          "text": "la",
+          "start": 29.685,
+          "end": 29.725
+        },
+        {
+          "text": "citazione",
+          "start": 29.765,
+          "end": 30.325
+        },
+        {
+          "text": "esatta,",
+          "start": 30.385,
+          "end": 30.805
+        },
+        {
+          "text": "e",
+          "start": 31.205,
+          "end": 31.245
+        },
+        {
+          "text": "allora",
+          "start": 31.345,
+          "end": 31.685
+        },
+        {
+          "text": "interviene",
+          "start": 31.745,
+          "end": 32.245
+        },
+        {
+          "text": "chi",
+          "start": 32.305,
+          "end": 32.385
+        },
+        {
+          "text": "ha",
+          "start": 32.425,
+          "end": 32.465
+        },
+        {
+          "text": "il",
+          "start": 32.505,
+          "end": 32.545
+        },
+        {
+          "text": "libro",
+          "start": 32.585,
+          "end": 32.785
+        },
+        {
+          "text": "davanti.",
+          "start": 32.805,
+          "end": 33.225
+        }
+      ]
+    },
+    {
+      "start": 33.946,
+      "end": 36.286,
+      "text": "Tu non rileggi un romanzo dall'inizio a ogni pagina,",
+      "words": [
+        {
+          "text": "Tu",
+          "start": 33.946,
+          "end": 34.026
+        },
+        {
+          "text": "non",
+          "start": 34.086,
+          "end": 34.166
+        },
+        {
+          "text": "rileggi",
+          "start": 34.206,
+          "end": 34.506
+        },
+        {
+          "text": "un",
+          "start": 34.566,
+          "end": 34.626
+        },
+        {
+          "text": "romanzo",
+          "start": 34.646,
+          "end": 34.986
+        },
+        {
+          "text": "dall'inizio",
+          "start": 35.026,
+          "end": 35.506
+        },
+        {
+          "text": "a",
+          "start": 35.566,
+          "end": 35.606
+        },
+        {
+          "text": "ogni",
+          "start": 35.646,
+          "end": 35.826
+        },
+        {
+          "text": "pagina,",
+          "start": 35.886,
+          "end": 36.286
+        }
+      ]
+    },
+    {
+      "start": 36.686,
+      "end": 39.106,
+      "text": "ma ogni tanto torni indietro a controllare un nome.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 36.686,
+          "end": 36.746
+        },
+        {
+          "text": "ogni",
+          "start": 36.946,
+          "end": 37.126
+        },
+        {
+          "text": "tanto",
+          "start": 37.186,
+          "end": 37.506
+        },
+        {
+          "text": "torni",
+          "start": 37.586,
+          "end": 37.806
+        },
+        {
+          "text": "indietro",
+          "start": 37.846,
+          "end": 38.186
+        },
+        {
+          "text": "a",
+          "start": 38.206,
+          "end": 38.246
+        },
+        {
+          "text": "controllare",
+          "start": 38.266,
+          "end": 38.746
+        },
+        {
+          "text": "un",
+          "start": 38.786,
+          "end": 38.866
+        },
+        {
+          "text": "nome.",
+          "start": 38.906,
+          "end": 39.106
+        }
+      ]
+    },
+    {
+      "start": 39.966,
+      "end": 43.947,
+      "text": "Così sono fatti molti modelli recenti, con un decimo di attention,",
+      "words": [
+        {
+          "text": "Così",
+          "start": 39.966,
+          "end": 40.206
+        },
+        {
+          "text": "sono",
+          "start": 40.386,
+          "end": 40.526
+        },
+        {
+          "text": "fatti",
+          "start": 40.566,
+          "end": 40.806
+        },
+        {
+          "text": "molti",
+          "start": 40.927,
+          "end": 41.207
+        },
+        {
+          "text": "modelli",
+          "start": 41.267,
+          "end": 41.547
+        },
+        {
+          "text": "recenti,",
+          "start": 41.587,
+          "end": 42.027
+        },
+        {
+          "text": "con",
+          "start": 42.447,
+          "end": 42.587
+        },
+        {
+          "text": "un",
+          "start": 42.627,
+          "end": 42.727
+        },
+        {
+          "text": "decimo",
+          "start": 42.847,
+          "end": 43.267
+        },
+        {
+          "text": "di",
+          "start": 43.307,
+          "end": 43.367
+        },
+        {
+          "text": "attention,",
+          "start": 43.427,
+          "end": 43.947
+        }
+      ]
+    },
+    {
+      "start": 44.187,
+      "end": 44.567,
+      "text": "o poco più.",
+      "words": [
+        {
+          "text": "o",
+          "start": 44.187,
+          "end": 44.227
+        },
+        {
+          "text": "poco",
+          "start": 44.267,
+          "end": 44.427
+        },
+        {
+          "text": "più.",
+          "start": 44.467,
+          "end": 44.567
+        }
+      ]
+    },
+    {
+      "start": 45.447,
+      "end": 49.368,
+      "text": "E la memoria crolla: da centoventotto giga a quattro,",
+      "words": [
+        {
+          "text": "E",
+          "start": 45.447,
+          "end": 45.487
+        },
+        {
+          "text": "la",
+          "start": 45.567,
+          "end": 45.627
+        },
+        {
+          "text": "memoria",
+          "start": 45.667,
+          "end": 46.027
+        },
+        {
+          "text": "crolla:",
+          "start": 46.127,
+          "end": 46.527
+        },
+        {
+          "text": "da",
+          "start": 47.067,
+          "end": 47.127
+        },
+        {
+          "text": "centoventotto",
+          "start": 47.247,
+          "end": 47.967
+        },
+        {
+          "text": "giga",
+          "start": 48.027,
+          "end": 48.287
+        },
+        {
+          "text": "a",
+          "start": 48.728,
+          "end": 48.768
+        },
+        {
+          "text": "quattro,",
+          "start": 48.888,
+          "end": 49.368
+        }
+      ]
+    },
+    {
+      "start": 49.728,
+      "end": 51.728,
+      "text": "con duecentocinquantaseimila token.",
+      "words": [
+        {
+          "text": "con",
+          "start": 49.728,
+          "end": 49.868
+        },
+        {
+          "text": "duecentocinquantaseimila",
+          "start": 49.968,
+          "end": 51.388
+        },
+        {
+          "text": "token.",
+          "start": 51.428,
+          "end": 51.728
+        }
+      ]
+    }
+  ]
+}

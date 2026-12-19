@@ -1,0 +1,762 @@
+{
+  "duration": 49.827,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 1.7,
+      "text": "Una parola ha molte domande.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.08,
+          "end": 0.2
+        },
+        {
+          "text": "parola",
+          "start": 0.24,
+          "end": 0.54
+        },
+        {
+          "text": "ha",
+          "start": 0.74,
+          "end": 0.8
+        },
+        {
+          "text": "molte",
+          "start": 0.94,
+          "end": 1.24
+        },
+        {
+          "text": "domande.",
+          "start": 1.28,
+          "end": 1.7
+        }
+      ]
+    },
+    {
+      "start": 2.1,
+      "end": 3.12,
+      "text": "Chi è il mio soggetto?",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 2.1,
+          "end": 2.2
+        },
+        {
+          "text": "è",
+          "start": 2.3,
+          "end": 2.34
+        },
+        {
+          "text": "il",
+          "start": 2.42,
+          "end": 2.48
+        },
+        {
+          "text": "mio",
+          "start": 2.52,
+          "end": 2.64
+        },
+        {
+          "text": "soggetto?",
+          "start": 2.68,
+          "end": 3.12
+        }
+      ]
+    },
+    {
+      "start": 3.54,
+      "end": 5.261,
+      "text": "A chi si riferisce questo pronome?",
+      "words": [
+        {
+          "text": "A",
+          "start": 3.54,
+          "end": 3.58
+        },
+        {
+          "text": "chi",
+          "start": 3.7,
+          "end": 3.801
+        },
+        {
+          "text": "si",
+          "start": 3.901,
+          "end": 3.981
+        },
+        {
+          "text": "riferisce",
+          "start": 4.041,
+          "end": 4.501
+        },
+        {
+          "text": "questo",
+          "start": 4.581,
+          "end": 4.821
+        },
+        {
+          "text": "pronome?",
+          "start": 4.861,
+          "end": 5.261
+        }
+      ]
+    },
+    {
+      "start": 5.661,
+      "end": 6.821,
+      "text": "Ho già visto questa sequenza?",
+      "words": [
+        {
+          "text": "Ho",
+          "start": 5.661,
+          "end": 5.741
+        },
+        {
+          "text": "già",
+          "start": 5.801,
+          "end": 5.901
+        },
+        {
+          "text": "visto",
+          "start": 5.941,
+          "end": 6.161
+        },
+        {
+          "text": "questa",
+          "start": 6.201,
+          "end": 6.401
+        },
+        {
+          "text": "sequenza?",
+          "start": 6.441,
+          "end": 6.821
+        }
+      ]
+    },
+    {
+      "start": 7.501,
+      "end": 10.921,
+      "text": "Allora si mettono più teste in parallelo, ognuna con le sue matrici.",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 7.501,
+          "end": 7.721
+        },
+        {
+          "text": "si",
+          "start": 7.861,
+          "end": 7.941
+        },
+        {
+          "text": "mettono",
+          "start": 8.001,
+          "end": 8.281
+        },
+        {
+          "text": "più",
+          "start": 8.341,
+          "end": 8.441
+        },
+        {
+          "text": "teste",
+          "start": 8.521,
+          "end": 8.761
+        },
+        {
+          "text": "in",
+          "start": 8.801,
+          "end": 8.841
+        },
+        {
+          "text": "parallelo,",
+          "start": 8.881,
+          "end": 9.361
+        },
+        {
+          "text": "ognuna",
+          "start": 9.681,
+          "end": 10.041
+        },
+        {
+          "text": "con",
+          "start": 10.181,
+          "end": 10.281
+        },
+        {
+          "text": "le",
+          "start": 10.301,
+          "end": 10.361
+        },
+        {
+          "text": "sue",
+          "start": 10.401,
+          "end": 10.481
+        },
+        {
+          "text": "matrici.",
+          "start": 10.521,
+          "end": 10.921
+        }
+      ]
+    },
+    {
+      "start": 11.542,
+      "end": 16.082,
+      "text": "Nessuno assegna i compiti: le teste si specializzano da sole durante l'addestramento.",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 11.542,
+          "end": 11.922
+        },
+        {
+          "text": "assegna",
+          "start": 11.962,
+          "end": 12.322
+        },
+        {
+          "text": "i",
+          "start": 12.382,
+          "end": 12.422
+        },
+        {
+          "text": "compiti:",
+          "start": 12.462,
+          "end": 12.862
+        },
+        {
+          "text": "le",
+          "start": 13.222,
+          "end": 13.302
+        },
+        {
+          "text": "teste",
+          "start": 13.342,
+          "end": 13.562
+        },
+        {
+          "text": "si",
+          "start": 13.662,
+          "end": 13.742
+        },
+        {
+          "text": "specializzano",
+          "start": 13.822,
+          "end": 14.522
+        },
+        {
+          "text": "da",
+          "start": 14.562,
+          "end": 14.622
+        },
+        {
+          "text": "sole",
+          "start": 14.702,
+          "end": 14.942
+        },
+        {
+          "text": "durante",
+          "start": 15.082,
+          "end": 15.422
+        },
+        {
+          "text": "l'addestramento.",
+          "start": 15.442,
+          "end": 16.082
+        }
+      ]
+    },
+    {
+      "start": 16.802,
+      "end": 19.843,
+      "text": "Ogni testa produce un vettore, li attacchi uno dopo l'altro,",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 16.802,
+          "end": 16.942
+        },
+        {
+          "text": "testa",
+          "start": 16.982,
+          "end": 17.222
+        },
+        {
+          "text": "produce",
+          "start": 17.282,
+          "end": 17.602
+        },
+        {
+          "text": "un",
+          "start": 17.642,
+          "end": 17.702
+        },
+        {
+          "text": "vettore,",
+          "start": 17.722,
+          "end": 18.162
+        },
+        {
+          "text": "li",
+          "start": 18.502,
+          "end": 18.562
+        },
+        {
+          "text": "attacchi",
+          "start": 18.602,
+          "end": 18.943
+        },
+        {
+          "text": "uno",
+          "start": 19.143,
+          "end": 19.263
+        },
+        {
+          "text": "dopo",
+          "start": 19.303,
+          "end": 19.483
+        },
+        {
+          "text": "l'altro,",
+          "start": 19.503,
+          "end": 19.843
+        }
+      ]
+    },
+    {
+      "start": 20.283,
+      "end": 22.503,
+      "text": "e la matrice W O li rimescola.",
+      "words": [
+        {
+          "text": "e",
+          "start": 20.283,
+          "end": 20.323
+        },
+        {
+          "text": "la",
+          "start": 20.423,
+          "end": 20.483
+        },
+        {
+          "text": "matrice",
+          "start": 20.503,
+          "end": 20.863
+        },
+        {
+          "text": "W",
+          "start": 21.223,
+          "end": 21.263
+        },
+        {
+          "text": "O",
+          "start": 21.583,
+          "end": 21.623
+        },
+        {
+          "text": "li",
+          "start": 21.923,
+          "end": 22.003
+        },
+        {
+          "text": "rimescola.",
+          "start": 22.043,
+          "end": 22.503
+        }
+      ]
+    },
+    {
+      "start": 23.163,
+      "end": 25.703,
+      "text": "Ma otto teste non costano otto volte tanto?",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 23.163,
+          "end": 23.243
+        },
+        {
+          "text": "otto",
+          "start": 23.563,
+          "end": 23.783
+        },
+        {
+          "text": "teste",
+          "start": 23.843,
+          "end": 24.223
+        },
+        {
+          "text": "non",
+          "start": 24.523,
+          "end": 24.623
+        },
+        {
+          "text": "costano",
+          "start": 24.663,
+          "end": 24.963
+        },
+        {
+          "text": "otto",
+          "start": 25.003,
+          "end": 25.143
+        },
+        {
+          "text": "volte",
+          "start": 25.183,
+          "end": 25.403
+        },
+        {
+          "text": "tanto?",
+          "start": 25.443,
+          "end": 25.703
+        }
+      ]
+    },
+    {
+      "start": 26.564,
+      "end": 29.184,
+      "text": "No, perché ognuna è più stretta.",
+      "words": [
+        {
+          "text": "No,",
+          "start": 26.564,
+          "end": 26.664
+        },
+        {
+          "text": "perché",
+          "start": 27.304,
+          "end": 27.544
+        },
+        {
+          "text": "ognuna",
+          "start": 27.784,
+          "end": 28.184
+        },
+        {
+          "text": "è",
+          "start": 28.364,
+          "end": 28.404
+        },
+        {
+          "text": "più",
+          "start": 28.524,
+          "end": 28.644
+        },
+        {
+          "text": "stretta.",
+          "start": 28.724,
+          "end": 29.184
+        }
+      ]
+    },
+    {
+      "start": 29.844,
+      "end": 33.244,
+      "text": "Se il modello è largo cinquecentododici e le teste sono otto,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 29.844,
+          "end": 29.924
+        },
+        {
+          "text": "il",
+          "start": 29.984,
+          "end": 30.064
+        },
+        {
+          "text": "modello",
+          "start": 30.084,
+          "end": 30.344
+        },
+        {
+          "text": "è",
+          "start": 30.384,
+          "end": 30.424
+        },
+        {
+          "text": "largo",
+          "start": 30.464,
+          "end": 30.664
+        },
+        {
+          "text": "cinquecentododici",
+          "start": 30.744,
+          "end": 31.704
+        },
+        {
+          "text": "e",
+          "start": 32.184,
+          "end": 32.224
+        },
+        {
+          "text": "le",
+          "start": 32.264,
+          "end": 32.324
+        },
+        {
+          "text": "teste",
+          "start": 32.364,
+          "end": 32.564
+        },
+        {
+          "text": "sono",
+          "start": 32.604,
+          "end": 32.764
+        },
+        {
+          "text": "otto,",
+          "start": 32.944,
+          "end": 33.244
+        }
+      ]
+    },
+    {
+      "start": 33.704,
+      "end": 35.425,
+      "text": "ciascuna lavora con sessantaquattro numeri.",
+      "words": [
+        {
+          "text": "ciascuna",
+          "start": 33.704,
+          "end": 34.045
+        },
+        {
+          "text": "lavora",
+          "start": 34.085,
+          "end": 34.325
+        },
+        {
+          "text": "con",
+          "start": 34.365,
+          "end": 34.505
+        },
+        {
+          "text": "sessantaquattro",
+          "start": 34.525,
+          "end": 35.125
+        },
+        {
+          "text": "numeri.",
+          "start": 35.165,
+          "end": 35.425
+        }
+      ]
+    },
+    {
+      "start": 36.245,
+      "end": 39.705,
+      "text": "Fai il conto: tre matrici per otto teste, più W O.",
+      "words": [
+        {
+          "text": "Fai",
+          "start": 36.245,
+          "end": 36.345
+        },
+        {
+          "text": "il",
+          "start": 36.365,
+          "end": 36.425
+        },
+        {
+          "text": "conto:",
+          "start": 36.445,
+          "end": 36.705
+        },
+        {
+          "text": "tre",
+          "start": 37.145,
+          "end": 37.285
+        },
+        {
+          "text": "matrici",
+          "start": 37.365,
+          "end": 37.765
+        },
+        {
+          "text": "per",
+          "start": 37.945,
+          "end": 38.065
+        },
+        {
+          "text": "otto",
+          "start": 38.105,
+          "end": 38.245
+        },
+        {
+          "text": "teste,",
+          "start": 38.285,
+          "end": 38.605
+        },
+        {
+          "text": "più",
+          "start": 38.825,
+          "end": 38.945
+        },
+        {
+          "text": "W",
+          "start": 39.445,
+          "end": 39.485
+        },
+        {
+          "text": "O.",
+          "start": 39.665,
+          "end": 39.705
+        }
+      ]
+    },
+    {
+      "start": 40.425,
+      "end": 43.746,
+      "text": "Viene quattro volte d al quadrato, circa un milione di pesi.",
+      "words": [
+        {
+          "text": "Viene",
+          "start": 40.425,
+          "end": 40.625
+        },
+        {
+          "text": "quattro",
+          "start": 40.765,
+          "end": 41.105
+        },
+        {
+          "text": "volte",
+          "start": 41.165,
+          "end": 41.465
+        },
+        {
+          "text": "d",
+          "start": 41.566,
+          "end": 41.606
+        },
+        {
+          "text": "al",
+          "start": 41.726,
+          "end": 41.826
+        },
+        {
+          "text": "quadrato,",
+          "start": 41.866,
+          "end": 42.306
+        },
+        {
+          "text": "circa",
+          "start": 42.566,
+          "end": 42.786
+        },
+        {
+          "text": "un",
+          "start": 42.926,
+          "end": 43.006
+        },
+        {
+          "text": "milione",
+          "start": 43.046,
+          "end": 43.346
+        },
+        {
+          "text": "di",
+          "start": 43.366,
+          "end": 43.426
+        },
+        {
+          "text": "pesi.",
+          "start": 43.466,
+          "end": 43.746
+        }
+      ]
+    },
+    {
+      "start": 44.526,
+      "end": 46.006,
+      "text": "Il numero di teste si è semplificato.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 44.526,
+          "end": 44.606
+        },
+        {
+          "text": "numero",
+          "start": 44.626,
+          "end": 44.846
+        },
+        {
+          "text": "di",
+          "start": 44.886,
+          "end": 44.926
+        },
+        {
+          "text": "teste",
+          "start": 44.966,
+          "end": 45.226
+        },
+        {
+          "text": "si",
+          "start": 45.266,
+          "end": 45.326
+        },
+        {
+          "text": "è",
+          "start": 45.346,
+          "end": 45.386
+        },
+        {
+          "text": "semplificato.",
+          "start": 45.406,
+          "end": 46.006
+        }
+      ]
+    },
+    {
+      "start": 46.346,
+      "end": 49.327,
+      "text": "Formula comoda da ricordare: quattro d al quadrato.",
+      "words": [
+        {
+          "text": "Formula",
+          "start": 46.346,
+          "end": 46.706
+        },
+        {
+          "text": "comoda",
+          "start": 46.766,
+          "end": 47.066
+        },
+        {
+          "text": "da",
+          "start": 47.126,
+          "end": 47.186
+        },
+        {
+          "text": "ricordare:",
+          "start": 47.226,
+          "end": 47.726
+        },
+        {
+          "text": "quattro",
+          "start": 48.086,
+          "end": 48.486
+        },
+        {
+          "text": "d",
+          "start": 48.586,
+          "end": 48.626
+        },
+        {
+          "text": "al",
+          "start": 48.806,
+          "end": 48.886
+        },
+        {
+          "text": "quadrato.",
+          "start": 48.926,
+          "end": 49.327
+        }
+      ]
+    }
+  ]
+}

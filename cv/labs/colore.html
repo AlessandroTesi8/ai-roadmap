@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><title>Colore: illuminante, riflettanza, coni, metameri</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><script src="embed.js"></script><link rel="stylesheet" href="stile.css">
+<style>.sw{width:120px;height:70px;border-radius:8px;border:1px solid #ccc;display:inline-block}.swl{font-size:12px;color:#666;text-align:center;width:120px}</style></head>
+<body>
+<header><h1>Colore: r(λ) = k · l<sub>in</sub>(λ) · s(λ)</h1>
+<p>Lezione 2 · color constancy, coni LMS, metamerismo · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Illuminante × materiale = spettro osservato</h2>
+<p class="lead">Scegli luce e materiale. Lo spettro osservato è il prodotto punto per punto. Il riquadro “visto” è il colore senza correzione; “white balance” divide le risposte dei coni per quelle dell'illuminante (von Kries), cioè stima il colore del materiale “scontando” la luce.</p>
+<div class="row"><div class="col">
+<div><b>Illuminante</b></div><div class="btns" id="ill"><button data-v="white" class="on">Bianco piatto</button><button data-v="tung">Lampadina (calda)</button><button data-v="sky">Cielo (fredda)</button><button data-v="red">Rossastra</button><button data-v="green">Verdastra</button></div>
+<div><b>Materiale</b></div><div class="btns" id="mat"><button data-v="gray">Grigio</button><button data-v="apple" class="on">Mela rossa</button><button data-v="leaf">Foglia</button><button data-v="blue">Blu</button><button data-v="yellow">Giallo</button></div>
+<label class="ctl"><span class="n">k (geometria n·p)</span><input type="range" id="k" min="0.1" max="1" step="0.05" value="1"><output id="ko"></output></label>
+<div style="display:flex;gap:14px;margin-top:10px"><div><div class="sw" id="sw1"></div><div class="swl">visto (senza correzione)</div></div><div><div class="sw" id="sw2"></div><div class="swl">dopo white balance</div></div><div><div class="sw" id="sw3"></div><div class="swl">materiale sotto luce bianca</div></div></div>
+<div class="calc" id="c1" style="margin-top:10px"></div>
+</div>
+<div class="col" style="flex:2 1 520px"><canvas id="spec" width="660" height="340"></canvas>
+<div class="legend"><span><i style="background:#e0a800"></i>illuminante l<sub>in</sub>(λ)</span><span><i style="background:#2a6fdb"></i>riflettanza s(λ)</span><span><i style="background:#111"></i>osservato r(λ)</span></div></div></div>
+<p class="hint">Prova: “Mela rossa + Bianco” contro “Grigio + Rossastra”: lo spettro osservato è quasi uguale. Con la lampadina il grigio sembra arancione, il white balance lo riporta grigio (ma fa lo stesso con tutto: è un prior).</p>
+</section>
+<section class="card">
+<h2>2 · I coni come mappa lineare e il metamerismo</h2>
+<p class="lead">[L, M, S] = C<sub>eye</sub> · l(λ), con C<sub>eye</sub> di 3 righe e 31 colonne (400–700 nm, passo 10). Aggiungo allo spettro base un vettore v dello <b>spazio nullo</b> (C v = 0): lo spettro cambia, ma LMS resta identico. Una camera con curve diverse invece vede la differenza.</p>
+<div class="row"><div class="col">
+<label class="ctl"><span class="n">ampiezza del vettore nullo</span><input type="range" id="amp" min="0" max="1" step="0.02" value="0.6"><output id="ampo"></output></label>
+<div class="btns"><button id="newv">Altro vettore nullo</button></div>
+<div style="display:flex;gap:14px;margin-top:10px"><div><div class="sw" id="m1"></div><div class="swl">spettro A (occhio)</div></div><div><div class="sw" id="m2"></div><div class="swl">spettro B (occhio)</div></div></div>
+<div style="display:flex;gap:14px;margin-top:10px"><div><div class="sw" id="m3"></div><div class="swl">A vista dalla camera</div></div><div><div class="sw" id="m4"></div><div class="swl">B vista dalla camera</div></div></div>
+<div class="calc" id="c2" style="margin-top:10px"></div></div>
+<div class="col" style="flex:2 1 520px"><canvas id="meta" width="660" height="300"></canvas>
+<div class="legend"><span><i style="background:#111"></i>spettro A</span><span><i style="background:#d9622b"></i>spettro B = A + v</span><span><i style="background:#d23c3c"></i>cono L</span><span><i style="background:#1f9d6b"></i>cono M</span><span><i style="background:#2a6fdb"></i>cono S</span></div></div></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const lam=[];for(let l=400;l<=700;l+=10)lam.push(l);const NB=lam.length;
+const G=(x,m,s)=>Math.exp(-0.5*((x-m)/s)**2),G2=(x,m,s1,s2)=>G(x,m,x<m?s1:s2);
+const xb=l=>1.056*G2(l,599.8,37.9,31.0)+0.362*G2(l,442.0,16.0,26.7)-0.065*G2(l,501.1,20.4,26.2);
+const yb=l=>0.821*G2(l,568.8,46.9,40.5)+0.286*G2(l,530.9,16.3,31.1);
+const zb=l=>1.217*G2(l,437.0,11.8,36.0)+0.681*G2(l,459.0,26.0,13.8);
+const cone={L:l=>G(l,565,45),M:l=>G(l,537,40),S:l=>G(l,442,25)};
+const camC={R:l=>G(l,610,10),G:l=>G(l,510,10),B:l=>G(l,470,10)};
+const ILL={white:l=>1,tung:l=>{const T=2856,c=1.4388e7;const B=x=>1/(x**5*(Math.exp(c/(x*T))-1));return B(l)/B(560);},sky:l=>0.6+0.8*Math.exp(-(l-400)/180),red:l=>0.8+0.8*(l-400)/300,green:l=>0.6+0.8*G(l,540,50)};
+const MAT={gray:l=>0.5,apple:l=>0.08+0.75/(1+Math.exp(-(l-600)/12)),leaf:l=>0.06+0.45*G(l,550,30),blue:l=>0.08+0.6*G(l,460,35),yellow:l=>0.08+0.8/(1+Math.exp(-(l-515)/12))};
+let ill='white',mat='apple';
+function XYZ(sp){let X=0,Y=0,Z=0;sp.forEach((v,i)=>{X+=v*xb(lam[i]);Y+=v*yb(lam[i]);Z+=v*zb(lam[i]);});return [X,Y,Z];}
+const Yw=XYZ(lam.map(()=>1))[1];
+const lin=([X,Y,Z])=>[3.2406*X-1.5372*Y-0.4986*Z,-0.9689*X+1.8758*Y+0.0415*Z,0.0557*X-0.2040*Y+1.0570*Z];let WB=null;
+function toRGB([X,Y,Z],norm){X/=norm;Y/=norm;Z/=norm;if(!WB)WB=lin(XYZ(lam.map(()=>1)).map(v=>v/Yw));let [r,g,b]=lin([X,Y,Z]);{r/=WB[0];g/=WB[1];b/=WB[2];}
+ const gm=c=>{c=Math.max(0,Math.min(1,c));return Math.round(255*(c<=0.0031308?12.92*c:1.055*c**(1/2.4)-0.055));};return `rgb(${gm(r)},${gm(g)},${gm(b)})`;}
+const resp=(sp,f)=>sp.reduce((s,v,i)=>s+v*f(lam[i]),0);
+// LMS-based von Kries using XYZ->LMS (Bradford)
+const toLMS=([X,Y,Z])=>[0.8951*X+0.2664*Y-0.1614*Z,-0.7502*X+1.7135*Y+0.0367*Z,0.0389*X-0.0685*Y+1.0296*Z];
+const fromLMS=([L,M,S])=>[0.9870*L-0.1471*M+0.1600*S,0.4323*L+0.5184*M+0.0493*S,-0.0085*L+0.0400*M+0.9685*S];
+function plot(c,W,H,series,ymax){c.clearRect(0,0,W,H);const px=l=>40+(l-400)/300*(W-55),py=v=>H-25-v/ymax*(H-40);
+ for(let l=400;l<=700;l+=4){c.fillStyle=wlColor(l);c.fillRect(px(l),H-18,Math.ceil((W-55)/75)+1,8);}
+ c.strokeStyle='#ddd';c.beginPath();c.moveTo(40,py(0));c.lineTo(W-10,py(0));c.stroke();c.fillStyle='#777';c.font='11px sans-serif';[400,500,600,700].forEach(l=>c.fillText(l+' nm',px(l)-14,H-2));
+ series.forEach(([arr,col,w,dash])=>{c.strokeStyle=col;c.lineWidth=w;c.setLineDash(dash||[]);c.beginPath();arr.forEach((v,i)=>i?c.lineTo(px(lam[i]),py(v)):c.moveTo(px(lam[i]),py(v)));c.stroke();c.setLineDash([]);});}
+function wlColor(l){let r=0,g=0,b=0;if(l<440){r=(440-l)/40;b=1}else if(l<490){g=(l-440)/50;b=1}else if(l<510){g=1;b=(510-l)/20}else if(l<580){r=(l-510)/70;g=1}else if(l<645){r=1;g=(645-l)/65}else r=1;return `rgb(${r*255|0},${g*255|0},${b*255|0})`;}
+function draw1(){const k=+$('k').value;$('ko').value=k;
+ const li=lam.map(ILL[ill]),s=lam.map(MAT[mat]),r=lam.map((l,i)=>k*li[i]*s[i]);
+ const mx=Math.max(1.2,...li);plot($('spec').getContext('2d'),660,340,[[li,'#e0a800',2],[s,'#2a6fdb',2],[r,'#111',3]],mx);
+ const xyzR=XYZ(r),xyzI=XYZ(li);
+ $('sw1').style.background=toRGB(xyzR,Yw);
+ const lR=toLMS(xyzR),lI=toLMS(xyzI),lW=toLMS(XYZ(lam.map(()=>1)));
+ const cor=fromLMS(lR.map((v,i)=>v/lI[i]*lW[i]));$('sw2').style.background=toRGB(cor,Yw);
+ $('sw3').style.background=toRGB(XYZ(s),Yw);
+ const Lc=resp(r,cone.L),Mc=resp(r,cone.M),Sc=resp(r,cone.S);
+ const i3=[450,550,650].map(l=>lam.indexOf(l));
+ $('c1').innerHTML=`Tre lunghezze d'onda d'esempio:\n${i3.map(i=>`λ=${lam[i]}: r = ${k} · ${li[i].toFixed(2)} · ${s[i].toFixed(2)} = <b>${r[i].toFixed(3)}</b>`).join('\n')}\n\nRisposta coni (somma su 31 bande):\nL = ${Lc.toFixed(2)}, M = ${Mc.toFixed(2)}, S = ${Sc.toFixed(2)}`;}
+// metamer
+let vseed=3;function rnd(){vseed=(vseed*16807)%2147483647;return vseed/2147483647;}
+const C=[cone.L,cone.M,cone.S].map(f=>lam.map(f));
+function nullVec(){let v=lam.map((l,i)=>Math.sin(i*0.9+rnd()*6)+0.6*Math.sin(i*0.37+rnd()*6));
+ // project out rowspace: v - C^T (C C^T)^-1 C v
+ const CCt=C.map(a=>C.map(b=>a.reduce((s,x,i)=>s+x*b[i],0)));const Cv=C.map(a=>a.reduce((s,x,i)=>s+x*v[i],0));
+ const inv3=m=>{const[a,b,c]=m[0],[d,e,f]=m[1],[g,h,i]=m[2];const det=a*(e*i-f*h)-b*(d*i-f*g)+c*(d*h-e*g);return[[e*i-f*h,c*h-b*i,b*f-c*e],[f*g-d*i,a*i-c*g,c*d-a*f],[d*h-e*g,b*g-a*h,a*e-b*d]].map(r=>r.map(x=>x/det));};
+ const w=inv3(CCt).map(r=>r.reduce((s,x,i)=>s+x*Cv[i],0));v=v.map((x,j)=>x-(C[0][j]*w[0]+C[1][j]*w[1]+C[2][j]*w[2]));
+ const m=Math.max(...v.map(Math.abs));return v.map(x=>x/m*0.45);}
+let NV=nullVec();
+function draw2(){const a=+$('amp').value;$('ampo').value=a;
+ const A=lam.map(()=>0.5),B=A.map((x,i)=>Math.max(0,x+a*NV[i]));
+ plot($('meta').getContext('2d'),660,300,[[C[0].map(x=>x),'rgba(210,60,60,.5)',1,[4,3]],[C[1],'rgba(31,157,107,.5)',1,[4,3]],[C[2],'rgba(42,111,219,.5)',1,[4,3]],[A,'#111',2.5],[B,'#d9622b',2.5]],1.05);
+ const lms=sp=>C.map(row=>row.reduce((s,x,i)=>s+x*sp[i],0));const la=lms(A),lb=lms(B);
+ const cam=sp=>[camC.R,camC.G,camC.B].map(f=>resp(sp,f));const ca=cam(A),cb=cam(B);
+ // swatches: eye via LMS→ use A's XYZ for both (identical LMS ⇒ identical percept)
+ const col=toRGB(XYZ(A),Yw);$('m1').style.background=col;$('m2').style.background=col;
+ const cr=v=>{const m=Math.max(...cam(lam.map(()=>1)));const g=x=>Math.round(255*Math.min(1,x/m*0.9)**(1/2.2));return `rgb(${g(v[0])},${g(v[1])},${g(v[2])})`;};
+ $('m3').style.background=cr(ca);$('m4').style.background=cr(cb);
+ const clipped=B.some((x,i)=>A[i]+a*NV[i]<0);
+ $('c2').innerHTML=`Occhio  A: L=${la[0].toFixed(3)} M=${la[1].toFixed(3)} S=${la[2].toFixed(3)}\nOcchio  B: L=${lb[0].toFixed(3)} M=${lb[1].toFixed(3)} S=${lb[2].toFixed(3)}  ${Math.max(...la.map((x,i)=>Math.abs(x-lb[i])))<1e-6?'<b>← identici: metameri</b>':'(diversi: clipping a 0)'}\n\nCamera A: R=${ca[0].toFixed(3)} G=${ca[1].toFixed(3)} B=${ca[2].toFixed(3)}\nCamera B: R=${cb[0].toFixed(3)} G=${cb[1].toFixed(3)} B=${cb[2].toFixed(3)}  ← diversi\n\nC·v = ${lms(NV).map(x=>x.toExponential(1)).join(', ')} (≈ 0)${clipped?'\n<span style="color:#d23c3c">attenzione: lo spettro B è stato tagliato a 0, riduci l\'ampiezza</span>':''}`;}
+document.querySelectorAll('#ill button').forEach(b=>b.onclick=()=>{ill=b.dataset.v;document.querySelectorAll('#ill button').forEach(x=>x.classList.toggle('on',x==b));draw1();});
+document.querySelectorAll('#mat button').forEach(b=>b.onclick=()=>{mat=b.dataset.v;document.querySelectorAll('#mat button').forEach(x=>x.classList.toggle('on',x==b));draw1();});
+$('k').oninput=draw1;$('amp').oninput=draw2;$('newv').onclick=()=>{NV=nullVec();draw2();};
+draw1();draw2();
+</script></body></html>

@@ -1,0 +1,778 @@
+{
+  "duration": 58.565,
+  "segments": [
+    {
+      "start": 0.318,
+      "end": 1.398,
+      "text": "Conviene crescere?",
+      "words": [
+        {
+          "text": "Conviene",
+          "start": 0.318,
+          "end": 0.738
+        },
+        {
+          "text": "crescere?",
+          "start": 0.818,
+          "end": 1.398
+        }
+      ]
+    },
+    {
+      "start": 2.258,
+      "end": 6.679,
+      "text": "Su carta logaritmica, la loss scende in linea retta al crescere dei parametri,",
+      "words": [
+        {
+          "text": "Su",
+          "start": 2.258,
+          "end": 2.338
+        },
+        {
+          "text": "carta",
+          "start": 2.418,
+          "end": 2.678
+        },
+        {
+          "text": "logaritmica,",
+          "start": 2.718,
+          "end": 3.358
+        },
+        {
+          "text": "la",
+          "start": 3.638,
+          "end": 3.698
+        },
+        {
+          "text": "loss",
+          "start": 3.778,
+          "end": 4.018
+        },
+        {
+          "text": "scende",
+          "start": 4.178,
+          "end": 4.498
+        },
+        {
+          "text": "in",
+          "start": 4.558,
+          "end": 4.618
+        },
+        {
+          "text": "linea",
+          "start": 4.658,
+          "end": 4.918
+        },
+        {
+          "text": "retta",
+          "start": 4.958,
+          "end": 5.238
+        },
+        {
+          "text": "al",
+          "start": 5.298,
+          "end": 5.378
+        },
+        {
+          "text": "crescere",
+          "start": 5.418,
+          "end": 5.838
+        },
+        {
+          "text": "dei",
+          "start": 5.898,
+          "end": 6.038
+        },
+        {
+          "text": "parametri,",
+          "start": 6.098,
+          "end": 6.679
+        }
+      ]
+    },
+    {
+      "start": 7.019,
+      "end": 8.459,
+      "text": "dei dati, e del calcolo.",
+      "words": [
+        {
+          "text": "dei",
+          "start": 7.019,
+          "end": 7.159
+        },
+        {
+          "text": "dati,",
+          "start": 7.219,
+          "end": 7.519
+        },
+        {
+          "text": "e",
+          "start": 7.739,
+          "end": 7.779
+        },
+        {
+          "text": "del",
+          "start": 7.819,
+          "end": 7.939
+        },
+        {
+          "text": "calcolo.",
+          "start": 8.019,
+          "end": 8.459
+        }
+      ]
+    },
+    {
+      "start": 9.059,
+      "end": 10.299,
+      "text": "È una legge di potenza:",
+      "words": [
+        {
+          "text": "È",
+          "start": 9.059,
+          "end": 9.099
+        },
+        {
+          "text": "una",
+          "start": 9.199,
+          "end": 9.339
+        },
+        {
+          "text": "legge",
+          "start": 9.399,
+          "end": 9.639
+        },
+        {
+          "text": "di",
+          "start": 9.699,
+          "end": 9.759
+        },
+        {
+          "text": "potenza:",
+          "start": 9.799,
+          "end": 10.299
+        }
+      ]
+    },
+    {
+      "start": 10.879,
+      "end": 14.62,
+      "text": "puoi prevedere quanto sarà bravo un modello grande provandone di piccoli.",
+      "words": [
+        {
+          "text": "puoi",
+          "start": 10.879,
+          "end": 11.059
+        },
+        {
+          "text": "prevedere",
+          "start": 11.139,
+          "end": 11.779
+        },
+        {
+          "text": "quanto",
+          "start": 11.839,
+          "end": 12.079
+        },
+        {
+          "text": "sarà",
+          "start": 12.139,
+          "end": 12.279
+        },
+        {
+          "text": "bravo",
+          "start": 12.339,
+          "end": 12.559
+        },
+        {
+          "text": "un",
+          "start": 12.619,
+          "end": 12.679
+        },
+        {
+          "text": "modello",
+          "start": 12.719,
+          "end": 13.059
+        },
+        {
+          "text": "grande",
+          "start": 13.099,
+          "end": 13.479
+        },
+        {
+          "text": "provandone",
+          "start": 13.679,
+          "end": 14.119
+        },
+        {
+          "text": "di",
+          "start": 14.159,
+          "end": 14.219
+        },
+        {
+          "text": "piccoli.",
+          "start": 14.279,
+          "end": 14.62
+        }
+      ]
+    },
+    {
+      "start": 15.44,
+      "end": 18.58,
+      "text": "Questa prevedibilità ha convinto molti a investire.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 15.44,
+          "end": 15.64
+        },
+        {
+          "text": "prevedibilità",
+          "start": 15.72,
+          "end": 16.36
+        },
+        {
+          "text": "ha",
+          "start": 16.78,
+          "end": 16.84
+        },
+        {
+          "text": "convinto",
+          "start": 16.9,
+          "end": 17.26
+        },
+        {
+          "text": "molti",
+          "start": 17.36,
+          "end": 17.78
+        },
+        {
+          "text": "a",
+          "start": 18.0,
+          "end": 18.04
+        },
+        {
+          "text": "investire.",
+          "start": 18.08,
+          "end": 18.58
+        }
+      ]
+    },
+    {
+      "start": 19.44,
+      "end": 20.34,
+      "text": "Ma il budget è finito.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 19.44,
+          "end": 19.48
+        },
+        {
+          "text": "il",
+          "start": 19.52,
+          "end": 19.6
+        },
+        {
+          "text": "budget",
+          "start": 19.62,
+          "end": 19.88
+        },
+        {
+          "text": "è",
+          "start": 19.94,
+          "end": 19.98
+        },
+        {
+          "text": "finito.",
+          "start": 20.02,
+          "end": 20.34
+        }
+      ]
+    },
+    {
+      "start": 20.96,
+      "end": 24.321,
+      "text": "Il costo è circa sei per parametri per token.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 20.96,
+          "end": 21.04
+        },
+        {
+          "text": "costo",
+          "start": 21.08,
+          "end": 21.34
+        },
+        {
+          "text": "è",
+          "start": 21.38,
+          "end": 21.42
+        },
+        {
+          "text": "circa",
+          "start": 21.46,
+          "end": 21.78
+        },
+        {
+          "text": "sei",
+          "start": 22.18,
+          "end": 22.46
+        },
+        {
+          "text": "per",
+          "start": 22.761,
+          "end": 22.941
+        },
+        {
+          "text": "parametri",
+          "start": 23.081,
+          "end": 23.681
+        },
+        {
+          "text": "per",
+          "start": 23.821,
+          "end": 23.941
+        },
+        {
+          "text": "token.",
+          "start": 24.001,
+          "end": 24.321
+        }
+      ]
+    },
+    {
+      "start": 24.981,
+      "end": 27.061,
+      "text": "Se ingrandisci il modello, gli fai leggere meno.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 24.981,
+          "end": 25.021
+        },
+        {
+          "text": "ingrandisci",
+          "start": 25.061,
+          "end": 25.501
+        },
+        {
+          "text": "il",
+          "start": 25.521,
+          "end": 25.581
+        },
+        {
+          "text": "modello,",
+          "start": 25.601,
+          "end": 25.981
+        },
+        {
+          "text": "gli",
+          "start": 26.301,
+          "end": 26.421
+        },
+        {
+          "text": "fai",
+          "start": 26.461,
+          "end": 26.581
+        },
+        {
+          "text": "leggere",
+          "start": 26.601,
+          "end": 26.861
+        },
+        {
+          "text": "meno.",
+          "start": 26.901,
+          "end": 27.061
+        }
+      ]
+    },
+    {
+      "start": 27.881,
+      "end": 28.601,
+      "text": "Qual è l'equilibrio?",
+      "words": [
+        {
+          "text": "Qual",
+          "start": 27.881,
+          "end": 28.021
+        },
+        {
+          "text": "è",
+          "start": 28.041,
+          "end": 28.081
+        },
+        {
+          "text": "l'equilibrio?",
+          "start": 28.101,
+          "end": 28.601
+        }
+      ]
+    },
+    {
+      "start": 29.461,
+      "end": 33.982,
+      "text": "Gopher: duecentottanta miliardi di parametri, e quasi altrettanti token.",
+      "words": [
+        {
+          "text": "Gopher:",
+          "start": 29.461,
+          "end": 29.781
+        },
+        {
+          "text": "duecentottanta",
+          "start": 30.381,
+          "end": 31.402
+        },
+        {
+          "text": "miliardi",
+          "start": 31.442,
+          "end": 31.802
+        },
+        {
+          "text": "di",
+          "start": 31.842,
+          "end": 31.902
+        },
+        {
+          "text": "parametri,",
+          "start": 31.962,
+          "end": 32.462
+        },
+        {
+          "text": "e",
+          "start": 32.782,
+          "end": 32.822
+        },
+        {
+          "text": "quasi",
+          "start": 32.902,
+          "end": 33.122
+        },
+        {
+          "text": "altrettanti",
+          "start": 33.162,
+          "end": 33.622
+        },
+        {
+          "text": "token.",
+          "start": 33.662,
+          "end": 33.982
+        }
+      ]
+    },
+    {
+      "start": 34.882,
+      "end": 40.283,
+      "text": "Chinchilla, stesso budget: quattro volte più piccolo, ma con venti token per parametro.",
+      "words": [
+        {
+          "text": "Chinchilla,",
+          "start": 34.882,
+          "end": 35.362
+        },
+        {
+          "text": "stesso",
+          "start": 35.822,
+          "end": 36.122
+        },
+        {
+          "text": "budget:",
+          "start": 36.162,
+          "end": 36.562
+        },
+        {
+          "text": "quattro",
+          "start": 37.062,
+          "end": 37.422
+        },
+        {
+          "text": "volte",
+          "start": 37.462,
+          "end": 37.682
+        },
+        {
+          "text": "più",
+          "start": 37.722,
+          "end": 37.822
+        },
+        {
+          "text": "piccolo,",
+          "start": 37.862,
+          "end": 38.262
+        },
+        {
+          "text": "ma",
+          "start": 38.543,
+          "end": 38.603
+        },
+        {
+          "text": "con",
+          "start": 38.663,
+          "end": 38.803
+        },
+        {
+          "text": "venti",
+          "start": 38.923,
+          "end": 39.243
+        },
+        {
+          "text": "token",
+          "start": 39.303,
+          "end": 39.603
+        },
+        {
+          "text": "per",
+          "start": 39.663,
+          "end": 39.763
+        },
+        {
+          "text": "parametro.",
+          "start": 39.803,
+          "end": 40.283
+        }
+      ]
+    },
+    {
+      "start": 40.963,
+      "end": 41.683,
+      "text": "Ha vinto Chinchilla.",
+      "words": [
+        {
+          "text": "Ha",
+          "start": 40.963,
+          "end": 41.003
+        },
+        {
+          "text": "vinto",
+          "start": 41.043,
+          "end": 41.243
+        },
+        {
+          "text": "Chinchilla.",
+          "start": 41.283,
+          "end": 41.683
+        }
+      ]
+    },
+    {
+      "start": 42.263,
+      "end": 44.183,
+      "text": "I modelli di allora erano denutriti.",
+      "words": [
+        {
+          "text": "I",
+          "start": 42.263,
+          "end": 42.303
+        },
+        {
+          "text": "modelli",
+          "start": 42.323,
+          "end": 42.623
+        },
+        {
+          "text": "di",
+          "start": 42.663,
+          "end": 42.703
+        },
+        {
+          "text": "allora",
+          "start": 42.743,
+          "end": 43.063
+        },
+        {
+          "text": "erano",
+          "start": 43.303,
+          "end": 43.563
+        },
+        {
+          "text": "denutriti.",
+          "start": 43.643,
+          "end": 44.183
+        }
+      ]
+    },
+    {
+      "start": 44.983,
+      "end": 46.664,
+      "text": "E oggi si va molto oltre,",
+      "words": [
+        {
+          "text": "E",
+          "start": 44.983,
+          "end": 45.023
+        },
+        {
+          "text": "oggi",
+          "start": 45.103,
+          "end": 45.303
+        },
+        {
+          "text": "si",
+          "start": 45.463,
+          "end": 45.543
+        },
+        {
+          "text": "va",
+          "start": 45.603,
+          "end": 45.663
+        },
+        {
+          "text": "molto",
+          "start": 45.843,
+          "end": 46.243
+        },
+        {
+          "text": "oltre,",
+          "start": 46.344,
+          "end": 46.664
+        }
+      ]
+    },
+    {
+      "start": 47.284,
+      "end": 49.544,
+      "text": "millenovecento token per parametro.",
+      "words": [
+        {
+          "text": "millenovecento",
+          "start": 47.284,
+          "end": 48.244
+        },
+        {
+          "text": "token",
+          "start": 48.344,
+          "end": 48.724
+        },
+        {
+          "text": "per",
+          "start": 48.884,
+          "end": 49.004
+        },
+        {
+          "text": "parametro.",
+          "start": 49.064,
+          "end": 49.544
+        }
+      ]
+    },
+    {
+      "start": 50.364,
+      "end": 50.824,
+      "text": "Uno spreco?",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 50.364,
+          "end": 50.484
+        },
+        {
+          "text": "spreco?",
+          "start": 50.524,
+          "end": 50.824
+        }
+      ]
+    },
+    {
+      "start": 51.344,
+      "end": 55.185,
+      "text": "No: l'addestramento si paga una volta, l'uso a ogni domanda.",
+      "words": [
+        {
+          "text": "No:",
+          "start": 51.344,
+          "end": 51.424
+        },
+        {
+          "text": "l'addestramento",
+          "start": 52.204,
+          "end": 52.764
+        },
+        {
+          "text": "si",
+          "start": 52.804,
+          "end": 52.864
+        },
+        {
+          "text": "paga",
+          "start": 52.924,
+          "end": 53.084
+        },
+        {
+          "text": "una",
+          "start": 53.124,
+          "end": 53.224
+        },
+        {
+          "text": "volta,",
+          "start": 53.264,
+          "end": 53.584
+        },
+        {
+          "text": "l'uso",
+          "start": 54.044,
+          "end": 54.325
+        },
+        {
+          "text": "a",
+          "start": 54.545,
+          "end": 54.585
+        },
+        {
+          "text": "ogni",
+          "start": 54.665,
+          "end": 54.805
+        },
+        {
+          "text": "domanda.",
+          "start": 54.845,
+          "end": 55.185
+        }
+      ]
+    },
+    {
+      "start": 55.945,
+      "end": 58.065,
+      "text": "Conviene un modello piccolo e studiato bene.",
+      "words": [
+        {
+          "text": "Conviene",
+          "start": 55.945,
+          "end": 56.205
+        },
+        {
+          "text": "un",
+          "start": 56.265,
+          "end": 56.325
+        },
+        {
+          "text": "modello",
+          "start": 56.345,
+          "end": 56.645
+        },
+        {
+          "text": "piccolo",
+          "start": 56.685,
+          "end": 57.065
+        },
+        {
+          "text": "e",
+          "start": 57.405,
+          "end": 57.445
+        },
+        {
+          "text": "studiato",
+          "start": 57.505,
+          "end": 57.845
+        },
+        {
+          "text": "bene.",
+          "start": 57.885,
+          "end": 58.065
+        }
+      ]
+    }
+  ]
+}

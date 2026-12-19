@@ -1,0 +1,47 @@
+[
+ [
+  "visione",
+  "Percezione e stereo",
+  "Punto cieco, pixel, triangolazione, sensibilità al contrasto"
+ ],
+ [
+  "shading",
+  "Lambert e Phong",
+  "Sfera, luce, griglia di materiali"
+ ],
+ [
+  "pinhole",
+  "Pinhole",
+  "Triangoli simili, pixel, punto di fuga"
+ ],
+ [
+  "camera_lineare",
+  "Camere lineari",
+  "Inversa, rumore e Tikhonov"
+ ],
+ [
+  "colore",
+  "Colore",
+  "Illuminante, coni, metameri"
+ ],
+ [
+  "convoluzione",
+  "Convoluzione",
+  "1D passo passo e 2D su immagine"
+ ],
+ [
+  "fourier",
+  "Fourier",
+  "Serie, DFT, onde 2D, filtri in frequenza"
+ ],
+ [
+  "filtri",
+  "Filtri e derivate",
+  "Blur, derivate, gradiente, Vasarely"
+ ],
+ [
+  "foto",
+  "Le tue foto",
+  "Filtri, ampiezza e fase, compressione"
+ ]
+]

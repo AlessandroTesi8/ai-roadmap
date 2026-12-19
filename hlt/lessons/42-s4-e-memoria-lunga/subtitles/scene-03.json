@@ -1,0 +1,731 @@
+{
+  "duration": 52.603,
+  "segments": [
+    {
+      "start": 0.158,
+      "end": 2.458,
+      "text": "Fin qui la macchina è veloce, ma smemorata.",
+      "words": [
+        {
+          "text": "Fin",
+          "start": 0.158,
+          "end": 0.298
+        },
+        {
+          "text": "qui",
+          "start": 0.338,
+          "end": 0.438
+        },
+        {
+          "text": "la",
+          "start": 0.658,
+          "end": 0.718
+        },
+        {
+          "text": "macchina",
+          "start": 0.758,
+          "end": 1.078
+        },
+        {
+          "text": "è",
+          "start": 1.138,
+          "end": 1.178
+        },
+        {
+          "text": "veloce,",
+          "start": 1.218,
+          "end": 1.618
+        },
+        {
+          "text": "ma",
+          "start": 1.758,
+          "end": 1.838
+        },
+        {
+          "text": "smemorata.",
+          "start": 1.878,
+          "end": 2.458
+        }
+      ]
+    },
+    {
+      "start": 3.278,
+      "end": 7.759,
+      "text": "Con una matrice A presa a caso, quasi tutto svanisce in pochi passi.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 3.278,
+          "end": 3.418
+        },
+        {
+          "text": "una",
+          "start": 3.458,
+          "end": 3.558
+        },
+        {
+          "text": "matrice",
+          "start": 3.598,
+          "end": 3.998
+        },
+        {
+          "text": "A",
+          "start": 4.258,
+          "end": 4.298
+        },
+        {
+          "text": "presa",
+          "start": 4.738,
+          "end": 4.978
+        },
+        {
+          "text": "a",
+          "start": 5.038,
+          "end": 5.078
+        },
+        {
+          "text": "caso,",
+          "start": 5.138,
+          "end": 5.518
+        },
+        {
+          "text": "quasi",
+          "start": 5.958,
+          "end": 6.178
+        },
+        {
+          "text": "tutto",
+          "start": 6.258,
+          "end": 6.498
+        },
+        {
+          "text": "svanisce",
+          "start": 6.558,
+          "end": 7.018
+        },
+        {
+          "text": "in",
+          "start": 7.058,
+          "end": 7.118
+        },
+        {
+          "text": "pochi",
+          "start": 7.178,
+          "end": 7.359
+        },
+        {
+          "text": "passi.",
+          "start": 7.399,
+          "end": 7.759
+        }
+      ]
+    },
+    {
+      "start": 8.719,
+      "end": 10.559,
+      "text": "Quale A ricorda bene?",
+      "words": [
+        {
+          "text": "Quale",
+          "start": 8.719,
+          "end": 8.959
+        },
+        {
+          "text": "A",
+          "start": 9.219,
+          "end": 9.259
+        },
+        {
+          "text": "ricorda",
+          "start": 9.759,
+          "end": 10.179
+        },
+        {
+          "text": "bene?",
+          "start": 10.259,
+          "end": 10.559
+        }
+      ]
+    },
+    {
+      "start": 11.379,
+      "end": 12.479,
+      "text": "La domanda giusta è un'altra:",
+      "words": [
+        {
+          "text": "La",
+          "start": 11.379,
+          "end": 11.439
+        },
+        {
+          "text": "domanda",
+          "start": 11.479,
+          "end": 11.719
+        },
+        {
+          "text": "giusta",
+          "start": 11.779,
+          "end": 11.959
+        },
+        {
+          "text": "è",
+          "start": 12.019,
+          "end": 12.059
+        },
+        {
+          "text": "un'altra:",
+          "start": 12.059,
+          "end": 12.479
+        }
+      ]
+    },
+    {
+      "start": 13.179,
+      "end": 16.079,
+      "text": "che cosa vuoi che lo stato rappresenti?",
+      "words": [
+        {
+          "text": "che",
+          "start": 13.179,
+          "end": 13.279
+        },
+        {
+          "text": "cosa",
+          "start": 13.439,
+          "end": 13.719
+        },
+        {
+          "text": "vuoi",
+          "start": 13.839,
+          "end": 14.219
+        },
+        {
+          "text": "che",
+          "start": 14.539,
+          "end": 14.639
+        },
+        {
+          "text": "lo",
+          "start": 14.719,
+          "end": 14.819
+        },
+        {
+          "text": "stato",
+          "start": 14.899,
+          "end": 15.319
+        },
+        {
+          "text": "rappresenti?",
+          "start": 15.379,
+          "end": 16.079
+        }
+      ]
+    },
+    {
+      "start": 17.019,
+      "end": 18.8,
+      "text": "Immagina la storia come una curva.",
+      "words": [
+        {
+          "text": "Immagina",
+          "start": 17.019,
+          "end": 17.44
+        },
+        {
+          "text": "la",
+          "start": 17.5,
+          "end": 17.56
+        },
+        {
+          "text": "storia",
+          "start": 17.6,
+          "end": 17.88
+        },
+        {
+          "text": "come",
+          "start": 17.96,
+          "end": 18.16
+        },
+        {
+          "text": "una",
+          "start": 18.22,
+          "end": 18.36
+        },
+        {
+          "text": "curva.",
+          "start": 18.42,
+          "end": 18.8
+        }
+      ]
+    },
+    {
+      "start": 19.24,
+      "end": 22.78,
+      "text": "Non puoi conservarla tutta, ma puoi approssimarla con un polinomio.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 19.24,
+          "end": 19.36
+        },
+        {
+          "text": "puoi",
+          "start": 19.38,
+          "end": 19.56
+        },
+        {
+          "text": "conservarla",
+          "start": 19.6,
+          "end": 20.16
+        },
+        {
+          "text": "tutta,",
+          "start": 20.22,
+          "end": 20.58
+        },
+        {
+          "text": "ma",
+          "start": 21.04,
+          "end": 21.1
+        },
+        {
+          "text": "puoi",
+          "start": 21.16,
+          "end": 21.36
+        },
+        {
+          "text": "approssimarla",
+          "start": 21.4,
+          "end": 21.98
+        },
+        {
+          "text": "con",
+          "start": 22.04,
+          "end": 22.16
+        },
+        {
+          "text": "un",
+          "start": 22.2,
+          "end": 22.26
+        },
+        {
+          "text": "polinomio.",
+          "start": 22.3,
+          "end": 22.78
+        }
+      ]
+    },
+    {
+      "start": 23.48,
+      "end": 26.5,
+      "text": "E di un polinomio bastano i coefficienti: pochi numeri,",
+      "words": [
+        {
+          "text": "E",
+          "start": 23.48,
+          "end": 23.52
+        },
+        {
+          "text": "di",
+          "start": 23.58,
+          "end": 23.64
+        },
+        {
+          "text": "un",
+          "start": 23.7,
+          "end": 23.78
+        },
+        {
+          "text": "polinomio",
+          "start": 23.82,
+          "end": 24.34
+        },
+        {
+          "text": "bastano",
+          "start": 24.4,
+          "end": 24.72
+        },
+        {
+          "text": "i",
+          "start": 24.74,
+          "end": 24.78
+        },
+        {
+          "text": "coefficienti:",
+          "start": 24.8,
+          "end": 25.48
+        },
+        {
+          "text": "pochi",
+          "start": 25.94,
+          "end": 26.16
+        },
+        {
+          "text": "numeri,",
+          "start": 26.22,
+          "end": 26.5
+        }
+      ]
+    },
+    {
+      "start": 26.74,
+      "end": 27.641,
+      "text": "per un passato intero.",
+      "words": [
+        {
+          "text": "per",
+          "start": 26.74,
+          "end": 26.86
+        },
+        {
+          "text": "un",
+          "start": 26.88,
+          "end": 26.96
+        },
+        {
+          "text": "passato",
+          "start": 26.98,
+          "end": 27.261
+        },
+        {
+          "text": "intero.",
+          "start": 27.321,
+          "end": 27.641
+        }
+      ]
+    },
+    {
+      "start": 28.321,
+      "end": 29.721,
+      "text": "Ecco lo stato.",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 28.321,
+          "end": 28.641
+        },
+        {
+          "text": "lo",
+          "start": 28.981,
+          "end": 29.081
+        },
+        {
+          "text": "stato.",
+          "start": 29.381,
+          "end": 29.721
+        }
+      ]
+    },
+    {
+      "start": 30.701,
+      "end": 32.921,
+      "text": "La sorpresa è che, quando arriva un dato nuovo,",
+      "words": [
+        {
+          "text": "La",
+          "start": 30.701,
+          "end": 30.761
+        },
+        {
+          "text": "sorpresa",
+          "start": 30.801,
+          "end": 31.181
+        },
+        {
+          "text": "è",
+          "start": 31.221,
+          "end": 31.261
+        },
+        {
+          "text": "che,",
+          "start": 31.301,
+          "end": 31.401
+        },
+        {
+          "text": "quando",
+          "start": 31.681,
+          "end": 31.941
+        },
+        {
+          "text": "arriva",
+          "start": 31.981,
+          "end": 32.221
+        },
+        {
+          "text": "un",
+          "start": 32.261,
+          "end": 32.321
+        },
+        {
+          "text": "dato",
+          "start": 32.361,
+          "end": 32.541
+        },
+        {
+          "text": "nuovo,",
+          "start": 32.601,
+          "end": 32.921
+        }
+      ]
+    },
+    {
+      "start": 33.461,
+      "end": 35.961,
+      "text": "i coefficienti si aggiornano con un'equazione lineare.",
+      "words": [
+        {
+          "text": "i",
+          "start": 33.461,
+          "end": 33.501
+        },
+        {
+          "text": "coefficienti",
+          "start": 33.541,
+          "end": 34.041
+        },
+        {
+          "text": "si",
+          "start": 34.081,
+          "end": 34.141
+        },
+        {
+          "text": "aggiornano",
+          "start": 34.181,
+          "end": 34.581
+        },
+        {
+          "text": "con",
+          "start": 34.661,
+          "end": 34.781
+        },
+        {
+          "text": "un'equazione",
+          "start": 34.821,
+          "end": 35.341
+        },
+        {
+          "text": "lineare.",
+          "start": 35.441,
+          "end": 35.961
+        }
+      ]
+    },
+    {
+      "start": 36.621,
+      "end": 41.902,
+      "text": "Esattamente un sistema come il nostro, con una matrice A che esce dalla matematica,",
+      "words": [
+        {
+          "text": "Esattamente",
+          "start": 36.621,
+          "end": 37.682
+        },
+        {
+          "text": "un",
+          "start": 37.722,
+          "end": 37.802
+        },
+        {
+          "text": "sistema",
+          "start": 37.862,
+          "end": 38.262
+        },
+        {
+          "text": "come",
+          "start": 38.302,
+          "end": 38.462
+        },
+        {
+          "text": "il",
+          "start": 38.502,
+          "end": 38.542
+        },
+        {
+          "text": "nostro,",
+          "start": 38.602,
+          "end": 38.982
+        },
+        {
+          "text": "con",
+          "start": 39.382,
+          "end": 39.522
+        },
+        {
+          "text": "una",
+          "start": 39.542,
+          "end": 39.662
+        },
+        {
+          "text": "matrice",
+          "start": 39.702,
+          "end": 40.082
+        },
+        {
+          "text": "A",
+          "start": 40.282,
+          "end": 40.322
+        },
+        {
+          "text": "che",
+          "start": 40.702,
+          "end": 40.802
+        },
+        {
+          "text": "esce",
+          "start": 40.882,
+          "end": 41.102
+        },
+        {
+          "text": "dalla",
+          "start": 41.142,
+          "end": 41.322
+        },
+        {
+          "text": "matematica,",
+          "start": 41.362,
+          "end": 41.902
+        }
+      ]
+    },
+    {
+      "start": 42.142,
+      "end": 42.982,
+      "text": "senza addestramento.",
+      "words": [
+        {
+          "text": "senza",
+          "start": 42.142,
+          "end": 42.342
+        },
+        {
+          "text": "addestramento.",
+          "start": 42.382,
+          "end": 42.982
+        }
+      ]
+    },
+    {
+      "start": 43.602,
+      "end": 44.522,
+      "text": "Si chiama HiPPO.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 43.602,
+          "end": 43.662
+        },
+        {
+          "text": "chiama",
+          "start": 43.682,
+          "end": 43.882
+        },
+        {
+          "text": "HiPPO.",
+          "start": 44.142,
+          "end": 44.522
+        }
+      ]
+    },
+    {
+      "start": 45.142,
+      "end": 47.002,
+      "text": "Puoi scegliere che cosa ti importa:",
+      "words": [
+        {
+          "text": "Puoi",
+          "start": 45.142,
+          "end": 45.322
+        },
+        {
+          "text": "scegliere",
+          "start": 45.342,
+          "end": 45.722
+        },
+        {
+          "text": "che",
+          "start": 45.862,
+          "end": 45.962
+        },
+        {
+          "text": "cosa",
+          "start": 46.122,
+          "end": 46.382
+        },
+        {
+          "text": "ti",
+          "start": 46.422,
+          "end": 46.502
+        },
+        {
+          "text": "importa:",
+          "start": 46.542,
+          "end": 47.002
+        }
+      ]
+    },
+    {
+      "start": 47.603,
+      "end": 49.983,
+      "text": "il recente, o tutto allo stesso modo.",
+      "words": [
+        {
+          "text": "il",
+          "start": 47.603,
+          "end": 47.703
+        },
+        {
+          "text": "recente,",
+          "start": 47.783,
+          "end": 48.323
+        },
+        {
+          "text": "o",
+          "start": 48.743,
+          "end": 48.783
+        },
+        {
+          "text": "tutto",
+          "start": 48.963,
+          "end": 49.243
+        },
+        {
+          "text": "allo",
+          "start": 49.263,
+          "end": 49.403
+        },
+        {
+          "text": "stesso",
+          "start": 49.423,
+          "end": 49.723
+        },
+        {
+          "text": "modo.",
+          "start": 49.763,
+          "end": 49.983
+        }
+      ]
+    },
+    {
+      "start": 50.723,
+      "end": 52.103,
+      "text": "S4 sceglie tutto.",
+      "words": [
+        {
+          "text": "S4",
+          "start": 50.723,
+          "end": 50.763
+        },
+        {
+          "text": "sceglie",
+          "start": 51.463,
+          "end": 51.783
+        },
+        {
+          "text": "tutto.",
+          "start": 51.843,
+          "end": 52.103
+        }
+      ]
+    }
+  ]
+}

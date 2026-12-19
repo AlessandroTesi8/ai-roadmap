@@ -1,0 +1,874 @@
+{
+  "duration": 61.51,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 4.401,
+      "text": "La luce è lineare, quindi possiamo scrivere una camera come una matrice.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.06,
+          "end": 0.12
+        },
+        {
+          "text": "luce",
+          "start": 0.18,
+          "end": 0.48
+        },
+        {
+          "text": "è",
+          "start": 0.7,
+          "end": 0.74
+        },
+        {
+          "text": "lineare,",
+          "start": 0.88,
+          "end": 1.48
+        },
+        {
+          "text": "quindi",
+          "start": 1.86,
+          "end": 2.1
+        },
+        {
+          "text": "possiamo",
+          "start": 2.22,
+          "end": 2.54
+        },
+        {
+          "text": "scrivere",
+          "start": 2.58,
+          "end": 2.92
+        },
+        {
+          "text": "una",
+          "start": 2.961,
+          "end": 3.081
+        },
+        {
+          "text": "camera",
+          "start": 3.121,
+          "end": 3.441
+        },
+        {
+          "text": "come",
+          "start": 3.521,
+          "end": 3.701
+        },
+        {
+          "text": "una",
+          "start": 3.781,
+          "end": 3.921
+        },
+        {
+          "text": "matrice.",
+          "start": 3.961,
+          "end": 4.401
+        }
+      ]
+    },
+    {
+      "start": 5.121,
+      "end": 7.281,
+      "text": "La misura del sensore è A",
+      "words": [
+        {
+          "text": "La",
+          "start": 5.121,
+          "end": 5.201
+        },
+        {
+          "text": "misura",
+          "start": 5.261,
+          "end": 5.661
+        },
+        {
+          "text": "del",
+          "start": 5.721,
+          "end": 5.841
+        },
+        {
+          "text": "sensore",
+          "start": 5.941,
+          "end": 6.481
+        },
+        {
+          "text": "è",
+          "start": 6.761,
+          "end": 6.801
+        },
+        {
+          "text": "A",
+          "start": 7.241,
+          "end": 7.281
+        }
+      ]
+    },
+    {
+      "start": 7.901,
+      "end": 9.062,
+      "text": "per il mondo.",
+      "words": [
+        {
+          "text": "per",
+          "start": 7.901,
+          "end": 8.141
+        },
+        {
+          "text": "il",
+          "start": 8.501,
+          "end": 8.621
+        },
+        {
+          "text": "mondo.",
+          "start": 8.721,
+          "end": 9.062
+        }
+      ]
+    },
+    {
+      "start": 10.082,
+      "end": 13.282,
+      "text": "Il vettore del mondo contiene quanta luce arriva da ogni direzione.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 10.082,
+          "end": 10.162
+        },
+        {
+          "text": "vettore",
+          "start": 10.202,
+          "end": 10.502
+        },
+        {
+          "text": "del",
+          "start": 10.522,
+          "end": 10.622
+        },
+        {
+          "text": "mondo",
+          "start": 10.662,
+          "end": 10.882
+        },
+        {
+          "text": "contiene",
+          "start": 10.922,
+          "end": 11.282
+        },
+        {
+          "text": "quanta",
+          "start": 11.402,
+          "end": 11.762
+        },
+        {
+          "text": "luce",
+          "start": 11.822,
+          "end": 12.042
+        },
+        {
+          "text": "arriva",
+          "start": 12.082,
+          "end": 12.342
+        },
+        {
+          "text": "da",
+          "start": 12.402,
+          "end": 12.442
+        },
+        {
+          "text": "ogni",
+          "start": 12.482,
+          "end": 12.622
+        },
+        {
+          "text": "direzione.",
+          "start": 12.682,
+          "end": 13.282
+        }
+      ]
+    },
+    {
+      "start": 13.882,
+      "end": 17.503,
+      "text": "La matrice dice quanto ogni direzione pesa su ogni pixel:",
+      "words": [
+        {
+          "text": "La",
+          "start": 13.882,
+          "end": 13.942
+        },
+        {
+          "text": "matrice",
+          "start": 13.982,
+          "end": 14.382
+        },
+        {
+          "text": "dice",
+          "start": 14.542,
+          "end": 14.783
+        },
+        {
+          "text": "quanto",
+          "start": 14.963,
+          "end": 15.403
+        },
+        {
+          "text": "ogni",
+          "start": 15.463,
+          "end": 15.623
+        },
+        {
+          "text": "direzione",
+          "start": 15.663,
+          "end": 16.203
+        },
+        {
+          "text": "pesa",
+          "start": 16.363,
+          "end": 16.643
+        },
+        {
+          "text": "su",
+          "start": 16.703,
+          "end": 16.783
+        },
+        {
+          "text": "ogni",
+          "start": 16.843,
+          "end": 17.003
+        },
+        {
+          "text": "pixel:",
+          "start": 17.063,
+          "end": 17.503
+        }
+      ]
+    },
+    {
+      "start": 18.003,
+      "end": 20.664,
+      "text": "una riga per pixel, una colonna per direzione.",
+      "words": [
+        {
+          "text": "una",
+          "start": 18.003,
+          "end": 18.163
+        },
+        {
+          "text": "riga",
+          "start": 18.203,
+          "end": 18.403
+        },
+        {
+          "text": "per",
+          "start": 18.443,
+          "end": 18.583
+        },
+        {
+          "text": "pixel,",
+          "start": 18.643,
+          "end": 19.063
+        },
+        {
+          "text": "una",
+          "start": 19.403,
+          "end": 19.543
+        },
+        {
+          "text": "colonna",
+          "start": 19.603,
+          "end": 19.943
+        },
+        {
+          "text": "per",
+          "start": 19.983,
+          "end": 20.083
+        },
+        {
+          "text": "direzione.",
+          "start": 20.143,
+          "end": 20.664
+        }
+      ]
+    },
+    {
+      "start": 21.364,
+      "end": 23.084,
+      "text": "E il risultato è il vettore delle misure.",
+      "words": [
+        {
+          "text": "E",
+          "start": 21.364,
+          "end": 21.404
+        },
+        {
+          "text": "il",
+          "start": 21.444,
+          "end": 21.504
+        },
+        {
+          "text": "risultato",
+          "start": 21.544,
+          "end": 22.004
+        },
+        {
+          "text": "è",
+          "start": 22.064,
+          "end": 22.104
+        },
+        {
+          "text": "il",
+          "start": 22.104,
+          "end": 22.164
+        },
+        {
+          "text": "vettore",
+          "start": 22.184,
+          "end": 22.524
+        },
+        {
+          "text": "delle",
+          "start": 22.564,
+          "end": 22.724
+        },
+        {
+          "text": "misure.",
+          "start": 22.764,
+          "end": 23.084
+        }
+      ]
+    },
+    {
+      "start": 24.324,
+      "end": 28.105,
+      "text": "Nel pinhole ideale ogni pixel vede una direzione sola.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 24.324,
+          "end": 24.504
+        },
+        {
+          "text": "pinhole",
+          "start": 24.604,
+          "end": 24.924
+        },
+        {
+          "text": "ideale",
+          "start": 24.964,
+          "end": 25.484
+        },
+        {
+          "text": "ogni",
+          "start": 26.044,
+          "end": 26.244
+        },
+        {
+          "text": "pixel",
+          "start": 26.284,
+          "end": 26.665
+        },
+        {
+          "text": "vede",
+          "start": 26.785,
+          "end": 26.985
+        },
+        {
+          "text": "una",
+          "start": 27.185,
+          "end": 27.325
+        },
+        {
+          "text": "direzione",
+          "start": 27.345,
+          "end": 27.765
+        },
+        {
+          "text": "sola.",
+          "start": 27.825,
+          "end": 28.105
+        }
+      ]
+    },
+    {
+      "start": 28.705,
+      "end": 32.386,
+      "text": "Allora la matrice è l'identità, e la misura coincide con il mondo.",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 28.705,
+          "end": 28.985
+        },
+        {
+          "text": "la",
+          "start": 29.105,
+          "end": 29.185
+        },
+        {
+          "text": "matrice",
+          "start": 29.225,
+          "end": 29.545
+        },
+        {
+          "text": "è",
+          "start": 29.605,
+          "end": 29.645
+        },
+        {
+          "text": "l'identità,",
+          "start": 29.665,
+          "end": 30.185
+        },
+        {
+          "text": "e",
+          "start": 30.605,
+          "end": 30.645
+        },
+        {
+          "text": "la",
+          "start": 30.685,
+          "end": 30.745
+        },
+        {
+          "text": "misura",
+          "start": 30.805,
+          "end": 31.085
+        },
+        {
+          "text": "coincide",
+          "start": 31.185,
+          "end": 31.705
+        },
+        {
+          "text": "con",
+          "start": 31.745,
+          "end": 31.885
+        },
+        {
+          "text": "il",
+          "start": 31.925,
+          "end": 32.005
+        },
+        {
+          "text": "mondo.",
+          "start": 32.065,
+          "end": 32.386
+        }
+      ]
+    },
+    {
+      "start": 33.426,
+      "end": 36.046,
+      "text": "Nel pinhole reale il foro è un po' largo.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 33.426,
+          "end": 33.586
+        },
+        {
+          "text": "pinhole",
+          "start": 33.666,
+          "end": 34.026
+        },
+        {
+          "text": "reale",
+          "start": 34.146,
+          "end": 34.586
+        },
+        {
+          "text": "il",
+          "start": 34.786,
+          "end": 34.866
+        },
+        {
+          "text": "foro",
+          "start": 34.926,
+          "end": 35.166
+        },
+        {
+          "text": "è",
+          "start": 35.246,
+          "end": 35.286
+        },
+        {
+          "text": "un",
+          "start": 35.326,
+          "end": 35.406
+        },
+        {
+          "text": "po'",
+          "start": 35.526,
+          "end": 35.606
+        },
+        {
+          "text": "largo.",
+          "start": 35.686,
+          "end": 36.046
+        }
+      ]
+    },
+    {
+      "start": 36.706,
+      "end": 40.907,
+      "text": "Qui ogni pixel prende il sessanta per cento dalla sua direzione e il venti per",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 36.706,
+          "end": 36.826
+        },
+        {
+          "text": "ogni",
+          "start": 37.026,
+          "end": 37.186
+        },
+        {
+          "text": "pixel",
+          "start": 37.226,
+          "end": 37.526
+        },
+        {
+          "text": "prende",
+          "start": 37.586,
+          "end": 37.846
+        },
+        {
+          "text": "il",
+          "start": 37.886,
+          "end": 37.946
+        },
+        {
+          "text": "sessanta",
+          "start": 38.027,
+          "end": 38.507
+        },
+        {
+          "text": "per",
+          "start": 38.547,
+          "end": 38.667
+        },
+        {
+          "text": "cento",
+          "start": 38.727,
+          "end": 39.007
+        },
+        {
+          "text": "dalla",
+          "start": 39.047,
+          "end": 39.207
+        },
+        {
+          "text": "sua",
+          "start": 39.247,
+          "end": 39.367
+        },
+        {
+          "text": "direzione",
+          "start": 39.387,
+          "end": 39.947
+        },
+        {
+          "text": "e",
+          "start": 40.207,
+          "end": 40.247
+        },
+        {
+          "text": "il",
+          "start": 40.307,
+          "end": 40.387
+        },
+        {
+          "text": "venti",
+          "start": 40.467,
+          "end": 40.747
+        },
+        {
+          "text": "per",
+          "start": 40.787,
+          "end": 40.907
+        }
+      ]
+    },
+    {
+      "start": 40.967,
+      "end": 42.287,
+      "text": "cento da ciascuna vicina.",
+      "words": [
+        {
+          "text": "cento",
+          "start": 40.967,
+          "end": 41.247
+        },
+        {
+          "text": "da",
+          "start": 41.367,
+          "end": 41.447
+        },
+        {
+          "text": "ciascuna",
+          "start": 41.487,
+          "end": 41.847
+        },
+        {
+          "text": "vicina.",
+          "start": 41.887,
+          "end": 42.287
+        }
+      ]
+    },
+    {
+      "start": 43.227,
+      "end": 46.428,
+      "text": "Se nel mondo c'è un solo punto luminoso, che vale dieci,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 43.227,
+          "end": 43.287
+        },
+        {
+          "text": "nel",
+          "start": 43.347,
+          "end": 43.467
+        },
+        {
+          "text": "mondo",
+          "start": 43.507,
+          "end": 43.687
+        },
+        {
+          "text": "c'è",
+          "start": 43.747,
+          "end": 43.867
+        },
+        {
+          "text": "un",
+          "start": 43.948,
+          "end": 44.048
+        },
+        {
+          "text": "solo",
+          "start": 44.168,
+          "end": 44.428
+        },
+        {
+          "text": "punto",
+          "start": 44.488,
+          "end": 44.768
+        },
+        {
+          "text": "luminoso,",
+          "start": 44.808,
+          "end": 45.348
+        },
+        {
+          "text": "che",
+          "start": 45.768,
+          "end": 45.828
+        },
+        {
+          "text": "vale",
+          "start": 45.868,
+          "end": 46.048
+        },
+        {
+          "text": "dieci,",
+          "start": 46.088,
+          "end": 46.428
+        }
+      ]
+    },
+    {
+      "start": 47.048,
+      "end": 49.969,
+      "text": "il sensore legge due, sei, due.",
+      "words": [
+        {
+          "text": "il",
+          "start": 47.048,
+          "end": 47.148
+        },
+        {
+          "text": "sensore",
+          "start": 47.208,
+          "end": 47.588
+        },
+        {
+          "text": "legge",
+          "start": 47.628,
+          "end": 47.908
+        },
+        {
+          "text": "due,",
+          "start": 48.248,
+          "end": 48.548
+        },
+        {
+          "text": "sei,",
+          "start": 49.028,
+          "end": 49.288
+        },
+        {
+          "text": "due.",
+          "start": 49.749,
+          "end": 49.969
+        }
+      ]
+    },
+    {
+      "start": 50.829,
+      "end": 51.989,
+      "text": "Il punto si è spalmato.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 50.829,
+          "end": 50.889
+        },
+        {
+          "text": "punto",
+          "start": 50.949,
+          "end": 51.189
+        },
+        {
+          "text": "si",
+          "start": 51.229,
+          "end": 51.289
+        },
+        {
+          "text": "è",
+          "start": 51.329,
+          "end": 51.369
+        },
+        {
+          "text": "spalmato.",
+          "start": 51.429,
+          "end": 51.989
+        }
+      ]
+    },
+    {
+      "start": 53.029,
+      "end": 55.93,
+      "text": "E guarda le righe: sono tutte uguali, solo traslate.",
+      "words": [
+        {
+          "text": "E",
+          "start": 53.029,
+          "end": 53.069
+        },
+        {
+          "text": "guarda",
+          "start": 53.209,
+          "end": 53.449
+        },
+        {
+          "text": "le",
+          "start": 53.489,
+          "end": 53.549
+        },
+        {
+          "text": "righe:",
+          "start": 53.589,
+          "end": 53.809
+        },
+        {
+          "text": "sono",
+          "start": 54.089,
+          "end": 54.249
+        },
+        {
+          "text": "tutte",
+          "start": 54.309,
+          "end": 54.529
+        },
+        {
+          "text": "uguali,",
+          "start": 54.569,
+          "end": 54.929
+        },
+        {
+          "text": "solo",
+          "start": 55.089,
+          "end": 55.289
+        },
+        {
+          "text": "traslate.",
+          "start": 55.409,
+          "end": 55.93
+        }
+      ]
+    },
+    {
+      "start": 56.53,
+      "end": 61.01,
+      "text": "Una matrice fatta così è una convoluzione, il protagonista del capitolo sei.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 56.53,
+          "end": 56.65
+        },
+        {
+          "text": "matrice",
+          "start": 56.69,
+          "end": 57.01
+        },
+        {
+          "text": "fatta",
+          "start": 57.07,
+          "end": 57.33
+        },
+        {
+          "text": "così",
+          "start": 57.41,
+          "end": 57.67
+        },
+        {
+          "text": "è",
+          "start": 57.97,
+          "end": 58.01
+        },
+        {
+          "text": "una",
+          "start": 58.07,
+          "end": 58.19
+        },
+        {
+          "text": "convoluzione,",
+          "start": 58.29,
+          "end": 59.11
+        },
+        {
+          "text": "il",
+          "start": 59.55,
+          "end": 59.63
+        },
+        {
+          "text": "protagonista",
+          "start": 59.65,
+          "end": 60.19
+        },
+        {
+          "text": "del",
+          "start": 60.25,
+          "end": 60.35
+        },
+        {
+          "text": "capitolo",
+          "start": 60.39,
+          "end": 60.77
+        },
+        {
+          "text": "sei.",
+          "start": 60.81,
+          "end": 61.01
+        }
+      ]
+    }
+  ]
+}

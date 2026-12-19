@@ -1,0 +1,765 @@
+{
+  "duration": 49.524,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 1.38,
+      "text": "Seguiamo il viaggio di un fotone.",
+      "words": [
+        {
+          "text": "Seguiamo",
+          "start": 0.06,
+          "end": 0.4
+        },
+        {
+          "text": "il",
+          "start": 0.44,
+          "end": 0.5
+        },
+        {
+          "text": "viaggio",
+          "start": 0.52,
+          "end": 0.78
+        },
+        {
+          "text": "di",
+          "start": 0.8,
+          "end": 0.86
+        },
+        {
+          "text": "un",
+          "start": 0.88,
+          "end": 0.96
+        },
+        {
+          "text": "fotone.",
+          "start": 0.98,
+          "end": 1.38
+        }
+      ]
+    },
+    {
+      "start": 1.84,
+      "end": 5.581,
+      "text": "Si parte dalla scena: sorgenti di luce, superfici, materiali.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 1.84,
+          "end": 1.9
+        },
+        {
+          "text": "parte",
+          "start": 1.96,
+          "end": 2.2
+        },
+        {
+          "text": "dalla",
+          "start": 2.28,
+          "end": 2.44
+        },
+        {
+          "text": "scena:",
+          "start": 2.48,
+          "end": 2.78
+        },
+        {
+          "text": "sorgenti",
+          "start": 3.12,
+          "end": 3.54
+        },
+        {
+          "text": "di",
+          "start": 3.6,
+          "end": 3.66
+        },
+        {
+          "text": "luce,",
+          "start": 3.7,
+          "end": 3.98
+        },
+        {
+          "text": "superfici,",
+          "start": 4.24,
+          "end": 4.82
+        },
+        {
+          "text": "materiali.",
+          "start": 5.081,
+          "end": 5.581
+        }
+      ]
+    },
+    {
+      "start": 6.261,
+      "end": 9.681,
+      "text": "La luce attraversa l'ottica, un foro oppure una lente,",
+      "words": [
+        {
+          "text": "La",
+          "start": 6.261,
+          "end": 6.321
+        },
+        {
+          "text": "luce",
+          "start": 6.361,
+          "end": 6.581
+        },
+        {
+          "text": "attraversa",
+          "start": 6.841,
+          "end": 7.281
+        },
+        {
+          "text": "l'ottica,",
+          "start": 7.301,
+          "end": 7.701
+        },
+        {
+          "text": "un",
+          "start": 8.121,
+          "end": 8.221
+        },
+        {
+          "text": "foro",
+          "start": 8.321,
+          "end": 8.681
+        },
+        {
+          "text": "oppure",
+          "start": 8.921,
+          "end": 9.201
+        },
+        {
+          "text": "una",
+          "start": 9.241,
+          "end": 9.341
+        },
+        {
+          "text": "lente,",
+          "start": 9.381,
+          "end": 9.681
+        }
+      ]
+    },
+    {
+      "start": 10.001,
+      "end": 13.981,
+      "text": "e arriva al sensore, che trasforma fotoni in elettroni e poi in numeri:",
+      "words": [
+        {
+          "text": "e",
+          "start": 10.001,
+          "end": 10.041
+        },
+        {
+          "text": "arriva",
+          "start": 10.061,
+          "end": 10.261
+        },
+        {
+          "text": "al",
+          "start": 10.301,
+          "end": 10.361
+        },
+        {
+          "text": "sensore,",
+          "start": 10.421,
+          "end": 10.981
+        },
+        {
+          "text": "che",
+          "start": 11.261,
+          "end": 11.321
+        },
+        {
+          "text": "trasforma",
+          "start": 11.381,
+          "end": 11.801
+        },
+        {
+          "text": "fotoni",
+          "start": 11.881,
+          "end": 12.281
+        },
+        {
+          "text": "in",
+          "start": 12.501,
+          "end": 12.581
+        },
+        {
+          "text": "elettroni",
+          "start": 12.621,
+          "end": 13.101
+        },
+        {
+          "text": "e",
+          "start": 13.341,
+          "end": 13.381
+        },
+        {
+          "text": "poi",
+          "start": 13.421,
+          "end": 13.541
+        },
+        {
+          "text": "in",
+          "start": 13.561,
+          "end": 13.621
+        },
+        {
+          "text": "numeri:",
+          "start": 13.641,
+          "end": 13.981
+        }
+      ]
+    },
+    {
+      "start": 14.321,
+      "end": 15.682,
+      "text": "una misura per ogni pixel.",
+      "words": [
+        {
+          "text": "una",
+          "start": 14.321,
+          "end": 14.441
+        },
+        {
+          "text": "misura",
+          "start": 14.481,
+          "end": 14.802
+        },
+        {
+          "text": "per",
+          "start": 14.962,
+          "end": 15.062
+        },
+        {
+          "text": "ogni",
+          "start": 15.102,
+          "end": 15.262
+        },
+        {
+          "text": "pixel.",
+          "start": 15.302,
+          "end": 15.682
+        }
+      ]
+    },
+    {
+      "start": 16.262,
+      "end": 19.402,
+      "text": "Poi c'è il processore d'immagine, che interpola i colori,",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 16.262,
+          "end": 16.422
+        },
+        {
+          "text": "c'è",
+          "start": 16.602,
+          "end": 16.702
+        },
+        {
+          "text": "il",
+          "start": 16.762,
+          "end": 16.842
+        },
+        {
+          "text": "processore",
+          "start": 16.902,
+          "end": 17.422
+        },
+        {
+          "text": "d'immagine,",
+          "start": 17.462,
+          "end": 18.022
+        },
+        {
+          "text": "che",
+          "start": 18.342,
+          "end": 18.442
+        },
+        {
+          "text": "interpola",
+          "start": 18.502,
+          "end": 19.002
+        },
+        {
+          "text": "i",
+          "start": 19.002,
+          "end": 19.042
+        },
+        {
+          "text": "colori,",
+          "start": 19.042,
+          "end": 19.402
+        }
+      ]
+    },
+    {
+      "start": 19.662,
+      "end": 21.602,
+      "text": "bilancia il bianco e applica la gamma.",
+      "words": [
+        {
+          "text": "bilancia",
+          "start": 19.662,
+          "end": 20.042
+        },
+        {
+          "text": "il",
+          "start": 20.102,
+          "end": 20.142
+        },
+        {
+          "text": "bianco",
+          "start": 20.202,
+          "end": 20.602
+        },
+        {
+          "text": "e",
+          "start": 20.802,
+          "end": 20.842
+        },
+        {
+          "text": "applica",
+          "start": 20.902,
+          "end": 21.182
+        },
+        {
+          "text": "la",
+          "start": 21.242,
+          "end": 21.282
+        },
+        {
+          "text": "gamma.",
+          "start": 21.322,
+          "end": 21.602
+        }
+      ]
+    },
+    {
+      "start": 22.042,
+      "end": 24.262,
+      "text": "E alla fine ottieni l'immagine RGB che guardi.",
+      "words": [
+        {
+          "text": "E",
+          "start": 22.042,
+          "end": 22.082
+        },
+        {
+          "text": "alla",
+          "start": 22.082,
+          "end": 22.202
+        },
+        {
+          "text": "fine",
+          "start": 22.222,
+          "end": 22.422
+        },
+        {
+          "text": "ottieni",
+          "start": 22.562,
+          "end": 22.802
+        },
+        {
+          "text": "l'immagine",
+          "start": 22.862,
+          "end": 23.262
+        },
+        {
+          "text": "RGB",
+          "start": 23.402,
+          "end": 23.662
+        },
+        {
+          "text": "che",
+          "start": 23.782,
+          "end": 23.862
+        },
+        {
+          "text": "guardi.",
+          "start": 23.922,
+          "end": 24.262
+        }
+      ]
+    },
+    {
+      "start": 25.063,
+      "end": 27.323,
+      "text": "Nei prossimi capitoli la domanda è sempre una sola:",
+      "words": [
+        {
+          "text": "Nei",
+          "start": 25.063,
+          "end": 25.203
+        },
+        {
+          "text": "prossimi",
+          "start": 25.243,
+          "end": 25.543
+        },
+        {
+          "text": "capitoli",
+          "start": 25.583,
+          "end": 25.963
+        },
+        {
+          "text": "la",
+          "start": 26.123,
+          "end": 26.183
+        },
+        {
+          "text": "domanda",
+          "start": 26.223,
+          "end": 26.463
+        },
+        {
+          "text": "è",
+          "start": 26.503,
+          "end": 26.543
+        },
+        {
+          "text": "sempre",
+          "start": 26.583,
+          "end": 26.883
+        },
+        {
+          "text": "una",
+          "start": 26.923,
+          "end": 27.023
+        },
+        {
+          "text": "sola:",
+          "start": 27.063,
+          "end": 27.323
+        }
+      ]
+    },
+    {
+      "start": 27.903,
+      "end": 30.483,
+      "text": "a ogni passaggio, quale informazione si perde?",
+      "words": [
+        {
+          "text": "a",
+          "start": 27.903,
+          "end": 27.943
+        },
+        {
+          "text": "ogni",
+          "start": 28.023,
+          "end": 28.223
+        },
+        {
+          "text": "passaggio,",
+          "start": 28.283,
+          "end": 28.843
+        },
+        {
+          "text": "quale",
+          "start": 29.203,
+          "end": 29.383
+        },
+        {
+          "text": "informazione",
+          "start": 29.423,
+          "end": 30.023
+        },
+        {
+          "text": "si",
+          "start": 30.063,
+          "end": 30.143
+        },
+        {
+          "text": "perde?",
+          "start": 30.163,
+          "end": 30.483
+        }
+      ]
+    },
+    {
+      "start": 31.163,
+      "end": 35.524,
+      "text": "La geometria schiaccia tre dimensioni in due, e confonde dimensione e profondità.",
+      "words": [
+        {
+          "text": "La",
+          "start": 31.163,
+          "end": 31.243
+        },
+        {
+          "text": "geometria",
+          "start": 31.303,
+          "end": 31.823
+        },
+        {
+          "text": "schiaccia",
+          "start": 31.963,
+          "end": 32.323
+        },
+        {
+          "text": "tre",
+          "start": 32.423,
+          "end": 32.543
+        },
+        {
+          "text": "dimensioni",
+          "start": 32.603,
+          "end": 33.083
+        },
+        {
+          "text": "in",
+          "start": 33.103,
+          "end": 33.163
+        },
+        {
+          "text": "due,",
+          "start": 33.183,
+          "end": 33.383
+        },
+        {
+          "text": "e",
+          "start": 33.843,
+          "end": 33.883
+        },
+        {
+          "text": "confonde",
+          "start": 33.943,
+          "end": 34.404
+        },
+        {
+          "text": "dimensione",
+          "start": 34.464,
+          "end": 34.984
+        },
+        {
+          "text": "e",
+          "start": 35.024,
+          "end": 35.064
+        },
+        {
+          "text": "profondità.",
+          "start": 35.064,
+          "end": 35.524
+        }
+      ]
+    },
+    {
+      "start": 36.264,
+      "end": 38.684,
+      "text": "La camera mescola la luce di direzioni diverse.",
+      "words": [
+        {
+          "text": "La",
+          "start": 36.264,
+          "end": 36.324
+        },
+        {
+          "text": "camera",
+          "start": 36.364,
+          "end": 36.644
+        },
+        {
+          "text": "mescola",
+          "start": 36.884,
+          "end": 37.284
+        },
+        {
+          "text": "la",
+          "start": 37.344,
+          "end": 37.384
+        },
+        {
+          "text": "luce",
+          "start": 37.424,
+          "end": 37.644
+        },
+        {
+          "text": "di",
+          "start": 37.704,
+          "end": 37.764
+        },
+        {
+          "text": "direzioni",
+          "start": 37.804,
+          "end": 38.224
+        },
+        {
+          "text": "diverse.",
+          "start": 38.244,
+          "end": 38.684
+        }
+      ]
+    },
+    {
+      "start": 39.244,
+      "end": 42.384,
+      "text": "Il colore comprime uno spettro continuo in tre soli numeri.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 39.244,
+          "end": 39.344
+        },
+        {
+          "text": "colore",
+          "start": 39.404,
+          "end": 39.724
+        },
+        {
+          "text": "comprime",
+          "start": 39.844,
+          "end": 40.244
+        },
+        {
+          "text": "uno",
+          "start": 40.284,
+          "end": 40.384
+        },
+        {
+          "text": "spettro",
+          "start": 40.424,
+          "end": 40.764
+        },
+        {
+          "text": "continuo",
+          "start": 40.804,
+          "end": 41.324
+        },
+        {
+          "text": "in",
+          "start": 41.484,
+          "end": 41.564
+        },
+        {
+          "text": "tre",
+          "start": 41.644,
+          "end": 41.764
+        },
+        {
+          "text": "soli",
+          "start": 41.864,
+          "end": 42.064
+        },
+        {
+          "text": "numeri.",
+          "start": 42.104,
+          "end": 42.384
+        }
+      ]
+    },
+    {
+      "start": 42.884,
+      "end": 46.225,
+      "text": "Sapere che cosa si perde è il primo passo per recuperarlo.",
+      "words": [
+        {
+          "text": "Sapere",
+          "start": 42.884,
+          "end": 43.144
+        },
+        {
+          "text": "che",
+          "start": 43.304,
+          "end": 43.384
+        },
+        {
+          "text": "cosa",
+          "start": 43.504,
+          "end": 43.724
+        },
+        {
+          "text": "si",
+          "start": 43.764,
+          "end": 43.844
+        },
+        {
+          "text": "perde",
+          "start": 43.884,
+          "end": 44.205
+        },
+        {
+          "text": "è",
+          "start": 44.425,
+          "end": 44.465
+        },
+        {
+          "text": "il",
+          "start": 44.545,
+          "end": 44.645
+        },
+        {
+          "text": "primo",
+          "start": 44.745,
+          "end": 45.045
+        },
+        {
+          "text": "passo",
+          "start": 45.105,
+          "end": 45.425
+        },
+        {
+          "text": "per",
+          "start": 45.505,
+          "end": 45.625
+        },
+        {
+          "text": "recuperarlo.",
+          "start": 45.665,
+          "end": 46.225
+        }
+      ]
+    },
+    {
+      "start": 46.845,
+      "end": 48.985,
+      "text": "Cominciamo dalla luce che rimbalza su una superficie.",
+      "words": [
+        {
+          "text": "Cominciamo",
+          "start": 46.845,
+          "end": 47.205
+        },
+        {
+          "text": "dalla",
+          "start": 47.245,
+          "end": 47.425
+        },
+        {
+          "text": "luce",
+          "start": 47.465,
+          "end": 47.645
+        },
+        {
+          "text": "che",
+          "start": 47.685,
+          "end": 47.765
+        },
+        {
+          "text": "rimbalza",
+          "start": 47.825,
+          "end": 48.205
+        },
+        {
+          "text": "su",
+          "start": 48.265,
+          "end": 48.325
+        },
+        {
+          "text": "una",
+          "start": 48.365,
+          "end": 48.465
+        },
+        {
+          "text": "superficie.",
+          "start": 48.505,
+          "end": 48.985
+        }
+      ]
+    }
+  ]
+}

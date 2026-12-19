@@ -1,0 +1,839 @@
+{
+  "duration": 53.476,
+  "segments": [
+    {
+      "start": 0.447,
+      "end": 3.328,
+      "text": "Ci sono alcune trasformate che conviene sapere a memoria.",
+      "words": [
+        {
+          "text": "Ci",
+          "start": 0.447,
+          "end": 0.527
+        },
+        {
+          "text": "sono",
+          "start": 0.567,
+          "end": 0.707
+        },
+        {
+          "text": "alcune",
+          "start": 0.727,
+          "end": 1.027
+        },
+        {
+          "text": "trasformate",
+          "start": 1.067,
+          "end": 1.688
+        },
+        {
+          "text": "che",
+          "start": 1.728,
+          "end": 1.808
+        },
+        {
+          "text": "conviene",
+          "start": 1.908,
+          "end": 2.528
+        },
+        {
+          "text": "sapere",
+          "start": 2.588,
+          "end": 2.868
+        },
+        {
+          "text": "a",
+          "start": 2.908,
+          "end": 2.948
+        },
+        {
+          "text": "memoria.",
+          "start": 2.968,
+          "end": 3.328
+        }
+      ]
+    },
+    {
+      "start": 4.348,
+      "end": 6.608,
+      "text": "Un segnale costante ha solo la frequenza zero.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 4.348,
+          "end": 4.428
+        },
+        {
+          "text": "segnale",
+          "start": 4.468,
+          "end": 4.748
+        },
+        {
+          "text": "costante",
+          "start": 4.768,
+          "end": 5.208
+        },
+        {
+          "text": "ha",
+          "start": 5.348,
+          "end": 5.408
+        },
+        {
+          "text": "solo",
+          "start": 5.548,
+          "end": 5.748
+        },
+        {
+          "text": "la",
+          "start": 5.808,
+          "end": 5.868
+        },
+        {
+          "text": "frequenza",
+          "start": 5.888,
+          "end": 6.268
+        },
+        {
+          "text": "zero.",
+          "start": 6.368,
+          "end": 6.608
+        }
+      ]
+    },
+    {
+      "start": 7.168,
+      "end": 8.689,
+      "text": "Non varia, quindi non c'è altro.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 7.168,
+          "end": 7.288
+        },
+        {
+          "text": "varia,",
+          "start": 7.328,
+          "end": 7.629
+        },
+        {
+          "text": "quindi",
+          "start": 7.809,
+          "end": 8.069
+        },
+        {
+          "text": "non",
+          "start": 8.149,
+          "end": 8.269
+        },
+        {
+          "text": "c'è",
+          "start": 8.289,
+          "end": 8.389
+        },
+        {
+          "text": "altro.",
+          "start": 8.449,
+          "end": 8.689
+        }
+      ]
+    },
+    {
+      "start": 9.589,
+      "end": 13.81,
+      "text": "Un impulso è l'opposto: contiene tutte le frequenze, con la stessa ampiezza.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 9.589,
+          "end": 9.669
+        },
+        {
+          "text": "impulso",
+          "start": 9.689,
+          "end": 10.049
+        },
+        {
+          "text": "è",
+          "start": 10.109,
+          "end": 10.149
+        },
+        {
+          "text": "l'opposto:",
+          "start": 10.169,
+          "end": 10.629
+        },
+        {
+          "text": "contiene",
+          "start": 11.029,
+          "end": 11.369
+        },
+        {
+          "text": "tutte",
+          "start": 11.489,
+          "end": 11.829
+        },
+        {
+          "text": "le",
+          "start": 11.869,
+          "end": 11.949
+        },
+        {
+          "text": "frequenze,",
+          "start": 11.969,
+          "end": 12.449
+        },
+        {
+          "text": "con",
+          "start": 12.689,
+          "end": 12.809
+        },
+        {
+          "text": "la",
+          "start": 12.849,
+          "end": 12.929
+        },
+        {
+          "text": "stessa",
+          "start": 12.989,
+          "end": 13.329
+        },
+        {
+          "text": "ampiezza.",
+          "start": 13.389,
+          "end": 13.81
+        }
+      ]
+    },
+    {
+      "start": 14.67,
+      "end": 18.03,
+      "text": "Se sposti l'impulso di un posto, le ampiezze restano tutte uno,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 14.67,
+          "end": 14.75
+        },
+        {
+          "text": "sposti",
+          "start": 14.81,
+          "end": 15.09
+        },
+        {
+          "text": "l'impulso",
+          "start": 15.15,
+          "end": 15.57
+        },
+        {
+          "text": "di",
+          "start": 15.59,
+          "end": 15.65
+        },
+        {
+          "text": "un",
+          "start": 15.67,
+          "end": 15.75
+        },
+        {
+          "text": "posto,",
+          "start": 15.81,
+          "end": 16.13
+        },
+        {
+          "text": "le",
+          "start": 16.57,
+          "end": 16.63
+        },
+        {
+          "text": "ampiezze",
+          "start": 16.69,
+          "end": 17.03
+        },
+        {
+          "text": "restano",
+          "start": 17.07,
+          "end": 17.37
+        },
+        {
+          "text": "tutte",
+          "start": 17.45,
+          "end": 17.75
+        },
+        {
+          "text": "uno,",
+          "start": 17.87,
+          "end": 18.03
+        }
+      ]
+    },
+    {
+      "start": 18.31,
+      "end": 19.17,
+      "text": "ma le fasi ruotano.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 18.31,
+          "end": 18.37
+        },
+        {
+          "text": "le",
+          "start": 18.43,
+          "end": 18.47
+        },
+        {
+          "text": "fasi",
+          "start": 18.51,
+          "end": 18.73
+        },
+        {
+          "text": "ruotano.",
+          "start": 18.77,
+          "end": 19.17
+        }
+      ]
+    },
+    {
+      "start": 20.571,
+      "end": 24.511,
+      "text": "Un coseno puro dà due picchi, alla sua frequenza e a quella opposta.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 20.571,
+          "end": 20.651
+        },
+        {
+          "text": "coseno",
+          "start": 20.691,
+          "end": 20.991
+        },
+        {
+          "text": "puro",
+          "start": 21.051,
+          "end": 21.251
+        },
+        {
+          "text": "dà",
+          "start": 21.471,
+          "end": 21.531
+        },
+        {
+          "text": "due",
+          "start": 21.591,
+          "end": 21.711
+        },
+        {
+          "text": "picchi,",
+          "start": 21.751,
+          "end": 22.051
+        },
+        {
+          "text": "alla",
+          "start": 22.591,
+          "end": 22.731
+        },
+        {
+          "text": "sua",
+          "start": 22.771,
+          "end": 22.891
+        },
+        {
+          "text": "frequenza",
+          "start": 22.931,
+          "end": 23.391
+        },
+        {
+          "text": "e",
+          "start": 23.771,
+          "end": 23.811
+        },
+        {
+          "text": "a",
+          "start": 23.851,
+          "end": 23.891
+        },
+        {
+          "text": "quella",
+          "start": 23.931,
+          "end": 24.111
+        },
+        {
+          "text": "opposta.",
+          "start": 24.151,
+          "end": 24.511
+        }
+      ]
+    },
+    {
+      "start": 25.331,
+      "end": 29.052,
+      "text": "Il seno dà gli stessi due picchi, ma immaginari e di segno opposto,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 25.331,
+          "end": 25.431
+        },
+        {
+          "text": "seno",
+          "start": 25.491,
+          "end": 25.712
+        },
+        {
+          "text": "dà",
+          "start": 25.912,
+          "end": 25.972
+        },
+        {
+          "text": "gli",
+          "start": 25.992,
+          "end": 26.152
+        },
+        {
+          "text": "stessi",
+          "start": 26.212,
+          "end": 26.492
+        },
+        {
+          "text": "due",
+          "start": 26.552,
+          "end": 26.652
+        },
+        {
+          "text": "picchi,",
+          "start": 26.692,
+          "end": 26.972
+        },
+        {
+          "text": "ma",
+          "start": 27.192,
+          "end": 27.252
+        },
+        {
+          "text": "immaginari",
+          "start": 27.372,
+          "end": 27.992
+        },
+        {
+          "text": "e",
+          "start": 28.252,
+          "end": 28.292
+        },
+        {
+          "text": "di",
+          "start": 28.332,
+          "end": 28.392
+        },
+        {
+          "text": "segno",
+          "start": 28.452,
+          "end": 28.632
+        },
+        {
+          "text": "opposto,",
+          "start": 28.672,
+          "end": 29.052
+        }
+      ]
+    },
+    {
+      "start": 29.492,
+      "end": 31.472,
+      "text": "perché è un coseno sfasato di novanta gradi.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 29.492,
+          "end": 29.692
+        },
+        {
+          "text": "è",
+          "start": 29.712,
+          "end": 29.752
+        },
+        {
+          "text": "un",
+          "start": 29.752,
+          "end": 29.812
+        },
+        {
+          "text": "coseno",
+          "start": 29.852,
+          "end": 30.152
+        },
+        {
+          "text": "sfasato",
+          "start": 30.212,
+          "end": 30.612
+        },
+        {
+          "text": "di",
+          "start": 30.692,
+          "end": 30.752
+        },
+        {
+          "text": "novanta",
+          "start": 30.812,
+          "end": 31.152
+        },
+        {
+          "text": "gradi.",
+          "start": 31.192,
+          "end": 31.472
+        }
+      ]
+    },
+    {
+      "start": 32.513,
+      "end": 34.833,
+      "text": "Il caso dell'impulso spostato vale in generale.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 32.513,
+          "end": 32.613
+        },
+        {
+          "text": "caso",
+          "start": 32.673,
+          "end": 32.873
+        },
+        {
+          "text": "dell'impulso",
+          "start": 32.913,
+          "end": 33.413
+        },
+        {
+          "text": "spostato",
+          "start": 33.473,
+          "end": 33.913
+        },
+        {
+          "text": "vale",
+          "start": 34.093,
+          "end": 34.273
+        },
+        {
+          "text": "in",
+          "start": 34.313,
+          "end": 34.373
+        },
+        {
+          "text": "generale.",
+          "start": 34.393,
+          "end": 34.833
+        }
+      ]
+    },
+    {
+      "start": 35.313,
+      "end": 36.393,
+      "text": "È il teorema dello shift:",
+      "words": [
+        {
+          "text": "È",
+          "start": 35.313,
+          "end": 35.353
+        },
+        {
+          "text": "il",
+          "start": 35.413,
+          "end": 35.473
+        },
+        {
+          "text": "teorema",
+          "start": 35.513,
+          "end": 35.833
+        },
+        {
+          "text": "dello",
+          "start": 35.873,
+          "end": 36.053
+        },
+        {
+          "text": "shift:",
+          "start": 36.093,
+          "end": 36.393
+        }
+      ]
+    },
+    {
+      "start": 37.013,
+      "end": 40.214,
+      "text": "traslare un segnale moltiplica ogni frequenza per una fase,",
+      "words": [
+        {
+          "text": "traslare",
+          "start": 37.013,
+          "end": 37.453
+        },
+        {
+          "text": "un",
+          "start": 37.513,
+          "end": 37.593
+        },
+        {
+          "text": "segnale",
+          "start": 37.633,
+          "end": 38.034
+        },
+        {
+          "text": "moltiplica",
+          "start": 38.174,
+          "end": 38.674
+        },
+        {
+          "text": "ogni",
+          "start": 38.774,
+          "end": 38.994
+        },
+        {
+          "text": "frequenza",
+          "start": 39.074,
+          "end": 39.574
+        },
+        {
+          "text": "per",
+          "start": 39.634,
+          "end": 39.734
+        },
+        {
+          "text": "una",
+          "start": 39.774,
+          "end": 39.874
+        },
+        {
+          "text": "fase,",
+          "start": 39.914,
+          "end": 40.214
+        }
+      ]
+    },
+    {
+      "start": 40.574,
+      "end": 41.934,
+      "text": "e non tocca mai l'ampiezza.",
+      "words": [
+        {
+          "text": "e",
+          "start": 40.574,
+          "end": 40.614
+        },
+        {
+          "text": "non",
+          "start": 40.674,
+          "end": 40.794
+        },
+        {
+          "text": "tocca",
+          "start": 40.834,
+          "end": 41.074
+        },
+        {
+          "text": "mai",
+          "start": 41.234,
+          "end": 41.394
+        },
+        {
+          "text": "l'ampiezza.",
+          "start": 41.454,
+          "end": 41.934
+        }
+      ]
+    },
+    {
+      "start": 42.654,
+      "end": 44.035,
+      "text": "E c'è uno schema da portarsi dietro.",
+      "words": [
+        {
+          "text": "E",
+          "start": 42.654,
+          "end": 42.694
+        },
+        {
+          "text": "c'è",
+          "start": 42.714,
+          "end": 42.794
+        },
+        {
+          "text": "uno",
+          "start": 42.834,
+          "end": 42.934
+        },
+        {
+          "text": "schema",
+          "start": 42.974,
+          "end": 43.214
+        },
+        {
+          "text": "da",
+          "start": 43.254,
+          "end": 43.314
+        },
+        {
+          "text": "portarsi",
+          "start": 43.354,
+          "end": 43.714
+        },
+        {
+          "text": "dietro.",
+          "start": 43.754,
+          "end": 44.035
+        }
+      ]
+    },
+    {
+      "start": 44.575,
+      "end": 47.995,
+      "text": "Più un segnale è stretto nello spazio, più è largo in frequenza.",
+      "words": [
+        {
+          "text": "Più",
+          "start": 44.575,
+          "end": 44.675
+        },
+        {
+          "text": "un",
+          "start": 44.755,
+          "end": 44.835
+        },
+        {
+          "text": "segnale",
+          "start": 44.895,
+          "end": 45.235
+        },
+        {
+          "text": "è",
+          "start": 45.275,
+          "end": 45.315
+        },
+        {
+          "text": "stretto",
+          "start": 45.375,
+          "end": 45.755
+        },
+        {
+          "text": "nello",
+          "start": 45.795,
+          "end": 45.995
+        },
+        {
+          "text": "spazio,",
+          "start": 46.055,
+          "end": 46.495
+        },
+        {
+          "text": "più",
+          "start": 46.795,
+          "end": 46.895
+        },
+        {
+          "text": "è",
+          "start": 46.955,
+          "end": 46.995
+        },
+        {
+          "text": "largo",
+          "start": 47.075,
+          "end": 47.355
+        },
+        {
+          "text": "in",
+          "start": 47.415,
+          "end": 47.475
+        },
+        {
+          "text": "frequenza.",
+          "start": 47.515,
+          "end": 47.995
+        }
+      ]
+    },
+    {
+      "start": 48.595,
+      "end": 49.735,
+      "text": "L'impulso è il caso estremo.",
+      "words": [
+        {
+          "text": "L'impulso",
+          "start": 48.595,
+          "end": 48.995
+        },
+        {
+          "text": "è",
+          "start": 49.055,
+          "end": 49.095
+        },
+        {
+          "text": "il",
+          "start": 49.095,
+          "end": 49.155
+        },
+        {
+          "text": "caso",
+          "start": 49.175,
+          "end": 49.355
+        },
+        {
+          "text": "estremo.",
+          "start": 49.395,
+          "end": 49.735
+        }
+      ]
+    },
+    {
+      "start": 50.156,
+      "end": 52.976,
+      "text": "Lo ritroveremo uguale con la gaussiana, nel capitolo nove.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 50.156,
+          "end": 50.236
+        },
+        {
+          "text": "ritroveremo",
+          "start": 50.276,
+          "end": 50.756
+        },
+        {
+          "text": "uguale",
+          "start": 50.836,
+          "end": 51.176
+        },
+        {
+          "text": "con",
+          "start": 51.216,
+          "end": 51.316
+        },
+        {
+          "text": "la",
+          "start": 51.356,
+          "end": 51.416
+        },
+        {
+          "text": "gaussiana,",
+          "start": 51.436,
+          "end": 51.956
+        },
+        {
+          "text": "nel",
+          "start": 52.196,
+          "end": 52.316
+        },
+        {
+          "text": "capitolo",
+          "start": 52.356,
+          "end": 52.736
+        },
+        {
+          "text": "nove.",
+          "start": 52.796,
+          "end": 52.976
+        }
+      ]
+    }
+  ]
+}

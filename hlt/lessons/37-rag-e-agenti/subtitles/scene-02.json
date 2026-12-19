@@ -1,0 +1,748 @@
+{
+  "duration": 50.058,
+  "segments": [
+    {
+      "start": 0.571,
+      "end": 3.812,
+      "text": "Non è magia, e quando sbaglia conviene sapere dove guardare.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 0.571,
+          "end": 0.672
+        },
+        {
+          "text": "è",
+          "start": 0.712,
+          "end": 0.752
+        },
+        {
+          "text": "magia,",
+          "start": 0.772,
+          "end": 1.112
+        },
+        {
+          "text": "e",
+          "start": 1.512,
+          "end": 1.552
+        },
+        {
+          "text": "quando",
+          "start": 1.612,
+          "end": 1.832
+        },
+        {
+          "text": "sbaglia",
+          "start": 1.872,
+          "end": 2.252
+        },
+        {
+          "text": "conviene",
+          "start": 2.412,
+          "end": 2.712
+        },
+        {
+          "text": "sapere",
+          "start": 2.772,
+          "end": 3.052
+        },
+        {
+          "text": "dove",
+          "start": 3.132,
+          "end": 3.312
+        },
+        {
+          "text": "guardare.",
+          "start": 3.352,
+          "end": 3.812
+        }
+      ]
+    },
+    {
+      "start": 4.532,
+      "end": 7.572,
+      "text": "Primo guasto: il brano giusto non è fra quelli trovati.",
+      "words": [
+        {
+          "text": "Primo",
+          "start": 4.532,
+          "end": 4.752
+        },
+        {
+          "text": "guasto:",
+          "start": 4.792,
+          "end": 5.132
+        },
+        {
+          "text": "il",
+          "start": 5.772,
+          "end": 5.852
+        },
+        {
+          "text": "brano",
+          "start": 5.892,
+          "end": 6.112
+        },
+        {
+          "text": "giusto",
+          "start": 6.172,
+          "end": 6.452
+        },
+        {
+          "text": "non",
+          "start": 6.592,
+          "end": 6.712
+        },
+        {
+          "text": "è",
+          "start": 6.732,
+          "end": 6.772
+        },
+        {
+          "text": "fra",
+          "start": 6.792,
+          "end": 6.892
+        },
+        {
+          "text": "quelli",
+          "start": 6.952,
+          "end": 7.152
+        },
+        {
+          "text": "trovati.",
+          "start": 7.192,
+          "end": 7.572
+        }
+      ]
+    },
+    {
+      "start": 8.392,
+      "end": 11.373,
+      "text": "Il modello allora risponde a memoria, e siamo da capo.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 8.392,
+          "end": 8.472
+        },
+        {
+          "text": "modello",
+          "start": 8.512,
+          "end": 8.813
+        },
+        {
+          "text": "allora",
+          "start": 8.953,
+          "end": 9.193
+        },
+        {
+          "text": "risponde",
+          "start": 9.353,
+          "end": 9.733
+        },
+        {
+          "text": "a",
+          "start": 9.773,
+          "end": 9.813
+        },
+        {
+          "text": "memoria,",
+          "start": 9.853,
+          "end": 10.293
+        },
+        {
+          "text": "e",
+          "start": 10.733,
+          "end": 10.773
+        },
+        {
+          "text": "siamo",
+          "start": 10.813,
+          "end": 10.993
+        },
+        {
+          "text": "da",
+          "start": 11.033,
+          "end": 11.093
+        },
+        {
+          "text": "capo.",
+          "start": 11.133,
+          "end": 11.373
+        }
+      ]
+    },
+    {
+      "start": 12.033,
+      "end": 14.813,
+      "text": "È un problema del motore di ricerca, e lo vedi dalla recall.",
+      "words": [
+        {
+          "text": "È",
+          "start": 12.033,
+          "end": 12.073
+        },
+        {
+          "text": "un",
+          "start": 12.093,
+          "end": 12.153
+        },
+        {
+          "text": "problema",
+          "start": 12.173,
+          "end": 12.473
+        },
+        {
+          "text": "del",
+          "start": 12.513,
+          "end": 12.613
+        },
+        {
+          "text": "motore",
+          "start": 12.633,
+          "end": 12.873
+        },
+        {
+          "text": "di",
+          "start": 12.913,
+          "end": 12.973
+        },
+        {
+          "text": "ricerca,",
+          "start": 13.013,
+          "end": 13.433
+        },
+        {
+          "text": "e",
+          "start": 13.813,
+          "end": 13.853
+        },
+        {
+          "text": "lo",
+          "start": 13.953,
+          "end": 14.013
+        },
+        {
+          "text": "vedi",
+          "start": 14.033,
+          "end": 14.213
+        },
+        {
+          "text": "dalla",
+          "start": 14.253,
+          "end": 14.433
+        },
+        {
+          "text": "recall.",
+          "start": 14.493,
+          "end": 14.813
+        }
+      ]
+    },
+    {
+      "start": 15.813,
+      "end": 17.314,
+      "text": "Secondo: il brano c'è,",
+      "words": [
+        {
+          "text": "Secondo:",
+          "start": 15.813,
+          "end": 16.173
+        },
+        {
+          "text": "il",
+          "start": 16.814,
+          "end": 16.894
+        },
+        {
+          "text": "brano",
+          "start": 16.914,
+          "end": 17.134
+        },
+        {
+          "text": "c'è,",
+          "start": 17.214,
+          "end": 17.314
+        }
+      ]
+    },
+    {
+      "start": 17.874,
+      "end": 19.174,
+      "text": "ma il modello non lo segue.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 17.874,
+          "end": 17.914
+        },
+        {
+          "text": "il",
+          "start": 17.974,
+          "end": 18.034
+        },
+        {
+          "text": "modello",
+          "start": 18.074,
+          "end": 18.374
+        },
+        {
+          "text": "non",
+          "start": 18.554,
+          "end": 18.674
+        },
+        {
+          "text": "lo",
+          "start": 18.714,
+          "end": 18.774
+        },
+        {
+          "text": "segue.",
+          "start": 18.874,
+          "end": 19.174
+        }
+      ]
+    },
+    {
+      "start": 19.914,
+      "end": 23.854,
+      "text": "Qui aiutano le citazioni, perché puoi controllare se la fonte dice davvero così.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 19.914,
+          "end": 20.014
+        },
+        {
+          "text": "aiutano",
+          "start": 20.094,
+          "end": 20.454
+        },
+        {
+          "text": "le",
+          "start": 20.494,
+          "end": 20.554
+        },
+        {
+          "text": "citazioni,",
+          "start": 20.574,
+          "end": 21.114
+        },
+        {
+          "text": "perché",
+          "start": 21.334,
+          "end": 21.534
+        },
+        {
+          "text": "puoi",
+          "start": 21.574,
+          "end": 21.734
+        },
+        {
+          "text": "controllare",
+          "start": 21.814,
+          "end": 22.454
+        },
+        {
+          "text": "se",
+          "start": 22.494,
+          "end": 22.554
+        },
+        {
+          "text": "la",
+          "start": 22.614,
+          "end": 22.654
+        },
+        {
+          "text": "fonte",
+          "start": 22.674,
+          "end": 22.914
+        },
+        {
+          "text": "dice",
+          "start": 22.974,
+          "end": 23.174
+        },
+        {
+          "text": "davvero",
+          "start": 23.234,
+          "end": 23.574
+        },
+        {
+          "text": "così.",
+          "start": 23.634,
+          "end": 23.854
+        }
+      ]
+    },
+    {
+      "start": 25.095,
+      "end": 28.335,
+      "text": "Terzo: ne hai messi troppi, e quello buono si perde nel mucchio.",
+      "words": [
+        {
+          "text": "Terzo:",
+          "start": 25.095,
+          "end": 25.395
+        },
+        {
+          "text": "ne",
+          "start": 25.735,
+          "end": 25.795
+        },
+        {
+          "text": "hai",
+          "start": 25.795,
+          "end": 25.855
+        },
+        {
+          "text": "messi",
+          "start": 25.895,
+          "end": 26.135
+        },
+        {
+          "text": "troppi,",
+          "start": 26.175,
+          "end": 26.495
+        },
+        {
+          "text": "e",
+          "start": 26.955,
+          "end": 26.995
+        },
+        {
+          "text": "quello",
+          "start": 27.035,
+          "end": 27.215
+        },
+        {
+          "text": "buono",
+          "start": 27.255,
+          "end": 27.455
+        },
+        {
+          "text": "si",
+          "start": 27.515,
+          "end": 27.575
+        },
+        {
+          "text": "perde",
+          "start": 27.615,
+          "end": 27.835
+        },
+        {
+          "text": "nel",
+          "start": 27.895,
+          "end": 27.995
+        },
+        {
+          "text": "mucchio.",
+          "start": 28.035,
+          "end": 28.335
+        }
+      ]
+    },
+    {
+      "start": 29.895,
+      "end": 32.535,
+      "text": "La lezione pratica è valutare i due pezzi separatamente.",
+      "words": [
+        {
+          "text": "La",
+          "start": 29.895,
+          "end": 29.955
+        },
+        {
+          "text": "lezione",
+          "start": 29.995,
+          "end": 30.295
+        },
+        {
+          "text": "pratica",
+          "start": 30.315,
+          "end": 30.635
+        },
+        {
+          "text": "è",
+          "start": 30.755,
+          "end": 30.795
+        },
+        {
+          "text": "valutare",
+          "start": 30.875,
+          "end": 31.235
+        },
+        {
+          "text": "i",
+          "start": 31.275,
+          "end": 31.315
+        },
+        {
+          "text": "due",
+          "start": 31.315,
+          "end": 31.415
+        },
+        {
+          "text": "pezzi",
+          "start": 31.455,
+          "end": 31.695
+        },
+        {
+          "text": "separatamente.",
+          "start": 31.795,
+          "end": 32.535
+        }
+      ]
+    },
+    {
+      "start": 33.096,
+      "end": 36.996,
+      "text": "Altrimenti passi la settimana a ritoccare il prompt, quando il problema era la ricerca.",
+      "words": [
+        {
+          "text": "Altrimenti",
+          "start": 33.096,
+          "end": 33.556
+        },
+        {
+          "text": "passi",
+          "start": 33.576,
+          "end": 33.776
+        },
+        {
+          "text": "la",
+          "start": 33.836,
+          "end": 33.876
+        },
+        {
+          "text": "settimana",
+          "start": 33.916,
+          "end": 34.276
+        },
+        {
+          "text": "a",
+          "start": 34.316,
+          "end": 34.356
+        },
+        {
+          "text": "ritoccare",
+          "start": 34.396,
+          "end": 34.756
+        },
+        {
+          "text": "il",
+          "start": 34.776,
+          "end": 34.836
+        },
+        {
+          "text": "prompt,",
+          "start": 34.856,
+          "end": 35.156
+        },
+        {
+          "text": "quando",
+          "start": 35.496,
+          "end": 35.676
+        },
+        {
+          "text": "il",
+          "start": 35.716,
+          "end": 35.776
+        },
+        {
+          "text": "problema",
+          "start": 35.796,
+          "end": 36.176
+        },
+        {
+          "text": "era",
+          "start": 36.296,
+          "end": 36.436
+        },
+        {
+          "text": "la",
+          "start": 36.496,
+          "end": 36.536
+        },
+        {
+          "text": "ricerca.",
+          "start": 36.576,
+          "end": 36.996
+        }
+      ]
+    },
+    {
+      "start": 38.036,
+      "end": 40.757,
+      "text": "E l'idea di fondo resta quella del capitolo trentatré.",
+      "words": [
+        {
+          "text": "E",
+          "start": 38.036,
+          "end": 38.076
+        },
+        {
+          "text": "l'idea",
+          "start": 38.116,
+          "end": 38.356
+        },
+        {
+          "text": "di",
+          "start": 38.376,
+          "end": 38.436
+        },
+        {
+          "text": "fondo",
+          "start": 38.496,
+          "end": 38.856
+        },
+        {
+          "text": "resta",
+          "start": 39.096,
+          "end": 39.296
+        },
+        {
+          "text": "quella",
+          "start": 39.336,
+          "end": 39.556
+        },
+        {
+          "text": "del",
+          "start": 39.596,
+          "end": 39.716
+        },
+        {
+          "text": "capitolo",
+          "start": 39.756,
+          "end": 40.176
+        },
+        {
+          "text": "trentatré.",
+          "start": 40.256,
+          "end": 40.757
+        }
+      ]
+    },
+    {
+      "start": 41.537,
+      "end": 43.097,
+      "text": "I parametri sono un ricordo.",
+      "words": [
+        {
+          "text": "I",
+          "start": 41.537,
+          "end": 41.577
+        },
+        {
+          "text": "parametri",
+          "start": 41.617,
+          "end": 42.077
+        },
+        {
+          "text": "sono",
+          "start": 42.277,
+          "end": 42.437
+        },
+        {
+          "text": "un",
+          "start": 42.477,
+          "end": 42.557
+        },
+        {
+          "text": "ricordo.",
+          "start": 42.617,
+          "end": 43.097
+        }
+      ]
+    },
+    {
+      "start": 43.877,
+      "end": 46.277,
+      "text": "Il contesto è il testo davanti agli occhi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 43.877,
+          "end": 43.957
+        },
+        {
+          "text": "contesto",
+          "start": 44.017,
+          "end": 44.577
+        },
+        {
+          "text": "è",
+          "start": 44.717,
+          "end": 44.757
+        },
+        {
+          "text": "il",
+          "start": 44.797,
+          "end": 44.877
+        },
+        {
+          "text": "testo",
+          "start": 44.957,
+          "end": 45.297
+        },
+        {
+          "text": "davanti",
+          "start": 45.397,
+          "end": 45.777
+        },
+        {
+          "text": "agli",
+          "start": 45.817,
+          "end": 45.977
+        },
+        {
+          "text": "occhi.",
+          "start": 46.037,
+          "end": 46.277
+        }
+      ]
+    },
+    {
+      "start": 47.117,
+      "end": 49.558,
+      "text": "Se vuoi precisione, non affidarti al ricordo.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 47.117,
+          "end": 47.177
+        },
+        {
+          "text": "vuoi",
+          "start": 47.217,
+          "end": 47.357
+        },
+        {
+          "text": "precisione,",
+          "start": 47.397,
+          "end": 47.957
+        },
+        {
+          "text": "non",
+          "start": 48.457,
+          "end": 48.578
+        },
+        {
+          "text": "affidarti",
+          "start": 48.598,
+          "end": 49.058
+        },
+        {
+          "text": "al",
+          "start": 49.098,
+          "end": 49.158
+        },
+        {
+          "text": "ricordo.",
+          "start": 49.178,
+          "end": 49.558
+        }
+      ]
+    }
+  ]
+}

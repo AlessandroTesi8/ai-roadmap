@@ -1,0 +1,822 @@
+{
+  "duration": 55.86,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 2.981,
+      "text": "Partiamo dalla versione più semplice, in tre mosse.",
+      "words": [
+        {
+          "text": "Partiamo",
+          "start": 0.02,
+          "end": 0.4
+        },
+        {
+          "text": "dalla",
+          "start": 0.56,
+          "end": 0.76
+        },
+        {
+          "text": "versione",
+          "start": 0.8,
+          "end": 1.16
+        },
+        {
+          "text": "più",
+          "start": 1.22,
+          "end": 1.3
+        },
+        {
+          "text": "semplice,",
+          "start": 1.401,
+          "end": 1.901
+        },
+        {
+          "text": "in",
+          "start": 2.241,
+          "end": 2.321
+        },
+        {
+          "text": "tre",
+          "start": 2.401,
+          "end": 2.521
+        },
+        {
+          "text": "mosse.",
+          "start": 2.621,
+          "end": 2.981
+        }
+      ]
+    },
+    {
+      "start": 3.701,
+      "end": 7.083,
+      "text": "Primo, confronta il token attuale con ciascuno dei precedenti,",
+      "words": [
+        {
+          "text": "Primo,",
+          "start": 3.701,
+          "end": 3.961
+        },
+        {
+          "text": "confronta",
+          "start": 4.342,
+          "end": 4.762
+        },
+        {
+          "text": "il",
+          "start": 4.802,
+          "end": 4.862
+        },
+        {
+          "text": "token",
+          "start": 4.882,
+          "end": 5.142
+        },
+        {
+          "text": "attuale",
+          "start": 5.182,
+          "end": 5.582
+        },
+        {
+          "text": "con",
+          "start": 5.722,
+          "end": 5.882
+        },
+        {
+          "text": "ciascuno",
+          "start": 5.942,
+          "end": 6.322
+        },
+        {
+          "text": "dei",
+          "start": 6.362,
+          "end": 6.462
+        },
+        {
+          "text": "precedenti,",
+          "start": 6.482,
+          "end": 7.083
+        }
+      ]
+    },
+    {
+      "start": 7.323,
+      "end": 8.343,
+      "text": "con il prodotto scalare.",
+      "words": [
+        {
+          "text": "con",
+          "start": 7.323,
+          "end": 7.443
+        },
+        {
+          "text": "il",
+          "start": 7.483,
+          "end": 7.543
+        },
+        {
+          "text": "prodotto",
+          "start": 7.563,
+          "end": 7.903
+        },
+        {
+          "text": "scalare.",
+          "start": 7.943,
+          "end": 8.343
+        }
+      ]
+    },
+    {
+      "start": 9.023,
+      "end": 11.504,
+      "text": "Secondo, passa i punteggi in una softmax:",
+      "words": [
+        {
+          "text": "Secondo,",
+          "start": 9.023,
+          "end": 9.423
+        },
+        {
+          "text": "passa",
+          "start": 9.864,
+          "end": 10.084
+        },
+        {
+          "text": "i",
+          "start": 10.124,
+          "end": 10.164
+        },
+        {
+          "text": "punteggi",
+          "start": 10.164,
+          "end": 10.604
+        },
+        {
+          "text": "in",
+          "start": 10.744,
+          "end": 10.824
+        },
+        {
+          "text": "una",
+          "start": 10.844,
+          "end": 10.964
+        },
+        {
+          "text": "softmax:",
+          "start": 11.044,
+          "end": 11.504
+        }
+      ]
+    },
+    {
+      "start": 12.104,
+      "end": 13.805,
+      "text": "diventano pesi che sommano a uno.",
+      "words": [
+        {
+          "text": "diventano",
+          "start": 12.104,
+          "end": 12.505
+        },
+        {
+          "text": "pesi",
+          "start": 12.565,
+          "end": 12.865
+        },
+        {
+          "text": "che",
+          "start": 12.965,
+          "end": 13.045
+        },
+        {
+          "text": "sommano",
+          "start": 13.145,
+          "end": 13.465
+        },
+        {
+          "text": "a",
+          "start": 13.525,
+          "end": 13.565
+        },
+        {
+          "text": "uno.",
+          "start": 13.645,
+          "end": 13.805
+        }
+      ]
+    },
+    {
+      "start": 14.565,
+      "end": 17.106,
+      "text": "Terzo, fai la somma dei vettori con quei pesi.",
+      "words": [
+        {
+          "text": "Terzo,",
+          "start": 14.565,
+          "end": 14.945
+        },
+        {
+          "text": "fai",
+          "start": 15.306,
+          "end": 15.426
+        },
+        {
+          "text": "la",
+          "start": 15.486,
+          "end": 15.526
+        },
+        {
+          "text": "somma",
+          "start": 15.566,
+          "end": 15.766
+        },
+        {
+          "text": "dei",
+          "start": 15.826,
+          "end": 15.926
+        },
+        {
+          "text": "vettori",
+          "start": 15.946,
+          "end": 16.346
+        },
+        {
+          "text": "con",
+          "start": 16.446,
+          "end": 16.586
+        },
+        {
+          "text": "quei",
+          "start": 16.626,
+          "end": 16.806
+        },
+        {
+          "text": "pesi.",
+          "start": 16.846,
+          "end": 17.106
+        }
+      ]
+    },
+    {
+      "start": 17.666,
+      "end": 18.006,
+      "text": "Tutto qui.",
+      "words": [
+        {
+          "text": "Tutto",
+          "start": 17.666,
+          "end": 17.846
+        },
+        {
+          "text": "qui.",
+          "start": 17.886,
+          "end": 18.006
+        }
+      ]
+    },
+    {
+      "start": 19.047,
+      "end": 19.567,
+      "text": "Tre token.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 19.047,
+          "end": 19.187
+        },
+        {
+          "text": "token.",
+          "start": 19.247,
+          "end": 19.567
+        }
+      ]
+    },
+    {
+      "start": 20.067,
+      "end": 22.388,
+      "text": "It con chicken: prodotto due.",
+      "words": [
+        {
+          "text": "It",
+          "start": 20.067,
+          "end": 20.247
+        },
+        {
+          "text": "con",
+          "start": 20.447,
+          "end": 20.607
+        },
+        {
+          "text": "chicken:",
+          "start": 20.707,
+          "end": 21.088
+        },
+        {
+          "text": "prodotto",
+          "start": 21.548,
+          "end": 21.948
+        },
+        {
+          "text": "due.",
+          "start": 22.168,
+          "end": 22.388
+        }
+      ]
+    },
+    {
+      "start": 22.988,
+      "end": 24.169,
+      "text": "Con road: uno.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 22.988,
+          "end": 23.128
+        },
+        {
+          "text": "road:",
+          "start": 23.208,
+          "end": 23.448
+        },
+        {
+          "text": "uno.",
+          "start": 23.949,
+          "end": 24.169
+        }
+      ]
+    },
+    {
+      "start": 24.629,
+      "end": 25.669,
+      "text": "Con sé stesso: tre.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 24.629,
+          "end": 24.749
+        },
+        {
+          "text": "sé",
+          "start": 24.789,
+          "end": 24.869
+        },
+        {
+          "text": "stesso:",
+          "start": 24.909,
+          "end": 25.249
+        },
+        {
+          "text": "tre.",
+          "start": 25.509,
+          "end": 25.669
+        }
+      ]
+    },
+    {
+      "start": 26.55,
+      "end": 30.671,
+      "text": "Dopo la softmax, ventiquattro per cento, nove, sessantasette.",
+      "words": [
+        {
+          "text": "Dopo",
+          "start": 26.55,
+          "end": 26.73
+        },
+        {
+          "text": "la",
+          "start": 26.77,
+          "end": 26.83
+        },
+        {
+          "text": "softmax,",
+          "start": 26.89,
+          "end": 27.29
+        },
+        {
+          "text": "ventiquattro",
+          "start": 27.77,
+          "end": 28.25
+        },
+        {
+          "text": "per",
+          "start": 28.27,
+          "end": 28.39
+        },
+        {
+          "text": "cento,",
+          "start": 28.45,
+          "end": 28.81
+        },
+        {
+          "text": "nove,",
+          "start": 29.211,
+          "end": 29.551
+        },
+        {
+          "text": "sessantasette.",
+          "start": 29.811,
+          "end": 30.671
+        }
+      ]
+    },
+    {
+      "start": 31.331,
+      "end": 33.572,
+      "text": "Mescoli, e hai il nuovo vettore di it:",
+      "words": [
+        {
+          "text": "Mescoli,",
+          "start": 31.331,
+          "end": 31.811
+        },
+        {
+          "text": "e",
+          "start": 32.092,
+          "end": 32.132
+        },
+        {
+          "text": "hai",
+          "start": 32.152,
+          "end": 32.252
+        },
+        {
+          "text": "il",
+          "start": 32.292,
+          "end": 32.372
+        },
+        {
+          "text": "nuovo",
+          "start": 32.432,
+          "end": 32.672
+        },
+        {
+          "text": "vettore",
+          "start": 32.732,
+          "end": 33.072
+        },
+        {
+          "text": "di",
+          "start": 33.132,
+          "end": 33.212
+        },
+        {
+          "text": "it:",
+          "start": 33.392,
+          "end": 33.572
+        }
+      ]
+    },
+    {
+      "start": 34.232,
+      "end": 36.513,
+      "text": "ha dentro un po' di pollo e un po' di strada.",
+      "words": [
+        {
+          "text": "ha",
+          "start": 34.232,
+          "end": 34.292
+        },
+        {
+          "text": "dentro",
+          "start": 34.332,
+          "end": 34.612
+        },
+        {
+          "text": "un",
+          "start": 34.693,
+          "end": 34.773
+        },
+        {
+          "text": "po'",
+          "start": 34.813,
+          "end": 34.893
+        },
+        {
+          "text": "di",
+          "start": 34.933,
+          "end": 35.013
+        },
+        {
+          "text": "pollo",
+          "start": 35.053,
+          "end": 35.413
+        },
+        {
+          "text": "e",
+          "start": 35.613,
+          "end": 35.653
+        },
+        {
+          "text": "un",
+          "start": 35.793,
+          "end": 35.873
+        },
+        {
+          "text": "po'",
+          "start": 35.913,
+          "end": 35.993
+        },
+        {
+          "text": "di",
+          "start": 36.053,
+          "end": 36.113
+        },
+        {
+          "text": "strada.",
+          "start": 36.153,
+          "end": 36.513
+        }
+      ]
+    },
+    {
+      "start": 37.694,
+      "end": 40.835,
+      "text": "Nota la condizione: solo i token fino a quello attuale.",
+      "words": [
+        {
+          "text": "Nota",
+          "start": 37.694,
+          "end": 37.894
+        },
+        {
+          "text": "la",
+          "start": 37.934,
+          "end": 37.994
+        },
+        {
+          "text": "condizione:",
+          "start": 38.014,
+          "end": 38.594
+        },
+        {
+          "text": "solo",
+          "start": 39.014,
+          "end": 39.214
+        },
+        {
+          "text": "i",
+          "start": 39.274,
+          "end": 39.314
+        },
+        {
+          "text": "token",
+          "start": 39.374,
+          "end": 39.714
+        },
+        {
+          "text": "fino",
+          "start": 39.814,
+          "end": 40.014
+        },
+        {
+          "text": "a",
+          "start": 40.054,
+          "end": 40.094
+        },
+        {
+          "text": "quello",
+          "start": 40.154,
+          "end": 40.355
+        },
+        {
+          "text": "attuale.",
+          "start": 40.395,
+          "end": 40.835
+        }
+      ]
+    },
+    {
+      "start": 41.255,
+      "end": 42.695,
+      "text": "Guardare avanti sarebbe copiare.",
+      "words": [
+        {
+          "text": "Guardare",
+          "start": 41.255,
+          "end": 41.555
+        },
+        {
+          "text": "avanti",
+          "start": 41.595,
+          "end": 41.895
+        },
+        {
+          "text": "sarebbe",
+          "start": 42.035,
+          "end": 42.295
+        },
+        {
+          "text": "copiare.",
+          "start": 42.315,
+          "end": 42.695
+        }
+      ]
+    },
+    {
+      "start": 43.736,
+      "end": 44.696,
+      "text": "Ma c'è qualcosa che non va.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 43.736,
+          "end": 43.796
+        },
+        {
+          "text": "c'è",
+          "start": 43.836,
+          "end": 43.936
+        },
+        {
+          "text": "qualcosa",
+          "start": 43.956,
+          "end": 44.276
+        },
+        {
+          "text": "che",
+          "start": 44.316,
+          "end": 44.396
+        },
+        {
+          "text": "non",
+          "start": 44.436,
+          "end": 44.556
+        },
+        {
+          "text": "va.",
+          "start": 44.616,
+          "end": 44.696
+        }
+      ]
+    },
+    {
+      "start": 45.256,
+      "end": 47.197,
+      "text": "Il peso maggiore è andato a it stesso.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 45.256,
+          "end": 45.336
+        },
+        {
+          "text": "peso",
+          "start": 45.356,
+          "end": 45.556
+        },
+        {
+          "text": "maggiore",
+          "start": 45.596,
+          "end": 45.917
+        },
+        {
+          "text": "è",
+          "start": 46.177,
+          "end": 46.217
+        },
+        {
+          "text": "andato",
+          "start": 46.257,
+          "end": 46.497
+        },
+        {
+          "text": "a",
+          "start": 46.537,
+          "end": 46.577
+        },
+        {
+          "text": "it",
+          "start": 46.617,
+          "end": 46.717
+        },
+        {
+          "text": "stesso.",
+          "start": 46.817,
+          "end": 47.197
+        }
+      ]
+    },
+    {
+      "start": 47.877,
+      "end": 49.638,
+      "text": "Ovvio: nessuno ti somiglia più di te.",
+      "words": [
+        {
+          "text": "Ovvio:",
+          "start": 47.877,
+          "end": 48.137
+        },
+        {
+          "text": "nessuno",
+          "start": 48.417,
+          "end": 48.778
+        },
+        {
+          "text": "ti",
+          "start": 48.818,
+          "end": 48.898
+        },
+        {
+          "text": "somiglia",
+          "start": 48.938,
+          "end": 49.258
+        },
+        {
+          "text": "più",
+          "start": 49.318,
+          "end": 49.398
+        },
+        {
+          "text": "di",
+          "start": 49.438,
+          "end": 49.518
+        },
+        {
+          "text": "te.",
+          "start": 49.558,
+          "end": 49.638
+        }
+      ]
+    },
+    {
+      "start": 50.558,
+      "end": 53.479,
+      "text": "E poi qui non c'è niente da imparare: nessun parametro.",
+      "words": [
+        {
+          "text": "E",
+          "start": 50.558,
+          "end": 50.598
+        },
+        {
+          "text": "poi",
+          "start": 50.658,
+          "end": 50.838
+        },
+        {
+          "text": "qui",
+          "start": 51.098,
+          "end": 51.198
+        },
+        {
+          "text": "non",
+          "start": 51.238,
+          "end": 51.339
+        },
+        {
+          "text": "c'è",
+          "start": 51.359,
+          "end": 51.459
+        },
+        {
+          "text": "niente",
+          "start": 51.499,
+          "end": 51.839
+        },
+        {
+          "text": "da",
+          "start": 51.879,
+          "end": 51.919
+        },
+        {
+          "text": "imparare:",
+          "start": 51.979,
+          "end": 52.379
+        },
+        {
+          "text": "nessun",
+          "start": 52.799,
+          "end": 53.039
+        },
+        {
+          "text": "parametro.",
+          "start": 53.059,
+          "end": 53.479
+        }
+      ]
+    },
+    {
+      "start": 54.16,
+      "end": 55.36,
+      "text": "Serve più flessibilità.",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 54.16,
+          "end": 54.4
+        },
+        {
+          "text": "più",
+          "start": 54.56,
+          "end": 54.68
+        },
+        {
+          "text": "flessibilità.",
+          "start": 54.72,
+          "end": 55.36
+        }
+      ]
+    }
+  ]
+}

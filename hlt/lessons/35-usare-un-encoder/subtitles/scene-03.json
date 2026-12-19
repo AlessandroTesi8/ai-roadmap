@@ -1,0 +1,780 @@
+{
+  "duration": 58.853,
+  "segments": [
+    {
+      "start": 0.446,
+      "end": 5.347,
+      "text": "Classificare un testo con BERT è quasi deludente, da quanto è semplice.",
+      "words": [
+        {
+          "text": "Classificare",
+          "start": 0.446,
+          "end": 1.106
+        },
+        {
+          "text": "un",
+          "start": 1.146,
+          "end": 1.226
+        },
+        {
+          "text": "testo",
+          "start": 1.266,
+          "end": 1.526
+        },
+        {
+          "text": "con",
+          "start": 1.586,
+          "end": 1.726
+        },
+        {
+          "text": "BERT",
+          "start": 1.766,
+          "end": 2.146
+        },
+        {
+          "text": "è",
+          "start": 2.666,
+          "end": 2.706
+        },
+        {
+          "text": "quasi",
+          "start": 3.067,
+          "end": 3.467
+        },
+        {
+          "text": "deludente,",
+          "start": 3.527,
+          "end": 4.187
+        },
+        {
+          "text": "da",
+          "start": 4.407,
+          "end": 4.467
+        },
+        {
+          "text": "quanto",
+          "start": 4.507,
+          "end": 4.727
+        },
+        {
+          "text": "è",
+          "start": 4.767,
+          "end": 4.807
+        },
+        {
+          "text": "semplice.",
+          "start": 4.867,
+          "end": 5.347
+        }
+      ]
+    },
+    {
+      "start": 6.227,
+      "end": 7.987,
+      "text": "Prendi il vettore di CLS,",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 6.227,
+          "end": 6.487
+        },
+        {
+          "text": "il",
+          "start": 6.527,
+          "end": 6.607
+        },
+        {
+          "text": "vettore",
+          "start": 6.647,
+          "end": 7.027
+        },
+        {
+          "text": "di",
+          "start": 7.087,
+          "end": 7.167
+        },
+        {
+          "text": "CLS,",
+          "start": 7.307,
+          "end": 7.987
+        }
+      ]
+    },
+    {
+      "start": 8.667,
+      "end": 10.087,
+      "text": "moltiplica per una matrice,",
+      "words": [
+        {
+          "text": "moltiplica",
+          "start": 8.667,
+          "end": 9.307
+        },
+        {
+          "text": "per",
+          "start": 9.347,
+          "end": 9.447
+        },
+        {
+          "text": "una",
+          "start": 9.467,
+          "end": 9.587
+        },
+        {
+          "text": "matrice,",
+          "start": 9.627,
+          "end": 10.087
+        }
+      ]
+    },
+    {
+      "start": 10.767,
+      "end": 11.227,
+      "text": "softmax.",
+      "words": [
+        {
+          "text": "softmax.",
+          "start": 10.767,
+          "end": 11.227
+        }
+      ]
+    },
+    {
+      "start": 12.108,
+      "end": 12.348,
+      "text": "Fine.",
+      "words": [
+        {
+          "text": "Fine.",
+          "start": 12.108,
+          "end": 12.348
+        }
+      ]
+    },
+    {
+      "start": 13.228,
+      "end": 18.248,
+      "text": "Con tre classi la testa ha duemila pesi, sotto un corpo da centodieci milioni.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 13.228,
+          "end": 13.348
+        },
+        {
+          "text": "tre",
+          "start": 13.368,
+          "end": 13.488
+        },
+        {
+          "text": "classi",
+          "start": 13.528,
+          "end": 13.888
+        },
+        {
+          "text": "la",
+          "start": 14.128,
+          "end": 14.188
+        },
+        {
+          "text": "testa",
+          "start": 14.248,
+          "end": 14.528
+        },
+        {
+          "text": "ha",
+          "start": 14.648,
+          "end": 14.708
+        },
+        {
+          "text": "duemila",
+          "start": 14.848,
+          "end": 15.248
+        },
+        {
+          "text": "pesi,",
+          "start": 15.288,
+          "end": 15.608
+        },
+        {
+          "text": "sotto",
+          "start": 15.968,
+          "end": 16.188
+        },
+        {
+          "text": "un",
+          "start": 16.248,
+          "end": 16.328
+        },
+        {
+          "text": "corpo",
+          "start": 16.388,
+          "end": 16.708
+        },
+        {
+          "text": "da",
+          "start": 16.768,
+          "end": 16.828
+        },
+        {
+          "text": "centodieci",
+          "start": 16.928,
+          "end": 17.688
+        },
+        {
+          "text": "milioni.",
+          "start": 17.728,
+          "end": 18.248
+        }
+      ]
+    },
+    {
+      "start": 18.768,
+      "end": 20.169,
+      "text": "La conoscenza sta nel corpo.",
+      "words": [
+        {
+          "text": "La",
+          "start": 18.768,
+          "end": 18.848
+        },
+        {
+          "text": "conoscenza",
+          "start": 18.868,
+          "end": 19.328
+        },
+        {
+          "text": "sta",
+          "start": 19.408,
+          "end": 19.528
+        },
+        {
+          "text": "nel",
+          "start": 19.608,
+          "end": 19.748
+        },
+        {
+          "text": "corpo.",
+          "start": 19.788,
+          "end": 20.169
+        }
+      ]
+    },
+    {
+      "start": 20.989,
+      "end": 22.929,
+      "text": "Quanto corpo conviene riaddestrare?",
+      "words": [
+        {
+          "text": "Quanto",
+          "start": 20.989,
+          "end": 21.269
+        },
+        {
+          "text": "corpo",
+          "start": 21.329,
+          "end": 21.609
+        },
+        {
+          "text": "conviene",
+          "start": 21.689,
+          "end": 22.169
+        },
+        {
+          "text": "riaddestrare?",
+          "start": 22.249,
+          "end": 22.929
+        }
+      ]
+    },
+    {
+      "start": 23.849,
+      "end": 25.569,
+      "text": "Solo la testa: sessantatré.",
+      "words": [
+        {
+          "text": "Solo",
+          "start": 23.849,
+          "end": 24.029
+        },
+        {
+          "text": "la",
+          "start": 24.069,
+          "end": 24.129
+        },
+        {
+          "text": "testa:",
+          "start": 24.169,
+          "end": 24.509
+        },
+        {
+          "text": "sessantatré.",
+          "start": 25.069,
+          "end": 25.569
+        }
+      ]
+    },
+    {
+      "start": 26.289,
+      "end": 28.71,
+      "text": "Anche gli ultimi due blocchi: ottanta.",
+      "words": [
+        {
+          "text": "Anche",
+          "start": 26.289,
+          "end": 26.489
+        },
+        {
+          "text": "gli",
+          "start": 26.529,
+          "end": 26.649
+        },
+        {
+          "text": "ultimi",
+          "start": 26.669,
+          "end": 26.989
+        },
+        {
+          "text": "due",
+          "start": 27.089,
+          "end": 27.249
+        },
+        {
+          "text": "blocchi:",
+          "start": 27.289,
+          "end": 27.709
+        },
+        {
+          "text": "ottanta.",
+          "start": 28.189,
+          "end": 28.71
+        }
+      ]
+    },
+    {
+      "start": 29.45,
+      "end": 31.13,
+      "text": "Tutto: ottantacinque.",
+      "words": [
+        {
+          "text": "Tutto:",
+          "start": 29.45,
+          "end": 29.79
+        },
+        {
+          "text": "ottantacinque.",
+          "start": 30.41,
+          "end": 31.13
+        }
+      ]
+    },
+    {
+      "start": 32.05,
+      "end": 33.87,
+      "text": "Il vettore CLS così com'è",
+      "words": [
+        {
+          "text": "Il",
+          "start": 32.05,
+          "end": 32.13
+        },
+        {
+          "text": "vettore",
+          "start": 32.15,
+          "end": 32.47
+        },
+        {
+          "text": "CLS",
+          "start": 32.53,
+          "end": 33.15
+        },
+        {
+          "text": "così",
+          "start": 33.39,
+          "end": 33.59
+        },
+        {
+          "text": "com'è",
+          "start": 33.67,
+          "end": 33.87
+        }
+      ]
+    },
+    {
+      "start": 34.55,
+      "end": 37.07,
+      "text": "non è un buon riassunto, e va messo a punto.",
+      "words": [
+        {
+          "text": "non",
+          "start": 34.55,
+          "end": 34.69
+        },
+        {
+          "text": "è",
+          "start": 34.73,
+          "end": 34.77
+        },
+        {
+          "text": "un",
+          "start": 34.85,
+          "end": 34.91
+        },
+        {
+          "text": "buon",
+          "start": 34.95,
+          "end": 35.13
+        },
+        {
+          "text": "riassunto,",
+          "start": 35.17,
+          "end": 35.79
+        },
+        {
+          "text": "e",
+          "start": 36.09,
+          "end": 36.13
+        },
+        {
+          "text": "va",
+          "start": 36.19,
+          "end": 36.27
+        },
+        {
+          "text": "messo",
+          "start": 36.35,
+          "end": 36.59
+        },
+        {
+          "text": "a",
+          "start": 36.63,
+          "end": 36.67
+        },
+        {
+          "text": "punto.",
+          "start": 36.73,
+          "end": 37.07
+        }
+      ]
+    },
+    {
+      "start": 37.871,
+      "end": 39.051,
+      "text": "Ma guarda l'ultima riga.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 37.871,
+          "end": 37.951
+        },
+        {
+          "text": "guarda",
+          "start": 38.111,
+          "end": 38.351
+        },
+        {
+          "text": "l'ultima",
+          "start": 38.451,
+          "end": 38.811
+        },
+        {
+          "text": "riga.",
+          "start": 38.851,
+          "end": 39.051
+        }
+      ]
+    },
+    {
+      "start": 39.911,
+      "end": 43.511,
+      "text": "Un encoder addestrato apposta per dare un vettore a frasi intere,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 39.911,
+          "end": 39.991
+        },
+        {
+          "text": "encoder",
+          "start": 40.031,
+          "end": 40.531
+        },
+        {
+          "text": "addestrato",
+          "start": 40.711,
+          "end": 41.171
+        },
+        {
+          "text": "apposta",
+          "start": 41.211,
+          "end": 41.711
+        },
+        {
+          "text": "per",
+          "start": 41.751,
+          "end": 41.871
+        },
+        {
+          "text": "dare",
+          "start": 41.931,
+          "end": 42.091
+        },
+        {
+          "text": "un",
+          "start": 42.131,
+          "end": 42.191
+        },
+        {
+          "text": "vettore",
+          "start": 42.251,
+          "end": 42.631
+        },
+        {
+          "text": "a",
+          "start": 42.671,
+          "end": 42.711
+        },
+        {
+          "text": "frasi",
+          "start": 42.791,
+          "end": 43.051
+        },
+        {
+          "text": "intere,",
+          "start": 43.111,
+          "end": 43.511
+        }
+      ]
+    },
+    {
+      "start": 43.771,
+      "end": 46.932,
+      "text": "congelato, più la regressione logistica del capitolo undici.",
+      "words": [
+        {
+          "text": "congelato,",
+          "start": 43.771,
+          "end": 44.391
+        },
+        {
+          "text": "più",
+          "start": 44.731,
+          "end": 44.831
+        },
+        {
+          "text": "la",
+          "start": 44.891,
+          "end": 44.951
+        },
+        {
+          "text": "regressione",
+          "start": 44.991,
+          "end": 45.451
+        },
+        {
+          "text": "logistica",
+          "start": 45.511,
+          "end": 45.972
+        },
+        {
+          "text": "del",
+          "start": 46.012,
+          "end": 46.112
+        },
+        {
+          "text": "capitolo",
+          "start": 46.152,
+          "end": 46.512
+        },
+        {
+          "text": "undici.",
+          "start": 46.612,
+          "end": 46.932
+        }
+      ]
+    },
+    {
+      "start": 47.612,
+      "end": 50.032,
+      "text": "Stesso risultato, e gira su un portatile.",
+      "words": [
+        {
+          "text": "Stesso",
+          "start": 47.612,
+          "end": 47.912
+        },
+        {
+          "text": "risultato,",
+          "start": 47.952,
+          "end": 48.552
+        },
+        {
+          "text": "e",
+          "start": 48.812,
+          "end": 48.852
+        },
+        {
+          "text": "gira",
+          "start": 48.972,
+          "end": 49.192
+        },
+        {
+          "text": "su",
+          "start": 49.272,
+          "end": 49.312
+        },
+        {
+          "text": "un",
+          "start": 49.332,
+          "end": 49.412
+        },
+        {
+          "text": "portatile.",
+          "start": 49.452,
+          "end": 50.032
+        }
+      ]
+    },
+    {
+      "start": 50.972,
+      "end": 53.952,
+      "text": "E se il tuo dominio è particolare, la medicina per esempio,",
+      "words": [
+        {
+          "text": "E",
+          "start": 50.972,
+          "end": 51.012
+        },
+        {
+          "text": "se",
+          "start": 51.052,
+          "end": 51.112
+        },
+        {
+          "text": "il",
+          "start": 51.132,
+          "end": 51.192
+        },
+        {
+          "text": "tuo",
+          "start": 51.212,
+          "end": 51.312
+        },
+        {
+          "text": "dominio",
+          "start": 51.332,
+          "end": 51.612
+        },
+        {
+          "text": "è",
+          "start": 51.652,
+          "end": 51.692
+        },
+        {
+          "text": "particolare,",
+          "start": 51.712,
+          "end": 52.332
+        },
+        {
+          "text": "la",
+          "start": 52.792,
+          "end": 52.852
+        },
+        {
+          "text": "medicina",
+          "start": 52.892,
+          "end": 53.392
+        },
+        {
+          "text": "per",
+          "start": 53.452,
+          "end": 53.532
+        },
+        {
+          "text": "esempio,",
+          "start": 53.552,
+          "end": 53.952
+        }
+      ]
+    },
+    {
+      "start": 54.373,
+      "end": 57.073,
+      "text": "fai prima leggere al modello molti testi di quel campo.",
+      "words": [
+        {
+          "text": "fai",
+          "start": 54.373,
+          "end": 54.493
+        },
+        {
+          "text": "prima",
+          "start": 54.533,
+          "end": 54.733
+        },
+        {
+          "text": "leggere",
+          "start": 54.773,
+          "end": 55.053
+        },
+        {
+          "text": "al",
+          "start": 55.073,
+          "end": 55.153
+        },
+        {
+          "text": "modello",
+          "start": 55.173,
+          "end": 55.533
+        },
+        {
+          "text": "molti",
+          "start": 55.653,
+          "end": 56.013
+        },
+        {
+          "text": "testi",
+          "start": 56.073,
+          "end": 56.373
+        },
+        {
+          "text": "di",
+          "start": 56.413,
+          "end": 56.473
+        },
+        {
+          "text": "quel",
+          "start": 56.513,
+          "end": 56.653
+        },
+        {
+          "text": "campo.",
+          "start": 56.713,
+          "end": 57.073
+        }
+      ]
+    },
+    {
+      "start": 57.673,
+      "end": 58.353,
+      "text": "Poi il compito.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 57.673,
+          "end": 57.833
+        },
+        {
+          "text": "il",
+          "start": 57.873,
+          "end": 57.933
+        },
+        {
+          "text": "compito.",
+          "start": 57.993,
+          "end": 58.353
+        }
+      ]
+    }
+  ]
+}

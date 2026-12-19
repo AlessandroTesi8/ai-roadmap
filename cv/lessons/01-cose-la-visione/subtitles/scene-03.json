@@ -1,0 +1,922 @@
+{
+  "duration": 59.551,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 2.32,
+      "text": "Mettiamo in fila i cinque nemici della visione.",
+      "words": [
+        {
+          "text": "Mettiamo",
+          "start": 0.02,
+          "end": 0.32
+        },
+        {
+          "text": "in",
+          "start": 0.38,
+          "end": 0.44
+        },
+        {
+          "text": "fila",
+          "start": 0.5,
+          "end": 0.76
+        },
+        {
+          "text": "i",
+          "start": 0.8,
+          "end": 0.8400000000000001
+        },
+        {
+          "text": "cinque",
+          "start": 0.92,
+          "end": 1.32
+        },
+        {
+          "text": "nemici",
+          "start": 1.38,
+          "end": 1.7
+        },
+        {
+          "text": "della",
+          "start": 1.74,
+          "end": 1.92
+        },
+        {
+          "text": "visione.",
+          "start": 1.94,
+          "end": 2.32
+        }
+      ]
+    },
+    {
+      "start": 2.781,
+      "end": 4.461,
+      "text": "Il primo è l'illuminazione.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 2.781,
+          "end": 2.881
+        },
+        {
+          "text": "primo",
+          "start": 2.941,
+          "end": 3.221
+        },
+        {
+          "text": "è",
+          "start": 3.401,
+          "end": 3.441
+        },
+        {
+          "text": "l'illuminazione.",
+          "start": 3.581,
+          "end": 4.461
+        }
+      ]
+    },
+    {
+      "start": 4.981,
+      "end": 7.721,
+      "text": "Lo stesso oggetto, con una luce diversa, cambia ombre,",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 4.981,
+          "end": 5.061
+        },
+        {
+          "text": "stesso",
+          "start": 5.081,
+          "end": 5.301
+        },
+        {
+          "text": "oggetto,",
+          "start": 5.341,
+          "end": 5.721
+        },
+        {
+          "text": "con",
+          "start": 5.781,
+          "end": 5.901
+        },
+        {
+          "text": "una",
+          "start": 5.941,
+          "end": 6.061
+        },
+        {
+          "text": "luce",
+          "start": 6.121,
+          "end": 6.301
+        },
+        {
+          "text": "diversa,",
+          "start": 6.341,
+          "end": 6.741
+        },
+        {
+          "text": "cambia",
+          "start": 6.941,
+          "end": 7.321
+        },
+        {
+          "text": "ombre,",
+          "start": 7.421,
+          "end": 7.721
+        }
+      ]
+    },
+    {
+      "start": 7.941,
+      "end": 9.282,
+      "text": "colore e riflessi.",
+      "words": [
+        {
+          "text": "colore",
+          "start": 7.941,
+          "end": 8.462
+        },
+        {
+          "text": "e",
+          "start": 8.582,
+          "end": 8.622
+        },
+        {
+          "text": "riflessi.",
+          "start": 8.702,
+          "end": 9.282
+        }
+      ]
+    },
+    {
+      "start": 9.762,
+      "end": 14.363,
+      "text": "Un buon sistema deve capire che cosa è cambiato nella scena e che cosa solo",
+      "words": [
+        {
+          "text": "Un",
+          "start": 9.762,
+          "end": 9.862
+        },
+        {
+          "text": "buon",
+          "start": 9.942,
+          "end": 10.122
+        },
+        {
+          "text": "sistema",
+          "start": 10.182,
+          "end": 10.702
+        },
+        {
+          "text": "deve",
+          "start": 10.902,
+          "end": 11.062
+        },
+        {
+          "text": "capire",
+          "start": 11.122,
+          "end": 11.382
+        },
+        {
+          "text": "che",
+          "start": 11.502,
+          "end": 11.602
+        },
+        {
+          "text": "cosa",
+          "start": 11.742,
+          "end": 11.982
+        },
+        {
+          "text": "è",
+          "start": 12.002,
+          "end": 12.042
+        },
+        {
+          "text": "cambiato",
+          "start": 12.102,
+          "end": 12.662
+        },
+        {
+          "text": "nella",
+          "start": 12.702,
+          "end": 12.902
+        },
+        {
+          "text": "scena",
+          "start": 12.942,
+          "end": 13.302
+        },
+        {
+          "text": "e",
+          "start": 13.522,
+          "end": 13.562
+        },
+        {
+          "text": "che",
+          "start": 13.663,
+          "end": 13.743
+        },
+        {
+          "text": "cosa",
+          "start": 13.803,
+          "end": 13.983
+        },
+        {
+          "text": "solo",
+          "start": 14.123,
+          "end": 14.363
+        }
+      ]
+    },
+    {
+      "start": 14.403,
+      "end": 14.863,
+      "text": "nella luce.",
+      "words": [
+        {
+          "text": "nella",
+          "start": 14.403,
+          "end": 14.583
+        },
+        {
+          "text": "luce.",
+          "start": 14.643,
+          "end": 14.863
+        }
+      ]
+    },
+    {
+      "start": 15.603,
+      "end": 17.283,
+      "text": "Il secondo è il punto di vista.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 15.603,
+          "end": 15.683
+        },
+        {
+          "text": "secondo",
+          "start": 15.743,
+          "end": 16.143
+        },
+        {
+          "text": "è",
+          "start": 16.303,
+          "end": 16.343
+        },
+        {
+          "text": "il",
+          "start": 16.423,
+          "end": 16.503
+        },
+        {
+          "text": "punto",
+          "start": 16.603,
+          "end": 16.883
+        },
+        {
+          "text": "di",
+          "start": 16.923,
+          "end": 16.983
+        },
+        {
+          "text": "vista.",
+          "start": 17.023,
+          "end": 17.283
+        }
+      ]
+    },
+    {
+      "start": 17.823,
+      "end": 20.964,
+      "text": "Girando attorno a un oggetto, alcune parti ne nascondono altre,",
+      "words": [
+        {
+          "text": "Girando",
+          "start": 17.823,
+          "end": 18.123
+        },
+        {
+          "text": "attorno",
+          "start": 18.163,
+          "end": 18.623
+        },
+        {
+          "text": "a",
+          "start": 18.663,
+          "end": 18.703
+        },
+        {
+          "text": "un",
+          "start": 18.723,
+          "end": 18.803
+        },
+        {
+          "text": "oggetto,",
+          "start": 18.843,
+          "end": 19.364
+        },
+        {
+          "text": "alcune",
+          "start": 19.444,
+          "end": 19.724
+        },
+        {
+          "text": "parti",
+          "start": 19.764,
+          "end": 20.044
+        },
+        {
+          "text": "ne",
+          "start": 20.084,
+          "end": 20.144
+        },
+        {
+          "text": "nascondono",
+          "start": 20.204,
+          "end": 20.584
+        },
+        {
+          "text": "altre,",
+          "start": 20.684,
+          "end": 20.964
+        }
+      ]
+    },
+    {
+      "start": 21.264,
+      "end": 23.884,
+      "text": "e le forme appaiono schiacciate: è lo scorcio.",
+      "words": [
+        {
+          "text": "e",
+          "start": 21.264,
+          "end": 21.304
+        },
+        {
+          "text": "le",
+          "start": 21.344,
+          "end": 21.424
+        },
+        {
+          "text": "forme",
+          "start": 21.444,
+          "end": 21.664
+        },
+        {
+          "text": "appaiono",
+          "start": 21.704,
+          "end": 22.084
+        },
+        {
+          "text": "schiacciate:",
+          "start": 22.144,
+          "end": 22.884
+        },
+        {
+          "text": "è",
+          "start": 23.184,
+          "end": 23.224
+        },
+        {
+          "text": "lo",
+          "start": 23.264,
+          "end": 23.344
+        },
+        {
+          "text": "scorcio.",
+          "start": 23.404,
+          "end": 23.884
+        }
+      ]
+    },
+    {
+      "start": 24.765,
+      "end": 26.025,
+      "text": "Terzo, l'occlusione.",
+      "words": [
+        {
+          "text": "Terzo,",
+          "start": 24.765,
+          "end": 25.125
+        },
+        {
+          "text": "l'occlusione.",
+          "start": 25.365,
+          "end": 26.025
+        }
+      ]
+    },
+    {
+      "start": 26.525,
+      "end": 30.346,
+      "text": "Qui i dati mancano proprio: quello che è nascosto va dedotto dal contesto,",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 26.525,
+          "end": 26.645
+        },
+        {
+          "text": "i",
+          "start": 26.825,
+          "end": 26.865
+        },
+        {
+          "text": "dati",
+          "start": 26.905,
+          "end": 27.105
+        },
+        {
+          "text": "mancano",
+          "start": 27.205,
+          "end": 27.485
+        },
+        {
+          "text": "proprio:",
+          "start": 27.525,
+          "end": 27.845
+        },
+        {
+          "text": "quello",
+          "start": 28.145,
+          "end": 28.365
+        },
+        {
+          "text": "che",
+          "start": 28.385,
+          "end": 28.465
+        },
+        {
+          "text": "è",
+          "start": 28.505,
+          "end": 28.545
+        },
+        {
+          "text": "nascosto",
+          "start": 28.565,
+          "end": 29.065
+        },
+        {
+          "text": "va",
+          "start": 29.125,
+          "end": 29.185
+        },
+        {
+          "text": "dedotto",
+          "start": 29.245,
+          "end": 29.565
+        },
+        {
+          "text": "dal",
+          "start": 29.605,
+          "end": 29.725
+        },
+        {
+          "text": "contesto,",
+          "start": 29.785,
+          "end": 30.346
+        }
+      ]
+    },
+    {
+      "start": 30.546,
+      "end": 32.426,
+      "text": "da un prior, oppure da altre viste.",
+      "words": [
+        {
+          "text": "da",
+          "start": 30.546,
+          "end": 30.606
+        },
+        {
+          "text": "un",
+          "start": 30.666,
+          "end": 30.746
+        },
+        {
+          "text": "prior,",
+          "start": 30.806,
+          "end": 31.326
+        },
+        {
+          "text": "oppure",
+          "start": 31.486,
+          "end": 31.726
+        },
+        {
+          "text": "da",
+          "start": 31.766,
+          "end": 31.806
+        },
+        {
+          "text": "altre",
+          "start": 31.886,
+          "end": 32.126
+        },
+        {
+          "text": "viste.",
+          "start": 32.146,
+          "end": 32.426
+        }
+      ]
+    },
+    {
+      "start": 33.226,
+      "end": 34.426,
+      "text": "Quarto, la scala.",
+      "words": [
+        {
+          "text": "Quarto,",
+          "start": 33.226,
+          "end": 33.626
+        },
+        {
+          "text": "la",
+          "start": 33.926,
+          "end": 34.006
+        },
+        {
+          "text": "scala.",
+          "start": 34.086,
+          "end": 34.426
+        }
+      ]
+    },
+    {
+      "start": 34.946,
+      "end": 37.447,
+      "text": "La stessa persona può occupare mille pixel o dieci,",
+      "words": [
+        {
+          "text": "La",
+          "start": 34.946,
+          "end": 35.006
+        },
+        {
+          "text": "stessa",
+          "start": 35.026,
+          "end": 35.246
+        },
+        {
+          "text": "persona",
+          "start": 35.286,
+          "end": 35.587
+        },
+        {
+          "text": "può",
+          "start": 35.627,
+          "end": 35.707
+        },
+        {
+          "text": "occupare",
+          "start": 35.767,
+          "end": 36.107
+        },
+        {
+          "text": "mille",
+          "start": 36.227,
+          "end": 36.487
+        },
+        {
+          "text": "pixel",
+          "start": 36.527,
+          "end": 36.887
+        },
+        {
+          "text": "o",
+          "start": 36.987,
+          "end": 37.027
+        },
+        {
+          "text": "dieci,",
+          "start": 37.107,
+          "end": 37.447
+        }
+      ]
+    },
+    {
+      "start": 37.867,
+      "end": 39.047,
+      "text": "dipende solo dalla distanza.",
+      "words": [
+        {
+          "text": "dipende",
+          "start": 37.867,
+          "end": 38.167
+        },
+        {
+          "text": "solo",
+          "start": 38.227,
+          "end": 38.387
+        },
+        {
+          "text": "dalla",
+          "start": 38.407,
+          "end": 38.587
+        },
+        {
+          "text": "distanza.",
+          "start": 38.607,
+          "end": 39.047
+        }
+      ]
+    },
+    {
+      "start": 39.687,
+      "end": 42.488,
+      "text": "Quinto, la variazione dentro la stessa classe.",
+      "words": [
+        {
+          "text": "Quinto,",
+          "start": 39.687,
+          "end": 40.087
+        },
+        {
+          "text": "la",
+          "start": 40.307,
+          "end": 40.387
+        },
+        {
+          "text": "variazione",
+          "start": 40.447,
+          "end": 41.148
+        },
+        {
+          "text": "dentro",
+          "start": 41.268,
+          "end": 41.608
+        },
+        {
+          "text": "la",
+          "start": 41.688,
+          "end": 41.748
+        },
+        {
+          "text": "stessa",
+          "start": 41.788,
+          "end": 42.068
+        },
+        {
+          "text": "classe.",
+          "start": 42.108,
+          "end": 42.488
+        }
+      ]
+    },
+    {
+      "start": 43.168,
+      "end": 47.069,
+      "text": "Un colibrì e uno struzzo sono entrambi uccelli, ma si somigliano pochissimo.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 43.168,
+          "end": 43.268
+        },
+        {
+          "text": "colibrì",
+          "start": 43.368,
+          "end": 43.708
+        },
+        {
+          "text": "e",
+          "start": 43.888,
+          "end": 43.928
+        },
+        {
+          "text": "uno",
+          "start": 43.988,
+          "end": 44.108
+        },
+        {
+          "text": "struzzo",
+          "start": 44.148,
+          "end": 44.548
+        },
+        {
+          "text": "sono",
+          "start": 44.688,
+          "end": 44.828
+        },
+        {
+          "text": "entrambi",
+          "start": 44.848,
+          "end": 45.128
+        },
+        {
+          "text": "uccelli,",
+          "start": 45.188,
+          "end": 45.568
+        },
+        {
+          "text": "ma",
+          "start": 45.848,
+          "end": 45.908
+        },
+        {
+          "text": "si",
+          "start": 46.008,
+          "end": 46.088
+        },
+        {
+          "text": "somigliano",
+          "start": 46.128,
+          "end": 46.469
+        },
+        {
+          "text": "pochissimo.",
+          "start": 46.509,
+          "end": 47.069
+        }
+      ]
+    },
+    {
+      "start": 47.669,
+      "end": 48.649,
+      "text": "Che cos'hanno in comune?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 47.669,
+          "end": 47.749
+        },
+        {
+          "text": "cos'hanno",
+          "start": 47.789,
+          "end": 48.129
+        },
+        {
+          "text": "in",
+          "start": 48.169,
+          "end": 48.229
+        },
+        {
+          "text": "comune?",
+          "start": 48.289,
+          "end": 48.649
+        }
+      ]
+    },
+    {
+      "start": 49.169,
+      "end": 52.63,
+      "text": "I pixel cambiano moltissimo, mentre la risposta giusta resta la stessa.",
+      "words": [
+        {
+          "text": "I",
+          "start": 49.169,
+          "end": 49.209
+        },
+        {
+          "text": "pixel",
+          "start": 49.249,
+          "end": 49.589
+        },
+        {
+          "text": "cambiano",
+          "start": 49.629,
+          "end": 49.929
+        },
+        {
+          "text": "moltissimo,",
+          "start": 49.969,
+          "end": 50.509
+        },
+        {
+          "text": "mentre",
+          "start": 50.569,
+          "end": 50.789
+        },
+        {
+          "text": "la",
+          "start": 50.869,
+          "end": 50.929
+        },
+        {
+          "text": "risposta",
+          "start": 50.969,
+          "end": 51.409
+        },
+        {
+          "text": "giusta",
+          "start": 51.509,
+          "end": 51.85
+        },
+        {
+          "text": "resta",
+          "start": 51.99,
+          "end": 52.19
+        },
+        {
+          "text": "la",
+          "start": 52.25,
+          "end": 52.29
+        },
+        {
+          "text": "stessa.",
+          "start": 52.31,
+          "end": 52.63
+        }
+      ]
+    },
+    {
+      "start": 53.19,
+      "end": 58.691,
+      "text": "Per questo cerchiamo rappresentazioni invarianti ai disturbi, ma ancora capaci di distinguere quello che conta",
+      "words": [
+        {
+          "text": "Per",
+          "start": 53.19,
+          "end": 53.31
+        },
+        {
+          "text": "questo",
+          "start": 53.33,
+          "end": 53.57
+        },
+        {
+          "text": "cerchiamo",
+          "start": 53.67,
+          "end": 54.01
+        },
+        {
+          "text": "rappresentazioni",
+          "start": 54.13,
+          "end": 54.89
+        },
+        {
+          "text": "invarianti",
+          "start": 54.95,
+          "end": 55.59
+        },
+        {
+          "text": "ai",
+          "start": 55.63,
+          "end": 55.71
+        },
+        {
+          "text": "disturbi,",
+          "start": 55.73,
+          "end": 56.23
+        },
+        {
+          "text": "ma",
+          "start": 56.63,
+          "end": 56.69
+        },
+        {
+          "text": "ancora",
+          "start": 56.79,
+          "end": 57.07
+        },
+        {
+          "text": "capaci",
+          "start": 57.11,
+          "end": 57.411
+        },
+        {
+          "text": "di",
+          "start": 57.451,
+          "end": 57.511
+        },
+        {
+          "text": "distinguere",
+          "start": 57.551,
+          "end": 58.071
+        },
+        {
+          "text": "quello",
+          "start": 58.111,
+          "end": 58.311
+        },
+        {
+          "text": "che",
+          "start": 58.351,
+          "end": 58.431
+        },
+        {
+          "text": "conta",
+          "start": 58.471,
+          "end": 58.691
+        }
+      ]
+    },
+    {
+      "start": 58.731,
+      "end": 59.051,
+      "text": "davvero.",
+      "words": [
+        {
+          "text": "davvero.",
+          "start": 58.731,
+          "end": 59.051
+        }
+      ]
+    }
+  ]
+}

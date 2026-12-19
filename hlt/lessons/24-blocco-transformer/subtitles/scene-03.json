@@ -1,0 +1,829 @@
+{
+  "duration": 54.862,
+  "segments": [
+    {
+      "start": 0.275,
+      "end": 4.575,
+      "text": "La feedforward sembra la parte noiosa, e invece è la più grande.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.275,
+          "end": 0.355
+        },
+        {
+          "text": "feedforward",
+          "start": 0.455,
+          "end": 1.375
+        },
+        {
+          "text": "sembra",
+          "start": 1.635,
+          "end": 1.875
+        },
+        {
+          "text": "la",
+          "start": 1.975,
+          "end": 2.035
+        },
+        {
+          "text": "parte",
+          "start": 2.075,
+          "end": 2.335
+        },
+        {
+          "text": "noiosa,",
+          "start": 2.395,
+          "end": 2.855
+        },
+        {
+          "text": "e",
+          "start": 3.215,
+          "end": 3.255
+        },
+        {
+          "text": "invece",
+          "start": 3.295,
+          "end": 3.595
+        },
+        {
+          "text": "è",
+          "start": 3.755,
+          "end": 3.795
+        },
+        {
+          "text": "la",
+          "start": 3.815,
+          "end": 3.895
+        },
+        {
+          "text": "più",
+          "start": 3.935,
+          "end": 4.035
+        },
+        {
+          "text": "grande.",
+          "start": 4.115,
+          "end": 4.575
+        }
+      ]
+    },
+    {
+      "start": 5.235,
+      "end": 9.796,
+      "text": "Due strati: uno allarga di quattro volte, l'altro riporta alla misura di partenza.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 5.235,
+          "end": 5.395
+        },
+        {
+          "text": "strati:",
+          "start": 5.455,
+          "end": 5.856
+        },
+        {
+          "text": "uno",
+          "start": 6.256,
+          "end": 6.436
+        },
+        {
+          "text": "allarga",
+          "start": 6.496,
+          "end": 6.856
+        },
+        {
+          "text": "di",
+          "start": 6.916,
+          "end": 6.976
+        },
+        {
+          "text": "quattro",
+          "start": 7.036,
+          "end": 7.316
+        },
+        {
+          "text": "volte,",
+          "start": 7.356,
+          "end": 7.736
+        },
+        {
+          "text": "l'altro",
+          "start": 8.056,
+          "end": 8.336
+        },
+        {
+          "text": "riporta",
+          "start": 8.416,
+          "end": 8.736
+        },
+        {
+          "text": "alla",
+          "start": 8.756,
+          "end": 8.876
+        },
+        {
+          "text": "misura",
+          "start": 8.916,
+          "end": 9.176
+        },
+        {
+          "text": "di",
+          "start": 9.216,
+          "end": 9.256
+        },
+        {
+          "text": "partenza.",
+          "start": 9.296,
+          "end": 9.796
+        }
+      ]
+    },
+    {
+      "start": 10.276,
+      "end": 12.896,
+      "text": "Due milioni di pesi, il doppio dell'attention.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 10.276,
+          "end": 10.476
+        },
+        {
+          "text": "milioni",
+          "start": 10.516,
+          "end": 10.876
+        },
+        {
+          "text": "di",
+          "start": 10.916,
+          "end": 10.976
+        },
+        {
+          "text": "pesi,",
+          "start": 11.036,
+          "end": 11.336
+        },
+        {
+          "text": "il",
+          "start": 11.696,
+          "end": 11.796
+        },
+        {
+          "text": "doppio",
+          "start": 11.876,
+          "end": 12.216
+        },
+        {
+          "text": "dell'attention.",
+          "start": 12.256,
+          "end": 12.896
+        }
+      ]
+    },
+    {
+      "start": 13.677,
+      "end": 16.397,
+      "text": "Diversi studi suggeriscono che è qui che abitano i fatti:",
+      "words": [
+        {
+          "text": "Diversi",
+          "start": 13.677,
+          "end": 13.997
+        },
+        {
+          "text": "studi",
+          "start": 14.037,
+          "end": 14.237
+        },
+        {
+          "text": "suggeriscono",
+          "start": 14.317,
+          "end": 14.797
+        },
+        {
+          "text": "che",
+          "start": 14.917,
+          "end": 15.017
+        },
+        {
+          "text": "è",
+          "start": 15.057,
+          "end": 15.097
+        },
+        {
+          "text": "qui",
+          "start": 15.197,
+          "end": 15.357
+        },
+        {
+          "text": "che",
+          "start": 15.517,
+          "end": 15.597
+        },
+        {
+          "text": "abitano",
+          "start": 15.657,
+          "end": 15.977
+        },
+        {
+          "text": "i",
+          "start": 16.017,
+          "end": 16.057
+        },
+        {
+          "text": "fatti:",
+          "start": 16.077,
+          "end": 16.397
+        }
+      ]
+    },
+    {
+      "start": 16.797,
+      "end": 18.757,
+      "text": "che Parigi è in Francia, per capirci.",
+      "words": [
+        {
+          "text": "che",
+          "start": 16.797,
+          "end": 16.897
+        },
+        {
+          "text": "Parigi",
+          "start": 17.077,
+          "end": 17.417
+        },
+        {
+          "text": "è",
+          "start": 17.457,
+          "end": 17.497
+        },
+        {
+          "text": "in",
+          "start": 17.517,
+          "end": 17.577
+        },
+        {
+          "text": "Francia,",
+          "start": 17.617,
+          "end": 18.017
+        },
+        {
+          "text": "per",
+          "start": 18.217,
+          "end": 18.317
+        },
+        {
+          "text": "capirci.",
+          "start": 18.357,
+          "end": 18.757
+        }
+      ]
+    },
+    {
+      "start": 19.517,
+      "end": 23.238,
+      "text": "L'attention sposta le informazioni, la feedforward le elabora.",
+      "words": [
+        {
+          "text": "L'attention",
+          "start": 19.517,
+          "end": 19.997
+        },
+        {
+          "text": "sposta",
+          "start": 20.157,
+          "end": 20.557
+        },
+        {
+          "text": "le",
+          "start": 20.598,
+          "end": 20.658
+        },
+        {
+          "text": "informazioni,",
+          "start": 20.698,
+          "end": 21.438
+        },
+        {
+          "text": "la",
+          "start": 21.818,
+          "end": 21.878
+        },
+        {
+          "text": "feedforward",
+          "start": 21.918,
+          "end": 22.538
+        },
+        {
+          "text": "le",
+          "start": 22.718,
+          "end": 22.778
+        },
+        {
+          "text": "elabora.",
+          "start": 22.858,
+          "end": 23.238
+        }
+      ]
+    },
+    {
+      "start": 24.478,
+      "end": 27.218,
+      "text": "La layer norm è lo z-score che già conosci,",
+      "words": [
+        {
+          "text": "La",
+          "start": 24.478,
+          "end": 24.538
+        },
+        {
+          "text": "layer",
+          "start": 24.618,
+          "end": 24.878
+        },
+        {
+          "text": "norm",
+          "start": 24.938,
+          "end": 25.218
+        },
+        {
+          "text": "è",
+          "start": 25.498,
+          "end": 25.538
+        },
+        {
+          "text": "lo",
+          "start": 25.578,
+          "end": 25.678
+        },
+        {
+          "text": "z-score",
+          "start": 25.818,
+          "end": 26.478
+        },
+        {
+          "text": "che",
+          "start": 26.538,
+          "end": 26.618
+        },
+        {
+          "text": "già",
+          "start": 26.678,
+          "end": 26.738
+        },
+        {
+          "text": "conosci,",
+          "start": 26.818,
+          "end": 27.218
+        }
+      ]
+    },
+    {
+      "start": 27.678,
+      "end": 29.659,
+      "text": "applicato al vettore di un solo token:",
+      "words": [
+        {
+          "text": "applicato",
+          "start": 27.678,
+          "end": 28.118
+        },
+        {
+          "text": "al",
+          "start": 28.159,
+          "end": 28.239
+        },
+        {
+          "text": "vettore",
+          "start": 28.279,
+          "end": 28.659
+        },
+        {
+          "text": "di",
+          "start": 28.739,
+          "end": 28.819
+        },
+        {
+          "text": "un",
+          "start": 28.899,
+          "end": 28.999
+        },
+        {
+          "text": "solo",
+          "start": 29.099,
+          "end": 29.319
+        },
+        {
+          "text": "token:",
+          "start": 29.359,
+          "end": 29.659
+        }
+      ]
+    },
+    {
+      "start": 30.239,
+      "end": 34.759,
+      "text": "togli la media, dividi per la deviazione, poi due parametri che si imparano.",
+      "words": [
+        {
+          "text": "togli",
+          "start": 30.239,
+          "end": 30.479
+        },
+        {
+          "text": "la",
+          "start": 30.519,
+          "end": 30.579
+        },
+        {
+          "text": "media,",
+          "start": 30.599,
+          "end": 30.879
+        },
+        {
+          "text": "dividi",
+          "start": 31.359,
+          "end": 31.739
+        },
+        {
+          "text": "per",
+          "start": 31.799,
+          "end": 31.919
+        },
+        {
+          "text": "la",
+          "start": 31.979,
+          "end": 32.039
+        },
+        {
+          "text": "deviazione,",
+          "start": 32.099,
+          "end": 32.719
+        },
+        {
+          "text": "poi",
+          "start": 33.199,
+          "end": 33.359
+        },
+        {
+          "text": "due",
+          "start": 33.419,
+          "end": 33.559
+        },
+        {
+          "text": "parametri",
+          "start": 33.579,
+          "end": 34.019
+        },
+        {
+          "text": "che",
+          "start": 34.059,
+          "end": 34.139
+        },
+        {
+          "text": "si",
+          "start": 34.199,
+          "end": 34.259
+        },
+        {
+          "text": "imparano.",
+          "start": 34.319,
+          "end": 34.759
+        }
+      ]
+    },
+    {
+      "start": 35.8,
+      "end": 37.88,
+      "text": "Due, quattro, sei, otto:",
+      "words": [
+        {
+          "text": "Due,",
+          "start": 35.8,
+          "end": 36.0
+        },
+        {
+          "text": "quattro,",
+          "start": 36.36,
+          "end": 36.76
+        },
+        {
+          "text": "sei,",
+          "start": 37.12,
+          "end": 37.3
+        },
+        {
+          "text": "otto:",
+          "start": 37.52,
+          "end": 37.88
+        }
+      ]
+    },
+    {
+      "start": 38.44,
+      "end": 41.42,
+      "text": "media cinque, e il risultato è centrato su zero.",
+      "words": [
+        {
+          "text": "media",
+          "start": 38.44,
+          "end": 38.7
+        },
+        {
+          "text": "cinque,",
+          "start": 38.76,
+          "end": 39.18
+        },
+        {
+          "text": "e",
+          "start": 39.76,
+          "end": 39.8
+        },
+        {
+          "text": "il",
+          "start": 39.84,
+          "end": 39.92
+        },
+        {
+          "text": "risultato",
+          "start": 39.96,
+          "end": 40.38
+        },
+        {
+          "text": "è",
+          "start": 40.44,
+          "end": 40.48
+        },
+        {
+          "text": "centrato",
+          "start": 40.52,
+          "end": 40.96
+        },
+        {
+          "text": "su",
+          "start": 41.0,
+          "end": 41.06
+        },
+        {
+          "text": "zero.",
+          "start": 41.18,
+          "end": 41.42
+        }
+      ]
+    },
+    {
+      "start": 42.04,
+      "end": 43.921,
+      "text": "Serve a tenere i numeri in una fascia ragionevole,",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 42.04,
+          "end": 42.24
+        },
+        {
+          "text": "a",
+          "start": 42.28,
+          "end": 42.32
+        },
+        {
+          "text": "tenere",
+          "start": 42.34,
+          "end": 42.6
+        },
+        {
+          "text": "i",
+          "start": 42.62,
+          "end": 42.66
+        },
+        {
+          "text": "numeri",
+          "start": 42.68,
+          "end": 42.94
+        },
+        {
+          "text": "in",
+          "start": 42.96,
+          "end": 43.02
+        },
+        {
+          "text": "una",
+          "start": 43.04,
+          "end": 43.14
+        },
+        {
+          "text": "fascia",
+          "start": 43.18,
+          "end": 43.401
+        },
+        {
+          "text": "ragionevole,",
+          "start": 43.421,
+          "end": 43.921
+        }
+      ]
+    },
+    {
+      "start": 44.061,
+      "end": 44.901,
+      "text": "strato dopo strato.",
+      "words": [
+        {
+          "text": "strato",
+          "start": 44.061,
+          "end": 44.321
+        },
+        {
+          "text": "dopo",
+          "start": 44.361,
+          "end": 44.521
+        },
+        {
+          "text": "strato.",
+          "start": 44.581,
+          "end": 44.901
+        }
+      ]
+    },
+    {
+      "start": 45.681,
+      "end": 47.361,
+      "text": "Nei modelli di oggi trovi due varianti.",
+      "words": [
+        {
+          "text": "Nei",
+          "start": 45.681,
+          "end": 45.781
+        },
+        {
+          "text": "modelli",
+          "start": 45.801,
+          "end": 46.081
+        },
+        {
+          "text": "di",
+          "start": 46.121,
+          "end": 46.181
+        },
+        {
+          "text": "oggi",
+          "start": 46.241,
+          "end": 46.441
+        },
+        {
+          "text": "trovi",
+          "start": 46.461,
+          "end": 46.681
+        },
+        {
+          "text": "due",
+          "start": 46.741,
+          "end": 46.881
+        },
+        {
+          "text": "varianti.",
+          "start": 46.901,
+          "end": 47.361
+        }
+      ]
+    },
+    {
+      "start": 47.941,
+      "end": 50.661,
+      "text": "Al posto della ReLU una versione con un cancello,",
+      "words": [
+        {
+          "text": "Al",
+          "start": 47.941,
+          "end": 48.021
+        },
+        {
+          "text": "posto",
+          "start": 48.061,
+          "end": 48.281
+        },
+        {
+          "text": "della",
+          "start": 48.341,
+          "end": 48.501
+        },
+        {
+          "text": "ReLU",
+          "start": 48.581,
+          "end": 48.761
+        },
+        {
+          "text": "una",
+          "start": 49.141,
+          "end": 49.261
+        },
+        {
+          "text": "versione",
+          "start": 49.281,
+          "end": 49.721
+        },
+        {
+          "text": "con",
+          "start": 49.801,
+          "end": 49.961
+        },
+        {
+          "text": "un",
+          "start": 50.021,
+          "end": 50.081
+        },
+        {
+          "text": "cancello,",
+          "start": 50.141,
+          "end": 50.661
+        }
+      ]
+    },
+    {
+      "start": 51.142,
+      "end": 53.282,
+      "text": "e al posto della layer norm una più semplice,",
+      "words": [
+        {
+          "text": "e",
+          "start": 51.142,
+          "end": 51.182
+        },
+        {
+          "text": "al",
+          "start": 51.202,
+          "end": 51.282
+        },
+        {
+          "text": "posto",
+          "start": 51.302,
+          "end": 51.522
+        },
+        {
+          "text": "della",
+          "start": 51.562,
+          "end": 51.742
+        },
+        {
+          "text": "layer",
+          "start": 51.802,
+          "end": 52.062
+        },
+        {
+          "text": "norm",
+          "start": 52.162,
+          "end": 52.362
+        },
+        {
+          "text": "una",
+          "start": 52.502,
+          "end": 52.622
+        },
+        {
+          "text": "più",
+          "start": 52.662,
+          "end": 52.762
+        },
+        {
+          "text": "semplice,",
+          "start": 52.842,
+          "end": 53.282
+        }
+      ]
+    },
+    {
+      "start": 53.562,
+      "end": 54.362,
+      "text": "che non toglie la media.",
+      "words": [
+        {
+          "text": "che",
+          "start": 53.562,
+          "end": 53.642
+        },
+        {
+          "text": "non",
+          "start": 53.682,
+          "end": 53.782
+        },
+        {
+          "text": "toglie",
+          "start": 53.822,
+          "end": 54.002
+        },
+        {
+          "text": "la",
+          "start": 54.042,
+          "end": 54.102
+        },
+        {
+          "text": "media.",
+          "start": 54.122,
+          "end": 54.362
+        }
+      ]
+    }
+  ]
+}

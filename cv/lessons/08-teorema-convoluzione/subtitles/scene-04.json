@@ -1,0 +1,744 @@
+{
+  "duration": 47.636,
+  "segments": [
+    {
+      "start": 0.887,
+      "end": 2.927,
+      "text": "Ora ogni filtro ha due carte d'identità.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 0.887,
+          "end": 1.027
+        },
+        {
+          "text": "ogni",
+          "start": 1.187,
+          "end": 1.347
+        },
+        {
+          "text": "filtro",
+          "start": 1.407,
+          "end": 1.687
+        },
+        {
+          "text": "ha",
+          "start": 1.707,
+          "end": 1.747
+        },
+        {
+          "text": "due",
+          "start": 1.907,
+          "end": 2.107
+        },
+        {
+          "text": "carte",
+          "start": 2.167,
+          "end": 2.427
+        },
+        {
+          "text": "d'identità.",
+          "start": 2.447,
+          "end": 2.927
+        }
+      ]
+    },
+    {
+      "start": 3.347,
+      "end": 6.208,
+      "text": "Nello spazio c'è il kernel, cioè la risposta all'impulso.",
+      "words": [
+        {
+          "text": "Nello",
+          "start": 3.347,
+          "end": 3.527
+        },
+        {
+          "text": "spazio",
+          "start": 3.547,
+          "end": 3.907
+        },
+        {
+          "text": "c'è",
+          "start": 3.967,
+          "end": 4.067
+        },
+        {
+          "text": "il",
+          "start": 4.107,
+          "end": 4.167
+        },
+        {
+          "text": "kernel,",
+          "start": 4.227,
+          "end": 4.667
+        },
+        {
+          "text": "cioè",
+          "start": 4.927,
+          "end": 5.068
+        },
+        {
+          "text": "la",
+          "start": 5.128,
+          "end": 5.188
+        },
+        {
+          "text": "risposta",
+          "start": 5.228,
+          "end": 5.628
+        },
+        {
+          "text": "all'impulso.",
+          "start": 5.668,
+          "end": 6.208
+        }
+      ]
+    },
+    {
+      "start": 6.728,
+      "end": 12.409,
+      "text": "In frequenza c'è la funzione di trasferimento, che dice quanto ogni frequenza viene amplificata o",
+      "words": [
+        {
+          "text": "In",
+          "start": 6.728,
+          "end": 6.828
+        },
+        {
+          "text": "frequenza",
+          "start": 6.888,
+          "end": 7.468
+        },
+        {
+          "text": "c'è",
+          "start": 7.548,
+          "end": 7.648
+        },
+        {
+          "text": "la",
+          "start": 7.688,
+          "end": 7.748
+        },
+        {
+          "text": "funzione",
+          "start": 7.788,
+          "end": 8.268
+        },
+        {
+          "text": "di",
+          "start": 8.308,
+          "end": 8.368
+        },
+        {
+          "text": "trasferimento,",
+          "start": 8.408,
+          "end": 9.108
+        },
+        {
+          "text": "che",
+          "start": 9.528,
+          "end": 9.608
+        },
+        {
+          "text": "dice",
+          "start": 9.648,
+          "end": 9.848
+        },
+        {
+          "text": "quanto",
+          "start": 9.928,
+          "end": 10.229
+        },
+        {
+          "text": "ogni",
+          "start": 10.269,
+          "end": 10.429
+        },
+        {
+          "text": "frequenza",
+          "start": 10.509,
+          "end": 11.029
+        },
+        {
+          "text": "viene",
+          "start": 11.089,
+          "end": 11.309
+        },
+        {
+          "text": "amplificata",
+          "start": 11.469,
+          "end": 12.189
+        },
+        {
+          "text": "o",
+          "start": 12.369,
+          "end": 12.409
+        }
+      ]
+    },
+    {
+      "start": 12.469,
+      "end": 13.029,
+      "text": "attenuata.",
+      "words": [
+        {
+          "text": "attenuata.",
+          "start": 12.469,
+          "end": 13.029
+        }
+      ]
+    },
+    {
+      "start": 13.669,
+      "end": 15.87,
+      "text": "Guardando la seconda, i filtri si dividono in famiglie.",
+      "words": [
+        {
+          "text": "Guardando",
+          "start": 13.669,
+          "end": 14.029
+        },
+        {
+          "text": "la",
+          "start": 14.049,
+          "end": 14.109
+        },
+        {
+          "text": "seconda,",
+          "start": 14.149,
+          "end": 14.469
+        },
+        {
+          "text": "i",
+          "start": 14.529,
+          "end": 14.569
+        },
+        {
+          "text": "filtri",
+          "start": 14.569,
+          "end": 14.849
+        },
+        {
+          "text": "si",
+          "start": 14.969,
+          "end": 15.05
+        },
+        {
+          "text": "dividono",
+          "start": 15.09,
+          "end": 15.41
+        },
+        {
+          "text": "in",
+          "start": 15.43,
+          "end": 15.49
+        },
+        {
+          "text": "famiglie.",
+          "start": 15.51,
+          "end": 15.87
+        }
+      ]
+    },
+    {
+      "start": 16.43,
+      "end": 19.05,
+      "text": "Il passa-basso lascia passare le frequenze basse.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 16.43,
+          "end": 16.51
+        },
+        {
+          "text": "passa-basso",
+          "start": 16.59,
+          "end": 17.33
+        },
+        {
+          "text": "lascia",
+          "start": 17.49,
+          "end": 17.71
+        },
+        {
+          "text": "passare",
+          "start": 17.75,
+          "end": 18.09
+        },
+        {
+          "text": "le",
+          "start": 18.15,
+          "end": 18.21
+        },
+        {
+          "text": "frequenze",
+          "start": 18.25,
+          "end": 18.65
+        },
+        {
+          "text": "basse.",
+          "start": 18.69,
+          "end": 19.05
+        }
+      ]
+    },
+    {
+      "start": 19.45,
+      "end": 20.691,
+      "text": "Il passa-alto fa il contrario.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 19.45,
+          "end": 19.53
+        },
+        {
+          "text": "passa-alto",
+          "start": 19.57,
+          "end": 20.051
+        },
+        {
+          "text": "fa",
+          "start": 20.091,
+          "end": 20.151
+        },
+        {
+          "text": "il",
+          "start": 20.171,
+          "end": 20.231
+        },
+        {
+          "text": "contrario.",
+          "start": 20.251,
+          "end": 20.691
+        }
+      ]
+    },
+    {
+      "start": 21.051,
+      "end": 23.191,
+      "text": "Il passa-banda tiene solo un intervallo in mezzo.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 21.051,
+          "end": 21.111
+        },
+        {
+          "text": "passa-banda",
+          "start": 21.151,
+          "end": 21.671
+        },
+        {
+          "text": "tiene",
+          "start": 21.731,
+          "end": 21.911
+        },
+        {
+          "text": "solo",
+          "start": 21.951,
+          "end": 22.131
+        },
+        {
+          "text": "un",
+          "start": 22.211,
+          "end": 22.271
+        },
+        {
+          "text": "intervallo",
+          "start": 22.331,
+          "end": 22.771
+        },
+        {
+          "text": "in",
+          "start": 22.791,
+          "end": 22.851
+        },
+        {
+          "text": "mezzo.",
+          "start": 22.891,
+          "end": 23.191
+        }
+      ]
+    },
+    {
+      "start": 23.971,
+      "end": 26.472,
+      "text": "In pratica il primo sfoca e riduce il rumore:",
+      "words": [
+        {
+          "text": "In",
+          "start": 23.971,
+          "end": 24.051
+        },
+        {
+          "text": "pratica",
+          "start": 24.071,
+          "end": 24.411
+        },
+        {
+          "text": "il",
+          "start": 24.591,
+          "end": 24.671
+        },
+        {
+          "text": "primo",
+          "start": 24.711,
+          "end": 24.932
+        },
+        {
+          "text": "sfoca",
+          "start": 25.012,
+          "end": 25.432
+        },
+        {
+          "text": "e",
+          "start": 25.672,
+          "end": 25.712
+        },
+        {
+          "text": "riduce",
+          "start": 25.752,
+          "end": 26.032
+        },
+        {
+          "text": "il",
+          "start": 26.052,
+          "end": 26.112
+        },
+        {
+          "text": "rumore:",
+          "start": 26.132,
+          "end": 26.472
+        }
+      ]
+    },
+    {
+      "start": 26.892,
+      "end": 28.272,
+      "text": "la gaussiana è l'esempio classico.",
+      "words": [
+        {
+          "text": "la",
+          "start": 26.892,
+          "end": 26.952
+        },
+        {
+          "text": "gaussiana",
+          "start": 27.012,
+          "end": 27.472
+        },
+        {
+          "text": "è",
+          "start": 27.512,
+          "end": 27.552
+        },
+        {
+          "text": "l'esempio",
+          "start": 27.532,
+          "end": 27.832
+        },
+        {
+          "text": "classico.",
+          "start": 27.852,
+          "end": 28.272
+        }
+      ]
+    },
+    {
+      "start": 28.812,
+      "end": 31.933,
+      "text": "Il secondo estrae bordi e dettagli, come una derivata,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 28.812,
+          "end": 28.912
+        },
+        {
+          "text": "secondo",
+          "start": 28.952,
+          "end": 29.272
+        },
+        {
+          "text": "estrae",
+          "start": 29.312,
+          "end": 29.592
+        },
+        {
+          "text": "bordi",
+          "start": 29.712,
+          "end": 30.093
+        },
+        {
+          "text": "e",
+          "start": 30.153,
+          "end": 30.193
+        },
+        {
+          "text": "dettagli,",
+          "start": 30.253,
+          "end": 30.833
+        },
+        {
+          "text": "come",
+          "start": 31.213,
+          "end": 31.353
+        },
+        {
+          "text": "una",
+          "start": 31.393,
+          "end": 31.473
+        },
+        {
+          "text": "derivata,",
+          "start": 31.513,
+          "end": 31.933
+        }
+      ]
+    },
+    {
+      "start": 32.253,
+      "end": 34.874,
+      "text": "oppure l'originale meno la sua versione sfocata.",
+      "words": [
+        {
+          "text": "oppure",
+          "start": 32.253,
+          "end": 32.493
+        },
+        {
+          "text": "l'originale",
+          "start": 32.633,
+          "end": 33.293
+        },
+        {
+          "text": "meno",
+          "start": 33.413,
+          "end": 33.693
+        },
+        {
+          "text": "la",
+          "start": 33.753,
+          "end": 33.813
+        },
+        {
+          "text": "sua",
+          "start": 33.853,
+          "end": 33.973
+        },
+        {
+          "text": "versione",
+          "start": 34.013,
+          "end": 34.353
+        },
+        {
+          "text": "sfocata.",
+          "start": 34.393,
+          "end": 34.874
+        }
+      ]
+    },
+    {
+      "start": 35.474,
+      "end": 39.795,
+      "text": "Il terzo trova strutture di una certa dimensione, e lo vedremo con il Laplaciano di",
+      "words": [
+        {
+          "text": "Il",
+          "start": 35.474,
+          "end": 35.574
+        },
+        {
+          "text": "terzo",
+          "start": 35.674,
+          "end": 36.054
+        },
+        {
+          "text": "trova",
+          "start": 36.114,
+          "end": 36.334
+        },
+        {
+          "text": "strutture",
+          "start": 36.394,
+          "end": 36.914
+        },
+        {
+          "text": "di",
+          "start": 36.974,
+          "end": 37.014
+        },
+        {
+          "text": "una",
+          "start": 37.034,
+          "end": 37.134
+        },
+        {
+          "text": "certa",
+          "start": 37.194,
+          "end": 37.454
+        },
+        {
+          "text": "dimensione,",
+          "start": 37.494,
+          "end": 38.034
+        },
+        {
+          "text": "e",
+          "start": 38.434,
+          "end": 38.474
+        },
+        {
+          "text": "lo",
+          "start": 38.494,
+          "end": 38.554
+        },
+        {
+          "text": "vedremo",
+          "start": 38.574,
+          "end": 38.874
+        },
+        {
+          "text": "con",
+          "start": 38.954,
+          "end": 39.074
+        },
+        {
+          "text": "il",
+          "start": 39.114,
+          "end": 39.174
+        },
+        {
+          "text": "Laplaciano",
+          "start": 39.214,
+          "end": 39.694
+        },
+        {
+          "text": "di",
+          "start": 39.734,
+          "end": 39.795
+        }
+      ]
+    },
+    {
+      "start": 39.835,
+      "end": 40.355,
+      "text": "gaussiana.",
+      "words": [
+        {
+          "text": "gaussiana.",
+          "start": 39.835,
+          "end": 40.355
+        }
+      ]
+    },
+    {
+      "start": 40.935,
+      "end": 43.455,
+      "text": "Progettare un filtro diventa disegnare una curva.",
+      "words": [
+        {
+          "text": "Progettare",
+          "start": 40.935,
+          "end": 41.375
+        },
+        {
+          "text": "un",
+          "start": 41.415,
+          "end": 41.475
+        },
+        {
+          "text": "filtro",
+          "start": 41.515,
+          "end": 41.895
+        },
+        {
+          "text": "diventa",
+          "start": 42.055,
+          "end": 42.395
+        },
+        {
+          "text": "disegnare",
+          "start": 42.455,
+          "end": 42.915
+        },
+        {
+          "text": "una",
+          "start": 42.975,
+          "end": 43.075
+        },
+        {
+          "text": "curva.",
+          "start": 43.115,
+          "end": 43.455
+        }
+      ]
+    },
+    {
+      "start": 44.235,
+      "end": 45.116,
+      "text": "E due filtri in fila?",
+      "words": [
+        {
+          "text": "E",
+          "start": 44.235,
+          "end": 44.275
+        },
+        {
+          "text": "due",
+          "start": 44.395,
+          "end": 44.515
+        },
+        {
+          "text": "filtri",
+          "start": 44.535,
+          "end": 44.796
+        },
+        {
+          "text": "in",
+          "start": 44.836,
+          "end": 44.876
+        },
+        {
+          "text": "fila?",
+          "start": 44.896,
+          "end": 45.116
+        }
+      ]
+    },
+    {
+      "start": 45.776,
+      "end": 47.136,
+      "text": "Si moltiplicano le loro curve.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 45.776,
+          "end": 45.836
+        },
+        {
+          "text": "moltiplicano",
+          "start": 45.896,
+          "end": 46.516
+        },
+        {
+          "text": "le",
+          "start": 46.556,
+          "end": 46.616
+        },
+        {
+          "text": "loro",
+          "start": 46.656,
+          "end": 46.796
+        },
+        {
+          "text": "curve.",
+          "start": 46.856,
+          "end": 47.136
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,841 @@
+{
+  "duration": 62.174,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.321,
+      "text": "Computer Vision vuol dire questo: far estrarre a una macchina significato,",
+      "words": [
+        {
+          "text": "Computer",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "text": "Vision",
+          "start": 0.48,
+          "end": 0.76
+        },
+        {
+          "text": "vuol",
+          "start": 0.82,
+          "end": 0.98
+        },
+        {
+          "text": "dire",
+          "start": 1.0,
+          "end": 1.18
+        },
+        {
+          "text": "questo:",
+          "start": 1.22,
+          "end": 1.58
+        },
+        {
+          "text": "far",
+          "start": 2.02,
+          "end": 2.18
+        },
+        {
+          "text": "estrarre",
+          "start": 2.22,
+          "end": 2.78
+        },
+        {
+          "text": "a",
+          "start": 2.82,
+          "end": 2.86
+        },
+        {
+          "text": "una",
+          "start": 2.88,
+          "end": 2.98
+        },
+        {
+          "text": "macchina",
+          "start": 3.02,
+          "end": 3.401
+        },
+        {
+          "text": "significato,",
+          "start": 3.501,
+          "end": 4.321
+        }
+      ]
+    },
+    {
+      "start": 4.641,
+      "end": 7.021,
+      "text": "struttura e decisioni da dati visivi.",
+      "words": [
+        {
+          "text": "struttura",
+          "start": 4.641,
+          "end": 5.241
+        },
+        {
+          "text": "e",
+          "start": 5.301,
+          "end": 5.341
+        },
+        {
+          "text": "decisioni",
+          "start": 5.401,
+          "end": 6.061
+        },
+        {
+          "text": "da",
+          "start": 6.301,
+          "end": 6.361
+        },
+        {
+          "text": "dati",
+          "start": 6.421,
+          "end": 6.601
+        },
+        {
+          "text": "visivi.",
+          "start": 6.661,
+          "end": 7.021
+        }
+      ]
+    },
+    {
+      "start": 7.561,
+      "end": 10.022,
+      "text": "Cioè da immagini, video, mappe di profondità.",
+      "words": [
+        {
+          "text": "Cioè",
+          "start": 7.561,
+          "end": 7.721
+        },
+        {
+          "text": "da",
+          "start": 7.821,
+          "end": 7.881
+        },
+        {
+          "text": "immagini,",
+          "start": 7.961,
+          "end": 8.461
+        },
+        {
+          "text": "video,",
+          "start": 8.581,
+          "end": 8.961
+        },
+        {
+          "text": "mappe",
+          "start": 9.181,
+          "end": 9.421
+        },
+        {
+          "text": "di",
+          "start": 9.461,
+          "end": 9.522
+        },
+        {
+          "text": "profondità.",
+          "start": 9.542,
+          "end": 10.022
+        }
+      ]
+    },
+    {
+      "start": 11.062,
+      "end": 15.322,
+      "text": "Conviene dividere i problemi in tre livelli, guardando che cosa esce dall'algoritmo.",
+      "words": [
+        {
+          "text": "Conviene",
+          "start": 11.062,
+          "end": 11.362
+        },
+        {
+          "text": "dividere",
+          "start": 11.402,
+          "end": 11.742
+        },
+        {
+          "text": "i",
+          "start": 11.802,
+          "end": 11.842
+        },
+        {
+          "text": "problemi",
+          "start": 11.842,
+          "end": 12.242
+        },
+        {
+          "text": "in",
+          "start": 12.462,
+          "end": 12.542
+        },
+        {
+          "text": "tre",
+          "start": 12.622,
+          "end": 12.762
+        },
+        {
+          "text": "livelli,",
+          "start": 12.842,
+          "end": 13.302
+        },
+        {
+          "text": "guardando",
+          "start": 13.542,
+          "end": 13.922
+        },
+        {
+          "text": "che",
+          "start": 14.002,
+          "end": 14.082
+        },
+        {
+          "text": "cosa",
+          "start": 14.162,
+          "end": 14.382
+        },
+        {
+          "text": "esce",
+          "start": 14.462,
+          "end": 14.642
+        },
+        {
+          "text": "dall'algoritmo.",
+          "start": 14.682,
+          "end": 15.322
+        }
+      ]
+    },
+    {
+      "start": 16.163,
+      "end": 18.643,
+      "text": "Al livello basso esce ancora un valore per ogni pixel:",
+      "words": [
+        {
+          "text": "Al",
+          "start": 16.163,
+          "end": 16.243
+        },
+        {
+          "text": "livello",
+          "start": 16.283,
+          "end": 16.543
+        },
+        {
+          "text": "basso",
+          "start": 16.583,
+          "end": 16.883
+        },
+        {
+          "text": "esce",
+          "start": 17.043,
+          "end": 17.243
+        },
+        {
+          "text": "ancora",
+          "start": 17.303,
+          "end": 17.603
+        },
+        {
+          "text": "un",
+          "start": 17.623,
+          "end": 17.683
+        },
+        {
+          "text": "valore",
+          "start": 17.723,
+          "end": 17.983
+        },
+        {
+          "text": "per",
+          "start": 18.003,
+          "end": 18.103
+        },
+        {
+          "text": "ogni",
+          "start": 18.123,
+          "end": 18.263
+        },
+        {
+          "text": "pixel:",
+          "start": 18.303,
+          "end": 18.643
+        }
+      ]
+    },
+    {
+      "start": 19.123,
+      "end": 23.644,
+      "text": "un'immagine ripulita dal rumore, una mappa dei bordi, il movimento punto per punto.",
+      "words": [
+        {
+          "text": "un'immagine",
+          "start": 19.123,
+          "end": 19.583
+        },
+        {
+          "text": "ripulita",
+          "start": 19.643,
+          "end": 20.003
+        },
+        {
+          "text": "dal",
+          "start": 20.043,
+          "end": 20.143
+        },
+        {
+          "text": "rumore,",
+          "start": 20.183,
+          "end": 20.563
+        },
+        {
+          "text": "una",
+          "start": 20.843,
+          "end": 20.983
+        },
+        {
+          "text": "mappa",
+          "start": 21.043,
+          "end": 21.283
+        },
+        {
+          "text": "dei",
+          "start": 21.343,
+          "end": 21.463
+        },
+        {
+          "text": "bordi,",
+          "start": 21.503,
+          "end": 21.883
+        },
+        {
+          "text": "il",
+          "start": 22.364,
+          "end": 22.464
+        },
+        {
+          "text": "movimento",
+          "start": 22.504,
+          "end": 22.904
+        },
+        {
+          "text": "punto",
+          "start": 22.944,
+          "end": 23.164
+        },
+        {
+          "text": "per",
+          "start": 23.184,
+          "end": 23.284
+        },
+        {
+          "text": "punto.",
+          "start": 23.344,
+          "end": 23.644
+        }
+      ]
+    },
+    {
+      "start": 24.504,
+      "end": 26.144,
+      "text": "Al livello medio esce struttura:",
+      "words": [
+        {
+          "text": "Al",
+          "start": 24.504,
+          "end": 24.564
+        },
+        {
+          "text": "livello",
+          "start": 24.604,
+          "end": 24.904
+        },
+        {
+          "text": "medio",
+          "start": 24.944,
+          "end": 25.204
+        },
+        {
+          "text": "esce",
+          "start": 25.344,
+          "end": 25.544
+        },
+        {
+          "text": "struttura:",
+          "start": 25.604,
+          "end": 26.144
+        }
+      ]
+    },
+    {
+      "start": 26.704,
+      "end": 30.165,
+      "text": "regioni, profondità, punti che si corrispondono tra due foto,",
+      "words": [
+        {
+          "text": "regioni,",
+          "start": 26.704,
+          "end": 27.144
+        },
+        {
+          "text": "profondità,",
+          "start": 27.384,
+          "end": 27.984
+        },
+        {
+          "text": "punti",
+          "start": 28.344,
+          "end": 28.585
+        },
+        {
+          "text": "che",
+          "start": 28.625,
+          "end": 28.705
+        },
+        {
+          "text": "si",
+          "start": 28.745,
+          "end": 28.805
+        },
+        {
+          "text": "corrispondono",
+          "start": 28.865,
+          "end": 29.445
+        },
+        {
+          "text": "tra",
+          "start": 29.485,
+          "end": 29.585
+        },
+        {
+          "text": "due",
+          "start": 29.665,
+          "end": 29.785
+        },
+        {
+          "text": "foto,",
+          "start": 29.825,
+          "end": 30.165
+        }
+      ]
+    },
+    {
+      "start": 30.605,
+      "end": 32.085,
+      "text": "una ricostruzione tridimensionale.",
+      "words": [
+        {
+          "text": "una",
+          "start": 30.605,
+          "end": 30.705
+        },
+        {
+          "text": "ricostruzione",
+          "start": 30.745,
+          "end": 31.305
+        },
+        {
+          "text": "tridimensionale.",
+          "start": 31.365,
+          "end": 32.085
+        }
+      ]
+    },
+    {
+      "start": 32.945,
+      "end": 37.266,
+      "text": "Al livello alto esce significato: c'è un gatto dentro una borsa.",
+      "words": [
+        {
+          "text": "Al",
+          "start": 32.945,
+          "end": 33.005
+        },
+        {
+          "text": "livello",
+          "start": 33.045,
+          "end": 33.345
+        },
+        {
+          "text": "alto",
+          "start": 33.405,
+          "end": 33.665
+        },
+        {
+          "text": "esce",
+          "start": 33.825,
+          "end": 34.045
+        },
+        {
+          "text": "significato:",
+          "start": 34.185,
+          "end": 34.986
+        },
+        {
+          "text": "c'è",
+          "start": 35.506,
+          "end": 35.626
+        },
+        {
+          "text": "un",
+          "start": 35.766,
+          "end": 35.866
+        },
+        {
+          "text": "gatto",
+          "start": 35.986,
+          "end": 36.406
+        },
+        {
+          "text": "dentro",
+          "start": 36.526,
+          "end": 36.766
+        },
+        {
+          "text": "una",
+          "start": 36.806,
+          "end": 36.906
+        },
+        {
+          "text": "borsa.",
+          "start": 36.946,
+          "end": 37.266
+        }
+      ]
+    },
+    {
+      "start": 37.866,
+      "end": 41.066,
+      "text": "E per capire una scena così non basta riconoscere i singoli oggetti,",
+      "words": [
+        {
+          "text": "E",
+          "start": 37.866,
+          "end": 37.906
+        },
+        {
+          "text": "per",
+          "start": 37.926,
+          "end": 38.026
+        },
+        {
+          "text": "capire",
+          "start": 38.066,
+          "end": 38.306
+        },
+        {
+          "text": "una",
+          "start": 38.346,
+          "end": 38.426
+        },
+        {
+          "text": "scena",
+          "start": 38.446,
+          "end": 38.646
+        },
+        {
+          "text": "così",
+          "start": 38.706,
+          "end": 38.886
+        },
+        {
+          "text": "non",
+          "start": 39.106,
+          "end": 39.226
+        },
+        {
+          "text": "basta",
+          "start": 39.286,
+          "end": 39.586
+        },
+        {
+          "text": "riconoscere",
+          "start": 39.626,
+          "end": 40.106
+        },
+        {
+          "text": "i",
+          "start": 40.146,
+          "end": 40.186
+        },
+        {
+          "text": "singoli",
+          "start": 40.226,
+          "end": 40.586
+        },
+        {
+          "text": "oggetti,",
+          "start": 40.646,
+          "end": 41.066
+        }
+      ]
+    },
+    {
+      "start": 41.527,
+      "end": 43.687,
+      "text": "bisogna ragionare sulla loro relazione.",
+      "words": [
+        {
+          "text": "bisogna",
+          "start": 41.527,
+          "end": 41.867
+        },
+        {
+          "text": "ragionare",
+          "start": 42.027,
+          "end": 42.567
+        },
+        {
+          "text": "sulla",
+          "start": 42.647,
+          "end": 42.847
+        },
+        {
+          "text": "loro",
+          "start": 42.907,
+          "end": 43.087
+        },
+        {
+          "text": "relazione.",
+          "start": 43.127,
+          "end": 43.687
+        }
+      ]
+    },
+    {
+      "start": 44.747,
+      "end": 45.307,
+      "text": "Sembra facile?",
+      "words": [
+        {
+          "text": "Sembra",
+          "start": 44.747,
+          "end": 44.927
+        },
+        {
+          "text": "facile?",
+          "start": 44.967,
+          "end": 45.307
+        }
+      ]
+    },
+    {
+      "start": 46.327,
+      "end": 48.368,
+      "text": "Nel millenovecentosessantasei, al MIT,",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 46.327,
+          "end": 46.447
+        },
+        {
+          "text": "millenovecentosessantasei,",
+          "start": 46.467,
+          "end": 48.108
+        },
+        {
+          "text": "al",
+          "start": 48.108,
+          "end": 48.148
+        },
+        {
+          "text": "MIT,",
+          "start": 48.148,
+          "end": 48.368
+        }
+      ]
+    },
+    {
+      "start": 49.048,
+      "end": 52.368,
+      "text": "Seymour Papert propose la visione come progetto estivo per studenti.",
+      "words": [
+        {
+          "text": "Seymour",
+          "start": 49.048,
+          "end": 49.388
+        },
+        {
+          "text": "Papert",
+          "start": 49.448,
+          "end": 49.768
+        },
+        {
+          "text": "propose",
+          "start": 49.848,
+          "end": 50.188
+        },
+        {
+          "text": "la",
+          "start": 50.228,
+          "end": 50.288
+        },
+        {
+          "text": "visione",
+          "start": 50.348,
+          "end": 50.768
+        },
+        {
+          "text": "come",
+          "start": 50.828,
+          "end": 51.008
+        },
+        {
+          "text": "progetto",
+          "start": 51.108,
+          "end": 51.448
+        },
+        {
+          "text": "estivo",
+          "start": 51.488,
+          "end": 51.748
+        },
+        {
+          "text": "per",
+          "start": 51.788,
+          "end": 51.888
+        },
+        {
+          "text": "studenti.",
+          "start": 51.928,
+          "end": 52.368
+        }
+      ]
+    },
+    {
+      "start": 52.848,
+      "end": 55.069,
+      "text": "L'obiettivo finale era dare un nome agli oggetti.",
+      "words": [
+        {
+          "text": "L'obiettivo",
+          "start": 52.848,
+          "end": 53.288
+        },
+        {
+          "text": "finale",
+          "start": 53.328,
+          "end": 53.648
+        },
+        {
+          "text": "era",
+          "start": 53.688,
+          "end": 53.788
+        },
+        {
+          "text": "dare",
+          "start": 53.848,
+          "end": 54.009
+        },
+        {
+          "text": "un",
+          "start": 54.049,
+          "end": 54.109
+        },
+        {
+          "text": "nome",
+          "start": 54.189,
+          "end": 54.409
+        },
+        {
+          "text": "agli",
+          "start": 54.449,
+          "end": 54.609
+        },
+        {
+          "text": "oggetti.",
+          "start": 54.649,
+          "end": 55.069
+        }
+      ]
+    },
+    {
+      "start": 55.949,
+      "end": 59.089,
+      "text": "Sessant'anni dopo stiamo ancora cercando di finire quel progetto.",
+      "words": [
+        {
+          "text": "Sessant'anni",
+          "start": 55.949,
+          "end": 56.449
+        },
+        {
+          "text": "dopo",
+          "start": 56.469,
+          "end": 56.669
+        },
+        {
+          "text": "stiamo",
+          "start": 56.789,
+          "end": 57.009
+        },
+        {
+          "text": "ancora",
+          "start": 57.049,
+          "end": 57.489
+        },
+        {
+          "text": "cercando",
+          "start": 57.569,
+          "end": 58.029
+        },
+        {
+          "text": "di",
+          "start": 58.089,
+          "end": 58.149
+        },
+        {
+          "text": "finire",
+          "start": 58.189,
+          "end": 58.469
+        },
+        {
+          "text": "quel",
+          "start": 58.509,
+          "end": 58.629
+        },
+        {
+          "text": "progetto.",
+          "start": 58.649,
+          "end": 59.089
+        }
+      ]
+    },
+    {
+      "start": 59.629,
+      "end": 61.09,
+      "text": "In questo capitolo vediamo perché.",
+      "words": [
+        {
+          "text": "In",
+          "start": 59.629,
+          "end": 59.709
+        },
+        {
+          "text": "questo",
+          "start": 59.749,
+          "end": 59.929
+        },
+        {
+          "text": "capitolo",
+          "start": 59.969,
+          "end": 60.37
+        },
+        {
+          "text": "vediamo",
+          "start": 60.53,
+          "end": 60.81
+        },
+        {
+          "text": "perché.",
+          "start": 60.85,
+          "end": 61.09
+        }
+      ]
+    }
+  ]
+}

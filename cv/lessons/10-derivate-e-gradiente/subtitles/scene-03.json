@@ -1,0 +1,802 @@
+{
+  "duration": 52.765,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 3.72,
+      "text": "Se ti do solo le differenze fra pixel, sai ricostruire l'immagine?",
+      "words": [
+        {
+          "text": "Se",
+          "start": 0.06,
+          "end": 0.14
+        },
+        {
+          "text": "ti",
+          "start": 0.18,
+          "end": 0.26
+        },
+        {
+          "text": "do",
+          "start": 0.3,
+          "end": 0.38
+        },
+        {
+          "text": "solo",
+          "start": 0.48,
+          "end": 0.66
+        },
+        {
+          "text": "le",
+          "start": 0.7,
+          "end": 0.76
+        },
+        {
+          "text": "differenze",
+          "start": 0.8,
+          "end": 1.36
+        },
+        {
+          "text": "fra",
+          "start": 1.42,
+          "end": 1.52
+        },
+        {
+          "text": "pixel,",
+          "start": 1.58,
+          "end": 2.06
+        },
+        {
+          "text": "sai",
+          "start": 2.46,
+          "end": 2.6
+        },
+        {
+          "text": "ricostruire",
+          "start": 2.64,
+          "end": 3.16
+        },
+        {
+          "text": "l'immagine?",
+          "start": 3.2,
+          "end": 3.72
+        }
+      ]
+    },
+    {
+      "start": 4.46,
+      "end": 4.84,
+      "text": "Quasi.",
+      "words": [
+        {
+          "text": "Quasi.",
+          "start": 4.46,
+          "end": 4.84
+        }
+      ]
+    },
+    {
+      "start": 5.441,
+      "end": 9.301,
+      "text": "Se il bordo è riempito di zeri, la prima differenza è proprio il primo pixel.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 5.441,
+          "end": 5.501
+        },
+        {
+          "text": "il",
+          "start": 5.561,
+          "end": 5.621
+        },
+        {
+          "text": "bordo",
+          "start": 5.661,
+          "end": 5.881
+        },
+        {
+          "text": "è",
+          "start": 5.921,
+          "end": 5.961
+        },
+        {
+          "text": "riempito",
+          "start": 6.021,
+          "end": 6.421
+        },
+        {
+          "text": "di",
+          "start": 6.461,
+          "end": 6.541
+        },
+        {
+          "text": "zeri,",
+          "start": 6.641,
+          "end": 6.941
+        },
+        {
+          "text": "la",
+          "start": 7.261,
+          "end": 7.321
+        },
+        {
+          "text": "prima",
+          "start": 7.361,
+          "end": 7.561
+        },
+        {
+          "text": "differenza",
+          "start": 7.601,
+          "end": 8.101
+        },
+        {
+          "text": "è",
+          "start": 8.241,
+          "end": 8.281
+        },
+        {
+          "text": "proprio",
+          "start": 8.321,
+          "end": 8.561
+        },
+        {
+          "text": "il",
+          "start": 8.601,
+          "end": 8.661
+        },
+        {
+          "text": "primo",
+          "start": 8.681,
+          "end": 8.861
+        },
+        {
+          "text": "pixel.",
+          "start": 8.921,
+          "end": 9.301
+        }
+      ]
+    },
+    {
+      "start": 9.801,
+      "end": 12.421,
+      "text": "Da lì sommi una differenza alla volta, e ritrovi tutto.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 9.801,
+          "end": 9.861
+        },
+        {
+          "text": "lì",
+          "start": 9.901,
+          "end": 9.961
+        },
+        {
+          "text": "sommi",
+          "start": 10.181,
+          "end": 10.381
+        },
+        {
+          "text": "una",
+          "start": 10.441,
+          "end": 10.541
+        },
+        {
+          "text": "differenza",
+          "start": 10.581,
+          "end": 11.001
+        },
+        {
+          "text": "alla",
+          "start": 11.041,
+          "end": 11.161
+        },
+        {
+          "text": "volta,",
+          "start": 11.201,
+          "end": 11.501
+        },
+        {
+          "text": "e",
+          "start": 11.741,
+          "end": 11.781
+        },
+        {
+          "text": "ritrovi",
+          "start": 11.801,
+          "end": 12.081
+        },
+        {
+          "text": "tutto.",
+          "start": 12.141,
+          "end": 12.421
+        }
+      ]
+    },
+    {
+      "start": 13.301,
+      "end": 17.422,
+      "text": "L'inversa della derivata è la somma cumulativa, cioè un integrale.",
+      "words": [
+        {
+          "text": "L'inversa",
+          "start": 13.301,
+          "end": 13.801
+        },
+        {
+          "text": "della",
+          "start": 13.881,
+          "end": 14.041
+        },
+        {
+          "text": "derivata",
+          "start": 14.081,
+          "end": 14.561
+        },
+        {
+          "text": "è",
+          "start": 14.701,
+          "end": 14.741
+        },
+        {
+          "text": "la",
+          "start": 14.781,
+          "end": 14.861
+        },
+        {
+          "text": "somma",
+          "start": 14.981,
+          "end": 15.301
+        },
+        {
+          "text": "cumulativa,",
+          "start": 15.361,
+          "end": 15.981
+        },
+        {
+          "text": "cioè",
+          "start": 16.242,
+          "end": 16.422
+        },
+        {
+          "text": "un",
+          "start": 16.662,
+          "end": 16.762
+        },
+        {
+          "text": "integrale.",
+          "start": 16.822,
+          "end": 17.422
+        }
+      ]
+    },
+    {
+      "start": 18.302,
+      "end": 21.182,
+      "text": "Se invece tieni solo le differenze interne, hai un numero in meno.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 18.302,
+          "end": 18.362
+        },
+        {
+          "text": "invece",
+          "start": 18.402,
+          "end": 18.602
+        },
+        {
+          "text": "tieni",
+          "start": 18.642,
+          "end": 18.822
+        },
+        {
+          "text": "solo",
+          "start": 18.882,
+          "end": 19.062
+        },
+        {
+          "text": "le",
+          "start": 19.082,
+          "end": 19.142
+        },
+        {
+          "text": "differenze",
+          "start": 19.202,
+          "end": 19.582
+        },
+        {
+          "text": "interne,",
+          "start": 19.642,
+          "end": 20.102
+        },
+        {
+          "text": "hai",
+          "start": 20.342,
+          "end": 20.482
+        },
+        {
+          "text": "un",
+          "start": 20.502,
+          "end": 20.582
+        },
+        {
+          "text": "numero",
+          "start": 20.622,
+          "end": 20.842
+        },
+        {
+          "text": "in",
+          "start": 20.882,
+          "end": 20.922
+        },
+        {
+          "text": "meno.",
+          "start": 20.962,
+          "end": 21.182
+        }
+      ]
+    },
+    {
+      "start": 21.962,
+      "end": 22.622,
+      "text": "Che cosa hai perso?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 21.962,
+          "end": 22.022
+        },
+        {
+          "text": "cosa",
+          "start": 22.082,
+          "end": 22.222
+        },
+        {
+          "text": "hai",
+          "start": 22.222,
+          "end": 22.282
+        },
+        {
+          "text": "perso?",
+          "start": 22.302,
+          "end": 22.622
+        }
+      ]
+    },
+    {
+      "start": 23.202,
+      "end": 26.502,
+      "text": "Un'immagine costante ha gradiente zero, qualunque sia il suo valore.",
+      "words": [
+        {
+          "text": "Un'immagine",
+          "start": 23.202,
+          "end": 23.682
+        },
+        {
+          "text": "costante",
+          "start": 23.722,
+          "end": 24.162
+        },
+        {
+          "text": "ha",
+          "start": 24.242,
+          "end": 24.282
+        },
+        {
+          "text": "gradiente",
+          "start": 24.362,
+          "end": 24.802
+        },
+        {
+          "text": "zero,",
+          "start": 24.942,
+          "end": 25.222
+        },
+        {
+          "text": "qualunque",
+          "start": 25.342,
+          "end": 25.802
+        },
+        {
+          "text": "sia",
+          "start": 25.842,
+          "end": 25.962
+        },
+        {
+          "text": "il",
+          "start": 25.982,
+          "end": 26.042
+        },
+        {
+          "text": "suo",
+          "start": 26.062,
+          "end": 26.162
+        },
+        {
+          "text": "valore.",
+          "start": 26.202,
+          "end": 26.502
+        }
+      ]
+    },
+    {
+      "start": 26.923,
+      "end": 28.963,
+      "text": "Quindi hai perso esattamente la media, il DC.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 26.923,
+          "end": 27.123
+        },
+        {
+          "text": "hai",
+          "start": 27.203,
+          "end": 27.303
+        },
+        {
+          "text": "perso",
+          "start": 27.323,
+          "end": 27.523
+        },
+        {
+          "text": "esattamente",
+          "start": 27.563,
+          "end": 28.063
+        },
+        {
+          "text": "la",
+          "start": 28.123,
+          "end": 28.163
+        },
+        {
+          "text": "media,",
+          "start": 28.203,
+          "end": 28.463
+        },
+        {
+          "text": "il",
+          "start": 28.703,
+          "end": 28.783
+        },
+        {
+          "text": "DC.",
+          "start": 28.823,
+          "end": 28.963
+        }
+      ]
+    },
+    {
+      "start": 30.643,
+      "end": 35.103,
+      "text": "La pseudo-inversa sceglie la soluzione con norma minima, cioè quella a media zero.",
+      "words": [
+        {
+          "text": "La",
+          "start": 30.643,
+          "end": 30.723
+        },
+        {
+          "text": "pseudo-inversa",
+          "start": 30.763,
+          "end": 31.643
+        },
+        {
+          "text": "sceglie",
+          "start": 31.823,
+          "end": 32.063
+        },
+        {
+          "text": "la",
+          "start": 32.123,
+          "end": 32.163
+        },
+        {
+          "text": "soluzione",
+          "start": 32.223,
+          "end": 32.663
+        },
+        {
+          "text": "con",
+          "start": 32.703,
+          "end": 32.823
+        },
+        {
+          "text": "norma",
+          "start": 32.903,
+          "end": 33.143
+        },
+        {
+          "text": "minima,",
+          "start": 33.203,
+          "end": 33.563
+        },
+        {
+          "text": "cioè",
+          "start": 33.863,
+          "end": 34.003
+        },
+        {
+          "text": "quella",
+          "start": 34.123,
+          "end": 34.363
+        },
+        {
+          "text": "a",
+          "start": 34.383,
+          "end": 34.423
+        },
+        {
+          "text": "media",
+          "start": 34.463,
+          "end": 34.703
+        },
+        {
+          "text": "zero.",
+          "start": 34.803,
+          "end": 35.103
+        }
+      ]
+    },
+    {
+      "start": 35.763,
+      "end": 39.844,
+      "text": "Se conosci la media, qui uno virgola due, la sommi e torni all'originale.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 35.763,
+          "end": 35.823
+        },
+        {
+          "text": "conosci",
+          "start": 35.883,
+          "end": 36.183
+        },
+        {
+          "text": "la",
+          "start": 36.223,
+          "end": 36.283
+        },
+        {
+          "text": "media,",
+          "start": 36.303,
+          "end": 36.583
+        },
+        {
+          "text": "qui",
+          "start": 36.783,
+          "end": 36.903
+        },
+        {
+          "text": "uno",
+          "start": 37.183,
+          "end": 37.303
+        },
+        {
+          "text": "virgola",
+          "start": 37.343,
+          "end": 37.604
+        },
+        {
+          "text": "due,",
+          "start": 37.644,
+          "end": 37.804
+        },
+        {
+          "text": "la",
+          "start": 38.184,
+          "end": 38.244
+        },
+        {
+          "text": "sommi",
+          "start": 38.304,
+          "end": 38.584
+        },
+        {
+          "text": "e",
+          "start": 38.884,
+          "end": 38.924
+        },
+        {
+          "text": "torni",
+          "start": 38.964,
+          "end": 39.224
+        },
+        {
+          "text": "all'originale.",
+          "start": 39.244,
+          "end": 39.844
+        }
+      ]
+    },
+    {
+      "start": 40.824,
+      "end": 41.444,
+      "text": "È utilissimo.",
+      "words": [
+        {
+          "text": "È",
+          "start": 40.824,
+          "end": 40.864
+        },
+        {
+          "text": "utilissimo.",
+          "start": 40.904,
+          "end": 41.444
+        }
+      ]
+    },
+    {
+      "start": 41.784,
+      "end": 45.284,
+      "text": "Puoi lavorare sui gradienti, per esempio azzerare quelli di una scritta,",
+      "words": [
+        {
+          "text": "Puoi",
+          "start": 41.784,
+          "end": 41.904
+        },
+        {
+          "text": "lavorare",
+          "start": 41.944,
+          "end": 42.264
+        },
+        {
+          "text": "sui",
+          "start": 42.344,
+          "end": 42.464
+        },
+        {
+          "text": "gradienti,",
+          "start": 42.504,
+          "end": 43.024
+        },
+        {
+          "text": "per",
+          "start": 43.184,
+          "end": 43.264
+        },
+        {
+          "text": "esempio",
+          "start": 43.284,
+          "end": 43.624
+        },
+        {
+          "text": "azzerare",
+          "start": 44.004,
+          "end": 44.384
+        },
+        {
+          "text": "quelli",
+          "start": 44.444,
+          "end": 44.664
+        },
+        {
+          "text": "di",
+          "start": 44.684,
+          "end": 44.744
+        },
+        {
+          "text": "una",
+          "start": 44.764,
+          "end": 44.864
+        },
+        {
+          "text": "scritta,",
+          "start": 44.924,
+          "end": 45.284
+        }
+      ]
+    },
+    {
+      "start": 45.524,
+      "end": 46.404,
+      "text": "e poi ricostruire.",
+      "words": [
+        {
+          "text": "e",
+          "start": 45.524,
+          "end": 45.564
+        },
+        {
+          "text": "poi",
+          "start": 45.624,
+          "end": 45.744
+        },
+        {
+          "text": "ricostruire.",
+          "start": 45.844,
+          "end": 46.404
+        }
+      ]
+    },
+    {
+      "start": 46.964,
+      "end": 50.965,
+      "text": "Oppure incollare un oggetto in un'altra foto conservandone i gradienti,",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 46.964,
+          "end": 47.224
+        },
+        {
+          "text": "incollare",
+          "start": 47.364,
+          "end": 48.004
+        },
+        {
+          "text": "un",
+          "start": 48.024,
+          "end": 48.104
+        },
+        {
+          "text": "oggetto",
+          "start": 48.144,
+          "end": 48.545
+        },
+        {
+          "text": "in",
+          "start": 48.605,
+          "end": 48.665
+        },
+        {
+          "text": "un'altra",
+          "start": 48.705,
+          "end": 49.105
+        },
+        {
+          "text": "foto",
+          "start": 49.185,
+          "end": 49.505
+        },
+        {
+          "text": "conservandone",
+          "start": 49.565,
+          "end": 50.325
+        },
+        {
+          "text": "i",
+          "start": 50.365,
+          "end": 50.405
+        },
+        {
+          "text": "gradienti,",
+          "start": 50.405,
+          "end": 50.965
+        }
+      ]
+    },
+    {
+      "start": 51.225,
+      "end": 52.265,
+      "text": "e la cucitura sparisce.",
+      "words": [
+        {
+          "text": "e",
+          "start": 51.225,
+          "end": 51.265
+        },
+        {
+          "text": "la",
+          "start": 51.305,
+          "end": 51.365
+        },
+        {
+          "text": "cucitura",
+          "start": 51.385,
+          "end": 51.765
+        },
+        {
+          "text": "sparisce.",
+          "start": 51.825,
+          "end": 52.265
+        }
+      ]
+    }
+  ]
+}

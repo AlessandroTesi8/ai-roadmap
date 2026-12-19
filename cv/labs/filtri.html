@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><title>Filtri: blur, derivate, Laplaciano, sharpening</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><script src="embed.js"></script><link rel="stylesheet" href="stile.css"></head>
+<body>
+<header><h1>Filtri lineari: blur, derivate, LoG, sharpening</h1>
+<p>Lezione 4 · ogni filtro visto come kernel (spazio) e come risposta in frequenza · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Box, gaussiana, binomiale: kernel e risposta in frequenza</h2>
+<div class="row"><div class="col">
+<div class="btns" id="bt"><button data-b="box" class="on">Box</button><button data-b="gauss">Gaussiana</button><button data-b="bin">Binomiale</button></div>
+<label class="ctl"><span class="n">Box: lato 2k+1</span><input type="range" id="bk" min="1" max="7" value="1"><output id="bko"></output></label>
+<label class="ctl"><span class="n">Gaussiana: σ</span><input type="range" id="gs" min="0.4" max="4" step="0.1" value="1"><output id="gso"></output></label>
+<label class="ctl"><span class="n">Binomiale: n</span><input type="range" id="bn" min="1" max="16" value="2"><output id="bno"></output></label>
+<label class="ctl"><span class="n">Applica R volte</span><input type="range" id="rep" min="1" max="8" value="1"><output id="repo"></output></label>
+<label class="ctl"><span class="n">Rumore sul segnale</span><input type="range" id="nz" min="0" max="0.4" step="0.01" value="0.12"><output id="nzo"></output></label>
+<div class="calc" id="kinfo"></div></div>
+<div class="col" style="flex:2 1 560px">
+<canvas id="kern" width="720" height="150"></canvas>
+<canvas id="freq" width="720" height="220"></canvas>
+<div class="legend"><span><i style="background:#d9622b"></i>filtro scelto (×R)</span><span><i style="background:#2a6fdb"></i>box 3</span><span><i style="background:#1f9d6b"></i>binomiale [1,2,1]/4</span><span><i style="background:#8a4fd1"></i>gaussiana σ=1</span></div>
+<canvas id="app" width="720" height="200"></canvas>
+<div class="legend"><span><i style="background:#bbb"></i>segnale rumoroso</span><span><i style="background:#2a6fdb"></i>segnale pulito</span><span><i style="background:#d9622b"></i>filtrato</span></div></div></div>
+</section>
+
+<section class="card">
+<h2>2 · Derivate 1D: d₀, d₁, derivata di gaussiana, Laplaciano, LoG</h2>
+<p class="lead">Segnale: un bordo morbido, una rampa e un “bump”, più rumore. Le derivate amplificano il rumore; la derivata di gaussiana lo controlla con σ. Il Laplaciano vale 0 sulle rampe; i pallini rossi sono gli zero-crossing del LoG.</p>
+<div class="row"><div class="col">
+<label class="ctl"><span class="n">Rumore</span><input type="range" id="dn" min="0" max="0.2" step="0.005" value="0.03"><output id="dno"></output></label>
+<label class="ctl"><span class="n">σ (derivate gaussiane)</span><input type="range" id="ds" min="0.5" max="6" step="0.1" value="2"><output id="dso"></output></label>
+<div class="calc" id="dinfo"></div>
+<canvas id="dfr" width="360" height="220"></canvas>
+<div class="legend"><span><i style="background:#111"></i>ideale |ω|</span><span><i style="background:#2a6fdb"></i>|d₀| = 2sin(ω/2)</span><span><i style="background:#1f9d6b"></i>|d₁| = sin ω</span><span><i style="background:#8a4fd1"></i>Sobel lungo x: sin ω·(1+cos ω)/2</span></div>
+</div>
+<div class="col" style="flex:2 1 560px"><canvas id="der" width="720" height="560"></canvas></div></div>
+</section>
+
+<section class="card">
+<h2>3 · Il gradiente è “quasi” invertibile</h2>
+<p class="lead">Con padding “valid”, D₀ ha N−1 righe: perde la media. La pseudo-inversa restituisce la soluzione a media zero; aggiungendo la media torni all'originale.</p>
+<div class="row"><div class="col"><label>ℓ <input type="text" id="gl" value="1, 1, 2, 2, 0"></label><div class="calc" id="ginfo" style="margin-top:8px"></div></div>
+<div class="col"><canvas id="ginv" width="520" height="240"></canvas>
+<div class="legend"><span><i style="background:#2a6fdb"></i>ℓ</span><span><i style="background:#d9622b"></i>ℓ̂ = D₀⁺ r</span><span><i style="background:#1f9d6b"></i>ℓ̂ + media</span></div></div></div>
+</section>
+
+<section class="card">
+<h2>4 · Su un'immagine</h2>
+<div class="row"><div class="col">
+<select id="op"><option value="gauss">Blur gaussiano (separabile)</option><option value="box">Blur box</option><option value="bin">Binomiale [1,2,1]/4 ripetuto</option><option value="sobel">Sobel: modulo del gradiente</option><option value="orient">Sobel: orientazione (colore)</option><option value="lap">Laplaciano 5 punti</option><option value="log">LoG (blur gaussiano + Laplaciano)</option><option value="sharp" selected>Sharpening 2ℓ − g∗ℓ</option><option value="evs">Sistema visivo: −∇²g + λg</option></select>
+<label class="ctl"><span class="n">σ / dimensione</span><input type="range" id="is" min="0.5" max="5" step="0.1" value="1.5"><output id="iso"></output></label>
+<label class="ctl"><span class="n">Iterazioni (sharpen / binomiale)</span><input type="range" id="it" min="1" max="10" value="1"><output id="ito"></output></label>
+<label class="ctl"><span class="n">λ (sistema visivo)</span><input type="range" id="il" min="0" max="2" step="0.05" value="0.3"><output id="ilo"></output></label>
+<label class="ctl"><span class="n">Rumore immagine</span><input type="range" id="in" min="0" max="0.3" step="0.01" value="0.03"><output id="ino"></output></label>
+<div class="btns" id="ims"><button data-i="shapes" class="on">Forme</button><button data-i="vasarely">Quadrati annidati (Vasarely)</button><button data-i="ramp">Rampa + bordi</button></div>
+<div class="calc" id="iinfo"></div></div>
+<div class="col" style="flex:0 0 auto"><div>Input</div><canvas id="im0" width="256" height="256"></canvas></div>
+<div class="col" style="flex:0 0 auto"><div>Output</div><canvas id="im1" width="256" height="256"></canvas></div></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);const f3=v=>{const r=Math.round(v*1000)/1000;return Object.is(r,-0)?0:r;};
+function grp(id,key,cb){document.querySelectorAll('#'+id+' button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#'+id+' button').forEach(x=>x.classList.toggle('on',x==b));cb(b.dataset[key]);});}
+let sd=7;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647;};const gn=()=>{let u=rnd()||1e-9,v=rnd();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);};
+const conv=(a,b)=>{const r=new Array(a.length+b.length-1).fill(0);a.forEach((x,i)=>b.forEach((y,j)=>r[i+j]+=x*y));return r;};
+function filt(x,h){const K=h.length,c=(K-1)>>1;return x.map((_,n)=>{let s=0;for(let k=0;k<K;k++){const i=Math.min(x.length-1,Math.max(0,n+c-k));s+=h[k]*x[i];}return s;});} // replicate pad, true conv
+const gaussK=(s,ord=0)=>{const R=Math.ceil(3*s),k=[];for(let n=-R;n<=R;n++){const g=Math.exp(-n*n/(2*s*s));k.push(ord==0?g:ord==1?-n/(s*s)*g:(n*n/s**4-1/(s*s))*g);}if(ord==0){const t=k.reduce((a,b)=>a+b);return k.map(v=>v/t);}const t=Math.sqrt(2*Math.PI)*s;return k.map(v=>v/t);};
+const binK=n=>{let k=[1];for(let i=0;i<n;i++)k=conv(k,[1,1]);const t=2**n;return k.map(v=>v/t);};
+const boxK=k=>new Array(2*k+1).fill(1/(2*k+1));
+const Hw=(h,w)=>{const c=(h.length-1)/2;let re=0,im=0;h.forEach((v,k)=>{re+=v*Math.cos(w*(k-c));im-=v*Math.sin(w*(k-c));});return [re,im];};
+let bt='box';
+function axes(c,W,H,x0,y0,y1,labels){c.strokeStyle='#ddd';c.beginPath();c.moveTo(x0,y0);c.lineTo(W-5,y0);c.stroke();}
+function drawBlur(){['bk','gs','bn','rep','nz'].forEach(i=>$(i+'o').value=$(i).value);
+ let h=bt=='box'?boxK(+$('bk').value):bt=='gauss'?gaussK(+$('gs').value):binK(+$('bn').value);const R=+$('rep').value;let hR=h;for(let i=1;i<R;i++)hR=conv(hR,h);
+ // kernel bars
+ const c=$('kern').getContext('2d');c.clearRect(0,0,720,150);const K=hR.length,bw=Math.min(40,680/K),mx=Math.max(...hR);c.font='10px sans-serif';
+ hR.forEach((v,i)=>{const x=360+(i-(K-1)/2)*bw-bw/2;const hh=v/mx*110;c.fillStyle='#d9622b';c.fillRect(x+1,125-hh,bw-2,hh);if(K<=21){c.fillStyle='#333';c.fillText(f3(v),x,120-hh);}});
+ c.fillStyle='#777';c.fillText('kernel (centro = 0), lunghezza '+K,8,142);
+ // freq
+ const f=$('freq').getContext('2d'),W=720,H=220;f.clearRect(0,0,W,H);const X=w=>40+w/Math.PI*(W-60),Y=v=>110-v*90;
+ f.strokeStyle='#ddd';[-0.5,0,0.5,1].forEach(v=>{f.beginPath();f.moveTo(40,Y(v));f.lineTo(W-20,Y(v));f.stroke();f.fillStyle='#999';f.fillText(v,12,Y(v)+4);});
+ f.fillStyle='#777';f.fillText('ω = 0',36,214);f.fillText('π/2',X(Math.PI/2)-8,214);f.fillText('π (Nyquist)',X(Math.PI)-40,214);f.fillText('H(ω) (reale: i kernel sono simmetrici; < 0 = frequenza che passa invertita)',50,14);
+ const curve=(k,col,lw)=>{f.strokeStyle=col;f.lineWidth=lw;f.beginPath();for(let i=0;i<=300;i++){const w=Math.PI*i/300,v=Hw(k,w)[0];i?f.lineTo(X(w),Y(v)):f.moveTo(X(w),Y(v));}f.stroke();};
+ curve(boxK(1),'rgba(42,111,219,.6)',1.2);curve([.25,.5,.25],'rgba(31,157,107,.6)',1.2);curve(gaussK(1),'rgba(138,79,209,.6)',1.2);curve(hR,'#d9622b',2.6);
+ // apply
+ sd=11;const N=200,clean=[...Array(N)].map((_,n)=>(n>60&&n<130?1:0)+0.25*Math.sin(2*Math.PI*n/5)*(n>150)),noisy=clean.map(v=>v+(+$('nz').value)*gn());const y=filt(noisy,hR);
+ const a=$('app').getContext('2d');a.clearRect(0,0,720,200);const px=n=>20+n*(680/N),py=v=>160-v*120;
+ [[noisy,'#bbb',1],[clean,'#2a6fdb',1.5],[y,'#d9622b',2.2]].forEach(([s,col,lw])=>{a.strokeStyle=col;a.lineWidth=lw;a.beginPath();s.forEach((v,n)=>n?a.lineTo(px(n),py(v)):a.moveTo(px(n),py(v)));a.stroke();});
+ a.fillStyle='#777';a.font='11px sans-serif';a.fillText('a destra: oscillazione di periodo 5 (alta frequenza) → guarda come la tratta ogni filtro',360,195);
+ const sum=hR.reduce((s,v)=>s+v,0),s2=hR.reduce((s,v)=>s+v*v,0),c0=(hR.length-1)/2,varK=hR.reduce((s,v,k)=>s+v*(k-c0)**2,0);
+ const Hn=Hw(hR,Math.PI)[0],H5=Hw(hR,2*Math.PI/5)[0];
+ $('kinfo').innerHTML=`Kernel ${bt=='box'?'box':bt=='gauss'?'gaussiano':'binomiale'}${R>1?' applicato '+R+' volte':''}\nDC gain Σh = ${f3(sum)}\nvarianza Σ h[k]·k² = <b>${f3(varK)}</b>${bt=='bin'?`  (teoria n·R/4 = ${f3(+$('bn').value*R/4)})`:bt=='gauss'?`  (σ²·R = ${f3((+$('gs').value)**2*R)})`:''}\nH(π) Nyquist = <b>${f3(Hn)}</b>${Hn<-1e-6?'  ← sidelobe negativo!':''}\nH(2π/5) (oscillazione a destra) = ${f3(H5)}\nRumore: varianza × Σh² = × ${f3(s2)}  (std × ${f3(Math.sqrt(s2))})`;}
+grp('bt','b',v=>{bt=v;drawBlur();});['bk','gs','bn','rep','nz'].forEach(i=>$(i).oninput=drawBlur);drawBlur();
+// ---------- 2 derivatives
+function drawDer(){$('dno').value=$('dn').value;$('dso').value=$('ds').value;const s=+$('ds').value;sd=5;const N=240;
+ const clean=[...Array(N)].map((_,n)=>1/(1+Math.exp(-(n-50)/2))+(n>110&&n<170?(n-110)/60*0.8:n>=170?0.8:0)*0+(n>=110?Math.min(1,(n-110)/60)*0.8:0)+0.5*Math.exp(-((n-205)**2)/(2*36)));
+ const x=clean.map(v=>v+(+$('dn').value)*gn());
+ const d0=x.map((v,n)=>n?v-x[n-1]:0),d1=x.map((v,n)=>(x[Math.min(N-1,n+1)]-x[Math.max(0,n-1)])/2),gd=filt(x,gaussK(s,1)),lap=x.map((v,n)=>x[Math.min(N-1,n+1)]-2*v+x[Math.max(0,n-1)]),lg=filt(x,gaussK(s,2));
+ const c=$('der').getContext('2d'),W=720;c.clearRect(0,0,W,560);const rows=[['segnale ℓ',x,'#2a6fdb'],['d₀ = [1,−1]',d0,'#d23c3c'],['d₁ = ½[1,0,−1]',d1,'#1f9d6b'],[`derivata di gaussiana σ=${s}`,gd,'#d9622b'],['Laplaciano [1,−2,1]',lap,'#8a4fd1'],[`LoG σ=${s}`,lg,'#111']];
+ const rh=92,px=n=>30+n*(W-40)/N;
+ rows.forEach(([lab,arr,col],r)=>{const y0=r*rh+rh/2+4;let m=Math.max(1e-6,...arr.map(Math.abs));if(r==0)m=1.4;const py=v=>y0-v/m*(rh/2-8)*(r==0?1.6:1)+(r==0?30:0);
+  c.strokeStyle='#eee';c.beginPath();c.moveTo(30,r==0?py(0):y0);c.lineTo(W-5,r==0?py(0):y0);c.stroke();c.fillStyle='#555';c.font='12px sans-serif';c.fillText(lab+(r?`   (max |·| = ${f3(m)})`:''),32,r*rh+14);
+  c.strokeStyle=col;c.lineWidth=1.6;c.beginPath();arr.forEach((v,n)=>n?c.lineTo(px(n),py(v)):c.moveTo(px(n),py(v)));c.stroke();
+  if(r==5){const thr=0.15*m;c.fillStyle='#d23c3c';for(let n=4;n<N-4;n++){if(Math.sign(arr[n])!=Math.sign(arr[n+1])&&Math.abs(arr[n]-arr[n+1])>thr){c.beginPath();c.arc(px(n+0.5),y0,4,0,7);c.fill();}}}});
+ c.fillStyle='#999';c.font='11px sans-serif';c.fillText('bordo',px(45),552);c.fillText('rampa (pendenza costante)',px(115),552);c.fillText('bump',px(198),552);
+ const std=a=>{const z=a.slice(5,35);const m=z.reduce((p,q)=>p+q,0)/z.length;return Math.sqrt(z.reduce((p,q)=>p+(q-m)**2,0)/z.length);};
+ $('dinfo').innerHTML=`Std del rumore in zona piatta (n=5…35):\n segnale   ${f3(std(x))}\n d₀        ${f3(std(d0))}  (teoria √2·σ = ${f3(Math.SQRT2*+$('dn').value)})\n d₁        ${f3(std(d1))}  (teoria σ/√2 = ${f3(+$('dn').value/Math.SQRT2)})\n Laplac.   ${f3(std(lap))}  (teoria √6·σ = ${f3(Math.sqrt(6)*+$('dn').value)})\n der.gauss ${f3(std(gd))}\n\nNella rampa: d₀ ≈ pendenza ${f3(0.8/60)}, Laplaciano ≈ 0.\nAumenta σ: meno rumore ma bordi più larghi.`;
+ const f=$('dfr').getContext('2d');f.clearRect(0,0,360,220);const X=w=>30+w/Math.PI*320,Y=v=>200-v*55;f.strokeStyle='#ddd';[0,1,2,3].forEach(v=>{f.beginPath();f.moveTo(30,Y(v));f.lineTo(355,Y(v));f.stroke();f.fillStyle='#999';f.fillText(v,15,Y(v)+4);});
+ const cv=(fn,col)=>{f.strokeStyle=col;f.lineWidth=2;f.beginPath();for(let i=0;i<=200;i++){const w=Math.PI*i/200;i?f.lineTo(X(w),Y(fn(w))):f.moveTo(X(w),Y(fn(w)));}f.stroke();};
+ cv(w=>w,'#111');cv(w=>2*Math.sin(w/2),'#2a6fdb');cv(w=>Math.sin(w),'#1f9d6b');cv(w=>Math.sin(w)*(1+Math.cos(w))/2,'#8a4fd1');f.fillStyle='#777';f.fillText('ω →  π',300,215);f.fillText('|H(ω)| derivate (Sobel in viola)',40,14);}
+['dn','ds'].forEach(i=>$(i).oninput=drawDer);drawDer();
+// ---------- 3 gradient inversion
+function drawG(){const l=$('gl').value.split(/[,\s;]+/).filter(x=>x).map(Number).filter(x=>!isNaN(x));const N=l.length;if(N<2)return;
+ const r=l.slice(1).map((v,i)=>v-l[i]);const mean=l.reduce((a,b)=>a+b)/N;const cs=[0];r.forEach(v=>cs.push(cs[cs.length-1]+v));const cm=cs.reduce((a,b)=>a+b)/N;const lh=cs.map(v=>v-cm);
+ $('ginfo').innerHTML=`r = D₀ℓ (valid, righe [−1, 1]):\n  r[i] = ℓ[i+1] − ℓ[i] = [${r.map(f3).join(', ')}]\n\nℓ̂ = D₀⁺ r = somma cumulativa di r, poi tolgo la sua media:\n  cumsum = [${cs.map(f3).join(', ')}],  media = ${f3(cm)}\n  ℓ̂ = [${lh.map(f3).join(', ')}]   (somma = ${f3(lh.reduce((a,b)=>a+b))})\n\nmedia di ℓ = ${f3(mean)}\nℓ̂ + media = [${lh.map(v=>f3(v+mean)).join(', ')}] = ℓ ✓\n\nOgni ℓ + c ha lo stesso gradiente: la costante c è nello spazio nullo di D₀.`;
+ const c=$('ginv').getContext('2d');c.clearRect(0,0,520,240);const all=[...l,...lh];const lo=Math.min(...all,0)-0.3,hi=Math.max(...all)+0.3;const px=i=>40+i*(460/(N-1)),py=v=>220-(v-lo)/(hi-lo)*200;
+ c.strokeStyle='#ddd';c.beginPath();c.moveTo(30,py(0));c.lineTo(510,py(0));c.stroke();
+ [[l,'#2a6fdb',[]],[lh,'#d9622b',[]],[lh.map(v=>v+mean),'#1f9d6b',[5,4]]].forEach(([a,col,d])=>{c.strokeStyle=col;c.lineWidth=2.5;c.setLineDash(d);c.beginPath();a.forEach((v,i)=>i?c.lineTo(px(i),py(v)):c.moveTo(px(i),py(v)));c.stroke();c.setLineDash([]);c.fillStyle=col;a.forEach((v,i)=>{c.beginPath();c.arc(px(i),py(v),4,0,7);c.fill();});});}
+$('gl').oninput=drawG;drawG();
+// ---------- 4 image
+const NI=128;let ims='shapes';
+function baseImg(){sd=3;const nz=+$('in').value;return Array.from({length:NI},(_,m)=>Array.from({length:NI},(_,n)=>{let v=0.2;
+ if(ims=='shapes'){if(m>18&&m<60&&n>15&&n<62)v=0.85;if((m-88)**2+(n-40)**2<380)v=0.55;const d=Math.abs((m-20)-(n-70)*1.4);if(d<4&&n>70&&n<118)v=0.95;if(m>78&&m<116&&n>75&&n<115)v=0.4+0.3*((m>>2)%2);}
+ if(ims=='vasarely'){const d=Math.max(Math.abs(m-63.5),Math.abs(n-63.5));v=0.1+0.85*(1-Math.floor(d/8)/8);}
+ if(ims=='ramp'){v=n/NI*0.8+0.1;if(m>40&&m<88&&n>40&&n<88)v=0.5;}
+ return v+nz*gn();}));}
+function sep(A,k){const c=(k.length-1)>>1,cl=x=>Math.max(0,Math.min(NI-1,x));const B=A.map(r=>r.map((_,n)=>k.reduce((s,w,i)=>s+w*r[cl(n+c-i)],0)));return B.map((r,m)=>r.map((_,n)=>k.reduce((s,w,i)=>s+w*B[cl(m+c-i)][n],0)));}
+function k3(A,K){const cl=x=>Math.max(0,Math.min(NI-1,x));return A.map((r,m)=>r.map((_,n)=>{let s=0;for(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++)s+=K[1-a][1-b]*A[cl(m+a)][cl(n+b)];return s;}));}
+function showI(cv,A,mode,info){const c=cv.getContext('2d'),s=256/NI;let lo=Infinity,hi=-Infinity;A.flat().forEach(v=>{if(typeof v=='number'){lo=Math.min(lo,v);hi=Math.max(hi,v);}});
+ if(mode=='fixed'){lo=0;hi=1;}if(mode=='signed'){const m=Math.max(Math.abs(lo),Math.abs(hi));lo=-m;hi=m;}
+ for(let m=0;m<NI;m++)for(let n=0;n<NI;n++){const v=A[m][n];if(Array.isArray(v)){c.fillStyle=`hsl(${v[0]},90%,${Math.min(60,v[1]*60)}%)`;}else{const g=Math.round(255*Math.max(0,Math.min(1,(v-lo)/((hi-lo)||1))));c.fillStyle=`rgb(${g},${g},${g})`;}c.fillRect(n*s,m*s,s,s);}
+ return [lo,hi];}
+function drawI(){['is','it','il','in'].forEach(i=>$(i+'o').value=$(i).value);const op=$('op').value,s=+$('is').value,it=+$('it').value,lam=+$('il').value;const A=baseImg();showI($('im0'),A,'fixed');let B,mode='auto',txt='';
+ const SX=[[-1,0,1],[-2,0,2],[-1,0,1]],SY=[[-1,-2,-1],[0,0,0],[1,2,1]];const LAP=[[0,1,0],[1,-4,1],[0,1,0]];
+ if(op=='gauss'){B=sep(A,gaussK(s));mode='fixed';txt=`kernel 1D di ${gaussK(s).length} tap (±3σ), applicato su righe e poi colonne\ncosto: 2·${gaussK(s).length} = ${2*gaussK(s).length} moltiplicazioni/pixel invece di ${gaussK(s).length**2}`;}
+ if(op=='box'){const k=Math.max(1,Math.round(s));B=sep(A,boxK(k));mode='fixed';txt=`box ${2*k+1}×${2*k+1}: guarda i bordi “a blocchi” rispetto alla gaussiana`;}
+ if(op=='bin'){B=A;for(let i=0;i<it;i++)B=sep(B,[.25,.5,.25]);mode='fixed';txt=`[1,2,1]/4 applicato ${it} volte = binomiale n=${2*it}\nvarianza = n/4 = ${it/2} → σ ≈ ${f3(Math.sqrt(it/2))}`;}
+ if(op=='sobel'||op=='orient'){const gx=k3(A,SX),gy=k3(A,SY);if(op=='sobel'){B=gx.map((r,m)=>r.map((v,n)=>Math.hypot(v,gy[m][n])));txt='|∇ℓ| = √(Gx² + Gy²): alto sui bordi';}
+  else{let mx=0;gx.forEach((r,m)=>r.forEach((v,n)=>mx=Math.max(mx,Math.hypot(v,gy[m][n]))));B=gx.map((r,m)=>r.map((v,n)=>[(Math.atan2(gy[m][n],v)*180/Math.PI+360)%360,Math.hypot(v,gy[m][n])/mx]));txt='colore = direzione del gradiente (atan2(Gy,Gx)), luminosità = modulo\nlati opposti di un quadrato → colori opposti\nil gradiente è perpendicolare al bordo';}}
+ if(op=='lap'){B=k3(A,LAP);mode='signed';txt='Laplaciano 5 punti (grigio = 0, chiaro = +, scuro = −)\nzero sulla rampa (prova “Rampa + bordi”), molto sensibile al rumore';}
+ if(op=='log'){B=k3(sep(A,gaussK(s)),LAP);mode='signed';txt=`LoG con σ=${s}: risponde a strutture di dimensione ≈ σ·√2·π ≈ ${f3(Math.PI*Math.SQRT2*s)} px\nmeno rumore del Laplaciano semplice`;}
+ if(op=='sharp'){B=A;for(let i=0;i<it;i++){const g=sep(B,gaussK(s));B=B.map((r,m)=>r.map((v,n)=>2*v-g[m][n]));}mode='fixed';txt=`ℓ_sharp = 2ℓ − g_σ∗ℓ, ripetuto ${it} volte\nin frequenza: H = (2 − ĝ)^${it} → alte frequenze ×${2**it}\nrumore e ringing crescono con le iterazioni`;}
+ if(op=='evs'){const g=sep(A,gaussK(s)),L=k3(g,LAP);B=g.map((r,m)=>r.map((v,n)=>-L[m][n]+lam*v));txt=`h = −∇²g_σ + λ g_σ, σ=${s}, λ=${lam}\nprova l'immagine “Quadrati annidati”: compaiono le diagonali chiare (illusione di Vasarely)`;}
+ const [lo,hi]=showI($('im1'),B,mode);$('iinfo').innerHTML=txt+(mode=='auto'||mode=='signed'?`\n(output riscalato da ${f3(lo)} a ${f3(hi)})`:'\n(valori fuori da [0,1] tagliati)');}
+grp('ims','i',v=>{ims=v;drawI();});['op','is','it','il','in'].forEach(i=>$(i).oninput=drawI);drawI();
+</script></body></html>

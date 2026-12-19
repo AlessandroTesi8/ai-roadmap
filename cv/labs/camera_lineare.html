@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><title>Camera come sistema lineare</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><script src="embed.js"></script><link rel="stylesheet" href="stile.css"></head>
+<body>
+<header><h1>La camera come sistema lineare: l<sub>s</sub> = A l<sub>w</sub></h1>
+<p>Lezione 2 · inversa esatta e regolarizzata (Tikhonov) · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>Scegli la scena, la camera, il rumore e λ</h2>
+<div class="row"><div class="col">
+<div class="btns" id="cams"><button data-c="ideal">Pinhole ideale (A=I)</button><button data-c="blur" class="on">Pinhole sfocato</button><button data-c="edge">Edge camera</button><button data-c="pinspeck">Pinspeck</button></div>
+<div class="btns" id="scenes"><button data-s="bars" class="on">Barre</button><button data-s="step">Gradino</button><button data-s="smooth">Liscia</button><button data-s="spike">Due punti</button></div>
+<label class="ctl"><span class="n">Larghezza blur</span><input type="range" id="bw" min="0.3" max="3" step="0.1" value="1.2"><output id="bwo"></output></label>
+<label class="ctl"><span class="n">Rumore σ</span><input type="range" id="ns" min="0" max="0.2" step="0.005" value="0.02"><output id="nso"></output></label>
+<label class="ctl"><span class="n">log₁₀ λ</span><input type="range" id="lam" min="-6" max="2" step="0.1" value="-1.5"><output id="lamo"></output></label>
+<div class="btns"><button id="reseed">Nuovo rumore</button></div>
+<div class="calc" id="info"></div>
+</div>
+<div class="col" style="flex:2 1 560px"><canvas id="sig" width="720" height="420"></canvas>
+<div class="legend"><span><i style="background:#2a6fdb"></i>scena vera l<sub>w</sub></span><span><i style="background:#888"></i>misura l<sub>s</sub> = A l<sub>w</sub> + rumore</span><span><i style="background:#d23c3c"></i>A⁻¹ l<sub>s</sub> (inversa esatta)</span><span><i style="background:#1f9d6b"></i>B l<sub>s</sub> (regolarizzata)</span></div></div>
+</div></section>
+<section class="card">
+<h2>Le matrici come heatmap</h2>
+<p class="lead">Rosso = positivo, blu = negativo. Nota il “checkerboard” di A⁻¹ (segni alternati, valori grandi) e quanto B è più liscia. Ogni riga di A dice come un pixel del sensore mescola le direzioni della scena.</p>
+<div class="row"><div class="col" style="flex:0 0 auto"><div><b>A</b></div><canvas id="mA" width="240" height="240"></canvas></div>
+<div class="col" style="flex:0 0 auto"><div><b>A⁻¹</b> <span class="hint" id="ainvr"></span></div><canvas id="mAi" width="240" height="240"></canvas></div>
+<div class="col" style="flex:0 0 auto"><div><b>B = (AᵀA + λI)⁻¹Aᵀ</b> <span class="hint" id="br"></span></div><canvas id="mB" width="240" height="240"></canvas></div></div>
+</section>
+<section class="card">
+<h2>Valori singolari di A: perché l'inversa amplifica il rumore</h2>
+<p class="lead">A⁻¹ divide per i valori singolari σᵢ; B moltiplica invece per σᵢ/(σᵢ² + λ). In grigio σᵢ, in rosso 1/σᵢ (guadagno di A⁻¹), in verde σᵢ/(σᵢ²+λ) (guadagno di B). I σᵢ piccoli sono i “pattern” che la camera quasi cancella.</p>
+<canvas id="sv" width="720" height="240"></canvas>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);const N=24;let cam='blur',scene='bars',seed=1;
+function rng(){seed=(seed*16807)%2147483647;return seed/2147483647;}
+function gauss(){let u=0,v=0;while(!u)u=rng();v=rng();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);}
+const zeros=(r,c)=>Array.from({length:r},()=>new Array(c).fill(0));
+const T=A=>A[0].map((_,j)=>A.map(r=>r[j]));
+const mul=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,a,k)=>s+a*B[k][j],0)));
+const mv=(A,x)=>A.map(r=>r.reduce((s,a,k)=>s+a*x[k],0));
+function inv(M){const n=M.length,A=M.map((r,i)=>[...r,...Array.from({length:n},(_,j)=>+(i==j))]);
+ for(let c=0;c<n;c++){let p=c;for(let r=c+1;r<n;r++)if(Math.abs(A[r][c])>Math.abs(A[p][c]))p=r;if(Math.abs(A[p][c])<1e-14)return null;[A[c],A[p]]=[A[p],A[c]];
+  const pv=A[c][c];for(let j=0;j<2*n;j++)A[c][j]/=pv;for(let r=0;r<n;r++)if(r!=c){const f=A[r][c];if(f)for(let j=0;j<2*n;j++)A[r][j]-=f*A[c][j];}}
+ return A.map(r=>r.slice(n));}
+function eigSym(S){const n=S.length,A=S.map(r=>r.slice());for(let sw=0;sw<60;sw++){let off=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)off+=A[i][j]**2;if(off<1e-20)break;
+ for(let p=0;p<n;p++)for(let q=p+1;q<n;q++){if(Math.abs(A[p][q])<1e-15)continue;const th=(A[q][q]-A[p][p])/(2*A[p][q]);const t=Math.sign(th||1)/(Math.abs(th)+Math.sqrt(th*th+1));const c=1/Math.sqrt(t*t+1),s=t*c;
+  for(let k=0;k<n;k++){const a=A[k][p],b=A[k][q];A[k][p]=c*a-s*b;A[k][q]=s*a+c*b;}for(let k=0;k<n;k++){const a=A[p][k],b=A[q][k];A[p][k]=c*a-s*b;A[q][k]=s*a+c*b;}}}
+ return A.map((r,i)=>r[i]);}
+function makeA(){const A=zeros(N,N),w=+$('bw').value;
+ if(cam=='ideal')for(let i=0;i<N;i++)A[i][i]=1;
+ if(cam=='blur'){for(let i=0;i<N;i++){let s=0;for(let j=0;j<N;j++){A[i][j]=Math.exp(-((i-j)**2)/(2*w*w));s+=A[i][j];}for(let j=0;j<N;j++)A[i][j]/=s;}}
+ if(cam=='edge')for(let i=0;i<N;i++)for(let j=0;j<=i;j++)A[i][j]=1/N*2;
+ if(cam=='pinspeck')for(let i=0;i<N;i++)for(let j=0;j<N;j++)A[i][j]=(i==j?0:1)/N*2;
+ return A;}
+function makeW(){const x=new Array(N).fill(0);for(let i=0;i<N;i++){
+ if(scene=='bars')x[i]=(i>=4&&i<8)?1:(i>=13&&i<15)?0.7:(i>=18&&i<21)?0.4:0.1;
+ if(scene=='step')x[i]=i<N/2?0.2:0.9;
+ if(scene=='smooth')x[i]=0.5+0.35*Math.sin(2*Math.PI*i/N*1.5);
+ if(scene=='spike')x[i]=(i==8||i==10)?1:0;}return x;}
+function heat(id,M,scale){const c=$(id).getContext('2d'),n=M.length,s=240/n;let mx=scale||Math.max(...M.flat().map(Math.abs))||1;
+ for(let i=0;i<n;i++)for(let j=0;j<n;j++){const v=Math.max(-1,Math.min(1,M[i][j]/mx));const r=v>0?255:Math.round(255*(1+v)),b=v<0?255:Math.round(255*(1-v)),g=Math.round(255*(1-Math.abs(v)));c.fillStyle=`rgb(${r},${g},${b})`;c.fillRect(j*s,i*s,s+0.5,s+0.5);}
+ return mx;}
+function draw(){['bw','ns','lam'].forEach(i=>$(i+'o').value=$(i).value);
+ const A=makeA(),lw=makeW(),sig=+$('ns').value,lam=10**(+$('lam').value);
+ seed=1000+seedBase;const noise=lw.map(()=>sig*gauss());
+ const ls=mv(A,lw).map((v,i)=>v+noise[i]);
+ const Ai=inv(A);const At=T(A);const M=mul(At,A).map((r,i)=>r.map((v,j)=>v+(i==j?lam:0)));const B=mul(inv(M),At);
+ const xi=Ai?mv(Ai,ls):null,xb=mv(B,ls);
+ // plot
+ const c=$('sig').getContext('2d'),W=720,H=420;c.clearRect(0,0,W,H);
+ const lo=-0.6,hi=1.6,py=v=>20+(hi-Math.max(lo,Math.min(hi,v)))/(hi-lo)*(H-40),px=i=>40+i*(W-60)/(N-1);
+ c.strokeStyle='#ddd';[0,0.5,1].forEach(v=>{c.beginPath();c.moveTo(40,py(v));c.lineTo(W-10,py(v));c.stroke();c.fillStyle='#999';c.fillText(v,15,py(v)+4);});
+ const series=(arr,col,w,dash,dots)=>{c.strokeStyle=col;c.lineWidth=w;c.setLineDash(dash||[]);c.beginPath();arr.forEach((v,i)=>i?c.lineTo(px(i),py(v)):c.moveTo(px(i),py(v)));c.stroke();c.setLineDash([]);if(dots){c.fillStyle=col;arr.forEach((v,i)=>{c.beginPath();c.arc(px(i),py(v),3,0,7);c.fill();});}};
+ series(lw,'#2a6fdb',3);series(ls,'#888',1.5,[4,3],true);if(xi)series(xi,'#d23c3c',1.5,null,true);series(xb,'#1f9d6b',2.5,null,true);
+ if(xi&&xi.some(v=>v<lo||v>hi)){c.fillStyle='#d23c3c';c.fillText('A⁻¹ l_s esce dal grafico (valori tagliati)',W-260,14);}
+ const err=v=>v?Math.sqrt(v.reduce((s,x,i)=>s+(x-lw[i])**2,0)/N):NaN;
+ // matrices
+ const mA=heat('mA',A);const mAi=Ai?heat('mAi',Ai):0;const mB=heat('mB',B);
+ $('ainvr').textContent=Ai?`(max |·| = ${mAi.toFixed(1)})`:'(singolare)';$('br').textContent=`(max |·| = ${mB.toFixed(2)})`;
+ // singular values
+ const ev=eigSym(mul(At,A)).map(v=>Math.sqrt(Math.max(0,v))).sort((a,b)=>b-a);
+ const s=$('sv').getContext('2d');s.clearRect(0,0,720,240);const ly=v=>220-(Math.log10(Math.max(1e-4,Math.min(1e4,v)))+4)/8*200;
+ s.strokeStyle='#eee';for(let e=-4;e<=4;e+=2){s.beginPath();s.moveTo(40,ly(10**e));s.lineTo(710,ly(10**e));s.stroke();s.fillStyle='#999';s.fillText('1e'+e,5,ly(10**e)+4);}
+ const bw=670/N;ev.forEach((v,i)=>{s.fillStyle='#aaa';s.fillRect(45+i*bw,ly(v),bw*0.3,220-ly(v));s.fillStyle='#d23c3c';s.fillRect(45+i*bw+bw*0.32,ly(1/v),bw*0.3,220-ly(1/v));s.fillStyle='#1f9d6b';const g=v/(v*v+lam);s.fillRect(45+i*bw+bw*0.64,ly(g),bw*0.3,220-ly(g));});
+ const cond=ev[0]/ev[N-1];
+ $('info').innerHTML=`Camera: <b>${{ideal:'pinhole ideale',blur:'pinhole sfocato',edge:'edge camera',pinspeck:'pinspeck'}[cam]}</b>\nσ_max = ${ev[0].toFixed(3)}, σ_min = ${ev[N-1].toExponential(2)}\nnumero di condizionamento σ_max/σ_min = <b>${cond.toExponential(2)}</b>\n(il rumore può essere amplificato fino a questo fattore)\n\nλ = ${lam.toExponential(2)}\nErrore RMS inversa esatta: <b style="color:#d23c3c">${Ai?err(xi).toFixed(3):'—'}</b>\nErrore RMS regolarizzata: <b style="color:#1f9d6b">${err(xb).toFixed(3)}</b>\n\nProva: rumore 0 → l'inversa esatta è perfetta;\nalza un poco il rumore → esplode; poi alza λ.\nλ troppo grande → tutto schiacciato verso 0 (bias).`;
+}
+let seedBase=1;
+document.querySelectorAll('#cams button').forEach(b=>b.onclick=()=>{cam=b.dataset.c;document.querySelectorAll('#cams button').forEach(x=>x.classList.toggle('on',x==b));draw();});
+document.querySelectorAll('#scenes button').forEach(b=>b.onclick=()=>{scene=b.dataset.s;document.querySelectorAll('#scenes button').forEach(x=>x.classList.toggle('on',x==b));draw();});
+['bw','ns','lam'].forEach(i=>$(i).oninput=draw);$('reseed').onclick=()=>{seedBase++;draw();};
+draw();
+</script></body></html>

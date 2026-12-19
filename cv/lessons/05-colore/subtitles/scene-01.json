@@ -1,0 +1,739 @@
+{
+  "duration": 50.285,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 1.62,
+      "text": "Di che cosa è fatto un colore?",
+      "words": [
+        {
+          "text": "Di",
+          "start": 0.08,
+          "end": 0.16
+        },
+        {
+          "text": "che",
+          "start": 0.22,
+          "end": 0.32
+        },
+        {
+          "text": "cosa",
+          "start": 0.42,
+          "end": 0.62
+        },
+        {
+          "text": "è",
+          "start": 0.66,
+          "end": 0.7000000000000001
+        },
+        {
+          "text": "fatto",
+          "start": 0.74,
+          "end": 1.06
+        },
+        {
+          "text": "un",
+          "start": 1.1,
+          "end": 1.18
+        },
+        {
+          "text": "colore?",
+          "start": 1.22,
+          "end": 1.62
+        }
+      ]
+    },
+    {
+      "start": 2.44,
+      "end": 3.38,
+      "text": "Partiamo dalla fisica.",
+      "words": [
+        {
+          "text": "Partiamo",
+          "start": 2.44,
+          "end": 2.74
+        },
+        {
+          "text": "dalla",
+          "start": 2.78,
+          "end": 2.96
+        },
+        {
+          "text": "fisica.",
+          "start": 3.0,
+          "end": 3.38
+        }
+      ]
+    },
+    {
+      "start": 4.08,
+      "end": 7.861,
+      "text": "La luce ha uno spettro: quanta energia c'è a ogni lunghezza d'onda.",
+      "words": [
+        {
+          "text": "La",
+          "start": 4.08,
+          "end": 4.14
+        },
+        {
+          "text": "luce",
+          "start": 4.18,
+          "end": 4.4
+        },
+        {
+          "text": "ha",
+          "start": 4.44,
+          "end": 4.48
+        },
+        {
+          "text": "uno",
+          "start": 4.52,
+          "end": 4.64
+        },
+        {
+          "text": "spettro:",
+          "start": 4.68,
+          "end": 5.1
+        },
+        {
+          "text": "quanta",
+          "start": 5.541,
+          "end": 5.841
+        },
+        {
+          "text": "energia",
+          "start": 5.901,
+          "end": 6.401
+        },
+        {
+          "text": "c'è",
+          "start": 6.461,
+          "end": 6.601
+        },
+        {
+          "text": "a",
+          "start": 6.681,
+          "end": 6.721
+        },
+        {
+          "text": "ogni",
+          "start": 6.781,
+          "end": 7.021
+        },
+        {
+          "text": "lunghezza",
+          "start": 7.121,
+          "end": 7.501
+        },
+        {
+          "text": "d'onda.",
+          "start": 7.541,
+          "end": 7.861
+        }
+      ]
+    },
+    {
+      "start": 8.321,
+      "end": 12.081,
+      "text": "Il sole è quasi piatto, una lampadina a incandescenza è ricca di rosso.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 8.321,
+          "end": 8.401
+        },
+        {
+          "text": "sole",
+          "start": 8.441,
+          "end": 8.621
+        },
+        {
+          "text": "è",
+          "start": 8.681,
+          "end": 8.721
+        },
+        {
+          "text": "quasi",
+          "start": 8.801,
+          "end": 9.041
+        },
+        {
+          "text": "piatto,",
+          "start": 9.101,
+          "end": 9.521
+        },
+        {
+          "text": "una",
+          "start": 9.981,
+          "end": 10.081
+        },
+        {
+          "text": "lampadina",
+          "start": 10.121,
+          "end": 10.521
+        },
+        {
+          "text": "a",
+          "start": 10.581,
+          "end": 10.621
+        },
+        {
+          "text": "incandescenza",
+          "start": 10.601,
+          "end": 11.301
+        },
+        {
+          "text": "è",
+          "start": 11.341,
+          "end": 11.381
+        },
+        {
+          "text": "ricca",
+          "start": 11.441,
+          "end": 11.641
+        },
+        {
+          "text": "di",
+          "start": 11.681,
+          "end": 11.741
+        },
+        {
+          "text": "rosso.",
+          "start": 11.781,
+          "end": 12.081
+        }
+      ]
+    },
+    {
+      "start": 12.861,
+      "end": 16.502,
+      "text": "Il materiale ha una riflettanza: per ogni lunghezza d'onda,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 12.861,
+          "end": 12.941
+        },
+        {
+          "text": "materiale",
+          "start": 12.981,
+          "end": 13.481
+        },
+        {
+          "text": "ha",
+          "start": 13.521,
+          "end": 13.581
+        },
+        {
+          "text": "una",
+          "start": 13.681,
+          "end": 13.821
+        },
+        {
+          "text": "riflettanza:",
+          "start": 14.001,
+          "end": 14.861
+        },
+        {
+          "text": "per",
+          "start": 15.401,
+          "end": 15.501
+        },
+        {
+          "text": "ogni",
+          "start": 15.561,
+          "end": 15.722
+        },
+        {
+          "text": "lunghezza",
+          "start": 15.782,
+          "end": 16.162
+        },
+        {
+          "text": "d'onda,",
+          "start": 16.222,
+          "end": 16.502
+        }
+      ]
+    },
+    {
+      "start": 16.722,
+      "end": 18.282,
+      "text": "quale frazione rimanda indietro.",
+      "words": [
+        {
+          "text": "quale",
+          "start": 16.722,
+          "end": 16.902
+        },
+        {
+          "text": "frazione",
+          "start": 17.022,
+          "end": 17.502
+        },
+        {
+          "text": "rimanda",
+          "start": 17.562,
+          "end": 17.862
+        },
+        {
+          "text": "indietro.",
+          "start": 17.902,
+          "end": 18.282
+        }
+      ]
+    },
+    {
+      "start": 19.102,
+      "end": 21.362,
+      "text": "Quello che arriva all'occhio è il prodotto dei due,",
+      "words": [
+        {
+          "text": "Quello",
+          "start": 19.102,
+          "end": 19.282
+        },
+        {
+          "text": "che",
+          "start": 19.302,
+          "end": 19.362
+        },
+        {
+          "text": "arriva",
+          "start": 19.382,
+          "end": 19.562
+        },
+        {
+          "text": "all'occhio",
+          "start": 19.582,
+          "end": 20.022
+        },
+        {
+          "text": "è",
+          "start": 20.182,
+          "end": 20.222
+        },
+        {
+          "text": "il",
+          "start": 20.302,
+          "end": 20.382
+        },
+        {
+          "text": "prodotto",
+          "start": 20.442,
+          "end": 20.862
+        },
+        {
+          "text": "dei",
+          "start": 20.922,
+          "end": 21.082
+        },
+        {
+          "text": "due,",
+          "start": 21.122,
+          "end": 21.362
+        }
+      ]
+    },
+    {
+      "start": 21.682,
+      "end": 23.242,
+      "text": "lunghezza d'onda per lunghezza d'onda.",
+      "words": [
+        {
+          "text": "lunghezza",
+          "start": 21.682,
+          "end": 22.042
+        },
+        {
+          "text": "d'onda",
+          "start": 22.082,
+          "end": 22.322
+        },
+        {
+          "text": "per",
+          "start": 22.382,
+          "end": 22.502
+        },
+        {
+          "text": "lunghezza",
+          "start": 22.562,
+          "end": 22.922
+        },
+        {
+          "text": "d'onda.",
+          "start": 22.962,
+          "end": 23.242
+        }
+      ]
+    },
+    {
+      "start": 23.762,
+      "end": 28.323,
+      "text": "Ecco la formula: l'osservato è una costante geometrica, per la luce,",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 23.762,
+          "end": 23.942
+        },
+        {
+          "text": "la",
+          "start": 24.002,
+          "end": 24.062
+        },
+        {
+          "text": "formula:",
+          "start": 24.102,
+          "end": 24.482
+        },
+        {
+          "text": "l'osservato",
+          "start": 25.122,
+          "end": 25.862
+        },
+        {
+          "text": "è",
+          "start": 26.123,
+          "end": 26.163
+        },
+        {
+          "text": "una",
+          "start": 26.203,
+          "end": 26.323
+        },
+        {
+          "text": "costante",
+          "start": 26.443,
+          "end": 26.823
+        },
+        {
+          "text": "geometrica,",
+          "start": 26.863,
+          "end": 27.423
+        },
+        {
+          "text": "per",
+          "start": 27.583,
+          "end": 27.763
+        },
+        {
+          "text": "la",
+          "start": 27.863,
+          "end": 27.923
+        },
+        {
+          "text": "luce,",
+          "start": 28.003,
+          "end": 28.323
+        }
+      ]
+    },
+    {
+      "start": 28.543,
+      "end": 29.643,
+      "text": "per la riflettanza.",
+      "words": [
+        {
+          "text": "per",
+          "start": 28.543,
+          "end": 28.723
+        },
+        {
+          "text": "la",
+          "start": 28.803,
+          "end": 28.863
+        },
+        {
+          "text": "riflettanza.",
+          "start": 28.963,
+          "end": 29.643
+        }
+      ]
+    },
+    {
+      "start": 30.663,
+      "end": 31.923,
+      "text": "Semplifichiamo con tre bande.",
+      "words": [
+        {
+          "text": "Semplifichiamo",
+          "start": 30.663,
+          "end": 31.223
+        },
+        {
+          "text": "con",
+          "start": 31.283,
+          "end": 31.403
+        },
+        {
+          "text": "tre",
+          "start": 31.443,
+          "end": 31.543
+        },
+        {
+          "text": "bande.",
+          "start": 31.603,
+          "end": 31.923
+        }
+      ]
+    },
+    {
+      "start": 32.523,
+      "end": 34.243,
+      "text": "Luce bianca, uguale dappertutto.",
+      "words": [
+        {
+          "text": "Luce",
+          "start": 32.523,
+          "end": 32.723
+        },
+        {
+          "text": "bianca,",
+          "start": 32.763,
+          "end": 33.123
+        },
+        {
+          "text": "uguale",
+          "start": 33.443,
+          "end": 33.683
+        },
+        {
+          "text": "dappertutto.",
+          "start": 33.703,
+          "end": 34.243
+        }
+      ]
+    },
+    {
+      "start": 34.983,
+      "end": 38.364,
+      "text": "Un oggetto rossastro riflette poco il blu, e molto il rosso.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 34.983,
+          "end": 35.063
+        },
+        {
+          "text": "oggetto",
+          "start": 35.083,
+          "end": 35.383
+        },
+        {
+          "text": "rossastro",
+          "start": 35.483,
+          "end": 36.063
+        },
+        {
+          "text": "riflette",
+          "start": 36.123,
+          "end": 36.524
+        },
+        {
+          "text": "poco",
+          "start": 36.644,
+          "end": 36.964
+        },
+        {
+          "text": "il",
+          "start": 37.044,
+          "end": 37.124
+        },
+        {
+          "text": "blu,",
+          "start": 37.144,
+          "end": 37.284
+        },
+        {
+          "text": "e",
+          "start": 37.624,
+          "end": 37.664
+        },
+        {
+          "text": "molto",
+          "start": 37.724,
+          "end": 37.944
+        },
+        {
+          "text": "il",
+          "start": 37.984,
+          "end": 38.044
+        },
+        {
+          "text": "rosso.",
+          "start": 38.084,
+          "end": 38.364
+        }
+      ]
+    },
+    {
+      "start": 39.084,
+      "end": 41.904,
+      "text": "Moltiplicando, l'osservato coincide con la riflettanza.",
+      "words": [
+        {
+          "text": "Moltiplicando,",
+          "start": 39.084,
+          "end": 39.924
+        },
+        {
+          "text": "l'osservato",
+          "start": 40.164,
+          "end": 40.624
+        },
+        {
+          "text": "coincide",
+          "start": 40.664,
+          "end": 41.044
+        },
+        {
+          "text": "con",
+          "start": 41.084,
+          "end": 41.164
+        },
+        {
+          "text": "la",
+          "start": 41.204,
+          "end": 41.264
+        },
+        {
+          "text": "riflettanza.",
+          "start": 41.284,
+          "end": 41.904
+        }
+      ]
+    },
+    {
+      "start": 42.484,
+      "end": 45.344,
+      "text": "Sembra perfetto: guardo l'oggetto e leggo il suo colore.",
+      "words": [
+        {
+          "text": "Sembra",
+          "start": 42.484,
+          "end": 42.664
+        },
+        {
+          "text": "perfetto:",
+          "start": 42.704,
+          "end": 43.084
+        },
+        {
+          "text": "guardo",
+          "start": 43.544,
+          "end": 43.784
+        },
+        {
+          "text": "l'oggetto",
+          "start": 43.824,
+          "end": 44.324
+        },
+        {
+          "text": "e",
+          "start": 44.444,
+          "end": 44.484
+        },
+        {
+          "text": "leggo",
+          "start": 44.544,
+          "end": 44.744
+        },
+        {
+          "text": "il",
+          "start": 44.784,
+          "end": 44.844
+        },
+        {
+          "text": "suo",
+          "start": 44.884,
+          "end": 44.984
+        },
+        {
+          "text": "colore.",
+          "start": 45.024,
+          "end": 45.344
+        }
+      ]
+    },
+    {
+      "start": 45.904,
+      "end": 48.025,
+      "text": "Ma funziona solo perché la luce era bianca.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 45.904,
+          "end": 45.964
+        },
+        {
+          "text": "funziona",
+          "start": 46.024,
+          "end": 46.404
+        },
+        {
+          "text": "solo",
+          "start": 46.564,
+          "end": 46.845
+        },
+        {
+          "text": "perché",
+          "start": 46.885,
+          "end": 47.125
+        },
+        {
+          "text": "la",
+          "start": 47.165,
+          "end": 47.225
+        },
+        {
+          "text": "luce",
+          "start": 47.265,
+          "end": 47.445
+        },
+        {
+          "text": "era",
+          "start": 47.485,
+          "end": 47.565
+        },
+        {
+          "text": "bianca.",
+          "start": 47.605,
+          "end": 48.025
+        }
+      ]
+    },
+    {
+      "start": 48.485,
+      "end": 49.785,
+      "text": "Nella prossima scena la cambiamo.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 48.485,
+          "end": 48.645
+        },
+        {
+          "text": "prossima",
+          "start": 48.665,
+          "end": 48.985
+        },
+        {
+          "text": "scena",
+          "start": 49.025,
+          "end": 49.265
+        },
+        {
+          "text": "la",
+          "start": 49.305,
+          "end": 49.365
+        },
+        {
+          "text": "cambiamo.",
+          "start": 49.385,
+          "end": 49.785
+        }
+      ]
+    }
+  ]
+}

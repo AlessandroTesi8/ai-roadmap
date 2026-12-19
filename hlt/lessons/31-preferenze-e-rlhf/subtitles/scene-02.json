@@ -1,0 +1,730 @@
+{
+  "duration": 55.296,
+  "segments": [
+    {
+      "start": 0.449,
+      "end": 5.05,
+      "text": "Immagina che ogni risposta abbia un punteggio segreto, come il rating degli scacchisti.",
+      "words": [
+        {
+          "text": "Immagina",
+          "start": 0.449,
+          "end": 0.809
+        },
+        {
+          "text": "che",
+          "start": 0.889,
+          "end": 0.969
+        },
+        {
+          "text": "ogni",
+          "start": 1.009,
+          "end": 1.129
+        },
+        {
+          "text": "risposta",
+          "start": 1.189,
+          "end": 1.549
+        },
+        {
+          "text": "abbia",
+          "start": 1.589,
+          "end": 1.769
+        },
+        {
+          "text": "un",
+          "start": 1.889,
+          "end": 1.969
+        },
+        {
+          "text": "punteggio",
+          "start": 2.009,
+          "end": 2.409
+        },
+        {
+          "text": "segreto,",
+          "start": 2.469,
+          "end": 2.909
+        },
+        {
+          "text": "come",
+          "start": 3.35,
+          "end": 3.51
+        },
+        {
+          "text": "il",
+          "start": 3.77,
+          "end": 3.87
+        },
+        {
+          "text": "rating",
+          "start": 3.97,
+          "end": 4.31
+        },
+        {
+          "text": "degli",
+          "start": 4.35,
+          "end": 4.51
+        },
+        {
+          "text": "scacchisti.",
+          "start": 4.55,
+          "end": 5.05
+        }
+      ]
+    },
+    {
+      "start": 5.87,
+      "end": 9.85,
+      "text": "La probabilità che una batta l'altra è la sigmoide della differenza.",
+      "words": [
+        {
+          "text": "La",
+          "start": 5.87,
+          "end": 5.95
+        },
+        {
+          "text": "probabilità",
+          "start": 5.99,
+          "end": 6.53
+        },
+        {
+          "text": "che",
+          "start": 6.61,
+          "end": 6.69
+        },
+        {
+          "text": "una",
+          "start": 6.79,
+          "end": 6.93
+        },
+        {
+          "text": "batta",
+          "start": 7.01,
+          "end": 7.23
+        },
+        {
+          "text": "l'altra",
+          "start": 7.29,
+          "end": 7.61
+        },
+        {
+          "text": "è",
+          "start": 7.97,
+          "end": 8.01
+        },
+        {
+          "text": "la",
+          "start": 8.11,
+          "end": 8.19
+        },
+        {
+          "text": "sigmoide",
+          "start": 8.29,
+          "end": 8.97
+        },
+        {
+          "text": "della",
+          "start": 9.13,
+          "end": 9.31
+        },
+        {
+          "text": "differenza.",
+          "start": 9.35,
+          "end": 9.85
+        }
+      ]
+    },
+    {
+      "start": 10.43,
+      "end": 11.991,
+      "text": "Differenza zero, testa o croce.",
+      "words": [
+        {
+          "text": "Differenza",
+          "start": 10.43,
+          "end": 10.85
+        },
+        {
+          "text": "zero,",
+          "start": 10.93,
+          "end": 11.151
+        },
+        {
+          "text": "testa",
+          "start": 11.411,
+          "end": 11.631
+        },
+        {
+          "text": "o",
+          "start": 11.651,
+          "end": 11.691
+        },
+        {
+          "text": "croce.",
+          "start": 11.691,
+          "end": 11.991
+        }
+      ]
+    },
+    {
+      "start": 12.511,
+      "end": 14.751,
+      "text": "Differenza grande, vittoria quasi sicura.",
+      "words": [
+        {
+          "text": "Differenza",
+          "start": 12.511,
+          "end": 12.951
+        },
+        {
+          "text": "grande,",
+          "start": 12.991,
+          "end": 13.391
+        },
+        {
+          "text": "vittoria",
+          "start": 13.791,
+          "end": 14.151
+        },
+        {
+          "text": "quasi",
+          "start": 14.191,
+          "end": 14.391
+        },
+        {
+          "text": "sicura.",
+          "start": 14.431,
+          "end": 14.751
+        }
+      ]
+    },
+    {
+      "start": 15.651,
+      "end": 19.492,
+      "text": "Il modello è di Bradley e Terry, del millenovecentocinquantadue.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 15.651,
+          "end": 15.731
+        },
+        {
+          "text": "modello",
+          "start": 15.771,
+          "end": 16.151
+        },
+        {
+          "text": "è",
+          "start": 16.311,
+          "end": 16.351
+        },
+        {
+          "text": "di",
+          "start": 16.411,
+          "end": 16.471
+        },
+        {
+          "text": "Bradley",
+          "start": 16.551,
+          "end": 16.891
+        },
+        {
+          "text": "e",
+          "start": 16.931,
+          "end": 16.971
+        },
+        {
+          "text": "Terry,",
+          "start": 17.031,
+          "end": 17.351
+        },
+        {
+          "text": "del",
+          "start": 17.591,
+          "end": 17.751
+        },
+        {
+          "text": "millenovecentocinquantadue.",
+          "start": 17.851,
+          "end": 19.492
+        }
+      ]
+    },
+    {
+      "start": 20.392,
+      "end": 23.072,
+      "text": "I punteggi non li conosciamo, quindi li impariamo.",
+      "words": [
+        {
+          "text": "I",
+          "start": 20.392,
+          "end": 20.432
+        },
+        {
+          "text": "punteggi",
+          "start": 20.452,
+          "end": 20.852
+        },
+        {
+          "text": "non",
+          "start": 20.932,
+          "end": 21.052
+        },
+        {
+          "text": "li",
+          "start": 21.072,
+          "end": 21.132
+        },
+        {
+          "text": "conosciamo,",
+          "start": 21.152,
+          "end": 21.632
+        },
+        {
+          "text": "quindi",
+          "start": 21.952,
+          "end": 22.212
+        },
+        {
+          "text": "li",
+          "start": 22.472,
+          "end": 22.552
+        },
+        {
+          "text": "impariamo.",
+          "start": 22.632,
+          "end": 23.072
+        }
+      ]
+    },
+    {
+      "start": 24.032,
+      "end": 27.433,
+      "text": "Prendi un modello linguistico, togli la testa che predice le parole,",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 24.032,
+          "end": 24.272
+        },
+        {
+          "text": "un",
+          "start": 24.392,
+          "end": 24.472
+        },
+        {
+          "text": "modello",
+          "start": 24.512,
+          "end": 24.812
+        },
+        {
+          "text": "linguistico,",
+          "start": 24.852,
+          "end": 25.372
+        },
+        {
+          "text": "togli",
+          "start": 25.792,
+          "end": 26.032
+        },
+        {
+          "text": "la",
+          "start": 26.072,
+          "end": 26.132
+        },
+        {
+          "text": "testa",
+          "start": 26.172,
+          "end": 26.452
+        },
+        {
+          "text": "che",
+          "start": 26.512,
+          "end": 26.592
+        },
+        {
+          "text": "predice",
+          "start": 26.632,
+          "end": 26.972
+        },
+        {
+          "text": "le",
+          "start": 27.012,
+          "end": 27.072
+        },
+        {
+          "text": "parole,",
+          "start": 27.093,
+          "end": 27.433
+        }
+      ]
+    },
+    {
+      "start": 27.893,
+      "end": 29.653,
+      "text": "e mettine una che dà un solo numero.",
+      "words": [
+        {
+          "text": "e",
+          "start": 27.893,
+          "end": 27.933
+        },
+        {
+          "text": "mettine",
+          "start": 27.973,
+          "end": 28.273
+        },
+        {
+          "text": "una",
+          "start": 28.373,
+          "end": 28.533
+        },
+        {
+          "text": "che",
+          "start": 28.613,
+          "end": 28.693
+        },
+        {
+          "text": "dà",
+          "start": 28.753,
+          "end": 28.813
+        },
+        {
+          "text": "un",
+          "start": 28.893,
+          "end": 28.993
+        },
+        {
+          "text": "solo",
+          "start": 29.113,
+          "end": 29.333
+        },
+        {
+          "text": "numero.",
+          "start": 29.373,
+          "end": 29.653
+        }
+      ]
+    },
+    {
+      "start": 30.513,
+      "end": 35.694,
+      "text": "La loss è meno il logaritmo della probabilità che vinca quella che ha vinto davvero.",
+      "words": [
+        {
+          "text": "La",
+          "start": 30.513,
+          "end": 30.573
+        },
+        {
+          "text": "loss",
+          "start": 30.633,
+          "end": 30.893
+        },
+        {
+          "text": "è",
+          "start": 31.393,
+          "end": 31.433
+        },
+        {
+          "text": "meno",
+          "start": 31.673,
+          "end": 32.013
+        },
+        {
+          "text": "il",
+          "start": 32.173,
+          "end": 32.253
+        },
+        {
+          "text": "logaritmo",
+          "start": 32.293,
+          "end": 32.833
+        },
+        {
+          "text": "della",
+          "start": 32.893,
+          "end": 33.053
+        },
+        {
+          "text": "probabilità",
+          "start": 33.093,
+          "end": 33.633
+        },
+        {
+          "text": "che",
+          "start": 33.913,
+          "end": 34.013
+        },
+        {
+          "text": "vinca",
+          "start": 34.113,
+          "end": 34.413
+        },
+        {
+          "text": "quella",
+          "start": 34.533,
+          "end": 34.853
+        },
+        {
+          "text": "che",
+          "start": 34.893,
+          "end": 34.973
+        },
+        {
+          "text": "ha",
+          "start": 34.973,
+          "end": 35.033
+        },
+        {
+          "text": "vinto",
+          "start": 35.073,
+          "end": 35.294
+        },
+        {
+          "text": "davvero.",
+          "start": 35.354,
+          "end": 35.694
+        }
+      ]
+    },
+    {
+      "start": 36.494,
+      "end": 38.534,
+      "text": "Coppia ordinata bene: loss piccola.",
+      "words": [
+        {
+          "text": "Coppia",
+          "start": 36.494,
+          "end": 36.714
+        },
+        {
+          "text": "ordinata",
+          "start": 36.754,
+          "end": 37.134
+        },
+        {
+          "text": "bene:",
+          "start": 37.174,
+          "end": 37.394
+        },
+        {
+          "text": "loss",
+          "start": 37.934,
+          "end": 38.114
+        },
+        {
+          "text": "piccola.",
+          "start": 38.174,
+          "end": 38.534
+        }
+      ]
+    },
+    {
+      "start": 39.154,
+      "end": 40.434,
+      "text": "Pari: loss media.",
+      "words": [
+        {
+          "text": "Pari:",
+          "start": 39.154,
+          "end": 39.414
+        },
+        {
+          "text": "loss",
+          "start": 39.954,
+          "end": 40.094
+        },
+        {
+          "text": "media.",
+          "start": 40.174,
+          "end": 40.434
+        }
+      ]
+    },
+    {
+      "start": 41.074,
+      "end": 43.795,
+      "text": "Coppia al contrario: loss enorme.",
+      "words": [
+        {
+          "text": "Coppia",
+          "start": 41.074,
+          "end": 41.374
+        },
+        {
+          "text": "al",
+          "start": 41.414,
+          "end": 41.514
+        },
+        {
+          "text": "contrario:",
+          "start": 41.594,
+          "end": 42.254
+        },
+        {
+          "text": "loss",
+          "start": 42.774,
+          "end": 43.014
+        },
+        {
+          "text": "enorme.",
+          "start": 43.295,
+          "end": 43.795
+        }
+      ]
+    },
+    {
+      "start": 44.335,
+      "end": 47.635,
+      "text": "E la spinta, uno meno sigma, è la più forte.",
+      "words": [
+        {
+          "text": "E",
+          "start": 44.335,
+          "end": 44.375
+        },
+        {
+          "text": "la",
+          "start": 44.415,
+          "end": 44.475
+        },
+        {
+          "text": "spinta,",
+          "start": 44.535,
+          "end": 45.015
+        },
+        {
+          "text": "uno",
+          "start": 45.555,
+          "end": 45.775
+        },
+        {
+          "text": "meno",
+          "start": 45.875,
+          "end": 46.075
+        },
+        {
+          "text": "sigma,",
+          "start": 46.175,
+          "end": 46.515
+        },
+        {
+          "text": "è",
+          "start": 46.975,
+          "end": 47.015
+        },
+        {
+          "text": "la",
+          "start": 47.075,
+          "end": 47.115
+        },
+        {
+          "text": "più",
+          "start": 47.155,
+          "end": 47.235
+        },
+        {
+          "text": "forte.",
+          "start": 47.315,
+          "end": 47.635
+        }
+      ]
+    },
+    {
+      "start": 48.375,
+      "end": 50.295,
+      "text": "Il modello si concentra dove sbaglia.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 48.375,
+          "end": 48.435
+        },
+        {
+          "text": "modello",
+          "start": 48.475,
+          "end": 48.795
+        },
+        {
+          "text": "si",
+          "start": 48.875,
+          "end": 48.955
+        },
+        {
+          "text": "concentra",
+          "start": 49.015,
+          "end": 49.635
+        },
+        {
+          "text": "dove",
+          "start": 49.715,
+          "end": 49.875
+        },
+        {
+          "text": "sbaglia.",
+          "start": 49.935,
+          "end": 50.295
+        }
+      ]
+    },
+    {
+      "start": 51.035,
+      "end": 54.796,
+      "text": "È la regressione logistica del capitolo undici, travestita per l'occasione.",
+      "words": [
+        {
+          "text": "È",
+          "start": 51.035,
+          "end": 51.076
+        },
+        {
+          "text": "la",
+          "start": 51.156,
+          "end": 51.216
+        },
+        {
+          "text": "regressione",
+          "start": 51.256,
+          "end": 51.736
+        },
+        {
+          "text": "logistica",
+          "start": 51.796,
+          "end": 52.256
+        },
+        {
+          "text": "del",
+          "start": 52.316,
+          "end": 52.416
+        },
+        {
+          "text": "capitolo",
+          "start": 52.436,
+          "end": 52.796
+        },
+        {
+          "text": "undici,",
+          "start": 52.876,
+          "end": 53.196
+        },
+        {
+          "text": "travestita",
+          "start": 53.536,
+          "end": 54.136
+        },
+        {
+          "text": "per",
+          "start": 54.176,
+          "end": 54.276
+        },
+        {
+          "text": "l'occasione.",
+          "start": 54.296,
+          "end": 54.796
+        }
+      ]
+    }
+  ]
+}

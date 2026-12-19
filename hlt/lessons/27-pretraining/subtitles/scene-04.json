@@ -1,0 +1,747 @@
+{
+  "duration": 55.208,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 1.96,
+      "text": "Da dove viene tutto questo testo?",
+      "words": [
+        {
+          "text": "Da",
+          "start": 0.08,
+          "end": 0.14
+        },
+        {
+          "text": "dove",
+          "start": 0.18,
+          "end": 0.36
+        },
+        {
+          "text": "viene",
+          "start": 0.42,
+          "end": 0.7
+        },
+        {
+          "text": "tutto",
+          "start": 0.82,
+          "end": 1.12
+        },
+        {
+          "text": "questo",
+          "start": 1.2,
+          "end": 1.48
+        },
+        {
+          "text": "testo?",
+          "start": 1.54,
+          "end": 1.96
+        }
+      ]
+    },
+    {
+      "start": 2.58,
+      "end": 8.041,
+      "text": "Soprattutto dal web: Common Crawl, una fotografia periodica di miliardi di pagine.",
+      "words": [
+        {
+          "text": "Soprattutto",
+          "start": 2.58,
+          "end": 3.2
+        },
+        {
+          "text": "dal",
+          "start": 3.24,
+          "end": 3.38
+        },
+        {
+          "text": "web:",
+          "start": 3.46,
+          "end": 3.7
+        },
+        {
+          "text": "Common",
+          "start": 4.32,
+          "end": 4.62
+        },
+        {
+          "text": "Crawl,",
+          "start": 4.7,
+          "end": 5.1
+        },
+        {
+          "text": "una",
+          "start": 5.441,
+          "end": 5.561
+        },
+        {
+          "text": "fotografia",
+          "start": 5.601,
+          "end": 6.101
+        },
+        {
+          "text": "periodica",
+          "start": 6.161,
+          "end": 6.741
+        },
+        {
+          "text": "di",
+          "start": 6.801,
+          "end": 6.861
+        },
+        {
+          "text": "miliardi",
+          "start": 6.941,
+          "end": 7.441
+        },
+        {
+          "text": "di",
+          "start": 7.501,
+          "end": 7.561
+        },
+        {
+          "text": "pagine.",
+          "start": 7.601,
+          "end": 8.041
+        }
+      ]
+    },
+    {
+      "start": 8.661,
+      "end": 13.421,
+      "text": "Poi materiale scelto: Wikipedia, libri, articoli, codice.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 8.661,
+          "end": 8.801
+        },
+        {
+          "text": "materiale",
+          "start": 8.921,
+          "end": 9.301
+        },
+        {
+          "text": "scelto:",
+          "start": 9.341,
+          "end": 9.781
+        },
+        {
+          "text": "Wikipedia,",
+          "start": 10.181,
+          "end": 10.861
+        },
+        {
+          "text": "libri,",
+          "start": 11.261,
+          "end": 11.661
+        },
+        {
+          "text": "articoli,",
+          "start": 11.981,
+          "end": 12.641
+        },
+        {
+          "text": "codice.",
+          "start": 12.921,
+          "end": 13.421
+        }
+      ]
+    },
+    {
+      "start": 14.121,
+      "end": 17.542,
+      "text": "Llama tre ne ha letti quindicimila miliardi di token.",
+      "words": [
+        {
+          "text": "Llama",
+          "start": 14.121,
+          "end": 14.341
+        },
+        {
+          "text": "tre",
+          "start": 14.401,
+          "end": 14.541
+        },
+        {
+          "text": "ne",
+          "start": 14.721,
+          "end": 14.781
+        },
+        {
+          "text": "ha",
+          "start": 14.821,
+          "end": 14.861
+        },
+        {
+          "text": "letti",
+          "start": 14.941,
+          "end": 15.241
+        },
+        {
+          "text": "quindicimila",
+          "start": 15.381,
+          "end": 16.342
+        },
+        {
+          "text": "miliardi",
+          "start": 16.402,
+          "end": 17.002
+        },
+        {
+          "text": "di",
+          "start": 17.042,
+          "end": 17.122
+        },
+        {
+          "text": "token.",
+          "start": 17.182,
+          "end": 17.542
+        }
+      ]
+    },
+    {
+      "start": 18.322,
+      "end": 22.662,
+      "text": "Per una persona sarebbero settantunomila anni di lettura, senza dormire.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 18.322,
+          "end": 18.442
+        },
+        {
+          "text": "una",
+          "start": 18.482,
+          "end": 18.582
+        },
+        {
+          "text": "persona",
+          "start": 18.622,
+          "end": 18.942
+        },
+        {
+          "text": "sarebbero",
+          "start": 19.002,
+          "end": 19.402
+        },
+        {
+          "text": "settantunomila",
+          "start": 19.582,
+          "end": 20.502
+        },
+        {
+          "text": "anni",
+          "start": 20.562,
+          "end": 20.782
+        },
+        {
+          "text": "di",
+          "start": 20.862,
+          "end": 20.922
+        },
+        {
+          "text": "lettura,",
+          "start": 20.982,
+          "end": 21.542
+        },
+        {
+          "text": "senza",
+          "start": 21.922,
+          "end": 22.162
+        },
+        {
+          "text": "dormire.",
+          "start": 22.202,
+          "end": 22.662
+        }
+      ]
+    },
+    {
+      "start": 23.642,
+      "end": 28.603,
+      "text": "Una raccolta aperta famosa si chiama The Pile, e mescola ventidue fonti apposta per la",
+      "words": [
+        {
+          "text": "Una",
+          "start": 23.642,
+          "end": 23.782
+        },
+        {
+          "text": "raccolta",
+          "start": 23.822,
+          "end": 24.142
+        },
+        {
+          "text": "aperta",
+          "start": 24.182,
+          "end": 24.482
+        },
+        {
+          "text": "famosa",
+          "start": 24.522,
+          "end": 24.902
+        },
+        {
+          "text": "si",
+          "start": 25.062,
+          "end": 25.142
+        },
+        {
+          "text": "chiama",
+          "start": 25.162,
+          "end": 25.382
+        },
+        {
+          "text": "The",
+          "start": 25.562,
+          "end": 25.642
+        },
+        {
+          "text": "Pile,",
+          "start": 25.702,
+          "end": 26.122
+        },
+        {
+          "text": "e",
+          "start": 26.643,
+          "end": 26.683
+        },
+        {
+          "text": "mescola",
+          "start": 26.743,
+          "end": 27.083
+        },
+        {
+          "text": "ventidue",
+          "start": 27.163,
+          "end": 27.603
+        },
+        {
+          "text": "fonti",
+          "start": 27.643,
+          "end": 27.923
+        },
+        {
+          "text": "apposta",
+          "start": 28.023,
+          "end": 28.323
+        },
+        {
+          "text": "per",
+          "start": 28.423,
+          "end": 28.523
+        },
+        {
+          "text": "la",
+          "start": 28.563,
+          "end": 28.603
+        }
+      ]
+    },
+    {
+      "start": 28.643,
+      "end": 28.983,
+      "text": "varietà.",
+      "words": [
+        {
+          "text": "varietà.",
+          "start": 28.643,
+          "end": 28.983
+        }
+      ]
+    },
+    {
+      "start": 30.043,
+      "end": 32.143,
+      "text": "Ma il web grezzo è una discarica.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 30.043,
+          "end": 30.103
+        },
+        {
+          "text": "il",
+          "start": 30.343,
+          "end": 30.463
+        },
+        {
+          "text": "web",
+          "start": 30.563,
+          "end": 30.723
+        },
+        {
+          "text": "grezzo",
+          "start": 30.783,
+          "end": 31.123
+        },
+        {
+          "text": "è",
+          "start": 31.263,
+          "end": 31.303
+        },
+        {
+          "text": "una",
+          "start": 31.423,
+          "end": 31.543
+        },
+        {
+          "text": "discarica.",
+          "start": 31.583,
+          "end": 32.143
+        }
+      ]
+    },
+    {
+      "start": 32.703,
+      "end": 33.803,
+      "text": "Si tolgono i duplicati.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 32.703,
+          "end": 32.783
+        },
+        {
+          "text": "tolgono",
+          "start": 32.803,
+          "end": 33.123
+        },
+        {
+          "text": "i",
+          "start": 33.163,
+          "end": 33.203
+        },
+        {
+          "text": "duplicati.",
+          "start": 33.203,
+          "end": 33.803
+        }
+      ]
+    },
+    {
+      "start": 34.303,
+      "end": 36.563,
+      "text": "Si tolgono menu e banner dei cookie.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 34.303,
+          "end": 34.363
+        },
+        {
+          "text": "tolgono",
+          "start": 34.403,
+          "end": 34.743
+        },
+        {
+          "text": "menu",
+          "start": 34.883,
+          "end": 35.143
+        },
+        {
+          "text": "e",
+          "start": 35.463,
+          "end": 35.503
+        },
+        {
+          "text": "banner",
+          "start": 35.603,
+          "end": 35.963
+        },
+        {
+          "text": "dei",
+          "start": 36.023,
+          "end": 36.163
+        },
+        {
+          "text": "cookie.",
+          "start": 36.203,
+          "end": 36.563
+        }
+      ]
+    },
+    {
+      "start": 37.084,
+      "end": 38.264,
+      "text": "Si tolgono i testi tossici,",
+      "words": [
+        {
+          "text": "Si",
+          "start": 37.084,
+          "end": 37.144
+        },
+        {
+          "text": "tolgono",
+          "start": 37.184,
+          "end": 37.464
+        },
+        {
+          "text": "i",
+          "start": 37.504,
+          "end": 37.544
+        },
+        {
+          "text": "testi",
+          "start": 37.544,
+          "end": 37.764
+        },
+        {
+          "text": "tossici,",
+          "start": 37.824,
+          "end": 38.264
+        }
+      ]
+    },
+    {
+      "start": 38.984,
+      "end": 40.484,
+      "text": "e qui le cose si complicano.",
+      "words": [
+        {
+          "text": "e",
+          "start": 38.984,
+          "end": 39.024
+        },
+        {
+          "text": "qui",
+          "start": 39.144,
+          "end": 39.264
+        },
+        {
+          "text": "le",
+          "start": 39.404,
+          "end": 39.484
+        },
+        {
+          "text": "cose",
+          "start": 39.504,
+          "end": 39.724
+        },
+        {
+          "text": "si",
+          "start": 39.764,
+          "end": 39.844
+        },
+        {
+          "text": "complicano.",
+          "start": 39.904,
+          "end": 40.484
+        }
+      ]
+    },
+    {
+      "start": 41.204,
+      "end": 44.024,
+      "text": "I filtri segnalano per errore dialetti di minoranze.",
+      "words": [
+        {
+          "text": "I",
+          "start": 41.204,
+          "end": 41.244
+        },
+        {
+          "text": "filtri",
+          "start": 41.284,
+          "end": 41.684
+        },
+        {
+          "text": "segnalano",
+          "start": 41.764,
+          "end": 42.204
+        },
+        {
+          "text": "per",
+          "start": 42.244,
+          "end": 42.364
+        },
+        {
+          "text": "errore",
+          "start": 42.404,
+          "end": 42.724
+        },
+        {
+          "text": "dialetti",
+          "start": 42.884,
+          "end": 43.284
+        },
+        {
+          "text": "di",
+          "start": 43.324,
+          "end": 43.404
+        },
+        {
+          "text": "minoranze.",
+          "start": 43.464,
+          "end": 44.024
+        }
+      ]
+    },
+    {
+      "start": 44.744,
+      "end": 48.505,
+      "text": "E un modello che non ha mai visto insulti è un po' meno offensivo,",
+      "words": [
+        {
+          "text": "E",
+          "start": 44.744,
+          "end": 44.784
+        },
+        {
+          "text": "un",
+          "start": 44.844,
+          "end": 44.904
+        },
+        {
+          "text": "modello",
+          "start": 44.924,
+          "end": 45.224
+        },
+        {
+          "text": "che",
+          "start": 45.264,
+          "end": 45.344
+        },
+        {
+          "text": "non",
+          "start": 45.404,
+          "end": 45.544
+        },
+        {
+          "text": "ha",
+          "start": 45.564,
+          "end": 45.624
+        },
+        {
+          "text": "mai",
+          "start": 45.724,
+          "end": 45.924
+        },
+        {
+          "text": "visto",
+          "start": 45.984,
+          "end": 46.244
+        },
+        {
+          "text": "insulti",
+          "start": 46.284,
+          "end": 46.864
+        },
+        {
+          "text": "è",
+          "start": 47.284,
+          "end": 47.324
+        },
+        {
+          "text": "un",
+          "start": 47.405,
+          "end": 47.485
+        },
+        {
+          "text": "po'",
+          "start": 47.545,
+          "end": 47.625
+        },
+        {
+          "text": "meno",
+          "start": 47.705,
+          "end": 47.885
+        },
+        {
+          "text": "offensivo,",
+          "start": 47.925,
+          "end": 48.505
+        }
+      ]
+    },
+    {
+      "start": 48.845,
+      "end": 50.765,
+      "text": "ma anche meno bravo a riconoscerli.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 48.845,
+          "end": 48.925
+        },
+        {
+          "text": "anche",
+          "start": 49.005,
+          "end": 49.245
+        },
+        {
+          "text": "meno",
+          "start": 49.365,
+          "end": 49.605
+        },
+        {
+          "text": "bravo",
+          "start": 49.665,
+          "end": 49.905
+        },
+        {
+          "text": "a",
+          "start": 49.945,
+          "end": 49.985
+        },
+        {
+          "text": "riconoscerli.",
+          "start": 50.045,
+          "end": 50.765
+        }
+      ]
+    },
+    {
+      "start": 51.465,
+      "end": 54.485,
+      "text": "Pulire i dati è una scelta, non un'operazione neutra.",
+      "words": [
+        {
+          "text": "Pulire",
+          "start": 51.465,
+          "end": 51.825
+        },
+        {
+          "text": "i",
+          "start": 51.885,
+          "end": 51.925
+        },
+        {
+          "text": "dati",
+          "start": 51.945,
+          "end": 52.185
+        },
+        {
+          "text": "è",
+          "start": 52.245,
+          "end": 52.285
+        },
+        {
+          "text": "una",
+          "start": 52.305,
+          "end": 52.405
+        },
+        {
+          "text": "scelta,",
+          "start": 52.445,
+          "end": 52.885
+        },
+        {
+          "text": "non",
+          "start": 53.305,
+          "end": 53.465
+        },
+        {
+          "text": "un'operazione",
+          "start": 53.505,
+          "end": 54.065
+        },
+        {
+          "text": "neutra.",
+          "start": 54.105,
+          "end": 54.485
+        }
+      ]
+    }
+  ]
+}

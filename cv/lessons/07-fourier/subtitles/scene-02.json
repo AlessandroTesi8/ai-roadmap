@@ -1,0 +1,844 @@
+{
+  "duration": 50.3,
+  "segments": [
+    {
+      "start": 0.811,
+      "end": 2.951,
+      "text": "Perché tirare in ballo i numeri complessi?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 0.811,
+          "end": 1.011
+        },
+        {
+          "text": "tirare",
+          "start": 1.071,
+          "end": 1.331
+        },
+        {
+          "text": "in",
+          "start": 1.371,
+          "end": 1.451
+        },
+        {
+          "text": "ballo",
+          "start": 1.511,
+          "end": 1.931
+        },
+        {
+          "text": "i",
+          "start": 2.051,
+          "end": 2.091
+        },
+        {
+          "text": "numeri",
+          "start": 2.131,
+          "end": 2.331
+        },
+        {
+          "text": "complessi?",
+          "start": 2.371,
+          "end": 2.951
+        }
+      ]
+    },
+    {
+      "start": 3.511,
+      "end": 5.232,
+      "text": "Perché rendono tutto più semplice.",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 3.511,
+          "end": 3.751
+        },
+        {
+          "text": "rendono",
+          "start": 3.851,
+          "end": 4.151
+        },
+        {
+          "text": "tutto",
+          "start": 4.231,
+          "end": 4.471
+        },
+        {
+          "text": "più",
+          "start": 4.531,
+          "end": 4.611
+        },
+        {
+          "text": "semplice.",
+          "start": 4.711,
+          "end": 5.232
+        }
+      ]
+    },
+    {
+      "start": 5.852,
+      "end": 9.132,
+      "text": "L'esponenziale complesso contiene insieme un coseno e un seno.",
+      "words": [
+        {
+          "text": "L'esponenziale",
+          "start": 5.852,
+          "end": 6.432
+        },
+        {
+          "text": "complesso",
+          "start": 6.472,
+          "end": 6.992
+        },
+        {
+          "text": "contiene",
+          "start": 7.052,
+          "end": 7.372
+        },
+        {
+          "text": "insieme",
+          "start": 7.392,
+          "end": 7.692
+        },
+        {
+          "text": "un",
+          "start": 7.752,
+          "end": 7.832
+        },
+        {
+          "text": "coseno",
+          "start": 7.892,
+          "end": 8.352
+        },
+        {
+          "text": "e",
+          "start": 8.532,
+          "end": 8.572
+        },
+        {
+          "text": "un",
+          "start": 8.652,
+          "end": 8.732
+        },
+        {
+          "text": "seno.",
+          "start": 8.812,
+          "end": 9.132
+        }
+      ]
+    },
+    {
+      "start": 9.712,
+      "end": 12.033,
+      "text": "Puoi pensarlo come una freccia lunga uno che ruota.",
+      "words": [
+        {
+          "text": "Puoi",
+          "start": 9.712,
+          "end": 9.852
+        },
+        {
+          "text": "pensarlo",
+          "start": 9.892,
+          "end": 10.273
+        },
+        {
+          "text": "come",
+          "start": 10.313,
+          "end": 10.453
+        },
+        {
+          "text": "una",
+          "start": 10.513,
+          "end": 10.613
+        },
+        {
+          "text": "freccia",
+          "start": 10.653,
+          "end": 10.933
+        },
+        {
+          "text": "lunga",
+          "start": 10.973,
+          "end": 11.193
+        },
+        {
+          "text": "uno",
+          "start": 11.273,
+          "end": 11.433
+        },
+        {
+          "text": "che",
+          "start": 11.493,
+          "end": 11.573
+        },
+        {
+          "text": "ruota.",
+          "start": 11.673,
+          "end": 12.033
+        }
+      ]
+    },
+    {
+      "start": 12.553,
+      "end": 13.153,
+      "text": "Parte da uno.",
+      "words": [
+        {
+          "text": "Parte",
+          "start": 12.553,
+          "end": 12.793
+        },
+        {
+          "text": "da",
+          "start": 12.833,
+          "end": 12.913
+        },
+        {
+          "text": "uno.",
+          "start": 12.993,
+          "end": 13.153
+        }
+      ]
+    },
+    {
+      "start": 13.713,
+      "end": 16.534,
+      "text": "Con N uguale quattro, a ogni passo gira di novanta gradi.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 13.713,
+          "end": 13.853
+        },
+        {
+          "text": "N",
+          "start": 13.993,
+          "end": 14.033
+        },
+        {
+          "text": "uguale",
+          "start": 14.113,
+          "end": 14.353
+        },
+        {
+          "text": "quattro,",
+          "start": 14.393,
+          "end": 14.853
+        },
+        {
+          "text": "a",
+          "start": 15.093,
+          "end": 15.133
+        },
+        {
+          "text": "ogni",
+          "start": 15.173,
+          "end": 15.313
+        },
+        {
+          "text": "passo",
+          "start": 15.374,
+          "end": 15.574
+        },
+        {
+          "text": "gira",
+          "start": 15.634,
+          "end": 15.794
+        },
+        {
+          "text": "di",
+          "start": 15.834,
+          "end": 15.894
+        },
+        {
+          "text": "novanta",
+          "start": 15.934,
+          "end": 16.214
+        },
+        {
+          "text": "gradi.",
+          "start": 16.254,
+          "end": 16.534
+        }
+      ]
+    },
+    {
+      "start": 17.174,
+      "end": 20.835,
+      "text": "Nella DFT gira in senso orario: meno j, poi meno uno,",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 17.174,
+          "end": 17.394
+        },
+        {
+          "text": "DFT",
+          "start": 17.474,
+          "end": 17.814
+        },
+        {
+          "text": "gira",
+          "start": 18.014,
+          "end": 18.194
+        },
+        {
+          "text": "in",
+          "start": 18.214,
+          "end": 18.274
+        },
+        {
+          "text": "senso",
+          "start": 18.314,
+          "end": 18.534
+        },
+        {
+          "text": "orario:",
+          "start": 18.574,
+          "end": 18.894
+        },
+        {
+          "text": "meno",
+          "start": 19.314,
+          "end": 19.494
+        },
+        {
+          "text": "j,",
+          "start": 19.574,
+          "end": 19.614
+        },
+        {
+          "text": "poi",
+          "start": 20.094,
+          "end": 20.254
+        },
+        {
+          "text": "meno",
+          "start": 20.354,
+          "end": 20.534
+        },
+        {
+          "text": "uno,",
+          "start": 20.634,
+          "end": 20.835
+        }
+      ]
+    },
+    {
+      "start": 21.055,
+      "end": 22.495,
+      "text": "poi j, e torna da capo.",
+      "words": [
+        {
+          "text": "poi",
+          "start": 21.055,
+          "end": 21.235
+        },
+        {
+          "text": "j,",
+          "start": 21.335,
+          "end": 21.375
+        },
+        {
+          "text": "e",
+          "start": 21.835,
+          "end": 21.875
+        },
+        {
+          "text": "torna",
+          "start": 21.915,
+          "end": 22.155
+        },
+        {
+          "text": "da",
+          "start": 22.175,
+          "end": 22.235
+        },
+        {
+          "text": "capo.",
+          "start": 22.275,
+          "end": 22.495
+        }
+      ]
+    },
+    {
+      "start": 23.275,
+      "end": 27.276,
+      "text": "La frequenza u dice quanti giri completi fa la freccia lungo gli N campioni.",
+      "words": [
+        {
+          "text": "La",
+          "start": 23.275,
+          "end": 23.315
+        },
+        {
+          "text": "frequenza",
+          "start": 23.355,
+          "end": 23.735
+        },
+        {
+          "text": "u",
+          "start": 23.915,
+          "end": 23.955
+        },
+        {
+          "text": "dice",
+          "start": 24.155,
+          "end": 24.355
+        },
+        {
+          "text": "quanti",
+          "start": 24.415,
+          "end": 24.715
+        },
+        {
+          "text": "giri",
+          "start": 24.755,
+          "end": 24.915
+        },
+        {
+          "text": "completi",
+          "start": 24.955,
+          "end": 25.355
+        },
+        {
+          "text": "fa",
+          "start": 25.395,
+          "end": 25.455
+        },
+        {
+          "text": "la",
+          "start": 25.515,
+          "end": 25.555
+        },
+        {
+          "text": "freccia",
+          "start": 25.595,
+          "end": 25.915
+        },
+        {
+          "text": "lungo",
+          "start": 26.096,
+          "end": 26.356
+        },
+        {
+          "text": "gli",
+          "start": 26.396,
+          "end": 26.516
+        },
+        {
+          "text": "N",
+          "start": 26.696,
+          "end": 26.736
+        },
+        {
+          "text": "campioni.",
+          "start": 26.796,
+          "end": 27.276
+        }
+      ]
+    },
+    {
+      "start": 28.476,
+      "end": 31.277,
+      "text": "La proprietà decisiva è che queste onde sono ortogonali.",
+      "words": [
+        {
+          "text": "La",
+          "start": 28.476,
+          "end": 28.536
+        },
+        {
+          "text": "proprietà",
+          "start": 28.556,
+          "end": 28.876
+        },
+        {
+          "text": "decisiva",
+          "start": 28.956,
+          "end": 29.476
+        },
+        {
+          "text": "è",
+          "start": 29.656,
+          "end": 29.696
+        },
+        {
+          "text": "che",
+          "start": 29.736,
+          "end": 29.796
+        },
+        {
+          "text": "queste",
+          "start": 29.836,
+          "end": 30.036
+        },
+        {
+          "text": "onde",
+          "start": 30.076,
+          "end": 30.216
+        },
+        {
+          "text": "sono",
+          "start": 30.276,
+          "end": 30.436
+        },
+        {
+          "text": "ortogonali.",
+          "start": 30.556,
+          "end": 31.277
+        }
+      ]
+    },
+    {
+      "start": 31.777,
+      "end": 34.057,
+      "text": "Il prodotto scalare fra due onde diverse è zero,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 31.777,
+          "end": 31.857
+        },
+        {
+          "text": "prodotto",
+          "start": 31.877,
+          "end": 32.197
+        },
+        {
+          "text": "scalare",
+          "start": 32.237,
+          "end": 32.657
+        },
+        {
+          "text": "fra",
+          "start": 32.697,
+          "end": 32.777
+        },
+        {
+          "text": "due",
+          "start": 32.857,
+          "end": 32.957
+        },
+        {
+          "text": "onde",
+          "start": 32.997,
+          "end": 33.117
+        },
+        {
+          "text": "diverse",
+          "start": 33.157,
+          "end": 33.497
+        },
+        {
+          "text": "è",
+          "start": 33.617,
+          "end": 33.657
+        },
+        {
+          "text": "zero,",
+          "start": 33.777,
+          "end": 34.057
+        }
+      ]
+    },
+    {
+      "start": 34.457,
+      "end": 36.497,
+      "text": "perché le frecce girano e si cancellano.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 34.457,
+          "end": 34.657
+        },
+        {
+          "text": "le",
+          "start": 34.817,
+          "end": 34.877
+        },
+        {
+          "text": "frecce",
+          "start": 34.917,
+          "end": 35.197
+        },
+        {
+          "text": "girano",
+          "start": 35.277,
+          "end": 35.637
+        },
+        {
+          "text": "e",
+          "start": 35.757,
+          "end": 35.797
+        },
+        {
+          "text": "si",
+          "start": 35.837,
+          "end": 35.917
+        },
+        {
+          "text": "cancellano.",
+          "start": 35.957,
+          "end": 36.497
+        }
+      ]
+    },
+    {
+      "start": 36.958,
+      "end": 38.718,
+      "text": "Quello di un'onda con se stessa è N.",
+      "words": [
+        {
+          "text": "Quello",
+          "start": 36.958,
+          "end": 37.158
+        },
+        {
+          "text": "di",
+          "start": 37.178,
+          "end": 37.218
+        },
+        {
+          "text": "un'onda",
+          "start": 37.238,
+          "end": 37.478
+        },
+        {
+          "text": "con",
+          "start": 37.538,
+          "end": 37.678
+        },
+        {
+          "text": "se",
+          "start": 37.718,
+          "end": 37.798
+        },
+        {
+          "text": "stessa",
+          "start": 37.858,
+          "end": 38.178
+        },
+        {
+          "text": "è",
+          "start": 38.398,
+          "end": 38.438
+        },
+        {
+          "text": "N.",
+          "start": 38.678,
+          "end": 38.718
+        }
+      ]
+    },
+    {
+      "start": 39.338,
+      "end": 41.658,
+      "text": "Quindi, per sapere quanto di un'onda c'è nel segnale,",
+      "words": [
+        {
+          "text": "Quindi,",
+          "start": 39.338,
+          "end": 39.518
+        },
+        {
+          "text": "per",
+          "start": 39.638,
+          "end": 39.738
+        },
+        {
+          "text": "sapere",
+          "start": 39.778,
+          "end": 40.018
+        },
+        {
+          "text": "quanto",
+          "start": 40.078,
+          "end": 40.458
+        },
+        {
+          "text": "di",
+          "start": 40.498,
+          "end": 40.538
+        },
+        {
+          "text": "un'onda",
+          "start": 40.578,
+          "end": 40.898
+        },
+        {
+          "text": "c'è",
+          "start": 40.958,
+          "end": 41.058
+        },
+        {
+          "text": "nel",
+          "start": 41.098,
+          "end": 41.218
+        },
+        {
+          "text": "segnale,",
+          "start": 41.278,
+          "end": 41.658
+        }
+      ]
+    },
+    {
+      "start": 41.738,
+      "end": 42.799,
+      "text": "basta un prodotto scalare.",
+      "words": [
+        {
+          "text": "basta",
+          "start": 41.738,
+          "end": 41.919
+        },
+        {
+          "text": "un",
+          "start": 41.959,
+          "end": 42.019
+        },
+        {
+          "text": "prodotto",
+          "start": 42.039,
+          "end": 42.379
+        },
+        {
+          "text": "scalare.",
+          "start": 42.419,
+          "end": 42.799
+        }
+      ]
+    },
+    {
+      "start": 43.319,
+      "end": 46.459,
+      "text": "È come trovare le coordinate di un vettore su assi perpendicolari.",
+      "words": [
+        {
+          "text": "È",
+          "start": 43.319,
+          "end": 43.359
+        },
+        {
+          "text": "come",
+          "start": 43.399,
+          "end": 43.559
+        },
+        {
+          "text": "trovare",
+          "start": 43.639,
+          "end": 43.939
+        },
+        {
+          "text": "le",
+          "start": 43.979,
+          "end": 44.039
+        },
+        {
+          "text": "coordinate",
+          "start": 44.079,
+          "end": 44.599
+        },
+        {
+          "text": "di",
+          "start": 44.619,
+          "end": 44.679
+        },
+        {
+          "text": "un",
+          "start": 44.719,
+          "end": 44.779
+        },
+        {
+          "text": "vettore",
+          "start": 44.819,
+          "end": 45.199
+        },
+        {
+          "text": "su",
+          "start": 45.279,
+          "end": 45.359
+        },
+        {
+          "text": "assi",
+          "start": 45.419,
+          "end": 45.619
+        },
+        {
+          "text": "perpendicolari.",
+          "start": 45.659,
+          "end": 46.459
+        }
+      ]
+    },
+    {
+      "start": 47.119,
+      "end": 49.8,
+      "text": "La trasformata di Fourier non è altro che un cambio di base.",
+      "words": [
+        {
+          "text": "La",
+          "start": 47.119,
+          "end": 47.179
+        },
+        {
+          "text": "trasformata",
+          "start": 47.22,
+          "end": 47.74
+        },
+        {
+          "text": "di",
+          "start": 47.78,
+          "end": 47.84
+        },
+        {
+          "text": "Fourier",
+          "start": 47.9,
+          "end": 48.2
+        },
+        {
+          "text": "non",
+          "start": 48.44,
+          "end": 48.56
+        },
+        {
+          "text": "è",
+          "start": 48.6,
+          "end": 48.64
+        },
+        {
+          "text": "altro",
+          "start": 48.68,
+          "end": 48.92
+        },
+        {
+          "text": "che",
+          "start": 48.96,
+          "end": 49.04
+        },
+        {
+          "text": "un",
+          "start": 49.08,
+          "end": 49.16
+        },
+        {
+          "text": "cambio",
+          "start": 49.2,
+          "end": 49.44
+        },
+        {
+          "text": "di",
+          "start": 49.48,
+          "end": 49.54
+        },
+        {
+          "text": "base.",
+          "start": 49.58,
+          "end": 49.8
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,889 @@
+{
+  "duration": 58.642,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.56,
+      "text": "Questi filtri non li abbiamo inventati noi: ci somiglia il nostro sistema visivo.",
+      "words": [
+        {
+          "text": "Questi",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "text": "filtri",
+          "start": 0.28,
+          "end": 0.62
+        },
+        {
+          "text": "non",
+          "start": 0.72,
+          "end": 0.82
+        },
+        {
+          "text": "li",
+          "start": 0.84,
+          "end": 0.9
+        },
+        {
+          "text": "abbiamo",
+          "start": 0.92,
+          "end": 1.16
+        },
+        {
+          "text": "inventati",
+          "start": 1.2,
+          "end": 1.64
+        },
+        {
+          "text": "noi:",
+          "start": 1.7,
+          "end": 1.9
+        },
+        {
+          "text": "ci",
+          "start": 2.4,
+          "end": 2.52
+        },
+        {
+          "text": "somiglia",
+          "start": 2.6,
+          "end": 3.04
+        },
+        {
+          "text": "il",
+          "start": 3.1,
+          "end": 3.16
+        },
+        {
+          "text": "nostro",
+          "start": 3.28,
+          "end": 3.64
+        },
+        {
+          "text": "sistema",
+          "start": 3.7,
+          "end": 4.1
+        },
+        {
+          "text": "visivo.",
+          "start": 4.18,
+          "end": 4.56
+        }
+      ]
+    },
+    {
+      "start": 5.5,
+      "end": 9.621,
+      "text": "Un buon modello dei primi stadi è un Laplaciano di gaussiana cambiato di segno,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 5.5,
+          "end": 5.6
+        },
+        {
+          "text": "buon",
+          "start": 5.66,
+          "end": 5.8
+        },
+        {
+          "text": "modello",
+          "start": 5.84,
+          "end": 6.201
+        },
+        {
+          "text": "dei",
+          "start": 6.281,
+          "end": 6.401
+        },
+        {
+          "text": "primi",
+          "start": 6.441,
+          "end": 6.641
+        },
+        {
+          "text": "stadi",
+          "start": 6.681,
+          "end": 6.981
+        },
+        {
+          "text": "è",
+          "start": 7.161,
+          "end": 7.201
+        },
+        {
+          "text": "un",
+          "start": 7.281,
+          "end": 7.381
+        },
+        {
+          "text": "Laplaciano",
+          "start": 7.421,
+          "end": 7.961
+        },
+        {
+          "text": "di",
+          "start": 8.001,
+          "end": 8.061
+        },
+        {
+          "text": "gaussiana",
+          "start": 8.101,
+          "end": 8.601
+        },
+        {
+          "text": "cambiato",
+          "start": 8.701,
+          "end": 9.081
+        },
+        {
+          "text": "di",
+          "start": 9.121,
+          "end": 9.201
+        },
+        {
+          "text": "segno,",
+          "start": 9.281,
+          "end": 9.621
+        }
+      ]
+    },
+    {
+      "start": 10.041,
+      "end": 11.141,
+      "text": "più un po' di gaussiana.",
+      "words": [
+        {
+          "text": "più",
+          "start": 10.041,
+          "end": 10.161
+        },
+        {
+          "text": "un",
+          "start": 10.261,
+          "end": 10.341
+        },
+        {
+          "text": "po'",
+          "start": 10.401,
+          "end": 10.461
+        },
+        {
+          "text": "di",
+          "start": 10.521,
+          "end": 10.581
+        },
+        {
+          "text": "gaussiana.",
+          "start": 10.621,
+          "end": 11.141
+        }
+      ]
+    },
+    {
+      "start": 11.801,
+      "end": 15.941,
+      "text": "Il primo esalta i bordi, il secondo lascia passare un po' di luminosità media.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 11.801,
+          "end": 11.881
+        },
+        {
+          "text": "primo",
+          "start": 11.921,
+          "end": 12.201
+        },
+        {
+          "text": "esalta",
+          "start": 12.301,
+          "end": 12.641
+        },
+        {
+          "text": "i",
+          "start": 12.641,
+          "end": 12.681
+        },
+        {
+          "text": "bordi,",
+          "start": 12.681,
+          "end": 13.041
+        },
+        {
+          "text": "il",
+          "start": 13.481,
+          "end": 13.561
+        },
+        {
+          "text": "secondo",
+          "start": 13.621,
+          "end": 13.961
+        },
+        {
+          "text": "lascia",
+          "start": 14.021,
+          "end": 14.241
+        },
+        {
+          "text": "passare",
+          "start": 14.281,
+          "end": 14.641
+        },
+        {
+          "text": "un",
+          "start": 14.701,
+          "end": 14.781
+        },
+        {
+          "text": "po'",
+          "start": 14.841,
+          "end": 14.921
+        },
+        {
+          "text": "di",
+          "start": 14.981,
+          "end": 15.041
+        },
+        {
+          "text": "luminosità",
+          "start": 15.101,
+          "end": 15.581
+        },
+        {
+          "text": "media.",
+          "start": 15.641,
+          "end": 15.941
+        }
+      ]
+    },
+    {
+      "start": 16.741,
+      "end": 18.121,
+      "text": "In frequenza significa questo.",
+      "words": [
+        {
+          "text": "In",
+          "start": 16.741,
+          "end": 16.801
+        },
+        {
+          "text": "frequenza",
+          "start": 16.841,
+          "end": 17.261
+        },
+        {
+          "text": "significa",
+          "start": 17.321,
+          "end": 17.721
+        },
+        {
+          "text": "questo.",
+          "start": 17.761,
+          "end": 18.121
+        }
+      ]
+    },
+    {
+      "start": 18.742,
+      "end": 21.222,
+      "text": "Le variazioni lentissime quasi non le notiamo.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 18.742,
+          "end": 18.822
+        },
+        {
+          "text": "variazioni",
+          "start": 18.842,
+          "end": 19.282
+        },
+        {
+          "text": "lentissime",
+          "start": 19.362,
+          "end": 19.982
+        },
+        {
+          "text": "quasi",
+          "start": 20.102,
+          "end": 20.462
+        },
+        {
+          "text": "non",
+          "start": 20.542,
+          "end": 20.662
+        },
+        {
+          "text": "le",
+          "start": 20.702,
+          "end": 20.762
+        },
+        {
+          "text": "notiamo.",
+          "start": 20.802,
+          "end": 21.222
+        }
+      ]
+    },
+    {
+      "start": 21.682,
+      "end": 23.402,
+      "text": "I dettagli troppo fini si fondono.",
+      "words": [
+        {
+          "text": "I",
+          "start": 21.682,
+          "end": 21.722
+        },
+        {
+          "text": "dettagli",
+          "start": 21.762,
+          "end": 22.122
+        },
+        {
+          "text": "troppo",
+          "start": 22.202,
+          "end": 22.462
+        },
+        {
+          "text": "fini",
+          "start": 22.522,
+          "end": 22.762
+        },
+        {
+          "text": "si",
+          "start": 22.822,
+          "end": 22.902
+        },
+        {
+          "text": "fondono.",
+          "start": 22.962,
+          "end": 23.402
+        }
+      ]
+    },
+    {
+      "start": 24.022,
+      "end": 25.622,
+      "text": "Nel mezzo siamo molto sensibili.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 24.022,
+          "end": 24.142
+        },
+        {
+          "text": "mezzo",
+          "start": 24.162,
+          "end": 24.422
+        },
+        {
+          "text": "siamo",
+          "start": 24.542,
+          "end": 24.742
+        },
+        {
+          "text": "molto",
+          "start": 24.842,
+          "end": 25.082
+        },
+        {
+          "text": "sensibili.",
+          "start": 25.122,
+          "end": 25.622
+        }
+      ]
+    },
+    {
+      "start": 26.322,
+      "end": 28.682,
+      "text": "Puoi vederlo con la figura di Campbell e Robson.",
+      "words": [
+        {
+          "text": "Puoi",
+          "start": 26.322,
+          "end": 26.462
+        },
+        {
+          "text": "vederlo",
+          "start": 26.482,
+          "end": 26.902
+        },
+        {
+          "text": "con",
+          "start": 26.982,
+          "end": 27.122
+        },
+        {
+          "text": "la",
+          "start": 27.162,
+          "end": 27.222
+        },
+        {
+          "text": "figura",
+          "start": 27.262,
+          "end": 27.582
+        },
+        {
+          "text": "di",
+          "start": 27.642,
+          "end": 27.702
+        },
+        {
+          "text": "Campbell",
+          "start": 27.782,
+          "end": 28.202
+        },
+        {
+          "text": "e",
+          "start": 28.222,
+          "end": 28.262
+        },
+        {
+          "text": "Robson.",
+          "start": 28.302,
+          "end": 28.682
+        }
+      ]
+    },
+    {
+      "start": 29.422,
+      "end": 33.523,
+      "text": "Le strisce diventano più fitte verso destra, e più contrastate verso il basso.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 29.422,
+          "end": 29.482
+        },
+        {
+          "text": "strisce",
+          "start": 29.542,
+          "end": 29.902
+        },
+        {
+          "text": "diventano",
+          "start": 29.942,
+          "end": 30.342
+        },
+        {
+          "text": "più",
+          "start": 30.442,
+          "end": 30.542
+        },
+        {
+          "text": "fitte",
+          "start": 30.642,
+          "end": 30.963
+        },
+        {
+          "text": "verso",
+          "start": 31.003,
+          "end": 31.243
+        },
+        {
+          "text": "destra,",
+          "start": 31.303,
+          "end": 31.663
+        },
+        {
+          "text": "e",
+          "start": 32.043,
+          "end": 32.083
+        },
+        {
+          "text": "più",
+          "start": 32.183,
+          "end": 32.283
+        },
+        {
+          "text": "contrastate",
+          "start": 32.343,
+          "end": 32.863
+        },
+        {
+          "text": "verso",
+          "start": 32.903,
+          "end": 33.103
+        },
+        {
+          "text": "il",
+          "start": 33.123,
+          "end": 33.183
+        },
+        {
+          "text": "basso.",
+          "start": 33.203,
+          "end": 33.523
+        }
+      ]
+    },
+    {
+      "start": 34.283,
+      "end": 36.763,
+      "text": "Su ogni riga il contrasto è lo stesso,",
+      "words": [
+        {
+          "text": "Su",
+          "start": 34.283,
+          "end": 34.383
+        },
+        {
+          "text": "ogni",
+          "start": 34.463,
+          "end": 34.683
+        },
+        {
+          "text": "riga",
+          "start": 34.803,
+          "end": 35.103
+        },
+        {
+          "text": "il",
+          "start": 35.503,
+          "end": 35.583
+        },
+        {
+          "text": "contrasto",
+          "start": 35.623,
+          "end": 36.083
+        },
+        {
+          "text": "è",
+          "start": 36.123,
+          "end": 36.163
+        },
+        {
+          "text": "lo",
+          "start": 36.203,
+          "end": 36.283
+        },
+        {
+          "text": "stesso,",
+          "start": 36.343,
+          "end": 36.763
+        }
+      ]
+    },
+    {
+      "start": 37.323,
+      "end": 40.303,
+      "text": "ma tu vedi le strisce centrali molto più in alto delle altre.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 37.323,
+          "end": 37.383
+        },
+        {
+          "text": "tu",
+          "start": 37.443,
+          "end": 37.523
+        },
+        {
+          "text": "vedi",
+          "start": 37.583,
+          "end": 37.763
+        },
+        {
+          "text": "le",
+          "start": 37.803,
+          "end": 37.883
+        },
+        {
+          "text": "strisce",
+          "start": 37.943,
+          "end": 38.303
+        },
+        {
+          "text": "centrali",
+          "start": 38.383,
+          "end": 38.863
+        },
+        {
+          "text": "molto",
+          "start": 39.003,
+          "end": 39.303
+        },
+        {
+          "text": "più",
+          "start": 39.343,
+          "end": 39.423
+        },
+        {
+          "text": "in",
+          "start": 39.463,
+          "end": 39.503
+        },
+        {
+          "text": "alto",
+          "start": 39.543,
+          "end": 39.723
+        },
+        {
+          "text": "delle",
+          "start": 39.763,
+          "end": 39.943
+        },
+        {
+          "text": "altre.",
+          "start": 40.023,
+          "end": 40.303
+        }
+      ]
+    },
+    {
+      "start": 41.083,
+      "end": 44.044,
+      "text": "Quel contorno a collina è la tua curva di sensibilità.",
+      "words": [
+        {
+          "text": "Quel",
+          "start": 41.083,
+          "end": 41.243
+        },
+        {
+          "text": "contorno",
+          "start": 41.283,
+          "end": 41.783
+        },
+        {
+          "text": "a",
+          "start": 41.823,
+          "end": 41.863
+        },
+        {
+          "text": "collina",
+          "start": 41.923,
+          "end": 42.403
+        },
+        {
+          "text": "è",
+          "start": 42.763,
+          "end": 42.803
+        },
+        {
+          "text": "la",
+          "start": 42.843,
+          "end": 42.903
+        },
+        {
+          "text": "tua",
+          "start": 42.963,
+          "end": 43.064
+        },
+        {
+          "text": "curva",
+          "start": 43.104,
+          "end": 43.344
+        },
+        {
+          "text": "di",
+          "start": 43.384,
+          "end": 43.444
+        },
+        {
+          "text": "sensibilità.",
+          "start": 43.504,
+          "end": 44.044
+        }
+      ]
+    },
+    {
+      "start": 45.204,
+      "end": 46.444,
+      "text": "E le illusioni di Vasarely:",
+      "words": [
+        {
+          "text": "E",
+          "start": 45.204,
+          "end": 45.244
+        },
+        {
+          "text": "le",
+          "start": 45.404,
+          "end": 45.464
+        },
+        {
+          "text": "illusioni",
+          "start": 45.504,
+          "end": 45.864
+        },
+        {
+          "text": "di",
+          "start": 45.924,
+          "end": 45.964
+        },
+        {
+          "text": "Vasarely:",
+          "start": 46.004,
+          "end": 46.444
+        }
+      ]
+    },
+    {
+      "start": 47.124,
+      "end": 49.704,
+      "text": "quadrati di colore uniforme, uno dentro l'altro,",
+      "words": [
+        {
+          "text": "quadrati",
+          "start": 47.124,
+          "end": 47.524
+        },
+        {
+          "text": "di",
+          "start": 47.664,
+          "end": 47.724
+        },
+        {
+          "text": "colore",
+          "start": 47.784,
+          "end": 48.064
+        },
+        {
+          "text": "uniforme,",
+          "start": 48.124,
+          "end": 48.704
+        },
+        {
+          "text": "uno",
+          "start": 48.844,
+          "end": 48.984
+        },
+        {
+          "text": "dentro",
+          "start": 49.024,
+          "end": 49.304
+        },
+        {
+          "text": "l'altro,",
+          "start": 49.344,
+          "end": 49.704
+        }
+      ]
+    },
+    {
+      "start": 50.344,
+      "end": 53.804,
+      "text": "e lungo le diagonali vediamo raggi luminosi che non ci sono.",
+      "words": [
+        {
+          "text": "e",
+          "start": 50.344,
+          "end": 50.384
+        },
+        {
+          "text": "lungo",
+          "start": 50.524,
+          "end": 50.804
+        },
+        {
+          "text": "le",
+          "start": 50.824,
+          "end": 50.904
+        },
+        {
+          "text": "diagonali",
+          "start": 50.924,
+          "end": 51.444
+        },
+        {
+          "text": "vediamo",
+          "start": 51.684,
+          "end": 51.984
+        },
+        {
+          "text": "raggi",
+          "start": 52.124,
+          "end": 52.444
+        },
+        {
+          "text": "luminosi",
+          "start": 52.504,
+          "end": 52.944
+        },
+        {
+          "text": "che",
+          "start": 53.004,
+          "end": 53.084
+        },
+        {
+          "text": "non",
+          "start": 53.204,
+          "end": 53.344
+        },
+        {
+          "text": "ci",
+          "start": 53.384,
+          "end": 53.484
+        },
+        {
+          "text": "sono.",
+          "start": 53.544,
+          "end": 53.804
+        }
+      ]
+    },
+    {
+      "start": 54.644,
+      "end": 58.105,
+      "text": "Applicando questo filtro all'immagine, i raggi compaiono davvero nei numeri.",
+      "words": [
+        {
+          "text": "Applicando",
+          "start": 54.644,
+          "end": 55.104
+        },
+        {
+          "text": "questo",
+          "start": 55.164,
+          "end": 55.365
+        },
+        {
+          "text": "filtro",
+          "start": 55.405,
+          "end": 55.645
+        },
+        {
+          "text": "all'immagine,",
+          "start": 55.665,
+          "end": 56.205
+        },
+        {
+          "text": "i",
+          "start": 56.305,
+          "end": 56.345
+        },
+        {
+          "text": "raggi",
+          "start": 56.445,
+          "end": 56.725
+        },
+        {
+          "text": "compaiono",
+          "start": 56.845,
+          "end": 57.305
+        },
+        {
+          "text": "davvero",
+          "start": 57.345,
+          "end": 57.625
+        },
+        {
+          "text": "nei",
+          "start": 57.665,
+          "end": 57.765
+        },
+        {
+          "text": "numeri.",
+          "start": 57.805,
+          "end": 58.105
+        }
+      ]
+    }
+  ]
+}

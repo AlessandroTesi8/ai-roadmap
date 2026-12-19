@@ -1,0 +1,772 @@
+{
+  "duration": 51.267,
+  "segments": [
+    {
+      "start": 0.717,
+      "end": 3.858,
+      "text": "Entra una matrice N per d, esce una matrice N per d.",
+      "words": [
+        {
+          "text": "Entra",
+          "start": 0.717,
+          "end": 0.897
+        },
+        {
+          "text": "una",
+          "start": 0.957,
+          "end": 1.057
+        },
+        {
+          "text": "matrice",
+          "start": 1.077,
+          "end": 1.417
+        },
+        {
+          "text": "N",
+          "start": 1.657,
+          "end": 1.697
+        },
+        {
+          "text": "per",
+          "start": 1.817,
+          "end": 1.917
+        },
+        {
+          "text": "d,",
+          "start": 1.978,
+          "end": 2.018
+        },
+        {
+          "text": "esce",
+          "start": 2.458,
+          "end": 2.718
+        },
+        {
+          "text": "una",
+          "start": 2.758,
+          "end": 2.858
+        },
+        {
+          "text": "matrice",
+          "start": 2.878,
+          "end": 3.238
+        },
+        {
+          "text": "N",
+          "start": 3.558,
+          "end": 3.598
+        },
+        {
+          "text": "per",
+          "start": 3.658,
+          "end": 3.758
+        },
+        {
+          "text": "d.",
+          "start": 3.818,
+          "end": 3.858
+        }
+      ]
+    },
+    {
+      "start": 4.698,
+      "end": 7.159,
+      "text": "Siccome la forma è la stessa, i blocchi si impilano:",
+      "words": [
+        {
+          "text": "Siccome",
+          "start": 4.698,
+          "end": 4.958
+        },
+        {
+          "text": "la",
+          "start": 5.098,
+          "end": 5.158
+        },
+        {
+          "text": "forma",
+          "start": 5.198,
+          "end": 5.398
+        },
+        {
+          "text": "è",
+          "start": 5.438,
+          "end": 5.478
+        },
+        {
+          "text": "la",
+          "start": 5.498,
+          "end": 5.558
+        },
+        {
+          "text": "stessa,",
+          "start": 5.618,
+          "end": 5.978
+        },
+        {
+          "text": "i",
+          "start": 6.178,
+          "end": 6.218
+        },
+        {
+          "text": "blocchi",
+          "start": 6.238,
+          "end": 6.498
+        },
+        {
+          "text": "si",
+          "start": 6.558,
+          "end": 6.638
+        },
+        {
+          "text": "impilano:",
+          "start": 6.738,
+          "end": 7.159
+        }
+      ]
+    },
+    {
+      "start": 7.599,
+      "end": 10.419,
+      "text": "dodici nei modelli piccoli, novantasei in GPT tre.",
+      "words": [
+        {
+          "text": "dodici",
+          "start": 7.599,
+          "end": 7.939
+        },
+        {
+          "text": "nei",
+          "start": 7.999,
+          "end": 8.139
+        },
+        {
+          "text": "modelli",
+          "start": 8.159,
+          "end": 8.419
+        },
+        {
+          "text": "piccoli,",
+          "start": 8.439,
+          "end": 8.799
+        },
+        {
+          "text": "novantasei",
+          "start": 8.979,
+          "end": 9.699
+        },
+        {
+          "text": "in",
+          "start": 9.779,
+          "end": 9.839
+        },
+        {
+          "text": "GPT",
+          "start": 9.879,
+          "end": 10.179
+        },
+        {
+          "text": "tre.",
+          "start": 10.279,
+          "end": 10.419
+        }
+      ]
+    },
+    {
+      "start": 11.719,
+      "end": 15.34,
+      "text": "L'attention ha quattro d al quadrato pesi, comunque dividi le teste.",
+      "words": [
+        {
+          "text": "L'attention",
+          "start": 11.719,
+          "end": 12.199
+        },
+        {
+          "text": "ha",
+          "start": 12.3,
+          "end": 12.36
+        },
+        {
+          "text": "quattro",
+          "start": 12.52,
+          "end": 12.9
+        },
+        {
+          "text": "d",
+          "start": 12.98,
+          "end": 13.02
+        },
+        {
+          "text": "al",
+          "start": 13.1,
+          "end": 13.18
+        },
+        {
+          "text": "quadrato",
+          "start": 13.24,
+          "end": 13.66
+        },
+        {
+          "text": "pesi,",
+          "start": 13.7,
+          "end": 13.98
+        },
+        {
+          "text": "comunque",
+          "start": 14.4,
+          "end": 14.68
+        },
+        {
+          "text": "dividi",
+          "start": 14.72,
+          "end": 14.94
+        },
+        {
+          "text": "le",
+          "start": 15.0,
+          "end": 15.04
+        },
+        {
+          "text": "teste.",
+          "start": 15.08,
+          "end": 15.34
+        }
+      ]
+    },
+    {
+      "start": 16.1,
+      "end": 18.061,
+      "text": "La feedforward otto d al quadrato.",
+      "words": [
+        {
+          "text": "La",
+          "start": 16.1,
+          "end": 16.16
+        },
+        {
+          "text": "feedforward",
+          "start": 16.2,
+          "end": 16.76
+        },
+        {
+          "text": "otto",
+          "start": 17.06,
+          "end": 17.36
+        },
+        {
+          "text": "d",
+          "start": 17.421,
+          "end": 17.461
+        },
+        {
+          "text": "al",
+          "start": 17.541,
+          "end": 17.621
+        },
+        {
+          "text": "quadrato.",
+          "start": 17.661,
+          "end": 18.061
+        }
+      ]
+    },
+    {
+      "start": 18.581,
+      "end": 21.861,
+      "text": "Insieme, dodici: un conto veloce per stimare la taglia di un modello.",
+      "words": [
+        {
+          "text": "Insieme,",
+          "start": 18.581,
+          "end": 18.881
+        },
+        {
+          "text": "dodici:",
+          "start": 19.081,
+          "end": 19.441
+        },
+        {
+          "text": "un",
+          "start": 19.981,
+          "end": 20.041
+        },
+        {
+          "text": "conto",
+          "start": 20.081,
+          "end": 20.321
+        },
+        {
+          "text": "veloce",
+          "start": 20.341,
+          "end": 20.601
+        },
+        {
+          "text": "per",
+          "start": 20.641,
+          "end": 20.721
+        },
+        {
+          "text": "stimare",
+          "start": 20.761,
+          "end": 21.041
+        },
+        {
+          "text": "la",
+          "start": 21.081,
+          "end": 21.121
+        },
+        {
+          "text": "taglia",
+          "start": 21.161,
+          "end": 21.361
+        },
+        {
+          "text": "di",
+          "start": 21.381,
+          "end": 21.421
+        },
+        {
+          "text": "un",
+          "start": 21.441,
+          "end": 21.501
+        },
+        {
+          "text": "modello.",
+          "start": 21.521,
+          "end": 21.861
+        }
+      ]
+    },
+    {
+      "start": 22.802,
+      "end": 24.582,
+      "text": "Tutto si somma al flusso residuo.",
+      "words": [
+        {
+          "text": "Tutto",
+          "start": 22.802,
+          "end": 23.102
+        },
+        {
+          "text": "si",
+          "start": 23.322,
+          "end": 23.402
+        },
+        {
+          "text": "somma",
+          "start": 23.442,
+          "end": 23.682
+        },
+        {
+          "text": "al",
+          "start": 23.722,
+          "end": 23.802
+        },
+        {
+          "text": "flusso",
+          "start": 23.842,
+          "end": 24.142
+        },
+        {
+          "text": "residuo.",
+          "start": 24.182,
+          "end": 24.582
+        }
+      ]
+    },
+    {
+      "start": 25.162,
+      "end": 26.962,
+      "text": "La maschera va prima della softmax.",
+      "words": [
+        {
+          "text": "La",
+          "start": 25.162,
+          "end": 25.222
+        },
+        {
+          "text": "maschera",
+          "start": 25.262,
+          "end": 25.602
+        },
+        {
+          "text": "va",
+          "start": 25.802,
+          "end": 25.882
+        },
+        {
+          "text": "prima",
+          "start": 26.002,
+          "end": 26.262
+        },
+        {
+          "text": "della",
+          "start": 26.302,
+          "end": 26.462
+        },
+        {
+          "text": "softmax.",
+          "start": 26.522,
+          "end": 26.962
+        }
+      ]
+    },
+    {
+      "start": 27.522,
+      "end": 29.663,
+      "text": "E il costo è quadratico nella lunghezza.",
+      "words": [
+        {
+          "text": "E",
+          "start": 27.522,
+          "end": 27.562
+        },
+        {
+          "text": "il",
+          "start": 27.622,
+          "end": 27.703
+        },
+        {
+          "text": "costo",
+          "start": 27.763,
+          "end": 28.123
+        },
+        {
+          "text": "è",
+          "start": 28.343,
+          "end": 28.383
+        },
+        {
+          "text": "quadratico",
+          "start": 28.463,
+          "end": 29.003
+        },
+        {
+          "text": "nella",
+          "start": 29.063,
+          "end": 29.243
+        },
+        {
+          "text": "lunghezza.",
+          "start": 29.283,
+          "end": 29.663
+        }
+      ]
+    },
+    {
+      "start": 31.143,
+      "end": 33.084,
+      "text": "Un'ultima osservazione, quasi poetica.",
+      "words": [
+        {
+          "text": "Un'ultima",
+          "start": 31.143,
+          "end": 31.503
+        },
+        {
+          "text": "osservazione,",
+          "start": 31.543,
+          "end": 32.083
+        },
+        {
+          "text": "quasi",
+          "start": 32.263,
+          "end": 32.463
+        },
+        {
+          "text": "poetica.",
+          "start": 32.563,
+          "end": 33.084
+        }
+      ]
+    },
+    {
+      "start": 33.844,
+      "end": 36.664,
+      "text": "Nei primi blocchi il vettore descrive il token che è entrato.",
+      "words": [
+        {
+          "text": "Nei",
+          "start": 33.844,
+          "end": 33.964
+        },
+        {
+          "text": "primi",
+          "start": 34.004,
+          "end": 34.204
+        },
+        {
+          "text": "blocchi",
+          "start": 34.244,
+          "end": 34.524
+        },
+        {
+          "text": "il",
+          "start": 34.664,
+          "end": 34.724
+        },
+        {
+          "text": "vettore",
+          "start": 34.764,
+          "end": 35.044
+        },
+        {
+          "text": "descrive",
+          "start": 35.084,
+          "end": 35.444
+        },
+        {
+          "text": "il",
+          "start": 35.524,
+          "end": 35.584
+        },
+        {
+          "text": "token",
+          "start": 35.664,
+          "end": 35.984
+        },
+        {
+          "text": "che",
+          "start": 36.064,
+          "end": 36.124
+        },
+        {
+          "text": "è",
+          "start": 36.144,
+          "end": 36.184
+        },
+        {
+          "text": "entrato.",
+          "start": 36.224,
+          "end": 36.664
+        }
+      ]
+    },
+    {
+      "start": 37.384,
+      "end": 39.085,
+      "text": "Negli ultimi descrive quello che verrà,",
+      "words": [
+        {
+          "text": "Negli",
+          "start": 37.384,
+          "end": 37.584
+        },
+        {
+          "text": "ultimi",
+          "start": 37.604,
+          "end": 37.904
+        },
+        {
+          "text": "descrive",
+          "start": 38.025,
+          "end": 38.445
+        },
+        {
+          "text": "quello",
+          "start": 38.505,
+          "end": 38.725
+        },
+        {
+          "text": "che",
+          "start": 38.765,
+          "end": 38.825
+        },
+        {
+          "text": "verrà,",
+          "start": 38.885,
+          "end": 39.085
+        }
+      ]
+    },
+    {
+      "start": 39.705,
+      "end": 41.485,
+      "text": "perché è a quello che lo stiamo addestrando.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 39.705,
+          "end": 39.925
+        },
+        {
+          "text": "è",
+          "start": 40.065,
+          "end": 40.105
+        },
+        {
+          "text": "a",
+          "start": 40.145,
+          "end": 40.185
+        },
+        {
+          "text": "quello",
+          "start": 40.285,
+          "end": 40.565
+        },
+        {
+          "text": "che",
+          "start": 40.605,
+          "end": 40.665
+        },
+        {
+          "text": "lo",
+          "start": 40.685,
+          "end": 40.745
+        },
+        {
+          "text": "stiamo",
+          "start": 40.765,
+          "end": 40.945
+        },
+        {
+          "text": "addestrando.",
+          "start": 40.965,
+          "end": 41.485
+        }
+      ]
+    },
+    {
+      "start": 42.305,
+      "end": 44.986,
+      "text": "Salendo, la parola diventa la sua continuazione.",
+      "words": [
+        {
+          "text": "Salendo,",
+          "start": 42.305,
+          "end": 42.705
+        },
+        {
+          "text": "la",
+          "start": 43.025,
+          "end": 43.106
+        },
+        {
+          "text": "parola",
+          "start": 43.146,
+          "end": 43.446
+        },
+        {
+          "text": "diventa",
+          "start": 43.506,
+          "end": 43.806
+        },
+        {
+          "text": "la",
+          "start": 43.866,
+          "end": 43.926
+        },
+        {
+          "text": "sua",
+          "start": 43.986,
+          "end": 44.126
+        },
+        {
+          "text": "continuazione.",
+          "start": 44.206,
+          "end": 44.986
+        }
+      ]
+    },
+    {
+      "start": 45.666,
+      "end": 47.126,
+      "text": "Ma abbiamo dimenticato una cosa.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 45.666,
+          "end": 45.746
+        },
+        {
+          "text": "abbiamo",
+          "start": 46.046,
+          "end": 46.286
+        },
+        {
+          "text": "dimenticato",
+          "start": 46.326,
+          "end": 46.746
+        },
+        {
+          "text": "una",
+          "start": 46.786,
+          "end": 46.866
+        },
+        {
+          "text": "cosa.",
+          "start": 46.886,
+          "end": 47.126
+        }
+      ]
+    },
+    {
+      "start": 47.646,
+      "end": 50.767,
+      "text": "Così com'è, questa macchina non sa in che ordine sono le parole.",
+      "words": [
+        {
+          "text": "Così",
+          "start": 47.646,
+          "end": 47.886
+        },
+        {
+          "text": "com'è,",
+          "start": 47.966,
+          "end": 48.166
+        },
+        {
+          "text": "questa",
+          "start": 48.467,
+          "end": 48.707
+        },
+        {
+          "text": "macchina",
+          "start": 48.747,
+          "end": 49.067
+        },
+        {
+          "text": "non",
+          "start": 49.187,
+          "end": 49.367
+        },
+        {
+          "text": "sa",
+          "start": 49.467,
+          "end": 49.547
+        },
+        {
+          "text": "in",
+          "start": 49.647,
+          "end": 49.707
+        },
+        {
+          "text": "che",
+          "start": 49.747,
+          "end": 49.827
+        },
+        {
+          "text": "ordine",
+          "start": 49.887,
+          "end": 50.167
+        },
+        {
+          "text": "sono",
+          "start": 50.227,
+          "end": 50.387
+        },
+        {
+          "text": "le",
+          "start": 50.447,
+          "end": 50.507
+        },
+        {
+          "text": "parole.",
+          "start": 50.527,
+          "end": 50.767
+        }
+      ]
+    }
+  ]
+}

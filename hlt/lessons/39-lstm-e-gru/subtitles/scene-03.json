@@ -1,0 +1,734 @@
+{
+  "duration": 56.965,
+  "segments": [
+    {
+      "start": 0.421,
+      "end": 3.002,
+      "text": "La soluzione è del millenovecentonovantasette,",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.421,
+          "end": 0.481
+        },
+        {
+          "text": "soluzione",
+          "start": 0.541,
+          "end": 1.161
+        },
+        {
+          "text": "è",
+          "start": 1.341,
+          "end": 1.381
+        },
+        {
+          "text": "del",
+          "start": 1.441,
+          "end": 1.581
+        },
+        {
+          "text": "millenovecentonovantasette,",
+          "start": 1.641,
+          "end": 3.002
+        }
+      ]
+    },
+    {
+      "start": 3.582,
+      "end": 5.022,
+      "text": "di Hochreiter e Schmidhuber:",
+      "words": [
+        {
+          "text": "di",
+          "start": 3.582,
+          "end": 3.642
+        },
+        {
+          "text": "Hochreiter",
+          "start": 3.762,
+          "end": 4.322
+        },
+        {
+          "text": "e",
+          "start": 4.462,
+          "end": 4.502
+        },
+        {
+          "text": "Schmidhuber:",
+          "start": 4.542,
+          "end": 5.022
+        }
+      ]
+    },
+    {
+      "start": 5.702,
+      "end": 7.142,
+      "text": "la LSTM.",
+      "words": [
+        {
+          "text": "la",
+          "start": 5.702,
+          "end": 5.802
+        },
+        {
+          "text": "LSTM.",
+          "start": 6.282,
+          "end": 7.142
+        }
+      ]
+    },
+    {
+      "start": 8.302,
+      "end": 11.982,
+      "text": "L'idea è dare alla rete un quaderno, oltre alla memoria di lavoro.",
+      "words": [
+        {
+          "text": "L'idea",
+          "start": 8.302,
+          "end": 8.742
+        },
+        {
+          "text": "è",
+          "start": 9.002,
+          "end": 9.042
+        },
+        {
+          "text": "dare",
+          "start": 9.182,
+          "end": 9.362
+        },
+        {
+          "text": "alla",
+          "start": 9.402,
+          "end": 9.522
+        },
+        {
+          "text": "rete",
+          "start": 9.562,
+          "end": 9.762
+        },
+        {
+          "text": "un",
+          "start": 9.862,
+          "end": 9.942
+        },
+        {
+          "text": "quaderno,",
+          "start": 10.002,
+          "end": 10.522
+        },
+        {
+          "text": "oltre",
+          "start": 10.822,
+          "end": 11.062
+        },
+        {
+          "text": "alla",
+          "start": 11.122,
+          "end": 11.262
+        },
+        {
+          "text": "memoria",
+          "start": 11.282,
+          "end": 11.582
+        },
+        {
+          "text": "di",
+          "start": 11.602,
+          "end": 11.662
+        },
+        {
+          "text": "lavoro.",
+          "start": 11.702,
+          "end": 11.982
+        }
+      ]
+    },
+    {
+      "start": 12.602,
+      "end": 14.222,
+      "text": "Si chiama contesto, c.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 12.602,
+          "end": 12.662
+        },
+        {
+          "text": "chiama",
+          "start": 12.702,
+          "end": 12.882
+        },
+        {
+          "text": "contesto,",
+          "start": 13.042,
+          "end": 13.762
+        },
+        {
+          "text": "c.",
+          "start": 14.182,
+          "end": 14.222
+        }
+      ]
+    },
+    {
+      "start": 15.382,
+      "end": 17.642,
+      "text": "E tre porte, per decidere che cosa farne.",
+      "words": [
+        {
+          "text": "E",
+          "start": 15.382,
+          "end": 15.422
+        },
+        {
+          "text": "tre",
+          "start": 15.562,
+          "end": 15.682
+        },
+        {
+          "text": "porte,",
+          "start": 15.802,
+          "end": 16.242
+        },
+        {
+          "text": "per",
+          "start": 16.402,
+          "end": 16.522
+        },
+        {
+          "text": "decidere",
+          "start": 16.562,
+          "end": 16.942
+        },
+        {
+          "text": "che",
+          "start": 16.962,
+          "end": 17.042
+        },
+        {
+          "text": "cosa",
+          "start": 17.082,
+          "end": 17.262
+        },
+        {
+          "text": "farne.",
+          "start": 17.302,
+          "end": 17.642
+        }
+      ]
+    },
+    {
+      "start": 18.443,
+      "end": 22.843,
+      "text": "Ogni porta è uno strato con la sigmoide, quindi valori fra zero e uno:",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 18.443,
+          "end": 18.623
+        },
+        {
+          "text": "porta",
+          "start": 18.683,
+          "end": 19.003
+        },
+        {
+          "text": "è",
+          "start": 19.203,
+          "end": 19.243
+        },
+        {
+          "text": "uno",
+          "start": 19.303,
+          "end": 19.463
+        },
+        {
+          "text": "strato",
+          "start": 19.543,
+          "end": 19.903
+        },
+        {
+          "text": "con",
+          "start": 19.983,
+          "end": 20.103
+        },
+        {
+          "text": "la",
+          "start": 20.143,
+          "end": 20.203
+        },
+        {
+          "text": "sigmoide,",
+          "start": 20.263,
+          "end": 20.783
+        },
+        {
+          "text": "quindi",
+          "start": 21.223,
+          "end": 21.423
+        },
+        {
+          "text": "valori",
+          "start": 21.563,
+          "end": 21.823
+        },
+        {
+          "text": "fra",
+          "start": 21.903,
+          "end": 22.023
+        },
+        {
+          "text": "zero",
+          "start": 22.163,
+          "end": 22.423
+        },
+        {
+          "text": "e",
+          "start": 22.583,
+          "end": 22.623
+        },
+        {
+          "text": "uno:",
+          "start": 22.703,
+          "end": 22.843
+        }
+      ]
+    },
+    {
+      "start": 23.643,
+      "end": 25.183,
+      "text": "zero, chiuso, uno, aperto.",
+      "words": [
+        {
+          "text": "zero,",
+          "start": 23.643,
+          "end": 23.843
+        },
+        {
+          "text": "chiuso,",
+          "start": 23.883,
+          "end": 24.183
+        },
+        {
+          "text": "uno,",
+          "start": 24.483,
+          "end": 24.623
+        },
+        {
+          "text": "aperto.",
+          "start": 24.783,
+          "end": 25.183
+        }
+      ]
+    },
+    {
+      "start": 26.223,
+      "end": 29.343,
+      "text": "La prima cancella: quanto del vecchio quaderno tengo?",
+      "words": [
+        {
+          "text": "La",
+          "start": 26.223,
+          "end": 26.283
+        },
+        {
+          "text": "prima",
+          "start": 26.323,
+          "end": 26.523
+        },
+        {
+          "text": "cancella:",
+          "start": 26.563,
+          "end": 27.143
+        },
+        {
+          "text": "quanto",
+          "start": 27.763,
+          "end": 28.063
+        },
+        {
+          "text": "del",
+          "start": 28.103,
+          "end": 28.243
+        },
+        {
+          "text": "vecchio",
+          "start": 28.343,
+          "end": 28.623
+        },
+        {
+          "text": "quaderno",
+          "start": 28.663,
+          "end": 29.003
+        },
+        {
+          "text": "tengo?",
+          "start": 29.023,
+          "end": 29.343
+        }
+      ]
+    },
+    {
+      "start": 30.103,
+      "end": 33.123,
+      "text": "La seconda scrive: quanto delle novità mi segno?",
+      "words": [
+        {
+          "text": "La",
+          "start": 30.103,
+          "end": 30.163
+        },
+        {
+          "text": "seconda",
+          "start": 30.223,
+          "end": 30.543
+        },
+        {
+          "text": "scrive:",
+          "start": 30.603,
+          "end": 30.963
+        },
+        {
+          "text": "quanto",
+          "start": 31.523,
+          "end": 31.923
+        },
+        {
+          "text": "delle",
+          "start": 31.983,
+          "end": 32.163
+        },
+        {
+          "text": "novità",
+          "start": 32.203,
+          "end": 32.483
+        },
+        {
+          "text": "mi",
+          "start": 32.663,
+          "end": 32.743
+        },
+        {
+          "text": "segno?",
+          "start": 32.823,
+          "end": 33.123
+        }
+      ]
+    },
+    {
+      "start": 34.024,
+      "end": 37.264,
+      "text": "La terza legge: quanto di quello che so mi serve adesso?",
+      "words": [
+        {
+          "text": "La",
+          "start": 34.024,
+          "end": 34.084
+        },
+        {
+          "text": "terza",
+          "start": 34.124,
+          "end": 34.424
+        },
+        {
+          "text": "legge:",
+          "start": 34.484,
+          "end": 34.824
+        },
+        {
+          "text": "quanto",
+          "start": 35.424,
+          "end": 35.744
+        },
+        {
+          "text": "di",
+          "start": 35.784,
+          "end": 35.824
+        },
+        {
+          "text": "quello",
+          "start": 35.864,
+          "end": 36.084
+        },
+        {
+          "text": "che",
+          "start": 36.124,
+          "end": 36.204
+        },
+        {
+          "text": "so",
+          "start": 36.264,
+          "end": 36.364
+        },
+        {
+          "text": "mi",
+          "start": 36.544,
+          "end": 36.604
+        },
+        {
+          "text": "serve",
+          "start": 36.664,
+          "end": 36.884
+        },
+        {
+          "text": "adesso?",
+          "start": 36.924,
+          "end": 37.264
+        }
+      ]
+    },
+    {
+      "start": 38.364,
+      "end": 41.424,
+      "text": "Il nuovo quaderno è il vecchio per la prima porta,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 38.364,
+          "end": 38.444
+        },
+        {
+          "text": "nuovo",
+          "start": 38.484,
+          "end": 38.684
+        },
+        {
+          "text": "quaderno",
+          "start": 38.724,
+          "end": 39.284
+        },
+        {
+          "text": "è",
+          "start": 39.704,
+          "end": 39.744
+        },
+        {
+          "text": "il",
+          "start": 39.844,
+          "end": 39.944
+        },
+        {
+          "text": "vecchio",
+          "start": 40.064,
+          "end": 40.464
+        },
+        {
+          "text": "per",
+          "start": 40.584,
+          "end": 40.704
+        },
+        {
+          "text": "la",
+          "start": 40.764,
+          "end": 40.824
+        },
+        {
+          "text": "prima",
+          "start": 40.844,
+          "end": 41.044
+        },
+        {
+          "text": "porta,",
+          "start": 41.084,
+          "end": 41.424
+        }
+      ]
+    },
+    {
+      "start": 41.804,
+      "end": 43.464,
+      "text": "più il nuovo per la seconda.",
+      "words": [
+        {
+          "text": "più",
+          "start": 41.804,
+          "end": 41.924
+        },
+        {
+          "text": "il",
+          "start": 42.044,
+          "end": 42.124
+        },
+        {
+          "text": "nuovo",
+          "start": 42.204,
+          "end": 42.564
+        },
+        {
+          "text": "per",
+          "start": 42.804,
+          "end": 42.944
+        },
+        {
+          "text": "la",
+          "start": 42.984,
+          "end": 43.044
+        },
+        {
+          "text": "seconda.",
+          "start": 43.084,
+          "end": 43.464
+        }
+      ]
+    },
+    {
+      "start": 44.564,
+      "end": 45.044,
+      "text": "Facciamolo.",
+      "words": [
+        {
+          "text": "Facciamolo.",
+          "start": 44.564,
+          "end": 45.044
+        }
+      ]
+    },
+    {
+      "start": 45.984,
+      "end": 49.465,
+      "text": "Avevo due, ne tengo il novanta per cento: uno e otto.",
+      "words": [
+        {
+          "text": "Avevo",
+          "start": 45.984,
+          "end": 46.264
+        },
+        {
+          "text": "due,",
+          "start": 46.464,
+          "end": 46.704
+        },
+        {
+          "text": "ne",
+          "start": 47.224,
+          "end": 47.304
+        },
+        {
+          "text": "tengo",
+          "start": 47.344,
+          "end": 47.524
+        },
+        {
+          "text": "il",
+          "start": 47.564,
+          "end": 47.624
+        },
+        {
+          "text": "novanta",
+          "start": 47.644,
+          "end": 47.944
+        },
+        {
+          "text": "per",
+          "start": 47.964,
+          "end": 48.064
+        },
+        {
+          "text": "cento:",
+          "start": 48.124,
+          "end": 48.464
+        },
+        {
+          "text": "uno",
+          "start": 48.865,
+          "end": 49.025
+        },
+        {
+          "text": "e",
+          "start": 49.105,
+          "end": 49.145
+        },
+        {
+          "text": "otto.",
+          "start": 49.205,
+          "end": 49.465
+        }
+      ]
+    },
+    {
+      "start": 50.105,
+      "end": 52.205,
+      "text": "Aggiungo quattro decimi: due e due.",
+      "words": [
+        {
+          "text": "Aggiungo",
+          "start": 50.105,
+          "end": 50.465
+        },
+        {
+          "text": "quattro",
+          "start": 50.525,
+          "end": 50.825
+        },
+        {
+          "text": "decimi:",
+          "start": 50.885,
+          "end": 51.285
+        },
+        {
+          "text": "due",
+          "start": 51.665,
+          "end": 51.845
+        },
+        {
+          "text": "e",
+          "start": 51.865,
+          "end": 51.905
+        },
+        {
+          "text": "due.",
+          "start": 51.985,
+          "end": 52.205
+        }
+      ]
+    },
+    {
+      "start": 52.825,
+      "end": 56.465,
+      "text": "Ne mostro metà, dopo la tangente: quarantanove centesimi.",
+      "words": [
+        {
+          "text": "Ne",
+          "start": 52.825,
+          "end": 52.885
+        },
+        {
+          "text": "mostro",
+          "start": 52.945,
+          "end": 53.225
+        },
+        {
+          "text": "metà,",
+          "start": 53.265,
+          "end": 53.465
+        },
+        {
+          "text": "dopo",
+          "start": 53.925,
+          "end": 54.105
+        },
+        {
+          "text": "la",
+          "start": 54.145,
+          "end": 54.205
+        },
+        {
+          "text": "tangente:",
+          "start": 54.245,
+          "end": 54.705
+        },
+        {
+          "text": "quarantanove",
+          "start": 55.225,
+          "end": 55.845
+        },
+        {
+          "text": "centesimi.",
+          "start": 55.905,
+          "end": 56.465
+        }
+      ]
+    }
+  ]
+}

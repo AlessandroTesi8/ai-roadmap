@@ -1,0 +1,765 @@
+{
+  "duration": 50.386,
+  "segments": [
+    {
+      "start": 1.137,
+      "end": 2.737,
+      "text": "Quante cose puoi scrivere su un post-it?",
+      "words": [
+        {
+          "text": "Quante",
+          "start": 1.137,
+          "end": 1.337
+        },
+        {
+          "text": "cose",
+          "start": 1.357,
+          "end": 1.517
+        },
+        {
+          "text": "puoi",
+          "start": 1.557,
+          "end": 1.677
+        },
+        {
+          "text": "scrivere",
+          "start": 1.717,
+          "end": 2.117
+        },
+        {
+          "text": "su",
+          "start": 2.177,
+          "end": 2.217
+        },
+        {
+          "text": "un",
+          "start": 2.257,
+          "end": 2.317
+        },
+        {
+          "text": "post-it?",
+          "start": 2.357,
+          "end": 2.737
+        }
+      ]
+    },
+    {
+      "start": 3.377,
+      "end": 5.578,
+      "text": "Dipende da quanto è grande, non da quanto sei bravo.",
+      "words": [
+        {
+          "text": "Dipende",
+          "start": 3.377,
+          "end": 3.677
+        },
+        {
+          "text": "da",
+          "start": 3.717,
+          "end": 3.757
+        },
+        {
+          "text": "quanto",
+          "start": 3.797,
+          "end": 3.997
+        },
+        {
+          "text": "è",
+          "start": 3.997,
+          "end": 4.037
+        },
+        {
+          "text": "grande,",
+          "start": 4.057,
+          "end": 4.357
+        },
+        {
+          "text": "non",
+          "start": 4.677,
+          "end": 4.777
+        },
+        {
+          "text": "da",
+          "start": 4.797,
+          "end": 4.857
+        },
+        {
+          "text": "quanto",
+          "start": 4.897,
+          "end": 5.098
+        },
+        {
+          "text": "sei",
+          "start": 5.158,
+          "end": 5.258
+        },
+        {
+          "text": "bravo.",
+          "start": 5.298,
+          "end": 5.578
+        }
+      ]
+    },
+    {
+      "start": 6.358,
+      "end": 12.219,
+      "text": "Vale anche qui: per ricordare N associazioni qualsiasi serve uno stato che cresce con N.",
+      "words": [
+        {
+          "text": "Vale",
+          "start": 6.358,
+          "end": 6.498
+        },
+        {
+          "text": "anche",
+          "start": 6.578,
+          "end": 6.758
+        },
+        {
+          "text": "qui:",
+          "start": 6.818,
+          "end": 6.938
+        },
+        {
+          "text": "per",
+          "start": 7.738,
+          "end": 7.838
+        },
+        {
+          "text": "ricordare",
+          "start": 7.858,
+          "end": 8.278
+        },
+        {
+          "text": "N",
+          "start": 8.578,
+          "end": 8.618
+        },
+        {
+          "text": "associazioni",
+          "start": 8.718,
+          "end": 9.218
+        },
+        {
+          "text": "qualsiasi",
+          "start": 9.258,
+          "end": 9.898
+        },
+        {
+          "text": "serve",
+          "start": 10.218,
+          "end": 10.459
+        },
+        {
+          "text": "uno",
+          "start": 10.499,
+          "end": 10.599
+        },
+        {
+          "text": "stato",
+          "start": 10.659,
+          "end": 10.879
+        },
+        {
+          "text": "che",
+          "start": 10.939,
+          "end": 11.019
+        },
+        {
+          "text": "cresce",
+          "start": 11.119,
+          "end": 11.619
+        },
+        {
+          "text": "con",
+          "start": 11.899,
+          "end": 12.039
+        },
+        {
+          "text": "N.",
+          "start": 12.179,
+          "end": 12.219
+        }
+      ]
+    },
+    {
+      "start": 12.819,
+      "end": 15.519,
+      "text": "È un teorema, nessun addestramento lo aggira.",
+      "words": [
+        {
+          "text": "È",
+          "start": 12.819,
+          "end": 12.859
+        },
+        {
+          "text": "un",
+          "start": 12.919,
+          "end": 12.999
+        },
+        {
+          "text": "teorema,",
+          "start": 13.059,
+          "end": 13.519
+        },
+        {
+          "text": "nessun",
+          "start": 13.999,
+          "end": 14.359
+        },
+        {
+          "text": "addestramento",
+          "start": 14.419,
+          "end": 15.059
+        },
+        {
+          "text": "lo",
+          "start": 15.099,
+          "end": 15.139
+        },
+        {
+          "text": "aggira.",
+          "start": 15.179,
+          "end": 15.519
+        }
+      ]
+    },
+    {
+      "start": 16.36,
+      "end": 19.6,
+      "text": "Se devi ritrovare il numero di una persona qualunque in una rubrica enorme,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 16.36,
+          "end": 16.42
+        },
+        {
+          "text": "devi",
+          "start": 16.46,
+          "end": 16.6
+        },
+        {
+          "text": "ritrovare",
+          "start": 16.66,
+          "end": 17.02
+        },
+        {
+          "text": "il",
+          "start": 17.04,
+          "end": 17.1
+        },
+        {
+          "text": "numero",
+          "start": 17.14,
+          "end": 17.38
+        },
+        {
+          "text": "di",
+          "start": 17.4,
+          "end": 17.46
+        },
+        {
+          "text": "una",
+          "start": 17.48,
+          "end": 17.58
+        },
+        {
+          "text": "persona",
+          "start": 17.6,
+          "end": 17.92
+        },
+        {
+          "text": "qualunque",
+          "start": 17.98,
+          "end": 18.5
+        },
+        {
+          "text": "in",
+          "start": 18.56,
+          "end": 18.64
+        },
+        {
+          "text": "una",
+          "start": 18.66,
+          "end": 18.78
+        },
+        {
+          "text": "rubrica",
+          "start": 18.82,
+          "end": 19.12
+        },
+        {
+          "text": "enorme,",
+          "start": 19.18,
+          "end": 19.6
+        }
+      ]
+    },
+    {
+      "start": 20.06,
+      "end": 21.221,
+      "text": "uno stato fisso fallirà.",
+      "words": [
+        {
+          "text": "uno",
+          "start": 20.06,
+          "end": 20.18
+        },
+        {
+          "text": "stato",
+          "start": 20.2,
+          "end": 20.4
+        },
+        {
+          "text": "fisso",
+          "start": 20.44,
+          "end": 20.68
+        },
+        {
+          "text": "fallirà.",
+          "start": 20.78,
+          "end": 21.221
+        }
+      ]
+    },
+    {
+      "start": 21.961,
+      "end": 24.461,
+      "text": "L'attention no, perché la rubrica ce l'ha ancora davanti.",
+      "words": [
+        {
+          "text": "L'attention",
+          "start": 21.961,
+          "end": 22.381
+        },
+        {
+          "text": "no,",
+          "start": 22.441,
+          "end": 22.521
+        },
+        {
+          "text": "perché",
+          "start": 22.901,
+          "end": 23.101
+        },
+        {
+          "text": "la",
+          "start": 23.141,
+          "end": 23.181
+        },
+        {
+          "text": "rubrica",
+          "start": 23.221,
+          "end": 23.541
+        },
+        {
+          "text": "ce",
+          "start": 23.661,
+          "end": 23.741
+        },
+        {
+          "text": "l'ha",
+          "start": 23.781,
+          "end": 23.841
+        },
+        {
+          "text": "ancora",
+          "start": 23.861,
+          "end": 24.081
+        },
+        {
+          "text": "davanti.",
+          "start": 24.121,
+          "end": 24.461
+        }
+      ]
+    },
+    {
+      "start": 25.521,
+      "end": 27.722,
+      "text": "C'è però un gioco in cui perdono tutti e due:",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 25.521,
+          "end": 25.621
+        },
+        {
+          "text": "però",
+          "start": 25.641,
+          "end": 25.761
+        },
+        {
+          "text": "un",
+          "start": 25.821,
+          "end": 25.901
+        },
+        {
+          "text": "gioco",
+          "start": 25.961,
+          "end": 26.202
+        },
+        {
+          "text": "in",
+          "start": 26.262,
+          "end": 26.322
+        },
+        {
+          "text": "cui",
+          "start": 26.382,
+          "end": 26.522
+        },
+        {
+          "text": "perdono",
+          "start": 26.582,
+          "end": 26.982
+        },
+        {
+          "text": "tutti",
+          "start": 27.082,
+          "end": 27.382
+        },
+        {
+          "text": "e",
+          "start": 27.442,
+          "end": 27.482
+        },
+        {
+          "text": "due:",
+          "start": 27.522,
+          "end": 27.722
+        }
+      ]
+    },
+    {
+      "start": 28.302,
+      "end": 30.522,
+      "text": "quello delle tre carte, o meglio, cinque.",
+      "words": [
+        {
+          "text": "quello",
+          "start": 28.302,
+          "end": 28.582
+        },
+        {
+          "text": "delle",
+          "start": 28.722,
+          "end": 28.902
+        },
+        {
+          "text": "tre",
+          "start": 28.922,
+          "end": 29.022
+        },
+        {
+          "text": "carte,",
+          "start": 29.082,
+          "end": 29.402
+        },
+        {
+          "text": "o",
+          "start": 29.662,
+          "end": 29.702
+        },
+        {
+          "text": "meglio,",
+          "start": 29.722,
+          "end": 29.922
+        },
+        {
+          "text": "cinque.",
+          "start": 30.122,
+          "end": 30.522
+        }
+      ]
+    },
+    {
+      "start": 31.282,
+      "end": 34.063,
+      "text": "Scambi gli oggetti molte volte, e chiedi dove sta il primo.",
+      "words": [
+        {
+          "text": "Scambi",
+          "start": 31.282,
+          "end": 31.543
+        },
+        {
+          "text": "gli",
+          "start": 31.563,
+          "end": 31.643
+        },
+        {
+          "text": "oggetti",
+          "start": 31.663,
+          "end": 31.943
+        },
+        {
+          "text": "molte",
+          "start": 32.003,
+          "end": 32.223
+        },
+        {
+          "text": "volte,",
+          "start": 32.263,
+          "end": 32.643
+        },
+        {
+          "text": "e",
+          "start": 32.923,
+          "end": 32.963
+        },
+        {
+          "text": "chiedi",
+          "start": 33.003,
+          "end": 33.223
+        },
+        {
+          "text": "dove",
+          "start": 33.323,
+          "end": 33.503
+        },
+        {
+          "text": "sta",
+          "start": 33.543,
+          "end": 33.643
+        },
+        {
+          "text": "il",
+          "start": 33.703,
+          "end": 33.783
+        },
+        {
+          "text": "primo.",
+          "start": 33.823,
+          "end": 34.063
+        }
+      ]
+    },
+    {
+      "start": 34.883,
+      "end": 38.684,
+      "text": "Si ritiene che una rete a profondità fissa, lineare o transformer,",
+      "words": [
+        {
+          "text": "Si",
+          "start": 34.883,
+          "end": 34.963
+        },
+        {
+          "text": "ritiene",
+          "start": 35.003,
+          "end": 35.283
+        },
+        {
+          "text": "che",
+          "start": 35.323,
+          "end": 35.403
+        },
+        {
+          "text": "una",
+          "start": 35.463,
+          "end": 35.583
+        },
+        {
+          "text": "rete",
+          "start": 35.603,
+          "end": 35.803
+        },
+        {
+          "text": "a",
+          "start": 35.863,
+          "end": 35.903
+        },
+        {
+          "text": "profondità",
+          "start": 35.943,
+          "end": 36.423
+        },
+        {
+          "text": "fissa,",
+          "start": 36.543,
+          "end": 36.924
+        },
+        {
+          "text": "lineare",
+          "start": 37.184,
+          "end": 37.744
+        },
+        {
+          "text": "o",
+          "start": 37.884,
+          "end": 37.924
+        },
+        {
+          "text": "transformer,",
+          "start": 37.964,
+          "end": 38.684
+        }
+      ]
+    },
+    {
+      "start": 39.104,
+      "end": 40.984,
+      "text": "non possa farcela per sequenze arbitrarie.",
+      "words": [
+        {
+          "text": "non",
+          "start": 39.104,
+          "end": 39.204
+        },
+        {
+          "text": "possa",
+          "start": 39.224,
+          "end": 39.444
+        },
+        {
+          "text": "farcela",
+          "start": 39.504,
+          "end": 39.924
+        },
+        {
+          "text": "per",
+          "start": 39.964,
+          "end": 40.064
+        },
+        {
+          "text": "sequenze",
+          "start": 40.104,
+          "end": 40.444
+        },
+        {
+          "text": "arbitrarie.",
+          "start": 40.484,
+          "end": 40.984
+        }
+      ]
+    },
+    {
+      "start": 41.924,
+      "end": 45.005,
+      "text": "La vecchia rete ricorrente, con la sua tangente, ci riesce:",
+      "words": [
+        {
+          "text": "La",
+          "start": 41.924,
+          "end": 41.964
+        },
+        {
+          "text": "vecchia",
+          "start": 42.004,
+          "end": 42.245
+        },
+        {
+          "text": "rete",
+          "start": 42.265,
+          "end": 42.425
+        },
+        {
+          "text": "ricorrente,",
+          "start": 42.465,
+          "end": 43.145
+        },
+        {
+          "text": "con",
+          "start": 43.305,
+          "end": 43.385
+        },
+        {
+          "text": "la",
+          "start": 43.425,
+          "end": 43.485
+        },
+        {
+          "text": "sua",
+          "start": 43.505,
+          "end": 43.625
+        },
+        {
+          "text": "tangente,",
+          "start": 43.645,
+          "end": 44.305
+        },
+        {
+          "text": "ci",
+          "start": 44.485,
+          "end": 44.565
+        },
+        {
+          "text": "riesce:",
+          "start": 44.605,
+          "end": 45.005
+        }
+      ]
+    },
+    {
+      "start": 45.405,
+      "end": 47.205,
+      "text": "aggiorna la disposizione a ogni scambio.",
+      "words": [
+        {
+          "text": "aggiorna",
+          "start": 45.405,
+          "end": 45.745
+        },
+        {
+          "text": "la",
+          "start": 45.845,
+          "end": 45.905
+        },
+        {
+          "text": "disposizione",
+          "start": 45.945,
+          "end": 46.505
+        },
+        {
+          "text": "a",
+          "start": 46.545,
+          "end": 46.585
+        },
+        {
+          "text": "ogni",
+          "start": 46.605,
+          "end": 46.765
+        },
+        {
+          "text": "scambio.",
+          "start": 46.825,
+          "end": 47.205
+        }
+      ]
+    },
+    {
+      "start": 48.046,
+      "end": 49.886,
+      "text": "Nessuna architettura vince su tutto.",
+      "words": [
+        {
+          "text": "Nessuna",
+          "start": 48.046,
+          "end": 48.466
+        },
+        {
+          "text": "architettura",
+          "start": 48.506,
+          "end": 49.086
+        },
+        {
+          "text": "vince",
+          "start": 49.126,
+          "end": 49.406
+        },
+        {
+          "text": "su",
+          "start": 49.446,
+          "end": 49.506
+        },
+        {
+          "text": "tutto.",
+          "start": 49.626,
+          "end": 49.886
+        }
+      ]
+    }
+  ]
+}

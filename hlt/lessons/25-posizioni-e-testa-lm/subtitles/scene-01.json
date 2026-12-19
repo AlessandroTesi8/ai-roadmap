@@ -1,0 +1,722 @@
+{
+  "duration": 51.163,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.66,
+      "text": "Partiamo dal fondo della macchina.",
+      "words": [
+        {
+          "text": "Partiamo",
+          "start": 0.02,
+          "end": 0.32
+        },
+        {
+          "text": "dal",
+          "start": 0.38,
+          "end": 0.52
+        },
+        {
+          "text": "fondo",
+          "start": 0.64,
+          "end": 1.02
+        },
+        {
+          "text": "della",
+          "start": 1.08,
+          "end": 1.24
+        },
+        {
+          "text": "macchina.",
+          "start": 1.28,
+          "end": 1.66
+        }
+      ]
+    },
+    {
+      "start": 2.3,
+      "end": 7.42,
+      "text": "Il testo diventa una lista di numeri, e ogni numero pesca una riga dalla matrice",
+      "words": [
+        {
+          "text": "Il",
+          "start": 2.3,
+          "end": 2.38
+        },
+        {
+          "text": "testo",
+          "start": 2.42,
+          "end": 2.7
+        },
+        {
+          "text": "diventa",
+          "start": 2.76,
+          "end": 3.12
+        },
+        {
+          "text": "una",
+          "start": 3.58,
+          "end": 3.76
+        },
+        {
+          "text": "lista",
+          "start": 3.94,
+          "end": 4.2
+        },
+        {
+          "text": "di",
+          "start": 4.24,
+          "end": 4.32
+        },
+        {
+          "text": "numeri,",
+          "start": 4.36,
+          "end": 4.66
+        },
+        {
+          "text": "e",
+          "start": 5.18,
+          "end": 5.22
+        },
+        {
+          "text": "ogni",
+          "start": 5.36,
+          "end": 5.56
+        },
+        {
+          "text": "numero",
+          "start": 5.64,
+          "end": 5.96
+        },
+        {
+          "text": "pesca",
+          "start": 6.0,
+          "end": 6.26
+        },
+        {
+          "text": "una",
+          "start": 6.36,
+          "end": 6.48
+        },
+        {
+          "text": "riga",
+          "start": 6.54,
+          "end": 6.8
+        },
+        {
+          "text": "dalla",
+          "start": 6.86,
+          "end": 7.04
+        },
+        {
+          "text": "matrice",
+          "start": 7.06,
+          "end": 7.42
+        }
+      ]
+    },
+    {
+      "start": 7.46,
+      "end": 8.161,
+      "text": "degli embedding.",
+      "words": [
+        {
+          "text": "degli",
+          "start": 7.46,
+          "end": 7.62
+        },
+        {
+          "text": "embedding.",
+          "start": 7.64,
+          "end": 8.161
+        }
+      ]
+    },
+    {
+      "start": 8.721,
+      "end": 12.281,
+      "text": "Una tabella da venticinque milioni di pesi, anche per un modello piccolo.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 8.721,
+          "end": 8.841
+        },
+        {
+          "text": "tabella",
+          "start": 8.881,
+          "end": 9.181
+        },
+        {
+          "text": "da",
+          "start": 9.221,
+          "end": 9.281
+        },
+        {
+          "text": "venticinque",
+          "start": 9.361,
+          "end": 10.021
+        },
+        {
+          "text": "milioni",
+          "start": 10.061,
+          "end": 10.401
+        },
+        {
+          "text": "di",
+          "start": 10.441,
+          "end": 10.501
+        },
+        {
+          "text": "pesi,",
+          "start": 10.541,
+          "end": 10.841
+        },
+        {
+          "text": "anche",
+          "start": 10.981,
+          "end": 11.261
+        },
+        {
+          "text": "per",
+          "start": 11.301,
+          "end": 11.421
+        },
+        {
+          "text": "un",
+          "start": 11.461,
+          "end": 11.521
+        },
+        {
+          "text": "modello",
+          "start": 11.541,
+          "end": 11.861
+        },
+        {
+          "text": "piccolo.",
+          "start": 11.901,
+          "end": 12.281
+        }
+      ]
+    },
+    {
+      "start": 13.281,
+      "end": 14.141,
+      "text": "Adesso un esperimento.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 13.281,
+          "end": 13.541
+        },
+        {
+          "text": "un",
+          "start": 13.561,
+          "end": 13.621
+        },
+        {
+          "text": "esperimento.",
+          "start": 13.641,
+          "end": 14.141
+        }
+      ]
+    },
+    {
+      "start": 14.821,
+      "end": 17.861,
+      "text": "Il cane morde l'uomo, l'uomo morde il cane.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 14.821,
+          "end": 14.921
+        },
+        {
+          "text": "cane",
+          "start": 15.021,
+          "end": 15.321
+        },
+        {
+          "text": "morde",
+          "start": 15.541,
+          "end": 15.821
+        },
+        {
+          "text": "l'uomo,",
+          "start": 15.881,
+          "end": 16.161
+        },
+        {
+          "text": "l'uomo",
+          "start": 16.621,
+          "end": 16.961
+        },
+        {
+          "text": "morde",
+          "start": 17.161,
+          "end": 17.441
+        },
+        {
+          "text": "il",
+          "start": 17.481,
+          "end": 17.521
+        },
+        {
+          "text": "cane.",
+          "start": 17.581,
+          "end": 17.861
+        }
+      ]
+    },
+    {
+      "start": 18.561,
+      "end": 20.441,
+      "text": "Per un giornale fa una bella differenza.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 18.561,
+          "end": 18.681
+        },
+        {
+          "text": "un",
+          "start": 18.701,
+          "end": 18.781
+        },
+        {
+          "text": "giornale",
+          "start": 18.821,
+          "end": 19.181
+        },
+        {
+          "text": "fa",
+          "start": 19.221,
+          "end": 19.301
+        },
+        {
+          "text": "una",
+          "start": 19.381,
+          "end": 19.501
+        },
+        {
+          "text": "bella",
+          "start": 19.601,
+          "end": 19.821
+        },
+        {
+          "text": "differenza.",
+          "start": 19.861,
+          "end": 20.441
+        }
+      ]
+    },
+    {
+      "start": 21.181,
+      "end": 22.641,
+      "text": "Per l'attention, nessuna.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 21.181,
+          "end": 21.301
+        },
+        {
+          "text": "l'attention,",
+          "start": 21.321,
+          "end": 21.861
+        },
+        {
+          "text": "nessuna.",
+          "start": 22.101,
+          "end": 22.641
+        }
+      ]
+    },
+    {
+      "start": 23.501,
+      "end": 27.762,
+      "text": "Il punto finale guarda gli stessi quattro vettori, calcola gli stessi pesi,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 23.501,
+          "end": 23.581
+        },
+        {
+          "text": "punto",
+          "start": 23.622,
+          "end": 23.862
+        },
+        {
+          "text": "finale",
+          "start": 23.902,
+          "end": 24.222
+        },
+        {
+          "text": "guarda",
+          "start": 24.262,
+          "end": 24.562
+        },
+        {
+          "text": "gli",
+          "start": 24.582,
+          "end": 24.782
+        },
+        {
+          "text": "stessi",
+          "start": 24.902,
+          "end": 25.282
+        },
+        {
+          "text": "quattro",
+          "start": 25.322,
+          "end": 25.582
+        },
+        {
+          "text": "vettori,",
+          "start": 25.622,
+          "end": 26.042
+        },
+        {
+          "text": "calcola",
+          "start": 26.322,
+          "end": 26.742
+        },
+        {
+          "text": "gli",
+          "start": 26.782,
+          "end": 26.962
+        },
+        {
+          "text": "stessi",
+          "start": 27.062,
+          "end": 27.422
+        },
+        {
+          "text": "pesi,",
+          "start": 27.462,
+          "end": 27.762
+        }
+      ]
+    },
+    {
+      "start": 27.962,
+      "end": 29.062,
+      "text": "e ottiene la stessa somma.",
+      "words": [
+        {
+          "text": "e",
+          "start": 27.962,
+          "end": 28.002
+        },
+        {
+          "text": "ottiene",
+          "start": 28.062,
+          "end": 28.362
+        },
+        {
+          "text": "la",
+          "start": 28.422,
+          "end": 28.482
+        },
+        {
+          "text": "stessa",
+          "start": 28.502,
+          "end": 28.742
+        },
+        {
+          "text": "somma.",
+          "start": 28.802,
+          "end": 29.062
+        }
+      ]
+    },
+    {
+      "start": 29.722,
+      "end": 31.102,
+      "text": "Una somma non ha ordine.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 29.722,
+          "end": 29.842
+        },
+        {
+          "text": "somma",
+          "start": 29.902,
+          "end": 30.122
+        },
+        {
+          "text": "non",
+          "start": 30.362,
+          "end": 30.502
+        },
+        {
+          "text": "ha",
+          "start": 30.522,
+          "end": 30.602
+        },
+        {
+          "text": "ordine.",
+          "start": 30.742,
+          "end": 31.102
+        }
+      ]
+    },
+    {
+      "start": 32.042,
+      "end": 35.322,
+      "text": "Senza aiuto, un transformer legge sacchetti di parole.",
+      "words": [
+        {
+          "text": "Senza",
+          "start": 32.042,
+          "end": 32.262
+        },
+        {
+          "text": "aiuto,",
+          "start": 32.302,
+          "end": 32.602
+        },
+        {
+          "text": "un",
+          "start": 32.742,
+          "end": 32.842
+        },
+        {
+          "text": "transformer",
+          "start": 32.922,
+          "end": 33.562
+        },
+        {
+          "text": "legge",
+          "start": 33.642,
+          "end": 33.942
+        },
+        {
+          "text": "sacchetti",
+          "start": 34.142,
+          "end": 34.762
+        },
+        {
+          "text": "di",
+          "start": 34.802,
+          "end": 34.862
+        },
+        {
+          "text": "parole.",
+          "start": 34.922,
+          "end": 35.322
+        }
+      ]
+    },
+    {
+      "start": 36.262,
+      "end": 39.262,
+      "text": "La soluzione più semplice: oltre al vettore della parola,",
+      "words": [
+        {
+          "text": "La",
+          "start": 36.262,
+          "end": 36.322
+        },
+        {
+          "text": "soluzione",
+          "start": 36.362,
+          "end": 36.722
+        },
+        {
+          "text": "più",
+          "start": 36.762,
+          "end": 36.842
+        },
+        {
+          "text": "semplice:",
+          "start": 36.902,
+          "end": 37.342
+        },
+        {
+          "text": "oltre",
+          "start": 37.802,
+          "end": 38.042
+        },
+        {
+          "text": "al",
+          "start": 38.122,
+          "end": 38.222
+        },
+        {
+          "text": "vettore",
+          "start": 38.282,
+          "end": 38.662
+        },
+        {
+          "text": "della",
+          "start": 38.702,
+          "end": 38.862
+        },
+        {
+          "text": "parola,",
+          "start": 38.902,
+          "end": 39.262
+        }
+      ]
+    },
+    {
+      "start": 39.523,
+      "end": 42.083,
+      "text": "un vettore della posizione, e li sommi.",
+      "words": [
+        {
+          "text": "un",
+          "start": 39.523,
+          "end": 39.663
+        },
+        {
+          "text": "vettore",
+          "start": 39.743,
+          "end": 40.243
+        },
+        {
+          "text": "della",
+          "start": 40.303,
+          "end": 40.523
+        },
+        {
+          "text": "posizione,",
+          "start": 40.583,
+          "end": 41.303
+        },
+        {
+          "text": "e",
+          "start": 41.543,
+          "end": 41.583
+        },
+        {
+          "text": "li",
+          "start": 41.643,
+          "end": 41.703
+        },
+        {
+          "text": "sommi.",
+          "start": 41.783,
+          "end": 42.083
+        }
+      ]
+    },
+    {
+      "start": 42.743,
+      "end": 46.023,
+      "text": "La stessa parola in posti diversi entra con vettori diversi.",
+      "words": [
+        {
+          "text": "La",
+          "start": 42.743,
+          "end": 42.803
+        },
+        {
+          "text": "stessa",
+          "start": 42.823,
+          "end": 43.063
+        },
+        {
+          "text": "parola",
+          "start": 43.103,
+          "end": 43.343
+        },
+        {
+          "text": "in",
+          "start": 43.383,
+          "end": 43.443
+        },
+        {
+          "text": "posti",
+          "start": 43.483,
+          "end": 43.743
+        },
+        {
+          "text": "diversi",
+          "start": 43.783,
+          "end": 44.223
+        },
+        {
+          "text": "entra",
+          "start": 44.443,
+          "end": 44.743
+        },
+        {
+          "text": "con",
+          "start": 44.823,
+          "end": 44.963
+        },
+        {
+          "text": "vettori",
+          "start": 45.043,
+          "end": 45.463
+        },
+        {
+          "text": "diversi.",
+          "start": 45.523,
+          "end": 46.023
+        }
+      ]
+    },
+    {
+      "start": 46.863,
+      "end": 50.663,
+      "text": "Resta da decidere da dove vengono, questi vettori di posizione.",
+      "words": [
+        {
+          "text": "Resta",
+          "start": 46.863,
+          "end": 47.103
+        },
+        {
+          "text": "da",
+          "start": 47.163,
+          "end": 47.223
+        },
+        {
+          "text": "decidere",
+          "start": 47.263,
+          "end": 47.723
+        },
+        {
+          "text": "da",
+          "start": 47.843,
+          "end": 47.923
+        },
+        {
+          "text": "dove",
+          "start": 48.023,
+          "end": 48.203
+        },
+        {
+          "text": "vengono,",
+          "start": 48.263,
+          "end": 48.703
+        },
+        {
+          "text": "questi",
+          "start": 49.043,
+          "end": 49.303
+        },
+        {
+          "text": "vettori",
+          "start": 49.463,
+          "end": 49.903
+        },
+        {
+          "text": "di",
+          "start": 49.943,
+          "end": 50.003
+        },
+        {
+          "text": "posizione.",
+          "start": 50.063,
+          "end": 50.663
+        }
+      ]
+    }
+  ]
+}

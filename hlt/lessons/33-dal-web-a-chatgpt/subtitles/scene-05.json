@@ -1,0 +1,772 @@
+{
+  "duration": 51.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.401,
+      "text": "Per la matematica c'è il risultato.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "text": "la",
+          "start": 0.16,
+          "end": 0.22
+        },
+        {
+          "text": "matematica",
+          "start": 0.28,
+          "end": 1.04
+        },
+        {
+          "text": "c'è",
+          "start": 1.521,
+          "end": 1.641
+        },
+        {
+          "text": "il",
+          "start": 1.701,
+          "end": 1.781
+        },
+        {
+          "text": "risultato.",
+          "start": 1.821,
+          "end": 2.401
+        }
+      ]
+    },
+    {
+      "start": 3.241,
+      "end": 5.582,
+      "text": "Ma chi decide se una barzelletta fa ridere?",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 3.241,
+          "end": 3.321
+        },
+        {
+          "text": "chi",
+          "start": 3.461,
+          "end": 3.561
+        },
+        {
+          "text": "decide",
+          "start": 3.641,
+          "end": 4.042
+        },
+        {
+          "text": "se",
+          "start": 4.182,
+          "end": 4.262
+        },
+        {
+          "text": "una",
+          "start": 4.322,
+          "end": 4.442
+        },
+        {
+          "text": "barzelletta",
+          "start": 4.502,
+          "end": 5.102
+        },
+        {
+          "text": "fa",
+          "start": 5.142,
+          "end": 5.222
+        },
+        {
+          "text": "ridere?",
+          "start": 5.282,
+          "end": 5.582
+        }
+      ]
+    },
+    {
+      "start": 6.302,
+      "end": 8.823,
+      "text": "Lì serve il reward model, che è una rete,",
+      "words": [
+        {
+          "text": "Lì",
+          "start": 6.302,
+          "end": 6.383
+        },
+        {
+          "text": "serve",
+          "start": 6.603,
+          "end": 6.863
+        },
+        {
+          "text": "il",
+          "start": 6.983,
+          "end": 7.063
+        },
+        {
+          "text": "reward",
+          "start": 7.123,
+          "end": 7.523
+        },
+        {
+          "text": "model,",
+          "start": 7.623,
+          "end": 7.983
+        },
+        {
+          "text": "che",
+          "start": 8.303,
+          "end": 8.383
+        },
+        {
+          "text": "è",
+          "start": 8.403,
+          "end": 8.443
+        },
+        {
+          "text": "una",
+          "start": 8.423,
+          "end": 8.543
+        },
+        {
+          "text": "rete,",
+          "start": 8.583,
+          "end": 8.823
+        }
+      ]
+    },
+    {
+      "start": 9.364,
+      "end": 10.484,
+      "text": "e le reti si ingannano.",
+      "words": [
+        {
+          "text": "e",
+          "start": 9.364,
+          "end": 9.404
+        },
+        {
+          "text": "le",
+          "start": 9.484,
+          "end": 9.544
+        },
+        {
+          "text": "reti",
+          "start": 9.624,
+          "end": 9.804
+        },
+        {
+          "text": "si",
+          "start": 9.864,
+          "end": 9.924
+        },
+        {
+          "text": "ingannano.",
+          "start": 9.964,
+          "end": 10.484
+        }
+      ]
+    },
+    {
+      "start": 11.324,
+      "end": 15.766,
+      "text": "Spingi abbastanza, e il modello scopre che the the the prende dieci.",
+      "words": [
+        {
+          "text": "Spingi",
+          "start": 11.324,
+          "end": 11.645
+        },
+        {
+          "text": "abbastanza,",
+          "start": 11.705,
+          "end": 12.465
+        },
+        {
+          "text": "e",
+          "start": 12.865,
+          "end": 12.905
+        },
+        {
+          "text": "il",
+          "start": 12.925,
+          "end": 12.985
+        },
+        {
+          "text": "modello",
+          "start": 13.045,
+          "end": 13.345
+        },
+        {
+          "text": "scopre",
+          "start": 13.385,
+          "end": 13.705
+        },
+        {
+          "text": "che",
+          "start": 13.765,
+          "end": 13.885
+        },
+        {
+          "text": "the",
+          "start": 14.226,
+          "end": 14.306
+        },
+        {
+          "text": "the",
+          "start": 14.426,
+          "end": 14.526
+        },
+        {
+          "text": "the",
+          "start": 14.646,
+          "end": 14.746
+        },
+        {
+          "text": "prende",
+          "start": 15.146,
+          "end": 15.406
+        },
+        {
+          "text": "dieci.",
+          "start": 15.466,
+          "end": 15.766
+        }
+      ]
+    },
+    {
+      "start": 16.467,
+      "end": 19.448,
+      "text": "Il voto sale ancora, la qualità vera è già crollata.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 16.467,
+          "end": 16.547
+        },
+        {
+          "text": "voto",
+          "start": 16.587,
+          "end": 16.787
+        },
+        {
+          "text": "sale",
+          "start": 16.827,
+          "end": 16.987
+        },
+        {
+          "text": "ancora,",
+          "start": 17.027,
+          "end": 17.387
+        },
+        {
+          "text": "la",
+          "start": 17.807,
+          "end": 17.887
+        },
+        {
+          "text": "qualità",
+          "start": 17.927,
+          "end": 18.187
+        },
+        {
+          "text": "vera",
+          "start": 18.287,
+          "end": 18.527
+        },
+        {
+          "text": "è",
+          "start": 18.707,
+          "end": 18.747
+        },
+        {
+          "text": "già",
+          "start": 18.807,
+          "end": 18.887
+        },
+        {
+          "text": "crollata.",
+          "start": 18.968,
+          "end": 19.448
+        }
+      ]
+    },
+    {
+      "start": 20.208,
+      "end": 21.869,
+      "text": "È la legge di Goodhart in azione.",
+      "words": [
+        {
+          "text": "È",
+          "start": 20.208,
+          "end": 20.248
+        },
+        {
+          "text": "la",
+          "start": 20.308,
+          "end": 20.368
+        },
+        {
+          "text": "legge",
+          "start": 20.388,
+          "end": 20.588
+        },
+        {
+          "text": "di",
+          "start": 20.648,
+          "end": 20.708
+        },
+        {
+          "text": "Goodhart",
+          "start": 20.748,
+          "end": 21.088
+        },
+        {
+          "text": "in",
+          "start": 21.268,
+          "end": 21.368
+        },
+        {
+          "text": "azione.",
+          "start": 21.408,
+          "end": 21.869
+        }
+      ]
+    },
+    {
+      "start": 22.429,
+      "end": 25.77,
+      "text": "Da una parte un giudice imparato, dall'altra un verificatore.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 22.429,
+          "end": 22.489
+        },
+        {
+          "text": "una",
+          "start": 22.529,
+          "end": 22.629
+        },
+        {
+          "text": "parte",
+          "start": 22.669,
+          "end": 22.969
+        },
+        {
+          "text": "un",
+          "start": 23.109,
+          "end": 23.189
+        },
+        {
+          "text": "giudice",
+          "start": 23.249,
+          "end": 23.589
+        },
+        {
+          "text": "imparato,",
+          "start": 23.649,
+          "end": 24.15
+        },
+        {
+          "text": "dall'altra",
+          "start": 24.57,
+          "end": 25.03
+        },
+        {
+          "text": "un",
+          "start": 25.05,
+          "end": 25.09
+        },
+        {
+          "text": "verificatore.",
+          "start": 25.11,
+          "end": 25.77
+        }
+      ]
+    },
+    {
+      "start": 26.41,
+      "end": 29.132,
+      "text": "Il primo si inganna in fretta, quindi ci si ferma presto.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 26.41,
+          "end": 26.49
+        },
+        {
+          "text": "primo",
+          "start": 26.53,
+          "end": 26.731
+        },
+        {
+          "text": "si",
+          "start": 26.811,
+          "end": 26.871
+        },
+        {
+          "text": "inganna",
+          "start": 26.911,
+          "end": 27.191
+        },
+        {
+          "text": "in",
+          "start": 27.211,
+          "end": 27.271
+        },
+        {
+          "text": "fretta,",
+          "start": 27.291,
+          "end": 27.611
+        },
+        {
+          "text": "quindi",
+          "start": 28.071,
+          "end": 28.291
+        },
+        {
+          "text": "ci",
+          "start": 28.351,
+          "end": 28.411
+        },
+        {
+          "text": "si",
+          "start": 28.471,
+          "end": 28.531
+        },
+        {
+          "text": "ferma",
+          "start": 28.571,
+          "end": 28.791
+        },
+        {
+          "text": "presto.",
+          "start": 28.831,
+          "end": 29.132
+        }
+      ]
+    },
+    {
+      "start": 29.672,
+      "end": 31.793,
+      "text": "Con il secondo si può insistere a lungo.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 29.672,
+          "end": 29.832
+        },
+        {
+          "text": "il",
+          "start": 29.852,
+          "end": 29.952
+        },
+        {
+          "text": "secondo",
+          "start": 29.992,
+          "end": 30.372
+        },
+        {
+          "text": "si",
+          "start": 30.412,
+          "end": 30.492
+        },
+        {
+          "text": "può",
+          "start": 30.532,
+          "end": 30.632
+        },
+        {
+          "text": "insistere",
+          "start": 30.692,
+          "end": 31.292
+        },
+        {
+          "text": "a",
+          "start": 31.332,
+          "end": 31.372
+        },
+        {
+          "text": "lungo.",
+          "start": 31.472,
+          "end": 31.793
+        }
+      ]
+    },
+    {
+      "start": 32.533,
+      "end": 34.974,
+      "text": "Purtroppo quasi tutto il linguaggio sta nella prima colonna.",
+      "words": [
+        {
+          "text": "Purtroppo",
+          "start": 32.533,
+          "end": 32.913
+        },
+        {
+          "text": "quasi",
+          "start": 32.973,
+          "end": 33.153
+        },
+        {
+          "text": "tutto",
+          "start": 33.193,
+          "end": 33.373
+        },
+        {
+          "text": "il",
+          "start": 33.413,
+          "end": 33.473
+        },
+        {
+          "text": "linguaggio",
+          "start": 33.493,
+          "end": 33.953
+        },
+        {
+          "text": "sta",
+          "start": 34.013,
+          "end": 34.133
+        },
+        {
+          "text": "nella",
+          "start": 34.194,
+          "end": 34.334
+        },
+        {
+          "text": "prima",
+          "start": 34.354,
+          "end": 34.534
+        },
+        {
+          "text": "colonna.",
+          "start": 34.574,
+          "end": 34.974
+        }
+      ]
+    },
+    {
+      "start": 35.994,
+      "end": 38.115,
+      "text": "Poi c'è chi ragiona di più senza cambiare un peso:",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 35.994,
+          "end": 36.114
+        },
+        {
+          "text": "c'è",
+          "start": 36.174,
+          "end": 36.254
+        },
+        {
+          "text": "chi",
+          "start": 36.314,
+          "end": 36.394
+        },
+        {
+          "text": "ragiona",
+          "start": 36.454,
+          "end": 36.755
+        },
+        {
+          "text": "di",
+          "start": 36.795,
+          "end": 36.855
+        },
+        {
+          "text": "più",
+          "start": 36.935,
+          "end": 37.055
+        },
+        {
+          "text": "senza",
+          "start": 37.155,
+          "end": 37.395
+        },
+        {
+          "text": "cambiare",
+          "start": 37.435,
+          "end": 37.735
+        },
+        {
+          "text": "un",
+          "start": 37.755,
+          "end": 37.815
+        },
+        {
+          "text": "peso:",
+          "start": 37.855,
+          "end": 38.115
+        }
+      ]
+    },
+    {
+      "start": 38.755,
+      "end": 44.618,
+      "text": "generare molte soluzioni e votare, esplorare un albero, alternare pensieri e azioni,",
+      "words": [
+        {
+          "text": "generare",
+          "start": 38.755,
+          "end": 39.236
+        },
+        {
+          "text": "molte",
+          "start": 39.316,
+          "end": 39.596
+        },
+        {
+          "text": "soluzioni",
+          "start": 39.636,
+          "end": 40.136
+        },
+        {
+          "text": "e",
+          "start": 40.196,
+          "end": 40.236
+        },
+        {
+          "text": "votare,",
+          "start": 40.256,
+          "end": 40.656
+        },
+        {
+          "text": "esplorare",
+          "start": 41.196,
+          "end": 41.656
+        },
+        {
+          "text": "un",
+          "start": 41.676,
+          "end": 41.757
+        },
+        {
+          "text": "albero,",
+          "start": 41.817,
+          "end": 42.137
+        },
+        {
+          "text": "alternare",
+          "start": 42.677,
+          "end": 43.237
+        },
+        {
+          "text": "pensieri",
+          "start": 43.337,
+          "end": 43.937
+        },
+        {
+          "text": "e",
+          "start": 43.997,
+          "end": 44.037
+        },
+        {
+          "text": "azioni,",
+          "start": 44.077,
+          "end": 44.618
+        }
+      ]
+    },
+    {
+      "start": 45.258,
+      "end": 46.819,
+      "text": "criticarsi e riprovare.",
+      "words": [
+        {
+          "text": "criticarsi",
+          "start": 45.258,
+          "end": 45.978
+        },
+        {
+          "text": "e",
+          "start": 46.218,
+          "end": 46.258
+        },
+        {
+          "text": "riprovare.",
+          "start": 46.318,
+          "end": 46.819
+        }
+      ]
+    },
+    {
+      "start": 47.439,
+      "end": 49.219,
+      "text": "Le ultime due sono il seme degli agenti.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 47.439,
+          "end": 47.499
+        },
+        {
+          "text": "ultime",
+          "start": 47.539,
+          "end": 47.779
+        },
+        {
+          "text": "due",
+          "start": 47.839,
+          "end": 47.999
+        },
+        {
+          "text": "sono",
+          "start": 48.099,
+          "end": 48.279
+        },
+        {
+          "text": "il",
+          "start": 48.319,
+          "end": 48.379
+        },
+        {
+          "text": "seme",
+          "start": 48.439,
+          "end": 48.619
+        },
+        {
+          "text": "degli",
+          "start": 48.659,
+          "end": 48.839
+        },
+        {
+          "text": "agenti.",
+          "start": 48.859,
+          "end": 49.219
+        }
+      ]
+    },
+    {
+      "start": 49.66,
+      "end": 50.5,
+      "text": "Ci torniamo fra poco.",
+      "words": [
+        {
+          "text": "Ci",
+          "start": 49.66,
+          "end": 49.74
+        },
+        {
+          "text": "torniamo",
+          "start": 49.78,
+          "end": 50.1
+        },
+        {
+          "text": "fra",
+          "start": 50.14,
+          "end": 50.22
+        },
+        {
+          "text": "poco.",
+          "start": 50.28,
+          "end": 50.5
+        }
+      ]
+    }
+  ]
+}

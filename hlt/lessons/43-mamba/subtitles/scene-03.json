@@ -1,0 +1,767 @@
+{
+  "duration": 51.407,
+  "segments": [
+    {
+      "start": 0.484,
+      "end": 2.964,
+      "text": "Facciamo un conto di due righe, perché è bellissimo.",
+      "words": [
+        {
+          "text": "Facciamo",
+          "start": 0.484,
+          "end": 0.804
+        },
+        {
+          "text": "un",
+          "start": 0.844,
+          "end": 0.924
+        },
+        {
+          "text": "conto",
+          "start": 0.984,
+          "end": 1.284
+        },
+        {
+          "text": "di",
+          "start": 1.324,
+          "end": 1.384
+        },
+        {
+          "text": "due",
+          "start": 1.464,
+          "end": 1.624
+        },
+        {
+          "text": "righe,",
+          "start": 1.684,
+          "end": 1.924
+        },
+        {
+          "text": "perché",
+          "start": 2.004,
+          "end": 2.224
+        },
+        {
+          "text": "è",
+          "start": 2.264,
+          "end": 2.304
+        },
+        {
+          "text": "bellissimo.",
+          "start": 2.344,
+          "end": 2.964
+        }
+      ]
+    },
+    {
+      "start": 3.924,
+      "end": 8.724,
+      "text": "Prendi il caso più semplice, uno stato solo, e calcola la parte conservata:",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 3.924,
+          "end": 4.184
+        },
+        {
+          "text": "il",
+          "start": 4.224,
+          "end": 4.284
+        },
+        {
+          "text": "caso",
+          "start": 4.424,
+          "end": 4.684
+        },
+        {
+          "text": "più",
+          "start": 4.764,
+          "end": 4.864
+        },
+        {
+          "text": "semplice,",
+          "start": 5.004,
+          "end": 5.544
+        },
+        {
+          "text": "uno",
+          "start": 5.944,
+          "end": 6.084
+        },
+        {
+          "text": "stato",
+          "start": 6.144,
+          "end": 6.364
+        },
+        {
+          "text": "solo,",
+          "start": 6.424,
+          "end": 6.664
+        },
+        {
+          "text": "e",
+          "start": 7.124,
+          "end": 7.164
+        },
+        {
+          "text": "calcola",
+          "start": 7.324,
+          "end": 7.704
+        },
+        {
+          "text": "la",
+          "start": 7.764,
+          "end": 7.804
+        },
+        {
+          "text": "parte",
+          "start": 7.844,
+          "end": 8.084
+        },
+        {
+          "text": "conservata:",
+          "start": 8.124,
+          "end": 8.724
+        }
+      ]
+    },
+    {
+      "start": 9.424,
+      "end": 11.345,
+      "text": "e alla meno softplus di z.",
+      "words": [
+        {
+          "text": "e",
+          "start": 9.424,
+          "end": 9.464
+        },
+        {
+          "text": "alla",
+          "start": 9.704,
+          "end": 9.864
+        },
+        {
+          "text": "meno",
+          "start": 9.904,
+          "end": 10.084
+        },
+        {
+          "text": "softplus",
+          "start": 10.204,
+          "end": 10.764
+        },
+        {
+          "text": "di",
+          "start": 11.125,
+          "end": 11.205
+        },
+        {
+          "text": "z.",
+          "start": 11.305,
+          "end": 11.345
+        }
+      ]
+    },
+    {
+      "start": 12.605,
+      "end": 15.645,
+      "text": "La softplus è il logaritmo di uno più e alla z.",
+      "words": [
+        {
+          "text": "La",
+          "start": 12.605,
+          "end": 12.665
+        },
+        {
+          "text": "softplus",
+          "start": 12.725,
+          "end": 13.285
+        },
+        {
+          "text": "è",
+          "start": 13.565,
+          "end": 13.605
+        },
+        {
+          "text": "il",
+          "start": 13.705,
+          "end": 13.785
+        },
+        {
+          "text": "logaritmo",
+          "start": 13.825,
+          "end": 14.345
+        },
+        {
+          "text": "di",
+          "start": 14.445,
+          "end": 14.545
+        },
+        {
+          "text": "uno",
+          "start": 14.665,
+          "end": 14.845
+        },
+        {
+          "text": "più",
+          "start": 14.945,
+          "end": 15.065
+        },
+        {
+          "text": "e",
+          "start": 15.205,
+          "end": 15.245
+        },
+        {
+          "text": "alla",
+          "start": 15.345,
+          "end": 15.525
+        },
+        {
+          "text": "z.",
+          "start": 15.605,
+          "end": 15.645
+        }
+      ]
+    },
+    {
+      "start": 16.485,
+      "end": 20.645,
+      "text": "L'esponenziale lo annulla, e resta uno diviso uno più e alla z.",
+      "words": [
+        {
+          "text": "L'esponenziale",
+          "start": 16.485,
+          "end": 17.085
+        },
+        {
+          "text": "lo",
+          "start": 17.165,
+          "end": 17.225
+        },
+        {
+          "text": "annulla,",
+          "start": 17.285,
+          "end": 17.725
+        },
+        {
+          "text": "e",
+          "start": 18.085,
+          "end": 18.125
+        },
+        {
+          "text": "resta",
+          "start": 18.205,
+          "end": 18.445
+        },
+        {
+          "text": "uno",
+          "start": 18.745,
+          "end": 18.885
+        },
+        {
+          "text": "diviso",
+          "start": 18.925,
+          "end": 19.245
+        },
+        {
+          "text": "uno",
+          "start": 19.365,
+          "end": 19.565
+        },
+        {
+          "text": "più",
+          "start": 19.805,
+          "end": 19.925
+        },
+        {
+          "text": "e",
+          "start": 20.105,
+          "end": 20.145
+        },
+        {
+          "text": "alla",
+          "start": 20.385,
+          "end": 20.545
+        },
+        {
+          "text": "z.",
+          "start": 20.605,
+          "end": 20.645
+        }
+      ]
+    },
+    {
+      "start": 21.585,
+      "end": 22.905,
+      "text": "Cioè uno meno la sigmoide.",
+      "words": [
+        {
+          "text": "Cioè",
+          "start": 21.585,
+          "end": 21.705
+        },
+        {
+          "text": "uno",
+          "start": 21.945,
+          "end": 22.105
+        },
+        {
+          "text": "meno",
+          "start": 22.165,
+          "end": 22.345
+        },
+        {
+          "text": "la",
+          "start": 22.385,
+          "end": 22.425
+        },
+        {
+          "text": "sigmoide.",
+          "start": 22.485,
+          "end": 22.905
+        }
+      ]
+    },
+    {
+      "start": 23.845,
+      "end": 24.825,
+      "text": "Quindi il nuovo stato è:",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 23.845,
+          "end": 24.065
+        },
+        {
+          "text": "il",
+          "start": 24.105,
+          "end": 24.165
+        },
+        {
+          "text": "nuovo",
+          "start": 24.205,
+          "end": 24.385
+        },
+        {
+          "text": "stato",
+          "start": 24.425,
+          "end": 24.705
+        },
+        {
+          "text": "è:",
+          "start": 24.785,
+          "end": 24.825
+        }
+      ]
+    },
+    {
+      "start": 25.405,
+      "end": 28.306,
+      "text": "uno meno g per il vecchio, più g per il nuovo.",
+      "words": [
+        {
+          "text": "uno",
+          "start": 25.405,
+          "end": 25.605
+        },
+        {
+          "text": "meno",
+          "start": 25.645,
+          "end": 25.805
+        },
+        {
+          "text": "g",
+          "start": 25.905,
+          "end": 25.945
+        },
+        {
+          "text": "per",
+          "start": 26.125,
+          "end": 26.245
+        },
+        {
+          "text": "il",
+          "start": 26.285,
+          "end": 26.345
+        },
+        {
+          "text": "vecchio,",
+          "start": 26.385,
+          "end": 26.725
+        },
+        {
+          "text": "più",
+          "start": 27.166,
+          "end": 27.306
+        },
+        {
+          "text": "g",
+          "start": 27.426,
+          "end": 27.466
+        },
+        {
+          "text": "per",
+          "start": 27.806,
+          "end": 27.926
+        },
+        {
+          "text": "il",
+          "start": 27.966,
+          "end": 28.026
+        },
+        {
+          "text": "nuovo.",
+          "start": 28.066,
+          "end": 28.306
+        }
+      ]
+    },
+    {
+      "start": 29.286,
+      "end": 29.806,
+      "text": "L'hai già vista.",
+      "words": [
+        {
+          "text": "L'hai",
+          "start": 29.286,
+          "end": 29.386
+        },
+        {
+          "text": "già",
+          "start": 29.426,
+          "end": 29.506
+        },
+        {
+          "text": "vista.",
+          "start": 29.546,
+          "end": 29.806
+        }
+      ]
+    },
+    {
+      "start": 30.526,
+      "end": 32.206,
+      "text": "È la porta di aggiornamento della GRU.",
+      "words": [
+        {
+          "text": "È",
+          "start": 30.526,
+          "end": 30.566
+        },
+        {
+          "text": "la",
+          "start": 30.626,
+          "end": 30.686
+        },
+        {
+          "text": "porta",
+          "start": 30.726,
+          "end": 30.966
+        },
+        {
+          "text": "di",
+          "start": 31.006,
+          "end": 31.066
+        },
+        {
+          "text": "aggiornamento",
+          "start": 31.106,
+          "end": 31.586
+        },
+        {
+          "text": "della",
+          "start": 31.626,
+          "end": 31.806
+        },
+        {
+          "text": "GRU.",
+          "start": 31.866,
+          "end": 32.206
+        }
+      ]
+    },
+    {
+      "start": 33.486,
+      "end": 37.486,
+      "text": "Siamo partiti dai razzi e siamo arrivati alle reti ricorrenti con le porte.",
+      "words": [
+        {
+          "text": "Siamo",
+          "start": 33.486,
+          "end": 33.646
+        },
+        {
+          "text": "partiti",
+          "start": 33.686,
+          "end": 34.046
+        },
+        {
+          "text": "dai",
+          "start": 34.106,
+          "end": 34.266
+        },
+        {
+          "text": "razzi",
+          "start": 34.346,
+          "end": 34.726
+        },
+        {
+          "text": "e",
+          "start": 35.126,
+          "end": 35.166
+        },
+        {
+          "text": "siamo",
+          "start": 35.246,
+          "end": 35.426
+        },
+        {
+          "text": "arrivati",
+          "start": 35.466,
+          "end": 35.846
+        },
+        {
+          "text": "alle",
+          "start": 35.886,
+          "end": 36.046
+        },
+        {
+          "text": "reti",
+          "start": 36.086,
+          "end": 36.246
+        },
+        {
+          "text": "ricorrenti",
+          "start": 36.286,
+          "end": 36.786
+        },
+        {
+          "text": "con",
+          "start": 36.866,
+          "end": 36.986
+        },
+        {
+          "text": "le",
+          "start": 37.026,
+          "end": 37.086
+        },
+        {
+          "text": "porte.",
+          "start": 37.126,
+          "end": 37.486
+        }
+      ]
+    },
+    {
+      "start": 38.306,
+      "end": 39.226,
+      "text": "C'è una sola differenza.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 38.306,
+          "end": 38.406
+        },
+        {
+          "text": "una",
+          "start": 38.446,
+          "end": 38.546
+        },
+        {
+          "text": "sola",
+          "start": 38.566,
+          "end": 38.706
+        },
+        {
+          "text": "differenza.",
+          "start": 38.726,
+          "end": 39.226
+        }
+      ]
+    },
+    {
+      "start": 39.706,
+      "end": 41.726,
+      "text": "La porta della GRU guarda anche lo stato.",
+      "words": [
+        {
+          "text": "La",
+          "start": 39.706,
+          "end": 39.766
+        },
+        {
+          "text": "porta",
+          "start": 39.806,
+          "end": 40.006
+        },
+        {
+          "text": "della",
+          "start": 40.046,
+          "end": 40.206
+        },
+        {
+          "text": "GRU",
+          "start": 40.266,
+          "end": 40.646
+        },
+        {
+          "text": "guarda",
+          "start": 40.746,
+          "end": 41.006
+        },
+        {
+          "text": "anche",
+          "start": 41.066,
+          "end": 41.246
+        },
+        {
+          "text": "lo",
+          "start": 41.286,
+          "end": 41.346
+        },
+        {
+          "text": "stato.",
+          "start": 41.406,
+          "end": 41.726
+        }
+      ]
+    },
+    {
+      "start": 42.066,
+      "end": 43.467,
+      "text": "Questa guarda solo il token.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 42.066,
+          "end": 42.286
+        },
+        {
+          "text": "guarda",
+          "start": 42.406,
+          "end": 42.646
+        },
+        {
+          "text": "solo",
+          "start": 42.746,
+          "end": 42.947
+        },
+        {
+          "text": "il",
+          "start": 43.007,
+          "end": 43.067
+        },
+        {
+          "text": "token.",
+          "start": 43.147,
+          "end": 43.467
+        }
+      ]
+    },
+    {
+      "start": 44.227,
+      "end": 46.887,
+      "text": "Sembra una rinuncia, ed è la chiave di tutto:",
+      "words": [
+        {
+          "text": "Sembra",
+          "start": 44.227,
+          "end": 44.427
+        },
+        {
+          "text": "una",
+          "start": 44.487,
+          "end": 44.587
+        },
+        {
+          "text": "rinuncia,",
+          "start": 44.627,
+          "end": 45.027
+        },
+        {
+          "text": "ed",
+          "start": 45.747,
+          "end": 45.887
+        },
+        {
+          "text": "è",
+          "start": 45.907,
+          "end": 45.947
+        },
+        {
+          "text": "la",
+          "start": 46.007,
+          "end": 46.067
+        },
+        {
+          "text": "chiave",
+          "start": 46.127,
+          "end": 46.407
+        },
+        {
+          "text": "di",
+          "start": 46.447,
+          "end": 46.527
+        },
+        {
+          "text": "tutto:",
+          "start": 46.567,
+          "end": 46.887
+        }
+      ]
+    },
+    {
+      "start": 47.767,
+      "end": 50.907,
+      "text": "la ricorrenza resta lineare, e si addestra in parallelo.",
+      "words": [
+        {
+          "text": "la",
+          "start": 47.767,
+          "end": 47.827
+        },
+        {
+          "text": "ricorrenza",
+          "start": 47.887,
+          "end": 48.407
+        },
+        {
+          "text": "resta",
+          "start": 48.487,
+          "end": 48.687
+        },
+        {
+          "text": "lineare,",
+          "start": 48.747,
+          "end": 49.147
+        },
+        {
+          "text": "e",
+          "start": 49.687,
+          "end": 49.727
+        },
+        {
+          "text": "si",
+          "start": 49.847,
+          "end": 49.907
+        },
+        {
+          "text": "addestra",
+          "start": 49.987,
+          "end": 50.407
+        },
+        {
+          "text": "in",
+          "start": 50.447,
+          "end": 50.487
+        },
+        {
+          "text": "parallelo.",
+          "start": 50.507,
+          "end": 50.907
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><title>Pinhole e proiezione prospettica</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><script src="embed.js"></script><link rel="stylesheet" href="stile.css">
+<style>#side{cursor:default}</style></head>
+<body>
+<header><h1>Pinhole camera e proiezione prospettica</h1>
+<p>Lezione 2, Image Formation · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+
+<section class="card">
+<h2>1 · Vista laterale: punto, pinhole e piano immagine</h2>
+<p class="lead">Trascina la <b style="color:var(--blue)">punta della freccia</b> (oggetto), il <b>pinhole</b> (cerchio nero) e il <b style="color:var(--acc)">piano immagine</b> (il segmento arancione). Le formule sotto si aggiornano con i numeri.</p>
+<div class="row">
+<div class="col" style="flex:2 1 600px"><canvas id="side" width="900" height="440"></canvas>
+<div class="legend"><span><i style="background:var(--blue)"></i>oggetto (X o Y, Z)</span><span><i style="background:var(--acc)"></i>immagine</span><span><i style="background:var(--purple)"></i>oggetto “fantasma” kY a kZ</span><span><i style="background:#999"></i>raggi</span></div></div>
+<div class="col">
+<div class="btns"><button id="bReal">Piano reale (dietro)</button><button id="bVirt" class="on">Piano virtuale (davanti)</button></div>
+<div class="btns"><button id="bPersp" class="on">Prospettiva</button><button id="bOrtho">Ortografica</button></div>
+<label class="ctl"><span class="n">Focale f</span><input type="range" id="f" min="5" max="80" step="1" value="30"><output id="fo"></output></label>
+<label class="ctl"><span class="n">Altezza oggetto Y</span><input type="range" id="Y" min="-60" max="60" step="1" value="40"><output id="Yo"></output></label>
+<label class="ctl"><span class="n">Profondità Z</span><input type="range" id="Z" min="20" max="400" step="1" value="150"><output id="Zo"></output></label>
+<label class="ctl"><span class="n">Fantasma: fattore k</span><input type="range" id="k" min="0" max="2.5" step="0.05" value="0"><output id="ko"></output></label>
+<label class="ctl"><span class="n">Diametro foro d</span><input type="range" id="d" min="0" max="12" step="0.5" value="0"><output id="do"></output></label>
+<label class="ctl"><span class="n">Ortografica: scala k<sub>o</sub></span><input type="range" id="ko2" min="0.1" max="1.5" step="0.05" value="0.3"><output id="ko2o"></output></label>
+<div id="calc1" class="calc"></div>
+</div></div>
+<p class="hint">Prova: (1) aumenta Z e guarda y calare come 1/Z; (2) metti k=2: il fantasma alto 2Y a distanza 2Z ha <b>la stessa immagine</b>, cioè l'ambiguità dimensione/profondità; (3) passa al piano reale: compare il segno meno (immagine capovolta); (4) aumenta d sul piano reale: il punto diventa una macchia larga ≈ d (blur); (5) passa all'ortografica: y non dipende più da Z.</p>
+</section>
+
+<section class="card">
+<h2>2 · Dai millimetri ai pixel</h2>
+<p class="lead">n = −a·x + n₀,  m = −a·y + m₀. Il valore di y viene dalla sezione 1 (interpretato in mm).</p>
+<div class="row"><div class="col">
+<label class="ctl"><span class="n">a (pixel per mm)</span><input type="range" id="a" min="10" max="400" step="10" value="200"><output id="ao"></output></label>
+<label class="ctl"><span class="n">Altezza sensore (pixel)</span><input type="range" id="H" min="400" max="6000" step="100" value="4000"><output id="Ho"></output></label>
+<label class="ctl"><span class="n">m₀ (riga del punto principale)</span><input type="range" id="m0" min="0" max="6000" step="50" value="2000"><output id="m0o"></output></label>
+<div id="calc2" class="calc"></div></div>
+<div class="col"><canvas id="sensor" width="360" height="300"></canvas></div></div>
+</section>
+
+<section class="card">
+<h2>3 · Vista sul piano immagine: cubo, binari e punto di fuga</h2>
+<p class="lead">Un cubo di lato s nella posizione (X, Y, Z) e due binari paralleli all'asse Z, proiettati con x = f·X/Z, y = f·Y/Z. Allontana il cubo: rimpicciolisce e scivola verso il punto di fuga.</p>
+<div class="row"><div class="col" style="flex:2 1 560px"><canvas id="front" width="700" height="460"></canvas></div>
+<div class="col">
+<div class="btns"><button id="fPersp" class="on">Prospettiva</button><button id="fOrtho">Ortografica</button></div>
+<label class="ctl"><span class="n">f</span><input type="range" id="ff" min="0.3" max="3" step="0.05" value="1"><output id="ffo"></output></label>
+<label class="ctl"><span class="n">Cubo X</span><input type="range" id="cx" min="-3" max="3" step="0.1" value="0.8"><output id="cxo"></output></label>
+<label class="ctl"><span class="n">Cubo Y</span><input type="range" id="cy" min="-1.5" max="2" step="0.1" value="-1"><output id="cyo"></output></label>
+<label class="ctl"><span class="n">Cubo Z (vicino)</span><input type="range" id="cz" min="1.5" max="40" step="0.1" value="5"><output id="czo"></output></label>
+<label class="ctl"><span class="n">Lato s</span><input type="range" id="cs" min="0.2" max="2" step="0.05" value="1"><output id="cso"></output></label>
+<label class="ctl"><span class="n">Altezza camera (binari a Y=−h)</span><input type="range" id="ch" min="0.3" max="3" step="0.1" value="1.5"><output id="cho"></output></label>
+<div id="calc3" class="calc"></div></div></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const S={real:false,ortho:false,pinZ:0};
+function fmt(v,d=2){return (Math.abs(v)<1e-9?0:v).toFixed(d)}
+// ---------- Section 1
+const cv=$('side'),cx=cv.getContext('2d');
+const W=cv.width,Hh=cv.height;
+// world -> screen. world Z from -120..440, Y from -110..110
+const zmin=-110,zmax=430,ymax=105;
+const sx=z=>(z-zmin)/(zmax-zmin)*W, sy=y=>Hh/2-y/ymax*(Hh/2-10);
+const wx=X=>X/W*(zmax-zmin)+zmin, wy=Y=>(Hh/2-Y)/(Hh/2-10)*ymax;
+function arrow(z,y0,y1,col,w=3){cx.strokeStyle=col;cx.fillStyle=col;cx.lineWidth=w;cx.beginPath();cx.moveTo(sx(z),sy(y0));cx.lineTo(sx(z),sy(y1));cx.stroke();
+ const dir=Math.sign(y1-y0)||1;cx.beginPath();cx.moveTo(sx(z),sy(y1));cx.lineTo(sx(z)-6,sy(y1)+dir*10);cx.lineTo(sx(z)+6,sy(y1)+dir*10);cx.closePath();cx.fill();}
+function line(z0,y0,z1,y1,col,w=1,dash){cx.strokeStyle=col;cx.lineWidth=w;cx.setLineDash(dash||[]);cx.beginPath();cx.moveTo(sx(z0),sy(y0));cx.lineTo(sx(z1),sy(y1));cx.stroke();cx.setLineDash([]);}
+function draw1(){
+ const f=+$('f').value,Y=+$('Y').value,Z=+$('Z').value,k=+$('k').value,d=+$('d').value,ko=+$('ko2').value;
+ $('fo').value=f;$('Yo').value=Y;$('Zo').value=Z;$('ko').value=k;$('do').value=d;$('ko2o').value=ko;
+ const pz=S.pinZ, oz=pz+Z; // object world position
+ cx.clearRect(0,0,W,Hh);
+ // axis
+ line(zmin,0,zmax,0,'#bbb',1,[4,4]);
+ cx.fillStyle='#888';cx.font='12px sans-serif';cx.fillText('asse ottico (Z)',sx(zmax)-95,sy(0)-6);
+ // barrier
+ if(!S.ortho){cx.fillStyle='#333';const gap=Math.max(d/2,0.6);
+  cx.fillRect(sx(pz)-3,sy(ymax),6,sy(gap)-sy(ymax));cx.fillRect(sx(pz)-3,sy(-gap),6,sy(-ymax)-sy(-gap));
+  cx.beginPath();cx.arc(sx(pz),sy(0),7,0,7);cx.strokeStyle='#000';cx.lineWidth=2;cx.stroke();}
+ // image plane
+ const iz=S.real?pz-f:pz+f;
+ cx.strokeStyle='rgba(217,98,43,.35)';cx.lineWidth=8;cx.beginPath();cx.moveTo(sx(iz),sy(ymax*0.95));cx.lineTo(sx(iz),sy(-ymax*0.95));cx.stroke();
+ cx.fillStyle='var(--acc)';cx.fillStyle='#d9622b';cx.fillText(S.real?'piano immagine reale':'piano immagine virtuale',sx(iz)-60,sy(ymax*0.97)-2);
+ // f marker
+ line(pz,-ymax*0.85,iz,-ymax*0.85,'#d9622b',1);cx.fillText('f = '+f,(sx(pz)+sx(iz))/2-15,sy(-ymax*0.85)-4);
+ // Z marker
+ line(pz,-ymax*0.72,oz,-ymax*0.72,'#2a6fdb',1);cx.fillStyle='#2a6fdb';cx.fillText('Z = '+Z,(sx(pz)+sx(oz))/2-15,sy(-ymax*0.72)-4);
+ let y;
+ if(S.ortho){y=ko*Y;
+  line(oz,Y,iz,Y,'#999',1);line(oz,0,iz,0,'#999',1);
+ } else {
+  y=(S.real?-1:1)*f*Y/Z;
+  // ray from tip through pinhole to plane (and beyond)
+  if(S.real){line(oz,Y,iz,y,'#999',1.2);} else {line(oz,Y,pz,0,'#999',1.2);line(pz,0,iz,y,'#999',1.2,[3,3]);}
+  // aperture rays
+  if(d>0&&S.real){[d/2,-d/2].forEach(h=>{const t=(iz-oz)/(pz-oz);const yy=Y+(h-Y)*t;line(oz,Y,pz,h,'#7aa7e8',1);line(pz,h,iz,yy,'#7aa7e8',1);});}
+ }
+ arrow(oz,0,Y,'#2a6fdb');
+ cx.fillStyle='#2a6fdb';cx.beginPath();cx.arc(sx(oz),sy(Y),7,0,7);cx.fill();
+ // image arrow
+ arrow(iz,0,y,'#d9622b',4);
+ // blur spot
+ let b=0;if(d>0&&S.real&&!S.ortho){b=d*(Z+f)/Z;cx.fillStyle='rgba(42,111,219,.35)';cx.fillRect(sx(iz)-7,sy(y+b/2),14,sy(y-b/2)-sy(y+b/2));}
+ // ghost
+ let yg=null;if(k>0&&!S.ortho){const gz=pz+k*Z,gY=k*Y;if(gz<zmax){arrow(gz,0,gY,'#8a4fd1',2);line(gz,gY,pz,0,'rgba(138,79,209,.5)',1,[5,4]);}
+  yg=(S.real?-1:1)*f*gY/(k*Z);}
+ // calc text
+ let t='';
+ if(S.ortho){t=`<b>Ortografica</b>: y = k·Y\n  = ${ko} · ${Y} = <b>${fmt(y)}</b>\n(Z = ${Z} non compare: spostare l'oggetto non cambia y)`;}
+ else{t=`<b>${S.real?'Piano reale':'Piano virtuale'}</b>: y = ${S.real?'−':''}f · Y / Z\n  = ${S.real?'−':''}${f} · ${Y} / ${Z}\n  = ${S.real?'−':''}${f} · ${fmt(Y/Z,4)} = <b>${fmt(y,3)}</b>\nfattore di scala f/Z = ${fmt(f/Z,4)}`;
+  if(S.real)t+=`\n(segno −: immagine capovolta)`;
+  if(k>0)t+=`\n\n<span style="color:#8a4fd1">Fantasma: Y'=${fmt(k*Y,1)}, Z'=${fmt(k*Z,1)}\ny' = ${S.real?'−':''}${f}·${fmt(k*Y,1)}/${fmt(k*Z,1)} = ${fmt(yg,3)}  ← uguale!</span>`;
+  if(d>0&&S.real)t+=`\n\nBlur: b = d·(Z+f)/Z = ${d}·${Z+f}/${Z} = <b>${fmt(b,2)}</b>`;
+  else if(d>0)t+=`\n\n(il blur del foro si vede sul piano reale)`;
+ }
+ $('calc1').innerHTML=t;S.y=y;draw2();
+}
+// drag
+let drag=null;
+cv.addEventListener('pointerdown',e=>{const r=cv.getBoundingClientRect(),X=(e.clientX-r.left)*W/r.width,Yp=(e.clientY-r.top)*Hh/r.height;
+ const f=+$('f').value,Y=+$('Y').value,Z=+$('Z').value,pz=S.pinZ,oz=pz+Z,iz=S.real?pz-f:pz+f;
+ const near=(a,b)=>Math.abs(a-b)<14;
+ if(near(X,sx(oz))&&near(Yp,sy(Y)))drag='obj';else if(near(X,sx(pz))&&Math.abs(Yp-sy(0))<30)drag='pin';else if(near(X,sx(iz)))drag='plane';else if(near(X,sx(oz)))drag='obj';
+ if(drag)cv.setPointerCapture(e.pointerId);});
+cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect(),X=(e.clientX-r.left)*W/r.width,Yp=(e.clientY-r.top)*Hh/r.height;
+ const pz=S.pinZ;
+ if(!drag){const f=+$('f').value,Y=+$('Y').value,Z=+$('Z').value,oz=pz+Z,iz=S.real?pz-f:pz+f;cv.style.cursor=(Math.abs(X-sx(oz))<14||Math.abs(X-sx(pz))<14||Math.abs(X-sx(iz))<14)?'grab':'default';return;}
+ if(drag==='obj'){const z=Math.round(wx(X)-pz),y=Math.round(wy(Yp));$('Z').value=Math.max(20,Math.min(400,z));$('Y').value=Math.max(-60,Math.min(60,y));}
+ if(drag==='pin'){const oz=pz+ +$('Z').value;let np=Math.round(wx(X));np=Math.max(-60,Math.min(oz-20,np));S.pinZ=np;$('Z').value=Math.min(400,oz-np);}
+ if(drag==='plane'){const v=Math.round(Math.abs(wx(X)-pz));$('f').value=Math.max(5,Math.min(80,v));}
+ draw1();});
+cv.addEventListener('pointerup',()=>drag=null);
+['f','Y','Z','k','d','ko2'].forEach(i=>$(i).oninput=draw1);
+function tog(a,b,key,val){$(a).onclick=()=>{S[key]=val;$(a).classList.add('on');$(b).classList.remove('on');draw1();};}
+tog('bReal','bVirt','real',true);tog('bVirt','bReal','real',false);tog('bOrtho','bPersp','ortho',true);tog('bPersp','bOrtho','ortho',false);
+// ---------- Section 2
+function draw2(){const a=+$('a').value,Hs=+$('H').value,m0=+$('m0').value;$('ao').value=a;$('Ho').value=Hs;$('m0o').value=m0;
+ const y=S.y||0,m=-a*y+m0;const inside=m>=0&&m<Hs;
+ $('calc2').innerHTML=`m = −a·y + m₀\n  = −${a} · ${fmt(y,3)} + ${m0}\n  = ${fmt(-a*y,1)} + ${m0} = <b>${fmt(m,1)}</b>\n${inside?'→ riga '+Math.round(m)+' del sensore (0 = in alto)':'<span style="color:#d23c3c">→ fuori dal sensore (0…'+(Hs-1)+'): l\'oggetto non è inquadrato</span>'}\n\nSensore alto ${Hs} px = ${fmt(Hs/a,2)} mm`;
+ const c=$('sensor').getContext('2d'),w=360,h=300;c.clearRect(0,0,w,h);
+ const top=20,bot=h-20,X0=110,X1=250;c.fillStyle='#eef2f7';c.fillRect(X0,top,X1-X0,bot-top);c.strokeStyle='#888';c.strokeRect(X0,top,X1-X0,bot-top);
+ const py=v=>top+(v/Hs)*(bot-top);
+ c.strokeStyle='#2a6fdb';c.setLineDash([4,3]);c.beginPath();c.moveTo(X0-20,py(m0));c.lineTo(X1+20,py(m0));c.stroke();c.setLineDash([]);
+ c.fillStyle='#2a6fdb';c.font='12px sans-serif';c.fillText('m₀ (asse ottico)',X1+4,py(m0)-4);
+ c.fillStyle='#555';c.fillText('m = 0',X0-50,top+4);c.fillText('m = '+Hs,X0-62,bot+4);
+ const mm=Math.max(-10,Math.min(Hs+10,m));c.fillStyle=inside?'#d9622b':'#d23c3c';c.beginPath();c.arc((X0+X1)/2,py(mm),7,0,7);c.fill();c.fillText('m = '+fmt(m,0),(X0+X1)/2+12,py(mm)+4);
+}
+['a','H','m0'].forEach(i=>$(i).oninput=draw2);
+// ---------- Section 3
+const fc=$('front'),fx=fc.getContext('2d');let fOrtho=false;
+$('fPersp').onclick=()=>{fOrtho=false;$('fPersp').classList.add('on');$('fOrtho').classList.remove('on');draw3();};
+$('fOrtho').onclick=()=>{fOrtho=true;$('fOrtho').classList.add('on');$('fPersp').classList.remove('on');draw3();};
+function draw3(){const f=+$('ff').value,X=+$('cx').value,Y=+$('cy').value,Z=+$('cz').value,s=+$('cs').value,h=+$('ch').value;
+ ['ff','cx','cy','cz','cs','ch'].forEach(i=>$(i+'o').value=$(i).value);
+ const W3=fc.width,H3=fc.height,sc=W3*0.45; // image plane half-width = 1 unit -> sc px
+ const kO=f/5; // orthographic scale chosen equal to perspective at Z=5
+ const P=(X,Y,Z)=>fOrtho?[kO*X,kO*Y]:[f*X/Z,f*Y/Z];
+ const S2=([x,y])=>[W3/2+x*sc,H3/2-y*sc];
+ fx.clearRect(0,0,W3,H3);fx.fillStyle='#f3f7fb';fx.fillRect(0,0,W3,H3);
+ // horizon / axes
+ fx.strokeStyle='#ddd';fx.beginPath();fx.moveTo(0,H3/2);fx.lineTo(W3,H3/2);fx.moveTo(W3/2,0);fx.lineTo(W3/2,H3);fx.stroke();
+ // rails
+ const rw=0.75;fx.strokeStyle='#8a6d3b';fx.lineWidth=2;
+ [-rw,rw].forEach(xr=>{fx.beginPath();let first=true;for(let z=1;z<=400;z*=1.05){const p=S2(P(xr,-h,z));if(first){fx.moveTo(...p);first=false}else fx.lineTo(...p);}fx.stroke();});
+ // sleepers
+ fx.lineWidth=1;for(let z=1.5;z<120;z+=1.5){const a=S2(P(-rw-0.2,-h,z)),b=S2(P(rw+0.2,-h,z));fx.strokeStyle='rgba(120,90,50,.5)';fx.beginPath();fx.moveTo(...a);fx.lineTo(...b);fx.stroke();}
+ if(!fOrtho){const v=S2([0,0]);fx.fillStyle='#d23c3c';fx.beginPath();fx.arc(v[0],v[1],5,0,7);fx.fill();fx.font='12px sans-serif';fx.fillText('punto di fuga (0,0)',v[0]+8,v[1]-8);}
+ // cube
+ const V=[];for(const dx of[0,1])for(const dy of[0,1])for(const dz of[0,1])V.push([X+dx*s-s/2,Y+dy*s,Z+dz*s]);
+ const E=[[0,1],[2,3],[4,5],[6,7],[0,2],[1,3],[4,6],[5,7],[0,4],[1,5],[2,6],[3,7]];
+ fx.lineWidth=2;E.forEach(([a,b])=>{const back=V[a][2]>Z&&V[b][2]>Z;fx.strokeStyle=back?'rgba(42,111,219,.45)':'#2a6fdb';fx.beginPath();fx.moveTo(...S2(P(...V[a])));fx.lineTo(...S2(P(...V[b])));fx.stroke();});
+ // frame
+ fx.strokeStyle='#999';fx.strokeRect(0.5,0.5,W3-1,H3-1);
+ const pf=P(X+s/2,Y+s,Z),pb=P(X+s/2,Y+s,Z+s);const hf=fOrtho?kO*s:f*s/Z,hb=fOrtho?kO*s:f*s/(Z+s);
+ $('calc3').innerHTML=fOrtho?`<b>Ortografica</b> (k = f/5 = ${fmt(kO,3)})\nlato faccia davanti = k·s = ${fmt(hf,3)}\nlato faccia dietro  = k·s = ${fmt(hb,3)}\n→ uguali: nessuna convergenza, niente punto di fuga`:
+ `Spigolo in alto a destra, faccia davanti:\n x = f·X/Z = ${f}·${fmt(X+s/2)}/${fmt(Z)} = <b>${fmt(pf[0],3)}</b>\n y = f·Y/Z = ${f}·${fmt(Y+s)}/${fmt(Z)} = <b>${fmt(pf[1],3)}</b>\nLato faccia davanti: f·s/Z = ${fmt(hf,3)}\nLato faccia dietro: f·s/(Z+s) = ${fmt(hb,3)}\nRapporto dietro/davanti = Z/(Z+s) = ${fmt(Z/(Z+s),3)}\n\nBinario destro (X=${rw}, Y=−${h}):\n Z=5 → (${fmt(f*rw/5,3)}, ${fmt(-f*h/5,3)})\n Z=50 → (${fmt(f*rw/50,3)}, ${fmt(-f*h/50,3)})\n Z→∞ → (0, 0)`;
+}
+['ff','cx','cy','cz','cs','ch'].forEach(i=>$(i).oninput=draw3);
+draw1();draw3();
+</script>
+</body></html>

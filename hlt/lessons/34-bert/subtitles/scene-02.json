@@ -1,0 +1,803 @@
+{
+  "duration": 52.173,
+  "segments": [
+    {
+      "start": 0.729,
+      "end": 1.569,
+      "text": "Il problema è questo.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.729,
+          "end": 0.809
+        },
+        {
+          "text": "problema",
+          "start": 0.829,
+          "end": 1.149
+        },
+        {
+          "text": "è",
+          "start": 1.189,
+          "end": 1.229
+        },
+        {
+          "text": "questo.",
+          "start": 1.249,
+          "end": 1.569
+        }
+      ]
+    },
+    {
+      "start": 2.069,
+      "end": 6.41,
+      "text": "Se il modello vede tutta la frase, chiedergli la parola dopo è come dare il",
+      "words": [
+        {
+          "text": "Se",
+          "start": 2.069,
+          "end": 2.129
+        },
+        {
+          "text": "il",
+          "start": 2.169,
+          "end": 2.229
+        },
+        {
+          "text": "modello",
+          "start": 2.249,
+          "end": 2.529
+        },
+        {
+          "text": "vede",
+          "start": 2.589,
+          "end": 2.769
+        },
+        {
+          "text": "tutta",
+          "start": 2.869,
+          "end": 3.129
+        },
+        {
+          "text": "la",
+          "start": 3.169,
+          "end": 3.229
+        },
+        {
+          "text": "frase,",
+          "start": 3.269,
+          "end": 3.67
+        },
+        {
+          "text": "chiedergli",
+          "start": 4.11,
+          "end": 4.51
+        },
+        {
+          "text": "la",
+          "start": 4.57,
+          "end": 4.61
+        },
+        {
+          "text": "parola",
+          "start": 4.67,
+          "end": 4.95
+        },
+        {
+          "text": "dopo",
+          "start": 4.99,
+          "end": 5.29
+        },
+        {
+          "text": "è",
+          "start": 5.69,
+          "end": 5.73
+        },
+        {
+          "text": "come",
+          "start": 5.81,
+          "end": 6.01
+        },
+        {
+          "text": "dare",
+          "start": 6.15,
+          "end": 6.31
+        },
+        {
+          "text": "il",
+          "start": 6.33,
+          "end": 6.41
+        }
+      ]
+    },
+    {
+      "start": 6.47,
+      "end": 8.51,
+      "text": "compito con le soluzioni sul retro.",
+      "words": [
+        {
+          "text": "compito",
+          "start": 6.47,
+          "end": 6.99
+        },
+        {
+          "text": "con",
+          "start": 7.19,
+          "end": 7.33
+        },
+        {
+          "text": "le",
+          "start": 7.37,
+          "end": 7.43
+        },
+        {
+          "text": "soluzioni",
+          "start": 7.49,
+          "end": 7.95
+        },
+        {
+          "text": "sul",
+          "start": 8.01,
+          "end": 8.15
+        },
+        {
+          "text": "retro.",
+          "start": 8.21,
+          "end": 8.51
+        }
+      ]
+    },
+    {
+      "start": 9.19,
+      "end": 12.17,
+      "text": "Allora si cambia gioco: si cancella una parola in mezzo,",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 9.19,
+          "end": 9.43
+        },
+        {
+          "text": "si",
+          "start": 9.47,
+          "end": 9.53
+        },
+        {
+          "text": "cambia",
+          "start": 9.57,
+          "end": 9.77
+        },
+        {
+          "text": "gioco:",
+          "start": 9.83,
+          "end": 10.11
+        },
+        {
+          "text": "si",
+          "start": 10.57,
+          "end": 10.63
+        },
+        {
+          "text": "cancella",
+          "start": 10.69,
+          "end": 11.21
+        },
+        {
+          "text": "una",
+          "start": 11.27,
+          "end": 11.37
+        },
+        {
+          "text": "parola",
+          "start": 11.41,
+          "end": 11.67
+        },
+        {
+          "text": "in",
+          "start": 11.71,
+          "end": 11.77
+        },
+        {
+          "text": "mezzo,",
+          "start": 11.81,
+          "end": 12.17
+        }
+      ]
+    },
+    {
+      "start": 12.53,
+      "end": 14.53,
+      "text": "e si chiede di indovinarla dalle due parti.",
+      "words": [
+        {
+          "text": "e",
+          "start": 12.53,
+          "end": 12.57
+        },
+        {
+          "text": "si",
+          "start": 12.63,
+          "end": 12.73
+        },
+        {
+          "text": "chiede",
+          "start": 12.77,
+          "end": 13.01
+        },
+        {
+          "text": "di",
+          "start": 13.07,
+          "end": 13.13
+        },
+        {
+          "text": "indovinarla",
+          "start": 13.15,
+          "end": 13.77
+        },
+        {
+          "text": "dalle",
+          "start": 13.83,
+          "end": 14.01
+        },
+        {
+          "text": "due",
+          "start": 14.05,
+          "end": 14.17
+        },
+        {
+          "text": "parti.",
+          "start": 14.19,
+          "end": 14.53
+        }
+      ]
+    },
+    {
+      "start": 15.07,
+      "end": 16.91,
+      "text": "È l'esercizio che facevi a lingua straniera.",
+      "words": [
+        {
+          "text": "È",
+          "start": 15.07,
+          "end": 15.11
+        },
+        {
+          "text": "l'esercizio",
+          "start": 15.21,
+          "end": 15.71
+        },
+        {
+          "text": "che",
+          "start": 15.73,
+          "end": 15.81
+        },
+        {
+          "text": "facevi",
+          "start": 15.85,
+          "end": 16.11
+        },
+        {
+          "text": "a",
+          "start": 16.13,
+          "end": 16.19
+        },
+        {
+          "text": "lingua",
+          "start": 16.23,
+          "end": 16.43
+        },
+        {
+          "text": "straniera.",
+          "start": 16.47,
+          "end": 16.91
+        }
+      ]
+    },
+    {
+      "start": 17.71,
+      "end": 18.95,
+      "text": "I dettagli sono da sapere.",
+      "words": [
+        {
+          "text": "I",
+          "start": 17.71,
+          "end": 17.75
+        },
+        {
+          "text": "dettagli",
+          "start": 17.77,
+          "end": 18.13
+        },
+        {
+          "text": "sono",
+          "start": 18.29,
+          "end": 18.47
+        },
+        {
+          "text": "da",
+          "start": 18.51,
+          "end": 18.57
+        },
+        {
+          "text": "sapere.",
+          "start": 18.61,
+          "end": 18.95
+        }
+      ]
+    },
+    {
+      "start": 19.511,
+      "end": 21.511,
+      "text": "Si sceglie il quindici per cento dei token.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 19.511,
+          "end": 19.571
+        },
+        {
+          "text": "sceglie",
+          "start": 19.611,
+          "end": 19.911
+        },
+        {
+          "text": "il",
+          "start": 19.931,
+          "end": 20.011
+        },
+        {
+          "text": "quindici",
+          "start": 20.071,
+          "end": 20.511
+        },
+        {
+          "text": "per",
+          "start": 20.571,
+          "end": 20.691
+        },
+        {
+          "text": "cento",
+          "start": 20.731,
+          "end": 20.971
+        },
+        {
+          "text": "dei",
+          "start": 21.011,
+          "end": 21.151
+        },
+        {
+          "text": "token.",
+          "start": 21.171,
+          "end": 21.511
+        }
+      ]
+    },
+    {
+      "start": 22.171,
+      "end": 25.211,
+      "text": "Di questi, otto su dieci diventano il simbolo mask.",
+      "words": [
+        {
+          "text": "Di",
+          "start": 22.171,
+          "end": 22.231
+        },
+        {
+          "text": "questi,",
+          "start": 22.291,
+          "end": 22.731
+        },
+        {
+          "text": "otto",
+          "start": 23.071,
+          "end": 23.291
+        },
+        {
+          "text": "su",
+          "start": 23.331,
+          "end": 23.391
+        },
+        {
+          "text": "dieci",
+          "start": 23.491,
+          "end": 23.751
+        },
+        {
+          "text": "diventano",
+          "start": 23.811,
+          "end": 24.191
+        },
+        {
+          "text": "il",
+          "start": 24.211,
+          "end": 24.271
+        },
+        {
+          "text": "simbolo",
+          "start": 24.311,
+          "end": 24.651
+        },
+        {
+          "text": "mask.",
+          "start": 24.871,
+          "end": 25.211
+        }
+      ]
+    },
+    {
+      "start": 25.991,
+      "end": 27.991,
+      "text": "Uno su dieci diventa una parola a caso.",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 25.991,
+          "end": 26.131
+        },
+        {
+          "text": "su",
+          "start": 26.171,
+          "end": 26.231
+        },
+        {
+          "text": "dieci",
+          "start": 26.311,
+          "end": 26.671
+        },
+        {
+          "text": "diventa",
+          "start": 26.831,
+          "end": 27.131
+        },
+        {
+          "text": "una",
+          "start": 27.191,
+          "end": 27.271
+        },
+        {
+          "text": "parola",
+          "start": 27.311,
+          "end": 27.551
+        },
+        {
+          "text": "a",
+          "start": 27.591,
+          "end": 27.631
+        },
+        {
+          "text": "caso.",
+          "start": 27.671,
+          "end": 27.991
+        }
+      ]
+    },
+    {
+      "start": 28.611,
+      "end": 30.031,
+      "text": "Uno su dieci resta com'è,",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 28.611,
+          "end": 28.791
+        },
+        {
+          "text": "su",
+          "start": 28.831,
+          "end": 28.911
+        },
+        {
+          "text": "dieci",
+          "start": 28.991,
+          "end": 29.351
+        },
+        {
+          "text": "resta",
+          "start": 29.591,
+          "end": 29.791
+        },
+        {
+          "text": "com'è,",
+          "start": 29.851,
+          "end": 30.031
+        }
+      ]
+    },
+    {
+      "start": 30.651,
+      "end": 32.571,
+      "text": "ma il modello deve predirlo lo stesso.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 30.651,
+          "end": 30.711
+        },
+        {
+          "text": "il",
+          "start": 30.771,
+          "end": 30.831
+        },
+        {
+          "text": "modello",
+          "start": 30.851,
+          "end": 31.231
+        },
+        {
+          "text": "deve",
+          "start": 31.391,
+          "end": 31.571
+        },
+        {
+          "text": "predirlo",
+          "start": 31.631,
+          "end": 32.031
+        },
+        {
+          "text": "lo",
+          "start": 32.091,
+          "end": 32.151
+        },
+        {
+          "text": "stesso.",
+          "start": 32.191,
+          "end": 32.571
+        }
+      ]
+    },
+    {
+      "start": 33.751,
+      "end": 35.212,
+      "text": "Perché questa complicazione?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 33.751,
+          "end": 33.971
+        },
+        {
+          "text": "questa",
+          "start": 34.051,
+          "end": 34.271
+        },
+        {
+          "text": "complicazione?",
+          "start": 34.351,
+          "end": 35.212
+        }
+      ]
+    },
+    {
+      "start": 35.872,
+      "end": 38.972,
+      "text": "Perché mask, nell'uso vero, non compare mai.",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 35.872,
+          "end": 36.112
+        },
+        {
+          "text": "mask,",
+          "start": 36.232,
+          "end": 36.612
+        },
+        {
+          "text": "nell'uso",
+          "start": 37.032,
+          "end": 37.392
+        },
+        {
+          "text": "vero,",
+          "start": 37.452,
+          "end": 37.772
+        },
+        {
+          "text": "non",
+          "start": 38.112,
+          "end": 38.232
+        },
+        {
+          "text": "compare",
+          "start": 38.252,
+          "end": 38.592
+        },
+        {
+          "text": "mai.",
+          "start": 38.692,
+          "end": 38.972
+        }
+      ]
+    },
+    {
+      "start": 39.592,
+      "end": 42.252,
+      "text": "Così il modello non può rilassarsi sui token normali:",
+      "words": [
+        {
+          "text": "Così",
+          "start": 39.592,
+          "end": 39.792
+        },
+        {
+          "text": "il",
+          "start": 39.832,
+          "end": 39.892
+        },
+        {
+          "text": "modello",
+          "start": 39.912,
+          "end": 40.272
+        },
+        {
+          "text": "non",
+          "start": 40.472,
+          "end": 40.592
+        },
+        {
+          "text": "può",
+          "start": 40.632,
+          "end": 40.712
+        },
+        {
+          "text": "rilassarsi",
+          "start": 40.812,
+          "end": 41.332
+        },
+        {
+          "text": "sui",
+          "start": 41.372,
+          "end": 41.512
+        },
+        {
+          "text": "token",
+          "start": 41.532,
+          "end": 41.772
+        },
+        {
+          "text": "normali:",
+          "start": 41.812,
+          "end": 42.252
+        }
+      ]
+    },
+    {
+      "start": 42.672,
+      "end": 44.132,
+      "text": "ognuno potrebbe essere sbagliato.",
+      "words": [
+        {
+          "text": "ognuno",
+          "start": 42.672,
+          "end": 43.072
+        },
+        {
+          "text": "potrebbe",
+          "start": 43.112,
+          "end": 43.412
+        },
+        {
+          "text": "essere",
+          "start": 43.452,
+          "end": 43.652
+        },
+        {
+          "text": "sbagliato.",
+          "start": 43.692,
+          "end": 44.132
+        }
+      ]
+    },
+    {
+      "start": 44.972,
+      "end": 46.212,
+      "text": "E attento alla trappola del nome.",
+      "words": [
+        {
+          "text": "E",
+          "start": 44.972,
+          "end": 45.012
+        },
+        {
+          "text": "attento",
+          "start": 45.072,
+          "end": 45.352
+        },
+        {
+          "text": "alla",
+          "start": 45.372,
+          "end": 45.492
+        },
+        {
+          "text": "trappola",
+          "start": 45.532,
+          "end": 45.832
+        },
+        {
+          "text": "del",
+          "start": 45.852,
+          "end": 45.972
+        },
+        {
+          "text": "nome.",
+          "start": 46.012,
+          "end": 46.212
+        }
+      ]
+    },
+    {
+      "start": 46.752,
+      "end": 48.912,
+      "text": "Masked vuol dire parole nascoste.",
+      "words": [
+        {
+          "text": "Masked",
+          "start": 46.752,
+          "end": 47.172
+        },
+        {
+          "text": "vuol",
+          "start": 47.512,
+          "end": 47.632
+        },
+        {
+          "text": "dire",
+          "start": 47.652,
+          "end": 47.832
+        },
+        {
+          "text": "parole",
+          "start": 47.972,
+          "end": 48.352
+        },
+        {
+          "text": "nascoste.",
+          "start": 48.392,
+          "end": 48.912
+        }
+      ]
+    },
+    {
+      "start": 49.512,
+      "end": 51.673,
+      "text": "La maschera causale, qui, non c'è proprio.",
+      "words": [
+        {
+          "text": "La",
+          "start": 49.512,
+          "end": 49.572
+        },
+        {
+          "text": "maschera",
+          "start": 49.612,
+          "end": 49.972
+        },
+        {
+          "text": "causale,",
+          "start": 50.012,
+          "end": 50.513
+        },
+        {
+          "text": "qui,",
+          "start": 50.573,
+          "end": 50.713
+        },
+        {
+          "text": "non",
+          "start": 51.073,
+          "end": 51.193
+        },
+        {
+          "text": "c'è",
+          "start": 51.213,
+          "end": 51.313
+        },
+        {
+          "text": "proprio.",
+          "start": 51.373,
+          "end": 51.673
+        }
+      ]
+    }
+  ]
+}

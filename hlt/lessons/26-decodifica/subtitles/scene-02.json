@@ -1,0 +1,774 @@
+{
+  "duration": 52.591,
+  "segments": [
+    {
+      "start": 1.264,
+      "end": 3.724,
+      "text": "Primo rimedio: tenere aperte più strade.",
+      "words": [
+        {
+          "text": "Primo",
+          "start": 1.264,
+          "end": 1.484
+        },
+        {
+          "text": "rimedio:",
+          "start": 1.524,
+          "end": 1.864
+        },
+        {
+          "text": "tenere",
+          "start": 2.424,
+          "end": 2.684
+        },
+        {
+          "text": "aperte",
+          "start": 2.704,
+          "end": 3.064
+        },
+        {
+          "text": "più",
+          "start": 3.164,
+          "end": 3.284
+        },
+        {
+          "text": "strade.",
+          "start": 3.344,
+          "end": 3.724
+        }
+      ]
+    },
+    {
+      "start": 4.464,
+      "end": 7.065,
+      "text": "La beam search, a ogni passo, conserva le k",
+      "words": [
+        {
+          "text": "La",
+          "start": 4.464,
+          "end": 4.524
+        },
+        {
+          "text": "beam",
+          "start": 4.604,
+          "end": 4.744
+        },
+        {
+          "text": "search,",
+          "start": 4.864,
+          "end": 5.225
+        },
+        {
+          "text": "a",
+          "start": 5.545,
+          "end": 5.585
+        },
+        {
+          "text": "ogni",
+          "start": 5.625,
+          "end": 5.765
+        },
+        {
+          "text": "passo,",
+          "start": 5.825,
+          "end": 6.165
+        },
+        {
+          "text": "conserva",
+          "start": 6.365,
+          "end": 6.745
+        },
+        {
+          "text": "le",
+          "start": 6.825,
+          "end": 6.905
+        },
+        {
+          "text": "k",
+          "start": 7.025,
+          "end": 7.065
+        }
+      ]
+    },
+    {
+      "start": 7.645,
+      "end": 8.965,
+      "text": "sequenze parziali migliori.",
+      "words": [
+        {
+          "text": "sequenze",
+          "start": 7.645,
+          "end": 8.085
+        },
+        {
+          "text": "parziali",
+          "start": 8.125,
+          "end": 8.525
+        },
+        {
+          "text": "migliori.",
+          "start": 8.565,
+          "end": 8.965
+        }
+      ]
+    },
+    {
+      "start": 9.625,
+      "end": 12.505,
+      "text": "Con k uguale due tiene vive sia yes che ok,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 9.625,
+          "end": 9.745
+        },
+        {
+          "text": "k",
+          "start": 9.805,
+          "end": 9.845
+        },
+        {
+          "text": "uguale",
+          "start": 10.065,
+          "end": 10.305
+        },
+        {
+          "text": "due",
+          "start": 10.345,
+          "end": 10.525
+        },
+        {
+          "text": "tiene",
+          "start": 10.705,
+          "end": 10.885
+        },
+        {
+          "text": "vive",
+          "start": 10.925,
+          "end": 11.105
+        },
+        {
+          "text": "sia",
+          "start": 11.205,
+          "end": 11.385
+        },
+        {
+          "text": "yes",
+          "start": 11.565,
+          "end": 11.885
+        },
+        {
+          "text": "che",
+          "start": 12.205,
+          "end": 12.285
+        },
+        {
+          "text": "ok,",
+          "start": 12.385,
+          "end": 12.505
+        }
+      ]
+    },
+    {
+      "start": 13.206,
+      "end": 15.346,
+      "text": "e alla fine scopre che la seconda era migliore.",
+      "words": [
+        {
+          "text": "e",
+          "start": 13.206,
+          "end": 13.246
+        },
+        {
+          "text": "alla",
+          "start": 13.266,
+          "end": 13.386
+        },
+        {
+          "text": "fine",
+          "start": 13.406,
+          "end": 13.586
+        },
+        {
+          "text": "scopre",
+          "start": 13.626,
+          "end": 13.906
+        },
+        {
+          "text": "che",
+          "start": 13.966,
+          "end": 14.046
+        },
+        {
+          "text": "la",
+          "start": 14.106,
+          "end": 14.166
+        },
+        {
+          "text": "seconda",
+          "start": 14.226,
+          "end": 14.666
+        },
+        {
+          "text": "era",
+          "start": 14.826,
+          "end": 14.946
+        },
+        {
+          "text": "migliore.",
+          "start": 14.986,
+          "end": 15.346
+        }
+      ]
+    },
+    {
+      "start": 16.206,
+      "end": 19.006,
+      "text": "È ottima per tradurre, dove la risposta giusta è quasi una.",
+      "words": [
+        {
+          "text": "È",
+          "start": 16.206,
+          "end": 16.246
+        },
+        {
+          "text": "ottima",
+          "start": 16.306,
+          "end": 16.566
+        },
+        {
+          "text": "per",
+          "start": 16.626,
+          "end": 16.726
+        },
+        {
+          "text": "tradurre,",
+          "start": 16.766,
+          "end": 17.206
+        },
+        {
+          "text": "dove",
+          "start": 17.426,
+          "end": 17.566
+        },
+        {
+          "text": "la",
+          "start": 17.606,
+          "end": 17.646
+        },
+        {
+          "text": "risposta",
+          "start": 17.686,
+          "end": 18.046
+        },
+        {
+          "text": "giusta",
+          "start": 18.106,
+          "end": 18.326
+        },
+        {
+          "text": "è",
+          "start": 18.366,
+          "end": 18.406
+        },
+        {
+          "text": "quasi",
+          "start": 18.446,
+          "end": 18.706
+        },
+        {
+          "text": "una.",
+          "start": 18.826,
+          "end": 19.006
+        }
+      ]
+    },
+    {
+      "start": 19.746,
+      "end": 21.807,
+      "text": "Per conversare produce testo noioso.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 19.746,
+          "end": 19.866
+        },
+        {
+          "text": "conversare",
+          "start": 19.906,
+          "end": 20.567
+        },
+        {
+          "text": "produce",
+          "start": 20.747,
+          "end": 21.087
+        },
+        {
+          "text": "testo",
+          "start": 21.147,
+          "end": 21.367
+        },
+        {
+          "text": "noioso.",
+          "start": 21.427,
+          "end": 21.807
+        }
+      ]
+    },
+    {
+      "start": 23.007,
+      "end": 25.587,
+      "text": "Secondo rimedio: tirare un dado truccato.",
+      "words": [
+        {
+          "text": "Secondo",
+          "start": 23.007,
+          "end": 23.347
+        },
+        {
+          "text": "rimedio:",
+          "start": 23.367,
+          "end": 23.707
+        },
+        {
+          "text": "tirare",
+          "start": 24.287,
+          "end": 24.587
+        },
+        {
+          "text": "un",
+          "start": 24.727,
+          "end": 24.827
+        },
+        {
+          "text": "dado",
+          "start": 24.887,
+          "end": 25.067
+        },
+        {
+          "text": "truccato.",
+          "start": 25.107,
+          "end": 25.587
+        }
+      ]
+    },
+    {
+      "start": 26.507,
+      "end": 29.208,
+      "text": "Dividi un segmento in pezzi lunghi quanto le probabilità,",
+      "words": [
+        {
+          "text": "Dividi",
+          "start": 26.507,
+          "end": 26.787
+        },
+        {
+          "text": "un",
+          "start": 26.847,
+          "end": 26.907
+        },
+        {
+          "text": "segmento",
+          "start": 26.967,
+          "end": 27.487
+        },
+        {
+          "text": "in",
+          "start": 27.567,
+          "end": 27.627
+        },
+        {
+          "text": "pezzi",
+          "start": 27.667,
+          "end": 27.947
+        },
+        {
+          "text": "lunghi",
+          "start": 28.027,
+          "end": 28.288
+        },
+        {
+          "text": "quanto",
+          "start": 28.328,
+          "end": 28.588
+        },
+        {
+          "text": "le",
+          "start": 28.648,
+          "end": 28.688
+        },
+        {
+          "text": "probabilità,",
+          "start": 28.708,
+          "end": 29.208
+        }
+      ]
+    },
+    {
+      "start": 29.848,
+      "end": 32.108,
+      "text": "estrai un numero a caso, e vedi dove cade.",
+      "words": [
+        {
+          "text": "estrai",
+          "start": 29.848,
+          "end": 30.188
+        },
+        {
+          "text": "un",
+          "start": 30.308,
+          "end": 30.388
+        },
+        {
+          "text": "numero",
+          "start": 30.428,
+          "end": 30.648
+        },
+        {
+          "text": "a",
+          "start": 30.688,
+          "end": 30.728
+        },
+        {
+          "text": "caso,",
+          "start": 30.748,
+          "end": 31.088
+        },
+        {
+          "text": "e",
+          "start": 31.368,
+          "end": 31.408
+        },
+        {
+          "text": "vedi",
+          "start": 31.428,
+          "end": 31.608
+        },
+        {
+          "text": "dove",
+          "start": 31.648,
+          "end": 31.788
+        },
+        {
+          "text": "cade.",
+          "start": 31.828,
+          "end": 32.108
+        }
+      ]
+    },
+    {
+      "start": 32.868,
+      "end": 34.308,
+      "text": "Zero ottantuno cade in your.",
+      "words": [
+        {
+          "text": "Zero",
+          "start": 32.868,
+          "end": 33.048
+        },
+        {
+          "text": "ottantuno",
+          "start": 33.068,
+          "end": 33.508
+        },
+        {
+          "text": "cade",
+          "start": 33.708,
+          "end": 33.888
+        },
+        {
+          "text": "in",
+          "start": 33.928,
+          "end": 33.968
+        },
+        {
+          "text": "your.",
+          "start": 34.048,
+          "end": 34.308
+        }
+      ]
+    },
+    {
+      "start": 35.528,
+      "end": 37.189,
+      "text": "Lo faceva già Shannon nel quarantotto.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 35.528,
+          "end": 35.588
+        },
+        {
+          "text": "faceva",
+          "start": 35.628,
+          "end": 35.869
+        },
+        {
+          "text": "già",
+          "start": 35.929,
+          "end": 35.989
+        },
+        {
+          "text": "Shannon",
+          "start": 36.049,
+          "end": 36.449
+        },
+        {
+          "text": "nel",
+          "start": 36.489,
+          "end": 36.609
+        },
+        {
+          "text": "quarantotto.",
+          "start": 36.629,
+          "end": 37.189
+        }
+      ]
+    },
+    {
+      "start": 38.069,
+      "end": 39.469,
+      "text": "Ma c'è una trappola nella coda.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 38.069,
+          "end": 38.129
+        },
+        {
+          "text": "c'è",
+          "start": 38.189,
+          "end": 38.309
+        },
+        {
+          "text": "una",
+          "start": 38.349,
+          "end": 38.449
+        },
+        {
+          "text": "trappola",
+          "start": 38.509,
+          "end": 38.889
+        },
+        {
+          "text": "nella",
+          "start": 38.949,
+          "end": 39.129
+        },
+        {
+          "text": "coda.",
+          "start": 39.189,
+          "end": 39.469
+        }
+      ]
+    },
+    {
+      "start": 40.189,
+      "end": 42.689,
+      "text": "Ogni token assurdo ha una probabilità ridicola.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 40.189,
+          "end": 40.329
+        },
+        {
+          "text": "token",
+          "start": 40.389,
+          "end": 40.649
+        },
+        {
+          "text": "assurdo",
+          "start": 40.709,
+          "end": 41.329
+        },
+        {
+          "text": "ha",
+          "start": 41.549,
+          "end": 41.589
+        },
+        {
+          "text": "una",
+          "start": 41.629,
+          "end": 41.729
+        },
+        {
+          "text": "probabilità",
+          "start": 41.769,
+          "end": 42.209
+        },
+        {
+          "text": "ridicola.",
+          "start": 42.249,
+          "end": 42.689
+        }
+      ]
+    },
+    {
+      "start": 43.249,
+      "end": 46.51,
+      "text": "Però sono diecimila, e insieme fanno il trenta per cento.",
+      "words": [
+        {
+          "text": "Però",
+          "start": 43.249,
+          "end": 43.39
+        },
+        {
+          "text": "sono",
+          "start": 43.45,
+          "end": 43.61
+        },
+        {
+          "text": "diecimila,",
+          "start": 43.65,
+          "end": 44.19
+        },
+        {
+          "text": "e",
+          "start": 44.65,
+          "end": 44.69
+        },
+        {
+          "text": "insieme",
+          "start": 44.71,
+          "end": 44.99
+        },
+        {
+          "text": "fanno",
+          "start": 45.03,
+          "end": 45.25
+        },
+        {
+          "text": "il",
+          "start": 45.29,
+          "end": 45.35
+        },
+        {
+          "text": "trenta",
+          "start": 45.43,
+          "end": 45.87
+        },
+        {
+          "text": "per",
+          "start": 45.91,
+          "end": 46.05
+        },
+        {
+          "text": "cento.",
+          "start": 46.13,
+          "end": 46.51
+        }
+      ]
+    },
+    {
+      "start": 47.19,
+      "end": 50.51,
+      "text": "Tre volte su dieci ne esce uno strano, e da lì il testo deraglia.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 47.19,
+          "end": 47.35
+        },
+        {
+          "text": "volte",
+          "start": 47.39,
+          "end": 47.63
+        },
+        {
+          "text": "su",
+          "start": 47.67,
+          "end": 47.75
+        },
+        {
+          "text": "dieci",
+          "start": 47.79,
+          "end": 48.11
+        },
+        {
+          "text": "ne",
+          "start": 48.25,
+          "end": 48.31
+        },
+        {
+          "text": "esce",
+          "start": 48.35,
+          "end": 48.51
+        },
+        {
+          "text": "uno",
+          "start": 48.57,
+          "end": 48.67
+        },
+        {
+          "text": "strano,",
+          "start": 48.71,
+          "end": 49.05
+        },
+        {
+          "text": "e",
+          "start": 49.31,
+          "end": 49.35
+        },
+        {
+          "text": "da",
+          "start": 49.37,
+          "end": 49.43
+        },
+        {
+          "text": "lì",
+          "start": 49.49,
+          "end": 49.55
+        },
+        {
+          "text": "il",
+          "start": 49.77,
+          "end": 49.85
+        },
+        {
+          "text": "testo",
+          "start": 49.89,
+          "end": 50.11
+        },
+        {
+          "text": "deraglia.",
+          "start": 50.15,
+          "end": 50.51
+        }
+      ]
+    },
+    {
+      "start": 51.171,
+      "end": 52.091,
+      "text": "Serve una via di mezzo.",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 51.171,
+          "end": 51.371
+        },
+        {
+          "text": "una",
+          "start": 51.431,
+          "end": 51.531
+        },
+        {
+          "text": "via",
+          "start": 51.571,
+          "end": 51.671
+        },
+        {
+          "text": "di",
+          "start": 51.711,
+          "end": 51.771
+        },
+        {
+          "text": "mezzo.",
+          "start": 51.811,
+          "end": 52.091
+        }
+      ]
+    }
+  ]
+}

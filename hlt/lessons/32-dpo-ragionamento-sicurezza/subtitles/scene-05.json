@@ -1,0 +1,704 @@
+{
+  "duration": 57.278,
+  "segments": [
+    {
+      "start": 0.275,
+      "end": 3.495,
+      "text": "Questa tabella vale il capitolo, e probabilmente una domanda.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 0.275,
+          "end": 0.535
+        },
+        {
+          "text": "tabella",
+          "start": 0.575,
+          "end": 0.915
+        },
+        {
+          "text": "vale",
+          "start": 1.115,
+          "end": 1.295
+        },
+        {
+          "text": "il",
+          "start": 1.355,
+          "end": 1.415
+        },
+        {
+          "text": "capitolo,",
+          "start": 1.455,
+          "end": 1.895
+        },
+        {
+          "text": "e",
+          "start": 2.035,
+          "end": 2.075
+        },
+        {
+          "text": "probabilmente",
+          "start": 2.195,
+          "end": 2.895
+        },
+        {
+          "text": "una",
+          "start": 2.955,
+          "end": 3.075
+        },
+        {
+          "text": "domanda.",
+          "start": 3.115,
+          "end": 3.495
+        }
+      ]
+    },
+    {
+      "start": 4.475,
+      "end": 8.415,
+      "text": "Pretraining: leggere tutto, e imparare la lingua e il mondo.",
+      "words": [
+        {
+          "text": "Pretraining:",
+          "start": 4.475,
+          "end": 5.075
+        },
+        {
+          "text": "leggere",
+          "start": 5.835,
+          "end": 6.135
+        },
+        {
+          "text": "tutto,",
+          "start": 6.175,
+          "end": 6.455
+        },
+        {
+          "text": "e",
+          "start": 6.615,
+          "end": 6.655
+        },
+        {
+          "text": "imparare",
+          "start": 6.735,
+          "end": 7.215
+        },
+        {
+          "text": "la",
+          "start": 7.255,
+          "end": 7.315
+        },
+        {
+          "text": "lingua",
+          "start": 7.375,
+          "end": 7.675
+        },
+        {
+          "text": "e",
+          "start": 7.855,
+          "end": 7.8950000000000005
+        },
+        {
+          "text": "il",
+          "start": 7.955,
+          "end": 8.035
+        },
+        {
+          "text": "mondo.",
+          "start": 8.095,
+          "end": 8.415
+        }
+      ]
+    },
+    {
+      "start": 9.435,
+      "end": 11.715,
+      "text": "SFT: imparare a rispondere.",
+      "words": [
+        {
+          "text": "SFT:",
+          "start": 9.435,
+          "end": 9.795
+        },
+        {
+          "text": "imparare",
+          "start": 10.575,
+          "end": 11.055
+        },
+        {
+          "text": "a",
+          "start": 11.095,
+          "end": 11.135
+        },
+        {
+          "text": "rispondere.",
+          "start": 11.175,
+          "end": 11.715
+        }
+      ]
+    },
+    {
+      "start": 12.955,
+      "end": 15.775,
+      "text": "Preferenze: imparare che cosa è meglio,",
+      "words": [
+        {
+          "text": "Preferenze:",
+          "start": 12.955,
+          "end": 13.635
+        },
+        {
+          "text": "imparare",
+          "start": 14.375,
+          "end": 14.795
+        },
+        {
+          "text": "che",
+          "start": 14.935,
+          "end": 15.035
+        },
+        {
+          "text": "cosa",
+          "start": 15.135,
+          "end": 15.335
+        },
+        {
+          "text": "è",
+          "start": 15.375,
+          "end": 15.415
+        },
+        {
+          "text": "meglio,",
+          "start": 15.455,
+          "end": 15.775
+        }
+      ]
+    },
+    {
+      "start": 16.476,
+      "end": 18.016,
+      "text": "con il reward model e PPO,",
+      "words": [
+        {
+          "text": "con",
+          "start": 16.476,
+          "end": 16.616
+        },
+        {
+          "text": "il",
+          "start": 16.676,
+          "end": 16.756
+        },
+        {
+          "text": "reward",
+          "start": 16.816,
+          "end": 17.096
+        },
+        {
+          "text": "model",
+          "start": 17.156,
+          "end": 17.456
+        },
+        {
+          "text": "e",
+          "start": 17.616,
+          "end": 17.656
+        },
+        {
+          "text": "PPO,",
+          "start": 17.716,
+          "end": 18.016
+        }
+      ]
+    },
+    {
+      "start": 18.576,
+      "end": 20.076,
+      "text": "o direttamente con DPO.",
+      "words": [
+        {
+          "text": "o",
+          "start": 18.576,
+          "end": 18.616
+        },
+        {
+          "text": "direttamente",
+          "start": 18.756,
+          "end": 19.456
+        },
+        {
+          "text": "con",
+          "start": 19.616,
+          "end": 19.756
+        },
+        {
+          "text": "DPO.",
+          "start": 19.796,
+          "end": 20.076
+        }
+      ]
+    },
+    {
+      "start": 21.536,
+      "end": 26.676,
+      "text": "Ricompense verificabili: imparare a ragionare, dove un programma può controllare.",
+      "words": [
+        {
+          "text": "Ricompense",
+          "start": 21.536,
+          "end": 22.036
+        },
+        {
+          "text": "verificabili:",
+          "start": 22.076,
+          "end": 22.676
+        },
+        {
+          "text": "imparare",
+          "start": 23.596,
+          "end": 24.016
+        },
+        {
+          "text": "a",
+          "start": 24.056,
+          "end": 24.096
+        },
+        {
+          "text": "ragionare,",
+          "start": 24.156,
+          "end": 24.716
+        },
+        {
+          "text": "dove",
+          "start": 25.196,
+          "end": 25.356
+        },
+        {
+          "text": "un",
+          "start": 25.416,
+          "end": 25.476
+        },
+        {
+          "text": "programma",
+          "start": 25.496,
+          "end": 25.856
+        },
+        {
+          "text": "può",
+          "start": 25.936,
+          "end": 26.036
+        },
+        {
+          "text": "controllare.",
+          "start": 26.096,
+          "end": 26.676
+        }
+      ]
+    },
+    {
+      "start": 27.856,
+      "end": 30.396,
+      "text": "Ogni tappa parte dal modello della precedente.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 27.856,
+          "end": 28.036
+        },
+        {
+          "text": "tappa",
+          "start": 28.116,
+          "end": 28.416
+        },
+        {
+          "text": "parte",
+          "start": 28.696,
+          "end": 28.996
+        },
+        {
+          "text": "dal",
+          "start": 29.036,
+          "end": 29.176
+        },
+        {
+          "text": "modello",
+          "start": 29.236,
+          "end": 29.576
+        },
+        {
+          "text": "della",
+          "start": 29.616,
+          "end": 29.796
+        },
+        {
+          "text": "precedente.",
+          "start": 29.836,
+          "end": 30.396
+        }
+      ]
+    },
+    {
+      "start": 31.456,
+      "end": 32.977,
+      "text": "E le idee da avere pronte.",
+      "words": [
+        {
+          "text": "E",
+          "start": 31.456,
+          "end": 31.496
+        },
+        {
+          "text": "le",
+          "start": 31.856,
+          "end": 31.936
+        },
+        {
+          "text": "idee",
+          "start": 31.996,
+          "end": 32.216
+        },
+        {
+          "text": "da",
+          "start": 32.276,
+          "end": 32.336
+        },
+        {
+          "text": "avere",
+          "start": 32.377,
+          "end": 32.597
+        },
+        {
+          "text": "pronte.",
+          "start": 32.637,
+          "end": 32.977
+        }
+      ]
+    },
+    {
+      "start": 34.077,
+      "end": 35.457,
+      "text": "La sigmoide della differenza.",
+      "words": [
+        {
+          "text": "La",
+          "start": 34.077,
+          "end": 34.137
+        },
+        {
+          "text": "sigmoide",
+          "start": 34.197,
+          "end": 34.637
+        },
+        {
+          "text": "della",
+          "start": 34.677,
+          "end": 34.837
+        },
+        {
+          "text": "differenza.",
+          "start": 34.877,
+          "end": 35.457
+        }
+      ]
+    },
+    {
+      "start": 36.217,
+      "end": 37.457,
+      "text": "La KL come freno.",
+      "words": [
+        {
+          "text": "La",
+          "start": 36.217,
+          "end": 36.297
+        },
+        {
+          "text": "KL",
+          "start": 36.377,
+          "end": 36.777
+        },
+        {
+          "text": "come",
+          "start": 36.937,
+          "end": 37.097
+        },
+        {
+          "text": "freno.",
+          "start": 37.157,
+          "end": 37.457
+        }
+      ]
+    },
+    {
+      "start": 38.217,
+      "end": 40.557,
+      "text": "Il vantaggio rispetto a quanto ti aspettavi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 38.217,
+          "end": 38.297
+        },
+        {
+          "text": "vantaggio",
+          "start": 38.357,
+          "end": 38.937
+        },
+        {
+          "text": "rispetto",
+          "start": 39.217,
+          "end": 39.577
+        },
+        {
+          "text": "a",
+          "start": 39.597,
+          "end": 39.637
+        },
+        {
+          "text": "quanto",
+          "start": 39.697,
+          "end": 39.917
+        },
+        {
+          "text": "ti",
+          "start": 39.957,
+          "end": 40.017
+        },
+        {
+          "text": "aspettavi.",
+          "start": 40.057,
+          "end": 40.557
+        }
+      ]
+    },
+    {
+      "start": 41.377,
+      "end": 42.737,
+      "text": "Due modelli per DPO.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 41.377,
+          "end": 41.517
+        },
+        {
+          "text": "modelli",
+          "start": 41.577,
+          "end": 41.997
+        },
+        {
+          "text": "per",
+          "start": 42.217,
+          "end": 42.357
+        },
+        {
+          "text": "DPO.",
+          "start": 42.417,
+          "end": 42.737
+        }
+      ]
+    },
+    {
+      "start": 43.577,
+      "end": 45.497,
+      "text": "La media del gruppo per GRPO.",
+      "words": [
+        {
+          "text": "La",
+          "start": 43.577,
+          "end": 43.657
+        },
+        {
+          "text": "media",
+          "start": 43.697,
+          "end": 43.937
+        },
+        {
+          "text": "del",
+          "start": 43.997,
+          "end": 44.117
+        },
+        {
+          "text": "gruppo",
+          "start": 44.157,
+          "end": 44.497
+        },
+        {
+          "text": "per",
+          "start": 44.757,
+          "end": 44.897
+        },
+        {
+          "text": "GRPO.",
+          "start": 44.957,
+          "end": 45.497
+        }
+      ]
+    },
+    {
+      "start": 47.037,
+      "end": 49.858,
+      "text": "Nel prossimo capitolo rivediamo tutto il percorso dal vivo,",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 47.037,
+          "end": 47.137
+        },
+        {
+          "text": "prossimo",
+          "start": 47.177,
+          "end": 47.477
+        },
+        {
+          "text": "capitolo",
+          "start": 47.517,
+          "end": 47.877
+        },
+        {
+          "text": "rivediamo",
+          "start": 48.037,
+          "end": 48.397
+        },
+        {
+          "text": "tutto",
+          "start": 48.517,
+          "end": 48.738
+        },
+        {
+          "text": "il",
+          "start": 48.778,
+          "end": 48.818
+        },
+        {
+          "text": "percorso",
+          "start": 48.858,
+          "end": 49.318
+        },
+        {
+          "text": "dal",
+          "start": 49.458,
+          "end": 49.598
+        },
+        {
+          "text": "vivo,",
+          "start": 49.658,
+          "end": 49.858
+        }
+      ]
+    },
+    {
+      "start": 50.278,
+      "end": 55.698,
+      "text": "con qualche esperimento che spiega perché un modello che risolve integrali può inciampare sul contare",
+      "words": [
+        {
+          "text": "con",
+          "start": 50.278,
+          "end": 50.438
+        },
+        {
+          "text": "qualche",
+          "start": 50.518,
+          "end": 50.778
+        },
+        {
+          "text": "esperimento",
+          "start": 50.818,
+          "end": 51.278
+        },
+        {
+          "text": "che",
+          "start": 51.318,
+          "end": 51.398
+        },
+        {
+          "text": "spiega",
+          "start": 51.418,
+          "end": 51.678
+        },
+        {
+          "text": "perché",
+          "start": 51.838,
+          "end": 52.218
+        },
+        {
+          "text": "un",
+          "start": 52.338,
+          "end": 52.418
+        },
+        {
+          "text": "modello",
+          "start": 52.458,
+          "end": 52.818
+        },
+        {
+          "text": "che",
+          "start": 52.838,
+          "end": 52.918
+        },
+        {
+          "text": "risolve",
+          "start": 52.938,
+          "end": 53.278
+        },
+        {
+          "text": "integrali",
+          "start": 53.338,
+          "end": 53.938
+        },
+        {
+          "text": "può",
+          "start": 54.358,
+          "end": 54.438
+        },
+        {
+          "text": "inciampare",
+          "start": 54.498,
+          "end": 55.018
+        },
+        {
+          "text": "sul",
+          "start": 55.058,
+          "end": 55.218
+        },
+        {
+          "text": "contare",
+          "start": 55.278,
+          "end": 55.698
+        }
+      ]
+    },
+    {
+      "start": 55.738,
+      "end": 56.778,
+      "text": "le lettere di una parola.",
+      "words": [
+        {
+          "text": "le",
+          "start": 55.738,
+          "end": 55.818
+        },
+        {
+          "text": "lettere",
+          "start": 55.858,
+          "end": 56.218
+        },
+        {
+          "text": "di",
+          "start": 56.238,
+          "end": 56.298
+        },
+        {
+          "text": "una",
+          "start": 56.318,
+          "end": 56.418
+        },
+        {
+          "text": "parola.",
+          "start": 56.458,
+          "end": 56.778
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,742 @@
+{
+  "duration": 51.19,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.62,
+      "text": "HiPPO ha un problema pratico.",
+      "words": [
+        {
+          "text": "HiPPO",
+          "start": 0.02,
+          "end": 0.34
+        },
+        {
+          "text": "ha",
+          "start": 0.54,
+          "end": 0.6
+        },
+        {
+          "text": "un",
+          "start": 0.7,
+          "end": 0.78
+        },
+        {
+          "text": "problema",
+          "start": 0.82,
+          "end": 1.14
+        },
+        {
+          "text": "pratico.",
+          "start": 1.2,
+          "end": 1.62
+        }
+      ]
+    },
+    {
+      "start": 2.2,
+      "end": 6.101,
+      "text": "La sua matrice non è diagonale, e calcolare il filtro costa moltissimo.",
+      "words": [
+        {
+          "text": "La",
+          "start": 2.2,
+          "end": 2.26
+        },
+        {
+          "text": "sua",
+          "start": 2.3,
+          "end": 2.44
+        },
+        {
+          "text": "matrice",
+          "start": 2.46,
+          "end": 2.801
+        },
+        {
+          "text": "non",
+          "start": 2.841,
+          "end": 2.961
+        },
+        {
+          "text": "è",
+          "start": 3.001,
+          "end": 3.041
+        },
+        {
+          "text": "diagonale,",
+          "start": 3.081,
+          "end": 3.581
+        },
+        {
+          "text": "e",
+          "start": 3.961,
+          "end": 4.001
+        },
+        {
+          "text": "calcolare",
+          "start": 4.121,
+          "end": 4.561
+        },
+        {
+          "text": "il",
+          "start": 4.601,
+          "end": 4.661
+        },
+        {
+          "text": "filtro",
+          "start": 4.721,
+          "end": 5.141
+        },
+        {
+          "text": "costa",
+          "start": 5.241,
+          "end": 5.481
+        },
+        {
+          "text": "moltissimo.",
+          "start": 5.521,
+          "end": 6.101
+        }
+      ]
+    },
+    {
+      "start": 7.001,
+      "end": 8.862,
+      "text": "Diagonalizzarla in teoria si può,",
+      "words": [
+        {
+          "text": "Diagonalizzarla",
+          "start": 7.001,
+          "end": 7.881
+        },
+        {
+          "text": "in",
+          "start": 8.122,
+          "end": 8.202
+        },
+        {
+          "text": "teoria",
+          "start": 8.282,
+          "end": 8.542
+        },
+        {
+          "text": "si",
+          "start": 8.602,
+          "end": 8.682
+        },
+        {
+          "text": "può,",
+          "start": 8.722,
+          "end": 8.862
+        }
+      ]
+    },
+    {
+      "start": 9.442,
+      "end": 12.462,
+      "text": "ma i numeri diventano così grandi che il computer impazzisce.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 9.442,
+          "end": 9.522
+        },
+        {
+          "text": "i",
+          "start": 9.582,
+          "end": 9.622
+        },
+        {
+          "text": "numeri",
+          "start": 9.662,
+          "end": 9.902
+        },
+        {
+          "text": "diventano",
+          "start": 9.942,
+          "end": 10.342
+        },
+        {
+          "text": "così",
+          "start": 10.422,
+          "end": 10.622
+        },
+        {
+          "text": "grandi",
+          "start": 10.702,
+          "end": 11.142
+        },
+        {
+          "text": "che",
+          "start": 11.262,
+          "end": 11.342
+        },
+        {
+          "text": "il",
+          "start": 11.382,
+          "end": 11.442
+        },
+        {
+          "text": "computer",
+          "start": 11.482,
+          "end": 11.862
+        },
+        {
+          "text": "impazzisce.",
+          "start": 11.882,
+          "end": 12.462
+        }
+      ]
+    },
+    {
+      "start": 13.883,
+      "end": 15.223,
+      "text": "S4 trova la via d'uscita:",
+      "words": [
+        {
+          "text": "S4",
+          "start": 13.883,
+          "end": 13.923
+        },
+        {
+          "text": "trova",
+          "start": 14.383,
+          "end": 14.583
+        },
+        {
+          "text": "la",
+          "start": 14.623,
+          "end": 14.683
+        },
+        {
+          "text": "via",
+          "start": 14.703,
+          "end": 14.783
+        },
+        {
+          "text": "d'uscita:",
+          "start": 14.823,
+          "end": 15.223
+        }
+      ]
+    },
+    {
+      "start": 15.883,
+      "end": 19.604,
+      "text": "la matrice è quasi ben fatta, più una correzione piccola,",
+      "words": [
+        {
+          "text": "la",
+          "start": 15.883,
+          "end": 15.943
+        },
+        {
+          "text": "matrice",
+          "start": 15.983,
+          "end": 16.343
+        },
+        {
+          "text": "è",
+          "start": 16.623,
+          "end": 16.663
+        },
+        {
+          "text": "quasi",
+          "start": 16.863,
+          "end": 17.323
+        },
+        {
+          "text": "ben",
+          "start": 17.383,
+          "end": 17.523
+        },
+        {
+          "text": "fatta,",
+          "start": 17.583,
+          "end": 18.003
+        },
+        {
+          "text": "più",
+          "start": 18.423,
+          "end": 18.543
+        },
+        {
+          "text": "una",
+          "start": 18.583,
+          "end": 18.704
+        },
+        {
+          "text": "correzione",
+          "start": 18.764,
+          "end": 19.184
+        },
+        {
+          "text": "piccola,",
+          "start": 19.224,
+          "end": 19.604
+        }
+      ]
+    },
+    {
+      "start": 20.384,
+      "end": 22.964,
+      "text": "e con un po' di algebra il calcolo diventa leggero.",
+      "words": [
+        {
+          "text": "e",
+          "start": 20.384,
+          "end": 20.424
+        },
+        {
+          "text": "con",
+          "start": 20.544,
+          "end": 20.664
+        },
+        {
+          "text": "un",
+          "start": 20.684,
+          "end": 20.744
+        },
+        {
+          "text": "po'",
+          "start": 20.784,
+          "end": 20.864
+        },
+        {
+          "text": "di",
+          "start": 20.904,
+          "end": 20.964
+        },
+        {
+          "text": "algebra",
+          "start": 21.044,
+          "end": 21.424
+        },
+        {
+          "text": "il",
+          "start": 21.684,
+          "end": 21.764
+        },
+        {
+          "text": "calcolo",
+          "start": 21.844,
+          "end": 22.224
+        },
+        {
+          "text": "diventa",
+          "start": 22.264,
+          "end": 22.544
+        },
+        {
+          "text": "leggero.",
+          "start": 22.584,
+          "end": 22.964
+        }
+      ]
+    },
+    {
+      "start": 24.245,
+      "end": 27.565,
+      "text": "Il banco di prova è un labirinto letto pixel per pixel.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 24.245,
+          "end": 24.345
+        },
+        {
+          "text": "banco",
+          "start": 24.405,
+          "end": 24.705
+        },
+        {
+          "text": "di",
+          "start": 24.765,
+          "end": 24.825
+        },
+        {
+          "text": "prova",
+          "start": 24.865,
+          "end": 25.145
+        },
+        {
+          "text": "è",
+          "start": 25.405,
+          "end": 25.445
+        },
+        {
+          "text": "un",
+          "start": 25.525,
+          "end": 25.605
+        },
+        {
+          "text": "labirinto",
+          "start": 25.645,
+          "end": 26.085
+        },
+        {
+          "text": "letto",
+          "start": 26.145,
+          "end": 26.385
+        },
+        {
+          "text": "pixel",
+          "start": 26.525,
+          "end": 26.925
+        },
+        {
+          "text": "per",
+          "start": 26.965,
+          "end": 27.085
+        },
+        {
+          "text": "pixel.",
+          "start": 27.165,
+          "end": 27.565
+        }
+      ]
+    },
+    {
+      "start": 28.425,
+      "end": 29.626,
+      "text": "Due puntini sono collegati?",
+      "words": [
+        {
+          "text": "Due",
+          "start": 28.425,
+          "end": 28.545
+        },
+        {
+          "text": "puntini",
+          "start": 28.565,
+          "end": 28.925
+        },
+        {
+          "text": "sono",
+          "start": 28.985,
+          "end": 29.125
+        },
+        {
+          "text": "collegati?",
+          "start": 29.165,
+          "end": 29.626
+        }
+      ]
+    },
+    {
+      "start": 30.306,
+      "end": 32.546,
+      "text": "Prima di S4, ogni modello tirava a indovinare.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 30.306,
+          "end": 30.506
+        },
+        {
+          "text": "di",
+          "start": 30.526,
+          "end": 30.586
+        },
+        {
+          "text": "S4,",
+          "start": 30.666,
+          "end": 30.706
+        },
+        {
+          "text": "ogni",
+          "start": 31.226,
+          "end": 31.426
+        },
+        {
+          "text": "modello",
+          "start": 31.466,
+          "end": 31.766
+        },
+        {
+          "text": "tirava",
+          "start": 31.826,
+          "end": 32.046
+        },
+        {
+          "text": "a",
+          "start": 32.066,
+          "end": 32.106
+        },
+        {
+          "text": "indovinare.",
+          "start": 32.086,
+          "end": 32.546
+        }
+      ]
+    },
+    {
+      "start": 33.326,
+      "end": 37.407,
+      "text": "S4 lo risolve, e sulla media stacca gli altri di trenta punti.",
+      "words": [
+        {
+          "text": "S4",
+          "start": 33.326,
+          "end": 33.366
+        },
+        {
+          "text": "lo",
+          "start": 34.166,
+          "end": 34.226
+        },
+        {
+          "text": "risolve,",
+          "start": 34.266,
+          "end": 34.727
+        },
+        {
+          "text": "e",
+          "start": 35.107,
+          "end": 35.147
+        },
+        {
+          "text": "sulla",
+          "start": 35.307,
+          "end": 35.507
+        },
+        {
+          "text": "media",
+          "start": 35.547,
+          "end": 35.767
+        },
+        {
+          "text": "stacca",
+          "start": 35.827,
+          "end": 36.067
+        },
+        {
+          "text": "gli",
+          "start": 36.087,
+          "end": 36.207
+        },
+        {
+          "text": "altri",
+          "start": 36.247,
+          "end": 36.487
+        },
+        {
+          "text": "di",
+          "start": 36.547,
+          "end": 36.627
+        },
+        {
+          "text": "trenta",
+          "start": 36.687,
+          "end": 36.987
+        },
+        {
+          "text": "punti.",
+          "start": 37.047,
+          "end": 37.407
+        }
+      ]
+    },
+    {
+      "start": 38.187,
+      "end": 39.807,
+      "text": "E genera sessanta volte più in fretta.",
+      "words": [
+        {
+          "text": "E",
+          "start": 38.187,
+          "end": 38.227
+        },
+        {
+          "text": "genera",
+          "start": 38.287,
+          "end": 38.567
+        },
+        {
+          "text": "sessanta",
+          "start": 38.647,
+          "end": 39.047
+        },
+        {
+          "text": "volte",
+          "start": 39.067,
+          "end": 39.267
+        },
+        {
+          "text": "più",
+          "start": 39.287,
+          "end": 39.367
+        },
+        {
+          "text": "in",
+          "start": 39.387,
+          "end": 39.427
+        },
+        {
+          "text": "fretta.",
+          "start": 39.467,
+          "end": 39.807
+        }
+      ]
+    },
+    {
+      "start": 41.188,
+      "end": 42.468,
+      "text": "Poi si scopre che bastava meno.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 41.188,
+          "end": 41.328
+        },
+        {
+          "text": "si",
+          "start": 41.428,
+          "end": 41.508
+        },
+        {
+          "text": "scopre",
+          "start": 41.548,
+          "end": 41.788
+        },
+        {
+          "text": "che",
+          "start": 41.808,
+          "end": 41.888
+        },
+        {
+          "text": "bastava",
+          "start": 41.928,
+          "end": 42.208
+        },
+        {
+          "text": "meno.",
+          "start": 42.248,
+          "end": 42.468
+        }
+      ]
+    },
+    {
+      "start": 43.048,
+      "end": 44.108,
+      "text": "La sola parte diagonale.",
+      "words": [
+        {
+          "text": "La",
+          "start": 43.048,
+          "end": 43.128
+        },
+        {
+          "text": "sola",
+          "start": 43.188,
+          "end": 43.368
+        },
+        {
+          "text": "parte",
+          "start": 43.408,
+          "end": 43.628
+        },
+        {
+          "text": "diagonale.",
+          "start": 43.668,
+          "end": 44.108
+        }
+      ]
+    },
+    {
+      "start": 44.788,
+      "end": 46.369,
+      "text": "Un solo sistema, con lo scan.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 44.788,
+          "end": 44.868
+        },
+        {
+          "text": "solo",
+          "start": 44.928,
+          "end": 45.108
+        },
+        {
+          "text": "sistema,",
+          "start": 45.148,
+          "end": 45.549
+        },
+        {
+          "text": "con",
+          "start": 45.849,
+          "end": 45.949
+        },
+        {
+          "text": "lo",
+          "start": 45.989,
+          "end": 46.049
+        },
+        {
+          "text": "scan.",
+          "start": 46.089,
+          "end": 46.369
+        }
+      ]
+    },
+    {
+      "start": 47.129,
+      "end": 50.69,
+      "text": "O persino una rete ricorrente, senza tangente e ben inizializzata.",
+      "words": [
+        {
+          "text": "O",
+          "start": 47.129,
+          "end": 47.169
+        },
+        {
+          "text": "persino",
+          "start": 47.209,
+          "end": 47.549
+        },
+        {
+          "text": "una",
+          "start": 47.629,
+          "end": 47.729
+        },
+        {
+          "text": "rete",
+          "start": 47.769,
+          "end": 47.929
+        },
+        {
+          "text": "ricorrente,",
+          "start": 47.969,
+          "end": 48.509
+        },
+        {
+          "text": "senza",
+          "start": 48.669,
+          "end": 48.929
+        },
+        {
+          "text": "tangente",
+          "start": 48.969,
+          "end": 49.469
+        },
+        {
+          "text": "e",
+          "start": 49.689,
+          "end": 49.729
+        },
+        {
+          "text": "ben",
+          "start": 49.809,
+          "end": 49.929
+        },
+        {
+          "text": "inizializzata.",
+          "start": 49.989,
+          "end": 50.69
+        }
+      ]
+    }
+  ]
+}

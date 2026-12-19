@@ -1,0 +1,822 @@
+{
+  "duration": 54.396,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 5.401,
+      "text": "Il gradiente dipende dalla direzione: servono due filtri, e poi bisogna combinarli.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.04,
+          "end": 0.14
+        },
+        {
+          "text": "gradiente",
+          "start": 0.18,
+          "end": 0.8
+        },
+        {
+          "text": "dipende",
+          "start": 1.12,
+          "end": 1.56
+        },
+        {
+          "text": "dalla",
+          "start": 1.62,
+          "end": 1.8
+        },
+        {
+          "text": "direzione:",
+          "start": 1.84,
+          "end": 2.46
+        },
+        {
+          "text": "servono",
+          "start": 3.001,
+          "end": 3.321
+        },
+        {
+          "text": "due",
+          "start": 3.381,
+          "end": 3.521
+        },
+        {
+          "text": "filtri,",
+          "start": 3.561,
+          "end": 3.901
+        },
+        {
+          "text": "e",
+          "start": 4.261,
+          "end": 4.301
+        },
+        {
+          "text": "poi",
+          "start": 4.341,
+          "end": 4.501
+        },
+        {
+          "text": "bisogna",
+          "start": 4.541,
+          "end": 4.841
+        },
+        {
+          "text": "combinarli.",
+          "start": 4.881,
+          "end": 5.401
+        }
+      ]
+    },
+    {
+      "start": 6.441,
+      "end": 8.222,
+      "text": "Il Laplaciano è un'alternativa.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 6.441,
+          "end": 6.521
+        },
+        {
+          "text": "Laplaciano",
+          "start": 6.581,
+          "end": 7.221
+        },
+        {
+          "text": "è",
+          "start": 7.501,
+          "end": 7.541
+        },
+        {
+          "text": "un'alternativa.",
+          "start": 7.581,
+          "end": 8.222
+        }
+      ]
+    },
+    {
+      "start": 8.942,
+      "end": 13.302,
+      "text": "Somma le due derivate seconde, e il risultato è un solo numero che non cambia",
+      "words": [
+        {
+          "text": "Somma",
+          "start": 8.942,
+          "end": 9.162
+        },
+        {
+          "text": "le",
+          "start": 9.222,
+          "end": 9.302
+        },
+        {
+          "text": "due",
+          "start": 9.342,
+          "end": 9.522
+        },
+        {
+          "text": "derivate",
+          "start": 9.562,
+          "end": 9.922
+        },
+        {
+          "text": "seconde,",
+          "start": 9.982,
+          "end": 10.422
+        },
+        {
+          "text": "e",
+          "start": 10.802,
+          "end": 10.842
+        },
+        {
+          "text": "il",
+          "start": 10.902,
+          "end": 10.982
+        },
+        {
+          "text": "risultato",
+          "start": 11.042,
+          "end": 11.422
+        },
+        {
+          "text": "è",
+          "start": 11.482,
+          "end": 11.522
+        },
+        {
+          "text": "un",
+          "start": 11.582,
+          "end": 11.662
+        },
+        {
+          "text": "solo",
+          "start": 11.722,
+          "end": 11.902
+        },
+        {
+          "text": "numero",
+          "start": 11.942,
+          "end": 12.222
+        },
+        {
+          "text": "che",
+          "start": 12.582,
+          "end": 12.662
+        },
+        {
+          "text": "non",
+          "start": 12.722,
+          "end": 12.862
+        },
+        {
+          "text": "cambia",
+          "start": 12.922,
+          "end": 13.302
+        }
+      ]
+    },
+    {
+      "start": 13.362,
+      "end": 14.243,
+      "text": "se ruoti l'immagine.",
+      "words": [
+        {
+          "text": "se",
+          "start": 13.362,
+          "end": 13.442
+        },
+        {
+          "text": "ruoti",
+          "start": 13.522,
+          "end": 13.703
+        },
+        {
+          "text": "l'immagine.",
+          "start": 13.743,
+          "end": 14.243
+        }
+      ]
+    },
+    {
+      "start": 15.343,
+      "end": 18.783,
+      "text": "In una dimensione il kernel è uno, meno due,",
+      "words": [
+        {
+          "text": "In",
+          "start": 15.343,
+          "end": 15.423
+        },
+        {
+          "text": "una",
+          "start": 15.463,
+          "end": 15.583
+        },
+        {
+          "text": "dimensione",
+          "start": 15.623,
+          "end": 16.223
+        },
+        {
+          "text": "il",
+          "start": 16.503,
+          "end": 16.603
+        },
+        {
+          "text": "kernel",
+          "start": 16.663,
+          "end": 17.023
+        },
+        {
+          "text": "è",
+          "start": 17.243,
+          "end": 17.283
+        },
+        {
+          "text": "uno,",
+          "start": 17.663,
+          "end": 17.883
+        },
+        {
+          "text": "meno",
+          "start": 18.343,
+          "end": 18.543
+        },
+        {
+          "text": "due,",
+          "start": 18.603,
+          "end": 18.783
+        }
+      ]
+    },
+    {
+      "start": 19.204,
+      "end": 21.844,
+      "text": "uno, cioè la differenza applicata due volte.",
+      "words": [
+        {
+          "text": "uno,",
+          "start": 19.204,
+          "end": 19.384
+        },
+        {
+          "text": "cioè",
+          "start": 20.004,
+          "end": 20.144
+        },
+        {
+          "text": "la",
+          "start": 20.284,
+          "end": 20.344
+        },
+        {
+          "text": "differenza",
+          "start": 20.384,
+          "end": 20.884
+        },
+        {
+          "text": "applicata",
+          "start": 20.924,
+          "end": 21.324
+        },
+        {
+          "text": "due",
+          "start": 21.364,
+          "end": 21.484
+        },
+        {
+          "text": "volte.",
+          "start": 21.504,
+          "end": 21.844
+        }
+      ]
+    },
+    {
+      "start": 22.784,
+      "end": 26.525,
+      "text": "In due dimensioni sommi la versione orizzontale e quella verticale:",
+      "words": [
+        {
+          "text": "In",
+          "start": 22.784,
+          "end": 22.864
+        },
+        {
+          "text": "due",
+          "start": 22.904,
+          "end": 23.024
+        },
+        {
+          "text": "dimensioni",
+          "start": 23.044,
+          "end": 23.484
+        },
+        {
+          "text": "sommi",
+          "start": 23.704,
+          "end": 24.024
+        },
+        {
+          "text": "la",
+          "start": 24.084,
+          "end": 24.144
+        },
+        {
+          "text": "versione",
+          "start": 24.184,
+          "end": 24.564
+        },
+        {
+          "text": "orizzontale",
+          "start": 24.625,
+          "end": 25.445
+        },
+        {
+          "text": "e",
+          "start": 25.705,
+          "end": 25.745
+        },
+        {
+          "text": "quella",
+          "start": 25.785,
+          "end": 25.965
+        },
+        {
+          "text": "verticale:",
+          "start": 25.985,
+          "end": 26.525
+        }
+      ]
+    },
+    {
+      "start": 27.225,
+      "end": 30.086,
+      "text": "meno quattro al centro, uno ai quattro vicini.",
+      "words": [
+        {
+          "text": "meno",
+          "start": 27.225,
+          "end": 27.405
+        },
+        {
+          "text": "quattro",
+          "start": 27.445,
+          "end": 27.785
+        },
+        {
+          "text": "al",
+          "start": 27.805,
+          "end": 27.885
+        },
+        {
+          "text": "centro,",
+          "start": 27.965,
+          "end": 28.385
+        },
+        {
+          "text": "uno",
+          "start": 28.905,
+          "end": 29.085
+        },
+        {
+          "text": "ai",
+          "start": 29.365,
+          "end": 29.445
+        },
+        {
+          "text": "quattro",
+          "start": 29.485,
+          "end": 29.725
+        },
+        {
+          "text": "vicini.",
+          "start": 29.745,
+          "end": 30.086
+        }
+      ]
+    },
+    {
+      "start": 31.046,
+      "end": 33.406,
+      "text": "In pratica confronta un pixel con i suoi vicini.",
+      "words": [
+        {
+          "text": "In",
+          "start": 31.046,
+          "end": 31.126
+        },
+        {
+          "text": "pratica",
+          "start": 31.146,
+          "end": 31.486
+        },
+        {
+          "text": "confronta",
+          "start": 31.546,
+          "end": 31.966
+        },
+        {
+          "text": "un",
+          "start": 32.006,
+          "end": 32.086
+        },
+        {
+          "text": "pixel",
+          "start": 32.146,
+          "end": 32.586
+        },
+        {
+          "text": "con",
+          "start": 32.626,
+          "end": 32.746
+        },
+        {
+          "text": "i",
+          "start": 32.786,
+          "end": 32.826
+        },
+        {
+          "text": "suoi",
+          "start": 32.846,
+          "end": 32.986
+        },
+        {
+          "text": "vicini.",
+          "start": 33.026,
+          "end": 33.406
+        }
+      ]
+    },
+    {
+      "start": 34.006,
+      "end": 36.587,
+      "text": "Se è scuro in mezzo al chiaro, la risposta è positiva.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 34.006,
+          "end": 34.066
+        },
+        {
+          "text": "è",
+          "start": 34.126,
+          "end": 34.166
+        },
+        {
+          "text": "scuro",
+          "start": 34.186,
+          "end": 34.426
+        },
+        {
+          "text": "in",
+          "start": 34.466,
+          "end": 34.506
+        },
+        {
+          "text": "mezzo",
+          "start": 34.566,
+          "end": 34.866
+        },
+        {
+          "text": "al",
+          "start": 34.906,
+          "end": 34.986
+        },
+        {
+          "text": "chiaro,",
+          "start": 35.026,
+          "end": 35.386
+        },
+        {
+          "text": "la",
+          "start": 35.567,
+          "end": 35.627
+        },
+        {
+          "text": "risposta",
+          "start": 35.647,
+          "end": 36.007
+        },
+        {
+          "text": "è",
+          "start": 36.047,
+          "end": 36.087
+        },
+        {
+          "text": "positiva.",
+          "start": 36.107,
+          "end": 36.587
+        }
+      ]
+    },
+    {
+      "start": 37.147,
+      "end": 39.047,
+      "text": "Se è chiaro in mezzo allo scuro, negativa.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 37.147,
+          "end": 37.227
+        },
+        {
+          "text": "è",
+          "start": 37.267,
+          "end": 37.307
+        },
+        {
+          "text": "chiaro",
+          "start": 37.347,
+          "end": 37.567
+        },
+        {
+          "text": "in",
+          "start": 37.607,
+          "end": 37.647
+        },
+        {
+          "text": "mezzo",
+          "start": 37.687,
+          "end": 37.867
+        },
+        {
+          "text": "allo",
+          "start": 37.887,
+          "end": 38.027
+        },
+        {
+          "text": "scuro,",
+          "start": 38.067,
+          "end": 38.387
+        },
+        {
+          "text": "negativa.",
+          "start": 38.627,
+          "end": 39.047
+        }
+      ]
+    },
+    {
+      "start": 40.007,
+      "end": 42.068,
+      "text": "Su una rampa che cresce in modo regolare dà zero,",
+      "words": [
+        {
+          "text": "Su",
+          "start": 40.007,
+          "end": 40.067
+        },
+        {
+          "text": "una",
+          "start": 40.107,
+          "end": 40.207
+        },
+        {
+          "text": "rampa",
+          "start": 40.247,
+          "end": 40.427
+        },
+        {
+          "text": "che",
+          "start": 40.467,
+          "end": 40.547
+        },
+        {
+          "text": "cresce",
+          "start": 40.587,
+          "end": 40.827
+        },
+        {
+          "text": "in",
+          "start": 40.867,
+          "end": 40.907
+        },
+        {
+          "text": "modo",
+          "start": 40.947,
+          "end": 41.108
+        },
+        {
+          "text": "regolare",
+          "start": 41.148,
+          "end": 41.488
+        },
+        {
+          "text": "dà",
+          "start": 41.548,
+          "end": 41.628
+        },
+        {
+          "text": "zero,",
+          "start": 41.768,
+          "end": 42.068
+        }
+      ]
+    },
+    {
+      "start": 42.428,
+      "end": 43.628,
+      "text": "come su una zona piatta.",
+      "words": [
+        {
+          "text": "come",
+          "start": 42.428,
+          "end": 42.608
+        },
+        {
+          "text": "su",
+          "start": 42.788,
+          "end": 42.868
+        },
+        {
+          "text": "una",
+          "start": 42.908,
+          "end": 43.008
+        },
+        {
+          "text": "zona",
+          "start": 43.068,
+          "end": 43.228
+        },
+        {
+          "text": "piatta.",
+          "start": 43.268,
+          "end": 43.628
+        }
+      ]
+    },
+    {
+      "start": 44.448,
+      "end": 48.869,
+      "text": "Questa è una bella differenza rispetto al gradiente: una sfumatura dolce di luce dà un",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 44.448,
+          "end": 44.648
+        },
+        {
+          "text": "è",
+          "start": 44.688,
+          "end": 44.728
+        },
+        {
+          "text": "una",
+          "start": 44.748,
+          "end": 44.868
+        },
+        {
+          "text": "bella",
+          "start": 44.968,
+          "end": 45.188
+        },
+        {
+          "text": "differenza",
+          "start": 45.228,
+          "end": 45.688
+        },
+        {
+          "text": "rispetto",
+          "start": 45.728,
+          "end": 46.008
+        },
+        {
+          "text": "al",
+          "start": 46.028,
+          "end": 46.088
+        },
+        {
+          "text": "gradiente:",
+          "start": 46.108,
+          "end": 46.609
+        },
+        {
+          "text": "una",
+          "start": 47.149,
+          "end": 47.269
+        },
+        {
+          "text": "sfumatura",
+          "start": 47.309,
+          "end": 47.709
+        },
+        {
+          "text": "dolce",
+          "start": 47.769,
+          "end": 48.109
+        },
+        {
+          "text": "di",
+          "start": 48.149,
+          "end": 48.209
+        },
+        {
+          "text": "luce",
+          "start": 48.269,
+          "end": 48.549
+        },
+        {
+          "text": "dà",
+          "start": 48.689,
+          "end": 48.769
+        },
+        {
+          "text": "un",
+          "start": 48.809,
+          "end": 48.869
+        }
+      ]
+    },
+    {
+      "start": 48.909,
+      "end": 51.689,
+      "text": "gradiente diverso da zero, anche se non c'è nessun bordo.",
+      "words": [
+        {
+          "text": "gradiente",
+          "start": 48.909,
+          "end": 49.289
+        },
+        {
+          "text": "diverso",
+          "start": 49.349,
+          "end": 49.669
+        },
+        {
+          "text": "da",
+          "start": 49.709,
+          "end": 49.789
+        },
+        {
+          "text": "zero,",
+          "start": 49.869,
+          "end": 50.109
+        },
+        {
+          "text": "anche",
+          "start": 50.569,
+          "end": 50.749
+        },
+        {
+          "text": "se",
+          "start": 50.809,
+          "end": 50.889
+        },
+        {
+          "text": "non",
+          "start": 50.929,
+          "end": 51.029
+        },
+        {
+          "text": "c'è",
+          "start": 51.049,
+          "end": 51.129
+        },
+        {
+          "text": "nessun",
+          "start": 51.169,
+          "end": 51.389
+        },
+        {
+          "text": "bordo.",
+          "start": 51.429,
+          "end": 51.689
+        }
+      ]
+    },
+    {
+      "start": 52.45,
+      "end": 53.85,
+      "text": "Il Laplaciano invece la ignora.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 52.45,
+          "end": 52.53
+        },
+        {
+          "text": "Laplaciano",
+          "start": 52.55,
+          "end": 52.97
+        },
+        {
+          "text": "invece",
+          "start": 53.01,
+          "end": 53.27
+        },
+        {
+          "text": "la",
+          "start": 53.39,
+          "end": 53.45
+        },
+        {
+          "text": "ignora.",
+          "start": 53.51,
+          "end": 53.85
+        }
+      ]
+    }
+  ]
+}

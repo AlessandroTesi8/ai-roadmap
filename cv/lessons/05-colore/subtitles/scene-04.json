@@ -1,0 +1,814 @@
+{
+  "duration": 55.177,
+  "segments": [
+    {
+      "start": 0.328,
+      "end": 3.428,
+      "text": "Costruiamo un metamero a mano: è un classico esercizio.",
+      "words": [
+        {
+          "text": "Costruiamo",
+          "start": 0.328,
+          "end": 0.828
+        },
+        {
+          "text": "un",
+          "start": 0.888,
+          "end": 0.968
+        },
+        {
+          "text": "metamero",
+          "start": 0.988,
+          "end": 1.428
+        },
+        {
+          "text": "a",
+          "start": 1.468,
+          "end": 1.508
+        },
+        {
+          "text": "mano:",
+          "start": 1.588,
+          "end": 1.888
+        },
+        {
+          "text": "è",
+          "start": 2.268,
+          "end": 2.308
+        },
+        {
+          "text": "un",
+          "start": 2.348,
+          "end": 2.408
+        },
+        {
+          "text": "classico",
+          "start": 2.448,
+          "end": 2.828
+        },
+        {
+          "text": "esercizio.",
+          "start": 2.868,
+          "end": 3.428
+        }
+      ]
+    },
+    {
+      "start": 4.108,
+      "end": 7.049,
+      "text": "Usiamo un occhio giocattolo con due coni e tre bande.",
+      "words": [
+        {
+          "text": "Usiamo",
+          "start": 4.108,
+          "end": 4.348
+        },
+        {
+          "text": "un",
+          "start": 4.488,
+          "end": 4.568
+        },
+        {
+          "text": "occhio",
+          "start": 4.628,
+          "end": 4.828
+        },
+        {
+          "text": "giocattolo",
+          "start": 4.908,
+          "end": 5.388
+        },
+        {
+          "text": "con",
+          "start": 5.448,
+          "end": 5.608
+        },
+        {
+          "text": "due",
+          "start": 5.708,
+          "end": 5.868
+        },
+        {
+          "text": "coni",
+          "start": 5.929,
+          "end": 6.249
+        },
+        {
+          "text": "e",
+          "start": 6.449,
+          "end": 6.489
+        },
+        {
+          "text": "tre",
+          "start": 6.569,
+          "end": 6.689
+        },
+        {
+          "text": "bande.",
+          "start": 6.729,
+          "end": 7.049
+        }
+      ]
+    },
+    {
+      "start": 7.749,
+      "end": 11.509,
+      "text": "Il primo cono somma le prime due bande, il secondo le ultime due.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 7.749,
+          "end": 7.809
+        },
+        {
+          "text": "primo",
+          "start": 7.849,
+          "end": 8.009
+        },
+        {
+          "text": "cono",
+          "start": 8.069,
+          "end": 8.309
+        },
+        {
+          "text": "somma",
+          "start": 8.509,
+          "end": 8.749
+        },
+        {
+          "text": "le",
+          "start": 8.909,
+          "end": 8.989
+        },
+        {
+          "text": "prime",
+          "start": 9.029,
+          "end": 9.249
+        },
+        {
+          "text": "due",
+          "start": 9.289,
+          "end": 9.409
+        },
+        {
+          "text": "bande,",
+          "start": 9.449,
+          "end": 9.769
+        },
+        {
+          "text": "il",
+          "start": 10.229,
+          "end": 10.309
+        },
+        {
+          "text": "secondo",
+          "start": 10.349,
+          "end": 10.729
+        },
+        {
+          "text": "le",
+          "start": 10.809,
+          "end": 10.889
+        },
+        {
+          "text": "ultime",
+          "start": 10.949,
+          "end": 11.289
+        },
+        {
+          "text": "due.",
+          "start": 11.349,
+          "end": 11.509
+        }
+      ]
+    },
+    {
+      "start": 12.41,
+      "end": 15.13,
+      "text": "Con lo spettro uno, due, uno,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 12.41,
+          "end": 12.51
+        },
+        {
+          "text": "lo",
+          "start": 12.55,
+          "end": 12.61
+        },
+        {
+          "text": "spettro",
+          "start": 12.65,
+          "end": 13.01
+        },
+        {
+          "text": "uno,",
+          "start": 13.43,
+          "end": 13.69
+        },
+        {
+          "text": "due,",
+          "start": 14.19,
+          "end": 14.45
+        },
+        {
+          "text": "uno,",
+          "start": 14.91,
+          "end": 15.13
+        }
+      ]
+    },
+    {
+      "start": 15.71,
+      "end": 16.97,
+      "text": "le risposte sono tre e tre.",
+      "words": [
+        {
+          "text": "le",
+          "start": 15.71,
+          "end": 15.77
+        },
+        {
+          "text": "risposte",
+          "start": 15.81,
+          "end": 16.23
+        },
+        {
+          "text": "sono",
+          "start": 16.27,
+          "end": 16.45
+        },
+        {
+          "text": "tre",
+          "start": 16.51,
+          "end": 16.63
+        },
+        {
+          "text": "e",
+          "start": 16.75,
+          "end": 16.79
+        },
+        {
+          "text": "tre.",
+          "start": 16.85,
+          "end": 16.97
+        }
+      ]
+    },
+    {
+      "start": 18.091,
+      "end": 21.691,
+      "text": "Ora cerchiamo lo spazio nullo, cioè un vettore che la matrice manda a zero.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 18.091,
+          "end": 18.211
+        },
+        {
+          "text": "cerchiamo",
+          "start": 18.311,
+          "end": 18.651
+        },
+        {
+          "text": "lo",
+          "start": 18.691,
+          "end": 18.751
+        },
+        {
+          "text": "spazio",
+          "start": 18.771,
+          "end": 19.071
+        },
+        {
+          "text": "nullo,",
+          "start": 19.091,
+          "end": 19.371
+        },
+        {
+          "text": "cioè",
+          "start": 19.831,
+          "end": 19.971
+        },
+        {
+          "text": "un",
+          "start": 20.051,
+          "end": 20.111
+        },
+        {
+          "text": "vettore",
+          "start": 20.151,
+          "end": 20.431
+        },
+        {
+          "text": "che",
+          "start": 20.471,
+          "end": 20.551
+        },
+        {
+          "text": "la",
+          "start": 20.611,
+          "end": 20.651
+        },
+        {
+          "text": "matrice",
+          "start": 20.691,
+          "end": 21.031
+        },
+        {
+          "text": "manda",
+          "start": 21.091,
+          "end": 21.291
+        },
+        {
+          "text": "a",
+          "start": 21.351,
+          "end": 21.391
+        },
+        {
+          "text": "zero.",
+          "start": 21.451,
+          "end": 21.691
+        }
+      ]
+    },
+    {
+      "start": 22.591,
+      "end": 25.212,
+      "text": "La prima riga dice che i primi due numeri devono essere opposti.",
+      "words": [
+        {
+          "text": "La",
+          "start": 22.591,
+          "end": 22.651
+        },
+        {
+          "text": "prima",
+          "start": 22.671,
+          "end": 22.851
+        },
+        {
+          "text": "riga",
+          "start": 22.891,
+          "end": 23.071
+        },
+        {
+          "text": "dice",
+          "start": 23.131,
+          "end": 23.312
+        },
+        {
+          "text": "che",
+          "start": 23.372,
+          "end": 23.432
+        },
+        {
+          "text": "i",
+          "start": 23.492,
+          "end": 23.532
+        },
+        {
+          "text": "primi",
+          "start": 23.532,
+          "end": 23.752
+        },
+        {
+          "text": "due",
+          "start": 23.812,
+          "end": 23.952
+        },
+        {
+          "text": "numeri",
+          "start": 23.992,
+          "end": 24.232
+        },
+        {
+          "text": "devono",
+          "start": 24.272,
+          "end": 24.492
+        },
+        {
+          "text": "essere",
+          "start": 24.532,
+          "end": 24.752
+        },
+        {
+          "text": "opposti.",
+          "start": 24.792,
+          "end": 25.212
+        }
+      ]
+    },
+    {
+      "start": 25.932,
+      "end": 27.992,
+      "text": "La seconda dice lo stesso per gli ultimi due.",
+      "words": [
+        {
+          "text": "La",
+          "start": 25.932,
+          "end": 25.992
+        },
+        {
+          "text": "seconda",
+          "start": 26.032,
+          "end": 26.352
+        },
+        {
+          "text": "dice",
+          "start": 26.392,
+          "end": 26.572
+        },
+        {
+          "text": "lo",
+          "start": 26.612,
+          "end": 26.692
+        },
+        {
+          "text": "stesso",
+          "start": 26.732,
+          "end": 27.152
+        },
+        {
+          "text": "per",
+          "start": 27.212,
+          "end": 27.312
+        },
+        {
+          "text": "gli",
+          "start": 27.332,
+          "end": 27.452
+        },
+        {
+          "text": "ultimi",
+          "start": 27.472,
+          "end": 27.752
+        },
+        {
+          "text": "due.",
+          "start": 27.812,
+          "end": 27.992
+        }
+      ]
+    },
+    {
+      "start": 28.832,
+      "end": 31.273,
+      "text": "Quindi: uno, meno uno, uno.",
+      "words": [
+        {
+          "text": "Quindi:",
+          "start": 28.832,
+          "end": 29.093
+        },
+        {
+          "text": "uno,",
+          "start": 29.473,
+          "end": 29.673
+        },
+        {
+          "text": "meno",
+          "start": 30.273,
+          "end": 30.473
+        },
+        {
+          "text": "uno,",
+          "start": 30.553,
+          "end": 30.713
+        },
+        {
+          "text": "uno.",
+          "start": 31.113,
+          "end": 31.273
+        }
+      ]
+    },
+    {
+      "start": 32.353,
+      "end": 33.953,
+      "text": "Sommiamolo allo spettro di partenza,",
+      "words": [
+        {
+          "text": "Sommiamolo",
+          "start": 32.353,
+          "end": 32.793
+        },
+        {
+          "text": "allo",
+          "start": 32.833,
+          "end": 32.973
+        },
+        {
+          "text": "spettro",
+          "start": 33.033,
+          "end": 33.353
+        },
+        {
+          "text": "di",
+          "start": 33.393,
+          "end": 33.453
+        },
+        {
+          "text": "partenza,",
+          "start": 33.473,
+          "end": 33.953
+        }
+      ]
+    },
+    {
+      "start": 34.513,
+      "end": 36.994,
+      "text": "e otteniamo due, uno, due.",
+      "words": [
+        {
+          "text": "e",
+          "start": 34.513,
+          "end": 34.553
+        },
+        {
+          "text": "otteniamo",
+          "start": 34.573,
+          "end": 34.954
+        },
+        {
+          "text": "due,",
+          "start": 35.354,
+          "end": 35.574
+        },
+        {
+          "text": "uno,",
+          "start": 36.194,
+          "end": 36.374
+        },
+        {
+          "text": "due.",
+          "start": 36.814,
+          "end": 36.994
+        }
+      ]
+    },
+    {
+      "start": 37.894,
+      "end": 38.334,
+      "text": "Le risposte?",
+      "words": [
+        {
+          "text": "Le",
+          "start": 37.894,
+          "end": 37.934
+        },
+        {
+          "text": "risposte?",
+          "start": 37.974,
+          "end": 38.334
+        }
+      ]
+    },
+    {
+      "start": 39.174,
+      "end": 40.234,
+      "text": "Di nuovo tre e tre.",
+      "words": [
+        {
+          "text": "Di",
+          "start": 39.174,
+          "end": 39.234
+        },
+        {
+          "text": "nuovo",
+          "start": 39.274,
+          "end": 39.494
+        },
+        {
+          "text": "tre",
+          "start": 39.674,
+          "end": 39.794
+        },
+        {
+          "text": "e",
+          "start": 40.034,
+          "end": 40.074
+        },
+        {
+          "text": "tre.",
+          "start": 40.114,
+          "end": 40.234
+        }
+      ]
+    },
+    {
+      "start": 41.075,
+      "end": 44.175,
+      "text": "Due spettri fisicamente diversi, un solo colore percepito.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 41.075,
+          "end": 41.195
+        },
+        {
+          "text": "spettri",
+          "start": 41.215,
+          "end": 41.495
+        },
+        {
+          "text": "fisicamente",
+          "start": 41.555,
+          "end": 42.075
+        },
+        {
+          "text": "diversi,",
+          "start": 42.115,
+          "end": 42.555
+        },
+        {
+          "text": "un",
+          "start": 42.975,
+          "end": 43.075
+        },
+        {
+          "text": "solo",
+          "start": 43.155,
+          "end": 43.375
+        },
+        {
+          "text": "colore",
+          "start": 43.415,
+          "end": 43.675
+        },
+        {
+          "text": "percepito.",
+          "start": 43.695,
+          "end": 44.175
+        }
+      ]
+    },
+    {
+      "start": 44.875,
+      "end": 47.316,
+      "text": "Ma una camera con altre sensibilità li distingue benissimo.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 44.875,
+          "end": 44.915
+        },
+        {
+          "text": "una",
+          "start": 45.015,
+          "end": 45.115
+        },
+        {
+          "text": "camera",
+          "start": 45.155,
+          "end": 45.415
+        },
+        {
+          "text": "con",
+          "start": 45.475,
+          "end": 45.575
+        },
+        {
+          "text": "altre",
+          "start": 45.615,
+          "end": 45.795
+        },
+        {
+          "text": "sensibilità",
+          "start": 45.835,
+          "end": 46.316
+        },
+        {
+          "text": "li",
+          "start": 46.376,
+          "end": 46.436
+        },
+        {
+          "text": "distingue",
+          "start": 46.476,
+          "end": 46.836
+        },
+        {
+          "text": "benissimo.",
+          "start": 46.876,
+          "end": 47.316
+        }
+      ]
+    },
+    {
+      "start": 48.216,
+      "end": 49.676,
+      "text": "Attenzione a un vincolo fisico:",
+      "words": [
+        {
+          "text": "Attenzione",
+          "start": 48.216,
+          "end": 48.696
+        },
+        {
+          "text": "a",
+          "start": 48.736,
+          "end": 48.776
+        },
+        {
+          "text": "un",
+          "start": 48.796,
+          "end": 48.856
+        },
+        {
+          "text": "vincolo",
+          "start": 48.896,
+          "end": 49.236
+        },
+        {
+          "text": "fisico:",
+          "start": 49.276,
+          "end": 49.676
+        }
+      ]
+    },
+    {
+      "start": 50.296,
+      "end": 54.677,
+      "text": "uno spettro non può essere negativo, quindi non puoi aggiungere quanto vuoi di quel vettore.",
+      "words": [
+        {
+          "text": "uno",
+          "start": 50.296,
+          "end": 50.396
+        },
+        {
+          "text": "spettro",
+          "start": 50.436,
+          "end": 50.716
+        },
+        {
+          "text": "non",
+          "start": 50.776,
+          "end": 50.896
+        },
+        {
+          "text": "può",
+          "start": 50.936,
+          "end": 51.016
+        },
+        {
+          "text": "essere",
+          "start": 51.096,
+          "end": 51.376
+        },
+        {
+          "text": "negativo,",
+          "start": 51.436,
+          "end": 51.857
+        },
+        {
+          "text": "quindi",
+          "start": 52.257,
+          "end": 52.417
+        },
+        {
+          "text": "non",
+          "start": 52.477,
+          "end": 52.617
+        },
+        {
+          "text": "puoi",
+          "start": 52.697,
+          "end": 52.897
+        },
+        {
+          "text": "aggiungere",
+          "start": 52.957,
+          "end": 53.417
+        },
+        {
+          "text": "quanto",
+          "start": 53.477,
+          "end": 53.777
+        },
+        {
+          "text": "vuoi",
+          "start": 53.837,
+          "end": 54.037
+        },
+        {
+          "text": "di",
+          "start": 54.077,
+          "end": 54.137
+        },
+        {
+          "text": "quel",
+          "start": 54.157,
+          "end": 54.297
+        },
+        {
+          "text": "vettore.",
+          "start": 54.317,
+          "end": 54.677
+        }
+      ]
+    }
+  ]
+}

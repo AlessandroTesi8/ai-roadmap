@@ -1,0 +1,916 @@
+{
+  "duration": 59.794,
+  "segments": [
+    {
+      "start": 1.249,
+      "end": 2.629,
+      "text": "La gaussiana continua è perfetta,",
+      "words": [
+        {
+          "text": "La",
+          "start": 1.249,
+          "end": 1.309
+        },
+        {
+          "text": "gaussiana",
+          "start": 1.349,
+          "end": 1.689
+        },
+        {
+          "text": "continua",
+          "start": 1.709,
+          "end": 2.009
+        },
+        {
+          "text": "è",
+          "start": 2.049,
+          "end": 2.089
+        },
+        {
+          "text": "perfetta,",
+          "start": 2.129,
+          "end": 2.629
+        }
+      ]
+    },
+    {
+      "start": 3.249,
+      "end": 4.789,
+      "text": "quella campionata un po' meno.",
+      "words": [
+        {
+          "text": "quella",
+          "start": 3.249,
+          "end": 3.409
+        },
+        {
+          "text": "campionata",
+          "start": 3.429,
+          "end": 3.889
+        },
+        {
+          "text": "un",
+          "start": 4.329,
+          "end": 4.409
+        },
+        {
+          "text": "po'",
+          "start": 4.449,
+          "end": 4.509
+        },
+        {
+          "text": "meno.",
+          "start": 4.569,
+          "end": 4.789
+        }
+      ]
+    },
+    {
+      "start": 5.569,
+      "end": 7.949,
+      "text": "La tronchi, la somma non fa esattamente uno,",
+      "words": [
+        {
+          "text": "La",
+          "start": 5.569,
+          "end": 5.629
+        },
+        {
+          "text": "tronchi,",
+          "start": 5.669,
+          "end": 6.049
+        },
+        {
+          "text": "la",
+          "start": 6.509,
+          "end": 6.569
+        },
+        {
+          "text": "somma",
+          "start": 6.609,
+          "end": 6.809
+        },
+        {
+          "text": "non",
+          "start": 6.889,
+          "end": 7.009
+        },
+        {
+          "text": "fa",
+          "start": 7.049,
+          "end": 7.129
+        },
+        {
+          "text": "esattamente",
+          "start": 7.189,
+          "end": 7.709
+        },
+        {
+          "text": "uno,",
+          "start": 7.809,
+          "end": 7.949
+        }
+      ]
+    },
+    {
+      "start": 8.589,
+      "end": 10.67,
+      "text": "e le varianze si sommano solo all'incirca.",
+      "words": [
+        {
+          "text": "e",
+          "start": 8.589,
+          "end": 8.629
+        },
+        {
+          "text": "le",
+          "start": 8.75,
+          "end": 8.81
+        },
+        {
+          "text": "varianze",
+          "start": 8.83,
+          "end": 9.21
+        },
+        {
+          "text": "si",
+          "start": 9.25,
+          "end": 9.33
+        },
+        {
+          "text": "sommano",
+          "start": 9.37,
+          "end": 9.71
+        },
+        {
+          "text": "solo",
+          "start": 9.79,
+          "end": 9.99
+        },
+        {
+          "text": "all'incirca.",
+          "start": 10.05,
+          "end": 10.67
+        }
+      ]
+    },
+    {
+      "start": 11.37,
+      "end": 13.69,
+      "text": "Dopo tante passate, gli errori si accumulano.",
+      "words": [
+        {
+          "text": "Dopo",
+          "start": 11.37,
+          "end": 11.57
+        },
+        {
+          "text": "tante",
+          "start": 11.63,
+          "end": 11.91
+        },
+        {
+          "text": "passate,",
+          "start": 11.97,
+          "end": 12.43
+        },
+        {
+          "text": "gli",
+          "start": 12.65,
+          "end": 12.75
+        },
+        {
+          "text": "errori",
+          "start": 12.77,
+          "end": 13.01
+        },
+        {
+          "text": "si",
+          "start": 13.07,
+          "end": 13.13
+        },
+        {
+          "text": "accumulano.",
+          "start": 13.15,
+          "end": 13.69
+        }
+      ]
+    },
+    {
+      "start": 14.63,
+      "end": 17.51,
+      "text": "Il filtro binomiale risolve tutto con numeri interi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 14.63,
+          "end": 14.71
+        },
+        {
+          "text": "filtro",
+          "start": 14.75,
+          "end": 15.03
+        },
+        {
+          "text": "binomiale",
+          "start": 15.11,
+          "end": 15.63
+        },
+        {
+          "text": "risolve",
+          "start": 15.81,
+          "end": 16.19
+        },
+        {
+          "text": "tutto",
+          "start": 16.33,
+          "end": 16.67
+        },
+        {
+          "text": "con",
+          "start": 16.73,
+          "end": 16.85
+        },
+        {
+          "text": "numeri",
+          "start": 16.91,
+          "end": 17.11
+        },
+        {
+          "text": "interi.",
+          "start": 17.15,
+          "end": 17.51
+        }
+      ]
+    },
+    {
+      "start": 18.11,
+      "end": 20.851,
+      "text": "Parti da uno, uno, e lo convolvi con se stesso.",
+      "words": [
+        {
+          "text": "Parti",
+          "start": 18.11,
+          "end": 18.39
+        },
+        {
+          "text": "da",
+          "start": 18.43,
+          "end": 18.49
+        },
+        {
+          "text": "uno,",
+          "start": 18.61,
+          "end": 18.81
+        },
+        {
+          "text": "uno,",
+          "start": 19.05,
+          "end": 19.25
+        },
+        {
+          "text": "e",
+          "start": 19.67,
+          "end": 19.71
+        },
+        {
+          "text": "lo",
+          "start": 19.73,
+          "end": 19.79
+        },
+        {
+          "text": "convolvi",
+          "start": 19.83,
+          "end": 20.191
+        },
+        {
+          "text": "con",
+          "start": 20.231,
+          "end": 20.351
+        },
+        {
+          "text": "se",
+          "start": 20.391,
+          "end": 20.451
+        },
+        {
+          "text": "stesso.",
+          "start": 20.511,
+          "end": 20.851
+        }
+      ]
+    },
+    {
+      "start": 21.551,
+      "end": 24.471,
+      "text": "Viene fuori il triangolo di Tartaglia: uno, due, uno;",
+      "words": [
+        {
+          "text": "Viene",
+          "start": 21.551,
+          "end": 21.731
+        },
+        {
+          "text": "fuori",
+          "start": 21.751,
+          "end": 21.931
+        },
+        {
+          "text": "il",
+          "start": 21.951,
+          "end": 22.011
+        },
+        {
+          "text": "triangolo",
+          "start": 22.031,
+          "end": 22.431
+        },
+        {
+          "text": "di",
+          "start": 22.451,
+          "end": 22.511
+        },
+        {
+          "text": "Tartaglia:",
+          "start": 22.551,
+          "end": 23.011
+        },
+        {
+          "text": "uno,",
+          "start": 23.471,
+          "end": 23.651
+        },
+        {
+          "text": "due,",
+          "start": 23.871,
+          "end": 24.031
+        },
+        {
+          "text": "uno;",
+          "start": 24.271,
+          "end": 24.471
+        }
+      ]
+    },
+    {
+      "start": 24.811,
+      "end": 28.271,
+      "text": "poi uno, tre, tre, uno; poi uno, quattro, sei,",
+      "words": [
+        {
+          "text": "poi",
+          "start": 24.811,
+          "end": 24.971
+        },
+        {
+          "text": "uno,",
+          "start": 25.131,
+          "end": 25.291
+        },
+        {
+          "text": "tre,",
+          "start": 25.491,
+          "end": 25.671
+        },
+        {
+          "text": "tre,",
+          "start": 25.891,
+          "end": 26.031
+        },
+        {
+          "text": "uno;",
+          "start": 26.331,
+          "end": 26.511
+        },
+        {
+          "text": "poi",
+          "start": 26.871,
+          "end": 27.031
+        },
+        {
+          "text": "uno,",
+          "start": 27.271,
+          "end": 27.431
+        },
+        {
+          "text": "quattro,",
+          "start": 27.551,
+          "end": 27.911
+        },
+        {
+          "text": "sei,",
+          "start": 28.091,
+          "end": 28.271
+        }
+      ]
+    },
+    {
+      "start": 28.451,
+      "end": 29.211,
+      "text": "quattro, uno.",
+      "words": [
+        {
+          "text": "quattro,",
+          "start": 28.451,
+          "end": 28.811
+        },
+        {
+          "text": "uno.",
+          "start": 29.051,
+          "end": 29.211
+        }
+      ]
+    },
+    {
+      "start": 30.051,
+      "end": 32.112,
+      "text": "Dividi per due alla n, e sei a posto.",
+      "words": [
+        {
+          "text": "Dividi",
+          "start": 30.051,
+          "end": 30.351
+        },
+        {
+          "text": "per",
+          "start": 30.411,
+          "end": 30.531
+        },
+        {
+          "text": "due",
+          "start": 30.571,
+          "end": 30.711
+        },
+        {
+          "text": "alla",
+          "start": 30.751,
+          "end": 30.911
+        },
+        {
+          "text": "n,",
+          "start": 31.051,
+          "end": 31.091
+        },
+        {
+          "text": "e",
+          "start": 31.532,
+          "end": 31.572
+        },
+        {
+          "text": "sei",
+          "start": 31.632,
+          "end": 31.752
+        },
+        {
+          "text": "a",
+          "start": 31.772,
+          "end": 31.812
+        },
+        {
+          "text": "posto.",
+          "start": 31.852,
+          "end": 32.112
+        }
+      ]
+    },
+    {
+      "start": 32.732,
+      "end": 36.712,
+      "text": "La varianza è n quarti, e la risposta in frequenza è un coseno elevato alla",
+      "words": [
+        {
+          "text": "La",
+          "start": 32.732,
+          "end": 32.792
+        },
+        {
+          "text": "varianza",
+          "start": 32.812,
+          "end": 33.132
+        },
+        {
+          "text": "è",
+          "start": 33.212,
+          "end": 33.252
+        },
+        {
+          "text": "n",
+          "start": 33.252,
+          "end": 33.292
+        },
+        {
+          "text": "quarti,",
+          "start": 33.392,
+          "end": 33.752
+        },
+        {
+          "text": "e",
+          "start": 33.972,
+          "end": 34.012
+        },
+        {
+          "text": "la",
+          "start": 34.052,
+          "end": 34.092
+        },
+        {
+          "text": "risposta",
+          "start": 34.132,
+          "end": 34.452
+        },
+        {
+          "text": "in",
+          "start": 34.492,
+          "end": 34.532
+        },
+        {
+          "text": "frequenza",
+          "start": 34.552,
+          "end": 34.932
+        },
+        {
+          "text": "è",
+          "start": 35.132,
+          "end": 35.172
+        },
+        {
+          "text": "un",
+          "start": 35.252,
+          "end": 35.332
+        },
+        {
+          "text": "coseno",
+          "start": 35.432,
+          "end": 35.912
+        },
+        {
+          "text": "elevato",
+          "start": 36.192,
+          "end": 36.532
+        },
+        {
+          "text": "alla",
+          "start": 36.572,
+          "end": 36.712
+        }
+      ]
+    },
+    {
+      "start": 36.832,
+      "end": 40.032,
+      "text": "n: scende sempre, e vale zero alla frequenza massima.",
+      "words": [
+        {
+          "text": "n:",
+          "start": 36.832,
+          "end": 36.872
+        },
+        {
+          "text": "scende",
+          "start": 37.492,
+          "end": 37.732
+        },
+        {
+          "text": "sempre,",
+          "start": 37.792,
+          "end": 38.132
+        },
+        {
+          "text": "e",
+          "start": 38.692,
+          "end": 38.732
+        },
+        {
+          "text": "vale",
+          "start": 38.752,
+          "end": 38.912
+        },
+        {
+          "text": "zero",
+          "start": 38.992,
+          "end": 39.172
+        },
+        {
+          "text": "alla",
+          "start": 39.172,
+          "end": 39.292
+        },
+        {
+          "text": "frequenza",
+          "start": 39.292,
+          "end": 39.632
+        },
+        {
+          "text": "massima.",
+          "start": 39.672,
+          "end": 40.032
+        }
+      ]
+    },
+    {
+      "start": 40.672,
+      "end": 44.453,
+      "text": "Comporre due binomiali dà un altro binomiale, in modo esatto.",
+      "words": [
+        {
+          "text": "Comporre",
+          "start": 40.672,
+          "end": 41.072
+        },
+        {
+          "text": "due",
+          "start": 41.152,
+          "end": 41.312
+        },
+        {
+          "text": "binomiali",
+          "start": 41.352,
+          "end": 41.792
+        },
+        {
+          "text": "dà",
+          "start": 41.932,
+          "end": 42.012
+        },
+        {
+          "text": "un",
+          "start": 42.132,
+          "end": 42.212
+        },
+        {
+          "text": "altro",
+          "start": 42.292,
+          "end": 42.553
+        },
+        {
+          "text": "binomiale,",
+          "start": 42.593,
+          "end": 43.073
+        },
+        {
+          "text": "in",
+          "start": 43.353,
+          "end": 43.433
+        },
+        {
+          "text": "modo",
+          "start": 43.493,
+          "end": 43.733
+        },
+        {
+          "text": "esatto.",
+          "start": 43.993,
+          "end": 44.453
+        }
+      ]
+    },
+    {
+      "start": 45.273,
+      "end": 47.253,
+      "text": "Con n uguale quattro la varianza è uno.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 45.273,
+          "end": 45.413
+        },
+        {
+          "text": "n",
+          "start": 45.513,
+          "end": 45.553
+        },
+        {
+          "text": "uguale",
+          "start": 45.633,
+          "end": 45.853
+        },
+        {
+          "text": "quattro",
+          "start": 45.873,
+          "end": 46.193
+        },
+        {
+          "text": "la",
+          "start": 46.333,
+          "end": 46.393
+        },
+        {
+          "text": "varianza",
+          "start": 46.413,
+          "end": 46.793
+        },
+        {
+          "text": "è",
+          "start": 46.953,
+          "end": 46.993
+        },
+        {
+          "text": "uno.",
+          "start": 47.093,
+          "end": 47.253
+        }
+      ]
+    },
+    {
+      "start": 47.973,
+      "end": 51.853,
+      "text": "Confrontalo con la gaussiana di sigma uno: i numeri sono quasi gli stessi.",
+      "words": [
+        {
+          "text": "Confrontalo",
+          "start": 47.973,
+          "end": 48.513
+        },
+        {
+          "text": "con",
+          "start": 48.553,
+          "end": 48.653
+        },
+        {
+          "text": "la",
+          "start": 48.673,
+          "end": 48.733
+        },
+        {
+          "text": "gaussiana",
+          "start": 48.773,
+          "end": 49.153
+        },
+        {
+          "text": "di",
+          "start": 49.193,
+          "end": 49.233
+        },
+        {
+          "text": "sigma",
+          "start": 49.313,
+          "end": 49.553
+        },
+        {
+          "text": "uno:",
+          "start": 49.653,
+          "end": 49.813
+        },
+        {
+          "text": "i",
+          "start": 50.333,
+          "end": 50.373
+        },
+        {
+          "text": "numeri",
+          "start": 50.413,
+          "end": 50.633
+        },
+        {
+          "text": "sono",
+          "start": 50.693,
+          "end": 50.873
+        },
+        {
+          "text": "quasi",
+          "start": 50.993,
+          "end": 51.293
+        },
+        {
+          "text": "gli",
+          "start": 51.313,
+          "end": 51.433
+        },
+        {
+          "text": "stessi.",
+          "start": 51.493,
+          "end": 51.853
+        }
+      ]
+    },
+    {
+      "start": 52.233,
+      "end": 54.814,
+      "text": "Non è un caso, è il teorema del limite centrale:",
+      "words": [
+        {
+          "text": "Non",
+          "start": 52.233,
+          "end": 52.353
+        },
+        {
+          "text": "è",
+          "start": 52.373,
+          "end": 52.413
+        },
+        {
+          "text": "un",
+          "start": 52.433,
+          "end": 52.493
+        },
+        {
+          "text": "caso,",
+          "start": 52.513,
+          "end": 52.793
+        },
+        {
+          "text": "è",
+          "start": 53.233,
+          "end": 53.273
+        },
+        {
+          "text": "il",
+          "start": 53.313,
+          "end": 53.373
+        },
+        {
+          "text": "teorema",
+          "start": 53.413,
+          "end": 53.774
+        },
+        {
+          "text": "del",
+          "start": 53.894,
+          "end": 54.014
+        },
+        {
+          "text": "limite",
+          "start": 54.054,
+          "end": 54.334
+        },
+        {
+          "text": "centrale:",
+          "start": 54.374,
+          "end": 54.814
+        }
+      ]
+    },
+    {
+      "start": 55.474,
+      "end": 59.294,
+      "text": "convolvendo tante volte un kernel con se stesso, si tende a una gaussiana.",
+      "words": [
+        {
+          "text": "convolvendo",
+          "start": 55.474,
+          "end": 55.954
+        },
+        {
+          "text": "tante",
+          "start": 56.034,
+          "end": 56.274
+        },
+        {
+          "text": "volte",
+          "start": 56.314,
+          "end": 56.594
+        },
+        {
+          "text": "un",
+          "start": 56.654,
+          "end": 56.734
+        },
+        {
+          "text": "kernel",
+          "start": 56.794,
+          "end": 57.174
+        },
+        {
+          "text": "con",
+          "start": 57.234,
+          "end": 57.354
+        },
+        {
+          "text": "se",
+          "start": 57.394,
+          "end": 57.474
+        },
+        {
+          "text": "stesso,",
+          "start": 57.534,
+          "end": 57.874
+        },
+        {
+          "text": "si",
+          "start": 58.214,
+          "end": 58.294
+        },
+        {
+          "text": "tende",
+          "start": 58.354,
+          "end": 58.574
+        },
+        {
+          "text": "a",
+          "start": 58.614,
+          "end": 58.654
+        },
+        {
+          "text": "una",
+          "start": 58.654,
+          "end": 58.754
+        },
+        {
+          "text": "gaussiana.",
+          "start": 58.814,
+          "end": 59.294
+        }
+      ]
+    }
+  ]
+}

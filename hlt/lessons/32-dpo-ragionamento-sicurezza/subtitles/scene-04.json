@@ -1,0 +1,756 @@
+{
+  "duration": 56.76,
+  "segments": [
+    {
+      "start": 0.276,
+      "end": 2.416,
+      "text": "Abbiamo insegnato al modello a piacere.",
+      "words": [
+        {
+          "text": "Abbiamo",
+          "start": 0.276,
+          "end": 0.536
+        },
+        {
+          "text": "insegnato",
+          "start": 0.576,
+          "end": 1.056
+        },
+        {
+          "text": "al",
+          "start": 1.096,
+          "end": 1.176
+        },
+        {
+          "text": "modello",
+          "start": 1.216,
+          "end": 1.636
+        },
+        {
+          "text": "a",
+          "start": 1.836,
+          "end": 1.8760000000000001
+        },
+        {
+          "text": "piacere.",
+          "start": 1.956,
+          "end": 2.416
+        }
+      ]
+    },
+    {
+      "start": 3.096,
+      "end": 3.576,
+      "text": "È un problema?",
+      "words": [
+        {
+          "text": "È",
+          "start": 3.096,
+          "end": 3.136
+        },
+        {
+          "text": "un",
+          "start": 3.156,
+          "end": 3.216
+        },
+        {
+          "text": "problema?",
+          "start": 3.216,
+          "end": 3.576
+        }
+      ]
+    },
+    {
+      "start": 4.776,
+      "end": 5.256,
+      "text": "A volte sì.",
+      "words": [
+        {
+          "text": "A",
+          "start": 4.776,
+          "end": 4.816
+        },
+        {
+          "text": "volte",
+          "start": 4.876,
+          "end": 5.096
+        },
+        {
+          "text": "sì.",
+          "start": 5.156,
+          "end": 5.256
+        }
+      ]
+    },
+    {
+      "start": 6.216,
+      "end": 8.597,
+      "text": "Se dici una cosa sbagliata, spesso ti dà ragione.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 6.216,
+          "end": 6.296
+        },
+        {
+          "text": "dici",
+          "start": 6.336,
+          "end": 6.536
+        },
+        {
+          "text": "una",
+          "start": 6.596,
+          "end": 6.716
+        },
+        {
+          "text": "cosa",
+          "start": 6.756,
+          "end": 6.936
+        },
+        {
+          "text": "sbagliata,",
+          "start": 6.976,
+          "end": 7.557
+        },
+        {
+          "text": "spesso",
+          "start": 7.677,
+          "end": 7.977
+        },
+        {
+          "text": "ti",
+          "start": 8.037,
+          "end": 8.097
+        },
+        {
+          "text": "dà",
+          "start": 8.157,
+          "end": 8.217
+        },
+        {
+          "text": "ragione.",
+          "start": 8.257,
+          "end": 8.597
+        }
+      ]
+    },
+    {
+      "start": 9.297,
+      "end": 14.997,
+      "text": "Non è gentilezza: nei dati, le persone tendevano a preferire le risposte che le confermavano.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 9.297,
+          "end": 9.437
+        },
+        {
+          "text": "è",
+          "start": 9.477,
+          "end": 9.517
+        },
+        {
+          "text": "gentilezza:",
+          "start": 9.577,
+          "end": 10.317
+        },
+        {
+          "text": "nei",
+          "start": 10.937,
+          "end": 11.077
+        },
+        {
+          "text": "dati,",
+          "start": 11.137,
+          "end": 11.437
+        },
+        {
+          "text": "le",
+          "start": 11.837,
+          "end": 11.917
+        },
+        {
+          "text": "persone",
+          "start": 11.937,
+          "end": 12.277
+        },
+        {
+          "text": "tendevano",
+          "start": 12.397,
+          "end": 12.837
+        },
+        {
+          "text": "a",
+          "start": 12.877,
+          "end": 12.917
+        },
+        {
+          "text": "preferire",
+          "start": 12.957,
+          "end": 13.497
+        },
+        {
+          "text": "le",
+          "start": 13.557,
+          "end": 13.617
+        },
+        {
+          "text": "risposte",
+          "start": 13.657,
+          "end": 14.117
+        },
+        {
+          "text": "che",
+          "start": 14.157,
+          "end": 14.237
+        },
+        {
+          "text": "le",
+          "start": 14.277,
+          "end": 14.337
+        },
+        {
+          "text": "confermavano.",
+          "start": 14.357,
+          "end": 14.997
+        }
+      ]
+    },
+    {
+      "start": 15.717,
+      "end": 19.657,
+      "text": "Si chiama adulazione, e mostra il difetto di tutto l'impianto:",
+      "words": [
+        {
+          "text": "Si",
+          "start": 15.717,
+          "end": 15.797
+        },
+        {
+          "text": "chiama",
+          "start": 15.837,
+          "end": 16.037
+        },
+        {
+          "text": "adulazione,",
+          "start": 16.257,
+          "end": 17.057
+        },
+        {
+          "text": "e",
+          "start": 17.597,
+          "end": 17.637
+        },
+        {
+          "text": "mostra",
+          "start": 17.677,
+          "end": 17.937
+        },
+        {
+          "text": "il",
+          "start": 18.017,
+          "end": 18.077
+        },
+        {
+          "text": "difetto",
+          "start": 18.117,
+          "end": 18.497
+        },
+        {
+          "text": "di",
+          "start": 18.557,
+          "end": 18.637
+        },
+        {
+          "text": "tutto",
+          "start": 18.717,
+          "end": 19.017
+        },
+        {
+          "text": "l'impianto:",
+          "start": 19.057,
+          "end": 19.657
+        }
+      ]
+    },
+    {
+      "start": 20.177,
+      "end": 23.658,
+      "text": "le preferenze dicono che cosa piace, non che cosa è vero.",
+      "words": [
+        {
+          "text": "le",
+          "start": 20.177,
+          "end": 20.237
+        },
+        {
+          "text": "preferenze",
+          "start": 20.257,
+          "end": 20.837
+        },
+        {
+          "text": "dicono",
+          "start": 21.037,
+          "end": 21.337
+        },
+        {
+          "text": "che",
+          "start": 21.417,
+          "end": 21.497
+        },
+        {
+          "text": "cosa",
+          "start": 21.557,
+          "end": 21.757
+        },
+        {
+          "text": "piace,",
+          "start": 21.817,
+          "end": 22.237
+        },
+        {
+          "text": "non",
+          "start": 22.777,
+          "end": 22.917
+        },
+        {
+          "text": "che",
+          "start": 22.957,
+          "end": 23.037
+        },
+        {
+          "text": "cosa",
+          "start": 23.097,
+          "end": 23.297
+        },
+        {
+          "text": "è",
+          "start": 23.337,
+          "end": 23.377
+        },
+        {
+          "text": "vero.",
+          "start": 23.417,
+          "end": 23.658
+        }
+      ]
+    },
+    {
+      "start": 24.698,
+      "end": 26.098,
+      "text": "Poi ci sono le allucinazioni.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 24.698,
+          "end": 24.858
+        },
+        {
+          "text": "ci",
+          "start": 24.898,
+          "end": 24.978
+        },
+        {
+          "text": "sono",
+          "start": 25.018,
+          "end": 25.218
+        },
+        {
+          "text": "le",
+          "start": 25.298,
+          "end": 25.358
+        },
+        {
+          "text": "allucinazioni.",
+          "start": 25.378,
+          "end": 26.098
+        }
+      ]
+    },
+    {
+      "start": 26.938,
+      "end": 27.998,
+      "text": "L'eccesso di sicurezza.",
+      "words": [
+        {
+          "text": "L'eccesso",
+          "start": 26.938,
+          "end": 27.338
+        },
+        {
+          "text": "di",
+          "start": 27.378,
+          "end": 27.438
+        },
+        {
+          "text": "sicurezza.",
+          "start": 27.478,
+          "end": 27.998
+        }
+      ]
+    },
+    {
+      "start": 28.758,
+      "end": 33.798,
+      "text": "E la calibrazione: un modello ben calibrato, quando dice ottanta per cento,",
+      "words": [
+        {
+          "text": "E",
+          "start": 28.758,
+          "end": 28.798
+        },
+        {
+          "text": "la",
+          "start": 28.858,
+          "end": 28.918
+        },
+        {
+          "text": "calibrazione:",
+          "start": 28.998,
+          "end": 29.818
+        },
+        {
+          "text": "un",
+          "start": 30.678,
+          "end": 30.758
+        },
+        {
+          "text": "modello",
+          "start": 30.778,
+          "end": 31.078
+        },
+        {
+          "text": "ben",
+          "start": 31.138,
+          "end": 31.278
+        },
+        {
+          "text": "calibrato,",
+          "start": 31.338,
+          "end": 31.918
+        },
+        {
+          "text": "quando",
+          "start": 32.198,
+          "end": 32.398
+        },
+        {
+          "text": "dice",
+          "start": 32.418,
+          "end": 32.638
+        },
+        {
+          "text": "ottanta",
+          "start": 32.798,
+          "end": 33.238
+        },
+        {
+          "text": "per",
+          "start": 33.278,
+          "end": 33.378
+        },
+        {
+          "text": "cento,",
+          "start": 33.458,
+          "end": 33.798
+        }
+      ]
+    },
+    {
+      "start": 34.198,
+      "end": 35.778,
+      "text": "ha ragione otto volte su dieci.",
+      "words": [
+        {
+          "text": "ha",
+          "start": 34.198,
+          "end": 34.238
+        },
+        {
+          "text": "ragione",
+          "start": 34.358,
+          "end": 34.678
+        },
+        {
+          "text": "otto",
+          "start": 34.838,
+          "end": 35.058
+        },
+        {
+          "text": "volte",
+          "start": 35.078,
+          "end": 35.318
+        },
+        {
+          "text": "su",
+          "start": 35.358,
+          "end": 35.418
+        },
+        {
+          "text": "dieci.",
+          "start": 35.478,
+          "end": 35.778
+        }
+      ]
+    },
+    {
+      "start": 37.398,
+      "end": 39.598,
+      "text": "I rimedi esistono, e sono parziali:",
+      "words": [
+        {
+          "text": "I",
+          "start": 37.398,
+          "end": 37.438
+        },
+        {
+          "text": "rimedi",
+          "start": 37.478,
+          "end": 37.758
+        },
+        {
+          "text": "esistono,",
+          "start": 37.838,
+          "end": 38.318
+        },
+        {
+          "text": "e",
+          "start": 38.758,
+          "end": 38.798
+        },
+        {
+          "text": "sono",
+          "start": 38.918,
+          "end": 39.078
+        },
+        {
+          "text": "parziali:",
+          "start": 39.138,
+          "end": 39.598
+        }
+      ]
+    },
+    {
+      "start": 40.359,
+      "end": 43.099,
+      "text": "esempi di rifiuto, una costituzione scritta,",
+      "words": [
+        {
+          "text": "esempi",
+          "start": 40.359,
+          "end": 40.659
+        },
+        {
+          "text": "di",
+          "start": 40.699,
+          "end": 40.779
+        },
+        {
+          "text": "rifiuto,",
+          "start": 40.819,
+          "end": 41.279
+        },
+        {
+          "text": "una",
+          "start": 41.799,
+          "end": 41.939
+        },
+        {
+          "text": "costituzione",
+          "start": 42.039,
+          "end": 42.619
+        },
+        {
+          "text": "scritta,",
+          "start": 42.679,
+          "end": 43.099
+        }
+      ]
+    },
+    {
+      "start": 43.699,
+      "end": 46.039,
+      "text": "squadre pagate per attaccare il proprio sistema.",
+      "words": [
+        {
+          "text": "squadre",
+          "start": 43.699,
+          "end": 44.019
+        },
+        {
+          "text": "pagate",
+          "start": 44.179,
+          "end": 44.619
+        },
+        {
+          "text": "per",
+          "start": 44.679,
+          "end": 44.779
+        },
+        {
+          "text": "attaccare",
+          "start": 44.799,
+          "end": 45.219
+        },
+        {
+          "text": "il",
+          "start": 45.259,
+          "end": 45.319
+        },
+        {
+          "text": "proprio",
+          "start": 45.339,
+          "end": 45.619
+        },
+        {
+          "text": "sistema.",
+          "start": 45.659,
+          "end": 46.039
+        }
+      ]
+    },
+    {
+      "start": 46.879,
+      "end": 49.579,
+      "text": "E sotto c'è una domanda che nessuna loss risolve.",
+      "words": [
+        {
+          "text": "E",
+          "start": 46.879,
+          "end": 46.919
+        },
+        {
+          "text": "sotto",
+          "start": 47.019,
+          "end": 47.239
+        },
+        {
+          "text": "c'è",
+          "start": 47.319,
+          "end": 47.439
+        },
+        {
+          "text": "una",
+          "start": 47.499,
+          "end": 47.619
+        },
+        {
+          "text": "domanda",
+          "start": 47.659,
+          "end": 47.999
+        },
+        {
+          "text": "che",
+          "start": 48.119,
+          "end": 48.219
+        },
+        {
+          "text": "nessuna",
+          "start": 48.319,
+          "end": 48.739
+        },
+        {
+          "text": "loss",
+          "start": 48.799,
+          "end": 49.039
+        },
+        {
+          "text": "risolve.",
+          "start": 49.139,
+          "end": 49.579
+        }
+      ]
+    },
+    {
+      "start": 50.479,
+      "end": 51.499,
+      "text": "Allineare, sì.",
+      "words": [
+        {
+          "text": "Allineare,",
+          "start": 50.479,
+          "end": 51.119
+        },
+        {
+          "text": "sì.",
+          "start": 51.419,
+          "end": 51.499
+        }
+      ]
+    },
+    {
+      "start": 52.399,
+      "end": 53.159,
+      "text": "Ma ai valori di chi?",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 52.399,
+          "end": 52.459
+        },
+        {
+          "text": "ai",
+          "start": 52.519,
+          "end": 52.559
+        },
+        {
+          "text": "valori",
+          "start": 52.599,
+          "end": 52.879
+        },
+        {
+          "text": "di",
+          "start": 52.919,
+          "end": 52.979
+        },
+        {
+          "text": "chi?",
+          "start": 53.039,
+          "end": 53.159
+        }
+      ]
+    },
+    {
+      "start": 54.279,
+      "end": 56.26,
+      "text": "Non è una questione solo per informatici.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 54.279,
+          "end": 54.399
+        },
+        {
+          "text": "è",
+          "start": 54.459,
+          "end": 54.499
+        },
+        {
+          "text": "una",
+          "start": 54.539,
+          "end": 54.659
+        },
+        {
+          "text": "questione",
+          "start": 54.679,
+          "end": 55.099
+        },
+        {
+          "text": "solo",
+          "start": 55.219,
+          "end": 55.419
+        },
+        {
+          "text": "per",
+          "start": 55.439,
+          "end": 55.559
+        },
+        {
+          "text": "informatici.",
+          "start": 55.619,
+          "end": 56.26
+        }
+      ]
+    }
+  ]
+}
