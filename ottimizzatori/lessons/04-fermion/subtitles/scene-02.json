@@ -1,0 +1,979 @@
+{
+  "duration": 60.716,
+  "segments": [
+    {
+      "start": 0.331,
+      "end": 3.172,
+      "text": "Vicino al record ogni passo vale pochissimo:",
+      "words": [
+        {
+          "text": "Vicino",
+          "start": 0.331,
+          "end": 0.671
+        },
+        {
+          "text": "al",
+          "start": 0.691,
+          "end": 0.771
+        },
+        {
+          "text": "record",
+          "start": 0.831,
+          "end": 1.271
+        },
+        {
+          "text": "ogni",
+          "start": 1.551,
+          "end": 1.811
+        },
+        {
+          "text": "passo",
+          "start": 1.871,
+          "end": 2.211
+        },
+        {
+          "text": "vale",
+          "start": 2.392,
+          "end": 2.572
+        },
+        {
+          "text": "pochissimo:",
+          "start": 2.612,
+          "end": 3.172
+        }
+      ]
+    },
+    {
+      "start": 3.732,
+      "end": 5.512,
+      "text": "settantuno milionesimi di loss.",
+      "words": [
+        {
+          "text": "settantuno",
+          "start": 3.732,
+          "end": 4.472
+        },
+        {
+          "text": "milionesimi",
+          "start": 4.512,
+          "end": 5.132
+        },
+        {
+          "text": "di",
+          "start": 5.172,
+          "end": 5.232
+        },
+        {
+          "text": "loss.",
+          "start": 5.272,
+          "end": 5.512
+        }
+      ]
+    },
+    {
+      "start": 6.512,
+      "end": 10.472,
+      "text": "Fermion si è chiesta perché i ritocchi all'ottimizzatore smettessero di funzionare.",
+      "words": [
+        {
+          "text": "Fermion",
+          "start": 6.512,
+          "end": 6.892
+        },
+        {
+          "text": "si",
+          "start": 6.912,
+          "end": 6.992
+        },
+        {
+          "text": "è",
+          "start": 6.992,
+          "end": 7.032
+        },
+        {
+          "text": "chiesta",
+          "start": 7.052,
+          "end": 7.392
+        },
+        {
+          "text": "perché",
+          "start": 7.512,
+          "end": 7.812
+        },
+        {
+          "text": "i",
+          "start": 7.852,
+          "end": 7.892
+        },
+        {
+          "text": "ritocchi",
+          "start": 7.892,
+          "end": 8.232
+        },
+        {
+          "text": "all'ottimizzatore",
+          "start": 8.272,
+          "end": 9.032
+        },
+        {
+          "text": "smettessero",
+          "start": 9.212,
+          "end": 9.792
+        },
+        {
+          "text": "di",
+          "start": 9.812,
+          "end": 9.872
+        },
+        {
+          "text": "funzionare.",
+          "start": 9.912,
+          "end": 10.472
+        }
+      ]
+    },
+    {
+      "start": 11.312,
+      "end": 13.632,
+      "text": "La loss finale è la loss dei pesi grezzi,",
+      "words": [
+        {
+          "text": "La",
+          "start": 11.312,
+          "end": 11.372
+        },
+        {
+          "text": "loss",
+          "start": 11.412,
+          "end": 11.552
+        },
+        {
+          "text": "finale",
+          "start": 11.612,
+          "end": 11.992
+        },
+        {
+          "text": "è",
+          "start": 12.452,
+          "end": 12.492
+        },
+        {
+          "text": "la",
+          "start": 12.552,
+          "end": 12.612
+        },
+        {
+          "text": "loss",
+          "start": 12.652,
+          "end": 12.812
+        },
+        {
+          "text": "dei",
+          "start": 12.892,
+          "end": 12.992
+        },
+        {
+          "text": "pesi",
+          "start": 13.032,
+          "end": 13.212
+        },
+        {
+          "text": "grezzi,",
+          "start": 13.252,
+          "end": 13.632
+        }
+      ]
+    },
+    {
+      "start": 13.932,
+      "end": 14.652,
+      "text": "meno un guadagno.",
+      "words": [
+        {
+          "text": "meno",
+          "start": 13.932,
+          "end": 14.112
+        },
+        {
+          "text": "un",
+          "start": 14.152,
+          "end": 14.192
+        },
+        {
+          "text": "guadagno.",
+          "start": 14.232,
+          "end": 14.652
+        }
+      ]
+    },
+    {
+      "start": 15.393,
+      "end": 17.153,
+      "text": "Ricordi il tremolio del primo capitolo?",
+      "words": [
+        {
+          "text": "Ricordi",
+          "start": 15.393,
+          "end": 15.693
+        },
+        {
+          "text": "il",
+          "start": 15.753,
+          "end": 15.833
+        },
+        {
+          "text": "tremolio",
+          "start": 15.873,
+          "end": 16.373
+        },
+        {
+          "text": "del",
+          "start": 16.413,
+          "end": 16.533
+        },
+        {
+          "text": "primo",
+          "start": 16.553,
+          "end": 16.733
+        },
+        {
+          "text": "capitolo?",
+          "start": 16.773,
+          "end": 17.153
+        }
+      ]
+    },
+    {
+      "start": 17.673,
+      "end": 21.573,
+      "text": "Alla fine i pesi ballano attorno al fondo, e facendo la media degli ultimi pesi",
+      "words": [
+        {
+          "text": "Alla",
+          "start": 17.673,
+          "end": 17.813
+        },
+        {
+          "text": "fine",
+          "start": 17.853,
+          "end": 18.013
+        },
+        {
+          "text": "i",
+          "start": 18.073,
+          "end": 18.113
+        },
+        {
+          "text": "pesi",
+          "start": 18.133,
+          "end": 18.333
+        },
+        {
+          "text": "ballano",
+          "start": 18.393,
+          "end": 18.713
+        },
+        {
+          "text": "attorno",
+          "start": 18.753,
+          "end": 19.053
+        },
+        {
+          "text": "al",
+          "start": 19.073,
+          "end": 19.153
+        },
+        {
+          "text": "fondo,",
+          "start": 19.193,
+          "end": 19.493
+        },
+        {
+          "text": "e",
+          "start": 19.913,
+          "end": 19.953
+        },
+        {
+          "text": "facendo",
+          "start": 20.013,
+          "end": 20.373
+        },
+        {
+          "text": "la",
+          "start": 20.433,
+          "end": 20.493
+        },
+        {
+          "text": "media",
+          "start": 20.513,
+          "end": 20.753
+        },
+        {
+          "text": "degli",
+          "start": 20.793,
+          "end": 20.973
+        },
+        {
+          "text": "ultimi",
+          "start": 20.993,
+          "end": 21.253
+        },
+        {
+          "text": "pesi",
+          "start": 21.293,
+          "end": 21.573
+        }
+      ]
+    },
+    {
+      "start": 21.773,
+      "end": 22.553,
+      "text": "si toglie il ballo:",
+      "words": [
+        {
+          "text": "si",
+          "start": 21.773,
+          "end": 21.853
+        },
+        {
+          "text": "toglie",
+          "start": 21.893,
+          "end": 22.133
+        },
+        {
+          "text": "il",
+          "start": 22.173,
+          "end": 22.233
+        },
+        {
+          "text": "ballo:",
+          "start": 22.273,
+          "end": 22.553
+        }
+      ]
+    },
+    {
+      "start": 23.193,
+      "end": 25.193,
+      "text": "quattro o cinque millesimi di loss gratis.",
+      "words": [
+        {
+          "text": "quattro",
+          "start": 23.193,
+          "end": 23.513
+        },
+        {
+          "text": "o",
+          "start": 23.653,
+          "end": 23.693
+        },
+        {
+          "text": "cinque",
+          "start": 23.773,
+          "end": 24.053
+        },
+        {
+          "text": "millesimi",
+          "start": 24.093,
+          "end": 24.493
+        },
+        {
+          "text": "di",
+          "start": 24.533,
+          "end": 24.593
+        },
+        {
+          "text": "loss",
+          "start": 24.633,
+          "end": 24.773
+        },
+        {
+          "text": "gratis.",
+          "start": 24.813,
+          "end": 25.193
+        }
+      ]
+    },
+    {
+      "start": 26.213,
+      "end": 29.474,
+      "text": "Su trentuno esperimenti hanno trovato una legge quasi esatta:",
+      "words": [
+        {
+          "text": "Su",
+          "start": 26.213,
+          "end": 26.293
+        },
+        {
+          "text": "trentuno",
+          "start": 26.393,
+          "end": 26.853
+        },
+        {
+          "text": "esperimenti",
+          "start": 26.893,
+          "end": 27.493
+        },
+        {
+          "text": "hanno",
+          "start": 27.673,
+          "end": 27.873
+        },
+        {
+          "text": "trovato",
+          "start": 27.913,
+          "end": 28.213
+        },
+        {
+          "text": "una",
+          "start": 28.254,
+          "end": 28.354
+        },
+        {
+          "text": "legge",
+          "start": 28.414,
+          "end": 28.634
+        },
+        {
+          "text": "quasi",
+          "start": 28.734,
+          "end": 29.014
+        },
+        {
+          "text": "esatta:",
+          "start": 29.074,
+          "end": 29.474
+        }
+      ]
+    },
+    {
+      "start": 30.174,
+      "end": 35.614,
+      "text": "ogni modifica che aumenta il guadagno della media alza i pesi grezzi della stessa identica",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 30.174,
+          "end": 30.454
+        },
+        {
+          "text": "modifica",
+          "start": 30.514,
+          "end": 30.974
+        },
+        {
+          "text": "che",
+          "start": 31.034,
+          "end": 31.094
+        },
+        {
+          "text": "aumenta",
+          "start": 31.134,
+          "end": 31.454
+        },
+        {
+          "text": "il",
+          "start": 31.514,
+          "end": 31.574
+        },
+        {
+          "text": "guadagno",
+          "start": 31.614,
+          "end": 32.094
+        },
+        {
+          "text": "della",
+          "start": 32.154,
+          "end": 32.334
+        },
+        {
+          "text": "media",
+          "start": 32.374,
+          "end": 32.694
+        },
+        {
+          "text": "alza",
+          "start": 33.194,
+          "end": 33.474
+        },
+        {
+          "text": "i",
+          "start": 33.554,
+          "end": 33.594
+        },
+        {
+          "text": "pesi",
+          "start": 33.634,
+          "end": 33.874
+        },
+        {
+          "text": "grezzi",
+          "start": 33.934,
+          "end": 34.274
+        },
+        {
+          "text": "della",
+          "start": 34.334,
+          "end": 34.574
+        },
+        {
+          "text": "stessa",
+          "start": 34.654,
+          "end": 35.054
+        },
+        {
+          "text": "identica",
+          "start": 35.134,
+          "end": 35.614
+        }
+      ]
+    },
+    {
+      "start": 35.674,
+      "end": 36.054,
+      "text": "quantità.",
+      "words": [
+        {
+          "text": "quantità.",
+          "start": 35.674,
+          "end": 36.054
+        }
+      ]
+    },
+    {
+      "start": 36.794,
+      "end": 37.514,
+      "text": "Pendenza uno.",
+      "words": [
+        {
+          "text": "Pendenza",
+          "start": 36.794,
+          "end": 37.254
+        },
+        {
+          "text": "uno.",
+          "start": 37.354,
+          "end": 37.514
+        }
+      ]
+    },
+    {
+      "start": 38.434,
+      "end": 39.394,
+      "text": "La leggono come in fisica:",
+      "words": [
+        {
+          "text": "La",
+          "start": 38.434,
+          "end": 38.494
+        },
+        {
+          "text": "leggono",
+          "start": 38.534,
+          "end": 38.794
+        },
+        {
+          "text": "come",
+          "start": 38.814,
+          "end": 38.954
+        },
+        {
+          "text": "in",
+          "start": 38.974,
+          "end": 39.034
+        },
+        {
+          "text": "fisica:",
+          "start": 39.054,
+          "end": 39.394
+        }
+      ]
+    },
+    {
+      "start": 39.954,
+      "end": 42.175,
+      "text": "il rumore del minibatch è una temperatura.",
+      "words": [
+        {
+          "text": "il",
+          "start": 39.954,
+          "end": 40.054
+        },
+        {
+          "text": "rumore",
+          "start": 40.134,
+          "end": 40.494
+        },
+        {
+          "text": "del",
+          "start": 40.534,
+          "end": 40.634
+        },
+        {
+          "text": "minibatch",
+          "start": 40.674,
+          "end": 41.114
+        },
+        {
+          "text": "è",
+          "start": 41.395,
+          "end": 41.435
+        },
+        {
+          "text": "una",
+          "start": 41.495,
+          "end": 41.615
+        },
+        {
+          "text": "temperatura.",
+          "start": 41.635,
+          "end": 42.175
+        }
+      ]
+    },
+    {
+      "start": 42.875,
+      "end": 45.895,
+      "text": "Scaldi, i pesi ballano di più, la media toglie di più,",
+      "words": [
+        {
+          "text": "Scaldi,",
+          "start": 42.875,
+          "end": 43.355
+        },
+        {
+          "text": "i",
+          "start": 43.595,
+          "end": 43.635
+        },
+        {
+          "text": "pesi",
+          "start": 43.675,
+          "end": 43.855
+        },
+        {
+          "text": "ballano",
+          "start": 43.895,
+          "end": 44.175
+        },
+        {
+          "text": "di",
+          "start": 44.215,
+          "end": 44.275
+        },
+        {
+          "text": "più,",
+          "start": 44.315,
+          "end": 44.415
+        },
+        {
+          "text": "la",
+          "start": 44.895,
+          "end": 44.955
+        },
+        {
+          "text": "media",
+          "start": 44.995,
+          "end": 45.255
+        },
+        {
+          "text": "toglie",
+          "start": 45.335,
+          "end": 45.615
+        },
+        {
+          "text": "di",
+          "start": 45.655,
+          "end": 45.715
+        },
+        {
+          "text": "più,",
+          "start": 45.775,
+          "end": 45.895
+        }
+      ]
+    },
+    {
+      "start": 46.355,
+      "end": 47.375,
+      "text": "ma i pesi stanno più in alto.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 46.355,
+          "end": 46.415
+        },
+        {
+          "text": "i",
+          "start": 46.455,
+          "end": 46.495
+        },
+        {
+          "text": "pesi",
+          "start": 46.515,
+          "end": 46.695
+        },
+        {
+          "text": "stanno",
+          "start": 46.755,
+          "end": 46.975
+        },
+        {
+          "text": "più",
+          "start": 46.995,
+          "end": 47.075
+        },
+        {
+          "text": "in",
+          "start": 47.095,
+          "end": 47.155
+        },
+        {
+          "text": "alto.",
+          "start": 47.175,
+          "end": 47.375
+        }
+      ]
+    },
+    {
+      "start": 47.955,
+      "end": 49.715,
+      "text": "È un materasso ad acqua: premi da una parte,",
+      "words": [
+        {
+          "text": "È",
+          "start": 47.955,
+          "end": 47.995
+        },
+        {
+          "text": "un",
+          "start": 47.995,
+          "end": 48.035
+        },
+        {
+          "text": "materasso",
+          "start": 48.055,
+          "end": 48.375
+        },
+        {
+          "text": "ad",
+          "start": 48.395,
+          "end": 48.475
+        },
+        {
+          "text": "acqua:",
+          "start": 48.515,
+          "end": 48.735
+        },
+        {
+          "text": "premi",
+          "start": 49.015,
+          "end": 49.215
+        },
+        {
+          "text": "da",
+          "start": 49.255,
+          "end": 49.295
+        },
+        {
+          "text": "una",
+          "start": 49.335,
+          "end": 49.415
+        },
+        {
+          "text": "parte,",
+          "start": 49.455,
+          "end": 49.715
+        }
+      ]
+    },
+    {
+      "start": 49.895,
+      "end": 50.615,
+      "text": "si alza dall'altra.",
+      "words": [
+        {
+          "text": "si",
+          "start": 49.895,
+          "end": 49.955
+        },
+        {
+          "text": "alza",
+          "start": 49.975,
+          "end": 50.155
+        },
+        {
+          "text": "dall'altra.",
+          "start": 50.195,
+          "end": 50.615
+        }
+      ]
+    },
+    {
+      "start": 51.535,
+      "end": 55.496,
+      "text": "Per uscirne, dicono, o ti muovi lungo strade dove la loss resta esattamente uguale,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 51.535,
+          "end": 51.635
+        },
+        {
+          "text": "uscirne,",
+          "start": 51.675,
+          "end": 52.075
+        },
+        {
+          "text": "dicono,",
+          "start": 52.115,
+          "end": 52.395
+        },
+        {
+          "text": "o",
+          "start": 52.755,
+          "end": 52.795
+        },
+        {
+          "text": "ti",
+          "start": 52.855,
+          "end": 52.935
+        },
+        {
+          "text": "muovi",
+          "start": 52.975,
+          "end": 53.175
+        },
+        {
+          "text": "lungo",
+          "start": 53.215,
+          "end": 53.415
+        },
+        {
+          "text": "strade",
+          "start": 53.475,
+          "end": 53.775
+        },
+        {
+          "text": "dove",
+          "start": 53.815,
+          "end": 53.955
+        },
+        {
+          "text": "la",
+          "start": 53.995,
+          "end": 54.055
+        },
+        {
+          "text": "loss",
+          "start": 54.095,
+          "end": 54.316
+        },
+        {
+          "text": "resta",
+          "start": 54.356,
+          "end": 54.596
+        },
+        {
+          "text": "esattamente",
+          "start": 54.636,
+          "end": 55.096
+        },
+        {
+          "text": "uguale,",
+          "start": 55.156,
+          "end": 55.496
+        }
+      ]
+    },
+    {
+      "start": 56.096,
+      "end": 58.496,
+      "text": "o smetti di mediare tutte le direzioni allo stesso modo.",
+      "words": [
+        {
+          "text": "o",
+          "start": 56.096,
+          "end": 56.136
+        },
+        {
+          "text": "smetti",
+          "start": 56.196,
+          "end": 56.496
+        },
+        {
+          "text": "di",
+          "start": 56.536,
+          "end": 56.576
+        },
+        {
+          "text": "mediare",
+          "start": 56.636,
+          "end": 56.936
+        },
+        {
+          "text": "tutte",
+          "start": 56.996,
+          "end": 57.256
+        },
+        {
+          "text": "le",
+          "start": 57.276,
+          "end": 57.356
+        },
+        {
+          "text": "direzioni",
+          "start": 57.376,
+          "end": 57.776
+        },
+        {
+          "text": "allo",
+          "start": 57.816,
+          "end": 57.936
+        },
+        {
+          "text": "stesso",
+          "start": 57.936,
+          "end": 58.216
+        },
+        {
+          "text": "modo.",
+          "start": 58.256,
+          "end": 58.496
+        }
+      ]
+    },
+    {
+      "start": 59.056,
+      "end": 60.216,
+      "text": "Hanno fatto entrambe le cose.",
+      "words": [
+        {
+          "text": "Hanno",
+          "start": 59.056,
+          "end": 59.216
+        },
+        {
+          "text": "fatto",
+          "start": 59.236,
+          "end": 59.436
+        },
+        {
+          "text": "entrambe",
+          "start": 59.496,
+          "end": 59.836
+        },
+        {
+          "text": "le",
+          "start": 59.876,
+          "end": 59.936
+        },
+        {
+          "text": "cose.",
+          "start": 59.956,
+          "end": 60.216
+        }
+      ]
+    }
+  ]
+}

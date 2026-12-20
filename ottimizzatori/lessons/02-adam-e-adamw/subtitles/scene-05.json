@@ -1,0 +1,975 @@
+{
+  "duration": 64.01,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.14,
+      "text": "Ultimo pezzo: la regolarizzazione.",
+      "words": [
+        {
+          "text": "Ultimo",
+          "start": 0.04,
+          "end": 0.32
+        },
+        {
+          "text": "pezzo:",
+          "start": 0.38,
+          "end": 0.72
+        },
+        {
+          "text": "la",
+          "start": 1.04,
+          "end": 1.12
+        },
+        {
+          "text": "regolarizzazione.",
+          "start": 1.2,
+          "end": 2.14
+        }
+      ]
+    },
+    {
+      "start": 2.88,
+      "end": 5.841,
+      "text": "Il modo classico è aggiungere alla loss una penalità L2,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 2.88,
+          "end": 2.96
+        },
+        {
+          "text": "modo",
+          "start": 3.0,
+          "end": 3.16
+        },
+        {
+          "text": "classico",
+          "start": 3.201,
+          "end": 3.741
+        },
+        {
+          "text": "è",
+          "start": 3.881,
+          "end": 3.921
+        },
+        {
+          "text": "aggiungere",
+          "start": 3.961,
+          "end": 4.421
+        },
+        {
+          "text": "alla",
+          "start": 4.441,
+          "end": 4.581
+        },
+        {
+          "text": "loss",
+          "start": 4.621,
+          "end": 4.841
+        },
+        {
+          "text": "una",
+          "start": 5.021,
+          "end": 5.141
+        },
+        {
+          "text": "penalità",
+          "start": 5.201,
+          "end": 5.621
+        },
+        {
+          "text": "L2,",
+          "start": 5.801,
+          "end": 5.841
+        }
+      ]
+    },
+    {
+      "start": 6.581,
+      "end": 8.761,
+      "text": "che al gradiente aggiunge lambda per theta.",
+      "words": [
+        {
+          "text": "che",
+          "start": 6.581,
+          "end": 6.661
+        },
+        {
+          "text": "al",
+          "start": 6.681,
+          "end": 6.761
+        },
+        {
+          "text": "gradiente",
+          "start": 6.801,
+          "end": 7.301
+        },
+        {
+          "text": "aggiunge",
+          "start": 7.401,
+          "end": 7.761
+        },
+        {
+          "text": "lambda",
+          "start": 7.901,
+          "end": 8.241
+        },
+        {
+          "text": "per",
+          "start": 8.321,
+          "end": 8.441
+        },
+        {
+          "text": "theta.",
+          "start": 8.501,
+          "end": 8.761
+        }
+      ]
+    },
+    {
+      "start": 9.562,
+      "end": 12.582,
+      "text": "Con Adam però anche questo termine viene diviso per la radice di v.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 9.562,
+          "end": 9.682
+        },
+        {
+          "text": "Adam",
+          "start": 9.722,
+          "end": 9.922
+        },
+        {
+          "text": "però",
+          "start": 9.962,
+          "end": 10.122
+        },
+        {
+          "text": "anche",
+          "start": 10.302,
+          "end": 10.482
+        },
+        {
+          "text": "questo",
+          "start": 10.542,
+          "end": 10.762
+        },
+        {
+          "text": "termine",
+          "start": 10.802,
+          "end": 11.162
+        },
+        {
+          "text": "viene",
+          "start": 11.202,
+          "end": 11.362
+        },
+        {
+          "text": "diviso",
+          "start": 11.402,
+          "end": 11.682
+        },
+        {
+          "text": "per",
+          "start": 11.742,
+          "end": 11.862
+        },
+        {
+          "text": "la",
+          "start": 11.922,
+          "end": 11.982
+        },
+        {
+          "text": "radice",
+          "start": 12.022,
+          "end": 12.342
+        },
+        {
+          "text": "di",
+          "start": 12.382,
+          "end": 12.442
+        },
+        {
+          "text": "v.",
+          "start": 12.542,
+          "end": 12.582
+        }
+      ]
+    },
+    {
+      "start": 13.242,
+      "end": 16.823,
+      "text": "Risultato: i pesi che hanno gradienti grandi vengono regolarizzati poco,",
+      "words": [
+        {
+          "text": "Risultato:",
+          "start": 13.242,
+          "end": 13.742
+        },
+        {
+          "text": "i",
+          "start": 14.082,
+          "end": 14.122
+        },
+        {
+          "text": "pesi",
+          "start": 14.162,
+          "end": 14.362
+        },
+        {
+          "text": "che",
+          "start": 14.402,
+          "end": 14.462
+        },
+        {
+          "text": "hanno",
+          "start": 14.482,
+          "end": 14.622
+        },
+        {
+          "text": "gradienti",
+          "start": 14.662,
+          "end": 15.062
+        },
+        {
+          "text": "grandi",
+          "start": 15.102,
+          "end": 15.442
+        },
+        {
+          "text": "vengono",
+          "start": 15.582,
+          "end": 15.882
+        },
+        {
+          "text": "regolarizzati",
+          "start": 15.943,
+          "end": 16.503
+        },
+        {
+          "text": "poco,",
+          "start": 16.563,
+          "end": 16.823
+        }
+      ]
+    },
+    {
+      "start": 17.263,
+      "end": 19.403,
+      "text": "proprio quelli che forse ne avrebbero più bisogno.",
+      "words": [
+        {
+          "text": "proprio",
+          "start": 17.263,
+          "end": 17.503
+        },
+        {
+          "text": "quelli",
+          "start": 17.543,
+          "end": 17.803
+        },
+        {
+          "text": "che",
+          "start": 17.843,
+          "end": 17.923
+        },
+        {
+          "text": "forse",
+          "start": 18.023,
+          "end": 18.383
+        },
+        {
+          "text": "ne",
+          "start": 18.503,
+          "end": 18.543
+        },
+        {
+          "text": "avrebbero",
+          "start": 18.583,
+          "end": 18.883
+        },
+        {
+          "text": "più",
+          "start": 18.923,
+          "end": 19.003
+        },
+        {
+          "text": "bisogno.",
+          "start": 19.063,
+          "end": 19.403
+        }
+      ]
+    },
+    {
+      "start": 20.663,
+      "end": 22.243,
+      "text": "Loshchilov e Hutter lo dimostrano:",
+      "words": [
+        {
+          "text": "Loshchilov",
+          "start": 20.663,
+          "end": 21.123
+        },
+        {
+          "text": "e",
+          "start": 21.163,
+          "end": 21.203
+        },
+        {
+          "text": "Hutter",
+          "start": 21.243,
+          "end": 21.543
+        },
+        {
+          "text": "lo",
+          "start": 21.603,
+          "end": 21.663
+        },
+        {
+          "text": "dimostrano:",
+          "start": 21.703,
+          "end": 22.243
+        }
+      ]
+    },
+    {
+      "start": 22.804,
+      "end": 26.624,
+      "text": "con SGD la penalità L2 e il weight decay sono la stessa cosa,",
+      "words": [
+        {
+          "text": "con",
+          "start": 22.804,
+          "end": 22.944
+        },
+        {
+          "text": "SGD",
+          "start": 23.104,
+          "end": 23.444
+        },
+        {
+          "text": "la",
+          "start": 23.804,
+          "end": 23.864
+        },
+        {
+          "text": "penalità",
+          "start": 23.924,
+          "end": 24.304
+        },
+        {
+          "text": "L2",
+          "start": 24.464,
+          "end": 24.504
+        },
+        {
+          "text": "e",
+          "start": 24.524,
+          "end": 24.564
+        },
+        {
+          "text": "il",
+          "start": 24.964,
+          "end": 25.044
+        },
+        {
+          "text": "weight",
+          "start": 25.084,
+          "end": 25.264
+        },
+        {
+          "text": "decay",
+          "start": 25.304,
+          "end": 25.624
+        },
+        {
+          "text": "sono",
+          "start": 25.764,
+          "end": 25.924
+        },
+        {
+          "text": "la",
+          "start": 25.984,
+          "end": 26.044
+        },
+        {
+          "text": "stessa",
+          "start": 26.064,
+          "end": 26.304
+        },
+        {
+          "text": "cosa,",
+          "start": 26.364,
+          "end": 26.624
+        }
+      ]
+    },
+    {
+      "start": 26.784,
+      "end": 27.884,
+      "text": "a meno di riscalare lambda.",
+      "words": [
+        {
+          "text": "a",
+          "start": 26.784,
+          "end": 26.824
+        },
+        {
+          "text": "meno",
+          "start": 26.864,
+          "end": 27.044
+        },
+        {
+          "text": "di",
+          "start": 27.064,
+          "end": 27.124
+        },
+        {
+          "text": "riscalare",
+          "start": 27.164,
+          "end": 27.544
+        },
+        {
+          "text": "lambda.",
+          "start": 27.584,
+          "end": 27.884
+        }
+      ]
+    },
+    {
+      "start": 28.544,
+      "end": 29.225,
+      "text": "Con Adam no.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 28.544,
+          "end": 28.685
+        },
+        {
+          "text": "Adam",
+          "start": 28.745,
+          "end": 28.965
+        },
+        {
+          "text": "no.",
+          "start": 29.145,
+          "end": 29.225
+        }
+      ]
+    },
+    {
+      "start": 29.985,
+      "end": 34.885,
+      "text": "La loro soluzione, AdamW, è semplice: il decay si toglie dalla loss e si applica",
+      "words": [
+        {
+          "text": "La",
+          "start": 29.985,
+          "end": 30.045
+        },
+        {
+          "text": "loro",
+          "start": 30.085,
+          "end": 30.225
+        },
+        {
+          "text": "soluzione,",
+          "start": 30.285,
+          "end": 30.805
+        },
+        {
+          "text": "AdamW,",
+          "start": 30.985,
+          "end": 31.585
+        },
+        {
+          "text": "è",
+          "start": 31.765,
+          "end": 31.805
+        },
+        {
+          "text": "semplice:",
+          "start": 31.885,
+          "end": 32.305
+        },
+        {
+          "text": "il",
+          "start": 32.845,
+          "end": 32.925
+        },
+        {
+          "text": "decay",
+          "start": 32.965,
+          "end": 33.265
+        },
+        {
+          "text": "si",
+          "start": 33.365,
+          "end": 33.445
+        },
+        {
+          "text": "toglie",
+          "start": 33.485,
+          "end": 33.725
+        },
+        {
+          "text": "dalla",
+          "start": 33.765,
+          "end": 33.925
+        },
+        {
+          "text": "loss",
+          "start": 33.985,
+          "end": 34.185
+        },
+        {
+          "text": "e",
+          "start": 34.425,
+          "end": 34.465
+        },
+        {
+          "text": "si",
+          "start": 34.505,
+          "end": 34.565
+        },
+        {
+          "text": "applica",
+          "start": 34.605,
+          "end": 34.885
+        }
+      ]
+    },
+    {
+      "start": 34.966,
+      "end": 37.126,
+      "text": "direttamente ai pesi, fuori dalla divisione.",
+      "words": [
+        {
+          "text": "direttamente",
+          "start": 34.966,
+          "end": 35.586
+        },
+        {
+          "text": "ai",
+          "start": 35.606,
+          "end": 35.666
+        },
+        {
+          "text": "pesi,",
+          "start": 35.706,
+          "end": 35.986
+        },
+        {
+          "text": "fuori",
+          "start": 36.166,
+          "end": 36.406
+        },
+        {
+          "text": "dalla",
+          "start": 36.446,
+          "end": 36.626
+        },
+        {
+          "text": "divisione.",
+          "start": 36.666,
+          "end": 37.126
+        }
+      ]
+    },
+    {
+      "start": 37.906,
+      "end": 41.407,
+      "text": "Ogni peso si restringe della stessa frazione, qualunque sia il suo gradiente.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 37.906,
+          "end": 38.086
+        },
+        {
+          "text": "peso",
+          "start": 38.126,
+          "end": 38.306
+        },
+        {
+          "text": "si",
+          "start": 38.366,
+          "end": 38.446
+        },
+        {
+          "text": "restringe",
+          "start": 38.506,
+          "end": 38.926
+        },
+        {
+          "text": "della",
+          "start": 38.966,
+          "end": 39.166
+        },
+        {
+          "text": "stessa",
+          "start": 39.206,
+          "end": 39.506
+        },
+        {
+          "text": "frazione,",
+          "start": 39.546,
+          "end": 40.046
+        },
+        {
+          "text": "qualunque",
+          "start": 40.146,
+          "end": 40.546
+        },
+        {
+          "text": "sia",
+          "start": 40.606,
+          "end": 40.706
+        },
+        {
+          "text": "il",
+          "start": 40.726,
+          "end": 40.786
+        },
+        {
+          "text": "suo",
+          "start": 40.806,
+          "end": 40.906
+        },
+        {
+          "text": "gradiente.",
+          "start": 40.926,
+          "end": 41.407
+        }
+      ]
+    },
+    {
+      "start": 42.087,
+      "end": 46.407,
+      "text": "Generalizza meglio, e learning rate e decay smettono di influenzarsi a vicenda.",
+      "words": [
+        {
+          "text": "Generalizza",
+          "start": 42.087,
+          "end": 42.587
+        },
+        {
+          "text": "meglio,",
+          "start": 42.627,
+          "end": 42.927
+        },
+        {
+          "text": "e",
+          "start": 43.327,
+          "end": 43.367
+        },
+        {
+          "text": "learning",
+          "start": 43.427,
+          "end": 43.747
+        },
+        {
+          "text": "rate",
+          "start": 43.787,
+          "end": 44.127
+        },
+        {
+          "text": "e",
+          "start": 44.287,
+          "end": 44.327
+        },
+        {
+          "text": "decay",
+          "start": 44.407,
+          "end": 44.687
+        },
+        {
+          "text": "smettono",
+          "start": 44.867,
+          "end": 45.207
+        },
+        {
+          "text": "di",
+          "start": 45.247,
+          "end": 45.287
+        },
+        {
+          "text": "influenzarsi",
+          "start": 45.327,
+          "end": 45.907
+        },
+        {
+          "text": "a",
+          "start": 45.947,
+          "end": 45.987
+        },
+        {
+          "text": "vicenda.",
+          "start": 46.007,
+          "end": 46.407
+        }
+      ]
+    },
+    {
+      "start": 47.227,
+      "end": 49.968,
+      "text": "Oggi è l'ottimizzatore di default per i modelli linguistici.",
+      "words": [
+        {
+          "text": "Oggi",
+          "start": 47.227,
+          "end": 47.447
+        },
+        {
+          "text": "è",
+          "start": 47.567,
+          "end": 47.607
+        },
+        {
+          "text": "l'ottimizzatore",
+          "start": 47.667,
+          "end": 48.328
+        },
+        {
+          "text": "di",
+          "start": 48.368,
+          "end": 48.428
+        },
+        {
+          "text": "default",
+          "start": 48.468,
+          "end": 48.808
+        },
+        {
+          "text": "per",
+          "start": 48.928,
+          "end": 49.028
+        },
+        {
+          "text": "i",
+          "start": 49.048,
+          "end": 49.088
+        },
+        {
+          "text": "modelli",
+          "start": 49.108,
+          "end": 49.388
+        },
+        {
+          "text": "linguistici.",
+          "start": 49.448,
+          "end": 49.968
+        }
+      ]
+    },
+    {
+      "start": 51.288,
+      "end": 51.828,
+      "text": "Riassumendo.",
+      "words": [
+        {
+          "text": "Riassumendo.",
+          "start": 51.288,
+          "end": 51.828
+        }
+      ]
+    },
+    {
+      "start": 52.528,
+      "end": 55.589,
+      "text": "Adam divide la media del gradiente per la sua grandezza tipica,",
+      "words": [
+        {
+          "text": "Adam",
+          "start": 52.528,
+          "end": 52.768
+        },
+        {
+          "text": "divide",
+          "start": 52.968,
+          "end": 53.248
+        },
+        {
+          "text": "la",
+          "start": 53.308,
+          "end": 53.348
+        },
+        {
+          "text": "media",
+          "start": 53.408,
+          "end": 53.648
+        },
+        {
+          "text": "del",
+          "start": 53.668,
+          "end": 53.788
+        },
+        {
+          "text": "gradiente",
+          "start": 53.828,
+          "end": 54.329
+        },
+        {
+          "text": "per",
+          "start": 54.409,
+          "end": 54.529
+        },
+        {
+          "text": "la",
+          "start": 54.569,
+          "end": 54.629
+        },
+        {
+          "text": "sua",
+          "start": 54.669,
+          "end": 54.789
+        },
+        {
+          "text": "grandezza",
+          "start": 54.809,
+          "end": 55.189
+        },
+        {
+          "text": "tipica,",
+          "start": 55.249,
+          "end": 55.589
+        }
+      ]
+    },
+    {
+      "start": 55.769,
+      "end": 56.509,
+      "text": "peso per peso.",
+      "words": [
+        {
+          "text": "peso",
+          "start": 55.769,
+          "end": 56.009
+        },
+        {
+          "text": "per",
+          "start": 56.069,
+          "end": 56.189
+        },
+        {
+          "text": "peso.",
+          "start": 56.249,
+          "end": 56.509
+        }
+      ]
+    },
+    {
+      "start": 57.149,
+      "end": 60.229,
+      "text": "La correzione del bias aggiusta le medie che partono da zero.",
+      "words": [
+        {
+          "text": "La",
+          "start": 57.149,
+          "end": 57.229
+        },
+        {
+          "text": "correzione",
+          "start": 57.269,
+          "end": 57.729
+        },
+        {
+          "text": "del",
+          "start": 57.769,
+          "end": 57.869
+        },
+        {
+          "text": "bias",
+          "start": 57.909,
+          "end": 58.329
+        },
+        {
+          "text": "aggiusta",
+          "start": 58.509,
+          "end": 58.909
+        },
+        {
+          "text": "le",
+          "start": 58.969,
+          "end": 59.009
+        },
+        {
+          "text": "medie",
+          "start": 59.049,
+          "end": 59.309
+        },
+        {
+          "text": "che",
+          "start": 59.349,
+          "end": 59.429
+        },
+        {
+          "text": "partono",
+          "start": 59.449,
+          "end": 59.789
+        },
+        {
+          "text": "da",
+          "start": 59.829,
+          "end": 59.909
+        },
+        {
+          "text": "zero.",
+          "start": 59.989,
+          "end": 60.229
+        }
+      ]
+    },
+    {
+      "start": 60.93,
+      "end": 63.51,
+      "text": "E AdamW applica il decay fuori dalla divisione.",
+      "words": [
+        {
+          "text": "E",
+          "start": 60.93,
+          "end": 60.97
+        },
+        {
+          "text": "AdamW",
+          "start": 61.13,
+          "end": 61.73
+        },
+        {
+          "text": "applica",
+          "start": 61.85,
+          "end": 62.15
+        },
+        {
+          "text": "il",
+          "start": 62.19,
+          "end": 62.27
+        },
+        {
+          "text": "decay",
+          "start": 62.29,
+          "end": 62.57
+        },
+        {
+          "text": "fuori",
+          "start": 62.65,
+          "end": 62.89
+        },
+        {
+          "text": "dalla",
+          "start": 62.91,
+          "end": 63.09
+        },
+        {
+          "text": "divisione.",
+          "start": 63.11,
+          "end": 63.51
+        }
+      ]
+    }
+  ]
+}

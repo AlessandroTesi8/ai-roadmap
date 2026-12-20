@@ -1,0 +1,925 @@
+{
+  "duration": 56.556,
+  "segments": [
+    {
+      "start": 0.226,
+      "end": 1.386,
+      "text": "Guardiamo il passo da vicino.",
+      "words": [
+        {
+          "text": "Guardiamo",
+          "start": 0.226,
+          "end": 0.546
+        },
+        {
+          "text": "il",
+          "start": 0.586,
+          "end": 0.646
+        },
+        {
+          "text": "passo",
+          "start": 0.686,
+          "end": 0.926
+        },
+        {
+          "text": "da",
+          "start": 0.966,
+          "end": 1.006
+        },
+        {
+          "text": "vicino.",
+          "start": 1.046,
+          "end": 1.386
+        }
+      ]
+    },
+    {
+      "start": 2.207,
+      "end": 5.627,
+      "text": "Il rapporto fra la media e la radice del momento secondo è al massimo circa",
+      "words": [
+        {
+          "text": "Il",
+          "start": 2.207,
+          "end": 2.287
+        },
+        {
+          "text": "rapporto",
+          "start": 2.307,
+          "end": 2.607
+        },
+        {
+          "text": "fra",
+          "start": 2.667,
+          "end": 2.767
+        },
+        {
+          "text": "la",
+          "start": 2.847,
+          "end": 2.887
+        },
+        {
+          "text": "media",
+          "start": 2.927,
+          "end": 3.147
+        },
+        {
+          "text": "e",
+          "start": 3.187,
+          "end": 3.227
+        },
+        {
+          "text": "la",
+          "start": 3.247,
+          "end": 3.307
+        },
+        {
+          "text": "radice",
+          "start": 3.347,
+          "end": 3.647
+        },
+        {
+          "text": "del",
+          "start": 3.687,
+          "end": 3.787
+        },
+        {
+          "text": "momento",
+          "start": 3.827,
+          "end": 4.127
+        },
+        {
+          "text": "secondo",
+          "start": 4.187,
+          "end": 4.607
+        },
+        {
+          "text": "è",
+          "start": 4.767,
+          "end": 4.807
+        },
+        {
+          "text": "al",
+          "start": 4.827,
+          "end": 4.907
+        },
+        {
+          "text": "massimo",
+          "start": 4.947,
+          "end": 5.267
+        },
+        {
+          "text": "circa",
+          "start": 5.327,
+          "end": 5.627
+        }
+      ]
+    },
+    {
+      "start": 5.747,
+      "end": 8.548,
+      "text": "uno, quindi ogni peso si muove di circa alfa,",
+      "words": [
+        {
+          "text": "uno,",
+          "start": 5.747,
+          "end": 5.907
+        },
+        {
+          "text": "quindi",
+          "start": 6.427,
+          "end": 6.627
+        },
+        {
+          "text": "ogni",
+          "start": 6.827,
+          "end": 7.067
+        },
+        {
+          "text": "peso",
+          "start": 7.107,
+          "end": 7.408
+        },
+        {
+          "text": "si",
+          "start": 7.468,
+          "end": 7.548
+        },
+        {
+          "text": "muove",
+          "start": 7.608,
+          "end": 7.808
+        },
+        {
+          "text": "di",
+          "start": 7.848,
+          "end": 7.908
+        },
+        {
+          "text": "circa",
+          "start": 7.948,
+          "end": 8.208
+        },
+        {
+          "text": "alfa,",
+          "start": 8.288,
+          "end": 8.548
+        }
+      ]
+    },
+    {
+      "start": 8.848,
+      "end": 9.168,
+      "text": "non di più.",
+      "words": [
+        {
+          "text": "non",
+          "start": 8.848,
+          "end": 8.948
+        },
+        {
+          "text": "di",
+          "start": 8.968,
+          "end": 9.028
+        },
+        {
+          "text": "più.",
+          "start": 9.068,
+          "end": 9.168
+        }
+      ]
+    },
+    {
+      "start": 10.368,
+      "end": 12.868,
+      "text": "Gli autori la chiamano una regione di fiducia:",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 10.368,
+          "end": 10.468
+        },
+        {
+          "text": "autori",
+          "start": 10.508,
+          "end": 10.768
+        },
+        {
+          "text": "la",
+          "start": 10.848,
+          "end": 10.888
+        },
+        {
+          "text": "chiamano",
+          "start": 10.928,
+          "end": 11.228
+        },
+        {
+          "text": "una",
+          "start": 11.408,
+          "end": 11.588
+        },
+        {
+          "text": "regione",
+          "start": 11.848,
+          "end": 12.268
+        },
+        {
+          "text": "di",
+          "start": 12.328,
+          "end": 12.408
+        },
+        {
+          "text": "fiducia:",
+          "start": 12.448,
+          "end": 12.868
+        }
+      ]
+    },
+    {
+      "start": 13.569,
+      "end": 16.169,
+      "text": "alfa dice quanto lontano ti fidi del gradiente.",
+      "words": [
+        {
+          "text": "alfa",
+          "start": 13.569,
+          "end": 13.749
+        },
+        {
+          "text": "dice",
+          "start": 13.789,
+          "end": 13.989
+        },
+        {
+          "text": "quanto",
+          "start": 14.109,
+          "end": 14.469
+        },
+        {
+          "text": "lontano",
+          "start": 14.549,
+          "end": 15.069
+        },
+        {
+          "text": "ti",
+          "start": 15.129,
+          "end": 15.209
+        },
+        {
+          "text": "fidi",
+          "start": 15.249,
+          "end": 15.429
+        },
+        {
+          "text": "del",
+          "start": 15.469,
+          "end": 15.589
+        },
+        {
+          "text": "gradiente.",
+          "start": 15.629,
+          "end": 16.169
+        }
+      ]
+    },
+    {
+      "start": 17.269,
+      "end": 21.15,
+      "text": "Prima conseguenza: se moltiplichi tutti i gradienti per cento,",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 17.269,
+          "end": 17.449
+        },
+        {
+          "text": "conseguenza:",
+          "start": 17.489,
+          "end": 18.049
+        },
+        {
+          "text": "se",
+          "start": 18.769,
+          "end": 18.829
+        },
+        {
+          "text": "moltiplichi",
+          "start": 18.91,
+          "end": 19.39
+        },
+        {
+          "text": "tutti",
+          "start": 19.49,
+          "end": 19.85
+        },
+        {
+          "text": "i",
+          "start": 19.91,
+          "end": 19.95
+        },
+        {
+          "text": "gradienti",
+          "start": 19.95,
+          "end": 20.47
+        },
+        {
+          "text": "per",
+          "start": 20.53,
+          "end": 20.67
+        },
+        {
+          "text": "cento,",
+          "start": 20.75,
+          "end": 21.15
+        }
+      ]
+    },
+    {
+      "start": 21.51,
+      "end": 22.51,
+      "text": "il passo non cambia.",
+      "words": [
+        {
+          "text": "il",
+          "start": 21.51,
+          "end": 21.59
+        },
+        {
+          "text": "passo",
+          "start": 21.61,
+          "end": 21.85
+        },
+        {
+          "text": "non",
+          "start": 21.97,
+          "end": 22.11
+        },
+        {
+          "text": "cambia.",
+          "start": 22.17,
+          "end": 22.51
+        }
+      ]
+    },
+    {
+      "start": 23.15,
+      "end": 25.031,
+      "text": "La scala la porta alfa, non la loss.",
+      "words": [
+        {
+          "text": "La",
+          "start": 23.15,
+          "end": 23.21
+        },
+        {
+          "text": "scala",
+          "start": 23.25,
+          "end": 23.47
+        },
+        {
+          "text": "la",
+          "start": 23.59,
+          "end": 23.65
+        },
+        {
+          "text": "porta",
+          "start": 23.69,
+          "end": 23.91
+        },
+        {
+          "text": "alfa,",
+          "start": 23.99,
+          "end": 24.25
+        },
+        {
+          "text": "non",
+          "start": 24.53,
+          "end": 24.651
+        },
+        {
+          "text": "la",
+          "start": 24.691,
+          "end": 24.751
+        },
+        {
+          "text": "loss.",
+          "start": 24.791,
+          "end": 25.031
+        }
+      ]
+    },
+    {
+      "start": 26.111,
+      "end": 29.411,
+      "text": "Seconda: il rapporto è una specie di segnale su rumore.",
+      "words": [
+        {
+          "text": "Seconda:",
+          "start": 26.111,
+          "end": 26.451
+        },
+        {
+          "text": "il",
+          "start": 27.051,
+          "end": 27.111
+        },
+        {
+          "text": "rapporto",
+          "start": 27.131,
+          "end": 27.431
+        },
+        {
+          "text": "è",
+          "start": 27.471,
+          "end": 27.511
+        },
+        {
+          "text": "una",
+          "start": 27.551,
+          "end": 27.651
+        },
+        {
+          "text": "specie",
+          "start": 27.691,
+          "end": 27.971
+        },
+        {
+          "text": "di",
+          "start": 28.011,
+          "end": 28.071
+        },
+        {
+          "text": "segnale",
+          "start": 28.211,
+          "end": 28.751
+        },
+        {
+          "text": "su",
+          "start": 28.851,
+          "end": 28.931
+        },
+        {
+          "text": "rumore.",
+          "start": 29.031,
+          "end": 29.411
+        }
+      ]
+    },
+    {
+      "start": 30.091,
+      "end": 32.392,
+      "text": "Se il gradiente di un peso cambia segno di continuo,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 30.091,
+          "end": 30.151
+        },
+        {
+          "text": "il",
+          "start": 30.211,
+          "end": 30.291
+        },
+        {
+          "text": "gradiente",
+          "start": 30.331,
+          "end": 30.732
+        },
+        {
+          "text": "di",
+          "start": 30.772,
+          "end": 30.832
+        },
+        {
+          "text": "un",
+          "start": 30.872,
+          "end": 30.932
+        },
+        {
+          "text": "peso",
+          "start": 30.972,
+          "end": 31.192
+        },
+        {
+          "text": "cambia",
+          "start": 31.252,
+          "end": 31.512
+        },
+        {
+          "text": "segno",
+          "start": 31.572,
+          "end": 31.792
+        },
+        {
+          "text": "di",
+          "start": 31.832,
+          "end": 31.892
+        },
+        {
+          "text": "continuo,",
+          "start": 31.912,
+          "end": 32.392
+        }
+      ]
+    },
+    {
+      "start": 32.672,
+      "end": 35.672,
+      "text": "la media è piccola ma il quadrato no, e il passo si accorcia.",
+      "words": [
+        {
+          "text": "la",
+          "start": 32.672,
+          "end": 32.732
+        },
+        {
+          "text": "media",
+          "start": 32.752,
+          "end": 32.952
+        },
+        {
+          "text": "è",
+          "start": 33.012,
+          "end": 33.052
+        },
+        {
+          "text": "piccola",
+          "start": 33.092,
+          "end": 33.492
+        },
+        {
+          "text": "ma",
+          "start": 33.512,
+          "end": 33.572
+        },
+        {
+          "text": "il",
+          "start": 33.632,
+          "end": 33.692
+        },
+        {
+          "text": "quadrato",
+          "start": 33.732,
+          "end": 34.072
+        },
+        {
+          "text": "no,",
+          "start": 34.112,
+          "end": 34.192
+        },
+        {
+          "text": "e",
+          "start": 34.572,
+          "end": 34.612
+        },
+        {
+          "text": "il",
+          "start": 34.652,
+          "end": 34.732
+        },
+        {
+          "text": "passo",
+          "start": 34.792,
+          "end": 35.072
+        },
+        {
+          "text": "si",
+          "start": 35.112,
+          "end": 35.172
+        },
+        {
+          "text": "accorcia.",
+          "start": 35.232,
+          "end": 35.672
+        }
+      ]
+    },
+    {
+      "start": 36.793,
+      "end": 40.013,
+      "text": "Vicino al minimo succede proprio questo, e Adam rallenta da solo.",
+      "words": [
+        {
+          "text": "Vicino",
+          "start": 36.793,
+          "end": 37.073
+        },
+        {
+          "text": "al",
+          "start": 37.093,
+          "end": 37.173
+        },
+        {
+          "text": "minimo",
+          "start": 37.193,
+          "end": 37.433
+        },
+        {
+          "text": "succede",
+          "start": 37.493,
+          "end": 37.793
+        },
+        {
+          "text": "proprio",
+          "start": 37.833,
+          "end": 38.093
+        },
+        {
+          "text": "questo,",
+          "start": 38.133,
+          "end": 38.453
+        },
+        {
+          "text": "e",
+          "start": 38.793,
+          "end": 38.833
+        },
+        {
+          "text": "Adam",
+          "start": 38.893,
+          "end": 39.093
+        },
+        {
+          "text": "rallenta",
+          "start": 39.213,
+          "end": 39.593
+        },
+        {
+          "text": "da",
+          "start": 39.633,
+          "end": 39.693
+        },
+        {
+          "text": "solo.",
+          "start": 39.773,
+          "end": 40.013
+        }
+      ]
+    },
+    {
+      "start": 41.093,
+      "end": 41.934,
+      "text": "E sulla valle stretta?",
+      "words": [
+        {
+          "text": "E",
+          "start": 41.093,
+          "end": 41.133
+        },
+        {
+          "text": "sulla",
+          "start": 41.193,
+          "end": 41.353
+        },
+        {
+          "text": "valle",
+          "start": 41.373,
+          "end": 41.573
+        },
+        {
+          "text": "stretta?",
+          "start": 41.593,
+          "end": 41.934
+        }
+      ]
+    },
+    {
+      "start": 42.694,
+      "end": 46.854,
+      "text": "Se la valle è allineata agli assi, ogni coordinata fa passi di circa alfa,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 42.694,
+          "end": 42.754
+        },
+        {
+          "text": "la",
+          "start": 42.794,
+          "end": 42.834
+        },
+        {
+          "text": "valle",
+          "start": 42.854,
+          "end": 43.034
+        },
+        {
+          "text": "è",
+          "start": 43.194,
+          "end": 43.234
+        },
+        {
+          "text": "allineata",
+          "start": 43.294,
+          "end": 43.734
+        },
+        {
+          "text": "agli",
+          "start": 43.794,
+          "end": 43.954
+        },
+        {
+          "text": "assi,",
+          "start": 44.054,
+          "end": 44.374
+        },
+        {
+          "text": "ogni",
+          "start": 44.734,
+          "end": 44.914
+        },
+        {
+          "text": "coordinata",
+          "start": 44.994,
+          "end": 45.634
+        },
+        {
+          "text": "fa",
+          "start": 45.674,
+          "end": 45.754
+        },
+        {
+          "text": "passi",
+          "start": 45.814,
+          "end": 46.054
+        },
+        {
+          "text": "di",
+          "start": 46.094,
+          "end": 46.154
+        },
+        {
+          "text": "circa",
+          "start": 46.194,
+          "end": 46.474
+        },
+        {
+          "text": "alfa,",
+          "start": 46.574,
+          "end": 46.854
+        }
+      ]
+    },
+    {
+      "start": 47.214,
+      "end": 48.255,
+      "text": "ripida o piatta.",
+      "words": [
+        {
+          "text": "ripida",
+          "start": 47.214,
+          "end": 47.574
+        },
+        {
+          "text": "o",
+          "start": 47.715,
+          "end": 47.755
+        },
+        {
+          "text": "piatta.",
+          "start": 47.835,
+          "end": 48.255
+        }
+      ]
+    },
+    {
+      "start": 48.735,
+      "end": 50.015,
+      "text": "Il condizionamento sparisce.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 48.735,
+          "end": 48.815
+        },
+        {
+          "text": "condizionamento",
+          "start": 48.875,
+          "end": 49.515
+        },
+        {
+          "text": "sparisce.",
+          "start": 49.555,
+          "end": 50.015
+        }
+      ]
+    },
+    {
+      "start": 50.715,
+      "end": 53.255,
+      "text": "Ma solo lungo gli assi: se la valle è storta,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 50.715,
+          "end": 50.775
+        },
+        {
+          "text": "solo",
+          "start": 50.935,
+          "end": 51.155
+        },
+        {
+          "text": "lungo",
+          "start": 51.235,
+          "end": 51.435
+        },
+        {
+          "text": "gli",
+          "start": 51.455,
+          "end": 51.555
+        },
+        {
+          "text": "assi:",
+          "start": 51.635,
+          "end": 51.895
+        },
+        {
+          "text": "se",
+          "start": 52.355,
+          "end": 52.415
+        },
+        {
+          "text": "la",
+          "start": 52.455,
+          "end": 52.515
+        },
+        {
+          "text": "valle",
+          "start": 52.535,
+          "end": 52.715
+        },
+        {
+          "text": "è",
+          "start": 52.755,
+          "end": 52.795
+        },
+        {
+          "text": "storta,",
+          "start": 52.835,
+          "end": 53.255
+        }
+      ]
+    },
+    {
+      "start": 53.656,
+      "end": 54.396,
+      "text": "Adam non la vede.",
+      "words": [
+        {
+          "text": "Adam",
+          "start": 53.656,
+          "end": 53.856
+        },
+        {
+          "text": "non",
+          "start": 53.936,
+          "end": 54.056
+        },
+        {
+          "text": "la",
+          "start": 54.076,
+          "end": 54.156
+        },
+        {
+          "text": "vede.",
+          "start": 54.176,
+          "end": 54.396
+        }
+      ]
+    },
+    {
+      "start": 55.156,
+      "end": 56.056,
+      "text": "È lo spunto per Muon.",
+      "words": [
+        {
+          "text": "È",
+          "start": 55.156,
+          "end": 55.196
+        },
+        {
+          "text": "lo",
+          "start": 55.256,
+          "end": 55.336
+        },
+        {
+          "text": "spunto",
+          "start": 55.376,
+          "end": 55.656
+        },
+        {
+          "text": "per",
+          "start": 55.696,
+          "end": 55.796
+        },
+        {
+          "text": "Muon.",
+          "start": 55.836,
+          "end": 56.056
+        }
+      ]
+    }
+  ]
+}

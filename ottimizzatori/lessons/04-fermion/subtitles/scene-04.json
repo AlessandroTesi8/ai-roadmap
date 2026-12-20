@@ -1,0 +1,1124 @@
+{
+  "duration": 72.711,
+  "segments": [
+    {
+      "start": 0.361,
+      "end": 3.442,
+      "text": "Seconda idea, per la fine dell'addestramento.",
+      "words": [
+        {
+          "text": "Seconda",
+          "start": 0.361,
+          "end": 0.801
+        },
+        {
+          "text": "idea,",
+          "start": 0.881,
+          "end": 1.261
+        },
+        {
+          "text": "per",
+          "start": 1.821,
+          "end": 1.941
+        },
+        {
+          "text": "la",
+          "start": 2.001,
+          "end": 2.081
+        },
+        {
+          "text": "fine",
+          "start": 2.161,
+          "end": 2.461
+        },
+        {
+          "text": "dell'addestramento.",
+          "start": 2.521,
+          "end": 3.442
+        }
+      ]
+    },
+    {
+      "start": 4.082,
+      "end": 7.482,
+      "text": "Di solito si mescolano gli ultimi pesi con la loro media mobile,",
+      "words": [
+        {
+          "text": "Di",
+          "start": 4.082,
+          "end": 4.162
+        },
+        {
+          "text": "solito",
+          "start": 4.222,
+          "end": 4.582
+        },
+        {
+          "text": "si",
+          "start": 4.662,
+          "end": 4.722
+        },
+        {
+          "text": "mescolano",
+          "start": 4.782,
+          "end": 5.262
+        },
+        {
+          "text": "gli",
+          "start": 5.282,
+          "end": 5.402
+        },
+        {
+          "text": "ultimi",
+          "start": 5.422,
+          "end": 5.682
+        },
+        {
+          "text": "pesi",
+          "start": 5.742,
+          "end": 6.022
+        },
+        {
+          "text": "con",
+          "start": 6.162,
+          "end": 6.322
+        },
+        {
+          "text": "la",
+          "start": 6.382,
+          "end": 6.442
+        },
+        {
+          "text": "loro",
+          "start": 6.502,
+          "end": 6.682
+        },
+        {
+          "text": "media",
+          "start": 6.742,
+          "end": 7.022
+        },
+        {
+          "text": "mobile,",
+          "start": 7.082,
+          "end": 7.482
+        }
+      ]
+    },
+    {
+      "start": 7.642,
+      "end": 11.163,
+      "text": "E, usando un solo numero lambda per tutti i parametri.",
+      "words": [
+        {
+          "text": "E,",
+          "start": 7.642,
+          "end": 7.682
+        },
+        {
+          "text": "usando",
+          "start": 7.862,
+          "end": 8.222
+        },
+        {
+          "text": "un",
+          "start": 8.302,
+          "end": 8.382
+        },
+        {
+          "text": "solo",
+          "start": 8.462,
+          "end": 8.662
+        },
+        {
+          "text": "numero",
+          "start": 8.722,
+          "end": 9.062
+        },
+        {
+          "text": "lambda",
+          "start": 9.342,
+          "end": 9.722
+        },
+        {
+          "text": "per",
+          "start": 9.902,
+          "end": 10.042
+        },
+        {
+          "text": "tutti",
+          "start": 10.222,
+          "end": 10.543
+        },
+        {
+          "text": "i",
+          "start": 10.603,
+          "end": 10.643
+        },
+        {
+          "text": "parametri.",
+          "start": 10.663,
+          "end": 11.163
+        }
+      ]
+    },
+    {
+      "start": 11.743,
+      "end": 16.383,
+      "text": "Ma la valle non è una scodella: ha direzioni ripidissime e direzioni piatte,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 11.743,
+          "end": 11.803
+        },
+        {
+          "text": "la",
+          "start": 11.983,
+          "end": 12.043
+        },
+        {
+          "text": "valle",
+          "start": 12.083,
+          "end": 12.423
+        },
+        {
+          "text": "non",
+          "start": 12.703,
+          "end": 12.803
+        },
+        {
+          "text": "è",
+          "start": 12.843,
+          "end": 12.883
+        },
+        {
+          "text": "una",
+          "start": 12.923,
+          "end": 13.023
+        },
+        {
+          "text": "scodella:",
+          "start": 13.063,
+          "end": 13.503
+        },
+        {
+          "text": "ha",
+          "start": 13.883,
+          "end": 13.943
+        },
+        {
+          "text": "direzioni",
+          "start": 14.003,
+          "end": 14.483
+        },
+        {
+          "text": "ripidissime",
+          "start": 14.543,
+          "end": 15.143
+        },
+        {
+          "text": "e",
+          "start": 15.303,
+          "end": 15.343
+        },
+        {
+          "text": "direzioni",
+          "start": 15.403,
+          "end": 15.863
+        },
+        {
+          "text": "piatte,",
+          "start": 15.963,
+          "end": 16.383
+        }
+      ]
+    },
+    {
+      "start": 16.803,
+      "end": 18.064,
+      "text": "e si comportano in modo opposto.",
+      "words": [
+        {
+          "text": "e",
+          "start": 16.803,
+          "end": 16.843
+        },
+        {
+          "text": "si",
+          "start": 16.883,
+          "end": 16.943
+        },
+        {
+          "text": "comportano",
+          "start": 16.983,
+          "end": 17.443
+        },
+        {
+          "text": "in",
+          "start": 17.463,
+          "end": 17.523
+        },
+        {
+          "text": "modo",
+          "start": 17.543,
+          "end": 17.683
+        },
+        {
+          "text": "opposto.",
+          "start": 17.704,
+          "end": 18.064
+        }
+      ]
+    },
+    {
+      "start": 18.964,
+      "end": 22.504,
+      "text": "Lungo le pareti ripide i pesi sono in equilibrio da centinaia di passi:",
+      "words": [
+        {
+          "text": "Lungo",
+          "start": 18.964,
+          "end": 19.164
+        },
+        {
+          "text": "le",
+          "start": 19.184,
+          "end": 19.244
+        },
+        {
+          "text": "pareti",
+          "start": 19.284,
+          "end": 19.524
+        },
+        {
+          "text": "ripide",
+          "start": 19.584,
+          "end": 19.944
+        },
+        {
+          "text": "i",
+          "start": 20.224,
+          "end": 20.264
+        },
+        {
+          "text": "pesi",
+          "start": 20.284,
+          "end": 20.484
+        },
+        {
+          "text": "sono",
+          "start": 20.544,
+          "end": 20.704
+        },
+        {
+          "text": "in",
+          "start": 20.744,
+          "end": 20.804
+        },
+        {
+          "text": "equilibrio",
+          "start": 20.824,
+          "end": 21.224
+        },
+        {
+          "text": "da",
+          "start": 21.264,
+          "end": 21.324
+        },
+        {
+          "text": "centinaia",
+          "start": 21.404,
+          "end": 21.944
+        },
+        {
+          "text": "di",
+          "start": 21.984,
+          "end": 22.044
+        },
+        {
+          "text": "passi:",
+          "start": 22.084,
+          "end": 22.504
+        }
+      ]
+    },
+    {
+      "start": 22.804,
+      "end": 24.144,
+      "text": "quello che vedi è solo il tremolio.",
+      "words": [
+        {
+          "text": "quello",
+          "start": 22.804,
+          "end": 22.984
+        },
+        {
+          "text": "che",
+          "start": 23.004,
+          "end": 23.084
+        },
+        {
+          "text": "vedi",
+          "start": 23.124,
+          "end": 23.304
+        },
+        {
+          "text": "è",
+          "start": 23.304,
+          "end": 23.344
+        },
+        {
+          "text": "solo",
+          "start": 23.404,
+          "end": 23.564
+        },
+        {
+          "text": "il",
+          "start": 23.604,
+          "end": 23.664
+        },
+        {
+          "text": "tremolio.",
+          "start": 23.684,
+          "end": 24.144
+        }
+      ]
+    },
+    {
+      "start": 24.724,
+      "end": 26.785,
+      "text": "Lì conviene la media piena, lambda uno.",
+      "words": [
+        {
+          "text": "Lì",
+          "start": 24.724,
+          "end": 24.804
+        },
+        {
+          "text": "conviene",
+          "start": 24.844,
+          "end": 25.185
+        },
+        {
+          "text": "la",
+          "start": 25.245,
+          "end": 25.285
+        },
+        {
+          "text": "media",
+          "start": 25.305,
+          "end": 25.525
+        },
+        {
+          "text": "piena,",
+          "start": 25.565,
+          "end": 25.825
+        },
+        {
+          "text": "lambda",
+          "start": 26.165,
+          "end": 26.465
+        },
+        {
+          "text": "uno.",
+          "start": 26.625,
+          "end": 26.785
+        }
+      ]
+    },
+    {
+      "start": 27.565,
+      "end": 31.305,
+      "text": "Lungo il fondo piatto, invece, i pesi stanno ancora scivolando verso il basso.",
+      "words": [
+        {
+          "text": "Lungo",
+          "start": 27.565,
+          "end": 27.745
+        },
+        {
+          "text": "il",
+          "start": 27.785,
+          "end": 27.825
+        },
+        {
+          "text": "fondo",
+          "start": 27.845,
+          "end": 28.065
+        },
+        {
+          "text": "piatto,",
+          "start": 28.105,
+          "end": 28.465
+        },
+        {
+          "text": "invece,",
+          "start": 28.505,
+          "end": 28.845
+        },
+        {
+          "text": "i",
+          "start": 28.965,
+          "end": 29.005
+        },
+        {
+          "text": "pesi",
+          "start": 29.025,
+          "end": 29.225
+        },
+        {
+          "text": "stanno",
+          "start": 29.285,
+          "end": 29.525
+        },
+        {
+          "text": "ancora",
+          "start": 29.585,
+          "end": 29.945
+        },
+        {
+          "text": "scivolando",
+          "start": 30.005,
+          "end": 30.565
+        },
+        {
+          "text": "verso",
+          "start": 30.605,
+          "end": 30.825
+        },
+        {
+          "text": "il",
+          "start": 30.865,
+          "end": 30.925
+        },
+        {
+          "text": "basso.",
+          "start": 30.965,
+          "end": 31.305
+        }
+      ]
+    },
+    {
+      "start": 31.765,
+      "end": 34.206,
+      "text": "La media degli ultimi centoventi passi è rimasta indietro,",
+      "words": [
+        {
+          "text": "La",
+          "start": 31.765,
+          "end": 31.825
+        },
+        {
+          "text": "media",
+          "start": 31.845,
+          "end": 32.045
+        },
+        {
+          "text": "degli",
+          "start": 32.085,
+          "end": 32.225
+        },
+        {
+          "text": "ultimi",
+          "start": 32.246,
+          "end": 32.466
+        },
+        {
+          "text": "centoventi",
+          "start": 32.506,
+          "end": 32.946
+        },
+        {
+          "text": "passi",
+          "start": 32.986,
+          "end": 33.286
+        },
+        {
+          "text": "è",
+          "start": 33.346,
+          "end": 33.386
+        },
+        {
+          "text": "rimasta",
+          "start": 33.446,
+          "end": 33.766
+        },
+        {
+          "text": "indietro,",
+          "start": 33.806,
+          "end": 34.206
+        }
+      ]
+    },
+    {
+      "start": 34.626,
+      "end": 37.626,
+      "text": "e tirare i pesi verso di lei vuol dire tornare in salita.",
+      "words": [
+        {
+          "text": "e",
+          "start": 34.626,
+          "end": 34.666
+        },
+        {
+          "text": "tirare",
+          "start": 34.746,
+          "end": 35.066
+        },
+        {
+          "text": "i",
+          "start": 35.106,
+          "end": 35.146
+        },
+        {
+          "text": "pesi",
+          "start": 35.166,
+          "end": 35.406
+        },
+        {
+          "text": "verso",
+          "start": 35.446,
+          "end": 35.706
+        },
+        {
+          "text": "di",
+          "start": 35.746,
+          "end": 35.806
+        },
+        {
+          "text": "lei",
+          "start": 35.846,
+          "end": 36.026
+        },
+        {
+          "text": "vuol",
+          "start": 36.066,
+          "end": 36.226
+        },
+        {
+          "text": "dire",
+          "start": 36.266,
+          "end": 36.466
+        },
+        {
+          "text": "tornare",
+          "start": 36.626,
+          "end": 37.066
+        },
+        {
+          "text": "in",
+          "start": 37.106,
+          "end": 37.166
+        },
+        {
+          "text": "salita.",
+          "start": 37.246,
+          "end": 37.626
+        }
+      ]
+    },
+    {
+      "start": 38.286,
+      "end": 41.207,
+      "text": "Lì conviene lambda zero, o perfino un po' negativo:",
+      "words": [
+        {
+          "text": "Lì",
+          "start": 38.286,
+          "end": 38.366
+        },
+        {
+          "text": "conviene",
+          "start": 38.426,
+          "end": 38.806
+        },
+        {
+          "text": "lambda",
+          "start": 38.986,
+          "end": 39.286
+        },
+        {
+          "text": "zero,",
+          "start": 39.406,
+          "end": 39.687
+        },
+        {
+          "text": "o",
+          "start": 40.067,
+          "end": 40.107
+        },
+        {
+          "text": "perfino",
+          "start": 40.147,
+          "end": 40.507
+        },
+        {
+          "text": "un",
+          "start": 40.547,
+          "end": 40.607
+        },
+        {
+          "text": "po'",
+          "start": 40.667,
+          "end": 40.747
+        },
+        {
+          "text": "negativo:",
+          "start": 40.807,
+          "end": 41.207
+        }
+      ]
+    },
+    {
+      "start": 41.567,
+      "end": 42.847,
+      "text": "andare leggermente avanti.",
+      "words": [
+        {
+          "text": "andare",
+          "start": 41.567,
+          "end": 41.847
+        },
+        {
+          "text": "leggermente",
+          "start": 41.927,
+          "end": 42.447
+        },
+        {
+          "text": "avanti.",
+          "start": 42.487,
+          "end": 42.847
+        }
+      ]
+    },
+    {
+      "start": 43.827,
+      "end": 45.487,
+      "text": "Come sapere quali direzioni sono ripide?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 43.827,
+          "end": 43.967
+        },
+        {
+          "text": "sapere",
+          "start": 44.027,
+          "end": 44.287
+        },
+        {
+          "text": "quali",
+          "start": 44.327,
+          "end": 44.507
+        },
+        {
+          "text": "direzioni",
+          "start": 44.547,
+          "end": 44.947
+        },
+        {
+          "text": "sono",
+          "start": 44.987,
+          "end": 45.147
+        },
+        {
+          "text": "ripide?",
+          "start": 45.187,
+          "end": 45.487
+        }
+      ]
+    },
+    {
+      "start": 46.067,
+      "end": 47.088,
+      "text": "L'ottimizzatore lo sa già:",
+      "words": [
+        {
+          "text": "L'ottimizzatore",
+          "start": 46.067,
+          "end": 46.687
+        },
+        {
+          "text": "lo",
+          "start": 46.767,
+          "end": 46.828
+        },
+        {
+          "text": "sa",
+          "start": 46.888,
+          "end": 46.948
+        },
+        {
+          "text": "già:",
+          "start": 47.008,
+          "end": 47.088
+        }
+      ]
+    },
+    {
+      "start": 47.688,
+      "end": 50.548,
+      "text": "Adam ha v, la stima della grandezza dei gradienti,",
+      "words": [
+        {
+          "text": "Adam",
+          "start": 47.688,
+          "end": 47.908
+        },
+        {
+          "text": "ha",
+          "start": 48.008,
+          "end": 48.048
+        },
+        {
+          "text": "v,",
+          "start": 48.168,
+          "end": 48.208
+        },
+        {
+          "text": "la",
+          "start": 48.688,
+          "end": 48.748
+        },
+        {
+          "text": "stima",
+          "start": 48.828,
+          "end": 49.108
+        },
+        {
+          "text": "della",
+          "start": 49.168,
+          "end": 49.348
+        },
+        {
+          "text": "grandezza",
+          "start": 49.408,
+          "end": 49.828
+        },
+        {
+          "text": "dei",
+          "start": 49.868,
+          "end": 49.988
+        },
+        {
+          "text": "gradienti,",
+          "start": 50.028,
+          "end": 50.548
+        }
+      ]
+    },
+    {
+      "start": 51.008,
+      "end": 54.169,
+      "text": "e gli ottimizzatori matriciali hanno le loro basi di autovettori.",
+      "words": [
+        {
+          "text": "e",
+          "start": 51.008,
+          "end": 51.048
+        },
+        {
+          "text": "gli",
+          "start": 51.048,
+          "end": 51.148
+        },
+        {
+          "text": "ottimizzatori",
+          "start": 51.168,
+          "end": 51.748
+        },
+        {
+          "text": "matriciali",
+          "start": 51.808,
+          "end": 52.428
+        },
+        {
+          "text": "hanno",
+          "start": 52.468,
+          "end": 52.668
+        },
+        {
+          "text": "le",
+          "start": 52.708,
+          "end": 52.768
+        },
+        {
+          "text": "loro",
+          "start": 52.808,
+          "end": 52.988
+        },
+        {
+          "text": "basi",
+          "start": 53.048,
+          "end": 53.328
+        },
+        {
+          "text": "di",
+          "start": 53.388,
+          "end": 53.468
+        },
+        {
+          "text": "autovettori.",
+          "start": 53.548,
+          "end": 54.169
+        }
+      ]
+    },
+    {
+      "start": 55.129,
+      "end": 59.049,
+      "text": "Eigen-SWA ruota la differenza fra media e pesi in quella base,",
+      "words": [
+        {
+          "text": "Eigen-SWA",
+          "start": 55.129,
+          "end": 55.809
+        },
+        {
+          "text": "ruota",
+          "start": 56.149,
+          "end": 56.409
+        },
+        {
+          "text": "la",
+          "start": 56.469,
+          "end": 56.509
+        },
+        {
+          "text": "differenza",
+          "start": 56.549,
+          "end": 57.049
+        },
+        {
+          "text": "fra",
+          "start": 57.089,
+          "end": 57.209
+        },
+        {
+          "text": "media",
+          "start": 57.309,
+          "end": 57.609
+        },
+        {
+          "text": "e",
+          "start": 57.729,
+          "end": 57.769
+        },
+        {
+          "text": "pesi",
+          "start": 57.829,
+          "end": 58.109
+        },
+        {
+          "text": "in",
+          "start": 58.249,
+          "end": 58.329
+        },
+        {
+          "text": "quella",
+          "start": 58.429,
+          "end": 58.689
+        },
+        {
+          "text": "base,",
+          "start": 58.729,
+          "end": 59.049
+        }
+      ]
+    },
+    {
+      "start": 59.429,
+      "end": 62.27,
+      "text": "assegna a ogni direzione il suo lambda con una sigmoide,",
+      "words": [
+        {
+          "text": "assegna",
+          "start": 59.429,
+          "end": 59.749
+        },
+        {
+          "text": "a",
+          "start": 59.769,
+          "end": 59.809
+        },
+        {
+          "text": "ogni",
+          "start": 59.849,
+          "end": 60.009
+        },
+        {
+          "text": "direzione",
+          "start": 60.049,
+          "end": 60.549
+        },
+        {
+          "text": "il",
+          "start": 60.609,
+          "end": 60.649
+        },
+        {
+          "text": "suo",
+          "start": 60.709,
+          "end": 60.829
+        },
+        {
+          "text": "lambda",
+          "start": 60.869,
+          "end": 61.249
+        },
+        {
+          "text": "con",
+          "start": 61.39,
+          "end": 61.51
+        },
+        {
+          "text": "una",
+          "start": 61.53,
+          "end": 61.65
+        },
+        {
+          "text": "sigmoide,",
+          "start": 61.71,
+          "end": 62.27
+        }
+      ]
+    },
+    {
+      "start": 62.39,
+      "end": 63.15,
+      "text": "e torna indietro.",
+      "words": [
+        {
+          "text": "e",
+          "start": 62.39,
+          "end": 62.43
+        },
+        {
+          "text": "torna",
+          "start": 62.51,
+          "end": 62.73
+        },
+        {
+          "text": "indietro.",
+          "start": 62.77,
+          "end": 63.15
+        }
+      ]
+    },
+    {
+      "start": 63.79,
+      "end": 66.33,
+      "text": "Due soli numeri, uguali per tutto il modello.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 63.79,
+          "end": 63.99
+        },
+        {
+          "text": "soli",
+          "start": 64.09,
+          "end": 64.31
+        },
+        {
+          "text": "numeri,",
+          "start": 64.37,
+          "end": 64.67
+        },
+        {
+          "text": "uguali",
+          "start": 64.81,
+          "end": 65.15
+        },
+        {
+          "text": "per",
+          "start": 65.19,
+          "end": 65.33
+        },
+        {
+          "text": "tutto",
+          "start": 65.45,
+          "end": 65.77
+        },
+        {
+          "text": "il",
+          "start": 65.81,
+          "end": 65.87
+        },
+        {
+          "text": "modello.",
+          "start": 65.91,
+          "end": 66.33
+        }
+      ]
+    },
+    {
+      "start": 67.03,
+      "end": 72.211,
+      "text": "Guadagno: mezzo millesimo di loss, circa sette passi, senza calcolo in più.",
+      "words": [
+        {
+          "text": "Guadagno:",
+          "start": 67.03,
+          "end": 67.49
+        },
+        {
+          "text": "mezzo",
+          "start": 68.11,
+          "end": 68.49
+        },
+        {
+          "text": "millesimo",
+          "start": 68.61,
+          "end": 69.151
+        },
+        {
+          "text": "di",
+          "start": 69.211,
+          "end": 69.271
+        },
+        {
+          "text": "loss,",
+          "start": 69.311,
+          "end": 69.571
+        },
+        {
+          "text": "circa",
+          "start": 69.891,
+          "end": 70.171
+        },
+        {
+          "text": "sette",
+          "start": 70.251,
+          "end": 70.491
+        },
+        {
+          "text": "passi,",
+          "start": 70.531,
+          "end": 70.891
+        },
+        {
+          "text": "senza",
+          "start": 71.311,
+          "end": 71.611
+        },
+        {
+          "text": "calcolo",
+          "start": 71.671,
+          "end": 72.011
+        },
+        {
+          "text": "in",
+          "start": 72.031,
+          "end": 72.091
+        },
+        {
+          "text": "più.",
+          "start": 72.131,
+          "end": 72.211
+        }
+      ]
+    }
+  ]
+}

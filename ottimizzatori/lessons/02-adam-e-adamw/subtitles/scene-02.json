@@ -1,0 +1,767 @@
+{
+  "duration": 51.669,
+  "segments": [
+    {
+      "start": 0.859,
+      "end": 2.62,
+      "text": "Ecco l'algoritmo, come lo scrive l'articolo.",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 0.859,
+          "end": 0.999
+        },
+        {
+          "text": "l'algoritmo,",
+          "start": 1.039,
+          "end": 1.5
+        },
+        {
+          "text": "come",
+          "start": 1.58,
+          "end": 1.76
+        },
+        {
+          "text": "lo",
+          "start": 1.8,
+          "end": 1.86
+        },
+        {
+          "text": "scrive",
+          "start": 1.9,
+          "end": 2.14
+        },
+        {
+          "text": "l'articolo.",
+          "start": 2.16,
+          "end": 2.62
+        }
+      ]
+    },
+    {
+      "start": 3.38,
+      "end": 5.1,
+      "text": "Calcoli il gradiente sul minibatch.",
+      "words": [
+        {
+          "text": "Calcoli",
+          "start": 3.38,
+          "end": 3.74
+        },
+        {
+          "text": "il",
+          "start": 3.78,
+          "end": 3.84
+        },
+        {
+          "text": "gradiente",
+          "start": 3.88,
+          "end": 4.38
+        },
+        {
+          "text": "sul",
+          "start": 4.46,
+          "end": 4.6
+        },
+        {
+          "text": "minibatch.",
+          "start": 4.64,
+          "end": 5.1
+        }
+      ]
+    },
+    {
+      "start": 5.82,
+      "end": 10.101,
+      "text": "Aggiorni m, una media mobile del gradiente: è la stima del momento primo,",
+      "words": [
+        {
+          "text": "Aggiorni",
+          "start": 5.82,
+          "end": 6.18
+        },
+        {
+          "text": "m,",
+          "start": 6.54,
+          "end": 6.58
+        },
+        {
+          "text": "una",
+          "start": 6.981,
+          "end": 7.101
+        },
+        {
+          "text": "media",
+          "start": 7.141,
+          "end": 7.361
+        },
+        {
+          "text": "mobile",
+          "start": 7.401,
+          "end": 7.681
+        },
+        {
+          "text": "del",
+          "start": 7.721,
+          "end": 7.801
+        },
+        {
+          "text": "gradiente:",
+          "start": 7.841,
+          "end": 8.341
+        },
+        {
+          "text": "è",
+          "start": 8.781,
+          "end": 8.821
+        },
+        {
+          "text": "la",
+          "start": 8.861,
+          "end": 8.921
+        },
+        {
+          "text": "stima",
+          "start": 8.941,
+          "end": 9.141
+        },
+        {
+          "text": "del",
+          "start": 9.201,
+          "end": 9.321
+        },
+        {
+          "text": "momento",
+          "start": 9.381,
+          "end": 9.741
+        },
+        {
+          "text": "primo,",
+          "start": 9.801,
+          "end": 10.101
+        }
+      ]
+    },
+    {
+      "start": 10.361,
+      "end": 10.761,
+      "text": "la media.",
+      "words": [
+        {
+          "text": "la",
+          "start": 10.361,
+          "end": 10.421
+        },
+        {
+          "text": "media.",
+          "start": 10.461,
+          "end": 10.761
+        }
+      ]
+    },
+    {
+      "start": 11.721,
+      "end": 14.882,
+      "text": "Aggiorni v, una media mobile del gradiente al quadrato:",
+      "words": [
+        {
+          "text": "Aggiorni",
+          "start": 11.721,
+          "end": 12.142
+        },
+        {
+          "text": "v,",
+          "start": 12.282,
+          "end": 12.322
+        },
+        {
+          "text": "una",
+          "start": 12.362,
+          "end": 13.142
+        },
+        {
+          "text": "media",
+          "start": 13.162,
+          "end": 13.382
+        },
+        {
+          "text": "mobile",
+          "start": 13.442,
+          "end": 13.722
+        },
+        {
+          "text": "del",
+          "start": 13.762,
+          "end": 13.862
+        },
+        {
+          "text": "gradiente",
+          "start": 13.902,
+          "end": 14.322
+        },
+        {
+          "text": "al",
+          "start": 14.342,
+          "end": 14.422
+        },
+        {
+          "text": "quadrato:",
+          "start": 14.442,
+          "end": 14.882
+        }
+      ]
+    },
+    {
+      "start": 15.342,
+      "end": 18.623,
+      "text": "la stima del momento secondo, quanto è grande, di solito,",
+      "words": [
+        {
+          "text": "la",
+          "start": 15.342,
+          "end": 15.402
+        },
+        {
+          "text": "stima",
+          "start": 15.442,
+          "end": 15.642
+        },
+        {
+          "text": "del",
+          "start": 15.702,
+          "end": 15.822
+        },
+        {
+          "text": "momento",
+          "start": 15.862,
+          "end": 16.222
+        },
+        {
+          "text": "secondo,",
+          "start": 16.302,
+          "end": 16.802
+        },
+        {
+          "text": "quanto",
+          "start": 17.203,
+          "end": 17.403
+        },
+        {
+          "text": "è",
+          "start": 17.443,
+          "end": 17.483
+        },
+        {
+          "text": "grande,",
+          "start": 17.503,
+          "end": 17.843
+        },
+        {
+          "text": "di",
+          "start": 18.023,
+          "end": 18.103
+        },
+        {
+          "text": "solito,",
+          "start": 18.203,
+          "end": 18.623
+        }
+      ]
+    },
+    {
+      "start": 18.663,
+      "end": 19.243,
+      "text": "il gradiente.",
+      "words": [
+        {
+          "text": "il",
+          "start": 18.663,
+          "end": 18.703
+        },
+        {
+          "text": "gradiente.",
+          "start": 18.743,
+          "end": 19.243
+        }
+      ]
+    },
+    {
+      "start": 20.383,
+      "end": 23.764,
+      "text": "Correggi le due stime, dividendo per uno meno beta alla t.",
+      "words": [
+        {
+          "text": "Correggi",
+          "start": 20.383,
+          "end": 20.723
+        },
+        {
+          "text": "le",
+          "start": 20.783,
+          "end": 20.843
+        },
+        {
+          "text": "due",
+          "start": 20.883,
+          "end": 21.003
+        },
+        {
+          "text": "stime,",
+          "start": 21.063,
+          "end": 21.363
+        },
+        {
+          "text": "dividendo",
+          "start": 21.683,
+          "end": 22.103
+        },
+        {
+          "text": "per",
+          "start": 22.163,
+          "end": 22.303
+        },
+        {
+          "text": "uno",
+          "start": 22.524,
+          "end": 22.784
+        },
+        {
+          "text": "meno",
+          "start": 22.884,
+          "end": 23.104
+        },
+        {
+          "text": "beta",
+          "start": 23.184,
+          "end": 23.424
+        },
+        {
+          "text": "alla",
+          "start": 23.484,
+          "end": 23.644
+        },
+        {
+          "text": "t.",
+          "start": 23.724,
+          "end": 23.764
+        }
+      ]
+    },
+    {
+      "start": 24.804,
+      "end": 25.404,
+      "text": "E fai il passo:",
+      "words": [
+        {
+          "text": "E",
+          "start": 24.804,
+          "end": 24.844
+        },
+        {
+          "text": "fai",
+          "start": 24.884,
+          "end": 24.984
+        },
+        {
+          "text": "il",
+          "start": 25.004,
+          "end": 25.064
+        },
+        {
+          "text": "passo:",
+          "start": 25.104,
+          "end": 25.404
+        }
+      ]
+    },
+    {
+      "start": 26.024,
+      "end": 29.925,
+      "text": "alfa per la media corretta, diviso la radice del momento secondo corretto,",
+      "words": [
+        {
+          "text": "alfa",
+          "start": 26.024,
+          "end": 26.264
+        },
+        {
+          "text": "per",
+          "start": 26.344,
+          "end": 26.464
+        },
+        {
+          "text": "la",
+          "start": 26.504,
+          "end": 26.564
+        },
+        {
+          "text": "media",
+          "start": 26.604,
+          "end": 26.824
+        },
+        {
+          "text": "corretta,",
+          "start": 26.884,
+          "end": 27.344
+        },
+        {
+          "text": "diviso",
+          "start": 27.725,
+          "end": 27.985
+        },
+        {
+          "text": "la",
+          "start": 28.045,
+          "end": 28.105
+        },
+        {
+          "text": "radice",
+          "start": 28.165,
+          "end": 28.505
+        },
+        {
+          "text": "del",
+          "start": 28.565,
+          "end": 28.685
+        },
+        {
+          "text": "momento",
+          "start": 28.725,
+          "end": 29.065
+        },
+        {
+          "text": "secondo",
+          "start": 29.125,
+          "end": 29.445
+        },
+        {
+          "text": "corretto,",
+          "start": 29.485,
+          "end": 29.925
+        }
+      ]
+    },
+    {
+      "start": 30.285,
+      "end": 32.906,
+      "text": "più un epsilon minuscolo per non dividere per zero.",
+      "words": [
+        {
+          "text": "più",
+          "start": 30.285,
+          "end": 30.385
+        },
+        {
+          "text": "un",
+          "start": 30.525,
+          "end": 30.625
+        },
+        {
+          "text": "epsilon",
+          "start": 30.685,
+          "end": 31.185
+        },
+        {
+          "text": "minuscolo",
+          "start": 31.225,
+          "end": 31.785
+        },
+        {
+          "text": "per",
+          "start": 31.865,
+          "end": 31.985
+        },
+        {
+          "text": "non",
+          "start": 32.025,
+          "end": 32.125
+        },
+        {
+          "text": "dividere",
+          "start": 32.145,
+          "end": 32.485
+        },
+        {
+          "text": "per",
+          "start": 32.505,
+          "end": 32.625
+        },
+        {
+          "text": "zero.",
+          "start": 32.685,
+          "end": 32.906
+        }
+      ]
+    },
+    {
+      "start": 33.906,
+      "end": 37.006,
+      "text": "I valori proposti dagli autori sono rimasti quasi uguali per dieci anni:",
+      "words": [
+        {
+          "text": "I",
+          "start": 33.906,
+          "end": 33.946
+        },
+        {
+          "text": "valori",
+          "start": 33.966,
+          "end": 34.226
+        },
+        {
+          "text": "proposti",
+          "start": 34.266,
+          "end": 34.606
+        },
+        {
+          "text": "dagli",
+          "start": 34.646,
+          "end": 34.806
+        },
+        {
+          "text": "autori",
+          "start": 34.806,
+          "end": 35.066
+        },
+        {
+          "text": "sono",
+          "start": 35.126,
+          "end": 35.286
+        },
+        {
+          "text": "rimasti",
+          "start": 35.326,
+          "end": 35.666
+        },
+        {
+          "text": "quasi",
+          "start": 35.766,
+          "end": 36.046
+        },
+        {
+          "text": "uguali",
+          "start": 36.086,
+          "end": 36.346
+        },
+        {
+          "text": "per",
+          "start": 36.386,
+          "end": 36.486
+        },
+        {
+          "text": "dieci",
+          "start": 36.526,
+          "end": 36.726
+        },
+        {
+          "text": "anni:",
+          "start": 36.786,
+          "end": 37.006
+        }
+      ]
+    },
+    {
+      "start": 37.726,
+      "end": 40.667,
+      "text": "alfa un millesimo, beta uno zero virgola nove,",
+      "words": [
+        {
+          "text": "alfa",
+          "start": 37.726,
+          "end": 37.966
+        },
+        {
+          "text": "un",
+          "start": 38.107,
+          "end": 38.187
+        },
+        {
+          "text": "millesimo,",
+          "start": 38.227,
+          "end": 38.787
+        },
+        {
+          "text": "beta",
+          "start": 39.207,
+          "end": 39.407
+        },
+        {
+          "text": "uno",
+          "start": 39.487,
+          "end": 39.647
+        },
+        {
+          "text": "zero",
+          "start": 39.867,
+          "end": 40.047
+        },
+        {
+          "text": "virgola",
+          "start": 40.067,
+          "end": 40.387
+        },
+        {
+          "text": "nove,",
+          "start": 40.427,
+          "end": 40.667
+        }
+      ]
+    },
+    {
+      "start": 41.247,
+      "end": 45.148,
+      "text": "beta due zero virgola novecentonovantanove, epsilon dieci alla meno otto.",
+      "words": [
+        {
+          "text": "beta",
+          "start": 41.247,
+          "end": 41.427
+        },
+        {
+          "text": "due",
+          "start": 41.467,
+          "end": 41.627
+        },
+        {
+          "text": "zero",
+          "start": 41.747,
+          "end": 41.927
+        },
+        {
+          "text": "virgola",
+          "start": 41.967,
+          "end": 42.247
+        },
+        {
+          "text": "novecentonovantanove,",
+          "start": 42.327,
+          "end": 43.388
+        },
+        {
+          "text": "epsilon",
+          "start": 43.648,
+          "end": 44.088
+        },
+        {
+          "text": "dieci",
+          "start": 44.248,
+          "end": 44.548
+        },
+        {
+          "text": "alla",
+          "start": 44.588,
+          "end": 44.708
+        },
+        {
+          "text": "meno",
+          "start": 44.748,
+          "end": 44.888
+        },
+        {
+          "text": "otto.",
+          "start": 44.948,
+          "end": 45.148
+        }
+      ]
+    },
+    {
+      "start": 46.208,
+      "end": 49.709,
+      "text": "Beta due così vicino a uno vuol dire che v ha una memoria lunga,",
+      "words": [
+        {
+          "text": "Beta",
+          "start": 46.208,
+          "end": 46.388
+        },
+        {
+          "text": "due",
+          "start": 46.448,
+          "end": 46.568
+        },
+        {
+          "text": "così",
+          "start": 46.668,
+          "end": 46.888
+        },
+        {
+          "text": "vicino",
+          "start": 46.968,
+          "end": 47.288
+        },
+        {
+          "text": "a",
+          "start": 47.328,
+          "end": 47.368
+        },
+        {
+          "text": "uno",
+          "start": 47.428,
+          "end": 47.608
+        },
+        {
+          "text": "vuol",
+          "start": 47.728,
+          "end": 47.848
+        },
+        {
+          "text": "dire",
+          "start": 47.868,
+          "end": 48.048
+        },
+        {
+          "text": "che",
+          "start": 48.128,
+          "end": 48.228
+        },
+        {
+          "text": "v",
+          "start": 48.368,
+          "end": 48.408
+        },
+        {
+          "text": "ha",
+          "start": 48.729,
+          "end": 48.769
+        },
+        {
+          "text": "una",
+          "start": 48.829,
+          "end": 48.949
+        },
+        {
+          "text": "memoria",
+          "start": 48.989,
+          "end": 49.329
+        },
+        {
+          "text": "lunga,",
+          "start": 49.409,
+          "end": 49.709
+        }
+      ]
+    },
+    {
+      "start": 50.069,
+      "end": 51.169,
+      "text": "circa mille passi.",
+      "words": [
+        {
+          "text": "circa",
+          "start": 50.069,
+          "end": 50.409
+        },
+        {
+          "text": "mille",
+          "start": 50.529,
+          "end": 50.809
+        },
+        {
+          "text": "passi.",
+          "start": 50.849,
+          "end": 51.169
+        }
+      ]
+    }
+  ]
+}

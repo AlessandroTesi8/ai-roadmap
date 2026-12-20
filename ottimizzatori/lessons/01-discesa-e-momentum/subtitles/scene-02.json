@@ -1,0 +1,884 @@
+{
+  "duration": 58.757,
+  "segments": [
+    {
+      "start": 0.972,
+      "end": 3.852,
+      "text": "Una rete vera non ha una curvatura, ne ha milioni,",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.972,
+          "end": 1.112
+        },
+        {
+          "text": "rete",
+          "start": 1.152,
+          "end": 1.332
+        },
+        {
+          "text": "vera",
+          "start": 1.372,
+          "end": 1.612
+        },
+        {
+          "text": "non",
+          "start": 1.872,
+          "end": 1.992
+        },
+        {
+          "text": "ha",
+          "start": 2.012,
+          "end": 2.072
+        },
+        {
+          "text": "una",
+          "start": 2.152,
+          "end": 2.252
+        },
+        {
+          "text": "curvatura,",
+          "start": 2.312,
+          "end": 2.852
+        },
+        {
+          "text": "ne",
+          "start": 3.132,
+          "end": 3.212
+        },
+        {
+          "text": "ha",
+          "start": 3.232,
+          "end": 3.292
+        },
+        {
+          "text": "milioni,",
+          "start": 3.392,
+          "end": 3.852
+        }
+      ]
+    },
+    {
+      "start": 4.192,
+      "end": 5.273,
+      "text": "una per ogni direzione.",
+      "words": [
+        {
+          "text": "una",
+          "start": 4.192,
+          "end": 4.372
+        },
+        {
+          "text": "per",
+          "start": 4.432,
+          "end": 4.532
+        },
+        {
+          "text": "ogni",
+          "start": 4.572,
+          "end": 4.732
+        },
+        {
+          "text": "direzione.",
+          "start": 4.772,
+          "end": 5.273
+        }
+      ]
+    },
+    {
+      "start": 6.033,
+      "end": 7.753,
+      "text": "Bastano due direzioni per vedere il guaio.",
+      "words": [
+        {
+          "text": "Bastano",
+          "start": 6.033,
+          "end": 6.333
+        },
+        {
+          "text": "due",
+          "start": 6.393,
+          "end": 6.493
+        },
+        {
+          "text": "direzioni",
+          "start": 6.513,
+          "end": 6.973
+        },
+        {
+          "text": "per",
+          "start": 7.013,
+          "end": 7.113
+        },
+        {
+          "text": "vedere",
+          "start": 7.153,
+          "end": 7.353
+        },
+        {
+          "text": "il",
+          "start": 7.393,
+          "end": 7.433
+        },
+        {
+          "text": "guaio.",
+          "start": 7.453,
+          "end": 7.753
+        }
+      ]
+    },
+    {
+      "start": 8.933,
+      "end": 12.673,
+      "text": "Immagina una valle lunga e stretta: ripidissima di traverso,",
+      "words": [
+        {
+          "text": "Immagina",
+          "start": 8.933,
+          "end": 9.333
+        },
+        {
+          "text": "una",
+          "start": 9.353,
+          "end": 9.453
+        },
+        {
+          "text": "valle",
+          "start": 9.493,
+          "end": 9.713
+        },
+        {
+          "text": "lunga",
+          "start": 9.793,
+          "end": 10.073
+        },
+        {
+          "text": "e",
+          "start": 10.133,
+          "end": 10.173
+        },
+        {
+          "text": "stretta:",
+          "start": 10.193,
+          "end": 10.633
+        },
+        {
+          "text": "ripidissima",
+          "start": 11.153,
+          "end": 11.893
+        },
+        {
+          "text": "di",
+          "start": 12.033,
+          "end": 12.093
+        },
+        {
+          "text": "traverso,",
+          "start": 12.133,
+          "end": 12.673
+        }
+      ]
+    },
+    {
+      "start": 13.113,
+      "end": 14.473,
+      "text": "quasi piatta per il lungo.",
+      "words": [
+        {
+          "text": "quasi",
+          "start": 13.113,
+          "end": 13.353
+        },
+        {
+          "text": "piatta",
+          "start": 13.453,
+          "end": 13.833
+        },
+        {
+          "text": "per",
+          "start": 13.913,
+          "end": 14.033
+        },
+        {
+          "text": "il",
+          "start": 14.073,
+          "end": 14.153
+        },
+        {
+          "text": "lungo.",
+          "start": 14.193,
+          "end": 14.473
+        }
+      ]
+    },
+    {
+      "start": 15.593,
+      "end": 17.754,
+      "text": "La direzione ripida decide il learning rate:",
+      "words": [
+        {
+          "text": "La",
+          "start": 15.593,
+          "end": 15.653
+        },
+        {
+          "text": "direzione",
+          "start": 15.693,
+          "end": 16.093
+        },
+        {
+          "text": "ripida",
+          "start": 16.153,
+          "end": 16.473
+        },
+        {
+          "text": "decide",
+          "start": 16.693,
+          "end": 16.994
+        },
+        {
+          "text": "il",
+          "start": 17.014,
+          "end": 17.074
+        },
+        {
+          "text": "learning",
+          "start": 17.094,
+          "end": 17.414
+        },
+        {
+          "text": "rate:",
+          "start": 17.474,
+          "end": 17.754
+        }
+      ]
+    },
+    {
+      "start": 18.354,
+      "end": 21.714,
+      "text": "eta deve stare sotto due diviso h uno, altrimenti esplodi.",
+      "words": [
+        {
+          "text": "eta",
+          "start": 18.354,
+          "end": 18.534
+        },
+        {
+          "text": "deve",
+          "start": 18.634,
+          "end": 18.774
+        },
+        {
+          "text": "stare",
+          "start": 18.834,
+          "end": 19.034
+        },
+        {
+          "text": "sotto",
+          "start": 19.154,
+          "end": 19.474
+        },
+        {
+          "text": "due",
+          "start": 19.594,
+          "end": 19.834
+        },
+        {
+          "text": "diviso",
+          "start": 19.894,
+          "end": 20.154
+        },
+        {
+          "text": "h",
+          "start": 20.334,
+          "end": 20.374
+        },
+        {
+          "text": "uno,",
+          "start": 20.494,
+          "end": 20.674
+        },
+        {
+          "text": "altrimenti",
+          "start": 20.914,
+          "end": 21.294
+        },
+        {
+          "text": "esplodi.",
+          "start": 21.334,
+          "end": 21.714
+        }
+      ]
+    },
+    {
+      "start": 22.574,
+      "end": 26.314,
+      "text": "E anche sotto quella soglia, se ti avvicini, rimbalzi da una parete all'altra.",
+      "words": [
+        {
+          "text": "E",
+          "start": 22.574,
+          "end": 22.614
+        },
+        {
+          "text": "anche",
+          "start": 22.654,
+          "end": 22.814
+        },
+        {
+          "text": "sotto",
+          "start": 22.854,
+          "end": 23.074
+        },
+        {
+          "text": "quella",
+          "start": 23.114,
+          "end": 23.294
+        },
+        {
+          "text": "soglia,",
+          "start": 23.334,
+          "end": 23.754
+        },
+        {
+          "text": "se",
+          "start": 23.994,
+          "end": 24.074
+        },
+        {
+          "text": "ti",
+          "start": 24.114,
+          "end": 24.154
+        },
+        {
+          "text": "avvicini,",
+          "start": 24.194,
+          "end": 24.714
+        },
+        {
+          "text": "rimbalzi",
+          "start": 24.914,
+          "end": 25.274
+        },
+        {
+          "text": "da",
+          "start": 25.334,
+          "end": 25.394
+        },
+        {
+          "text": "una",
+          "start": 25.434,
+          "end": 25.554
+        },
+        {
+          "text": "parete",
+          "start": 25.594,
+          "end": 25.834
+        },
+        {
+          "text": "all'altra.",
+          "start": 25.874,
+          "end": 26.314
+        }
+      ]
+    },
+    {
+      "start": 26.574,
+      "end": 27.294,
+      "text": "È lo zigzag.",
+      "words": [
+        {
+          "text": "È",
+          "start": 26.574,
+          "end": 26.614
+        },
+        {
+          "text": "lo",
+          "start": 26.654,
+          "end": 26.714
+        },
+        {
+          "text": "zigzag.",
+          "start": 26.814,
+          "end": 27.294
+        }
+      ]
+    },
+    {
+      "start": 28.274,
+      "end": 31.575,
+      "text": "Intanto, lungo il fondo della valle, il passo è minuscolo:",
+      "words": [
+        {
+          "text": "Intanto,",
+          "start": 28.274,
+          "end": 28.715
+        },
+        {
+          "text": "lungo",
+          "start": 28.915,
+          "end": 29.135
+        },
+        {
+          "text": "il",
+          "start": 29.175,
+          "end": 29.235
+        },
+        {
+          "text": "fondo",
+          "start": 29.275,
+          "end": 29.515
+        },
+        {
+          "text": "della",
+          "start": 29.555,
+          "end": 29.735
+        },
+        {
+          "text": "valle,",
+          "start": 29.775,
+          "end": 30.095
+        },
+        {
+          "text": "il",
+          "start": 30.295,
+          "end": 30.375
+        },
+        {
+          "text": "passo",
+          "start": 30.435,
+          "end": 30.735
+        },
+        {
+          "text": "è",
+          "start": 30.815,
+          "end": 30.855
+        },
+        {
+          "text": "minuscolo:",
+          "start": 30.975,
+          "end": 31.575
+        }
+      ]
+    },
+    {
+      "start": 32.375,
+      "end": 36.295,
+      "text": "ogni volta l'errore scende solo di un fattore uno meno h due su h uno.",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 32.375,
+          "end": 32.535
+        },
+        {
+          "text": "volta",
+          "start": 32.575,
+          "end": 32.815
+        },
+        {
+          "text": "l'errore",
+          "start": 32.855,
+          "end": 33.195
+        },
+        {
+          "text": "scende",
+          "start": 33.235,
+          "end": 33.535
+        },
+        {
+          "text": "solo",
+          "start": 33.595,
+          "end": 33.775
+        },
+        {
+          "text": "di",
+          "start": 33.815,
+          "end": 33.855
+        },
+        {
+          "text": "un",
+          "start": 33.895,
+          "end": 33.955
+        },
+        {
+          "text": "fattore",
+          "start": 33.975,
+          "end": 34.375
+        },
+        {
+          "text": "uno",
+          "start": 34.615,
+          "end": 34.855
+        },
+        {
+          "text": "meno",
+          "start": 34.935,
+          "end": 35.135
+        },
+        {
+          "text": "h",
+          "start": 35.335,
+          "end": 35.375
+        },
+        {
+          "text": "due",
+          "start": 35.455,
+          "end": 35.655
+        },
+        {
+          "text": "su",
+          "start": 35.715,
+          "end": 35.775
+        },
+        {
+          "text": "h",
+          "start": 35.955,
+          "end": 35.995
+        },
+        {
+          "text": "uno.",
+          "start": 36.115,
+          "end": 36.295
+        }
+      ]
+    },
+    {
+      "start": 37.255,
+      "end": 41.116,
+      "text": "Il rapporto tra la curvatura più grande e la più piccola si chiama numero di",
+      "words": [
+        {
+          "text": "Il",
+          "start": 37.255,
+          "end": 37.335
+        },
+        {
+          "text": "rapporto",
+          "start": 37.395,
+          "end": 37.875
+        },
+        {
+          "text": "tra",
+          "start": 37.935,
+          "end": 38.035
+        },
+        {
+          "text": "la",
+          "start": 38.115,
+          "end": 38.175
+        },
+        {
+          "text": "curvatura",
+          "start": 38.235,
+          "end": 38.675
+        },
+        {
+          "text": "più",
+          "start": 38.715,
+          "end": 38.815
+        },
+        {
+          "text": "grande",
+          "start": 38.855,
+          "end": 39.215
+        },
+        {
+          "text": "e",
+          "start": 39.255,
+          "end": 39.295
+        },
+        {
+          "text": "la",
+          "start": 39.295,
+          "end": 39.355
+        },
+        {
+          "text": "più",
+          "start": 39.395,
+          "end": 39.475
+        },
+        {
+          "text": "piccola",
+          "start": 39.535,
+          "end": 39.875
+        },
+        {
+          "text": "si",
+          "start": 39.935,
+          "end": 40.015
+        },
+        {
+          "text": "chiama",
+          "start": 40.055,
+          "end": 40.275
+        },
+        {
+          "text": "numero",
+          "start": 40.616,
+          "end": 40.976
+        },
+        {
+          "text": "di",
+          "start": 41.036,
+          "end": 41.116
+        }
+      ]
+    },
+    {
+      "start": 41.176,
+      "end": 42.756,
+      "text": "condizionamento, kappa.",
+      "words": [
+        {
+          "text": "condizionamento,",
+          "start": 41.176,
+          "end": 42.056
+        },
+        {
+          "text": "kappa.",
+          "start": 42.456,
+          "end": 42.756
+        }
+      ]
+    },
+    {
+      "start": 43.816,
+      "end": 46.136,
+      "text": "Il numero di passi che servono cresce come kappa.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 43.816,
+          "end": 43.876
+        },
+        {
+          "text": "numero",
+          "start": 43.916,
+          "end": 44.156
+        },
+        {
+          "text": "di",
+          "start": 44.196,
+          "end": 44.256
+        },
+        {
+          "text": "passi",
+          "start": 44.296,
+          "end": 44.536
+        },
+        {
+          "text": "che",
+          "start": 44.576,
+          "end": 44.656
+        },
+        {
+          "text": "servono",
+          "start": 44.736,
+          "end": 45.116
+        },
+        {
+          "text": "cresce",
+          "start": 45.276,
+          "end": 45.596
+        },
+        {
+          "text": "come",
+          "start": 45.656,
+          "end": 45.796
+        },
+        {
+          "text": "kappa.",
+          "start": 45.836,
+          "end": 46.136
+        }
+      ]
+    },
+    {
+      "start": 46.896,
+      "end": 51.236,
+      "text": "Con kappa uguale a cento, servono centinaia di passi per fare il percorso che una",
+      "words": [
+        {
+          "text": "Con",
+          "start": 46.896,
+          "end": 47.036
+        },
+        {
+          "text": "kappa",
+          "start": 47.056,
+          "end": 47.296
+        },
+        {
+          "text": "uguale",
+          "start": 47.296,
+          "end": 47.516
+        },
+        {
+          "text": "a",
+          "start": 47.556,
+          "end": 47.596
+        },
+        {
+          "text": "cento,",
+          "start": 47.676,
+          "end": 48.056
+        },
+        {
+          "text": "servono",
+          "start": 48.136,
+          "end": 48.476
+        },
+        {
+          "text": "centinaia",
+          "start": 48.576,
+          "end": 49.196
+        },
+        {
+          "text": "di",
+          "start": 49.236,
+          "end": 49.296
+        },
+        {
+          "text": "passi",
+          "start": 49.336,
+          "end": 49.696
+        },
+        {
+          "text": "per",
+          "start": 49.756,
+          "end": 49.876
+        },
+        {
+          "text": "fare",
+          "start": 49.916,
+          "end": 50.076
+        },
+        {
+          "text": "il",
+          "start": 50.116,
+          "end": 50.176
+        },
+        {
+          "text": "percorso",
+          "start": 50.196,
+          "end": 50.696
+        },
+        {
+          "text": "che",
+          "start": 51.036,
+          "end": 51.116
+        },
+        {
+          "text": "una",
+          "start": 51.136,
+          "end": 51.236
+        }
+      ]
+    },
+    {
+      "start": 51.276,
+      "end": 52.597,
+      "text": "palla farebbe in pochi rimbalzi.",
+      "words": [
+        {
+          "text": "palla",
+          "start": 51.276,
+          "end": 51.476
+        },
+        {
+          "text": "farebbe",
+          "start": 51.496,
+          "end": 51.796
+        },
+        {
+          "text": "in",
+          "start": 51.836,
+          "end": 51.876
+        },
+        {
+          "text": "pochi",
+          "start": 51.896,
+          "end": 52.096
+        },
+        {
+          "text": "rimbalzi.",
+          "start": 52.136,
+          "end": 52.597
+        }
+      ]
+    },
+    {
+      "start": 53.897,
+      "end": 58.257,
+      "text": "Ogni ottimizzatore che vedremo è, in fondo, un modo diverso di combattere kappa.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 53.897,
+          "end": 54.117
+        },
+        {
+          "text": "ottimizzatore",
+          "start": 54.177,
+          "end": 54.817
+        },
+        {
+          "text": "che",
+          "start": 54.857,
+          "end": 54.937
+        },
+        {
+          "text": "vedremo",
+          "start": 54.977,
+          "end": 55.317
+        },
+        {
+          "text": "è,",
+          "start": 55.417,
+          "end": 55.457
+        },
+        {
+          "text": "in",
+          "start": 55.637,
+          "end": 55.737
+        },
+        {
+          "text": "fondo,",
+          "start": 55.837,
+          "end": 56.237
+        },
+        {
+          "text": "un",
+          "start": 56.617,
+          "end": 56.677
+        },
+        {
+          "text": "modo",
+          "start": 56.717,
+          "end": 56.897
+        },
+        {
+          "text": "diverso",
+          "start": 56.937,
+          "end": 57.377
+        },
+        {
+          "text": "di",
+          "start": 57.417,
+          "end": 57.457
+        },
+        {
+          "text": "combattere",
+          "start": 57.497,
+          "end": 57.957
+        },
+        {
+          "text": "kappa.",
+          "start": 57.997,
+          "end": 58.257
+        }
+      ]
+    }
+  ]
+}

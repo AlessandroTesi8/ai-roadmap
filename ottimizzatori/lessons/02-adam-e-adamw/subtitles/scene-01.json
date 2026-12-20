@@ -1,0 +1,817 @@
+{
+  "duration": 54.07,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.701,
+      "text": "Torniamo alla valle stretta, ma con un milione di direzioni.",
+      "words": [
+        {
+          "text": "Torniamo",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "text": "alla",
+          "start": 0.56,
+          "end": 0.76
+        },
+        {
+          "text": "valle",
+          "start": 0.8,
+          "end": 1.02
+        },
+        {
+          "text": "stretta,",
+          "start": 1.1,
+          "end": 1.52
+        },
+        {
+          "text": "ma",
+          "start": 1.88,
+          "end": 1.94
+        },
+        {
+          "text": "con",
+          "start": 2.04,
+          "end": 2.18
+        },
+        {
+          "text": "un",
+          "start": 2.24,
+          "end": 2.32
+        },
+        {
+          "text": "milione",
+          "start": 2.42,
+          "end": 2.981
+        },
+        {
+          "text": "di",
+          "start": 3.041,
+          "end": 3.101
+        },
+        {
+          "text": "direzioni.",
+          "start": 3.161,
+          "end": 3.701
+        }
+      ]
+    },
+    {
+      "start": 4.481,
+      "end": 8.582,
+      "text": "Nei modelli veri pesi diversi vedono gradienti di scala completamente diversa.",
+      "words": [
+        {
+          "text": "Nei",
+          "start": 4.481,
+          "end": 4.581
+        },
+        {
+          "text": "modelli",
+          "start": 4.601,
+          "end": 4.881
+        },
+        {
+          "text": "veri",
+          "start": 4.921,
+          "end": 5.141
+        },
+        {
+          "text": "pesi",
+          "start": 5.241,
+          "end": 5.481
+        },
+        {
+          "text": "diversi",
+          "start": 5.521,
+          "end": 5.941
+        },
+        {
+          "text": "vedono",
+          "start": 6.021,
+          "end": 6.321
+        },
+        {
+          "text": "gradienti",
+          "start": 6.381,
+          "end": 6.861
+        },
+        {
+          "text": "di",
+          "start": 6.921,
+          "end": 6.981
+        },
+        {
+          "text": "scala",
+          "start": 7.041,
+          "end": 7.321
+        },
+        {
+          "text": "completamente",
+          "start": 7.441,
+          "end": 8.142
+        },
+        {
+          "text": "diversa.",
+          "start": 8.182,
+          "end": 8.582
+        }
+      ]
+    },
+    {
+      "start": 9.362,
+      "end": 12.502,
+      "text": "L'embedding di una parola rara riceve un gradiente quasi mai,",
+      "words": [
+        {
+          "text": "L'embedding",
+          "start": 9.362,
+          "end": 9.862
+        },
+        {
+          "text": "di",
+          "start": 9.982,
+          "end": 10.022
+        },
+        {
+          "text": "una",
+          "start": 10.062,
+          "end": 10.162
+        },
+        {
+          "text": "parola",
+          "start": 10.222,
+          "end": 10.482
+        },
+        {
+          "text": "rara",
+          "start": 10.522,
+          "end": 10.742
+        },
+        {
+          "text": "riceve",
+          "start": 10.902,
+          "end": 11.262
+        },
+        {
+          "text": "un",
+          "start": 11.322,
+          "end": 11.382
+        },
+        {
+          "text": "gradiente",
+          "start": 11.422,
+          "end": 11.842
+        },
+        {
+          "text": "quasi",
+          "start": 11.942,
+          "end": 12.222
+        },
+        {
+          "text": "mai,",
+          "start": 12.262,
+          "end": 12.502
+        }
+      ]
+    },
+    {
+      "start": 12.942,
+      "end": 14.343,
+      "text": "quello di una parola comune sempre.",
+      "words": [
+        {
+          "text": "quello",
+          "start": 12.942,
+          "end": 13.143
+        },
+        {
+          "text": "di",
+          "start": 13.163,
+          "end": 13.203
+        },
+        {
+          "text": "una",
+          "start": 13.223,
+          "end": 13.323
+        },
+        {
+          "text": "parola",
+          "start": 13.363,
+          "end": 13.603
+        },
+        {
+          "text": "comune",
+          "start": 13.643,
+          "end": 13.963
+        },
+        {
+          "text": "sempre.",
+          "start": 14.023,
+          "end": 14.343
+        }
+      ]
+    },
+    {
+      "start": 15.123,
+      "end": 17.903,
+      "text": "Con un solo learning rate, uno dei due è sbagliato.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 15.123,
+          "end": 15.243
+        },
+        {
+          "text": "un",
+          "start": 15.263,
+          "end": 15.323
+        },
+        {
+          "text": "solo",
+          "start": 15.363,
+          "end": 15.563
+        },
+        {
+          "text": "learning",
+          "start": 15.743,
+          "end": 16.103
+        },
+        {
+          "text": "rate,",
+          "start": 16.183,
+          "end": 16.543
+        },
+        {
+          "text": "uno",
+          "start": 16.743,
+          "end": 16.863
+        },
+        {
+          "text": "dei",
+          "start": 16.903,
+          "end": 17.023
+        },
+        {
+          "text": "due",
+          "start": 17.043,
+          "end": 17.183
+        },
+        {
+          "text": "è",
+          "start": 17.303,
+          "end": 17.343
+        },
+        {
+          "text": "sbagliato.",
+          "start": 17.383,
+          "end": 17.903
+        }
+      ]
+    },
+    {
+      "start": 18.904,
+      "end": 21.384,
+      "text": "L'idea è dare a ogni peso il suo passo,",
+      "words": [
+        {
+          "text": "L'idea",
+          "start": 18.904,
+          "end": 19.204
+        },
+        {
+          "text": "è",
+          "start": 19.344,
+          "end": 19.384
+        },
+        {
+          "text": "dare",
+          "start": 19.424,
+          "end": 19.624
+        },
+        {
+          "text": "a",
+          "start": 19.744,
+          "end": 19.784
+        },
+        {
+          "text": "ogni",
+          "start": 19.884,
+          "end": 20.084
+        },
+        {
+          "text": "peso",
+          "start": 20.164,
+          "end": 20.464
+        },
+        {
+          "text": "il",
+          "start": 20.624,
+          "end": 20.724
+        },
+        {
+          "text": "suo",
+          "start": 20.804,
+          "end": 20.964
+        },
+        {
+          "text": "passo,",
+          "start": 21.024,
+          "end": 21.384
+        }
+      ]
+    },
+    {
+      "start": 21.764,
+      "end": 24.385,
+      "text": "dividendo per la grandezza tipica del suo gradiente.",
+      "words": [
+        {
+          "text": "dividendo",
+          "start": 21.764,
+          "end": 22.164
+        },
+        {
+          "text": "per",
+          "start": 22.224,
+          "end": 22.344
+        },
+        {
+          "text": "la",
+          "start": 22.384,
+          "end": 22.444
+        },
+        {
+          "text": "grandezza",
+          "start": 22.484,
+          "end": 22.944
+        },
+        {
+          "text": "tipica",
+          "start": 23.064,
+          "end": 23.484
+        },
+        {
+          "text": "del",
+          "start": 23.604,
+          "end": 23.725
+        },
+        {
+          "text": "suo",
+          "start": 23.765,
+          "end": 23.885
+        },
+        {
+          "text": "gradiente.",
+          "start": 23.905,
+          "end": 24.385
+        }
+      ]
+    },
+    {
+      "start": 25.345,
+      "end": 29.766,
+      "text": "AdaGrad divide per la radice della somma di tutti i gradienti al quadrato visti finora.",
+      "words": [
+        {
+          "text": "AdaGrad",
+          "start": 25.345,
+          "end": 25.765
+        },
+        {
+          "text": "divide",
+          "start": 25.945,
+          "end": 26.225
+        },
+        {
+          "text": "per",
+          "start": 26.285,
+          "end": 26.425
+        },
+        {
+          "text": "la",
+          "start": 26.465,
+          "end": 26.525
+        },
+        {
+          "text": "radice",
+          "start": 26.585,
+          "end": 26.925
+        },
+        {
+          "text": "della",
+          "start": 26.965,
+          "end": 27.145
+        },
+        {
+          "text": "somma",
+          "start": 27.185,
+          "end": 27.425
+        },
+        {
+          "text": "di",
+          "start": 27.505,
+          "end": 27.585
+        },
+        {
+          "text": "tutti",
+          "start": 27.705,
+          "end": 28.045
+        },
+        {
+          "text": "i",
+          "start": 28.105,
+          "end": 28.145
+        },
+        {
+          "text": "gradienti",
+          "start": 28.165,
+          "end": 28.625
+        },
+        {
+          "text": "al",
+          "start": 28.665,
+          "end": 28.745
+        },
+        {
+          "text": "quadrato",
+          "start": 28.765,
+          "end": 29.166
+        },
+        {
+          "text": "visti",
+          "start": 29.186,
+          "end": 29.426
+        },
+        {
+          "text": "finora.",
+          "start": 29.446,
+          "end": 29.766
+        }
+      ]
+    },
+    {
+      "start": 30.306,
+      "end": 33.466,
+      "text": "Funziona bene con gradienti sparsi, ma la somma cresce sempre,",
+      "words": [
+        {
+          "text": "Funziona",
+          "start": 30.306,
+          "end": 30.626
+        },
+        {
+          "text": "bene",
+          "start": 30.666,
+          "end": 30.806
+        },
+        {
+          "text": "con",
+          "start": 30.866,
+          "end": 30.966
+        },
+        {
+          "text": "gradienti",
+          "start": 31.006,
+          "end": 31.366
+        },
+        {
+          "text": "sparsi,",
+          "start": 31.426,
+          "end": 31.846
+        },
+        {
+          "text": "ma",
+          "start": 32.286,
+          "end": 32.346
+        },
+        {
+          "text": "la",
+          "start": 32.466,
+          "end": 32.546
+        },
+        {
+          "text": "somma",
+          "start": 32.586,
+          "end": 32.786
+        },
+        {
+          "text": "cresce",
+          "start": 32.826,
+          "end": 33.106
+        },
+        {
+          "text": "sempre,",
+          "start": 33.166,
+          "end": 33.466
+        }
+      ]
+    },
+    {
+      "start": 33.706,
+      "end": 34.927,
+      "text": "e il passo si spegne.",
+      "words": [
+        {
+          "text": "e",
+          "start": 33.706,
+          "end": 33.746
+        },
+        {
+          "text": "il",
+          "start": 33.806,
+          "end": 33.866
+        },
+        {
+          "text": "passo",
+          "start": 33.946,
+          "end": 34.287
+        },
+        {
+          "text": "si",
+          "start": 34.427,
+          "end": 34.507
+        },
+        {
+          "text": "spegne.",
+          "start": 34.567,
+          "end": 34.927
+        }
+      ]
+    },
+    {
+      "start": 35.947,
+      "end": 39.528,
+      "text": "RMSProp usa invece una media mobile, che dimentica il passato.",
+      "words": [
+        {
+          "text": "RMSProp",
+          "start": 35.947,
+          "end": 36.587
+        },
+        {
+          "text": "usa",
+          "start": 36.847,
+          "end": 36.987
+        },
+        {
+          "text": "invece",
+          "start": 37.027,
+          "end": 37.327
+        },
+        {
+          "text": "una",
+          "start": 37.407,
+          "end": 37.527
+        },
+        {
+          "text": "media",
+          "start": 37.607,
+          "end": 37.887
+        },
+        {
+          "text": "mobile,",
+          "start": 37.947,
+          "end": 38.307
+        },
+        {
+          "text": "che",
+          "start": 38.527,
+          "end": 38.607
+        },
+        {
+          "text": "dimentica",
+          "start": 38.627,
+          "end": 38.987
+        },
+        {
+          "text": "il",
+          "start": 39.027,
+          "end": 39.067
+        },
+        {
+          "text": "passato.",
+          "start": 39.107,
+          "end": 39.528
+        }
+      ]
+    },
+    {
+      "start": 40.388,
+      "end": 41.708,
+      "text": "Adam, di Kingma e Ba,",
+      "words": [
+        {
+          "text": "Adam,",
+          "start": 40.388,
+          "end": 40.648
+        },
+        {
+          "text": "di",
+          "start": 40.928,
+          "end": 41.008
+        },
+        {
+          "text": "Kingma",
+          "start": 41.128,
+          "end": 41.448
+        },
+        {
+          "text": "e",
+          "start": 41.528,
+          "end": 41.568
+        },
+        {
+          "text": "Ba,",
+          "start": 41.608,
+          "end": 41.708
+        }
+      ]
+    },
+    {
+      "start": 42.348,
+      "end": 43.388,
+      "text": "mette insieme le due cose:",
+      "words": [
+        {
+          "text": "mette",
+          "start": 42.348,
+          "end": 42.528
+        },
+        {
+          "text": "insieme",
+          "start": 42.568,
+          "end": 42.828
+        },
+        {
+          "text": "le",
+          "start": 42.888,
+          "end": 42.928
+        },
+        {
+          "text": "due",
+          "start": 42.968,
+          "end": 43.088
+        },
+        {
+          "text": "cose:",
+          "start": 43.128,
+          "end": 43.388
+        }
+      ]
+    },
+    {
+      "start": 44.168,
+      "end": 47.149,
+      "text": "al numeratore una media dei gradienti, cioè il momentum,",
+      "words": [
+        {
+          "text": "al",
+          "start": 44.168,
+          "end": 44.228
+        },
+        {
+          "text": "numeratore",
+          "start": 44.268,
+          "end": 44.729
+        },
+        {
+          "text": "una",
+          "start": 44.869,
+          "end": 45.009
+        },
+        {
+          "text": "media",
+          "start": 45.069,
+          "end": 45.309
+        },
+        {
+          "text": "dei",
+          "start": 45.349,
+          "end": 45.449
+        },
+        {
+          "text": "gradienti,",
+          "start": 45.489,
+          "end": 46.029
+        },
+        {
+          "text": "cioè",
+          "start": 46.249,
+          "end": 46.369
+        },
+        {
+          "text": "il",
+          "start": 46.489,
+          "end": 46.569
+        },
+        {
+          "text": "momentum,",
+          "start": 46.649,
+          "end": 47.149
+        }
+      ]
+    },
+    {
+      "start": 47.869,
+      "end": 50.93,
+      "text": "al denominatore la radice di una media dei loro quadrati.",
+      "words": [
+        {
+          "text": "al",
+          "start": 47.869,
+          "end": 47.969
+        },
+        {
+          "text": "denominatore",
+          "start": 48.009,
+          "end": 48.669
+        },
+        {
+          "text": "la",
+          "start": 48.869,
+          "end": 48.929
+        },
+        {
+          "text": "radice",
+          "start": 48.989,
+          "end": 49.309
+        },
+        {
+          "text": "di",
+          "start": 49.349,
+          "end": 49.409
+        },
+        {
+          "text": "una",
+          "start": 49.449,
+          "end": 49.569
+        },
+        {
+          "text": "media",
+          "start": 49.629,
+          "end": 49.95
+        },
+        {
+          "text": "dei",
+          "start": 50.05,
+          "end": 50.19
+        },
+        {
+          "text": "loro",
+          "start": 50.23,
+          "end": 50.41
+        },
+        {
+          "text": "quadrati.",
+          "start": 50.47,
+          "end": 50.93
+        }
+      ]
+    },
+    {
+      "start": 51.61,
+      "end": 53.57,
+      "text": "Più una correzione che vedremo tra poco.",
+      "words": [
+        {
+          "text": "Più",
+          "start": 51.61,
+          "end": 51.71
+        },
+        {
+          "text": "una",
+          "start": 51.81,
+          "end": 51.95
+        },
+        {
+          "text": "correzione",
+          "start": 52.01,
+          "end": 52.61
+        },
+        {
+          "text": "che",
+          "start": 52.67,
+          "end": 52.77
+        },
+        {
+          "text": "vedremo",
+          "start": 52.85,
+          "end": 53.15
+        },
+        {
+          "text": "tra",
+          "start": 53.19,
+          "end": 53.29
+        },
+        {
+          "text": "poco.",
+          "start": 53.35,
+          "end": 53.57
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1049 @@
+{
+  "duration": 73.131,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 0.74,
+      "text": "Ecco il trucco.",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 0.06,
+          "end": 0.24
+        },
+        {
+          "text": "il",
+          "start": 0.3,
+          "end": 0.38
+        },
+        {
+          "text": "trucco.",
+          "start": 0.42,
+          "end": 0.74
+        }
+      ]
+    },
+    {
+      "start": 1.58,
+      "end": 4.061,
+      "text": "Un passo di Newton–Schulz combina G,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 1.58,
+          "end": 1.68
+        },
+        {
+          "text": "passo",
+          "start": 1.76,
+          "end": 2.14
+        },
+        {
+          "text": "di",
+          "start": 2.22,
+          "end": 2.28
+        },
+        {
+          "text": "Newton–Schulz",
+          "start": 2.38,
+          "end": 3.16
+        },
+        {
+          "text": "combina",
+          "start": 3.441,
+          "end": 3.881
+        },
+        {
+          "text": "G,",
+          "start": 4.021,
+          "end": 4.061
+        }
+      ]
+    },
+    {
+      "start": 4.981,
+      "end": 6.221,
+      "text": "G G trasposto G,",
+      "words": [
+        {
+          "text": "G",
+          "start": 4.981,
+          "end": 5.021
+        },
+        {
+          "text": "G",
+          "start": 5.361,
+          "end": 5.401
+        },
+        {
+          "text": "trasposto",
+          "start": 5.521,
+          "end": 6.081
+        },
+        {
+          "text": "G,",
+          "start": 6.181,
+          "end": 6.221
+        }
+      ]
+    },
+    {
+      "start": 6.881,
+      "end": 10.182,
+      "text": "e il suo quadrato, con tre coefficienti a, b,",
+      "words": [
+        {
+          "text": "e",
+          "start": 6.881,
+          "end": 6.921
+        },
+        {
+          "text": "il",
+          "start": 6.981,
+          "end": 7.061
+        },
+        {
+          "text": "suo",
+          "start": 7.121,
+          "end": 7.261
+        },
+        {
+          "text": "quadrato,",
+          "start": 7.301,
+          "end": 7.741
+        },
+        {
+          "text": "con",
+          "start": 8.181,
+          "end": 8.361
+        },
+        {
+          "text": "tre",
+          "start": 8.501,
+          "end": 8.661
+        },
+        {
+          "text": "coefficienti",
+          "start": 8.741,
+          "end": 9.461
+        },
+        {
+          "text": "a,",
+          "start": 9.841,
+          "end": 9.881
+        },
+        {
+          "text": "b,",
+          "start": 10.142,
+          "end": 10.182
+        }
+      ]
+    },
+    {
+      "start": 10.422,
+      "end": 10.462,
+      "text": "c.",
+      "words": [
+        {
+          "text": "c.",
+          "start": 10.422,
+          "end": 10.462
+        }
+      ]
+    },
+    {
+      "start": 11.622,
+      "end": 14.442,
+      "text": "Sostituisci la decomposizione, e tutto si semplifica:",
+      "words": [
+        {
+          "text": "Sostituisci",
+          "start": 11.622,
+          "end": 12.182
+        },
+        {
+          "text": "la",
+          "start": 12.222,
+          "end": 12.282
+        },
+        {
+          "text": "decomposizione,",
+          "start": 12.322,
+          "end": 13.162
+        },
+        {
+          "text": "e",
+          "start": 13.402,
+          "end": 13.442
+        },
+        {
+          "text": "tutto",
+          "start": 13.542,
+          "end": 13.782
+        },
+        {
+          "text": "si",
+          "start": 13.802,
+          "end": 13.882
+        },
+        {
+          "text": "semplifica:",
+          "start": 13.922,
+          "end": 14.442
+        }
+      ]
+    },
+    {
+      "start": 15.142,
+      "end": 19.563,
+      "text": "U e V restano dove sono, e ai valori singolari viene applicato un polinomio di",
+      "words": [
+        {
+          "text": "U",
+          "start": 15.142,
+          "end": 15.182
+        },
+        {
+          "text": "e",
+          "start": 15.262,
+          "end": 15.302
+        },
+        {
+          "text": "V",
+          "start": 15.402,
+          "end": 15.442
+        },
+        {
+          "text": "restano",
+          "start": 15.862,
+          "end": 16.162
+        },
+        {
+          "text": "dove",
+          "start": 16.202,
+          "end": 16.342
+        },
+        {
+          "text": "sono,",
+          "start": 16.382,
+          "end": 16.642
+        },
+        {
+          "text": "e",
+          "start": 17.123,
+          "end": 17.163
+        },
+        {
+          "text": "ai",
+          "start": 17.203,
+          "end": 17.283
+        },
+        {
+          "text": "valori",
+          "start": 17.323,
+          "end": 17.583
+        },
+        {
+          "text": "singolari",
+          "start": 17.643,
+          "end": 18.143
+        },
+        {
+          "text": "viene",
+          "start": 18.203,
+          "end": 18.383
+        },
+        {
+          "text": "applicato",
+          "start": 18.403,
+          "end": 18.803
+        },
+        {
+          "text": "un",
+          "start": 18.843,
+          "end": 18.903
+        },
+        {
+          "text": "polinomio",
+          "start": 18.963,
+          "end": 19.463
+        },
+        {
+          "text": "di",
+          "start": 19.503,
+          "end": 19.563
+        }
+      ]
+    },
+    {
+      "start": 19.663,
+      "end": 20.883,
+      "text": "quinto grado, phi.",
+      "words": [
+        {
+          "text": "quinto",
+          "start": 19.663,
+          "end": 19.983
+        },
+        {
+          "text": "grado,",
+          "start": 20.043,
+          "end": 20.343
+        },
+        {
+          "text": "phi.",
+          "start": 20.783,
+          "end": 20.883
+        }
+      ]
+    },
+    {
+      "start": 21.623,
+      "end": 24.604,
+      "text": "Primo, si divide G per la sua norma di Frobenius,",
+      "words": [
+        {
+          "text": "Primo,",
+          "start": 21.623,
+          "end": 21.863
+        },
+        {
+          "text": "si",
+          "start": 22.443,
+          "end": 22.523
+        },
+        {
+          "text": "divide",
+          "start": 22.563,
+          "end": 22.863
+        },
+        {
+          "text": "G",
+          "start": 22.983,
+          "end": 23.023
+        },
+        {
+          "text": "per",
+          "start": 23.323,
+          "end": 23.444
+        },
+        {
+          "text": "la",
+          "start": 23.484,
+          "end": 23.564
+        },
+        {
+          "text": "sua",
+          "start": 23.604,
+          "end": 23.704
+        },
+        {
+          "text": "norma",
+          "start": 23.744,
+          "end": 23.964
+        },
+        {
+          "text": "di",
+          "start": 24.004,
+          "end": 24.064
+        },
+        {
+          "text": "Frobenius,",
+          "start": 24.084,
+          "end": 24.604
+        }
+      ]
+    },
+    {
+      "start": 25.204,
+      "end": 27.964,
+      "text": "così tutti i valori singolari stanno fra zero e uno.",
+      "words": [
+        {
+          "text": "così",
+          "start": 25.204,
+          "end": 25.404
+        },
+        {
+          "text": "tutti",
+          "start": 25.564,
+          "end": 25.804
+        },
+        {
+          "text": "i",
+          "start": 25.864,
+          "end": 25.904
+        },
+        {
+          "text": "valori",
+          "start": 25.884,
+          "end": 26.144
+        },
+        {
+          "text": "singolari",
+          "start": 26.184,
+          "end": 26.624
+        },
+        {
+          "text": "stanno",
+          "start": 26.684,
+          "end": 26.924
+        },
+        {
+          "text": "fra",
+          "start": 26.964,
+          "end": 27.064
+        },
+        {
+          "text": "zero",
+          "start": 27.204,
+          "end": 27.464
+        },
+        {
+          "text": "e",
+          "start": 27.624,
+          "end": 27.664
+        },
+        {
+          "text": "uno.",
+          "start": 27.784,
+          "end": 27.964
+        }
+      ]
+    },
+    {
+      "start": 28.964,
+      "end": 34.025,
+      "text": "Dividere non cambia il risultato, perché ortogonalizzare G o cento volte G dà la stessa",
+      "words": [
+        {
+          "text": "Dividere",
+          "start": 28.964,
+          "end": 29.324
+        },
+        {
+          "text": "non",
+          "start": 29.364,
+          "end": 29.484
+        },
+        {
+          "text": "cambia",
+          "start": 29.544,
+          "end": 29.804
+        },
+        {
+          "text": "il",
+          "start": 29.824,
+          "end": 29.864
+        },
+        {
+          "text": "risultato,",
+          "start": 29.884,
+          "end": 30.385
+        },
+        {
+          "text": "perché",
+          "start": 30.425,
+          "end": 30.645
+        },
+        {
+          "text": "ortogonalizzare",
+          "start": 30.785,
+          "end": 31.625
+        },
+        {
+          "text": "G",
+          "start": 31.765,
+          "end": 31.805
+        },
+        {
+          "text": "o",
+          "start": 32.205,
+          "end": 32.245
+        },
+        {
+          "text": "cento",
+          "start": 32.485,
+          "end": 32.765
+        },
+        {
+          "text": "volte",
+          "start": 32.805,
+          "end": 33.065
+        },
+        {
+          "text": "G",
+          "start": 33.145,
+          "end": 33.185
+        },
+        {
+          "text": "dà",
+          "start": 33.585,
+          "end": 33.645
+        },
+        {
+          "text": "la",
+          "start": 33.705,
+          "end": 33.765
+        },
+        {
+          "text": "stessa",
+          "start": 33.785,
+          "end": 34.025
+        }
+      ]
+    },
+    {
+      "start": 34.065,
+      "end": 34.305,
+      "text": "cosa.",
+      "words": [
+        {
+          "text": "cosa.",
+          "start": 34.065,
+          "end": 34.305
+        }
+      ]
+    },
+    {
+      "start": 35.265,
+      "end": 38.706,
+      "text": "Secondo, ripetere il passo vuol dire applicare phi più volte.",
+      "words": [
+        {
+          "text": "Secondo,",
+          "start": 35.265,
+          "end": 35.685
+        },
+        {
+          "text": "ripetere",
+          "start": 36.045,
+          "end": 36.505
+        },
+        {
+          "text": "il",
+          "start": 36.565,
+          "end": 36.645
+        },
+        {
+          "text": "passo",
+          "start": 36.705,
+          "end": 37.066
+        },
+        {
+          "text": "vuol",
+          "start": 37.106,
+          "end": 37.266
+        },
+        {
+          "text": "dire",
+          "start": 37.286,
+          "end": 37.446
+        },
+        {
+          "text": "applicare",
+          "start": 37.486,
+          "end": 37.866
+        },
+        {
+          "text": "phi",
+          "start": 37.966,
+          "end": 38.046
+        },
+        {
+          "text": "più",
+          "start": 38.146,
+          "end": 38.246
+        },
+        {
+          "text": "volte.",
+          "start": 38.346,
+          "end": 38.706
+        }
+      ]
+    },
+    {
+      "start": 39.466,
+      "end": 43.006,
+      "text": "Se a forza di applicarlo ogni numero fra zero e uno va verso uno,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 39.466,
+          "end": 39.546
+        },
+        {
+          "text": "a",
+          "start": 39.606,
+          "end": 39.646
+        },
+        {
+          "text": "forza",
+          "start": 39.706,
+          "end": 39.986
+        },
+        {
+          "text": "di",
+          "start": 40.026,
+          "end": 40.086
+        },
+        {
+          "text": "applicarlo",
+          "start": 40.126,
+          "end": 40.586
+        },
+        {
+          "text": "ogni",
+          "start": 40.746,
+          "end": 41.006
+        },
+        {
+          "text": "numero",
+          "start": 41.066,
+          "end": 41.366
+        },
+        {
+          "text": "fra",
+          "start": 41.406,
+          "end": 41.506
+        },
+        {
+          "text": "zero",
+          "start": 41.626,
+          "end": 41.826
+        },
+        {
+          "text": "e",
+          "start": 41.866,
+          "end": 41.906
+        },
+        {
+          "text": "uno",
+          "start": 41.966,
+          "end": 42.126
+        },
+        {
+          "text": "va",
+          "start": 42.166,
+          "end": 42.226
+        },
+        {
+          "text": "verso",
+          "start": 42.326,
+          "end": 42.706
+        },
+        {
+          "text": "uno,",
+          "start": 42.846,
+          "end": 43.006
+        }
+      ]
+    },
+    {
+      "start": 43.326,
+      "end": 44.387,
+      "text": "hai ortogonalizzato.",
+      "words": [
+        {
+          "text": "hai",
+          "start": 43.326,
+          "end": 43.467
+        },
+        {
+          "text": "ortogonalizzato.",
+          "start": 43.527,
+          "end": 44.387
+        }
+      ]
+    },
+    {
+      "start": 45.087,
+      "end": 49.907,
+      "text": "Già i coefficienti due, meno uno e mezzo, mezzo funzionano.",
+      "words": [
+        {
+          "text": "Già",
+          "start": 45.087,
+          "end": 45.167
+        },
+        {
+          "text": "i",
+          "start": 45.247,
+          "end": 45.287
+        },
+        {
+          "text": "coefficienti",
+          "start": 45.307,
+          "end": 45.887
+        },
+        {
+          "text": "due,",
+          "start": 46.247,
+          "end": 46.487
+        },
+        {
+          "text": "meno",
+          "start": 46.987,
+          "end": 47.267
+        },
+        {
+          "text": "uno",
+          "start": 47.427,
+          "end": 47.567
+        },
+        {
+          "text": "e",
+          "start": 47.607,
+          "end": 47.647
+        },
+        {
+          "text": "mezzo,",
+          "start": 47.747,
+          "end": 48.187
+        },
+        {
+          "text": "mezzo",
+          "start": 48.647,
+          "end": 49.087
+        },
+        {
+          "text": "funzionano.",
+          "start": 49.247,
+          "end": 49.907
+        }
+      ]
+    },
+    {
+      "start": 51.028,
+      "end": 53.948,
+      "text": "Terzo, la pendenza di phi nello zero è a:",
+      "words": [
+        {
+          "text": "Terzo,",
+          "start": 51.028,
+          "end": 51.388
+        },
+        {
+          "text": "la",
+          "start": 51.888,
+          "end": 51.948
+        },
+        {
+          "text": "pendenza",
+          "start": 52.008,
+          "end": 52.408
+        },
+        {
+          "text": "di",
+          "start": 52.448,
+          "end": 52.508
+        },
+        {
+          "text": "phi",
+          "start": 52.588,
+          "end": 52.688
+        },
+        {
+          "text": "nello",
+          "start": 52.928,
+          "end": 53.148
+        },
+        {
+          "text": "zero",
+          "start": 53.248,
+          "end": 53.528
+        },
+        {
+          "text": "è",
+          "start": 53.748,
+          "end": 53.788
+        },
+        {
+          "text": "a:",
+          "start": 53.908,
+          "end": 53.948
+        }
+      ]
+    },
+    {
+      "start": 54.668,
+      "end": 58.349,
+      "text": "più è grande, più in fretta i valori singolari piccoli vengono tirati su.",
+      "words": [
+        {
+          "text": "più",
+          "start": 54.668,
+          "end": 54.768
+        },
+        {
+          "text": "è",
+          "start": 54.828,
+          "end": 54.868
+        },
+        {
+          "text": "grande,",
+          "start": 54.908,
+          "end": 55.288
+        },
+        {
+          "text": "più",
+          "start": 55.628,
+          "end": 55.748
+        },
+        {
+          "text": "in",
+          "start": 55.848,
+          "end": 55.928
+        },
+        {
+          "text": "fretta",
+          "start": 55.988,
+          "end": 56.248
+        },
+        {
+          "text": "i",
+          "start": 56.308,
+          "end": 56.348
+        },
+        {
+          "text": "valori",
+          "start": 56.368,
+          "end": 56.608
+        },
+        {
+          "text": "singolari",
+          "start": 56.648,
+          "end": 57.069
+        },
+        {
+          "text": "piccoli",
+          "start": 57.129,
+          "end": 57.509
+        },
+        {
+          "text": "vengono",
+          "start": 57.569,
+          "end": 57.849
+        },
+        {
+          "text": "tirati",
+          "start": 57.909,
+          "end": 58.209
+        },
+        {
+          "text": "su.",
+          "start": 58.249,
+          "end": 58.349
+        }
+      ]
+    },
+    {
+      "start": 59.529,
+      "end": 63.75,
+      "text": "Keller Jordan ha scoperto che non serve arrivare esattamente a uno:",
+      "words": [
+        {
+          "text": "Keller",
+          "start": 59.529,
+          "end": 59.869
+        },
+        {
+          "text": "Jordan",
+          "start": 59.969,
+          "end": 60.529
+        },
+        {
+          "text": "ha",
+          "start": 60.789,
+          "end": 60.849
+        },
+        {
+          "text": "scoperto",
+          "start": 60.889,
+          "end": 61.289
+        },
+        {
+          "text": "che",
+          "start": 61.329,
+          "end": 61.409
+        },
+        {
+          "text": "non",
+          "start": 61.469,
+          "end": 61.629
+        },
+        {
+          "text": "serve",
+          "start": 61.709,
+          "end": 61.969
+        },
+        {
+          "text": "arrivare",
+          "start": 61.989,
+          "end": 62.349
+        },
+        {
+          "text": "esattamente",
+          "start": 62.389,
+          "end": 63.049
+        },
+        {
+          "text": "a",
+          "start": 63.349,
+          "end": 63.389
+        },
+        {
+          "text": "uno:",
+          "start": 63.55,
+          "end": 63.75
+        }
+      ]
+    },
+    {
+      "start": 64.29,
+      "end": 67.03,
+      "text": "basta restare fra zero virgola sette e uno virgola tre.",
+      "words": [
+        {
+          "text": "basta",
+          "start": 64.29,
+          "end": 64.51
+        },
+        {
+          "text": "restare",
+          "start": 64.57,
+          "end": 64.93
+        },
+        {
+          "text": "fra",
+          "start": 64.95,
+          "end": 65.07
+        },
+        {
+          "text": "zero",
+          "start": 65.25,
+          "end": 65.41
+        },
+        {
+          "text": "virgola",
+          "start": 65.43,
+          "end": 65.71
+        },
+        {
+          "text": "sette",
+          "start": 65.77,
+          "end": 66.09
+        },
+        {
+          "text": "e",
+          "start": 66.29,
+          "end": 66.33000000000001
+        },
+        {
+          "text": "uno",
+          "start": 66.41,
+          "end": 66.53
+        },
+        {
+          "text": "virgola",
+          "start": 66.57,
+          "end": 66.87
+        },
+        {
+          "text": "tre.",
+          "start": 66.91,
+          "end": 67.03
+        }
+      ]
+    },
+    {
+      "start": 67.73,
+      "end": 70.771,
+      "text": "Con questa libertà ha spinto a fino a tre virgola quattro.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 67.73,
+          "end": 67.85
+        },
+        {
+          "text": "questa",
+          "start": 67.87,
+          "end": 68.05
+        },
+        {
+          "text": "libertà",
+          "start": 68.09,
+          "end": 68.39
+        },
+        {
+          "text": "ha",
+          "start": 68.55,
+          "end": 68.61
+        },
+        {
+          "text": "spinto",
+          "start": 68.65,
+          "end": 68.99
+        },
+        {
+          "text": "a",
+          "start": 69.19,
+          "end": 69.23
+        },
+        {
+          "text": "fino",
+          "start": 69.47,
+          "end": 69.67
+        },
+        {
+          "text": "a",
+          "start": 69.73,
+          "end": 69.77000000000001
+        },
+        {
+          "text": "tre",
+          "start": 69.85,
+          "end": 69.99
+        },
+        {
+          "text": "virgola",
+          "start": 70.13,
+          "end": 70.411
+        },
+        {
+          "text": "quattro.",
+          "start": 70.451,
+          "end": 70.771
+        }
+      ]
+    },
+    {
+      "start": 71.451,
+      "end": 72.631,
+      "text": "E cinque passi bastano.",
+      "words": [
+        {
+          "text": "E",
+          "start": 71.451,
+          "end": 71.491
+        },
+        {
+          "text": "cinque",
+          "start": 71.551,
+          "end": 71.831
+        },
+        {
+          "text": "passi",
+          "start": 71.871,
+          "end": 72.131
+        },
+        {
+          "text": "bastano.",
+          "start": 72.211,
+          "end": 72.631
+        }
+      ]
+    }
+  ]
+}

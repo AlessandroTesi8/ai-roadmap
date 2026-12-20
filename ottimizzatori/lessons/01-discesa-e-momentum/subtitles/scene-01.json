@@ -1,0 +1,905 @@
+{
+  "duration": 60.685,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.66,
+      "text": "Questo nodo racconta come si addestrano oggi i modelli linguistici,",
+      "words": [
+        {
+          "text": "Questo",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "text": "nodo",
+          "start": 0.3,
+          "end": 0.58
+        },
+        {
+          "text": "racconta",
+          "start": 0.9,
+          "end": 1.3
+        },
+        {
+          "text": "come",
+          "start": 1.38,
+          "end": 1.58
+        },
+        {
+          "text": "si",
+          "start": 1.64,
+          "end": 1.7
+        },
+        {
+          "text": "addestrano",
+          "start": 1.72,
+          "end": 2.22
+        },
+        {
+          "text": "oggi",
+          "start": 2.3,
+          "end": 2.54
+        },
+        {
+          "text": "i",
+          "start": 2.58,
+          "end": 2.62
+        },
+        {
+          "text": "modelli",
+          "start": 2.64,
+          "end": 2.96
+        },
+        {
+          "text": "linguistici,",
+          "start": 3.0,
+          "end": 3.66
+        }
+      ]
+    },
+    {
+      "start": 4.28,
+      "end": 7.961,
+      "text": "dall'ottimizzatore più semplice fino a un record di pochi giorni fa.",
+      "words": [
+        {
+          "text": "dall'ottimizzatore",
+          "start": 4.28,
+          "end": 5.12
+        },
+        {
+          "text": "più",
+          "start": 5.18,
+          "end": 5.28
+        },
+        {
+          "text": "semplice",
+          "start": 5.4,
+          "end": 5.94
+        },
+        {
+          "text": "fino",
+          "start": 6.161,
+          "end": 6.361
+        },
+        {
+          "text": "a",
+          "start": 6.421,
+          "end": 6.461
+        },
+        {
+          "text": "un",
+          "start": 6.481,
+          "end": 6.561
+        },
+        {
+          "text": "record",
+          "start": 6.641,
+          "end": 7.021
+        },
+        {
+          "text": "di",
+          "start": 7.101,
+          "end": 7.181
+        },
+        {
+          "text": "pochi",
+          "start": 7.281,
+          "end": 7.521
+        },
+        {
+          "text": "giorni",
+          "start": 7.581,
+          "end": 7.841
+        },
+        {
+          "text": "fa.",
+          "start": 7.881,
+          "end": 7.961
+        }
+      ]
+    },
+    {
+      "start": 9.381,
+      "end": 13.621,
+      "text": "La discesa del gradiente e la backpropagation le hai già viste nel nodo di Machine",
+      "words": [
+        {
+          "text": "La",
+          "start": 9.381,
+          "end": 9.441
+        },
+        {
+          "text": "discesa",
+          "start": 9.481,
+          "end": 9.801
+        },
+        {
+          "text": "del",
+          "start": 9.841,
+          "end": 9.941
+        },
+        {
+          "text": "gradiente",
+          "start": 9.981,
+          "end": 10.581
+        },
+        {
+          "text": "e",
+          "start": 10.801,
+          "end": 10.841
+        },
+        {
+          "text": "la",
+          "start": 10.881,
+          "end": 10.921
+        },
+        {
+          "text": "backpropagation",
+          "start": 10.981,
+          "end": 11.801
+        },
+        {
+          "text": "le",
+          "start": 12.101,
+          "end": 12.141
+        },
+        {
+          "text": "hai",
+          "start": 12.161,
+          "end": 12.241
+        },
+        {
+          "text": "già",
+          "start": 12.281,
+          "end": 12.361
+        },
+        {
+          "text": "viste",
+          "start": 12.421,
+          "end": 12.661
+        },
+        {
+          "text": "nel",
+          "start": 12.721,
+          "end": 12.841
+        },
+        {
+          "text": "nodo",
+          "start": 12.881,
+          "end": 13.121
+        },
+        {
+          "text": "di",
+          "start": 13.201,
+          "end": 13.261
+        },
+        {
+          "text": "Machine",
+          "start": 13.361,
+          "end": 13.621
+        }
+      ]
+    },
+    {
+      "start": 13.641,
+      "end": 14.061,
+      "text": "Learning.",
+      "words": [
+        {
+          "text": "Learning.",
+          "start": 13.641,
+          "end": 14.061
+        }
+      ]
+    },
+    {
+      "start": 14.681,
+      "end": 17.561,
+      "text": "Qui ripartiamo da lì, ma guardando una cosa sola:",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 14.681,
+          "end": 14.801
+        },
+        {
+          "text": "ripartiamo",
+          "start": 15.101,
+          "end": 15.681
+        },
+        {
+          "text": "da",
+          "start": 15.741,
+          "end": 15.801
+        },
+        {
+          "text": "lì,",
+          "start": 15.861,
+          "end": 15.961
+        },
+        {
+          "text": "ma",
+          "start": 16.401,
+          "end": 16.461
+        },
+        {
+          "text": "guardando",
+          "start": 16.541,
+          "end": 16.881
+        },
+        {
+          "text": "una",
+          "start": 16.921,
+          "end": 17.021
+        },
+        {
+          "text": "cosa",
+          "start": 17.061,
+          "end": 17.241
+        },
+        {
+          "text": "sola:",
+          "start": 17.301,
+          "end": 17.561
+        }
+      ]
+    },
+    {
+      "start": 18.022,
+      "end": 18.602,
+      "text": "il passo.",
+      "words": [
+        {
+          "text": "il",
+          "start": 18.022,
+          "end": 18.122
+        },
+        {
+          "text": "passo.",
+          "start": 18.222,
+          "end": 18.602
+        }
+      ]
+    },
+    {
+      "start": 19.602,
+      "end": 20.322,
+      "text": "La regola è questa:",
+      "words": [
+        {
+          "text": "La",
+          "start": 19.602,
+          "end": 19.642
+        },
+        {
+          "text": "regola",
+          "start": 19.702,
+          "end": 19.922
+        },
+        {
+          "text": "è",
+          "start": 19.962,
+          "end": 20.002
+        },
+        {
+          "text": "questa:",
+          "start": 20.002,
+          "end": 20.322
+        }
+      ]
+    },
+    {
+      "start": 20.982,
+      "end": 25.802,
+      "text": "i parametri si spostano contro il gradiente, moltiplicato per il learning rate,",
+      "words": [
+        {
+          "text": "i",
+          "start": 20.982,
+          "end": 21.022
+        },
+        {
+          "text": "parametri",
+          "start": 21.062,
+          "end": 21.502
+        },
+        {
+          "text": "si",
+          "start": 21.642,
+          "end": 21.722
+        },
+        {
+          "text": "spostano",
+          "start": 21.762,
+          "end": 22.202
+        },
+        {
+          "text": "contro",
+          "start": 22.342,
+          "end": 22.722
+        },
+        {
+          "text": "il",
+          "start": 22.762,
+          "end": 22.822
+        },
+        {
+          "text": "gradiente,",
+          "start": 22.842,
+          "end": 23.422
+        },
+        {
+          "text": "moltiplicato",
+          "start": 23.822,
+          "end": 24.722
+        },
+        {
+          "text": "per",
+          "start": 24.782,
+          "end": 24.902
+        },
+        {
+          "text": "il",
+          "start": 24.942,
+          "end": 25.002
+        },
+        {
+          "text": "learning",
+          "start": 25.022,
+          "end": 25.402
+        },
+        {
+          "text": "rate,",
+          "start": 25.462,
+          "end": 25.802
+        }
+      ]
+    },
+    {
+      "start": 26.162,
+      "end": 26.362,
+      "text": "eta.",
+      "words": [
+        {
+          "text": "eta.",
+          "start": 26.162,
+          "end": 26.362
+        }
+      ]
+    },
+    {
+      "start": 27.182,
+      "end": 28.442,
+      "text": "Quanto deve essere grande eta?",
+      "words": [
+        {
+          "text": "Quanto",
+          "start": 27.182,
+          "end": 27.402
+        },
+        {
+          "text": "deve",
+          "start": 27.442,
+          "end": 27.562
+        },
+        {
+          "text": "essere",
+          "start": 27.602,
+          "end": 27.822
+        },
+        {
+          "text": "grande",
+          "start": 27.882,
+          "end": 28.162
+        },
+        {
+          "text": "eta?",
+          "start": 28.242,
+          "end": 28.442
+        }
+      ]
+    },
+    {
+      "start": 29.342,
+      "end": 33.083,
+      "text": "Prendiamo la funzione più semplice, una parabola con curvatura h.",
+      "words": [
+        {
+          "text": "Prendiamo",
+          "start": 29.342,
+          "end": 29.642
+        },
+        {
+          "text": "la",
+          "start": 29.682,
+          "end": 29.743
+        },
+        {
+          "text": "funzione",
+          "start": 29.763,
+          "end": 30.103
+        },
+        {
+          "text": "più",
+          "start": 30.343,
+          "end": 30.443
+        },
+        {
+          "text": "semplice,",
+          "start": 30.563,
+          "end": 31.083
+        },
+        {
+          "text": "una",
+          "start": 31.483,
+          "end": 31.603
+        },
+        {
+          "text": "parabola",
+          "start": 31.643,
+          "end": 32.043
+        },
+        {
+          "text": "con",
+          "start": 32.103,
+          "end": 32.223
+        },
+        {
+          "text": "curvatura",
+          "start": 32.263,
+          "end": 32.683
+        },
+        {
+          "text": "h.",
+          "start": 33.043,
+          "end": 33.083
+        }
+      ]
+    },
+    {
+      "start": 34.083,
+      "end": 35.903,
+      "text": "Il gradiente è h per theta.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 34.083,
+          "end": 34.143
+        },
+        {
+          "text": "gradiente",
+          "start": 34.163,
+          "end": 34.623
+        },
+        {
+          "text": "è",
+          "start": 34.763,
+          "end": 34.803
+        },
+        {
+          "text": "h",
+          "start": 35.203,
+          "end": 35.243
+        },
+        {
+          "text": "per",
+          "start": 35.403,
+          "end": 35.543
+        },
+        {
+          "text": "theta.",
+          "start": 35.623,
+          "end": 35.903
+        }
+      ]
+    },
+    {
+      "start": 36.783,
+      "end": 41.383,
+      "text": "Fai i conti: dopo un passo, la distanza dal minimo viene moltiplicata per uno meno",
+      "words": [
+        {
+          "text": "Fai",
+          "start": 36.783,
+          "end": 36.903
+        },
+        {
+          "text": "i",
+          "start": 36.923,
+          "end": 36.963
+        },
+        {
+          "text": "conti:",
+          "start": 36.983,
+          "end": 37.283
+        },
+        {
+          "text": "dopo",
+          "start": 37.503,
+          "end": 37.663
+        },
+        {
+          "text": "un",
+          "start": 37.703,
+          "end": 37.763
+        },
+        {
+          "text": "passo,",
+          "start": 37.803,
+          "end": 38.143
+        },
+        {
+          "text": "la",
+          "start": 38.223,
+          "end": 38.303
+        },
+        {
+          "text": "distanza",
+          "start": 38.343,
+          "end": 38.823
+        },
+        {
+          "text": "dal",
+          "start": 38.863,
+          "end": 38.983
+        },
+        {
+          "text": "minimo",
+          "start": 39.043,
+          "end": 39.343
+        },
+        {
+          "text": "viene",
+          "start": 39.463,
+          "end": 39.643
+        },
+        {
+          "text": "moltiplicata",
+          "start": 39.723,
+          "end": 40.403
+        },
+        {
+          "text": "per",
+          "start": 40.463,
+          "end": 40.623
+        },
+        {
+          "text": "uno",
+          "start": 40.823,
+          "end": 41.063
+        },
+        {
+          "text": "meno",
+          "start": 41.143,
+          "end": 41.383
+        }
+      ]
+    },
+    {
+      "start": 41.543,
+      "end": 42.064,
+      "text": "eta h.",
+      "words": [
+        {
+          "text": "eta",
+          "start": 41.543,
+          "end": 41.704
+        },
+        {
+          "text": "h.",
+          "start": 42.024,
+          "end": 42.064
+        }
+      ]
+    },
+    {
+      "start": 43.084,
+      "end": 45.824,
+      "text": "Se questo numero, in valore assoluto, è minore di uno,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 43.084,
+          "end": 43.144
+        },
+        {
+          "text": "questo",
+          "start": 43.204,
+          "end": 43.424
+        },
+        {
+          "text": "numero,",
+          "start": 43.464,
+          "end": 43.784
+        },
+        {
+          "text": "in",
+          "start": 44.004,
+          "end": 44.084
+        },
+        {
+          "text": "valore",
+          "start": 44.104,
+          "end": 44.364
+        },
+        {
+          "text": "assoluto,",
+          "start": 44.404,
+          "end": 44.904
+        },
+        {
+          "text": "è",
+          "start": 44.984,
+          "end": 45.024
+        },
+        {
+          "text": "minore",
+          "start": 45.124,
+          "end": 45.444
+        },
+        {
+          "text": "di",
+          "start": 45.484,
+          "end": 45.544
+        },
+        {
+          "text": "uno,",
+          "start": 45.664,
+          "end": 45.824
+        }
+      ]
+    },
+    {
+      "start": 46.284,
+      "end": 46.824,
+      "text": "ti avvicini.",
+      "words": [
+        {
+          "text": "ti",
+          "start": 46.284,
+          "end": 46.344
+        },
+        {
+          "text": "avvicini.",
+          "start": 46.404,
+          "end": 46.824
+        }
+      ]
+    },
+    {
+      "start": 47.624,
+      "end": 49.364,
+      "text": "Altrimenti rimbalzi sempre più lontano.",
+      "words": [
+        {
+          "text": "Altrimenti",
+          "start": 47.624,
+          "end": 48.064
+        },
+        {
+          "text": "rimbalzi",
+          "start": 48.124,
+          "end": 48.504
+        },
+        {
+          "text": "sempre",
+          "start": 48.604,
+          "end": 48.844
+        },
+        {
+          "text": "più",
+          "start": 48.884,
+          "end": 48.944
+        },
+        {
+          "text": "lontano.",
+          "start": 49.004,
+          "end": 49.364
+        }
+      ]
+    },
+    {
+      "start": 50.244,
+      "end": 52.984,
+      "text": "Quindi eta deve stare sotto due diviso h.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 50.244,
+          "end": 50.464
+        },
+        {
+          "text": "eta",
+          "start": 50.684,
+          "end": 50.904
+        },
+        {
+          "text": "deve",
+          "start": 51.104,
+          "end": 51.244
+        },
+        {
+          "text": "stare",
+          "start": 51.304,
+          "end": 51.544
+        },
+        {
+          "text": "sotto",
+          "start": 51.664,
+          "end": 52.044
+        },
+        {
+          "text": "due",
+          "start": 52.184,
+          "end": 52.384
+        },
+        {
+          "text": "diviso",
+          "start": 52.424,
+          "end": 52.704
+        },
+        {
+          "text": "h.",
+          "start": 52.944,
+          "end": 52.984
+        }
+      ]
+    },
+    {
+      "start": 53.805,
+      "end": 56.445,
+      "text": "Più la funzione è curva, più il passo deve essere piccolo.",
+      "words": [
+        {
+          "text": "Più",
+          "start": 53.805,
+          "end": 53.905
+        },
+        {
+          "text": "la",
+          "start": 53.945,
+          "end": 54.005
+        },
+        {
+          "text": "funzione",
+          "start": 54.045,
+          "end": 54.385
+        },
+        {
+          "text": "è",
+          "start": 54.425,
+          "end": 54.465
+        },
+        {
+          "text": "curva,",
+          "start": 54.525,
+          "end": 54.845
+        },
+        {
+          "text": "più",
+          "start": 54.985,
+          "end": 55.085
+        },
+        {
+          "text": "il",
+          "start": 55.145,
+          "end": 55.205
+        },
+        {
+          "text": "passo",
+          "start": 55.265,
+          "end": 55.585
+        },
+        {
+          "text": "deve",
+          "start": 55.625,
+          "end": 55.765
+        },
+        {
+          "text": "essere",
+          "start": 55.825,
+          "end": 56.045
+        },
+        {
+          "text": "piccolo.",
+          "start": 56.085,
+          "end": 56.445
+        }
+      ]
+    },
+    {
+      "start": 57.265,
+      "end": 60.185,
+      "text": "Tienilo a mente, perché è il problema da cui nasce tutto il resto.",
+      "words": [
+        {
+          "text": "Tienilo",
+          "start": 57.265,
+          "end": 57.545
+        },
+        {
+          "text": "a",
+          "start": 57.565,
+          "end": 57.605
+        },
+        {
+          "text": "mente,",
+          "start": 57.645,
+          "end": 57.925
+        },
+        {
+          "text": "perché",
+          "start": 58.005,
+          "end": 58.205
+        },
+        {
+          "text": "è",
+          "start": 58.225,
+          "end": 58.265
+        },
+        {
+          "text": "il",
+          "start": 58.265,
+          "end": 58.325
+        },
+        {
+          "text": "problema",
+          "start": 58.345,
+          "end": 58.705
+        },
+        {
+          "text": "da",
+          "start": 58.745,
+          "end": 58.805
+        },
+        {
+          "text": "cui",
+          "start": 58.865,
+          "end": 58.985
+        },
+        {
+          "text": "nasce",
+          "start": 59.045,
+          "end": 59.305
+        },
+        {
+          "text": "tutto",
+          "start": 59.445,
+          "end": 59.725
+        },
+        {
+          "text": "il",
+          "start": 59.765,
+          "end": 59.825
+        },
+        {
+          "text": "resto.",
+          "start": 59.885,
+          "end": 60.185
+        }
+      ]
+    }
+  ]
+}

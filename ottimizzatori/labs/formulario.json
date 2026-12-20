@@ -1,0 +1,67 @@
+[
+ [
+  "Discesa del gradiente",
+  "\\(\\theta_{t+1}=\\theta_t-\\eta\\nabla L(\\theta_t)\\)",
+  "converge sulla parabola se \\(\\eta<2/h\\)"
+ ],
+ [
+  "Condizionamento",
+  "\\(\\kappa=h_{\\max}/h_{\\min}\\)",
+  "passi necessari proporzionali a κ"
+ ],
+ [
+  "Momentum",
+  "\\(m_t=\\beta m_{t-1}+g_t,\\;\\theta_{t+1}=\\theta_t-\\eta m_t\\)",
+  "memoria e amplificazione \\(1/(1-\\beta)\\)"
+ ],
+ [
+  "Adam, momenti",
+  "\\(m_t=\\beta_1m_{t-1}+(1-\\beta_1)g_t,\\;v_t=\\beta_2v_{t-1}+(1-\\beta_2)g_t^2\\)",
+  "default 0.9 e 0.999"
+ ],
+ [
+  "Adam, passo",
+  "\\(\\theta_t=\\theta_{t-1}-\\alpha\\,\\hat m_t/(\\sqrt{\\hat v_t}+\\epsilon)\\)",
+  "\\(\\hat m_t=m_t/(1-\\beta_1^t)\\), \\(\\hat v_t=v_t/(1-\\beta_2^t)\\); \\(|\\Delta|\\lessapprox\\alpha\\)"
+ ],
+ [
+  "AdamW",
+  "\\(\\theta_t=\\theta_{t-1}-\\eta_t(\\alpha\\hat m_t/(\\sqrt{\\hat v_t}+\\epsilon)+\\lambda\\theta_{t-1})\\)",
+  "decay fuori dalla divisione"
+ ],
+ [
+  "Ortogonalizzazione",
+  "\\(\\mathrm{Ortho}(USV^\\top)=UV^\\top\\)",
+  "matrice semi-ortogonale più vicina in norma di Frobenius"
+ ],
+ [
+  "Newton–Schulz",
+  "\\(\\varphi(x)=ax+bx^3+cx^5\\)",
+  "(3.4445, −4.7750, 2.0315), 5 passi, dopo \\(G/\\|G\\|_F\\)"
+ ],
+ [
+  "Muon",
+  "\\(B_t=\\mu B_{t-1}+G_t,\\;\\theta_t=\\theta_{t-1}-\\eta\\,\\mathrm{NS}_5(B_t)\\)",
+  "solo matrici nascoste; embedding, testa, scalari ad AdamW"
+ ],
+ [
+  "Costo di Muon",
+  "\\(Tm/B\\)",
+  "0.7% nella gara NanoGPT"
+ ],
+ [
+  "Simmetria ReLU²",
+  "\\((W_{fc}[k],b_{fc}[k],W_{proj}[:,k])\\mapsto(c_kW_{fc}[k],c_kb_{fc}[k],c_k^{-2}W_{proj}[:,k])\\)",
+  "gradienti \\(c_k^{-1}\\) e \\(c_k^{2}\\)"
+ ],
+ [
+  "Teletrasporto",
+  "\\(c_k^*=\\big(\\tfrac{\\|G_{fc}\\|/\\|W_{fc}\\|}{\\|G_{proj}\\|/\\|W_{proj}\\|}\\big)^{1/6}\\)",
+  "pareggia i gradienti relativi"
+ ],
+ [
+  "Eigen-SWA",
+  "\\(\\lambda_{ij}=-0.2+1.2\\,\\sigma(\\mathrm{zscore}(\\log v_{ij}))\\)",
+  "\\(W=\\theta_T+Q_L(\\lambda\\odot Q_L^\\top(E-\\theta_T)Q_R)Q_R^\\top\\)"
+ ]
+]

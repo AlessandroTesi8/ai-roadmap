@@ -1,0 +1,1008 @@
+{
+  "duration": 69.42,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 3.721,
+      "text": "Mettendo insieme le due idee, il materasso ad acqua si rompe.",
+      "words": [
+        {
+          "text": "Mettendo",
+          "start": 0.06,
+          "end": 0.52
+        },
+        {
+          "text": "insieme",
+          "start": 0.58,
+          "end": 0.98
+        },
+        {
+          "text": "le",
+          "start": 1.04,
+          "end": 1.12
+        },
+        {
+          "text": "due",
+          "start": 1.2,
+          "end": 1.38
+        },
+        {
+          "text": "idee,",
+          "start": 1.44,
+          "end": 1.801
+        },
+        {
+          "text": "il",
+          "start": 2.341,
+          "end": 2.441
+        },
+        {
+          "text": "materasso",
+          "start": 2.501,
+          "end": 2.941
+        },
+        {
+          "text": "ad",
+          "start": 2.961,
+          "end": 3.021
+        },
+        {
+          "text": "acqua",
+          "start": 3.061,
+          "end": 3.261
+        },
+        {
+          "text": "si",
+          "start": 3.301,
+          "end": 3.381
+        },
+        {
+          "text": "rompe.",
+          "start": 3.441,
+          "end": 3.721
+        }
+      ]
+    },
+    {
+      "start": 4.421,
+      "end": 10.003,
+      "text": "Su sedici corse consecutive i pesi grezzi scendono, e nello stesso tempo il guadagno della",
+      "words": [
+        {
+          "text": "Su",
+          "start": 4.421,
+          "end": 4.501
+        },
+        {
+          "text": "sedici",
+          "start": 4.621,
+          "end": 5.021
+        },
+        {
+          "text": "corse",
+          "start": 5.101,
+          "end": 5.482
+        },
+        {
+          "text": "consecutive",
+          "start": 5.522,
+          "end": 6.242
+        },
+        {
+          "text": "i",
+          "start": 6.502,
+          "end": 6.542
+        },
+        {
+          "text": "pesi",
+          "start": 6.602,
+          "end": 6.842
+        },
+        {
+          "text": "grezzi",
+          "start": 6.882,
+          "end": 7.222
+        },
+        {
+          "text": "scendono,",
+          "start": 7.342,
+          "end": 7.882
+        },
+        {
+          "text": "e",
+          "start": 8.322,
+          "end": 8.362
+        },
+        {
+          "text": "nello",
+          "start": 8.442,
+          "end": 8.623
+        },
+        {
+          "text": "stesso",
+          "start": 8.663,
+          "end": 8.903
+        },
+        {
+          "text": "tempo",
+          "start": 8.943,
+          "end": 9.223
+        },
+        {
+          "text": "il",
+          "start": 9.283,
+          "end": 9.363
+        },
+        {
+          "text": "guadagno",
+          "start": 9.403,
+          "end": 9.783
+        },
+        {
+          "text": "della",
+          "start": 9.823,
+          "end": 10.003
+        }
+      ]
+    },
+    {
+      "start": 10.023,
+      "end": 10.683,
+      "text": "media cresce.",
+      "words": [
+        {
+          "text": "media",
+          "start": 10.023,
+          "end": 10.263
+        },
+        {
+          "text": "cresce.",
+          "start": 10.303,
+          "end": 10.683
+        }
+      ]
+    },
+    {
+      "start": 11.543,
+      "end": 14.424,
+      "text": "La pendenza, che era più uno, diventa meno due.",
+      "words": [
+        {
+          "text": "La",
+          "start": 11.543,
+          "end": 11.603
+        },
+        {
+          "text": "pendenza,",
+          "start": 11.623,
+          "end": 12.124
+        },
+        {
+          "text": "che",
+          "start": 12.344,
+          "end": 12.424
+        },
+        {
+          "text": "era",
+          "start": 12.464,
+          "end": 12.584
+        },
+        {
+          "text": "più",
+          "start": 12.684,
+          "end": 12.824
+        },
+        {
+          "text": "uno,",
+          "start": 12.964,
+          "end": 13.144
+        },
+        {
+          "text": "diventa",
+          "start": 13.504,
+          "end": 13.804
+        },
+        {
+          "text": "meno",
+          "start": 13.924,
+          "end": 14.164
+        },
+        {
+          "text": "due.",
+          "start": 14.224,
+          "end": 14.424
+        }
+      ]
+    },
+    {
+      "start": 15.344,
+      "end": 20.126,
+      "text": "La loss media a duemiladuecentosessantacinque passi è sotto tre virgola ventotto,",
+      "words": [
+        {
+          "text": "La",
+          "start": 15.344,
+          "end": 15.424
+        },
+        {
+          "text": "loss",
+          "start": 15.484,
+          "end": 15.645
+        },
+        {
+          "text": "media",
+          "start": 15.725,
+          "end": 16.025
+        },
+        {
+          "text": "a",
+          "start": 16.185,
+          "end": 16.225
+        },
+        {
+          "text": "duemiladuecentosessantacinque",
+          "start": 16.205,
+          "end": 17.885
+        },
+        {
+          "text": "passi",
+          "start": 17.905,
+          "end": 18.225
+        },
+        {
+          "text": "è",
+          "start": 18.385,
+          "end": 18.425
+        },
+        {
+          "text": "sotto",
+          "start": 18.585,
+          "end": 18.905
+        },
+        {
+          "text": "tre",
+          "start": 18.986,
+          "end": 19.146
+        },
+        {
+          "text": "virgola",
+          "start": 19.226,
+          "end": 19.606
+        },
+        {
+          "text": "ventotto,",
+          "start": 19.626,
+          "end": 20.126
+        }
+      ]
+    },
+    {
+      "start": 20.466,
+      "end": 22.026,
+      "text": "con il margine statistico richiesto.",
+      "words": [
+        {
+          "text": "con",
+          "start": 20.466,
+          "end": 20.586
+        },
+        {
+          "text": "il",
+          "start": 20.606,
+          "end": 20.686
+        },
+        {
+          "text": "margine",
+          "start": 20.726,
+          "end": 21.026
+        },
+        {
+          "text": "statistico",
+          "start": 21.066,
+          "end": 21.546
+        },
+        {
+          "text": "richiesto.",
+          "start": 21.586,
+          "end": 22.026
+        }
+      ]
+    },
+    {
+      "start": 23.107,
+      "end": 26.948,
+      "text": "Adesso un po' di spirito critico, come insegna lo stesso Keller Jordan.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 23.107,
+          "end": 23.407
+        },
+        {
+          "text": "un",
+          "start": 23.527,
+          "end": 23.607
+        },
+        {
+          "text": "po'",
+          "start": 23.667,
+          "end": 23.747
+        },
+        {
+          "text": "di",
+          "start": 23.787,
+          "end": 23.847
+        },
+        {
+          "text": "spirito",
+          "start": 23.907,
+          "end": 24.247
+        },
+        {
+          "text": "critico,",
+          "start": 24.307,
+          "end": 24.707
+        },
+        {
+          "text": "come",
+          "start": 25.227,
+          "end": 25.367
+        },
+        {
+          "text": "insegna",
+          "start": 25.407,
+          "end": 25.787
+        },
+        {
+          "text": "lo",
+          "start": 25.827,
+          "end": 25.888
+        },
+        {
+          "text": "stesso",
+          "start": 25.908,
+          "end": 26.148
+        },
+        {
+          "text": "Keller",
+          "start": 26.208,
+          "end": 26.488
+        },
+        {
+          "text": "Jordan.",
+          "start": 26.548,
+          "end": 26.948
+        }
+      ]
+    },
+    {
+      "start": 27.728,
+      "end": 29.309,
+      "text": "Sono numeri dichiarati dagli autori,",
+      "words": [
+        {
+          "text": "Sono",
+          "start": 27.728,
+          "end": 27.888
+        },
+        {
+          "text": "numeri",
+          "start": 27.928,
+          "end": 28.168
+        },
+        {
+          "text": "dichiarati",
+          "start": 28.308,
+          "end": 28.748
+        },
+        {
+          "text": "dagli",
+          "start": 28.788,
+          "end": 28.948
+        },
+        {
+          "text": "autori,",
+          "start": 28.968,
+          "end": 29.309
+        }
+      ]
+    },
+    {
+      "start": 29.869,
+      "end": 32.97,
+      "text": "e la loro proposta alla gara è stata aperta il venti dicembre:",
+      "words": [
+        {
+          "text": "e",
+          "start": 29.869,
+          "end": 29.909
+        },
+        {
+          "text": "la",
+          "start": 30.009,
+          "end": 30.069
+        },
+        {
+          "text": "loro",
+          "start": 30.129,
+          "end": 30.309
+        },
+        {
+          "text": "proposta",
+          "start": 30.349,
+          "end": 30.749
+        },
+        {
+          "text": "alla",
+          "start": 30.789,
+          "end": 30.949
+        },
+        {
+          "text": "gara",
+          "start": 31.009,
+          "end": 31.289
+        },
+        {
+          "text": "è",
+          "start": 31.349,
+          "end": 31.389
+        },
+        {
+          "text": "stata",
+          "start": 31.389,
+          "end": 31.589
+        },
+        {
+          "text": "aperta",
+          "start": 31.629,
+          "end": 31.889
+        },
+        {
+          "text": "il",
+          "start": 31.949,
+          "end": 32.009
+        },
+        {
+          "text": "venti",
+          "start": 32.089,
+          "end": 32.389
+        },
+        {
+          "text": "dicembre:",
+          "start": 32.429,
+          "end": 32.97
+        }
+      ]
+    },
+    {
+      "start": 33.43,
+      "end": 36.311,
+      "text": "quando abbiamo scritto questa lezione, nessuno l'ha ancora verificata.",
+      "words": [
+        {
+          "text": "quando",
+          "start": 33.43,
+          "end": 33.61
+        },
+        {
+          "text": "abbiamo",
+          "start": 33.63,
+          "end": 33.85
+        },
+        {
+          "text": "scritto",
+          "start": 33.89,
+          "end": 34.17
+        },
+        {
+          "text": "questa",
+          "start": 34.19,
+          "end": 34.39
+        },
+        {
+          "text": "lezione,",
+          "start": 34.41,
+          "end": 34.73
+        },
+        {
+          "text": "nessuno",
+          "start": 34.83,
+          "end": 35.31
+        },
+        {
+          "text": "l'ha",
+          "start": 35.37,
+          "end": 35.43
+        },
+        {
+          "text": "ancora",
+          "start": 35.47,
+          "end": 35.73
+        },
+        {
+          "text": "verificata.",
+          "start": 35.77,
+          "end": 36.311
+        }
+      ]
+    },
+    {
+      "start": 37.151,
+      "end": 40.192,
+      "text": "Il salto da duemilaseicentonovanta passi è grande,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 37.151,
+          "end": 37.231
+        },
+        {
+          "text": "salto",
+          "start": 37.311,
+          "end": 37.611
+        },
+        {
+          "text": "da",
+          "start": 37.691,
+          "end": 37.771
+        },
+        {
+          "text": "duemilaseicentonovanta",
+          "start": 37.891,
+          "end": 39.031
+        },
+        {
+          "text": "passi",
+          "start": 39.071,
+          "end": 39.451
+        },
+        {
+          "text": "è",
+          "start": 39.672,
+          "end": 39.712
+        },
+        {
+          "text": "grande,",
+          "start": 39.772,
+          "end": 40.192
+        }
+      ]
+    },
+    {
+      "start": 40.772,
+      "end": 43.533,
+      "text": "ma gran parte viene da proposte precedenti su cui lavorano.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 40.772,
+          "end": 40.832
+        },
+        {
+          "text": "gran",
+          "start": 40.932,
+          "end": 41.112
+        },
+        {
+          "text": "parte",
+          "start": 41.152,
+          "end": 41.372
+        },
+        {
+          "text": "viene",
+          "start": 41.432,
+          "end": 41.612
+        },
+        {
+          "text": "da",
+          "start": 41.652,
+          "end": 41.712
+        },
+        {
+          "text": "proposte",
+          "start": 41.752,
+          "end": 42.072
+        },
+        {
+          "text": "precedenti",
+          "start": 42.112,
+          "end": 42.652
+        },
+        {
+          "text": "su",
+          "start": 42.712,
+          "end": 42.792
+        },
+        {
+          "text": "cui",
+          "start": 42.892,
+          "end": 43.052
+        },
+        {
+          "text": "lavorano.",
+          "start": 43.092,
+          "end": 43.533
+        }
+      ]
+    },
+    {
+      "start": 44.353,
+      "end": 47.454,
+      "text": "Rispetto alla migliore di queste, il vantaggio è di dieci passi.",
+      "words": [
+        {
+          "text": "Rispetto",
+          "start": 44.353,
+          "end": 44.673
+        },
+        {
+          "text": "alla",
+          "start": 44.713,
+          "end": 44.853
+        },
+        {
+          "text": "migliore",
+          "start": 44.893,
+          "end": 45.193
+        },
+        {
+          "text": "di",
+          "start": 45.233,
+          "end": 45.293
+        },
+        {
+          "text": "queste,",
+          "start": 45.333,
+          "end": 45.633
+        },
+        {
+          "text": "il",
+          "start": 45.753,
+          "end": 45.833
+        },
+        {
+          "text": "vantaggio",
+          "start": 45.873,
+          "end": 46.273
+        },
+        {
+          "text": "è",
+          "start": 46.313,
+          "end": 46.353
+        },
+        {
+          "text": "di",
+          "start": 46.393,
+          "end": 46.473
+        },
+        {
+          "text": "dieci",
+          "start": 46.574,
+          "end": 46.994
+        },
+        {
+          "text": "passi.",
+          "start": 47.074,
+          "end": 47.454
+        }
+      ]
+    },
+    {
+      "start": 48.094,
+      "end": 52.455,
+      "text": "E le frasi sui modelli da migliaia di miliardi di parametri sono ipotesi,",
+      "words": [
+        {
+          "text": "E",
+          "start": 48.094,
+          "end": 48.134
+        },
+        {
+          "text": "le",
+          "start": 48.234,
+          "end": 48.294
+        },
+        {
+          "text": "frasi",
+          "start": 48.334,
+          "end": 48.574
+        },
+        {
+          "text": "sui",
+          "start": 48.634,
+          "end": 48.734
+        },
+        {
+          "text": "modelli",
+          "start": 48.774,
+          "end": 49.214
+        },
+        {
+          "text": "da",
+          "start": 49.334,
+          "end": 49.434
+        },
+        {
+          "text": "migliaia",
+          "start": 49.614,
+          "end": 50.135
+        },
+        {
+          "text": "di",
+          "start": 50.195,
+          "end": 50.255
+        },
+        {
+          "text": "miliardi",
+          "start": 50.295,
+          "end": 50.715
+        },
+        {
+          "text": "di",
+          "start": 50.755,
+          "end": 50.815
+        },
+        {
+          "text": "parametri",
+          "start": 50.855,
+          "end": 51.375
+        },
+        {
+          "text": "sono",
+          "start": 51.695,
+          "end": 51.875
+        },
+        {
+          "text": "ipotesi,",
+          "start": 51.955,
+          "end": 52.455
+        }
+      ]
+    },
+    {
+      "start": 52.715,
+      "end": 53.456,
+      "text": "non esperimenti.",
+      "words": [
+        {
+          "text": "non",
+          "start": 52.715,
+          "end": 52.855
+        },
+        {
+          "text": "esperimenti.",
+          "start": 52.895,
+          "end": 53.456
+        }
+      ]
+    },
+    {
+      "start": 54.616,
+      "end": 57.337,
+      "text": "Resta un'idea bella, che chiude il filo di questo nodo.",
+      "words": [
+        {
+          "text": "Resta",
+          "start": 54.616,
+          "end": 54.816
+        },
+        {
+          "text": "un'idea",
+          "start": 54.856,
+          "end": 55.136
+        },
+        {
+          "text": "bella,",
+          "start": 55.176,
+          "end": 55.476
+        },
+        {
+          "text": "che",
+          "start": 55.756,
+          "end": 55.836
+        },
+        {
+          "text": "chiude",
+          "start": 55.896,
+          "end": 56.156
+        },
+        {
+          "text": "il",
+          "start": 56.216,
+          "end": 56.276
+        },
+        {
+          "text": "filo",
+          "start": 56.376,
+          "end": 56.656
+        },
+        {
+          "text": "di",
+          "start": 56.696,
+          "end": 56.756
+        },
+        {
+          "text": "questo",
+          "start": 56.776,
+          "end": 57.037
+        },
+        {
+          "text": "nodo.",
+          "start": 57.097,
+          "end": 57.337
+        }
+      ]
+    },
+    {
+      "start": 58.397,
+      "end": 61.838,
+      "text": "Siamo partiti da un passo uguale per tutti, poi uno per peso,",
+      "words": [
+        {
+          "text": "Siamo",
+          "start": 58.397,
+          "end": 58.557
+        },
+        {
+          "text": "partiti",
+          "start": 58.617,
+          "end": 58.977
+        },
+        {
+          "text": "da",
+          "start": 59.037,
+          "end": 59.117
+        },
+        {
+          "text": "un",
+          "start": 59.197,
+          "end": 59.277
+        },
+        {
+          "text": "passo",
+          "start": 59.337,
+          "end": 59.637
+        },
+        {
+          "text": "uguale",
+          "start": 59.677,
+          "end": 59.917
+        },
+        {
+          "text": "per",
+          "start": 59.957,
+          "end": 60.057
+        },
+        {
+          "text": "tutti,",
+          "start": 60.117,
+          "end": 60.358
+        },
+        {
+          "text": "poi",
+          "start": 60.798,
+          "end": 60.958
+        },
+        {
+          "text": "uno",
+          "start": 61.158,
+          "end": 61.318
+        },
+        {
+          "text": "per",
+          "start": 61.358,
+          "end": 61.478
+        },
+        {
+          "text": "peso,",
+          "start": 61.558,
+          "end": 61.838
+        }
+      ]
+    },
+    {
+      "start": 62.278,
+      "end": 63.378,
+      "text": "poi uno per matrice.",
+      "words": [
+        {
+          "text": "poi",
+          "start": 62.278,
+          "end": 62.438
+        },
+        {
+          "text": "uno",
+          "start": 62.618,
+          "end": 62.778
+        },
+        {
+          "text": "per",
+          "start": 62.818,
+          "end": 62.938
+        },
+        {
+          "text": "matrice.",
+          "start": 62.998,
+          "end": 63.378
+        }
+      ]
+    },
+    {
+      "start": 64.279,
+      "end": 68.92,
+      "text": "Fermion guarda alle relazioni fra strati, e a come si legge l'addestramento alla fine.",
+      "words": [
+        {
+          "text": "Fermion",
+          "start": 64.279,
+          "end": 64.659
+        },
+        {
+          "text": "guarda",
+          "start": 64.859,
+          "end": 65.179
+        },
+        {
+          "text": "alle",
+          "start": 65.219,
+          "end": 65.359
+        },
+        {
+          "text": "relazioni",
+          "start": 65.439,
+          "end": 66.059
+        },
+        {
+          "text": "fra",
+          "start": 66.199,
+          "end": 66.319
+        },
+        {
+          "text": "strati,",
+          "start": 66.419,
+          "end": 66.859
+        },
+        {
+          "text": "e",
+          "start": 67.159,
+          "end": 67.19900000000001
+        },
+        {
+          "text": "a",
+          "start": 67.26,
+          "end": 67.30000000000001
+        },
+        {
+          "text": "come",
+          "start": 67.34,
+          "end": 67.5
+        },
+        {
+          "text": "si",
+          "start": 67.58,
+          "end": 67.64
+        },
+        {
+          "text": "legge",
+          "start": 67.7,
+          "end": 67.9
+        },
+        {
+          "text": "l'addestramento",
+          "start": 67.94,
+          "end": 68.54
+        },
+        {
+          "text": "alla",
+          "start": 68.56,
+          "end": 68.68
+        },
+        {
+          "text": "fine.",
+          "start": 68.72,
+          "end": 68.92
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Muon</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Muon</h1><p>Capitolo 3 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Il polinomio di Newton–Schulz</h2>
+<p class="lead">φ(x) = ax + bx³ + cx⁵ applicato N volte ai valori singolari, già divisi per la norma di Frobenius. Banda grigia: [0.7, 1.3].</p>
+<div class="btns" id="cf"><button data-c="0">(2, −1.5, 0.5)</button><button data-c="1" class="on">Muon (3.4445, −4.7750, 2.0315)</button></div>
+<label class="ctl"><span class="n">passi N</span><input type="range" id="n1" min="1" max="10" step="1" value="5"><output id="n1o"></output></label>
+<canvas id="c1" width="760" height="300"></canvas><div class="scroll" id="o1"></div>
+</section>
+<section class="card">
+<h2>2 · Ortogonalizzare un aggiornamento</h2>
+<p class="lead">Un aggiornamento 8×6 con valori singolari s<sub>i</sub> = r<sup>i</sup>: più r è piccolo, più è quasi di rango basso.</p>
+<label class="ctl"><span class="n">r</span><input type="range" id="r2" min="0.05" max="1" step="0.01" value="0.3"><output id="r2o"></output></label>
+<label class="ctl"><span class="n">passi N</span><input type="range" id="n2" min="0" max="10" step="1" value="5"><output id="n2o"></output></label>
+<div class="btns"><button id="g2">Nuove direzioni casuali</button></div>
+<div class="row"><div class="col"><h3>prima (÷ norma di Frobenius)</h3><div id="sb"></div></div><div class="col"><h3>dopo N passi</h3><div id="sa"></div></div></div>
+<div class="calc" id="o2"></div>
+</section>
+</main>
+<script>
+const CF = [[2, -1.5, 0.5], [3.4445, -4.775, 2.0315]]; let ci = 1;
+const phi = ([a, b, c], x) => a * x + b * x ** 3 + c * x ** 5;
+const iter = (k, x, n) => { for (let i = 0; i < n; i++) x = phi(k, x); return x; };
+// 1
+const d1 = () => {
+  const n = val("n1"), k = CF[ci];
+  plot($("#c1"), [{ pts: [[0, 0.7], [1, 0.7]], color: "#d5d8dd", w: 1 }, { pts: [[0, 1.3], [1, 1.3]], color: "#d5d8dd", w: 1 }, { f: (x) => x, color: "#e3e5e8", w: 1 }, { f: (x) => phi(k, x), color: "#9aa0a8" }, { pts: Array.from({ length: 400 }, (_, i) => { const x = i / 399; return [x, iter(k, x, n)]; }), color: "#2a6fdb" }], [0, 1, 0, 1.6], { xl: "valore singolare", yl: "dopo" });
+  const xs = [0.001, 0.01, 0.05, 0.1, 0.3, 0.6, 1];
+  table($("#o1"), ["x", ...Array.from({ length: n }, (_, i) => `passo ${i + 1}`)], xs.map((x) => [x, ...Array.from({ length: n }, (_, i) => f2(iter(k, x, i + 1), 3))]));
+};
+$$("#cf button").forEach((b) => (b.onclick = () => { ci = +b.dataset.c; $$("#cf button").forEach((x) => x.classList.toggle("on", x === b)); d1(); }));
+on("n1", d1);
+// 2 · algebra lineare minima
+const T = (A) => A[0].map((_, j) => A.map((r) => r[j]));
+const mul = (A, B) => A.map((r) => B[0].map((_, j) => r.reduce((s, v, k) => s + v * B[k][j], 0)));
+const add = (A, B, a = 1, b = 1) => A.map((r, i) => r.map((v, j) => a * v + b * B[i][j]));
+const fro = (A) => Math.sqrt(A.flat().reduce((s, v) => s + v * v, 0));
+const randOrth = (n, m) => { // Gram–Schmidt su colonne gaussiane
+  const g = () => { let u = 0, v = 0; while (!u) u = Math.random(); v = Math.random(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
+  const Q = [];
+  for (let j = 0; j < m; j++) { let c = Array.from({ length: n }, g); Q.forEach((q) => { const d = q.reduce((s, v, i) => s + v * c[i], 0); c = c.map((v, i) => v - d * q[i]); }); const z = Math.hypot(...c); Q.push(c.map((v) => v / z)); }
+  return T(Q);
+};
+const svals = (A) => { // autovalori di AᵀA con Jacobi
+  let M = mul(T(A), A); const n = M.length;
+  for (let sw = 0; sw < 60; sw++) for (let p = 0; p < n; p++) for (let q = p + 1; q < n; q++) {
+    if (Math.abs(M[p][q]) < 1e-14) continue;
+    const th = 0.5 * Math.atan2(2 * M[p][q], M[q][q] - M[p][p]), c = Math.cos(th), s = Math.sin(th);
+    for (let k = 0; k < n; k++) { const a = M[k][p], b = M[k][q]; M[k][p] = c * a - s * b; M[k][q] = s * a + c * b; }
+    for (let k = 0; k < n; k++) { const a = M[p][k], b = M[q][k]; M[p][k] = c * a - s * b; M[q][k] = s * a + c * b; }
+  }
+  return M.map((r, i) => Math.sqrt(Math.max(0, r[i]))).sort((a, b) => b - a);
+};
+let U, V;
+const nuovo = () => { U = randOrth(8, 6); V = randOrth(6, 6); d2(); };
+const d2 = () => {
+  const r = val("r2"), n = val("n2"), s = Array.from({ length: 6 }, (_, i) => r ** i);
+  const G = mul(U.map((row) => row.map((v, j) => v * s[j])), T(V)), O = mul(U, T(V));
+  let X = G.map((row) => row.map((v) => v / fro(G)));
+  const before = svals(X);
+  for (let i = 0; i < n; i++) { const A = mul(X, T(X)), B = add(A, mul(A, A), -4.775, 2.0315); X = add(X, mul(B, X), 3.4445, 1); }
+  const after = svals(X);
+  bars($("#sb"), before.map((v, i) => [`σ${i + 1}`, v, "#9aa0a8", f2(v, 4)]), 1.4);
+  bars($("#sa"), after.map((v, i) => [`σ${i + 1}`, v, "#2a6fdb", f2(v, 3)]), 1.4);
+  const cos = X.flat().reduce((a, v, i) => a + v * O.flat()[i], 0) / (fro(X) * fro(O));
+  $("#o2").innerHTML = `numero di condizionamento prima: ${f2(before[0] / before[5], 1)}   dopo: ${f2(after[0] / after[5], 2)}\n<b>somiglianza (coseno) con UVᵀ esatto: ${f2(cos, 4)}</b>\nla SVD esatta darebbe tutti i valori singolari uguali a 1 e coseno 1.`;
+};
+$("#g2").onclick = nuovo; on("r2 n2", () => U && d2()); nuovo();
+</script>
+</body></html>

@@ -1,0 +1,738 @@
+{
+  "duration": 44.264,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.341,
+      "text": "Calcolare il gradiente su tutti i dati, a ogni passo,",
+      "words": [
+        {
+          "text": "Calcolare",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "text": "il",
+          "start": 0.58,
+          "end": 0.64
+        },
+        {
+          "text": "gradiente",
+          "start": 0.68,
+          "end": 1.14
+        },
+        {
+          "text": "su",
+          "start": 1.24,
+          "end": 1.32
+        },
+        {
+          "text": "tutti",
+          "start": 1.48,
+          "end": 1.78
+        },
+        {
+          "text": "i",
+          "start": 1.86,
+          "end": 1.9000000000000001
+        },
+        {
+          "text": "dati,",
+          "start": 1.92,
+          "end": 2.28
+        },
+        {
+          "text": "a",
+          "start": 2.621,
+          "end": 2.661
+        },
+        {
+          "text": "ogni",
+          "start": 2.761,
+          "end": 2.961
+        },
+        {
+          "text": "passo,",
+          "start": 3.021,
+          "end": 3.341
+        }
+      ]
+    },
+    {
+      "start": 3.381,
+      "end": 4.061,
+      "text": "è impossibile.",
+      "words": [
+        {
+          "text": "è",
+          "start": 3.381,
+          "end": 3.421
+        },
+        {
+          "text": "impossibile.",
+          "start": 3.441,
+          "end": 4.061
+        }
+      ]
+    },
+    {
+      "start": 4.561,
+      "end": 7.241,
+      "text": "Si usa un minibatch: B esempi presi a caso,",
+      "words": [
+        {
+          "text": "Si",
+          "start": 4.561,
+          "end": 4.621
+        },
+        {
+          "text": "usa",
+          "start": 4.681,
+          "end": 4.821
+        },
+        {
+          "text": "un",
+          "start": 4.881,
+          "end": 4.961
+        },
+        {
+          "text": "minibatch:",
+          "start": 4.981,
+          "end": 5.461
+        },
+        {
+          "text": "B",
+          "start": 6.001,
+          "end": 6.041
+        },
+        {
+          "text": "esempi",
+          "start": 6.201,
+          "end": 6.581
+        },
+        {
+          "text": "presi",
+          "start": 6.621,
+          "end": 6.821
+        },
+        {
+          "text": "a",
+          "start": 6.861,
+          "end": 6.901
+        },
+        {
+          "text": "caso,",
+          "start": 6.941,
+          "end": 7.241
+        }
+      ]
+    },
+    {
+      "start": 7.562,
+      "end": 8.942,
+      "text": "e la media dei loro gradienti.",
+      "words": [
+        {
+          "text": "e",
+          "start": 7.562,
+          "end": 7.602
+        },
+        {
+          "text": "la",
+          "start": 7.662,
+          "end": 7.722
+        },
+        {
+          "text": "media",
+          "start": 7.762,
+          "end": 8.022
+        },
+        {
+          "text": "dei",
+          "start": 8.062,
+          "end": 8.182
+        },
+        {
+          "text": "loro",
+          "start": 8.222,
+          "end": 8.382
+        },
+        {
+          "text": "gradienti.",
+          "start": 8.442,
+          "end": 8.942
+        }
+      ]
+    },
+    {
+      "start": 9.662,
+      "end": 13.163,
+      "text": "In media questa stima è giusta: punta dove punterebbe il gradiente vero.",
+      "words": [
+        {
+          "text": "In",
+          "start": 9.662,
+          "end": 9.722
+        },
+        {
+          "text": "media",
+          "start": 9.762,
+          "end": 9.962
+        },
+        {
+          "text": "questa",
+          "start": 10.002,
+          "end": 10.222
+        },
+        {
+          "text": "stima",
+          "start": 10.262,
+          "end": 10.482
+        },
+        {
+          "text": "è",
+          "start": 10.522,
+          "end": 10.562
+        },
+        {
+          "text": "giusta:",
+          "start": 10.582,
+          "end": 10.902
+        },
+        {
+          "text": "punta",
+          "start": 11.322,
+          "end": 11.602
+        },
+        {
+          "text": "dove",
+          "start": 11.682,
+          "end": 11.842
+        },
+        {
+          "text": "punterebbe",
+          "start": 11.882,
+          "end": 12.342
+        },
+        {
+          "text": "il",
+          "start": 12.383,
+          "end": 12.443
+        },
+        {
+          "text": "gradiente",
+          "start": 12.463,
+          "end": 12.903
+        },
+        {
+          "text": "vero.",
+          "start": 12.943,
+          "end": 13.163
+        }
+      ]
+    },
+    {
+      "start": 13.603,
+      "end": 15.523,
+      "text": "Ma ogni singola stima è rumorosa,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 13.603,
+          "end": 13.663
+        },
+        {
+          "text": "ogni",
+          "start": 13.923,
+          "end": 14.183
+        },
+        {
+          "text": "singola",
+          "start": 14.283,
+          "end": 14.663
+        },
+        {
+          "text": "stima",
+          "start": 14.723,
+          "end": 14.943
+        },
+        {
+          "text": "è",
+          "start": 14.983,
+          "end": 15.023
+        },
+        {
+          "text": "rumorosa,",
+          "start": 15.063,
+          "end": 15.523
+        }
+      ]
+    },
+    {
+      "start": 16.083,
+      "end": 18.444,
+      "text": "e il rumore scende solo come uno su B.",
+      "words": [
+        {
+          "text": "e",
+          "start": 16.083,
+          "end": 16.123
+        },
+        {
+          "text": "il",
+          "start": 16.163,
+          "end": 16.223
+        },
+        {
+          "text": "rumore",
+          "start": 16.263,
+          "end": 16.523
+        },
+        {
+          "text": "scende",
+          "start": 16.583,
+          "end": 16.883
+        },
+        {
+          "text": "solo",
+          "start": 16.963,
+          "end": 17.183
+        },
+        {
+          "text": "come",
+          "start": 17.223,
+          "end": 17.444
+        },
+        {
+          "text": "uno",
+          "start": 17.784,
+          "end": 17.984
+        },
+        {
+          "text": "su",
+          "start": 18.164,
+          "end": 18.244
+        },
+        {
+          "text": "B.",
+          "start": 18.404,
+          "end": 18.444
+        }
+      ]
+    },
+    {
+      "start": 19.584,
+      "end": 22.164,
+      "text": "Lontano dal minimo non importa: il segnale è forte.",
+      "words": [
+        {
+          "text": "Lontano",
+          "start": 19.584,
+          "end": 19.904
+        },
+        {
+          "text": "dal",
+          "start": 19.944,
+          "end": 20.044
+        },
+        {
+          "text": "minimo",
+          "start": 20.084,
+          "end": 20.324
+        },
+        {
+          "text": "non",
+          "start": 20.364,
+          "end": 20.484
+        },
+        {
+          "text": "importa:",
+          "start": 20.504,
+          "end": 20.944
+        },
+        {
+          "text": "il",
+          "start": 21.244,
+          "end": 21.304
+        },
+        {
+          "text": "segnale",
+          "start": 21.344,
+          "end": 21.664
+        },
+        {
+          "text": "è",
+          "start": 21.684,
+          "end": 21.724
+        },
+        {
+          "text": "forte.",
+          "start": 21.764,
+          "end": 22.164
+        }
+      ]
+    },
+    {
+      "start": 22.745,
+      "end": 25.925,
+      "text": "Vicino al minimo il segnale sparisce e resta solo il rumore,",
+      "words": [
+        {
+          "text": "Vicino",
+          "start": 22.745,
+          "end": 23.045
+        },
+        {
+          "text": "al",
+          "start": 23.065,
+          "end": 23.145
+        },
+        {
+          "text": "minimo",
+          "start": 23.185,
+          "end": 23.445
+        },
+        {
+          "text": "il",
+          "start": 23.505,
+          "end": 23.565
+        },
+        {
+          "text": "segnale",
+          "start": 23.605,
+          "end": 23.905
+        },
+        {
+          "text": "sparisce",
+          "start": 23.985,
+          "end": 24.565
+        },
+        {
+          "text": "e",
+          "start": 24.785,
+          "end": 24.825
+        },
+        {
+          "text": "resta",
+          "start": 24.905,
+          "end": 25.125
+        },
+        {
+          "text": "solo",
+          "start": 25.185,
+          "end": 25.385
+        },
+        {
+          "text": "il",
+          "start": 25.445,
+          "end": 25.505
+        },
+        {
+          "text": "rumore,",
+          "start": 25.545,
+          "end": 25.925
+        }
+      ]
+    },
+    {
+      "start": 26.465,
+      "end": 29.866,
+      "text": "così i pesi non si fermano, continuano a tremare attorno al fondo.",
+      "words": [
+        {
+          "text": "così",
+          "start": 26.465,
+          "end": 26.645
+        },
+        {
+          "text": "i",
+          "start": 26.685,
+          "end": 26.725
+        },
+        {
+          "text": "pesi",
+          "start": 26.765,
+          "end": 26.945
+        },
+        {
+          "text": "non",
+          "start": 27.025,
+          "end": 27.145
+        },
+        {
+          "text": "si",
+          "start": 27.206,
+          "end": 27.286
+        },
+        {
+          "text": "fermano,",
+          "start": 27.326,
+          "end": 27.746
+        },
+        {
+          "text": "continuano",
+          "start": 27.806,
+          "end": 28.226
+        },
+        {
+          "text": "a",
+          "start": 28.266,
+          "end": 28.306
+        },
+        {
+          "text": "tremare",
+          "start": 28.366,
+          "end": 28.906
+        },
+        {
+          "text": "attorno",
+          "start": 28.966,
+          "end": 29.306
+        },
+        {
+          "text": "al",
+          "start": 29.326,
+          "end": 29.406
+        },
+        {
+          "text": "fondo.",
+          "start": 29.486,
+          "end": 29.866
+        }
+      ]
+    },
+    {
+      "start": 30.586,
+      "end": 31.926,
+      "text": "Più è grande il passo, più tremano.",
+      "words": [
+        {
+          "text": "Più",
+          "start": 30.586,
+          "end": 30.666
+        },
+        {
+          "text": "è",
+          "start": 30.686,
+          "end": 30.726
+        },
+        {
+          "text": "grande",
+          "start": 30.746,
+          "end": 30.966
+        },
+        {
+          "text": "il",
+          "start": 31.006,
+          "end": 31.046
+        },
+        {
+          "text": "passo,",
+          "start": 31.086,
+          "end": 31.366
+        },
+        {
+          "text": "più",
+          "start": 31.426,
+          "end": 31.506
+        },
+        {
+          "text": "tremano.",
+          "start": 31.566,
+          "end": 31.926
+        }
+      ]
+    },
+    {
+      "start": 32.647,
+      "end": 36.487,
+      "text": "Nella gara che vedremo alla fine, ogni passo consuma più di mezzo milione di token.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 32.647,
+          "end": 32.827
+        },
+        {
+          "text": "gara",
+          "start": 32.867,
+          "end": 33.047
+        },
+        {
+          "text": "che",
+          "start": 33.067,
+          "end": 33.147
+        },
+        {
+          "text": "vedremo",
+          "start": 33.187,
+          "end": 33.447
+        },
+        {
+          "text": "alla",
+          "start": 33.467,
+          "end": 33.587
+        },
+        {
+          "text": "fine,",
+          "start": 33.607,
+          "end": 33.807
+        },
+        {
+          "text": "ogni",
+          "start": 33.867,
+          "end": 34.027
+        },
+        {
+          "text": "passo",
+          "start": 34.087,
+          "end": 34.367
+        },
+        {
+          "text": "consuma",
+          "start": 34.427,
+          "end": 34.807
+        },
+        {
+          "text": "più",
+          "start": 34.887,
+          "end": 34.987
+        },
+        {
+          "text": "di",
+          "start": 35.027,
+          "end": 35.087
+        },
+        {
+          "text": "mezzo",
+          "start": 35.167,
+          "end": 35.447
+        },
+        {
+          "text": "milione",
+          "start": 35.527,
+          "end": 35.947
+        },
+        {
+          "text": "di",
+          "start": 35.987,
+          "end": 36.047
+        },
+        {
+          "text": "token.",
+          "start": 36.087,
+          "end": 36.487
+        }
+      ]
+    },
+    {
+      "start": 36.967,
+      "end": 40.408,
+      "text": "Eppure quel tremolio finale vale ancora qualche millesimo di loss.",
+      "words": [
+        {
+          "text": "Eppure",
+          "start": 36.967,
+          "end": 37.228
+        },
+        {
+          "text": "quel",
+          "start": 37.248,
+          "end": 37.408
+        },
+        {
+          "text": "tremolio",
+          "start": 37.468,
+          "end": 37.928
+        },
+        {
+          "text": "finale",
+          "start": 37.968,
+          "end": 38.388
+        },
+        {
+          "text": "vale",
+          "start": 38.768,
+          "end": 38.908
+        },
+        {
+          "text": "ancora",
+          "start": 38.948,
+          "end": 39.208
+        },
+        {
+          "text": "qualche",
+          "start": 39.248,
+          "end": 39.528
+        },
+        {
+          "text": "millesimo",
+          "start": 39.568,
+          "end": 40.028
+        },
+        {
+          "text": "di",
+          "start": 40.068,
+          "end": 40.128
+        },
+        {
+          "text": "loss.",
+          "start": 40.168,
+          "end": 40.408
+        }
+      ]
+    },
+    {
+      "start": 41.028,
+      "end": 43.709,
+      "text": "Nel quarto capitolo vedremo un trucco per toglierlo gratis.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 41.028,
+          "end": 41.128
+        },
+        {
+          "text": "quarto",
+          "start": 41.168,
+          "end": 41.388
+        },
+        {
+          "text": "capitolo",
+          "start": 41.428,
+          "end": 41.808
+        },
+        {
+          "text": "vedremo",
+          "start": 42.109,
+          "end": 42.389
+        },
+        {
+          "text": "un",
+          "start": 42.429,
+          "end": 42.469
+        },
+        {
+          "text": "trucco",
+          "start": 42.509,
+          "end": 42.749
+        },
+        {
+          "text": "per",
+          "start": 42.789,
+          "end": 42.909
+        },
+        {
+          "text": "toglierlo",
+          "start": 42.949,
+          "end": 43.289
+        },
+        {
+          "text": "gratis.",
+          "start": 43.329,
+          "end": 43.709
+        }
+      ]
+    }
+  ]
+}

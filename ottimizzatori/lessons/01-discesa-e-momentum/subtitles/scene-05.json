@@ -1,0 +1,763 @@
+{
+  "duration": 52.8,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 0.9,
+      "text": "Ecco dove andiamo.",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 0.06,
+          "end": 0.26
+        },
+        {
+          "text": "dove",
+          "start": 0.32,
+          "end": 0.48
+        },
+        {
+          "text": "andiamo.",
+          "start": 0.54,
+          "end": 0.9
+        }
+      ]
+    },
+    {
+      "start": 1.861,
+      "end": 6.282,
+      "text": "La discesa con momentum usa un solo learning rate per tutti i parametri.",
+      "words": [
+        {
+          "text": "La",
+          "start": 1.861,
+          "end": 1.941
+        },
+        {
+          "text": "discesa",
+          "start": 1.981,
+          "end": 2.341
+        },
+        {
+          "text": "con",
+          "start": 2.401,
+          "end": 2.521
+        },
+        {
+          "text": "momentum",
+          "start": 2.561,
+          "end": 3.021
+        },
+        {
+          "text": "usa",
+          "start": 3.261,
+          "end": 3.421
+        },
+        {
+          "text": "un",
+          "start": 3.701,
+          "end": 3.821
+        },
+        {
+          "text": "solo",
+          "start": 3.962,
+          "end": 4.242
+        },
+        {
+          "text": "learning",
+          "start": 4.342,
+          "end": 4.682
+        },
+        {
+          "text": "rate",
+          "start": 4.782,
+          "end": 5.082
+        },
+        {
+          "text": "per",
+          "start": 5.242,
+          "end": 5.382
+        },
+        {
+          "text": "tutti",
+          "start": 5.442,
+          "end": 5.682
+        },
+        {
+          "text": "i",
+          "start": 5.722,
+          "end": 5.7620000000000005
+        },
+        {
+          "text": "parametri.",
+          "start": 5.782,
+          "end": 6.282
+        }
+      ]
+    },
+    {
+      "start": 7.143,
+      "end": 11.284,
+      "text": "Adam, nel prossimo capitolo, dà a ogni singolo peso il suo passo,",
+      "words": [
+        {
+          "text": "Adam,",
+          "start": 7.143,
+          "end": 7.423
+        },
+        {
+          "text": "nel",
+          "start": 7.603,
+          "end": 7.723
+        },
+        {
+          "text": "prossimo",
+          "start": 7.743,
+          "end": 8.063
+        },
+        {
+          "text": "capitolo,",
+          "start": 8.103,
+          "end": 8.483
+        },
+        {
+          "text": "dà",
+          "start": 8.923,
+          "end": 9.003
+        },
+        {
+          "text": "a",
+          "start": 9.244,
+          "end": 9.284
+        },
+        {
+          "text": "ogni",
+          "start": 9.404,
+          "end": 9.624
+        },
+        {
+          "text": "singolo",
+          "start": 9.684,
+          "end": 10.044
+        },
+        {
+          "text": "peso",
+          "start": 10.084,
+          "end": 10.324
+        },
+        {
+          "text": "il",
+          "start": 10.504,
+          "end": 10.604
+        },
+        {
+          "text": "suo",
+          "start": 10.704,
+          "end": 10.844
+        },
+        {
+          "text": "passo,",
+          "start": 10.904,
+          "end": 11.284
+        }
+      ]
+    },
+    {
+      "start": 11.764,
+      "end": 14.506,
+      "text": "dividendo per la grandezza tipica del suo gradiente.",
+      "words": [
+        {
+          "text": "dividendo",
+          "start": 11.764,
+          "end": 12.165
+        },
+        {
+          "text": "per",
+          "start": 12.225,
+          "end": 12.345
+        },
+        {
+          "text": "la",
+          "start": 12.385,
+          "end": 12.445
+        },
+        {
+          "text": "grandezza",
+          "start": 12.485,
+          "end": 12.925
+        },
+        {
+          "text": "tipica",
+          "start": 13.085,
+          "end": 13.545
+        },
+        {
+          "text": "del",
+          "start": 13.665,
+          "end": 13.785
+        },
+        {
+          "text": "suo",
+          "start": 13.845,
+          "end": 13.965
+        },
+        {
+          "text": "gradiente.",
+          "start": 13.985,
+          "end": 14.506
+        }
+      ]
+    },
+    {
+      "start": 15.406,
+      "end": 20.168,
+      "text": "Muon fa un salto di prospettiva: tratta ogni matrice di pesi come un oggetto unico,",
+      "words": [
+        {
+          "text": "Muon",
+          "start": 15.406,
+          "end": 15.766
+        },
+        {
+          "text": "fa",
+          "start": 16.006,
+          "end": 16.066
+        },
+        {
+          "text": "un",
+          "start": 16.126,
+          "end": 16.206
+        },
+        {
+          "text": "salto",
+          "start": 16.226,
+          "end": 16.426
+        },
+        {
+          "text": "di",
+          "start": 16.466,
+          "end": 16.526
+        },
+        {
+          "text": "prospettiva:",
+          "start": 16.546,
+          "end": 17.047
+        },
+        {
+          "text": "tratta",
+          "start": 17.467,
+          "end": 17.747
+        },
+        {
+          "text": "ogni",
+          "start": 17.907,
+          "end": 18.127
+        },
+        {
+          "text": "matrice",
+          "start": 18.187,
+          "end": 18.527
+        },
+        {
+          "text": "di",
+          "start": 18.567,
+          "end": 18.627
+        },
+        {
+          "text": "pesi",
+          "start": 18.667,
+          "end": 18.907
+        },
+        {
+          "text": "come",
+          "start": 19.007,
+          "end": 19.187
+        },
+        {
+          "text": "un",
+          "start": 19.247,
+          "end": 19.327
+        },
+        {
+          "text": "oggetto",
+          "start": 19.367,
+          "end": 19.748
+        },
+        {
+          "text": "unico,",
+          "start": 19.868,
+          "end": 20.168
+        }
+      ]
+    },
+    {
+      "start": 20.548,
+      "end": 21.808,
+      "text": "e ne raddrizza l'aggiornamento.",
+      "words": [
+        {
+          "text": "e",
+          "start": 20.548,
+          "end": 20.588
+        },
+        {
+          "text": "ne",
+          "start": 20.648,
+          "end": 20.728
+        },
+        {
+          "text": "raddrizza",
+          "start": 20.788,
+          "end": 21.188
+        },
+        {
+          "text": "l'aggiornamento.",
+          "start": 21.208,
+          "end": 21.808
+        }
+      ]
+    },
+    {
+      "start": 22.589,
+      "end": 28.091,
+      "text": "E nell'ultimo capitolo, il lavoro di Fermion Research: invece di inventare un altro aggiornamento per",
+      "words": [
+        {
+          "text": "E",
+          "start": 22.589,
+          "end": 22.629
+        },
+        {
+          "text": "nell'ultimo",
+          "start": 22.689,
+          "end": 23.129
+        },
+        {
+          "text": "capitolo,",
+          "start": 23.189,
+          "end": 23.589
+        },
+        {
+          "text": "il",
+          "start": 23.929,
+          "end": 24.009
+        },
+        {
+          "text": "lavoro",
+          "start": 24.049,
+          "end": 24.349
+        },
+        {
+          "text": "di",
+          "start": 24.389,
+          "end": 24.449
+        },
+        {
+          "text": "Fermion",
+          "start": 24.569,
+          "end": 24.99
+        },
+        {
+          "text": "Research:",
+          "start": 25.03,
+          "end": 25.45
+        },
+        {
+          "text": "invece",
+          "start": 25.91,
+          "end": 26.21
+        },
+        {
+          "text": "di",
+          "start": 26.25,
+          "end": 26.29
+        },
+        {
+          "text": "inventare",
+          "start": 26.33,
+          "end": 26.77
+        },
+        {
+          "text": "un",
+          "start": 26.83,
+          "end": 26.91
+        },
+        {
+          "text": "altro",
+          "start": 26.97,
+          "end": 27.25
+        },
+        {
+          "text": "aggiornamento",
+          "start": 27.27,
+          "end": 27.931
+        },
+        {
+          "text": "per",
+          "start": 27.991,
+          "end": 28.091
+        }
+      ]
+    },
+    {
+      "start": 28.131,
+      "end": 29.171,
+      "text": "una matrice alla volta,",
+      "words": [
+        {
+          "text": "una",
+          "start": 28.131,
+          "end": 28.251
+        },
+        {
+          "text": "matrice",
+          "start": 28.271,
+          "end": 28.611
+        },
+        {
+          "text": "alla",
+          "start": 28.671,
+          "end": 28.811
+        },
+        {
+          "text": "volta,",
+          "start": 28.851,
+          "end": 29.171
+        }
+      ]
+    },
+    {
+      "start": 29.791,
+      "end": 34.673,
+      "text": "sfrutta le simmetrie fra strati vicini e la curvatura che l'ottimizzatore ha già misurato.",
+      "words": [
+        {
+          "text": "sfrutta",
+          "start": 29.791,
+          "end": 30.112
+        },
+        {
+          "text": "le",
+          "start": 30.172,
+          "end": 30.252
+        },
+        {
+          "text": "simmetrie",
+          "start": 30.332,
+          "end": 30.832
+        },
+        {
+          "text": "fra",
+          "start": 30.892,
+          "end": 31.032
+        },
+        {
+          "text": "strati",
+          "start": 31.112,
+          "end": 31.432
+        },
+        {
+          "text": "vicini",
+          "start": 31.492,
+          "end": 31.892
+        },
+        {
+          "text": "e",
+          "start": 32.212,
+          "end": 32.252
+        },
+        {
+          "text": "la",
+          "start": 32.312,
+          "end": 32.372
+        },
+        {
+          "text": "curvatura",
+          "start": 32.412,
+          "end": 32.873
+        },
+        {
+          "text": "che",
+          "start": 32.933,
+          "end": 33.013
+        },
+        {
+          "text": "l'ottimizzatore",
+          "start": 33.073,
+          "end": 33.753
+        },
+        {
+          "text": "ha",
+          "start": 33.853,
+          "end": 33.933
+        },
+        {
+          "text": "già",
+          "start": 34.013,
+          "end": 34.113
+        },
+        {
+          "text": "misurato.",
+          "start": 34.193,
+          "end": 34.673
+        }
+      ]
+    },
+    {
+      "start": 35.774,
+      "end": 37.234,
+      "text": "Prima di proseguire, tre cose.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 35.774,
+          "end": 35.994
+        },
+        {
+          "text": "di",
+          "start": 36.034,
+          "end": 36.074
+        },
+        {
+          "text": "proseguire,",
+          "start": 36.114,
+          "end": 36.554
+        },
+        {
+          "text": "tre",
+          "start": 36.774,
+          "end": 36.894
+        },
+        {
+          "text": "cose.",
+          "start": 36.974,
+          "end": 37.234
+        }
+      ]
+    },
+    {
+      "start": 38.055,
+      "end": 40.475,
+      "text": "Il learning rate lo decide la curvatura più grande,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 38.055,
+          "end": 38.135
+        },
+        {
+          "text": "learning",
+          "start": 38.195,
+          "end": 38.495
+        },
+        {
+          "text": "rate",
+          "start": 38.535,
+          "end": 38.815
+        },
+        {
+          "text": "lo",
+          "start": 38.955,
+          "end": 39.015
+        },
+        {
+          "text": "decide",
+          "start": 39.055,
+          "end": 39.375
+        },
+        {
+          "text": "la",
+          "start": 39.415,
+          "end": 39.475
+        },
+        {
+          "text": "curvatura",
+          "start": 39.515,
+          "end": 39.915
+        },
+        {
+          "text": "più",
+          "start": 39.955,
+          "end": 40.055
+        },
+        {
+          "text": "grande,",
+          "start": 40.095,
+          "end": 40.475
+        }
+      ]
+    },
+    {
+      "start": 40.956,
+      "end": 43.437,
+      "text": "e il condizionamento decide quanto vai piano.",
+      "words": [
+        {
+          "text": "e",
+          "start": 40.956,
+          "end": 40.996
+        },
+        {
+          "text": "il",
+          "start": 41.056,
+          "end": 41.156
+        },
+        {
+          "text": "condizionamento",
+          "start": 41.256,
+          "end": 42.096
+        },
+        {
+          "text": "decide",
+          "start": 42.256,
+          "end": 42.596
+        },
+        {
+          "text": "quanto",
+          "start": 42.676,
+          "end": 42.936
+        },
+        {
+          "text": "vai",
+          "start": 42.956,
+          "end": 43.096
+        },
+        {
+          "text": "piano.",
+          "start": 43.116,
+          "end": 43.437
+        }
+      ]
+    },
+    {
+      "start": 44.357,
+      "end": 47.038,
+      "text": "Il minibatch è giusto in media ma rumoroso.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 44.357,
+          "end": 44.437
+        },
+        {
+          "text": "minibatch",
+          "start": 44.497,
+          "end": 45.017
+        },
+        {
+          "text": "è",
+          "start": 45.217,
+          "end": 45.257
+        },
+        {
+          "text": "giusto",
+          "start": 45.337,
+          "end": 45.617
+        },
+        {
+          "text": "in",
+          "start": 45.697,
+          "end": 45.757
+        },
+        {
+          "text": "media",
+          "start": 45.818,
+          "end": 46.198
+        },
+        {
+          "text": "ma",
+          "start": 46.378,
+          "end": 46.458
+        },
+        {
+          "text": "rumoroso.",
+          "start": 46.538,
+          "end": 47.038
+        }
+      ]
+    },
+    {
+      "start": 47.818,
+      "end": 52.3,
+      "text": "E il momentum è una media dei gradienti, che accelera dove la direzione è stabile.",
+      "words": [
+        {
+          "text": "E",
+          "start": 47.818,
+          "end": 47.858
+        },
+        {
+          "text": "il",
+          "start": 47.958,
+          "end": 48.038
+        },
+        {
+          "text": "momentum",
+          "start": 48.098,
+          "end": 48.559
+        },
+        {
+          "text": "è",
+          "start": 48.719,
+          "end": 48.759
+        },
+        {
+          "text": "una",
+          "start": 48.859,
+          "end": 48.979
+        },
+        {
+          "text": "media",
+          "start": 49.019,
+          "end": 49.239
+        },
+        {
+          "text": "dei",
+          "start": 49.279,
+          "end": 49.379
+        },
+        {
+          "text": "gradienti,",
+          "start": 49.399,
+          "end": 49.939
+        },
+        {
+          "text": "che",
+          "start": 50.279,
+          "end": 50.359
+        },
+        {
+          "text": "accelera",
+          "start": 50.399,
+          "end": 50.839
+        },
+        {
+          "text": "dove",
+          "start": 50.899,
+          "end": 51.039
+        },
+        {
+          "text": "la",
+          "start": 51.08,
+          "end": 51.14
+        },
+        {
+          "text": "direzione",
+          "start": 51.16,
+          "end": 51.66
+        },
+        {
+          "text": "è",
+          "start": 51.78,
+          "end": 51.82
+        },
+        {
+          "text": "stabile.",
+          "start": 51.9,
+          "end": 52.3
+        }
+      ]
+    }
+  ]
+}

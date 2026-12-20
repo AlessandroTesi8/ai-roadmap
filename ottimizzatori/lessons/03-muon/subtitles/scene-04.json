@@ -1,0 +1,891 @@
+{
+  "duration": 61.187,
+  "segments": [
+    {
+      "start": 0.538,
+      "end": 3.158,
+      "text": "Ortogonalizzare a ogni passo sembra costoso.",
+      "words": [
+        {
+          "text": "Ortogonalizzare",
+          "start": 0.538,
+          "end": 1.418
+        },
+        {
+          "text": "a",
+          "start": 1.438,
+          "end": 1.478
+        },
+        {
+          "text": "ogni",
+          "start": 1.498,
+          "end": 1.678
+        },
+        {
+          "text": "passo",
+          "start": 1.778,
+          "end": 2.178
+        },
+        {
+          "text": "sembra",
+          "start": 2.478,
+          "end": 2.678
+        },
+        {
+          "text": "costoso.",
+          "start": 2.718,
+          "end": 3.158
+        }
+      ]
+    },
+    {
+      "start": 3.878,
+      "end": 4.539,
+      "text": "Facciamo i conti.",
+      "words": [
+        {
+          "text": "Facciamo",
+          "start": 3.878,
+          "end": 4.139
+        },
+        {
+          "text": "i",
+          "start": 4.179,
+          "end": 4.219
+        },
+        {
+          "text": "conti.",
+          "start": 4.239,
+          "end": 4.539
+        }
+      ]
+    },
+    {
+      "start": 5.419,
+      "end": 9.339,
+      "text": "Per una matrice n per m, con m la dimensione più piccola,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 5.419,
+          "end": 5.539
+        },
+        {
+          "text": "una",
+          "start": 5.579,
+          "end": 5.699
+        },
+        {
+          "text": "matrice",
+          "start": 5.739,
+          "end": 6.119
+        },
+        {
+          "text": "n",
+          "start": 6.419,
+          "end": 6.459
+        },
+        {
+          "text": "per",
+          "start": 6.559,
+          "end": 6.679
+        },
+        {
+          "text": "m,",
+          "start": 6.879,
+          "end": 6.919
+        },
+        {
+          "text": "con",
+          "start": 7.339,
+          "end": 7.519
+        },
+        {
+          "text": "m",
+          "start": 7.939,
+          "end": 7.979
+        },
+        {
+          "text": "la",
+          "start": 8.299,
+          "end": 8.379
+        },
+        {
+          "text": "dimensione",
+          "start": 8.399,
+          "end": 8.799
+        },
+        {
+          "text": "più",
+          "start": 8.839,
+          "end": 8.919
+        },
+        {
+          "text": "piccola,",
+          "start": 8.979,
+          "end": 9.339
+        }
+      ]
+    },
+    {
+      "start": 10.119,
+      "end": 13.16,
+      "text": "un passo di Newton–Schulz sono due prodotti di matrici:",
+      "words": [
+        {
+          "text": "un",
+          "start": 10.119,
+          "end": 10.199
+        },
+        {
+          "text": "passo",
+          "start": 10.279,
+          "end": 10.599
+        },
+        {
+          "text": "di",
+          "start": 10.639,
+          "end": 10.72
+        },
+        {
+          "text": "Newton–Schulz",
+          "start": 10.78,
+          "end": 11.48
+        },
+        {
+          "text": "sono",
+          "start": 11.66,
+          "end": 11.86
+        },
+        {
+          "text": "due",
+          "start": 12.02,
+          "end": 12.22
+        },
+        {
+          "text": "prodotti",
+          "start": 12.28,
+          "end": 12.66
+        },
+        {
+          "text": "di",
+          "start": 12.7,
+          "end": 12.74
+        },
+        {
+          "text": "matrici:",
+          "start": 12.78,
+          "end": 13.16
+        }
+      ]
+    },
+    {
+      "start": 13.8,
+      "end": 16.68,
+      "text": "al massimo sei n m al quadrato operazioni.",
+      "words": [
+        {
+          "text": "al",
+          "start": 13.8,
+          "end": 13.9
+        },
+        {
+          "text": "massimo",
+          "start": 13.94,
+          "end": 14.3
+        },
+        {
+          "text": "sei",
+          "start": 14.54,
+          "end": 14.76
+        },
+        {
+          "text": "n",
+          "start": 15.18,
+          "end": 15.22
+        },
+        {
+          "text": "m",
+          "start": 15.54,
+          "end": 15.58
+        },
+        {
+          "text": "al",
+          "start": 15.62,
+          "end": 15.68
+        },
+        {
+          "text": "quadrato",
+          "start": 15.74,
+          "end": 16.08
+        },
+        {
+          "text": "operazioni.",
+          "start": 16.12,
+          "end": 16.68
+        }
+      ]
+    },
+    {
+      "start": 17.481,
+      "end": 19.741,
+      "text": "Il passaggio avanti e indietro della rete su quello strato,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 17.481,
+          "end": 17.561
+        },
+        {
+          "text": "passaggio",
+          "start": 17.601,
+          "end": 17.941
+        },
+        {
+          "text": "avanti",
+          "start": 17.961,
+          "end": 18.201
+        },
+        {
+          "text": "e",
+          "start": 18.241,
+          "end": 18.281
+        },
+        {
+          "text": "indietro",
+          "start": 18.261,
+          "end": 18.601
+        },
+        {
+          "text": "della",
+          "start": 18.641,
+          "end": 18.821
+        },
+        {
+          "text": "rete",
+          "start": 18.841,
+          "end": 19.041
+        },
+        {
+          "text": "su",
+          "start": 19.081,
+          "end": 19.141
+        },
+        {
+          "text": "quello",
+          "start": 19.201,
+          "end": 19.401
+        },
+        {
+          "text": "strato,",
+          "start": 19.441,
+          "end": 19.741
+        }
+      ]
+    },
+    {
+      "start": 19.801,
+      "end": 23.701,
+      "text": "con B token nel batch, costa sei n m B.",
+      "words": [
+        {
+          "text": "con",
+          "start": 19.801,
+          "end": 19.961
+        },
+        {
+          "text": "B",
+          "start": 20.061,
+          "end": 20.101
+        },
+        {
+          "text": "token",
+          "start": 20.241,
+          "end": 20.641
+        },
+        {
+          "text": "nel",
+          "start": 20.781,
+          "end": 20.901
+        },
+        {
+          "text": "batch,",
+          "start": 20.961,
+          "end": 21.241
+        },
+        {
+          "text": "costa",
+          "start": 21.701,
+          "end": 21.981
+        },
+        {
+          "text": "sei",
+          "start": 22.261,
+          "end": 22.501
+        },
+        {
+          "text": "n",
+          "start": 23.041,
+          "end": 23.081
+        },
+        {
+          "text": "m",
+          "start": 23.501,
+          "end": 23.541
+        },
+        {
+          "text": "B.",
+          "start": 23.661,
+          "end": 23.701
+        }
+      ]
+    },
+    {
+      "start": 24.722,
+      "end": 28.642,
+      "text": "Dividi: il costo in più è al massimo T per m diviso B,",
+      "words": [
+        {
+          "text": "Dividi:",
+          "start": 24.722,
+          "end": 25.022
+        },
+        {
+          "text": "il",
+          "start": 25.742,
+          "end": 25.822
+        },
+        {
+          "text": "costo",
+          "start": 25.882,
+          "end": 26.122
+        },
+        {
+          "text": "in",
+          "start": 26.162,
+          "end": 26.222
+        },
+        {
+          "text": "più",
+          "start": 26.242,
+          "end": 26.382
+        },
+        {
+          "text": "è",
+          "start": 26.542,
+          "end": 26.582
+        },
+        {
+          "text": "al",
+          "start": 26.602,
+          "end": 26.682
+        },
+        {
+          "text": "massimo",
+          "start": 26.722,
+          "end": 27.102
+        },
+        {
+          "text": "T",
+          "start": 27.242,
+          "end": 27.282
+        },
+        {
+          "text": "per",
+          "start": 27.542,
+          "end": 27.682
+        },
+        {
+          "text": "m",
+          "start": 27.882,
+          "end": 27.922
+        },
+        {
+          "text": "diviso",
+          "start": 28.242,
+          "end": 28.542
+        },
+        {
+          "text": "B,",
+          "start": 28.602,
+          "end": 28.642
+        }
+      ]
+    },
+    {
+      "start": 29.262,
+      "end": 31.383,
+      "text": "dove T è il numero di passi di Newton–Schulz.",
+      "words": [
+        {
+          "text": "dove",
+          "start": 29.262,
+          "end": 29.442
+        },
+        {
+          "text": "T",
+          "start": 29.522,
+          "end": 29.562
+        },
+        {
+          "text": "è",
+          "start": 29.822,
+          "end": 29.862
+        },
+        {
+          "text": "il",
+          "start": 29.902,
+          "end": 29.962
+        },
+        {
+          "text": "numero",
+          "start": 30.002,
+          "end": 30.222
+        },
+        {
+          "text": "di",
+          "start": 30.262,
+          "end": 30.322
+        },
+        {
+          "text": "passi",
+          "start": 30.362,
+          "end": 30.642
+        },
+        {
+          "text": "di",
+          "start": 30.682,
+          "end": 30.743
+        },
+        {
+          "text": "Newton–Schulz.",
+          "start": 30.783,
+          "end": 31.383
+        }
+      ]
+    },
+    {
+      "start": 32.683,
+      "end": 33.803,
+      "text": "Nella gara di NanoGPT,",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 32.683,
+          "end": 32.883
+        },
+        {
+          "text": "gara",
+          "start": 32.923,
+          "end": 33.103
+        },
+        {
+          "text": "di",
+          "start": 33.143,
+          "end": 33.203
+        },
+        {
+          "text": "NanoGPT,",
+          "start": 33.263,
+          "end": 33.803
+        }
+      ]
+    },
+    {
+      "start": 34.363,
+      "end": 37.984,
+      "text": "m è settecentosessantotto, il batch è mezzo milione di token,",
+      "words": [
+        {
+          "text": "m",
+          "start": 34.363,
+          "end": 34.403
+        },
+        {
+          "text": "è",
+          "start": 34.443,
+          "end": 34.483
+        },
+        {
+          "text": "settecentosessantotto,",
+          "start": 34.463,
+          "end": 35.883
+        },
+        {
+          "text": "il",
+          "start": 36.403,
+          "end": 36.483
+        },
+        {
+          "text": "batch",
+          "start": 36.523,
+          "end": 36.743
+        },
+        {
+          "text": "è",
+          "start": 36.803,
+          "end": 36.843
+        },
+        {
+          "text": "mezzo",
+          "start": 36.943,
+          "end": 37.203
+        },
+        {
+          "text": "milione",
+          "start": 37.243,
+          "end": 37.524
+        },
+        {
+          "text": "di",
+          "start": 37.564,
+          "end": 37.624
+        },
+        {
+          "text": "token,",
+          "start": 37.664,
+          "end": 37.984
+        }
+      ]
+    },
+    {
+      "start": 38.544,
+      "end": 39.424,
+      "text": "T è cinque.",
+      "words": [
+        {
+          "text": "T",
+          "start": 38.544,
+          "end": 38.584
+        },
+        {
+          "text": "è",
+          "start": 38.964,
+          "end": 39.004
+        },
+        {
+          "text": "cinque.",
+          "start": 39.084,
+          "end": 39.424
+        }
+      ]
+    },
+    {
+      "start": 40.284,
+      "end": 42.064,
+      "text": "Viene zero virgola sette per cento.",
+      "words": [
+        {
+          "text": "Viene",
+          "start": 40.284,
+          "end": 40.504
+        },
+        {
+          "text": "zero",
+          "start": 40.744,
+          "end": 40.964
+        },
+        {
+          "text": "virgola",
+          "start": 41.024,
+          "end": 41.324
+        },
+        {
+          "text": "sette",
+          "start": 41.364,
+          "end": 41.564
+        },
+        {
+          "text": "per",
+          "start": 41.604,
+          "end": 41.704
+        },
+        {
+          "text": "cento.",
+          "start": 41.764,
+          "end": 42.064
+        }
+      ]
+    },
+    {
+      "start": 42.884,
+      "end": 46.885,
+      "text": "Per un modello enorme come Llama da quattrocentocinque miliardi di parametri,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 42.884,
+          "end": 42.984
+        },
+        {
+          "text": "un",
+          "start": 43.004,
+          "end": 43.064
+        },
+        {
+          "text": "modello",
+          "start": 43.084,
+          "end": 43.424
+        },
+        {
+          "text": "enorme",
+          "start": 43.584,
+          "end": 44.145
+        },
+        {
+          "text": "come",
+          "start": 44.225,
+          "end": 44.385
+        },
+        {
+          "text": "Llama",
+          "start": 44.465,
+          "end": 44.825
+        },
+        {
+          "text": "da",
+          "start": 44.905,
+          "end": 44.965
+        },
+        {
+          "text": "quattrocentocinque",
+          "start": 45.045,
+          "end": 45.845
+        },
+        {
+          "text": "miliardi",
+          "start": 45.885,
+          "end": 46.245
+        },
+        {
+          "text": "di",
+          "start": 46.285,
+          "end": 46.345
+        },
+        {
+          "text": "parametri,",
+          "start": 46.385,
+          "end": 46.885
+        }
+      ]
+    },
+    {
+      "start": 47.305,
+      "end": 51.366,
+      "text": "con sedici milioni di token per batch, viene zero virgola cinque.",
+      "words": [
+        {
+          "text": "con",
+          "start": 47.305,
+          "end": 47.485
+        },
+        {
+          "text": "sedici",
+          "start": 47.645,
+          "end": 48.085
+        },
+        {
+          "text": "milioni",
+          "start": 48.145,
+          "end": 48.445
+        },
+        {
+          "text": "di",
+          "start": 48.485,
+          "end": 48.545
+        },
+        {
+          "text": "token",
+          "start": 48.585,
+          "end": 48.865
+        },
+        {
+          "text": "per",
+          "start": 48.905,
+          "end": 49.005
+        },
+        {
+          "text": "batch,",
+          "start": 49.065,
+          "end": 49.325
+        },
+        {
+          "text": "viene",
+          "start": 49.865,
+          "end": 50.085
+        },
+        {
+          "text": "zero",
+          "start": 50.285,
+          "end": 50.545
+        },
+        {
+          "text": "virgola",
+          "start": 50.605,
+          "end": 50.966
+        },
+        {
+          "text": "cinque.",
+          "start": 51.006,
+          "end": 51.366
+        }
+      ]
+    },
+    {
+      "start": 52.746,
+      "end": 54.566,
+      "text": "In entrambi i casi, meno dell'uno per cento.",
+      "words": [
+        {
+          "text": "In",
+          "start": 52.746,
+          "end": 52.806
+        },
+        {
+          "text": "entrambi",
+          "start": 52.846,
+          "end": 53.166
+        },
+        {
+          "text": "i",
+          "start": 53.186,
+          "end": 53.226
+        },
+        {
+          "text": "casi,",
+          "start": 53.206,
+          "end": 53.426
+        },
+        {
+          "text": "meno",
+          "start": 53.526,
+          "end": 53.726
+        },
+        {
+          "text": "dell'uno",
+          "start": 53.766,
+          "end": 54.026
+        },
+        {
+          "text": "per",
+          "start": 54.066,
+          "end": 54.186
+        },
+        {
+          "text": "cento.",
+          "start": 54.246,
+          "end": 54.566
+        }
+      ]
+    },
+    {
+      "start": 55.326,
+      "end": 57.747,
+      "text": "E la memoria è quella di SGD con momentum:",
+      "words": [
+        {
+          "text": "E",
+          "start": 55.326,
+          "end": 55.366
+        },
+        {
+          "text": "la",
+          "start": 55.426,
+          "end": 55.486
+        },
+        {
+          "text": "memoria",
+          "start": 55.506,
+          "end": 55.846
+        },
+        {
+          "text": "è",
+          "start": 55.966,
+          "end": 56.006
+        },
+        {
+          "text": "quella",
+          "start": 56.026,
+          "end": 56.226
+        },
+        {
+          "text": "di",
+          "start": 56.266,
+          "end": 56.326
+        },
+        {
+          "text": "SGD",
+          "start": 56.566,
+          "end": 56.886
+        },
+        {
+          "text": "con",
+          "start": 57.066,
+          "end": 57.206
+        },
+        {
+          "text": "momentum:",
+          "start": 57.246,
+          "end": 57.747
+        }
+      ]
+    },
+    {
+      "start": 58.267,
+      "end": 60.687,
+      "text": "un solo buffer per peso, contro i due di Adam.",
+      "words": [
+        {
+          "text": "un",
+          "start": 58.267,
+          "end": 58.367
+        },
+        {
+          "text": "solo",
+          "start": 58.427,
+          "end": 58.627
+        },
+        {
+          "text": "buffer",
+          "start": 58.667,
+          "end": 58.947
+        },
+        {
+          "text": "per",
+          "start": 58.987,
+          "end": 59.087
+        },
+        {
+          "text": "peso,",
+          "start": 59.147,
+          "end": 59.447
+        },
+        {
+          "text": "contro",
+          "start": 59.567,
+          "end": 59.847
+        },
+        {
+          "text": "i",
+          "start": 59.887,
+          "end": 59.927
+        },
+        {
+          "text": "due",
+          "start": 60.007,
+          "end": 60.227
+        },
+        {
+          "text": "di",
+          "start": 60.287,
+          "end": 60.347
+        },
+        {
+          "text": "Adam.",
+          "start": 60.427,
+          "end": 60.687
+        }
+      ]
+    }
+  ]
+}

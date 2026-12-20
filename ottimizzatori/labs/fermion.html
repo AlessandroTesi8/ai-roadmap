@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Teletrasporto ed Eigen-SWA</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Teletrasporto ed Eigen-SWA</h1><p>Capitolo 4 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Teletrasporto di un neurone</h2>
+<p class="lead">Un neurone ReLU² con peso d'ingresso a e d'uscita b: uscita b·a², bersaglio 2, L = ½(b·a² − 2)². Le curve grigie hanno b·a² costante: sopra ognuna la loss non cambia.</p>
+<label class="ctl"><span class="n">a iniziale</span><input type="range" id="a1" min="0.3" max="3" step="0.05" value="0.5"><output id="a1o"></output></label>
+<label class="ctl"><span class="n">b iniziale</span><input type="range" id="b1" min="0.2" max="6" step="0.05" value="4"><output id="b1o"></output></label>
+<label class="ctl"><span class="n">η</span><input type="range" id="e1" min="0.005" max="0.25" step="0.005" value="0.1"><output id="e1o"></output></label>
+<canvas id="c1" width="760" height="300"></canvas>
+<canvas id="l1" width="760" height="200"></canvas><div class="calc" id="o1"></div>
+</section>
+<section class="card">
+<h2>2 · Eigen-SWA in miniatura</h2>
+<p class="lead">λ = −0.2 + 1.2·σ(s·zscore(log v)); Fermion usa s = 1. SGD rumoroso su 20 direzioni con curvature da 1 a 1/κ (il rumore è più forte dove la curvatura è alta, come nelle reti vere). Dal 75% della corsa si tiene la media mobile E (τ = 120) e il momento secondo v di tipo Adam.</p>
+<label class="ctl"><span class="n">κ</span><input type="range" id="k2" min="10" max="1000" step="10" value="1000"><output id="k2o"></output></label>
+<label class="ctl"><span class="n">passi</span><input type="range" id="t2" min="300" max="3000" step="100" value="2000"><output id="t2o"></output></label>
+<label class="ctl"><span class="n">pendenza s della sigmoide</span><input type="range" id="p2" min="0.5" max="8" step="0.5" value="1"><output id="p2o"></output></label>
+<div class="btns"><button id="s2">Nuovo seme</button></div>
+<div class="row"><div class="col"><canvas id="c2" width="380" height="260"></canvas></div><div class="col"><canvas id="lam" width="380" height="260"></canvas></div></div>
+<div class="calc" id="o2"></div>
+</section>
+</main>
+<script>
+// 1
+const Y = 2, L = (a, b) => 0.5 * (b * a * a - Y) ** 2, G = (a, b) => { const r = b * a * a - Y; return [r * 2 * a * b, r * a * a]; };
+const gd = (a, b, eta, n) => { const tr = [[a, b]]; for (let t = 0; t < n; t++) { const [ga, gb] = G(a, b); a -= eta * ga; b -= eta * gb; if (!Number.isFinite(a + b) || Math.abs(a) + Math.abs(b) > 1e3) break; tr.push([a, b]); } return tr; };
+on("a1 b1 e1", () => {
+  const a0 = val("a1"), b0 = val("b1"), eta = val("e1"), N = 40;
+  // c* pareggia i gradienti relativi: (|Ga|/|a|)/(|Gb|/|b|) = 2b²/a², e il rapporto scala come c⁻⁶
+  const c = Math.pow((2 * b0 * b0) / (a0 * a0), 1 / 6), at = c * a0, bt = b0 / (c * c);
+  const A = gd(a0, b0, eta, N), B = gd(at, bt, eta, N);
+  const iso = (k) => ({ pts: Array.from({ length: 200 }, (_, i) => { const a = 0.15 + (i / 199) * 3.4; return [a, k / (a * a)]; }), color: "#d5d8dd", w: 1 });
+  plot($("#c1"), [iso(0.5), iso(b0 * a0 * a0), iso(Y), iso(4), { pts: Array.from({ length: 30 }, (_, i) => [a0 * (1 + ((c - 1) * i) / 29), (b0 * a0 * a0) / (a0 * (1 + ((c - 1) * i) / 29)) ** 2]), color: "#c24f1c", w: 3 }, { pts: A, color: "#9aa0a8" }, { pts: B, color: "#2a6fdb" }], [0, 3.6, 0, 6.5], { xl: "a (ingresso)", yl: "b (uscita)", marks: [[a0, b0, "#9aa0a8", "partenza"], [at, bt, "#2a6fdb", "dopo il salto"]] });
+  const lg = (tr) => tr.map((p, i) => [i, Math.log10(Math.max(L(...p), 1e-12))]);
+  plot($("#l1"), [{ pts: lg(A), color: "#9aa0a8" }, { pts: lg(B), color: "#2a6fdb" }], [0, N, -8, 1], { xl: "passo", yl: "log₁₀ L" });
+  const sh = (a, b) => 4 * a * a * b * b + a ** 4; // curvatura massima (Gauss–Newton) vicino al minimo
+  const rel = (a, b) => { const [ga, gb] = G(a, b); return [Math.abs(ga / a), Math.abs(gb / b)]; }, r0 = rel(a0, b0), r1 = rel(at, bt);
+  $("#o1").innerHTML = `c* = (2b²/a²)^(1/6) = ${f2(c, 3)}   →   a = ${f2(at, 3)}, b = ${f2(bt, 3)}   (b·a² resta ${f2(b0 * a0 * a0, 3)}, loss ${f2(L(a0, b0), 4)} prima e ${f2(L(at, bt), 4)} dopo)\ngradienti relativi prima: ${f2(r0[0], 3)} e ${f2(r0[1], 3)}   dopo: ${f2(r1[0], 3)} e ${f2(r1[1], 3)}\ncurvatura massima 4a²b² + a⁴: prima ${f2(sh(a0, b0), 1)} (η stabile sotto ${f2(2 / sh(a0, b0), 3)})   dopo ${f2(sh(at, bt), 1)} (sotto ${f2(2 / sh(at, bt), 3)})\n<b>loss dopo ${N} passi   senza salto ${f2(L(...A[A.length - 1]), 6)}   con salto ${f2(L(...B[B.length - 1]), 6)}</b>${A.length < N + 1 ? "\nsenza salto la discesa è esplosa: con questo η il punto sbilanciato è troppo ripido." : ""}`;
+});
+// 2
+let seed = 1;
+const rng = (s) => () => { s |= 0; s = (s + 0x6d2b79f5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+const sig = (z) => 1 / (1 + Math.exp(-z));
+const d2 = () => {
+  const k = val("k2"), N = val("t2"), sl = val("p2"), D = 20, eta = 0.5, sd = 0.4, R = rng(seed);
+  const gauss = () => { let u = 0; while (!u) u = R(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * R()); };
+  const h = Array.from({ length: D }, (_, i) => Math.pow(k, -i / (D - 1)));
+  const loss = (x) => x.reduce((s, v, i) => s + 0.5 * h[i] * v * v, 0);
+  let x = h.map(() => 3), E = null, v = h.map(() => 0); const t0 = Math.floor(0.75 * N), path = [];
+  for (let t = 1; t <= N; t++) {
+    const g = x.map((xi, i) => h[i] * xi + sd * Math.sqrt(h[i]) * gauss());
+    v = v.map((vi, i) => 0.999 * vi + 0.001 * g[i] * g[i]);
+    x = x.map((xi, i) => xi - eta * g[i]);
+    if (t >= t0) E = E ? E.map((e, i) => e + (x[i] - e) / 120) : x.slice();
+    if (t > N - 300) path.push([x[0], x[D - 1]]);
+  }
+  const vh = v.map((vi) => vi / (1 - 0.999 ** N)), lv = vh.map(Math.log), mu = lv.reduce((a, b) => a + b) / D, sdv = Math.sqrt(lv.reduce((a, b) => a + (b - mu) ** 2, 0) / D) || 1;
+  const lam = lv.map((l) => -0.2 + 1.2 * sig((sl * (l - mu)) / sdv));
+  const blend = (ls) => x.map((xi, i) => xi + (typeof ls === "number" ? ls : ls[i]) * (E[i] - xi));
+  let best = [0, Infinity]; for (let l = -0.2; l <= 1.0001; l += 0.05) { const q = loss(blend(l)); if (q < best[1]) best = [l, q]; }
+  const orc = x.map((xi, i) => { const d = E[i] - xi; return Math.min(1, Math.max(-0.2, d ? -xi / d : 0)); }); // conoscendo il minimo
+  const raw = loss(x), ema = loss(E), es = loss(blend(lam)), id = loss(blend(orc));
+  plot($("#c2"), [{ pts: path, color: "#9aa0a8", w: 1 }], [Math.min(...path.map((p) => p[0]), E[0]) - 0.1, Math.max(...path.map((p) => p[0]), E[0]) + 0.1, Math.min(...path.map((p) => p[1]), E[D - 1], blend(lam)[D - 1]) - 0.1, Math.max(...path.map((p) => p[1]), E[D - 1], blend(lam)[D - 1]) + 0.1], { xl: "ripida", yl: "piatta", marks: [[x[0], x[D - 1], "#c24f1c", "θ_T"], [E[0], E[D - 1], "#7a4bd1", "E"], [blend(lam)[0], blend(lam)[D - 1], "#2a6fdb", "Eigen-SWA"]] });
+  plot($("#lam"), [{ pts: orc.map((l, i) => [i + 1, l]), color: "#c9ccd1" }, { pts: lam.map((l, i) => [i + 1, l]), color: "#2a6fdb" }], [1, D, -0.3, 1.1], { xl: "direzione (ripida → piatta)", yl: "λ" });
+  $("#o2").innerHTML = `loss dei pesi grezzi θ_T               ${f2(raw, 5)}\nloss della media E (λ = 1)             ${f2(ema, 5)}\nmiglior λ unico (λ = ${f2(best[0], 2)})             ${f2(best[1], 5)}   scelto guardando la loss\nλ ideale per direzione (grigio)        ${f2(id, 5)}   scelto conoscendo il minimo: il margine possibile\n<b>formula di Eigen-SWA, s = ${sl} (blu)        ${f2(es, 5)}</b>\nI due parametri di Fermion sono tarati su GPT-2: in questo giocattolo, con s = 1, la formula spesso non batte il miglior λ unico.`;
+};
+$("#s2").onclick = () => { seed++; d2(); }; on("k2 t2 p2", d2);
+</script>
+</body></html>

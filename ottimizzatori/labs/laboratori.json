@@ -1,0 +1,17 @@
+[
+ [
+  "discesa",
+  "Discesa, momentum e Adam",
+  "Valle stretta, palla pesante, tre ottimizzatori, correzione del bias"
+ ],
+ [
+  "muon",
+  "Muon",
+  "Il polinomio di Newton–Schulz, ortogonalizzare un aggiornamento"
+ ],
+ [
+  "fermion",
+  "Teletrasporto ed Eigen-SWA",
+  "Un neurone ReLU² che salta, una media per direzione"
+ ]
+]

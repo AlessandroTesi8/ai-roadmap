@@ -1,0 +1,879 @@
+{
+  "duration": 54.856,
+  "segments": [
+    {
+      "start": 0.485,
+      "end": 3.266,
+      "text": "Il primo rimedio alla valle stretta è dare inerzia ai pesi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.485,
+          "end": 0.565
+        },
+        {
+          "text": "primo",
+          "start": 0.605,
+          "end": 0.805
+        },
+        {
+          "text": "rimedio",
+          "start": 0.845,
+          "end": 1.145
+        },
+        {
+          "text": "alla",
+          "start": 1.185,
+          "end": 1.305
+        },
+        {
+          "text": "valle",
+          "start": 1.345,
+          "end": 1.565
+        },
+        {
+          "text": "stretta",
+          "start": 1.625,
+          "end": 2.005
+        },
+        {
+          "text": "è",
+          "start": 2.125,
+          "end": 2.165
+        },
+        {
+          "text": "dare",
+          "start": 2.205,
+          "end": 2.385
+        },
+        {
+          "text": "inerzia",
+          "start": 2.445,
+          "end": 2.846
+        },
+        {
+          "text": "ai",
+          "start": 2.886,
+          "end": 2.966
+        },
+        {
+          "text": "pesi.",
+          "start": 3.006,
+          "end": 3.266
+        }
+      ]
+    },
+    {
+      "start": 3.966,
+      "end": 7.206,
+      "text": "Invece di seguire il gradiente di adesso, si accumula una velocità,",
+      "words": [
+        {
+          "text": "Invece",
+          "start": 3.966,
+          "end": 4.266
+        },
+        {
+          "text": "di",
+          "start": 4.306,
+          "end": 4.346
+        },
+        {
+          "text": "seguire",
+          "start": 4.386,
+          "end": 4.646
+        },
+        {
+          "text": "il",
+          "start": 4.706,
+          "end": 4.746
+        },
+        {
+          "text": "gradiente",
+          "start": 4.786,
+          "end": 5.226
+        },
+        {
+          "text": "di",
+          "start": 5.266,
+          "end": 5.326
+        },
+        {
+          "text": "adesso,",
+          "start": 5.346,
+          "end": 5.726
+        },
+        {
+          "text": "si",
+          "start": 5.846,
+          "end": 5.906
+        },
+        {
+          "text": "accumula",
+          "start": 5.946,
+          "end": 6.366
+        },
+        {
+          "text": "una",
+          "start": 6.486,
+          "end": 6.626
+        },
+        {
+          "text": "velocità,",
+          "start": 6.726,
+          "end": 7.206
+        }
+      ]
+    },
+    {
+      "start": 7.927,
+      "end": 9.727,
+      "text": "m, e ci si muove lungo quella.",
+      "words": [
+        {
+          "text": "m,",
+          "start": 7.927,
+          "end": 7.967
+        },
+        {
+          "text": "e",
+          "start": 8.587,
+          "end": 8.627
+        },
+        {
+          "text": "ci",
+          "start": 8.667,
+          "end": 8.747
+        },
+        {
+          "text": "si",
+          "start": 8.807,
+          "end": 8.867
+        },
+        {
+          "text": "muove",
+          "start": 8.907,
+          "end": 9.127
+        },
+        {
+          "text": "lungo",
+          "start": 9.187,
+          "end": 9.407
+        },
+        {
+          "text": "quella.",
+          "start": 9.447,
+          "end": 9.727
+        }
+      ]
+    },
+    {
+      "start": 10.327,
+      "end": 13.788,
+      "text": "Beta di solito vale zero virgola nove, o zero virgola novantacinque.",
+      "words": [
+        {
+          "text": "Beta",
+          "start": 10.327,
+          "end": 10.547
+        },
+        {
+          "text": "di",
+          "start": 10.607,
+          "end": 10.667
+        },
+        {
+          "text": "solito",
+          "start": 10.707,
+          "end": 10.987
+        },
+        {
+          "text": "vale",
+          "start": 11.027,
+          "end": 11.207
+        },
+        {
+          "text": "zero",
+          "start": 11.347,
+          "end": 11.487
+        },
+        {
+          "text": "virgola",
+          "start": 11.547,
+          "end": 11.807
+        },
+        {
+          "text": "nove,",
+          "start": 11.867,
+          "end": 12.087
+        },
+        {
+          "text": "o",
+          "start": 12.487,
+          "end": 12.527
+        },
+        {
+          "text": "zero",
+          "start": 12.668,
+          "end": 12.828
+        },
+        {
+          "text": "virgola",
+          "start": 12.848,
+          "end": 13.128
+        },
+        {
+          "text": "novantacinque.",
+          "start": 13.148,
+          "end": 13.788
+        }
+      ]
+    },
+    {
+      "start": 14.608,
+      "end": 18.429,
+      "text": "Srotolando la formula, m è una somma di tutti i gradienti passati,",
+      "words": [
+        {
+          "text": "Srotolando",
+          "start": 14.608,
+          "end": 15.048
+        },
+        {
+          "text": "la",
+          "start": 15.068,
+          "end": 15.128
+        },
+        {
+          "text": "formula,",
+          "start": 15.148,
+          "end": 15.528
+        },
+        {
+          "text": "m",
+          "start": 16.088,
+          "end": 16.128
+        },
+        {
+          "text": "è",
+          "start": 16.368,
+          "end": 16.408
+        },
+        {
+          "text": "una",
+          "start": 16.488,
+          "end": 16.588
+        },
+        {
+          "text": "somma",
+          "start": 16.668,
+          "end": 16.908
+        },
+        {
+          "text": "di",
+          "start": 16.968,
+          "end": 17.048
+        },
+        {
+          "text": "tutti",
+          "start": 17.128,
+          "end": 17.408
+        },
+        {
+          "text": "i",
+          "start": 17.448,
+          "end": 17.488
+        },
+        {
+          "text": "gradienti",
+          "start": 17.509,
+          "end": 17.929
+        },
+        {
+          "text": "passati,",
+          "start": 17.969,
+          "end": 18.429
+        }
+      ]
+    },
+    {
+      "start": 18.789,
+      "end": 20.429,
+      "text": "ciascuno pesato da beta alla k.",
+      "words": [
+        {
+          "text": "ciascuno",
+          "start": 18.789,
+          "end": 19.169
+        },
+        {
+          "text": "pesato",
+          "start": 19.189,
+          "end": 19.509
+        },
+        {
+          "text": "da",
+          "start": 19.549,
+          "end": 19.609
+        },
+        {
+          "text": "beta",
+          "start": 19.709,
+          "end": 19.989
+        },
+        {
+          "text": "alla",
+          "start": 20.169,
+          "end": 20.329
+        },
+        {
+          "text": "k.",
+          "start": 20.389,
+          "end": 20.429
+        }
+      ]
+    },
+    {
+      "start": 21.389,
+      "end": 22.57,
+      "text": "È una media che dimentica,",
+      "words": [
+        {
+          "text": "È",
+          "start": 21.389,
+          "end": 21.429
+        },
+        {
+          "text": "una",
+          "start": 21.469,
+          "end": 21.569
+        },
+        {
+          "text": "media",
+          "start": 21.609,
+          "end": 21.849
+        },
+        {
+          "text": "che",
+          "start": 21.889,
+          "end": 21.969
+        },
+        {
+          "text": "dimentica,",
+          "start": 22.029,
+          "end": 22.57
+        }
+      ]
+    },
+    {
+      "start": 23.15,
+      "end": 26.47,
+      "text": "con una memoria di circa uno su uno meno beta passi.",
+      "words": [
+        {
+          "text": "con",
+          "start": 23.15,
+          "end": 23.27
+        },
+        {
+          "text": "una",
+          "start": 23.29,
+          "end": 23.39
+        },
+        {
+          "text": "memoria",
+          "start": 23.43,
+          "end": 23.77
+        },
+        {
+          "text": "di",
+          "start": 23.81,
+          "end": 23.87
+        },
+        {
+          "text": "circa",
+          "start": 23.91,
+          "end": 24.23
+        },
+        {
+          "text": "uno",
+          "start": 24.53,
+          "end": 24.75
+        },
+        {
+          "text": "su",
+          "start": 24.97,
+          "end": 25.07
+        },
+        {
+          "text": "uno",
+          "start": 25.43,
+          "end": 25.61
+        },
+        {
+          "text": "meno",
+          "start": 25.65,
+          "end": 25.83
+        },
+        {
+          "text": "beta",
+          "start": 25.89,
+          "end": 26.09
+        },
+        {
+          "text": "passi.",
+          "start": 26.13,
+          "end": 26.47
+        }
+      ]
+    },
+    {
+      "start": 27.631,
+      "end": 30.531,
+      "text": "Lungo il fondo della valle il gradiente punta sempre dalla stessa parte:",
+      "words": [
+        {
+          "text": "Lungo",
+          "start": 27.631,
+          "end": 27.831
+        },
+        {
+          "text": "il",
+          "start": 27.851,
+          "end": 27.911
+        },
+        {
+          "text": "fondo",
+          "start": 27.931,
+          "end": 28.111
+        },
+        {
+          "text": "della",
+          "start": 28.151,
+          "end": 28.311
+        },
+        {
+          "text": "valle",
+          "start": 28.351,
+          "end": 28.551
+        },
+        {
+          "text": "il",
+          "start": 28.591,
+          "end": 28.651
+        },
+        {
+          "text": "gradiente",
+          "start": 28.671,
+          "end": 29.071
+        },
+        {
+          "text": "punta",
+          "start": 29.091,
+          "end": 29.331
+        },
+        {
+          "text": "sempre",
+          "start": 29.391,
+          "end": 29.691
+        },
+        {
+          "text": "dalla",
+          "start": 29.731,
+          "end": 29.911
+        },
+        {
+          "text": "stessa",
+          "start": 29.931,
+          "end": 30.191
+        },
+        {
+          "text": "parte:",
+          "start": 30.231,
+          "end": 30.531
+        }
+      ]
+    },
+    {
+      "start": 30.951,
+      "end": 35.392,
+      "text": "le spinte si sommano, e la velocità arriva a uno su uno meno beta volte",
+      "words": [
+        {
+          "text": "le",
+          "start": 30.951,
+          "end": 31.011
+        },
+        {
+          "text": "spinte",
+          "start": 31.051,
+          "end": 31.311
+        },
+        {
+          "text": "si",
+          "start": 31.371,
+          "end": 31.451
+        },
+        {
+          "text": "sommano,",
+          "start": 31.511,
+          "end": 31.951
+        },
+        {
+          "text": "e",
+          "start": 32.372,
+          "end": 32.412
+        },
+        {
+          "text": "la",
+          "start": 32.492,
+          "end": 32.552
+        },
+        {
+          "text": "velocità",
+          "start": 32.592,
+          "end": 32.972
+        },
+        {
+          "text": "arriva",
+          "start": 33.012,
+          "end": 33.312
+        },
+        {
+          "text": "a",
+          "start": 33.352,
+          "end": 33.392
+        },
+        {
+          "text": "uno",
+          "start": 33.652,
+          "end": 33.872
+        },
+        {
+          "text": "su",
+          "start": 34.112,
+          "end": 34.212
+        },
+        {
+          "text": "uno",
+          "start": 34.492,
+          "end": 34.672
+        },
+        {
+          "text": "meno",
+          "start": 34.732,
+          "end": 34.892
+        },
+        {
+          "text": "beta",
+          "start": 34.952,
+          "end": 35.132
+        },
+        {
+          "text": "volte",
+          "start": 35.172,
+          "end": 35.392
+        }
+      ]
+    },
+    {
+      "start": 35.432,
+      "end": 35.992,
+      "text": "il gradiente.",
+      "words": [
+        {
+          "text": "il",
+          "start": 35.432,
+          "end": 35.492
+        },
+        {
+          "text": "gradiente.",
+          "start": 35.512,
+          "end": 35.992
+        }
+      ]
+    },
+    {
+      "start": 36.572,
+      "end": 38.773,
+      "text": "Con zero virgola nove, dieci volte più veloce.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 36.572,
+          "end": 36.692
+        },
+        {
+          "text": "zero",
+          "start": 36.752,
+          "end": 36.892
+        },
+        {
+          "text": "virgola",
+          "start": 36.932,
+          "end": 37.233
+        },
+        {
+          "text": "nove,",
+          "start": 37.273,
+          "end": 37.473
+        },
+        {
+          "text": "dieci",
+          "start": 37.833,
+          "end": 38.073
+        },
+        {
+          "text": "volte",
+          "start": 38.093,
+          "end": 38.293
+        },
+        {
+          "text": "più",
+          "start": 38.333,
+          "end": 38.413
+        },
+        {
+          "text": "veloce.",
+          "start": 38.453,
+          "end": 38.773
+        }
+      ]
+    },
+    {
+      "start": 39.793,
+      "end": 42.414,
+      "text": "Di traverso invece il gradiente cambia segno a ogni rimbalzo:",
+      "words": [
+        {
+          "text": "Di",
+          "start": 39.793,
+          "end": 39.853
+        },
+        {
+          "text": "traverso",
+          "start": 39.913,
+          "end": 40.253
+        },
+        {
+          "text": "invece",
+          "start": 40.293,
+          "end": 40.533
+        },
+        {
+          "text": "il",
+          "start": 40.553,
+          "end": 40.613
+        },
+        {
+          "text": "gradiente",
+          "start": 40.653,
+          "end": 41.053
+        },
+        {
+          "text": "cambia",
+          "start": 41.113,
+          "end": 41.333
+        },
+        {
+          "text": "segno",
+          "start": 41.393,
+          "end": 41.613
+        },
+        {
+          "text": "a",
+          "start": 41.653,
+          "end": 41.693
+        },
+        {
+          "text": "ogni",
+          "start": 41.713,
+          "end": 41.873
+        },
+        {
+          "text": "rimbalzo:",
+          "start": 41.913,
+          "end": 42.414
+        }
+      ]
+    },
+    {
+      "start": 42.854,
+      "end": 45.714,
+      "text": "i contributi si cancellano, e lo zigzag si spegne.",
+      "words": [
+        {
+          "text": "i",
+          "start": 42.854,
+          "end": 42.894
+        },
+        {
+          "text": "contributi",
+          "start": 42.934,
+          "end": 43.374
+        },
+        {
+          "text": "si",
+          "start": 43.434,
+          "end": 43.494
+        },
+        {
+          "text": "cancellano,",
+          "start": 43.554,
+          "end": 44.094
+        },
+        {
+          "text": "e",
+          "start": 44.474,
+          "end": 44.514
+        },
+        {
+          "text": "lo",
+          "start": 44.594,
+          "end": 44.674
+        },
+        {
+          "text": "zigzag",
+          "start": 44.754,
+          "end": 45.134
+        },
+        {
+          "text": "si",
+          "start": 45.214,
+          "end": 45.294
+        },
+        {
+          "text": "spegne.",
+          "start": 45.334,
+          "end": 45.714
+        }
+      ]
+    },
+    {
+      "start": 46.574,
+      "end": 50.075,
+      "text": "Una variante, di Nesterov, aggiunge un'occhiata in avanti:",
+      "words": [
+        {
+          "text": "Una",
+          "start": 46.574,
+          "end": 46.674
+        },
+        {
+          "text": "variante,",
+          "start": 46.714,
+          "end": 47.155
+        },
+        {
+          "text": "di",
+          "start": 47.535,
+          "end": 47.615
+        },
+        {
+          "text": "Nesterov,",
+          "start": 47.655,
+          "end": 48.195
+        },
+        {
+          "text": "aggiunge",
+          "start": 48.735,
+          "end": 49.055
+        },
+        {
+          "text": "un'occhiata",
+          "start": 49.135,
+          "end": 49.575
+        },
+        {
+          "text": "in",
+          "start": 49.615,
+          "end": 49.675
+        },
+        {
+          "text": "avanti:",
+          "start": 49.695,
+          "end": 50.075
+        }
+      ]
+    },
+    {
+      "start": 50.675,
+      "end": 52.676,
+      "text": "usa il gradiente più beta volte la velocità.",
+      "words": [
+        {
+          "text": "usa",
+          "start": 50.675,
+          "end": 50.815
+        },
+        {
+          "text": "il",
+          "start": 50.855,
+          "end": 50.915
+        },
+        {
+          "text": "gradiente",
+          "start": 50.935,
+          "end": 51.395
+        },
+        {
+          "text": "più",
+          "start": 51.455,
+          "end": 51.575
+        },
+        {
+          "text": "beta",
+          "start": 51.675,
+          "end": 51.895
+        },
+        {
+          "text": "volte",
+          "start": 51.935,
+          "end": 52.176
+        },
+        {
+          "text": "la",
+          "start": 52.236,
+          "end": 52.276
+        },
+        {
+          "text": "velocità.",
+          "start": 52.316,
+          "end": 52.676
+        }
+      ]
+    },
+    {
+      "start": 53.396,
+      "end": 54.356,
+      "text": "È quella che userà Muon.",
+      "words": [
+        {
+          "text": "È",
+          "start": 53.396,
+          "end": 53.436
+        },
+        {
+          "text": "quella",
+          "start": 53.476,
+          "end": 53.656
+        },
+        {
+          "text": "che",
+          "start": 53.696,
+          "end": 53.756
+        },
+        {
+          "text": "userà",
+          "start": 53.796,
+          "end": 54.016
+        },
+        {
+          "text": "Muon.",
+          "start": 54.056,
+          "end": 54.356
+        }
+      ]
+    }
+  ]
+}

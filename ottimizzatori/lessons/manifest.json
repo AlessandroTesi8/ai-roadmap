@@ -1,0 +1,67 @@
+{
+  "course": {
+    "title": "Ottimizzatori per il pretraining",
+    "code": "ottimizzatori",
+    "university": "Roadmap dell'AI",
+    "academic_year": "Nodo specializzato",
+    "professor": "Kingma & Ba, Loshchilov & Hutter, Keller Jordan, Fermion Research"
+  },
+  "parts": [
+    {
+      "id": "parte-1",
+      "label": "Parte I",
+      "title": "Dal gradiente ad Adam"
+    },
+    {
+      "id": "parte-2",
+      "label": "Parte II",
+      "title": "Oltre Adam"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "01-discesa-e-momentum",
+      "chapter": 1,
+      "part": "parte-1",
+      "icon": "curve",
+      "title": "Discesa del gradiente e momentum",
+      "summary": "Il passo di gradiente, il learning rate, la valle stretta, il rumore del minibatch, il momentum di Polyak e di Nesterov.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 5
+    },
+    {
+      "id": "02-adam-e-adamw",
+      "chapter": 2,
+      "part": "parte-1",
+      "icon": "bars",
+      "title": "Adam e AdamW",
+      "summary": "Un passo per ogni peso, le due medie mobili, la correzione del bias, la regione di fiducia, weight decay disaccoppiato.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 5
+    },
+    {
+      "id": "03-muon",
+      "chapter": 3,
+      "part": "parte-2",
+      "icon": "matrix",
+      "title": "Muon",
+      "summary": "Aggiornamenti quasi di rango basso, ortogonalizzazione, l'iterazione di Newton–Schulz, il costo, come si usa nei transformer.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 5
+    },
+    {
+      "id": "04-fermion",
+      "chapter": 4,
+      "part": "parte-2",
+      "icon": "flow",
+      "title": "Fermion: oltre il singolo strato",
+      "summary": "La gara modded-nanogpt, il muro fra rumore e media, il teletrasporto per simmetria, Eigen-SWA, come leggere il record.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 6
+    }
+  ]
+}

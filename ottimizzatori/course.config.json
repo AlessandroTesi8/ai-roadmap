@@ -1,0 +1,53 @@
+{
+  "slug": "ottimizzatori",
+  "title": "Ottimizzatori per il pretraining",
+  "subtitle": "Da SGD ad Adam, Muon e il record di Fermion",
+  "eyebrow": [
+    "Roadmap dell'AI",
+    "Ottimizzazione",
+    "Nodo specializzato"
+  ],
+  "language": "it",
+  "default_theme": "studio",
+  "tutor_avatar": {
+    "enabled": true,
+    "name": "Lia",
+    "spritesheet": "assets/lia-spritesheet.png",
+    "description": ""
+  },
+  "author": {
+    "name": "Alessandro Tesi",
+    "label_prefix": "Appunti di",
+    "github_username": "",
+    "avatar": ""
+  },
+  "professor": {
+    "name": "Kingma & Ba, Loshchilov & Hutter, Keller Jordan, Fermion Research",
+    "role": "Fonti",
+    "url": "",
+    "avatar": ""
+  },
+  "github": {
+    "repo": "",
+    "pages_url": "https://alessandrotesi8.github.io/ai-roadmap/ottimizzatori/",
+    "show_star_button": false,
+    "enable_issue_reporter": false
+  },
+  "noindex": true,
+  "search": {
+    "suggested_queries": [
+      "momentum",
+      "bias correction",
+      "weight decay",
+      "Newton-Schulz",
+      "teletrasporto",
+      "Eigen-SWA"
+    ]
+  },
+  "math_macros": {},
+  "exam": {
+    "note": "Qui trovi 6 domande a crocette senza correzione immediata, poi 3 esercizi numerici e 2 domande aperte.",
+    "mc": 6,
+    "num": 3
+  }
+}

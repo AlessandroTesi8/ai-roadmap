@@ -1,0 +1,1057 @@
+{
+  "duration": 73.51,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.92,
+      "text": "Prima idea: il teletrasporto.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 0.02,
+          "end": 0.22
+        },
+        {
+          "text": "idea:",
+          "start": 0.28,
+          "end": 0.5
+        },
+        {
+          "text": "il",
+          "start": 1.06,
+          "end": 1.16
+        },
+        {
+          "text": "teletrasporto.",
+          "start": 1.22,
+          "end": 1.92
+        }
+      ]
+    },
+    {
+      "start": 2.84,
+      "end": 7.641,
+      "text": "Prendi un neurone dell'MLP del transformer, con attivazione ReLU al quadrato.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 2.84,
+          "end": 3.12
+        },
+        {
+          "text": "un",
+          "start": 3.2,
+          "end": 3.28
+        },
+        {
+          "text": "neurone",
+          "start": 3.32,
+          "end": 3.821
+        },
+        {
+          "text": "dell'MLP",
+          "start": 3.981,
+          "end": 4.641
+        },
+        {
+          "text": "del",
+          "start": 4.861,
+          "end": 4.981
+        },
+        {
+          "text": "transformer,",
+          "start": 5.021,
+          "end": 5.621
+        },
+        {
+          "text": "con",
+          "start": 5.881,
+          "end": 5.981
+        },
+        {
+          "text": "attivazione",
+          "start": 6.001,
+          "end": 6.521
+        },
+        {
+          "text": "ReLU",
+          "start": 6.701,
+          "end": 6.941
+        },
+        {
+          "text": "al",
+          "start": 7.061,
+          "end": 7.161
+        },
+        {
+          "text": "quadrato.",
+          "start": 7.201,
+          "end": 7.641
+        }
+      ]
+    },
+    {
+      "start": 8.421,
+      "end": 11.162,
+      "text": "Entra con una riga di pesi, esce con una colonna.",
+      "words": [
+        {
+          "text": "Entra",
+          "start": 8.421,
+          "end": 8.641
+        },
+        {
+          "text": "con",
+          "start": 8.701,
+          "end": 8.801
+        },
+        {
+          "text": "una",
+          "start": 8.841,
+          "end": 8.941
+        },
+        {
+          "text": "riga",
+          "start": 9.001,
+          "end": 9.161
+        },
+        {
+          "text": "di",
+          "start": 9.201,
+          "end": 9.241
+        },
+        {
+          "text": "pesi,",
+          "start": 9.281,
+          "end": 9.561
+        },
+        {
+          "text": "esce",
+          "start": 10.041,
+          "end": 10.301
+        },
+        {
+          "text": "con",
+          "start": 10.461,
+          "end": 10.581
+        },
+        {
+          "text": "una",
+          "start": 10.621,
+          "end": 10.761
+        },
+        {
+          "text": "colonna.",
+          "start": 10.801,
+          "end": 11.162
+        }
+      ]
+    },
+    {
+      "start": 12.102,
+      "end": 14.702,
+      "text": "Moltiplica la riga di ingresso per un numero positivo c,",
+      "words": [
+        {
+          "text": "Moltiplica",
+          "start": 12.102,
+          "end": 12.622
+        },
+        {
+          "text": "la",
+          "start": 12.682,
+          "end": 12.742
+        },
+        {
+          "text": "riga",
+          "start": 12.762,
+          "end": 12.922
+        },
+        {
+          "text": "di",
+          "start": 12.962,
+          "end": 13.002
+        },
+        {
+          "text": "ingresso",
+          "start": 13.042,
+          "end": 13.482
+        },
+        {
+          "text": "per",
+          "start": 13.522,
+          "end": 13.642
+        },
+        {
+          "text": "un",
+          "start": 13.682,
+          "end": 13.742
+        },
+        {
+          "text": "numero",
+          "start": 13.822,
+          "end": 14.082
+        },
+        {
+          "text": "positivo",
+          "start": 14.122,
+          "end": 14.522
+        },
+        {
+          "text": "c,",
+          "start": 14.662,
+          "end": 14.702
+        }
+      ]
+    },
+    {
+      "start": 15.522,
+      "end": 17.942,
+      "text": "e dividi la colonna di uscita per c al quadrato.",
+      "words": [
+        {
+          "text": "e",
+          "start": 15.522,
+          "end": 15.562
+        },
+        {
+          "text": "dividi",
+          "start": 15.622,
+          "end": 15.882
+        },
+        {
+          "text": "la",
+          "start": 15.942,
+          "end": 16.002
+        },
+        {
+          "text": "colonna",
+          "start": 16.062,
+          "end": 16.362
+        },
+        {
+          "text": "di",
+          "start": 16.402,
+          "end": 16.442
+        },
+        {
+          "text": "uscita",
+          "start": 16.482,
+          "end": 16.842
+        },
+        {
+          "text": "per",
+          "start": 17.102,
+          "end": 17.242
+        },
+        {
+          "text": "c",
+          "start": 17.302,
+          "end": 17.342
+        },
+        {
+          "text": "al",
+          "start": 17.442,
+          "end": 17.502
+        },
+        {
+          "text": "quadrato.",
+          "start": 17.542,
+          "end": 17.942
+        }
+      ]
+    },
+    {
+      "start": 19.083,
+      "end": 23.363,
+      "text": "Dentro, l'attivazione viene moltiplicata per c, il quadrato per c al quadrato,",
+      "words": [
+        {
+          "text": "Dentro,",
+          "start": 19.083,
+          "end": 19.383
+        },
+        {
+          "text": "l'attivazione",
+          "start": 19.423,
+          "end": 19.943
+        },
+        {
+          "text": "viene",
+          "start": 19.983,
+          "end": 20.163
+        },
+        {
+          "text": "moltiplicata",
+          "start": 20.203,
+          "end": 20.763
+        },
+        {
+          "text": "per",
+          "start": 20.823,
+          "end": 20.943
+        },
+        {
+          "text": "c,",
+          "start": 21.003,
+          "end": 21.043
+        },
+        {
+          "text": "il",
+          "start": 21.083,
+          "end": 21.803
+        },
+        {
+          "text": "quadrato",
+          "start": 21.843,
+          "end": 22.323
+        },
+        {
+          "text": "per",
+          "start": 22.443,
+          "end": 22.583
+        },
+        {
+          "text": "c",
+          "start": 22.663,
+          "end": 22.703
+        },
+        {
+          "text": "al",
+          "start": 22.823,
+          "end": 22.903
+        },
+        {
+          "text": "quadrato,",
+          "start": 22.943,
+          "end": 23.363
+        }
+      ]
+    },
+    {
+      "start": 23.723,
+      "end": 25.323,
+      "text": "e l'uscita lo divide di nuovo.",
+      "words": [
+        {
+          "text": "e",
+          "start": 23.723,
+          "end": 23.763
+        },
+        {
+          "text": "l'uscita",
+          "start": 23.823,
+          "end": 24.243
+        },
+        {
+          "text": "lo",
+          "start": 24.523,
+          "end": 24.603
+        },
+        {
+          "text": "divide",
+          "start": 24.643,
+          "end": 24.923
+        },
+        {
+          "text": "di",
+          "start": 24.943,
+          "end": 25.003
+        },
+        {
+          "text": "nuovo.",
+          "start": 25.043,
+          "end": 25.323
+        }
+      ]
+    },
+    {
+      "start": 26.224,
+      "end": 28.804,
+      "text": "Il risultato è identico, su ogni ingresso possibile.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 26.224,
+          "end": 26.284
+        },
+        {
+          "text": "risultato",
+          "start": 26.304,
+          "end": 26.684
+        },
+        {
+          "text": "è",
+          "start": 26.804,
+          "end": 26.844
+        },
+        {
+          "text": "identico,",
+          "start": 26.904,
+          "end": 27.444
+        },
+        {
+          "text": "su",
+          "start": 27.664,
+          "end": 27.724
+        },
+        {
+          "text": "ogni",
+          "start": 27.804,
+          "end": 27.924
+        },
+        {
+          "text": "ingresso",
+          "start": 27.964,
+          "end": 28.304
+        },
+        {
+          "text": "possibile.",
+          "start": 28.324,
+          "end": 28.804
+        }
+      ]
+    },
+    {
+      "start": 29.384,
+      "end": 31.884,
+      "text": "La loss non si muove, fino all'ultima cifra.",
+      "words": [
+        {
+          "text": "La",
+          "start": 29.384,
+          "end": 29.464
+        },
+        {
+          "text": "loss",
+          "start": 29.504,
+          "end": 29.684
+        },
+        {
+          "text": "non",
+          "start": 29.844,
+          "end": 29.984
+        },
+        {
+          "text": "si",
+          "start": 30.084,
+          "end": 30.184
+        },
+        {
+          "text": "muove,",
+          "start": 30.244,
+          "end": 30.564
+        },
+        {
+          "text": "fino",
+          "start": 30.824,
+          "end": 31.044
+        },
+        {
+          "text": "all'ultima",
+          "start": 31.104,
+          "end": 31.544
+        },
+        {
+          "text": "cifra.",
+          "start": 31.604,
+          "end": 31.884
+        }
+      ]
+    },
+    {
+      "start": 32.744,
+      "end": 33.485,
+      "text": "Ma i gradienti sì:",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 32.744,
+          "end": 32.805
+        },
+        {
+          "text": "i",
+          "start": 32.885,
+          "end": 32.925
+        },
+        {
+          "text": "gradienti",
+          "start": 32.945,
+          "end": 33.325
+        },
+        {
+          "text": "sì:",
+          "start": 33.385,
+          "end": 33.485
+        }
+      ]
+    },
+    {
+      "start": 34.345,
+      "end": 35.825,
+      "text": "quello in ingresso si divide per c,",
+      "words": [
+        {
+          "text": "quello",
+          "start": 34.345,
+          "end": 34.545
+        },
+        {
+          "text": "in",
+          "start": 34.565,
+          "end": 34.625
+        },
+        {
+          "text": "ingresso",
+          "start": 34.645,
+          "end": 35.045
+        },
+        {
+          "text": "si",
+          "start": 35.105,
+          "end": 35.185
+        },
+        {
+          "text": "divide",
+          "start": 35.225,
+          "end": 35.505
+        },
+        {
+          "text": "per",
+          "start": 35.565,
+          "end": 35.685
+        },
+        {
+          "text": "c,",
+          "start": 35.785,
+          "end": 35.825
+        }
+      ]
+    },
+    {
+      "start": 36.525,
+      "end": 38.945,
+      "text": "quello in uscita si moltiplica per c al quadrato.",
+      "words": [
+        {
+          "text": "quello",
+          "start": 36.525,
+          "end": 36.745
+        },
+        {
+          "text": "in",
+          "start": 36.785,
+          "end": 36.865
+        },
+        {
+          "text": "uscita",
+          "start": 36.905,
+          "end": 37.185
+        },
+        {
+          "text": "si",
+          "start": 37.265,
+          "end": 37.345
+        },
+        {
+          "text": "moltiplica",
+          "start": 37.425,
+          "end": 38.125
+        },
+        {
+          "text": "per",
+          "start": 38.185,
+          "end": 38.305
+        },
+        {
+          "text": "c",
+          "start": 38.345,
+          "end": 38.385
+        },
+        {
+          "text": "al",
+          "start": 38.465,
+          "end": 38.525
+        },
+        {
+          "text": "quadrato.",
+          "start": 38.565,
+          "end": 38.945
+        }
+      ]
+    },
+    {
+      "start": 39.745,
+      "end": 41.606,
+      "text": "Il loro rapporto cambia come c al cubo:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 39.745,
+          "end": 39.805
+        },
+        {
+          "text": "loro",
+          "start": 39.845,
+          "end": 40.025
+        },
+        {
+          "text": "rapporto",
+          "start": 40.086,
+          "end": 40.446
+        },
+        {
+          "text": "cambia",
+          "start": 40.486,
+          "end": 40.746
+        },
+        {
+          "text": "come",
+          "start": 40.806,
+          "end": 40.986
+        },
+        {
+          "text": "c",
+          "start": 41.106,
+          "end": 41.146
+        },
+        {
+          "text": "al",
+          "start": 41.266,
+          "end": 41.346
+        },
+        {
+          "text": "cubo:",
+          "start": 41.406,
+          "end": 41.606
+        }
+      ]
+    },
+    {
+      "start": 42.286,
+      "end": 46.446,
+      "text": "con c uguale a uno virgola quindici, cambia del cinquantadue per cento.",
+      "words": [
+        {
+          "text": "con",
+          "start": 42.286,
+          "end": 42.446
+        },
+        {
+          "text": "c",
+          "start": 42.526,
+          "end": 42.566
+        },
+        {
+          "text": "uguale",
+          "start": 42.786,
+          "end": 43.046
+        },
+        {
+          "text": "a",
+          "start": 43.106,
+          "end": 43.146
+        },
+        {
+          "text": "uno",
+          "start": 43.226,
+          "end": 43.386
+        },
+        {
+          "text": "virgola",
+          "start": 43.446,
+          "end": 43.746
+        },
+        {
+          "text": "quindici,",
+          "start": 43.806,
+          "end": 44.266
+        },
+        {
+          "text": "cambia",
+          "start": 44.626,
+          "end": 44.886
+        },
+        {
+          "text": "del",
+          "start": 44.906,
+          "end": 45.046
+        },
+        {
+          "text": "cinquantadue",
+          "start": 45.126,
+          "end": 45.886
+        },
+        {
+          "text": "per",
+          "start": 45.906,
+          "end": 46.026
+        },
+        {
+          "text": "cento.",
+          "start": 46.106,
+          "end": 46.446
+        }
+      ]
+    },
+    {
+      "start": 47.347,
+      "end": 51.547,
+      "text": "Allora scegli c in modo che i due strati abbiano lo stesso gradiente relativo,",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 47.347,
+          "end": 47.607
+        },
+        {
+          "text": "scegli",
+          "start": 47.647,
+          "end": 47.947
+        },
+        {
+          "text": "c",
+          "start": 48.107,
+          "end": 48.147
+        },
+        {
+          "text": "in",
+          "start": 48.627,
+          "end": 48.687
+        },
+        {
+          "text": "modo",
+          "start": 48.727,
+          "end": 48.907
+        },
+        {
+          "text": "che",
+          "start": 48.967,
+          "end": 49.047
+        },
+        {
+          "text": "i",
+          "start": 49.087,
+          "end": 49.127
+        },
+        {
+          "text": "due",
+          "start": 49.127,
+          "end": 49.287
+        },
+        {
+          "text": "strati",
+          "start": 49.367,
+          "end": 49.687
+        },
+        {
+          "text": "abbiano",
+          "start": 49.727,
+          "end": 50.007
+        },
+        {
+          "text": "lo",
+          "start": 50.067,
+          "end": 50.127
+        },
+        {
+          "text": "stesso",
+          "start": 50.187,
+          "end": 50.587
+        },
+        {
+          "text": "gradiente",
+          "start": 50.667,
+          "end": 51.087
+        },
+        {
+          "text": "relativo,",
+          "start": 51.127,
+          "end": 51.547
+        }
+      ]
+    },
+    {
+      "start": 51.887,
+      "end": 53.267,
+      "text": "cioè gradiente diviso pesi.",
+      "words": [
+        {
+          "text": "cioè",
+          "start": 51.887,
+          "end": 52.027
+        },
+        {
+          "text": "gradiente",
+          "start": 52.107,
+          "end": 52.607
+        },
+        {
+          "text": "diviso",
+          "start": 52.667,
+          "end": 52.947
+        },
+        {
+          "text": "pesi.",
+          "start": 53.007,
+          "end": 53.267
+        }
+      ]
+    },
+    {
+      "start": 54.067,
+      "end": 55.728,
+      "text": "La formula ha una radice sesta,",
+      "words": [
+        {
+          "text": "La",
+          "start": 54.067,
+          "end": 54.127
+        },
+        {
+          "text": "formula",
+          "start": 54.167,
+          "end": 54.467
+        },
+        {
+          "text": "ha",
+          "start": 54.567,
+          "end": 54.628
+        },
+        {
+          "text": "una",
+          "start": 54.668,
+          "end": 54.788
+        },
+        {
+          "text": "radice",
+          "start": 54.848,
+          "end": 55.148
+        },
+        {
+          "text": "sesta,",
+          "start": 55.248,
+          "end": 55.728
+        }
+      ]
+    },
+    {
+      "start": 56.328,
+      "end": 58.408,
+      "text": "perché quel rapporto varia come c alla sesta.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 56.328,
+          "end": 56.528
+        },
+        {
+          "text": "quel",
+          "start": 56.568,
+          "end": 56.708
+        },
+        {
+          "text": "rapporto",
+          "start": 56.748,
+          "end": 57.048
+        },
+        {
+          "text": "varia",
+          "start": 57.088,
+          "end": 57.288
+        },
+        {
+          "text": "come",
+          "start": 57.348,
+          "end": 57.508
+        },
+        {
+          "text": "c",
+          "start": 57.608,
+          "end": 57.648
+        },
+        {
+          "text": "alla",
+          "start": 57.868,
+          "end": 58.028
+        },
+        {
+          "text": "sesta.",
+          "start": 58.088,
+          "end": 58.408
+        }
+      ]
+    },
+    {
+      "start": 59.408,
+      "end": 64.909,
+      "text": "Lo fanno su tutti i trentaseimilaottocentosessantaquattro neuroni, ogni venticinque passi,",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 59.408,
+          "end": 59.468
+        },
+        {
+          "text": "fanno",
+          "start": 59.508,
+          "end": 59.708
+        },
+        {
+          "text": "su",
+          "start": 59.768,
+          "end": 59.848
+        },
+        {
+          "text": "tutti",
+          "start": 59.988,
+          "end": 60.308
+        },
+        {
+          "text": "i",
+          "start": 60.368,
+          "end": 60.408
+        },
+        {
+          "text": "trentaseimilaottocentosessantaquattro",
+          "start": 60.408,
+          "end": 62.869
+        },
+        {
+          "text": "neuroni,",
+          "start": 62.909,
+          "end": 63.349
+        },
+        {
+          "text": "ogni",
+          "start": 63.829,
+          "end": 64.029
+        },
+        {
+          "text": "venticinque",
+          "start": 64.109,
+          "end": 64.569
+        },
+        {
+          "text": "passi,",
+          "start": 64.589,
+          "end": 64.909
+        }
+      ]
+    },
+    {
+      "start": 65.449,
+      "end": 69.53,
+      "text": "frenando il salto e spostando con i pesi anche le memorie dell'ottimizzatore.",
+      "words": [
+        {
+          "text": "frenando",
+          "start": 65.449,
+          "end": 65.849
+        },
+        {
+          "text": "il",
+          "start": 65.889,
+          "end": 65.949
+        },
+        {
+          "text": "salto",
+          "start": 66.009,
+          "end": 66.449
+        },
+        {
+          "text": "e",
+          "start": 66.669,
+          "end": 66.709
+        },
+        {
+          "text": "spostando",
+          "start": 66.749,
+          "end": 67.189
+        },
+        {
+          "text": "con",
+          "start": 67.289,
+          "end": 67.389
+        },
+        {
+          "text": "i",
+          "start": 67.409,
+          "end": 67.44900000000001
+        },
+        {
+          "text": "pesi",
+          "start": 67.469,
+          "end": 67.729
+        },
+        {
+          "text": "anche",
+          "start": 67.929,
+          "end": 68.189
+        },
+        {
+          "text": "le",
+          "start": 68.229,
+          "end": 68.289
+        },
+        {
+          "text": "memorie",
+          "start": 68.329,
+          "end": 68.709
+        },
+        {
+          "text": "dell'ottimizzatore.",
+          "start": 68.729,
+          "end": 69.53
+        }
+      ]
+    },
+    {
+      "start": 70.35,
+      "end": 73.01,
+      "text": "L'idea viene da Zhao e colleghi, nel ventidue.",
+      "words": [
+        {
+          "text": "L'idea",
+          "start": 70.35,
+          "end": 70.63
+        },
+        {
+          "text": "viene",
+          "start": 70.79,
+          "end": 70.99
+        },
+        {
+          "text": "da",
+          "start": 71.07,
+          "end": 71.13
+        },
+        {
+          "text": "Zhao",
+          "start": 71.27,
+          "end": 71.49
+        },
+        {
+          "text": "e",
+          "start": 71.63,
+          "end": 71.67
+        },
+        {
+          "text": "colleghi,",
+          "start": 71.73,
+          "end": 72.15
+        },
+        {
+          "text": "nel",
+          "start": 72.51,
+          "end": 72.61
+        },
+        {
+          "text": "ventidue.",
+          "start": 72.65,
+          "end": 73.01
+        }
+      ]
+    }
+  ]
+}

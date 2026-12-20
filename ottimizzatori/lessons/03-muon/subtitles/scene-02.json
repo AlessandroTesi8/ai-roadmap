@@ -1,0 +1,901 @@
+{
+  "duration": 62.976,
+  "segments": [
+    {
+      "start": 1.346,
+      "end": 2.926,
+      "text": "Diamo un nome preciso all'operazione.",
+      "words": [
+        {
+          "text": "Diamo",
+          "start": 1.346,
+          "end": 1.546
+        },
+        {
+          "text": "un",
+          "start": 1.606,
+          "end": 1.686
+        },
+        {
+          "text": "nome",
+          "start": 1.726,
+          "end": 1.886
+        },
+        {
+          "text": "preciso",
+          "start": 1.906,
+          "end": 2.226
+        },
+        {
+          "text": "all'operazione.",
+          "start": 2.226,
+          "end": 2.926
+        }
+      ]
+    },
+    {
+      "start": 3.726,
+      "end": 7.807,
+      "text": "Ortogonalizzare G vuol dire trovare la matrice semi-ortogonale più vicina a G,",
+      "words": [
+        {
+          "text": "Ortogonalizzare",
+          "start": 3.726,
+          "end": 4.466
+        },
+        {
+          "text": "G",
+          "start": 4.546,
+          "end": 4.586
+        },
+        {
+          "text": "vuol",
+          "start": 4.966,
+          "end": 5.086
+        },
+        {
+          "text": "dire",
+          "start": 5.126,
+          "end": 5.266
+        },
+        {
+          "text": "trovare",
+          "start": 5.286,
+          "end": 5.546
+        },
+        {
+          "text": "la",
+          "start": 5.606,
+          "end": 5.647
+        },
+        {
+          "text": "matrice",
+          "start": 5.667,
+          "end": 6.007
+        },
+        {
+          "text": "semi-ortogonale",
+          "start": 6.147,
+          "end": 6.987
+        },
+        {
+          "text": "più",
+          "start": 7.067,
+          "end": 7.187
+        },
+        {
+          "text": "vicina",
+          "start": 7.247,
+          "end": 7.587
+        },
+        {
+          "text": "a",
+          "start": 7.627,
+          "end": 7.667
+        },
+        {
+          "text": "G,",
+          "start": 7.767,
+          "end": 7.807
+        }
+      ]
+    },
+    {
+      "start": 8.307,
+      "end": 9.327,
+      "text": "in norma di Frobenius.",
+      "words": [
+        {
+          "text": "in",
+          "start": 8.307,
+          "end": 8.367
+        },
+        {
+          "text": "norma",
+          "start": 8.427,
+          "end": 8.627
+        },
+        {
+          "text": "di",
+          "start": 8.667,
+          "end": 8.727
+        },
+        {
+          "text": "Frobenius.",
+          "start": 8.767,
+          "end": 9.327
+        }
+      ]
+    },
+    {
+      "start": 10.167,
+      "end": 12.988,
+      "text": "Semi-ortogonale significa che le sue righe, o le sue colonne,",
+      "words": [
+        {
+          "text": "Semi-ortogonale",
+          "start": 10.167,
+          "end": 10.867
+        },
+        {
+          "text": "significa",
+          "start": 10.967,
+          "end": 11.367
+        },
+        {
+          "text": "che",
+          "start": 11.427,
+          "end": 11.507
+        },
+        {
+          "text": "le",
+          "start": 11.527,
+          "end": 11.587
+        },
+        {
+          "text": "sue",
+          "start": 11.628,
+          "end": 11.748
+        },
+        {
+          "text": "righe,",
+          "start": 11.788,
+          "end": 12.048
+        },
+        {
+          "text": "o",
+          "start": 12.248,
+          "end": 12.288
+        },
+        {
+          "text": "le",
+          "start": 12.368,
+          "end": 12.428
+        },
+        {
+          "text": "sue",
+          "start": 12.448,
+          "end": 12.568
+        },
+        {
+          "text": "colonne,",
+          "start": 12.588,
+          "end": 12.988
+        }
+      ]
+    },
+    {
+      "start": 13.368,
+      "end": 16.268,
+      "text": "sono vettori di lunghezza uno e perpendicolari fra loro.",
+      "words": [
+        {
+          "text": "sono",
+          "start": 13.368,
+          "end": 13.548
+        },
+        {
+          "text": "vettori",
+          "start": 13.608,
+          "end": 13.968
+        },
+        {
+          "text": "di",
+          "start": 14.008,
+          "end": 14.068
+        },
+        {
+          "text": "lunghezza",
+          "start": 14.108,
+          "end": 14.488
+        },
+        {
+          "text": "uno",
+          "start": 14.668,
+          "end": 14.888
+        },
+        {
+          "text": "e",
+          "start": 15.108,
+          "end": 15.148
+        },
+        {
+          "text": "perpendicolari",
+          "start": 15.188,
+          "end": 15.828
+        },
+        {
+          "text": "fra",
+          "start": 15.848,
+          "end": 15.968
+        },
+        {
+          "text": "loro.",
+          "start": 16.048,
+          "end": 16.268
+        }
+      ]
+    },
+    {
+      "start": 17.709,
+      "end": 19.709,
+      "text": "La risposta è proprio U per V trasposto.",
+      "words": [
+        {
+          "text": "La",
+          "start": 17.709,
+          "end": 17.769
+        },
+        {
+          "text": "risposta",
+          "start": 17.809,
+          "end": 18.149
+        },
+        {
+          "text": "è",
+          "start": 18.189,
+          "end": 18.229
+        },
+        {
+          "text": "proprio",
+          "start": 18.229,
+          "end": 18.449
+        },
+        {
+          "text": "U",
+          "start": 18.649,
+          "end": 18.689
+        },
+        {
+          "text": "per",
+          "start": 18.889,
+          "end": 19.009
+        },
+        {
+          "text": "V",
+          "start": 19.069,
+          "end": 19.109
+        },
+        {
+          "text": "trasposto.",
+          "start": 19.209,
+          "end": 19.709
+        }
+      ]
+    },
+    {
+      "start": 20.849,
+      "end": 23.71,
+      "text": "C'è un legame elegante con un ottimizzatore più vecchio,",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 20.849,
+          "end": 20.949
+        },
+        {
+          "text": "un",
+          "start": 20.989,
+          "end": 21.029
+        },
+        {
+          "text": "legame",
+          "start": 21.049,
+          "end": 21.329
+        },
+        {
+          "text": "elegante",
+          "start": 21.449,
+          "end": 22.069
+        },
+        {
+          "text": "con",
+          "start": 22.329,
+          "end": 22.469
+        },
+        {
+          "text": "un",
+          "start": 22.489,
+          "end": 22.569
+        },
+        {
+          "text": "ottimizzatore",
+          "start": 22.609,
+          "end": 23.169
+        },
+        {
+          "text": "più",
+          "start": 23.209,
+          "end": 23.289
+        },
+        {
+          "text": "vecchio,",
+          "start": 23.369,
+          "end": 23.71
+        }
+      ]
+    },
+    {
+      "start": 23.91,
+      "end": 24.33,
+      "text": "Shampoo.",
+      "words": [
+        {
+          "text": "Shampoo.",
+          "start": 23.91,
+          "end": 24.33
+        }
+      ]
+    },
+    {
+      "start": 25.03,
+      "end": 28.55,
+      "text": "Se togli a Shampoo l'accumulo nel tempo, il suo aggiornamento diventa G,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 25.03,
+          "end": 25.09
+        },
+        {
+          "text": "togli",
+          "start": 25.13,
+          "end": 25.31
+        },
+        {
+          "text": "a",
+          "start": 25.35,
+          "end": 25.39
+        },
+        {
+          "text": "Shampoo",
+          "start": 25.39,
+          "end": 25.69
+        },
+        {
+          "text": "l'accumulo",
+          "start": 25.71,
+          "end": 26.09
+        },
+        {
+          "text": "nel",
+          "start": 26.13,
+          "end": 26.25
+        },
+        {
+          "text": "tempo,",
+          "start": 26.31,
+          "end": 26.63
+        },
+        {
+          "text": "il",
+          "start": 27.11,
+          "end": 27.19
+        },
+        {
+          "text": "suo",
+          "start": 27.23,
+          "end": 27.31
+        },
+        {
+          "text": "aggiornamento",
+          "start": 27.33,
+          "end": 27.83
+        },
+        {
+          "text": "diventa",
+          "start": 27.87,
+          "end": 28.23
+        },
+        {
+          "text": "G,",
+          "start": 28.51,
+          "end": 28.55
+        }
+      ]
+    },
+    {
+      "start": 29.01,
+      "end": 33.071,
+      "text": "moltiplicato a sinistra e a destra per due radici quarte inverse.",
+      "words": [
+        {
+          "text": "moltiplicato",
+          "start": 29.01,
+          "end": 29.57
+        },
+        {
+          "text": "a",
+          "start": 29.611,
+          "end": 29.651
+        },
+        {
+          "text": "sinistra",
+          "start": 29.751,
+          "end": 30.251
+        },
+        {
+          "text": "e",
+          "start": 30.471,
+          "end": 30.511
+        },
+        {
+          "text": "a",
+          "start": 30.611,
+          "end": 30.651
+        },
+        {
+          "text": "destra",
+          "start": 30.751,
+          "end": 31.191
+        },
+        {
+          "text": "per",
+          "start": 31.411,
+          "end": 31.551
+        },
+        {
+          "text": "due",
+          "start": 31.631,
+          "end": 31.831
+        },
+        {
+          "text": "radici",
+          "start": 31.931,
+          "end": 32.231
+        },
+        {
+          "text": "quarte",
+          "start": 32.291,
+          "end": 32.571
+        },
+        {
+          "text": "inverse.",
+          "start": 32.611,
+          "end": 33.071
+        }
+      ]
+    },
+    {
+      "start": 33.951,
+      "end": 37.812,
+      "text": "Fai i conti con la decomposizione, e viene di nuovo U per V trasposto.",
+      "words": [
+        {
+          "text": "Fai",
+          "start": 33.951,
+          "end": 34.051
+        },
+        {
+          "text": "i",
+          "start": 34.071,
+          "end": 34.111
+        },
+        {
+          "text": "conti",
+          "start": 34.131,
+          "end": 34.351
+        },
+        {
+          "text": "con",
+          "start": 34.391,
+          "end": 34.471
+        },
+        {
+          "text": "la",
+          "start": 34.511,
+          "end": 34.571
+        },
+        {
+          "text": "decomposizione,",
+          "start": 34.591,
+          "end": 35.351
+        },
+        {
+          "text": "e",
+          "start": 35.592,
+          "end": 35.632
+        },
+        {
+          "text": "viene",
+          "start": 35.732,
+          "end": 35.932
+        },
+        {
+          "text": "di",
+          "start": 35.992,
+          "end": 36.072
+        },
+        {
+          "text": "nuovo",
+          "start": 36.132,
+          "end": 36.512
+        },
+        {
+          "text": "U",
+          "start": 36.752,
+          "end": 36.792
+        },
+        {
+          "text": "per",
+          "start": 36.972,
+          "end": 37.092
+        },
+        {
+          "text": "V",
+          "start": 37.132,
+          "end": 37.172
+        },
+        {
+          "text": "trasposto.",
+          "start": 37.272,
+          "end": 37.812
+        }
+      ]
+    },
+    {
+      "start": 38.512,
+      "end": 40.972,
+      "text": "Muon si può leggere come uno Shampoo senza memoria,",
+      "words": [
+        {
+          "text": "Muon",
+          "start": 38.512,
+          "end": 38.752
+        },
+        {
+          "text": "si",
+          "start": 38.912,
+          "end": 38.972
+        },
+        {
+          "text": "può",
+          "start": 39.032,
+          "end": 39.112
+        },
+        {
+          "text": "leggere",
+          "start": 39.192,
+          "end": 39.472
+        },
+        {
+          "text": "come",
+          "start": 39.492,
+          "end": 39.652
+        },
+        {
+          "text": "uno",
+          "start": 39.712,
+          "end": 39.812
+        },
+        {
+          "text": "Shampoo",
+          "start": 39.872,
+          "end": 40.292
+        },
+        {
+          "text": "senza",
+          "start": 40.292,
+          "end": 40.532
+        },
+        {
+          "text": "memoria,",
+          "start": 40.592,
+          "end": 40.972
+        }
+      ]
+    },
+    {
+      "start": 41.212,
+      "end": 42.273,
+      "text": "più il momentum.",
+      "words": [
+        {
+          "text": "più",
+          "start": 41.212,
+          "end": 41.352
+        },
+        {
+          "text": "il",
+          "start": 41.673,
+          "end": 41.753
+        },
+        {
+          "text": "momentum.",
+          "start": 41.793,
+          "end": 42.273
+        }
+      ]
+    },
+    {
+      "start": 43.633,
+      "end": 44.813,
+      "text": "Come calcolarlo in fretta?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 43.633,
+          "end": 43.793
+        },
+        {
+          "text": "calcolarlo",
+          "start": 43.833,
+          "end": 44.393
+        },
+        {
+          "text": "in",
+          "start": 44.433,
+          "end": 44.473
+        },
+        {
+          "text": "fretta?",
+          "start": 44.513,
+          "end": 44.813
+        }
+      ]
+    },
+    {
+      "start": 45.753,
+      "end": 49.954,
+      "text": "La decomposizione ai valori singolari esatta è troppo lenta per farla a ogni passo.",
+      "words": [
+        {
+          "text": "La",
+          "start": 45.753,
+          "end": 45.813
+        },
+        {
+          "text": "decomposizione",
+          "start": 45.853,
+          "end": 46.493
+        },
+        {
+          "text": "ai",
+          "start": 46.513,
+          "end": 46.553
+        },
+        {
+          "text": "valori",
+          "start": 46.573,
+          "end": 46.813
+        },
+        {
+          "text": "singolari",
+          "start": 46.853,
+          "end": 47.273
+        },
+        {
+          "text": "esatta",
+          "start": 47.333,
+          "end": 47.654
+        },
+        {
+          "text": "è",
+          "start": 47.814,
+          "end": 47.854
+        },
+        {
+          "text": "troppo",
+          "start": 47.954,
+          "end": 48.294
+        },
+        {
+          "text": "lenta",
+          "start": 48.354,
+          "end": 48.714
+        },
+        {
+          "text": "per",
+          "start": 48.994,
+          "end": 49.094
+        },
+        {
+          "text": "farla",
+          "start": 49.134,
+          "end": 49.354
+        },
+        {
+          "text": "a",
+          "start": 49.374,
+          "end": 49.414
+        },
+        {
+          "text": "ogni",
+          "start": 49.414,
+          "end": 49.574
+        },
+        {
+          "text": "passo.",
+          "start": 49.614,
+          "end": 49.954
+        }
+      ]
+    },
+    {
+      "start": 50.714,
+      "end": 56.295,
+      "text": "L'iterazione di Newton accoppiata, usata da Shampoo, è instabile se non lavori in float trentadue.",
+      "words": [
+        {
+          "text": "L'iterazione",
+          "start": 50.714,
+          "end": 51.234
+        },
+        {
+          "text": "di",
+          "start": 51.274,
+          "end": 51.334
+        },
+        {
+          "text": "Newton",
+          "start": 51.394,
+          "end": 51.654
+        },
+        {
+          "text": "accoppiata,",
+          "start": 51.694,
+          "end": 52.314
+        },
+        {
+          "text": "usata",
+          "start": 52.654,
+          "end": 52.894
+        },
+        {
+          "text": "da",
+          "start": 52.934,
+          "end": 52.994
+        },
+        {
+          "text": "Shampoo,",
+          "start": 53.054,
+          "end": 53.955
+        },
+        {
+          "text": "è",
+          "start": 53.955,
+          "end": 53.995
+        },
+        {
+          "text": "instabile",
+          "start": 54.115,
+          "end": 54.755
+        },
+        {
+          "text": "se",
+          "start": 54.895,
+          "end": 54.955
+        },
+        {
+          "text": "non",
+          "start": 55.015,
+          "end": 55.115
+        },
+        {
+          "text": "lavori",
+          "start": 55.135,
+          "end": 55.375
+        },
+        {
+          "text": "in",
+          "start": 55.415,
+          "end": 55.475
+        },
+        {
+          "text": "float",
+          "start": 55.515,
+          "end": 55.675
+        },
+        {
+          "text": "trentadue.",
+          "start": 55.695,
+          "end": 56.295
+        }
+      ]
+    },
+    {
+      "start": 57.115,
+      "end": 60.696,
+      "text": "L'iterazione di Newton–Schulz invece regge anche in bfloat sedici.",
+      "words": [
+        {
+          "text": "L'iterazione",
+          "start": 57.115,
+          "end": 57.595
+        },
+        {
+          "text": "di",
+          "start": 57.635,
+          "end": 57.695
+        },
+        {
+          "text": "Newton–Schulz",
+          "start": 57.735,
+          "end": 58.375
+        },
+        {
+          "text": "invece",
+          "start": 58.655,
+          "end": 58.955
+        },
+        {
+          "text": "regge",
+          "start": 59.055,
+          "end": 59.335
+        },
+        {
+          "text": "anche",
+          "start": 59.535,
+          "end": 59.736
+        },
+        {
+          "text": "in",
+          "start": 59.796,
+          "end": 59.836
+        },
+        {
+          "text": "bfloat",
+          "start": 59.876,
+          "end": 60.236
+        },
+        {
+          "text": "sedici.",
+          "start": 60.336,
+          "end": 60.696
+        }
+      ]
+    },
+    {
+      "start": 61.656,
+      "end": 62.476,
+      "text": "È la scelta di Muon.",
+      "words": [
+        {
+          "text": "È",
+          "start": 61.656,
+          "end": 61.696
+        },
+        {
+          "text": "la",
+          "start": 61.756,
+          "end": 61.816
+        },
+        {
+          "text": "scelta",
+          "start": 61.836,
+          "end": 62.096
+        },
+        {
+          "text": "di",
+          "start": 62.136,
+          "end": 62.196
+        },
+        {
+          "text": "Muon.",
+          "start": 62.236,
+          "end": 62.476
+        }
+      ]
+    }
+  ]
+}
