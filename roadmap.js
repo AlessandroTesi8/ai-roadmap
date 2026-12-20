@@ -190,10 +190,11 @@ function openDrawer(id, partId) {
   let html = `<h2>${esc(node.title)}</h2>
     <p class="count">(${pr.seen} / ${pr.total} scene)</p>
     <p class="lead">${esc(course.university || "")}${course.professor ? ` · ${esc(course.professor)}` : ""} · circa ${Math.round(min / 6) / 10} ore</p>
+    ${node.external ? `<p class="lead">${esc(node.external)}</p>` : ""}
     <div class="actions">
-      <a class="btn" href="${esc(base)}">Apri il corso</a>
+      <a class="btn" href="${esc(base)}">Apri il corso</a>${node.external ? "" : `
       <a class="ghost" href="${esc(base)}ripasso.html">Ripasso</a>
-      <a class="ghost" href="${esc(base)}ripasso.html#laboratori">Laboratori</a>
+      <a class="ghost" href="${esc(base)}ripasso.html#laboratori">Laboratori</a>`}
     </div>`;
   for (const p of c.manifest.parts) {
     const lessons = c.manifest.lessons.filter((l) => l.part === p.id);
@@ -328,7 +329,7 @@ async function main() {
 
   await Promise.all(state.nodes.filter((n) => n.kind === "corso").map(async (n) => {
     try {
-      const [manifest, config] = await Promise.all([loadJSON(`${n.path}lessons/manifest.json`), loadJSON(`${n.path}course.config.json`)]);
+      const [manifest, config] = await Promise.all([loadJSON(`${n.path}lessons/manifest.json`), loadJSON(`${n.path}course.config.json`).catch(() => ({}))]);
       const slug = String(config.slug || manifest.course?.code || n.id).replace(/[^a-z0-9_-]+/gi, "_").toLowerCase();
       state.courses.set(n.id, { manifest, config, slug });
     } catch (err) {
