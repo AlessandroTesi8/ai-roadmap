@@ -37,6 +37,8 @@ export async function loadCourseConfig(assetRoot = ".") {
         tts: { ...DEFAULT_CONFIG.tts, ...(raw.tts || {}) },
         math_macros: { ...(raw.math_macros || {}) }
       };
+      const prof = document.getElementById("course-prof");
+      if (prof && cachedConfig.professor.name) prof.textContent = `${cachedConfig.professor.role === "Fonti" ? "su" : "sul corso di"} ${cachedConfig.professor.name}`;
       return cachedConfig;
     }
   } catch {

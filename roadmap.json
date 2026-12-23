@@ -28,6 +28,14 @@
       "summary": "Dagli n-grammi ai transformer, agli LLM e ai modelli ricorrenti."
     },
     {
+      "id": "dm",
+      "title": "Data Mining",
+      "kind": "corso",
+      "path": "dm/",
+      "requires": [],
+      "summary": "Dati, clustering, pattern, serie e reti, classificazione, privacy e spiegabilità."
+    },
+    {
       "id": "ottimizzatori",
       "title": "Ottimizzatori",
       "kind": "corso",
