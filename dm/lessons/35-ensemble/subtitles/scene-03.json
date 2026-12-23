@@ -1,0 +1,810 @@
+{
+  "duration": 57.185,
+  "segments": [
+    {
+      "start": 0.382,
+      "end": 3.522,
+      "text": "Secondo modo: imparare dagli errori degli altri.",
+      "words": [
+        {
+          "text": "Secondo",
+          "start": 0.382,
+          "end": 0.721
+        },
+        {
+          "text": "modo:",
+          "start": 0.781,
+          "end": 1.001
+        },
+        {
+          "text": "imparare",
+          "start": 1.561,
+          "end": 2.221
+        },
+        {
+          "text": "dagli",
+          "start": 2.401,
+          "end": 2.621
+        },
+        {
+          "text": "errori",
+          "start": 2.681,
+          "end": 2.962
+        },
+        {
+          "text": "degli",
+          "start": 3.001,
+          "end": 3.181
+        },
+        {
+          "text": "altri.",
+          "start": 3.221,
+          "end": 3.522
+        }
+      ]
+    },
+    {
+      "start": 4.102,
+      "end": 5.882,
+      "text": "Non in parallelo, ma in fila.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 4.102,
+          "end": 4.242
+        },
+        {
+          "text": "in",
+          "start": 4.261,
+          "end": 4.341
+        },
+        {
+          "text": "parallelo,",
+          "start": 4.361,
+          "end": 4.802
+        },
+        {
+          "text": "ma",
+          "start": 4.981,
+          "end": 5.061
+        },
+        {
+          "text": "in",
+          "start": 5.421,
+          "end": 5.522
+        },
+        {
+          "text": "fila.",
+          "start": 5.621,
+          "end": 5.882
+        }
+      ]
+    },
+    {
+      "start": 6.703,
+      "end": 7.942,
+      "text": "Ogni record ha un peso.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 6.703,
+          "end": 6.862
+        },
+        {
+          "text": "record",
+          "start": 6.942,
+          "end": 7.323
+        },
+        {
+          "text": "ha",
+          "start": 7.483,
+          "end": 7.543
+        },
+        {
+          "text": "un",
+          "start": 7.602,
+          "end": 7.662
+        },
+        {
+          "text": "peso.",
+          "start": 7.683,
+          "end": 7.942
+        }
+      ]
+    },
+    {
+      "start": 8.302,
+      "end": 9.362,
+      "text": "All'inizio sono uguali.",
+      "words": [
+        {
+          "text": "All'inizio",
+          "start": 8.302,
+          "end": 8.763
+        },
+        {
+          "text": "sono",
+          "start": 8.882,
+          "end": 9.043
+        },
+        {
+          "text": "uguali.",
+          "start": 9.082,
+          "end": 9.362
+        }
+      ]
+    },
+    {
+      "start": 10.142,
+      "end": 14.242,
+      "text": "Addestri un modello, guardi l'errore pesato, e da quello calcoli alfa:",
+      "words": [
+        {
+          "text": "Addestri",
+          "start": 10.142,
+          "end": 10.522
+        },
+        {
+          "text": "un",
+          "start": 10.562,
+          "end": 10.623
+        },
+        {
+          "text": "modello,",
+          "start": 10.642,
+          "end": 11.062
+        },
+        {
+          "text": "guardi",
+          "start": 11.483,
+          "end": 11.742
+        },
+        {
+          "text": "l'errore",
+          "start": 11.823,
+          "end": 12.162
+        },
+        {
+          "text": "pesato,",
+          "start": 12.203,
+          "end": 12.582
+        },
+        {
+          "text": "e",
+          "start": 13.002,
+          "end": 13.043
+        },
+        {
+          "text": "da",
+          "start": 13.082,
+          "end": 13.123
+        },
+        {
+          "text": "quello",
+          "start": 13.183,
+          "end": 13.362
+        },
+        {
+          "text": "calcoli",
+          "start": 13.382,
+          "end": 13.742
+        },
+        {
+          "text": "alfa:",
+          "start": 13.922,
+          "end": 14.242
+        }
+      ]
+    },
+    {
+      "start": 14.742,
+      "end": 15.763,
+      "text": "quanto conta il suo voto.",
+      "words": [
+        {
+          "text": "quanto",
+          "start": 14.742,
+          "end": 15.043
+        },
+        {
+          "text": "conta",
+          "start": 15.082,
+          "end": 15.323
+        },
+        {
+          "text": "il",
+          "start": 15.343,
+          "end": 15.403
+        },
+        {
+          "text": "suo",
+          "start": 15.422,
+          "end": 15.522
+        },
+        {
+          "text": "voto.",
+          "start": 15.543,
+          "end": 15.763
+        }
+      ]
+    },
+    {
+      "start": 16.683,
+      "end": 20.142,
+      "text": "Poi alzi il peso dei record sbagliati e abbassi quello dei giusti.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 16.683,
+          "end": 16.862
+        },
+        {
+          "text": "alzi",
+          "start": 17.062,
+          "end": 17.302
+        },
+        {
+          "text": "il",
+          "start": 17.343,
+          "end": 17.403
+        },
+        {
+          "text": "peso",
+          "start": 17.462,
+          "end": 17.683
+        },
+        {
+          "text": "dei",
+          "start": 17.722,
+          "end": 17.843
+        },
+        {
+          "text": "record",
+          "start": 17.903,
+          "end": 18.203
+        },
+        {
+          "text": "sbagliati",
+          "start": 18.242,
+          "end": 18.823
+        },
+        {
+          "text": "e",
+          "start": 19.022,
+          "end": 19.062
+        },
+        {
+          "text": "abbassi",
+          "start": 19.082,
+          "end": 19.422
+        },
+        {
+          "text": "quello",
+          "start": 19.462,
+          "end": 19.662
+        },
+        {
+          "text": "dei",
+          "start": 19.703,
+          "end": 19.802
+        },
+        {
+          "text": "giusti.",
+          "start": 19.823,
+          "end": 20.142
+        }
+      ]
+    },
+    {
+      "start": 20.883,
+      "end": 22.803,
+      "text": "Il modello successivo dovrà occuparsene.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 20.883,
+          "end": 20.963
+        },
+        {
+          "text": "modello",
+          "start": 21.004,
+          "end": 21.303
+        },
+        {
+          "text": "successivo",
+          "start": 21.364,
+          "end": 21.903
+        },
+        {
+          "text": "dovrà",
+          "start": 22.043,
+          "end": 22.224
+        },
+        {
+          "text": "occuparsene.",
+          "start": 22.263,
+          "end": 22.803
+        }
+      ]
+    },
+    {
+      "start": 23.963,
+      "end": 25.644,
+      "text": "Dieci record, tre sbagliati.",
+      "words": [
+        {
+          "text": "Dieci",
+          "start": 23.963,
+          "end": 24.243
+        },
+        {
+          "text": "record,",
+          "start": 24.303,
+          "end": 24.644
+        },
+        {
+          "text": "tre",
+          "start": 25.023,
+          "end": 25.144
+        },
+        {
+          "text": "sbagliati.",
+          "start": 25.204,
+          "end": 25.644
+        }
+      ]
+    },
+    {
+      "start": 26.084,
+      "end": 27.224,
+      "text": "Errore zero e tre,",
+      "words": [
+        {
+          "text": "Errore",
+          "start": 26.084,
+          "end": 26.463
+        },
+        {
+          "text": "zero",
+          "start": 26.763,
+          "end": 26.983
+        },
+        {
+          "text": "e",
+          "start": 27.004,
+          "end": 27.044
+        },
+        {
+          "text": "tre,",
+          "start": 27.103,
+          "end": 27.224
+        }
+      ]
+    },
+    {
+      "start": 27.784,
+      "end": 29.183,
+      "text": "alfa zero quarantadue.",
+      "words": [
+        {
+          "text": "alfa",
+          "start": 27.784,
+          "end": 28.084
+        },
+        {
+          "text": "zero",
+          "start": 28.463,
+          "end": 28.644
+        },
+        {
+          "text": "quarantadue.",
+          "start": 28.683,
+          "end": 29.183
+        }
+      ]
+    },
+    {
+      "start": 29.983,
+      "end": 35.004,
+      "text": "I tre sbagliati salgono a zero diciassette ciascuno: insieme fanno metà del peso totale.",
+      "words": [
+        {
+          "text": "I",
+          "start": 29.983,
+          "end": 30.023
+        },
+        {
+          "text": "tre",
+          "start": 30.084,
+          "end": 30.183
+        },
+        {
+          "text": "sbagliati",
+          "start": 30.243,
+          "end": 30.784
+        },
+        {
+          "text": "salgono",
+          "start": 30.843,
+          "end": 31.163
+        },
+        {
+          "text": "a",
+          "start": 31.243,
+          "end": 31.284
+        },
+        {
+          "text": "zero",
+          "start": 31.403,
+          "end": 31.603
+        },
+        {
+          "text": "diciassette",
+          "start": 31.644,
+          "end": 32.084
+        },
+        {
+          "text": "ciascuno:",
+          "start": 32.123,
+          "end": 32.564
+        },
+        {
+          "text": "insieme",
+          "start": 33.043,
+          "end": 33.564
+        },
+        {
+          "text": "fanno",
+          "start": 33.683,
+          "end": 33.924
+        },
+        {
+          "text": "metà",
+          "start": 34.004,
+          "end": 34.224
+        },
+        {
+          "text": "del",
+          "start": 34.284,
+          "end": 34.403
+        },
+        {
+          "text": "peso",
+          "start": 34.444,
+          "end": 34.623
+        },
+        {
+          "text": "totale.",
+          "start": 34.663,
+          "end": 35.004
+        }
+      ]
+    },
+    {
+      "start": 35.624,
+      "end": 38.124,
+      "text": "È una proprietà generale, e un ottimo controllo.",
+      "words": [
+        {
+          "text": "È",
+          "start": 35.624,
+          "end": 35.665
+        },
+        {
+          "text": "una",
+          "start": 35.704,
+          "end": 35.805
+        },
+        {
+          "text": "proprietà",
+          "start": 35.864,
+          "end": 36.245
+        },
+        {
+          "text": "generale,",
+          "start": 36.325,
+          "end": 36.864
+        },
+        {
+          "text": "e",
+          "start": 37.084,
+          "end": 37.124
+        },
+        {
+          "text": "un",
+          "start": 37.204,
+          "end": 37.284
+        },
+        {
+          "text": "ottimo",
+          "start": 37.344,
+          "end": 37.624
+        },
+        {
+          "text": "controllo.",
+          "start": 37.665,
+          "end": 38.124
+        }
+      ]
+    },
+    {
+      "start": 39.244,
+      "end": 39.964,
+      "text": "Attento alle slide.",
+      "words": [
+        {
+          "text": "Attento",
+          "start": 39.244,
+          "end": 39.505
+        },
+        {
+          "text": "alle",
+          "start": 39.524,
+          "end": 39.625
+        },
+        {
+          "text": "slide.",
+          "start": 39.644,
+          "end": 39.964
+        }
+      ]
+    },
+    {
+      "start": 40.364,
+      "end": 42.744,
+      "text": "Nella formula c'è un uno su enne in più,",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 40.364,
+          "end": 40.565
+        },
+        {
+          "text": "formula",
+          "start": 40.605,
+          "end": 41.024
+        },
+        {
+          "text": "c'è",
+          "start": 41.084,
+          "end": 41.204
+        },
+        {
+          "text": "un",
+          "start": 41.244,
+          "end": 41.345
+        },
+        {
+          "text": "uno",
+          "start": 41.644,
+          "end": 41.825
+        },
+        {
+          "text": "su",
+          "start": 41.945,
+          "end": 42.044
+        },
+        {
+          "text": "enne",
+          "start": 42.144,
+          "end": 42.364
+        },
+        {
+          "text": "in",
+          "start": 42.424,
+          "end": 42.505
+        },
+        {
+          "text": "più,",
+          "start": 42.584,
+          "end": 42.744
+        }
+      ]
+    },
+    {
+      "start": 43.364,
+      "end": 46.544,
+      "text": "e i numeri dell'esempio lo usano: errore zero zero tre,",
+      "words": [
+        {
+          "text": "e",
+          "start": 43.364,
+          "end": 43.404
+        },
+        {
+          "text": "i",
+          "start": 43.484,
+          "end": 43.524
+        },
+        {
+          "text": "numeri",
+          "start": 43.565,
+          "end": 43.804
+        },
+        {
+          "text": "dell'esempio",
+          "start": 43.825,
+          "end": 44.244
+        },
+        {
+          "text": "lo",
+          "start": 44.285,
+          "end": 44.345
+        },
+        {
+          "text": "usano:",
+          "start": 44.424,
+          "end": 44.665
+        },
+        {
+          "text": "errore",
+          "start": 45.065,
+          "end": 45.404
+        },
+        {
+          "text": "zero",
+          "start": 45.764,
+          "end": 46.044
+        },
+        {
+          "text": "zero",
+          "start": 46.165,
+          "end": 46.364
+        },
+        {
+          "text": "tre,",
+          "start": 46.424,
+          "end": 46.544
+        }
+      ]
+    },
+    {
+      "start": 47.084,
+      "end": 48.804,
+      "text": "alfa uno e settantaquattro.",
+      "words": [
+        {
+          "text": "alfa",
+          "start": 47.084,
+          "end": 47.424
+        },
+        {
+          "text": "uno",
+          "start": 47.744,
+          "end": 47.945
+        },
+        {
+          "text": "e",
+          "start": 47.984,
+          "end": 48.024
+        },
+        {
+          "text": "settantaquattro.",
+          "start": 48.084,
+          "end": 48.804
+        }
+      ]
+    },
+    {
+      "start": 49.606,
+      "end": 51.946,
+      "text": "Se all'esame ti danno quella formula, segui quella.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 49.606,
+          "end": 49.666
+        },
+        {
+          "text": "all'esame",
+          "start": 49.685,
+          "end": 50.025
+        },
+        {
+          "text": "ti",
+          "start": 50.065,
+          "end": 50.125
+        },
+        {
+          "text": "danno",
+          "start": 50.145,
+          "end": 50.345
+        },
+        {
+          "text": "quella",
+          "start": 50.405,
+          "end": 50.645
+        },
+        {
+          "text": "formula,",
+          "start": 50.685,
+          "end": 51.125
+        },
+        {
+          "text": "segui",
+          "start": 51.425,
+          "end": 51.645
+        },
+        {
+          "text": "quella.",
+          "start": 51.685,
+          "end": 51.946
+        }
+      ]
+    },
+    {
+      "start": 52.365,
+      "end": 52.986,
+      "text": "L'idea non cambia.",
+      "words": [
+        {
+          "text": "L'idea",
+          "start": 52.365,
+          "end": 52.565
+        },
+        {
+          "text": "non",
+          "start": 52.585,
+          "end": 52.685
+        },
+        {
+          "text": "cambia.",
+          "start": 52.726,
+          "end": 52.986
+        }
+      ]
+    },
+    {
+      "start": 53.865,
+      "end": 56.685,
+      "text": "Alla fine votano tutti, ognuno con il suo alfa.",
+      "words": [
+        {
+          "text": "Alla",
+          "start": 53.865,
+          "end": 53.986
+        },
+        {
+          "text": "fine",
+          "start": 54.025,
+          "end": 54.226
+        },
+        {
+          "text": "votano",
+          "start": 54.525,
+          "end": 54.805
+        },
+        {
+          "text": "tutti,",
+          "start": 54.845,
+          "end": 55.125
+        },
+        {
+          "text": "ognuno",
+          "start": 55.546,
+          "end": 55.986
+        },
+        {
+          "text": "con",
+          "start": 56.025,
+          "end": 56.145
+        },
+        {
+          "text": "il",
+          "start": 56.166,
+          "end": 56.245
+        },
+        {
+          "text": "suo",
+          "start": 56.285,
+          "end": 56.405
+        },
+        {
+          "text": "alfa.",
+          "start": 56.465,
+          "end": 56.685
+        }
+      ]
+    }
+  ]
+}

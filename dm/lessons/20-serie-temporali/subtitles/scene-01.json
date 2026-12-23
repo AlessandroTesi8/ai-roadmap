@@ -1,0 +1,684 @@
+{
+  "duration": 44.047,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 1.04,
+      "text": "La pioggia a Pisa,",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.06,
+          "end": 0.12
+        },
+        {
+          "text": "pioggia",
+          "start": 0.18,
+          "end": 0.56
+        },
+        {
+          "text": "a",
+          "start": 0.62,
+          "end": 0.66
+        },
+        {
+          "text": "Pisa,",
+          "start": 0.68,
+          "end": 1.04
+        }
+      ]
+    },
+    {
+      "start": 1.62,
+      "end": 4.221,
+      "text": "il battito del cuore, il prezzo di un'azione.",
+      "words": [
+        {
+          "text": "il",
+          "start": 1.62,
+          "end": 1.7
+        },
+        {
+          "text": "battito",
+          "start": 1.76,
+          "end": 2.06
+        },
+        {
+          "text": "del",
+          "start": 2.1,
+          "end": 2.22
+        },
+        {
+          "text": "cuore,",
+          "start": 2.28,
+          "end": 2.64
+        },
+        {
+          "text": "il",
+          "start": 3.101,
+          "end": 3.181
+        },
+        {
+          "text": "prezzo",
+          "start": 3.261,
+          "end": 3.561
+        },
+        {
+          "text": "di",
+          "start": 3.601,
+          "end": 3.641
+        },
+        {
+          "text": "un'azione.",
+          "start": 3.661,
+          "end": 4.221
+        }
+      ]
+    },
+    {
+      "start": 4.841,
+      "end": 8.481,
+      "text": "Misure prese una dopo l'altra, di solito a intervalli costanti:",
+      "words": [
+        {
+          "text": "Misure",
+          "start": 4.841,
+          "end": 5.261
+        },
+        {
+          "text": "prese",
+          "start": 5.421,
+          "end": 5.681
+        },
+        {
+          "text": "una",
+          "start": 5.921,
+          "end": 6.081
+        },
+        {
+          "text": "dopo",
+          "start": 6.121,
+          "end": 6.301
+        },
+        {
+          "text": "l'altra,",
+          "start": 6.341,
+          "end": 6.721
+        },
+        {
+          "text": "di",
+          "start": 7.001,
+          "end": 7.081
+        },
+        {
+          "text": "solito",
+          "start": 7.121,
+          "end": 7.401
+        },
+        {
+          "text": "a",
+          "start": 7.441,
+          "end": 7.481
+        },
+        {
+          "text": "intervalli",
+          "start": 7.521,
+          "end": 7.941
+        },
+        {
+          "text": "costanti:",
+          "start": 7.981,
+          "end": 8.481
+        }
+      ]
+    },
+    {
+      "start": 9.021,
+      "end": 10.502,
+      "text": "questa è una serie temporale.",
+      "words": [
+        {
+          "text": "questa",
+          "start": 9.021,
+          "end": 9.362
+        },
+        {
+          "text": "è",
+          "start": 9.502,
+          "end": 9.542
+        },
+        {
+          "text": "una",
+          "start": 9.582,
+          "end": 9.702
+        },
+        {
+          "text": "serie",
+          "start": 9.762,
+          "end": 9.982
+        },
+        {
+          "text": "temporale.",
+          "start": 10.022,
+          "end": 10.502
+        }
+      ]
+    },
+    {
+      "start": 11.422,
+      "end": 13.242,
+      "text": "Dentro ci sono più cose sovrapposte.",
+      "words": [
+        {
+          "text": "Dentro",
+          "start": 11.422,
+          "end": 11.702
+        },
+        {
+          "text": "ci",
+          "start": 11.762,
+          "end": 11.842
+        },
+        {
+          "text": "sono",
+          "start": 11.902,
+          "end": 12.062
+        },
+        {
+          "text": "più",
+          "start": 12.142,
+          "end": 12.242
+        },
+        {
+          "text": "cose",
+          "start": 12.302,
+          "end": 12.522
+        },
+        {
+          "text": "sovrapposte.",
+          "start": 12.582,
+          "end": 13.242
+        }
+      ]
+    },
+    {
+      "start": 13.862,
+      "end": 15.483,
+      "text": "Il livello, cioè la media.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 13.862,
+          "end": 13.922
+        },
+        {
+          "text": "livello,",
+          "start": 13.962,
+          "end": 14.342
+        },
+        {
+          "text": "cioè",
+          "start": 14.782,
+          "end": 14.962
+        },
+        {
+          "text": "la",
+          "start": 15.082,
+          "end": 15.142
+        },
+        {
+          "text": "media.",
+          "start": 15.202,
+          "end": 15.483
+        }
+      ]
+    },
+    {
+      "start": 16.203,
+      "end": 19.163,
+      "text": "Il trend, la linea di fondo che sale o scende.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 16.203,
+          "end": 16.283
+        },
+        {
+          "text": "trend,",
+          "start": 16.343,
+          "end": 16.623
+        },
+        {
+          "text": "la",
+          "start": 17.163,
+          "end": 17.223
+        },
+        {
+          "text": "linea",
+          "start": 17.283,
+          "end": 17.543
+        },
+        {
+          "text": "di",
+          "start": 17.603,
+          "end": 17.663
+        },
+        {
+          "text": "fondo",
+          "start": 17.723,
+          "end": 18.083
+        },
+        {
+          "text": "che",
+          "start": 18.183,
+          "end": 18.263
+        },
+        {
+          "text": "sale",
+          "start": 18.363,
+          "end": 18.663
+        },
+        {
+          "text": "o",
+          "start": 18.703,
+          "end": 18.743
+        },
+        {
+          "text": "scende.",
+          "start": 18.763,
+          "end": 19.163
+        }
+      ]
+    },
+    {
+      "start": 19.803,
+      "end": 23.424,
+      "text": "La stagionalità, l'onda che si ripete: giorno e notte,",
+      "words": [
+        {
+          "text": "La",
+          "start": 19.803,
+          "end": 19.863
+        },
+        {
+          "text": "stagionalità,",
+          "start": 19.943,
+          "end": 20.623
+        },
+        {
+          "text": "l'onda",
+          "start": 21.123,
+          "end": 21.383
+        },
+        {
+          "text": "che",
+          "start": 21.463,
+          "end": 21.523
+        },
+        {
+          "text": "si",
+          "start": 21.604,
+          "end": 21.684
+        },
+        {
+          "text": "ripete:",
+          "start": 21.724,
+          "end": 22.104
+        },
+        {
+          "text": "giorno",
+          "start": 22.644,
+          "end": 22.884
+        },
+        {
+          "text": "e",
+          "start": 22.904,
+          "end": 22.944
+        },
+        {
+          "text": "notte,",
+          "start": 23.004,
+          "end": 23.424
+        }
+      ]
+    },
+    {
+      "start": 23.584,
+      "end": 24.404,
+      "text": "estate e inverno.",
+      "words": [
+        {
+          "text": "estate",
+          "start": 23.584,
+          "end": 23.884
+        },
+        {
+          "text": "e",
+          "start": 23.904,
+          "end": 23.944
+        },
+        {
+          "text": "inverno.",
+          "start": 23.944,
+          "end": 24.404
+        }
+      ]
+    },
+    {
+      "start": 24.944,
+      "end": 25.504,
+      "text": "E il rumore.",
+      "words": [
+        {
+          "text": "E",
+          "start": 24.944,
+          "end": 24.984
+        },
+        {
+          "text": "il",
+          "start": 25.044,
+          "end": 25.124
+        },
+        {
+          "text": "rumore.",
+          "start": 25.164,
+          "end": 25.504
+        }
+      ]
+    },
+    {
+      "start": 26.224,
+      "end": 28.925,
+      "text": "Le prime tre sono sistematiche e si possono descrivere,",
+      "words": [
+        {
+          "text": "Le",
+          "start": 26.224,
+          "end": 26.304
+        },
+        {
+          "text": "prime",
+          "start": 26.324,
+          "end": 26.524
+        },
+        {
+          "text": "tre",
+          "start": 26.564,
+          "end": 26.684
+        },
+        {
+          "text": "sono",
+          "start": 26.844,
+          "end": 27.024
+        },
+        {
+          "text": "sistematiche",
+          "start": 27.084,
+          "end": 27.785
+        },
+        {
+          "text": "e",
+          "start": 27.885,
+          "end": 27.925
+        },
+        {
+          "text": "si",
+          "start": 27.965,
+          "end": 28.025
+        },
+        {
+          "text": "possono",
+          "start": 28.065,
+          "end": 28.365
+        },
+        {
+          "text": "descrivere,",
+          "start": 28.405,
+          "end": 28.925
+        }
+      ]
+    },
+    {
+      "start": 29.465,
+      "end": 29.885,
+      "text": "l'ultimo no.",
+      "words": [
+        {
+          "text": "l'ultimo",
+          "start": 29.465,
+          "end": 29.765
+        },
+        {
+          "text": "no.",
+          "start": 29.805,
+          "end": 29.885
+        }
+      ]
+    },
+    {
+      "start": 30.505,
+      "end": 33.465,
+      "text": "Il bello è che molte cose si possono trasformare in serie.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 30.505,
+          "end": 30.585
+        },
+        {
+          "text": "bello",
+          "start": 30.625,
+          "end": 30.885
+        },
+        {
+          "text": "è",
+          "start": 31.045,
+          "end": 31.085
+        },
+        {
+          "text": "che",
+          "start": 31.125,
+          "end": 31.225
+        },
+        {
+          "text": "molte",
+          "start": 31.325,
+          "end": 31.625
+        },
+        {
+          "text": "cose",
+          "start": 31.685,
+          "end": 31.985
+        },
+        {
+          "text": "si",
+          "start": 32.025,
+          "end": 32.105
+        },
+        {
+          "text": "possono",
+          "start": 32.145,
+          "end": 32.445
+        },
+        {
+          "text": "trasformare",
+          "start": 32.465,
+          "end": 32.965
+        },
+        {
+          "text": "in",
+          "start": 33.025,
+          "end": 33.085
+        },
+        {
+          "text": "serie.",
+          "start": 33.145,
+          "end": 33.465
+        }
+      ]
+    },
+    {
+      "start": 34.106,
+      "end": 35.686,
+      "text": "Prendi la sagoma di un animale,",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 34.106,
+          "end": 34.346
+        },
+        {
+          "text": "la",
+          "start": 34.506,
+          "end": 34.566
+        },
+        {
+          "text": "sagoma",
+          "start": 34.666,
+          "end": 35.046
+        },
+        {
+          "text": "di",
+          "start": 35.126,
+          "end": 35.166
+        },
+        {
+          "text": "un",
+          "start": 35.206,
+          "end": 35.266
+        },
+        {
+          "text": "animale,",
+          "start": 35.306,
+          "end": 35.686
+        }
+      ]
+    },
+    {
+      "start": 36.326,
+      "end": 39.566,
+      "text": "gira intorno al centro e misura la distanza dal bordo:",
+      "words": [
+        {
+          "text": "gira",
+          "start": 36.326,
+          "end": 36.526
+        },
+        {
+          "text": "intorno",
+          "start": 36.586,
+          "end": 36.966
+        },
+        {
+          "text": "al",
+          "start": 37.006,
+          "end": 37.086
+        },
+        {
+          "text": "centro",
+          "start": 37.146,
+          "end": 37.566
+        },
+        {
+          "text": "e",
+          "start": 37.926,
+          "end": 37.966
+        },
+        {
+          "text": "misura",
+          "start": 38.086,
+          "end": 38.506
+        },
+        {
+          "text": "la",
+          "start": 38.566,
+          "end": 38.606
+        },
+        {
+          "text": "distanza",
+          "start": 38.646,
+          "end": 39.026
+        },
+        {
+          "text": "dal",
+          "start": 39.066,
+          "end": 39.206
+        },
+        {
+          "text": "bordo:",
+          "start": 39.246,
+          "end": 39.566
+        }
+      ]
+    },
+    {
+      "start": 40.167,
+      "end": 40.907,
+      "text": "ottieni una curva.",
+      "words": [
+        {
+          "text": "ottieni",
+          "start": 40.167,
+          "end": 40.427
+        },
+        {
+          "text": "una",
+          "start": 40.467,
+          "end": 40.547
+        },
+        {
+          "text": "curva.",
+          "start": 40.607,
+          "end": 40.907
+        }
+      ]
+    },
+    {
+      "start": 41.567,
+      "end": 43.547,
+      "text": "E due sagome si confrontano come due serie.",
+      "words": [
+        {
+          "text": "E",
+          "start": 41.567,
+          "end": 41.607
+        },
+        {
+          "text": "due",
+          "start": 41.667,
+          "end": 41.767
+        },
+        {
+          "text": "sagome",
+          "start": 41.807,
+          "end": 42.167
+        },
+        {
+          "text": "si",
+          "start": 42.267,
+          "end": 42.327
+        },
+        {
+          "text": "confrontano",
+          "start": 42.367,
+          "end": 42.847
+        },
+        {
+          "text": "come",
+          "start": 42.907,
+          "end": 43.047
+        },
+        {
+          "text": "due",
+          "start": 43.107,
+          "end": 43.207
+        },
+        {
+          "text": "serie.",
+          "start": 43.267,
+          "end": 43.547
+        }
+      ]
+    }
+  ]
+}

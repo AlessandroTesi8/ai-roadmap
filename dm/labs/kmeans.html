@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>K-means</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>K-means</h1><p>Lezione 9 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Passo per passo</h2>
+<p class="lead">I nove punti dell'esercizio. Le croci sono i centroidi: puoi trascinare tutto.</p>
+<div class="btns"><button id="kn">Passo successivo</button><button id="k0">Da capo</button><button id="kv">Sposta C2 in un angolo vuoto</button></div>
+<div class="row"><div class="col"><canvas id="kcv" width="520" height="420"></canvas></div><div class="col"><div class="calc" id="ko"></div></div></div>
+</section>
+<section class="card">
+<h2>2 · Gomito, silhouette, partenze</h2>
+<p class="lead">Novanta punti in quattro gruppi. Ogni ripartenza estrae nuovi centroidi iniziali a caso.</p>
+<label class="ctl"><span class="n">K</span><input type="range" id="gk" min="1" max="8" value="4" step="1"><output id="gko"></output></label>
+<div class="btns"><button id="g1">Riparti</button><button id="g10">Riparti dieci volte</button></div>
+<div class="row"><div class="col"><canvas id="gcv" width="440" height="380"></canvas></div><div class="col"><canvas id="gs" width="440" height="180"></canvas><canvas id="gl" width="440" height="180"></canvas></div></div>
+<div class="calc" id="go"></div>
+</section>
+</main>
+<script>
+{
+  const P0 = [[3, 1], [7, 5], [6, 2], [7, 1], [9, 7], [8, 8], [2, 4], [8, 6], [4, 4]], C0 = [[6, 2], [7, 5]];
+  let P, C, A, phase, it, stop, v, log;
+  const init = (c = C0) => { P = P0.map((p) => [...p]); C = c.map((p) => [...p]); A = Array(9).fill(-1); phase = 0; it = 1; stop = false; log = "Premi «Passo successivo»: prima si assegna, poi si aggiorna."; draw(); };
+  const draw = () => {
+    v = plot($("#kcv"), [], [0, 10, 0, 9], { marks: P.map((p, i) => [...p, A[i] < 0 ? "#8a9097" : PAL[A[i]], `P${i}`]) });
+    const g = $("#kcv").getContext("2d"); C.forEach((c, j) => { g.strokeStyle = PAL[j]; g.lineWidth = 4; const x = v.X(c[0]), y = v.Y(c[1]); g.beginPath(); g.moveTo(x - 9, y - 9); g.lineTo(x + 9, y + 9); g.moveTo(x + 9, y - 9); g.lineTo(x - 9, y + 9); g.stroke(); });
+    const S = A.includes(-1) ? NaN : sum(P.map((p, i) => dist(p, C[A[i]]) ** 2));
+    $("#ko").innerHTML = `${log}\n\nC1 = (${f2(C[0][0])}, ${f2(C[0][1])})   C2 = (${f2(C[1][0])}, ${f2(C[1][1])})\nSSE = <b>${f2(S)}</b>`;
+  };
+  click("kn", () => {
+    if (stop) return;
+    if (!phase) { const old = [...A]; A = P.map((p) => (dist(p, C[0]) <= dist(p, C[1]) ? 0 : 1)); const ch = A.map((a, i) => (a !== old[i] ? `P${i}` : "")).filter(Boolean); stop = !ch.length; log = `Giro ${it} · assegnazione (distanze al quadrato)\n${P.map((p, i) => `P${i}: ${f2(dist(p, C[0]) ** 2, 1)} / ${f2(dist(p, C[1]) ** 2, 1)} → ${A[i] + 1}`).join("\n")}\n${stop ? "<b>Nessuno cambia: stop.</b>" : `cambiano: ${ch.join(", ")}`}`; }
+    else { C = C.map((c, j) => { const q = P.filter((_, i) => A[i] === j); return q.length ? [mean(q.map((p) => p[0])), mean(q.map((p) => p[1]))] : c; }); log = `Giro ${it} · aggiornamento\nogni centroide va nella media dei suoi punti${[0, 1].some((j) => !A.includes(j)) ? "\n<b>Un cluster è vuoto: il suo centroide non si muove.</b>" : ""}`; it++; }
+    phase ^= 1; draw();
+  });
+  click("k0", () => init()); click("kv", () => init([[6, 2], [0.5, 8.5]])); init();
+  drag($("#kcv"), () => ({ v, pts: [...C, ...P] }), () => { stop = false; draw(); });
+}
+{
+  const R0 = seed(11), P = [[2, 2, 22], [3, 7, 22], [7, 7.5, 23], [7.5, 2.5, 23]].flatMap(([x, y, n]) => Array.from({ length: n }, () => [x + gauss(R0) * 0.75, y + gauss(R0) * 0.75])), R = seed(3);
+  const run = (k) => { let C = [], A = []; const id = new Set(); while (id.size < k) id.add(Math.floor(R() * P.length)); C = [...id].map((i) => [...P[i]]); for (let t = 0; t < 60; t++) { const B = P.map((p) => { let b = 0; C.forEach((c, j) => { if (dist(p, c) < dist(p, C[b])) b = j; }); return b; }); if (B.every((b, i) => b === A[i])) break; A = B; C = C.map((c, j) => { const q = P.filter((_, i) => A[i] === j); return q.length ? [mean(q.map((p) => p[0])), mean(q.map((p) => p[1]))] : c; }); } return { C, A, S: sum(P.map((p, i) => dist(p, C[A[i]]) ** 2)) }; };
+  const sil = (A, k) => { if (k < 2) return NaN; return mean(P.map((p, i) => { const m = Array.from({ length: k }, (_, j) => { const q = P.filter((_, h) => A[h] === j && h !== i); return q.length ? mean(q.map((z) => dist(p, z))) : NaN; }), a = m[A[i]], b = Math.min(...m.filter((x, j) => j !== A[i] && x === x)); return a === a ? (b - a) / Math.max(a, b) : 0; })); };
+  const E = Array.from({ length: 8 }, (_, i) => { let b = null; for (let t = 0; t < 12; t++) { const r = run(i + 1); if (!b || r.S < b.S) b = r; } return [b.S, sil(b.A, i + 1)]; });
+  let cur, hist = [];
+  const draw = () => {
+    const k = val("gk"); plot($("#gcv"), [], [0, 10, 0, 10], { marks: [...P.map((p, i) => [...p, PAL[cur.A[i]]]), ...cur.C.map((c) => [...c, "#1f2328", "✕"])] });
+    plot($("#gs"), [{ pts: E.map((e, i) => [i + 1, e[0]]), color: "#2a6fdb" }], [1, 8, 0, E[0][0]], { marks: [[k, cur.S, "#c24f1c"]], xl: "K", yl: "SSE migliore" });
+    plot($("#gl"), [{ pts: E.slice(1).map((e, i) => [i + 2, e[1]]), color: "#1f9d6b" }], [1, 8, 0, 1], { marks: k > 1 ? [[k, sil(cur.A, k), "#c24f1c"]] : [], xl: "K", yl: "silhouette media" });
+    $("#go").innerHTML = `K = ${k}   SSE = <b>${f2(cur.S, 1)}</b>   silhouette = ${f2(sil(cur.A, k), 3)}\nSSE delle partenze: ${hist.map((h) => f2(h, 1)).join("  ")}\nmigliore ${f2(Math.min(...hist), 1)}, peggiore ${f2(Math.max(...hist), 1)}`;
+  };
+  const go = (n) => { let b = null; for (let t = 0; t < n; t++) { const r = run(val("gk")); hist.push(r.S); if (!b || r.S < b.S) b = r; } hist = hist.slice(-14); cur = b; draw(); };
+  on("gk", () => { hist = []; go(1); }); click("g1", () => go(1)); click("g10", () => go(10));
+}
+</script>
+</body></html>

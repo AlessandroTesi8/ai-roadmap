@@ -1,0 +1,644 @@
+{
+  "duration": 45.123,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 4.3,
+      "text": "Fotocamera oggi, scheda di memoria fra una settimana, cuffie fra un mese.",
+      "words": [
+        {
+          "text": "Fotocamera",
+          "start": 0.04,
+          "end": 0.6
+        },
+        {
+          "text": "oggi,",
+          "start": 0.7,
+          "end": 0.98
+        },
+        {
+          "text": "scheda",
+          "start": 1.46,
+          "end": 1.72
+        },
+        {
+          "text": "di",
+          "start": 1.76,
+          "end": 1.82
+        },
+        {
+          "text": "memoria",
+          "start": 1.86,
+          "end": 2.22
+        },
+        {
+          "text": "fra",
+          "start": 2.26,
+          "end": 2.34
+        },
+        {
+          "text": "una",
+          "start": 2.38,
+          "end": 2.48
+        },
+        {
+          "text": "settimana,",
+          "start": 2.52,
+          "end": 3.02
+        },
+        {
+          "text": "cuffie",
+          "start": 3.46,
+          "end": 3.78
+        },
+        {
+          "text": "fra",
+          "start": 3.82,
+          "end": 3.92
+        },
+        {
+          "text": "un",
+          "start": 3.96,
+          "end": 4.0
+        },
+        {
+          "text": "mese.",
+          "start": 4.04,
+          "end": 4.3
+        }
+      ]
+    },
+    {
+      "start": 5.18,
+      "end": 8.001,
+      "text": "Se guardi solo cosa è stato comprato, perdi la storia.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 5.18,
+          "end": 5.24
+        },
+        {
+          "text": "guardi",
+          "start": 5.3,
+          "end": 5.58
+        },
+        {
+          "text": "solo",
+          "start": 5.64,
+          "end": 5.84
+        },
+        {
+          "text": "cosa",
+          "start": 5.86,
+          "end": 6.02
+        },
+        {
+          "text": "è",
+          "start": 6.06,
+          "end": 6.1
+        },
+        {
+          "text": "stato",
+          "start": 6.08,
+          "end": 6.28
+        },
+        {
+          "text": "comprato,",
+          "start": 6.34,
+          "end": 6.92
+        },
+        {
+          "text": "perdi",
+          "start": 7.201,
+          "end": 7.441
+        },
+        {
+          "text": "la",
+          "start": 7.481,
+          "end": 7.561
+        },
+        {
+          "text": "storia.",
+          "start": 7.621,
+          "end": 8.001
+        }
+      ]
+    },
+    {
+      "start": 8.881,
+      "end": 11.781,
+      "text": "Una sequenza è una lista ordinata di elementi.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 8.881,
+          "end": 9.001
+        },
+        {
+          "text": "sequenza",
+          "start": 9.061,
+          "end": 9.701
+        },
+        {
+          "text": "è",
+          "start": 10.041,
+          "end": 10.081
+        },
+        {
+          "text": "una",
+          "start": 10.181,
+          "end": 10.321
+        },
+        {
+          "text": "lista",
+          "start": 10.361,
+          "end": 10.681
+        },
+        {
+          "text": "ordinata",
+          "start": 10.741,
+          "end": 11.161
+        },
+        {
+          "text": "di",
+          "start": 11.201,
+          "end": 11.241
+        },
+        {
+          "text": "elementi.",
+          "start": 11.301,
+          "end": 11.781
+        }
+      ]
+    },
+    {
+      "start": 12.441,
+      "end": 16.001,
+      "text": "Ogni elemento raccoglie gli eventi avvenuti insieme, nello stesso scontrino.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 12.441,
+          "end": 12.601
+        },
+        {
+          "text": "elemento",
+          "start": 12.621,
+          "end": 13.001
+        },
+        {
+          "text": "raccoglie",
+          "start": 13.041,
+          "end": 13.421
+        },
+        {
+          "text": "gli",
+          "start": 13.441,
+          "end": 13.541
+        },
+        {
+          "text": "eventi",
+          "start": 13.561,
+          "end": 13.881
+        },
+        {
+          "text": "avvenuti",
+          "start": 13.921,
+          "end": 14.241
+        },
+        {
+          "text": "insieme,",
+          "start": 14.281,
+          "end": 14.701
+        },
+        {
+          "text": "nello",
+          "start": 15.021,
+          "end": 15.221
+        },
+        {
+          "text": "stesso",
+          "start": 15.241,
+          "end": 15.481
+        },
+        {
+          "text": "scontrino.",
+          "start": 15.521,
+          "end": 16.001
+        }
+      ]
+    },
+    {
+      "start": 17.021,
+      "end": 19.941,
+      "text": "Dentro le graffe non c'è ordine, fra una graffa e l'altra sì.",
+      "words": [
+        {
+          "text": "Dentro",
+          "start": 17.021,
+          "end": 17.321
+        },
+        {
+          "text": "le",
+          "start": 17.381,
+          "end": 17.441
+        },
+        {
+          "text": "graffe",
+          "start": 17.481,
+          "end": 17.841
+        },
+        {
+          "text": "non",
+          "start": 18.021,
+          "end": 18.141
+        },
+        {
+          "text": "c'è",
+          "start": 18.201,
+          "end": 18.301
+        },
+        {
+          "text": "ordine,",
+          "start": 18.401,
+          "end": 18.721
+        },
+        {
+          "text": "fra",
+          "start": 18.821,
+          "end": 18.941
+        },
+        {
+          "text": "una",
+          "start": 19.001,
+          "end": 19.121
+        },
+        {
+          "text": "graffa",
+          "start": 19.161,
+          "end": 19.441
+        },
+        {
+          "text": "e",
+          "start": 19.461,
+          "end": 19.501
+        },
+        {
+          "text": "l'altra",
+          "start": 19.501,
+          "end": 19.781
+        },
+        {
+          "text": "sì.",
+          "start": 19.861,
+          "end": 19.941
+        }
+      ]
+    },
+    {
+      "start": 21.181,
+      "end": 22.682,
+      "text": "Due misure da non confondere.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 21.181,
+          "end": 21.361
+        },
+        {
+          "text": "misure",
+          "start": 21.401,
+          "end": 21.702
+        },
+        {
+          "text": "da",
+          "start": 21.762,
+          "end": 21.822
+        },
+        {
+          "text": "non",
+          "start": 21.902,
+          "end": 22.042
+        },
+        {
+          "text": "confondere.",
+          "start": 22.082,
+          "end": 22.682
+        }
+      ]
+    },
+    {
+      "start": 23.262,
+      "end": 26.322,
+      "text": "La lunghezza conta gli elementi: qui quattro.",
+      "words": [
+        {
+          "text": "La",
+          "start": 23.262,
+          "end": 23.322
+        },
+        {
+          "text": "lunghezza",
+          "start": 23.382,
+          "end": 24.062
+        },
+        {
+          "text": "conta",
+          "start": 24.302,
+          "end": 24.582
+        },
+        {
+          "text": "gli",
+          "start": 24.582,
+          "end": 24.682
+        },
+        {
+          "text": "elementi:",
+          "start": 24.722,
+          "end": 25.182
+        },
+        {
+          "text": "qui",
+          "start": 25.662,
+          "end": 25.782
+        },
+        {
+          "text": "quattro.",
+          "start": 25.922,
+          "end": 26.322
+        }
+      ]
+    },
+    {
+      "start": 26.862,
+      "end": 30.622,
+      "text": "Ma si chiama nove-sequenza, perché gli eventi in totale sono nove.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 26.862,
+          "end": 26.922
+        },
+        {
+          "text": "si",
+          "start": 26.962,
+          "end": 27.042
+        },
+        {
+          "text": "chiama",
+          "start": 27.082,
+          "end": 27.322
+        },
+        {
+          "text": "nove-sequenza,",
+          "start": 27.742,
+          "end": 28.602
+        },
+        {
+          "text": "perché",
+          "start": 28.942,
+          "end": 29.162
+        },
+        {
+          "text": "gli",
+          "start": 29.202,
+          "end": 29.302
+        },
+        {
+          "text": "eventi",
+          "start": 29.342,
+          "end": 29.622
+        },
+        {
+          "text": "in",
+          "start": 29.662,
+          "end": 29.722
+        },
+        {
+          "text": "totale",
+          "start": 29.762,
+          "end": 30.102
+        },
+        {
+          "text": "sono",
+          "start": 30.162,
+          "end": 30.322
+        },
+        {
+          "text": "nove.",
+          "start": 30.382,
+          "end": 30.622
+        }
+      ]
+    },
+    {
+      "start": 31.342,
+      "end": 32.102,
+      "text": "All'esame lo chiedono.",
+      "words": [
+        {
+          "text": "All'esame",
+          "start": 31.342,
+          "end": 31.662
+        },
+        {
+          "text": "lo",
+          "start": 31.702,
+          "end": 31.742
+        },
+        {
+          "text": "chiedono.",
+          "start": 31.782,
+          "end": 32.102
+        }
+      ]
+    },
+    {
+      "start": 33.362,
+      "end": 35.702,
+      "text": "Vale per gli acquisti, per i clic su un sito,",
+      "words": [
+        {
+          "text": "Vale",
+          "start": 33.362,
+          "end": 33.562
+        },
+        {
+          "text": "per",
+          "start": 33.622,
+          "end": 33.722
+        },
+        {
+          "text": "gli",
+          "start": 33.742,
+          "end": 33.822
+        },
+        {
+          "text": "acquisti,",
+          "start": 33.842,
+          "end": 34.342
+        },
+        {
+          "text": "per",
+          "start": 34.542,
+          "end": 34.662
+        },
+        {
+          "text": "i",
+          "start": 34.702,
+          "end": 34.742
+        },
+        {
+          "text": "clic",
+          "start": 34.762,
+          "end": 34.982
+        },
+        {
+          "text": "su",
+          "start": 35.082,
+          "end": 35.142
+        },
+        {
+          "text": "un",
+          "start": 35.202,
+          "end": 35.282
+        },
+        {
+          "text": "sito,",
+          "start": 35.362,
+          "end": 35.702
+        }
+      ]
+    },
+    {
+      "start": 35.943,
+      "end": 38.263,
+      "text": "per gli allarmi di una centrale, per il DNA.",
+      "words": [
+        {
+          "text": "per",
+          "start": 35.943,
+          "end": 36.063
+        },
+        {
+          "text": "gli",
+          "start": 36.083,
+          "end": 36.183
+        },
+        {
+          "text": "allarmi",
+          "start": 36.223,
+          "end": 36.603
+        },
+        {
+          "text": "di",
+          "start": 36.643,
+          "end": 36.703
+        },
+        {
+          "text": "una",
+          "start": 36.723,
+          "end": 36.823
+        },
+        {
+          "text": "centrale,",
+          "start": 36.883,
+          "end": 37.543
+        },
+        {
+          "text": "per",
+          "start": 37.663,
+          "end": 37.783
+        },
+        {
+          "text": "il",
+          "start": 37.823,
+          "end": 37.903
+        },
+        {
+          "text": "DNA.",
+          "start": 37.923,
+          "end": 38.263
+        }
+      ]
+    },
+    {
+      "start": 39.183,
+      "end": 44.023,
+      "text": "Le slide citano perfino la sequenza di guasti dell'incidente nucleare di Three Mile Island.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 39.183,
+          "end": 39.243
+        },
+        {
+          "text": "slide",
+          "start": 39.303,
+          "end": 39.623
+        },
+        {
+          "text": "citano",
+          "start": 39.683,
+          "end": 39.963
+        },
+        {
+          "text": "perfino",
+          "start": 39.983,
+          "end": 40.343
+        },
+        {
+          "text": "la",
+          "start": 40.583,
+          "end": 40.643
+        },
+        {
+          "text": "sequenza",
+          "start": 40.723,
+          "end": 41.183
+        },
+        {
+          "text": "di",
+          "start": 41.243,
+          "end": 41.283
+        },
+        {
+          "text": "guasti",
+          "start": 41.343,
+          "end": 41.703
+        },
+        {
+          "text": "dell'incidente",
+          "start": 41.743,
+          "end": 42.443
+        },
+        {
+          "text": "nucleare",
+          "start": 42.503,
+          "end": 42.983
+        },
+        {
+          "text": "di",
+          "start": 43.023,
+          "end": 43.103
+        },
+        {
+          "text": "Three",
+          "start": 43.183,
+          "end": 43.363
+        },
+        {
+          "text": "Mile",
+          "start": 43.383,
+          "end": 43.703
+        },
+        {
+          "text": "Island.",
+          "start": 43.763,
+          "end": 44.023
+        }
+      ]
+    }
+  ]
+}

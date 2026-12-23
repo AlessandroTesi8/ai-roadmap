@@ -1,0 +1,598 @@
+{
+  "duration": 46.171,
+  "segments": [
+    {
+      "start": 0.488,
+      "end": 3.488,
+      "text": "Il supporto adesso conta le sequenze.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.488,
+          "end": 0.588
+        },
+        {
+          "text": "supporto",
+          "start": 0.688,
+          "end": 1.448
+        },
+        {
+          "text": "adesso",
+          "start": 1.788,
+          "end": 2.128
+        },
+        {
+          "text": "conta",
+          "start": 2.288,
+          "end": 2.608
+        },
+        {
+          "text": "le",
+          "start": 2.688,
+          "end": 2.748
+        },
+        {
+          "text": "sequenze.",
+          "start": 2.868,
+          "end": 3.488
+        }
+      ]
+    },
+    {
+      "start": 4.268,
+      "end": 7.328,
+      "text": "Quante contengono il pattern, diviso quante sono.",
+      "words": [
+        {
+          "text": "Quante",
+          "start": 4.268,
+          "end": 4.588
+        },
+        {
+          "text": "contengono",
+          "start": 4.628,
+          "end": 5.108
+        },
+        {
+          "text": "il",
+          "start": 5.168,
+          "end": 5.228
+        },
+        {
+          "text": "pattern,",
+          "start": 5.268,
+          "end": 5.748
+        },
+        {
+          "text": "diviso",
+          "start": 6.088,
+          "end": 6.428
+        },
+        {
+          "text": "quante",
+          "start": 6.688,
+          "end": 7.008
+        },
+        {
+          "text": "sono.",
+          "start": 7.068,
+          "end": 7.328
+        }
+      ]
+    },
+    {
+      "start": 8.048,
+      "end": 11.929,
+      "text": "Se un cliente compra latte e poi biscotti ogni settimana per un anno,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 8.048,
+          "end": 8.108
+        },
+        {
+          "text": "un",
+          "start": 8.168,
+          "end": 8.228
+        },
+        {
+          "text": "cliente",
+          "start": 8.268,
+          "end": 8.628
+        },
+        {
+          "text": "compra",
+          "start": 8.688,
+          "end": 8.968
+        },
+        {
+          "text": "latte",
+          "start": 9.048,
+          "end": 9.488
+        },
+        {
+          "text": "e",
+          "start": 9.808,
+          "end": 9.848
+        },
+        {
+          "text": "poi",
+          "start": 9.889,
+          "end": 10.029
+        },
+        {
+          "text": "biscotti",
+          "start": 10.069,
+          "end": 10.629
+        },
+        {
+          "text": "ogni",
+          "start": 10.729,
+          "end": 10.889
+        },
+        {
+          "text": "settimana",
+          "start": 10.969,
+          "end": 11.409
+        },
+        {
+          "text": "per",
+          "start": 11.449,
+          "end": 11.549
+        },
+        {
+          "text": "un",
+          "start": 11.589,
+          "end": 11.649
+        },
+        {
+          "text": "anno,",
+          "start": 11.709,
+          "end": 11.929
+        }
+      ]
+    },
+    {
+      "start": 12.429,
+      "end": 13.129,
+      "text": "vale sempre uno.",
+      "words": [
+        {
+          "text": "vale",
+          "start": 12.429,
+          "end": 12.589
+        },
+        {
+          "text": "sempre",
+          "start": 12.649,
+          "end": 12.889
+        },
+        {
+          "text": "uno.",
+          "start": 12.969,
+          "end": 13.129
+        }
+      ]
+    },
+    {
+      "start": 13.749,
+      "end": 16.449,
+      "text": "Appena trovi un'istanza, passi al cliente successivo.",
+      "words": [
+        {
+          "text": "Appena",
+          "start": 13.749,
+          "end": 14.089
+        },
+        {
+          "text": "trovi",
+          "start": 14.129,
+          "end": 14.369
+        },
+        {
+          "text": "un'istanza,",
+          "start": 14.429,
+          "end": 15.029
+        },
+        {
+          "text": "passi",
+          "start": 15.309,
+          "end": 15.529
+        },
+        {
+          "text": "al",
+          "start": 15.589,
+          "end": 15.649
+        },
+        {
+          "text": "cliente",
+          "start": 15.669,
+          "end": 15.949
+        },
+        {
+          "text": "successivo.",
+          "start": 15.989,
+          "end": 16.449
+        }
+      ]
+    },
+    {
+      "start": 17.629,
+      "end": 19.969,
+      "text": "Quanto è grande lo spazio di ricerca?",
+      "words": [
+        {
+          "text": "Quanto",
+          "start": 17.629,
+          "end": 18.049
+        },
+        {
+          "text": "è",
+          "start": 18.109,
+          "end": 18.149
+        },
+        {
+          "text": "grande",
+          "start": 18.209,
+          "end": 18.709
+        },
+        {
+          "text": "lo",
+          "start": 18.909,
+          "end": 18.989
+        },
+        {
+          "text": "spazio",
+          "start": 19.029,
+          "end": 19.369
+        },
+        {
+          "text": "di",
+          "start": 19.409,
+          "end": 19.469
+        },
+        {
+          "text": "ricerca?",
+          "start": 19.509,
+          "end": 19.969
+        }
+      ]
+    },
+    {
+      "start": 20.929,
+      "end": 27.31,
+      "text": "Da una sola sequenza con nove eventi puoi estrarre centoventisei sottosequenze di lunghezza quattro.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 20.929,
+          "end": 21.009
+        },
+        {
+          "text": "una",
+          "start": 21.109,
+          "end": 21.229
+        },
+        {
+          "text": "sola",
+          "start": 21.309,
+          "end": 21.489
+        },
+        {
+          "text": "sequenza",
+          "start": 21.549,
+          "end": 22.069
+        },
+        {
+          "text": "con",
+          "start": 22.129,
+          "end": 22.269
+        },
+        {
+          "text": "nove",
+          "start": 22.349,
+          "end": 22.569
+        },
+        {
+          "text": "eventi",
+          "start": 22.649,
+          "end": 23.129
+        },
+        {
+          "text": "puoi",
+          "start": 23.369,
+          "end": 23.529
+        },
+        {
+          "text": "estrarre",
+          "start": 23.589,
+          "end": 24.049
+        },
+        {
+          "text": "centoventisei",
+          "start": 24.169,
+          "end": 25.21
+        },
+        {
+          "text": "sottosequenze",
+          "start": 25.37,
+          "end": 26.31
+        },
+        {
+          "text": "di",
+          "start": 26.39,
+          "end": 26.45
+        },
+        {
+          "text": "lunghezza",
+          "start": 26.49,
+          "end": 26.87
+        },
+        {
+          "text": "quattro.",
+          "start": 26.91,
+          "end": 27.31
+        }
+      ]
+    },
+    {
+      "start": 27.95,
+      "end": 28.63,
+      "text": "E c'è di peggio.",
+      "words": [
+        {
+          "text": "E",
+          "start": 27.95,
+          "end": 27.99
+        },
+        {
+          "text": "c'è",
+          "start": 28.03,
+          "end": 28.13
+        },
+        {
+          "text": "di",
+          "start": 28.19,
+          "end": 28.25
+        },
+        {
+          "text": "peggio.",
+          "start": 28.29,
+          "end": 28.63
+        }
+      ]
+    },
+    {
+      "start": 29.39,
+      "end": 32.21,
+      "text": "Negli itemset un prodotto c'è o non c'è.",
+      "words": [
+        {
+          "text": "Negli",
+          "start": 29.39,
+          "end": 29.59
+        },
+        {
+          "text": "itemset",
+          "start": 29.73,
+          "end": 30.25
+        },
+        {
+          "text": "un",
+          "start": 30.51,
+          "end": 30.59
+        },
+        {
+          "text": "prodotto",
+          "start": 30.61,
+          "end": 31.01
+        },
+        {
+          "text": "c'è",
+          "start": 31.33,
+          "end": 31.45
+        },
+        {
+          "text": "o",
+          "start": 31.83,
+          "end": 31.87
+        },
+        {
+          "text": "non",
+          "start": 31.93,
+          "end": 32.05
+        },
+        {
+          "text": "c'è.",
+          "start": 32.09,
+          "end": 32.21
+        }
+      ]
+    },
+    {
+      "start": 32.81,
+      "end": 34.39,
+      "text": "Qui può ripetersi: A,",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 32.81,
+          "end": 32.95
+        },
+        {
+          "text": "può",
+          "start": 33.15,
+          "end": 33.23
+        },
+        {
+          "text": "ripetersi:",
+          "start": 33.31,
+          "end": 33.85
+        },
+        {
+          "text": "A,",
+          "start": 34.35,
+          "end": 34.39
+        }
+      ]
+    },
+    {
+      "start": 35.07,
+      "end": 37.25,
+      "text": "poi ancora A, poi ancora.",
+      "words": [
+        {
+          "text": "poi",
+          "start": 35.07,
+          "end": 35.25
+        },
+        {
+          "text": "ancora",
+          "start": 35.33,
+          "end": 35.67
+        },
+        {
+          "text": "A,",
+          "start": 35.83,
+          "end": 35.87
+        },
+        {
+          "text": "poi",
+          "start": 36.57,
+          "end": 36.79
+        },
+        {
+          "text": "ancora.",
+          "start": 36.89,
+          "end": 37.25
+        }
+      ]
+    },
+    {
+      "start": 37.85,
+      "end": 39.731,
+      "text": "Le possibilità crescono come una potenza.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 37.85,
+          "end": 37.91
+        },
+        {
+          "text": "possibilità",
+          "start": 37.95,
+          "end": 38.43
+        },
+        {
+          "text": "crescono",
+          "start": 38.49,
+          "end": 38.851
+        },
+        {
+          "text": "come",
+          "start": 38.891,
+          "end": 39.071
+        },
+        {
+          "text": "una",
+          "start": 39.131,
+          "end": 39.251
+        },
+        {
+          "text": "potenza.",
+          "start": 39.271,
+          "end": 39.731
+        }
+      ]
+    },
+    {
+      "start": 40.471,
+      "end": 42.871,
+      "text": "Senza potatura non si va da nessuna parte.",
+      "words": [
+        {
+          "text": "Senza",
+          "start": 40.471,
+          "end": 40.711
+        },
+        {
+          "text": "potatura",
+          "start": 40.751,
+          "end": 41.211
+        },
+        {
+          "text": "non",
+          "start": 41.491,
+          "end": 41.611
+        },
+        {
+          "text": "si",
+          "start": 41.671,
+          "end": 41.751
+        },
+        {
+          "text": "va",
+          "start": 41.791,
+          "end": 41.871
+        },
+        {
+          "text": "da",
+          "start": 41.991,
+          "end": 42.051
+        },
+        {
+          "text": "nessuna",
+          "start": 42.131,
+          "end": 42.491
+        },
+        {
+          "text": "parte.",
+          "start": 42.531,
+          "end": 42.871
+        }
+      ]
+    },
+    {
+      "start": 43.451,
+      "end": 45.671,
+      "text": "Per fortuna un vecchio amico funziona ancora.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 43.451,
+          "end": 43.551
+        },
+        {
+          "text": "fortuna",
+          "start": 43.591,
+          "end": 43.951
+        },
+        {
+          "text": "un",
+          "start": 44.311,
+          "end": 44.391
+        },
+        {
+          "text": "vecchio",
+          "start": 44.431,
+          "end": 44.671
+        },
+        {
+          "text": "amico",
+          "start": 44.691,
+          "end": 44.931
+        },
+        {
+          "text": "funziona",
+          "start": 44.991,
+          "end": 45.311
+        },
+        {
+          "text": "ancora.",
+          "start": 45.371,
+          "end": 45.671
+        }
+      ]
+    }
+  ]
+}

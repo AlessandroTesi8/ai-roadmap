@@ -1,0 +1,690 @@
+{
+  "duration": 42.244,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.9,
+      "text": "Perché non usare sempre l'errore, che è il più semplice?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "text": "non",
+          "start": 0.26,
+          "end": 0.38
+        },
+        {
+          "text": "usare",
+          "start": 0.42,
+          "end": 0.66
+        },
+        {
+          "text": "sempre",
+          "start": 0.82,
+          "end": 1.2
+        },
+        {
+          "text": "l'errore,",
+          "start": 1.28,
+          "end": 1.76
+        },
+        {
+          "text": "che",
+          "start": 2.0,
+          "end": 2.06
+        },
+        {
+          "text": "è",
+          "start": 2.1,
+          "end": 2.14
+        },
+        {
+          "text": "il",
+          "start": 2.14,
+          "end": 2.22
+        },
+        {
+          "text": "più",
+          "start": 2.26,
+          "end": 2.34
+        },
+        {
+          "text": "semplice?",
+          "start": 2.44,
+          "end": 2.9
+        }
+      ]
+    },
+    {
+      "start": 3.58,
+      "end": 4.22,
+      "text": "Guarda le forme.",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 3.58,
+          "end": 3.82
+        },
+        {
+          "text": "le",
+          "start": 3.86,
+          "end": 3.92
+        },
+        {
+          "text": "forme.",
+          "start": 3.96,
+          "end": 4.22
+        }
+      ]
+    },
+    {
+      "start": 4.78,
+      "end": 7.921,
+      "text": "L'errore è fatto di due segmenti dritti, le altre due sono curve.",
+      "words": [
+        {
+          "text": "L'errore",
+          "start": 4.78,
+          "end": 5.12
+        },
+        {
+          "text": "è",
+          "start": 5.16,
+          "end": 5.2
+        },
+        {
+          "text": "fatto",
+          "start": 5.2,
+          "end": 5.42
+        },
+        {
+          "text": "di",
+          "start": 5.46,
+          "end": 5.52
+        },
+        {
+          "text": "due",
+          "start": 5.56,
+          "end": 5.68
+        },
+        {
+          "text": "segmenti",
+          "start": 5.74,
+          "end": 6.121
+        },
+        {
+          "text": "dritti,",
+          "start": 6.161,
+          "end": 6.581
+        },
+        {
+          "text": "le",
+          "start": 6.881,
+          "end": 6.941
+        },
+        {
+          "text": "altre",
+          "start": 7.001,
+          "end": 7.201
+        },
+        {
+          "text": "due",
+          "start": 7.241,
+          "end": 7.361
+        },
+        {
+          "text": "sono",
+          "start": 7.401,
+          "end": 7.561
+        },
+        {
+          "text": "curve.",
+          "start": 7.601,
+          "end": 7.921
+        }
+      ]
+    },
+    {
+      "start": 8.621,
+      "end": 9.541,
+      "text": "E questo cambia tutto.",
+      "words": [
+        {
+          "text": "E",
+          "start": 8.621,
+          "end": 8.661
+        },
+        {
+          "text": "questo",
+          "start": 8.701,
+          "end": 8.941
+        },
+        {
+          "text": "cambia",
+          "start": 9.001,
+          "end": 9.221
+        },
+        {
+          "text": "tutto.",
+          "start": 9.281,
+          "end": 9.541
+        }
+      ]
+    },
+    {
+      "start": 10.441,
+      "end": 13.701,
+      "text": "Prendi un nodo con sette e tre: sbagli il trenta per cento.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 10.441,
+          "end": 10.681
+        },
+        {
+          "text": "un",
+          "start": 10.721,
+          "end": 10.781
+        },
+        {
+          "text": "nodo",
+          "start": 10.801,
+          "end": 10.981
+        },
+        {
+          "text": "con",
+          "start": 11.041,
+          "end": 11.201
+        },
+        {
+          "text": "sette",
+          "start": 11.321,
+          "end": 11.681
+        },
+        {
+          "text": "e",
+          "start": 11.861,
+          "end": 11.901
+        },
+        {
+          "text": "tre:",
+          "start": 11.981,
+          "end": 12.121
+        },
+        {
+          "text": "sbagli",
+          "start": 12.501,
+          "end": 12.821
+        },
+        {
+          "text": "il",
+          "start": 12.881,
+          "end": 12.941
+        },
+        {
+          "text": "trenta",
+          "start": 12.981,
+          "end": 13.221
+        },
+        {
+          "text": "per",
+          "start": 13.261,
+          "end": 13.361
+        },
+        {
+          "text": "cento.",
+          "start": 13.401,
+          "end": 13.701
+        }
+      ]
+    },
+    {
+      "start": 14.461,
+      "end": 17.161,
+      "text": "Lo dividi, e ottieni un figlio completamente puro.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 14.461,
+          "end": 14.541
+        },
+        {
+          "text": "dividi,",
+          "start": 14.581,
+          "end": 14.941
+        },
+        {
+          "text": "e",
+          "start": 15.541,
+          "end": 15.581
+        },
+        {
+          "text": "ottieni",
+          "start": 15.601,
+          "end": 15.861
+        },
+        {
+          "text": "un",
+          "start": 15.921,
+          "end": 15.981
+        },
+        {
+          "text": "figlio",
+          "start": 16.021,
+          "end": 16.241
+        },
+        {
+          "text": "completamente",
+          "start": 16.301,
+          "end": 16.881
+        },
+        {
+          "text": "puro.",
+          "start": 16.921,
+          "end": 17.161
+        }
+      ]
+    },
+    {
+      "start": 17.421,
+      "end": 18.542,
+      "text": "È un progresso evidente.",
+      "words": [
+        {
+          "text": "È",
+          "start": 17.421,
+          "end": 17.461
+        },
+        {
+          "text": "un",
+          "start": 17.561,
+          "end": 17.641
+        },
+        {
+          "text": "progresso",
+          "start": 17.661,
+          "end": 18.062
+        },
+        {
+          "text": "evidente.",
+          "start": 18.102,
+          "end": 18.542
+        }
+      ]
+    },
+    {
+      "start": 19.222,
+      "end": 20.822,
+      "text": "Ma gli errori restano tre su dieci.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 19.222,
+          "end": 19.282
+        },
+        {
+          "text": "gli",
+          "start": 19.322,
+          "end": 19.422
+        },
+        {
+          "text": "errori",
+          "start": 19.482,
+          "end": 19.782
+        },
+        {
+          "text": "restano",
+          "start": 19.922,
+          "end": 20.222
+        },
+        {
+          "text": "tre",
+          "start": 20.282,
+          "end": 20.382
+        },
+        {
+          "text": "su",
+          "start": 20.442,
+          "end": 20.502
+        },
+        {
+          "text": "dieci.",
+          "start": 20.542,
+          "end": 20.822
+        }
+      ]
+    },
+    {
+      "start": 21.522,
+      "end": 25.042,
+      "text": "E anche questa divisione, molto peggiore, dà ancora tre su dieci.",
+      "words": [
+        {
+          "text": "E",
+          "start": 21.522,
+          "end": 21.562
+        },
+        {
+          "text": "anche",
+          "start": 21.642,
+          "end": 21.822
+        },
+        {
+          "text": "questa",
+          "start": 21.862,
+          "end": 22.102
+        },
+        {
+          "text": "divisione,",
+          "start": 22.142,
+          "end": 22.662
+        },
+        {
+          "text": "molto",
+          "start": 22.782,
+          "end": 23.002
+        },
+        {
+          "text": "peggiore,",
+          "start": 23.022,
+          "end": 23.482
+        },
+        {
+          "text": "dà",
+          "start": 23.962,
+          "end": 24.022
+        },
+        {
+          "text": "ancora",
+          "start": 24.102,
+          "end": 24.402
+        },
+        {
+          "text": "tre",
+          "start": 24.462,
+          "end": 24.562
+        },
+        {
+          "text": "su",
+          "start": 24.622,
+          "end": 24.682
+        },
+        {
+          "text": "dieci.",
+          "start": 24.742,
+          "end": 25.042
+        }
+      ]
+    },
+    {
+      "start": 25.702,
+      "end": 26.842,
+      "text": "L'errore non le distingue.",
+      "words": [
+        {
+          "text": "L'errore",
+          "start": 25.702,
+          "end": 26.042
+        },
+        {
+          "text": "non",
+          "start": 26.142,
+          "end": 26.262
+        },
+        {
+          "text": "le",
+          "start": 26.282,
+          "end": 26.362
+        },
+        {
+          "text": "distingue.",
+          "start": 26.402,
+          "end": 26.842
+        }
+      ]
+    },
+    {
+      "start": 27.322,
+      "end": 30.303,
+      "text": "Il Gini sì: zero trentaquattro contro zero quarantadue.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 27.322,
+          "end": 27.382
+        },
+        {
+          "text": "Gini",
+          "start": 27.422,
+          "end": 27.602
+        },
+        {
+          "text": "sì:",
+          "start": 27.662,
+          "end": 27.742
+        },
+        {
+          "text": "zero",
+          "start": 28.362,
+          "end": 28.562
+        },
+        {
+          "text": "trentaquattro",
+          "start": 28.582,
+          "end": 29.202
+        },
+        {
+          "text": "contro",
+          "start": 29.222,
+          "end": 29.502
+        },
+        {
+          "text": "zero",
+          "start": 29.602,
+          "end": 29.743
+        },
+        {
+          "text": "quarantadue.",
+          "start": 29.783,
+          "end": 30.303
+        }
+      ]
+    },
+    {
+      "start": 31.263,
+      "end": 34.363,
+      "text": "Per questo di solito si cresce l'albero con Gini o entropia.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 31.263,
+          "end": 31.383
+        },
+        {
+          "text": "questo",
+          "start": 31.403,
+          "end": 31.623
+        },
+        {
+          "text": "di",
+          "start": 31.663,
+          "end": 31.723
+        },
+        {
+          "text": "solito",
+          "start": 31.763,
+          "end": 32.063
+        },
+        {
+          "text": "si",
+          "start": 32.163,
+          "end": 32.243
+        },
+        {
+          "text": "cresce",
+          "start": 32.283,
+          "end": 32.583
+        },
+        {
+          "text": "l'albero",
+          "start": 32.623,
+          "end": 32.963
+        },
+        {
+          "text": "con",
+          "start": 33.023,
+          "end": 33.203
+        },
+        {
+          "text": "Gini",
+          "start": 33.283,
+          "end": 33.583
+        },
+        {
+          "text": "o",
+          "start": 33.763,
+          "end": 33.803
+        },
+        {
+          "text": "entropia.",
+          "start": 33.883,
+          "end": 34.363
+        }
+      ]
+    },
+    {
+      "start": 34.783,
+      "end": 36.463,
+      "text": "L'errore si usa più volentieri per potare.",
+      "words": [
+        {
+          "text": "L'errore",
+          "start": 34.783,
+          "end": 35.103
+        },
+        {
+          "text": "si",
+          "start": 35.203,
+          "end": 35.243
+        },
+        {
+          "text": "usa",
+          "start": 35.303,
+          "end": 35.423
+        },
+        {
+          "text": "più",
+          "start": 35.463,
+          "end": 35.543
+        },
+        {
+          "text": "volentieri",
+          "start": 35.583,
+          "end": 35.963
+        },
+        {
+          "text": "per",
+          "start": 36.003,
+          "end": 36.103
+        },
+        {
+          "text": "potare.",
+          "start": 36.123,
+          "end": 36.463
+        }
+      ]
+    },
+    {
+      "start": 37.043,
+      "end": 40.483,
+      "text": "Ma nell'esercizio che facciamo adesso, il professore usa proprio l'errore,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 37.043,
+          "end": 37.103
+        },
+        {
+          "text": "nell'esercizio",
+          "start": 37.203,
+          "end": 37.843
+        },
+        {
+          "text": "che",
+          "start": 37.863,
+          "end": 37.943
+        },
+        {
+          "text": "facciamo",
+          "start": 37.963,
+          "end": 38.263
+        },
+        {
+          "text": "adesso,",
+          "start": 38.303,
+          "end": 38.663
+        },
+        {
+          "text": "il",
+          "start": 38.883,
+          "end": 38.963
+        },
+        {
+          "text": "professore",
+          "start": 38.983,
+          "end": 39.463
+        },
+        {
+          "text": "usa",
+          "start": 39.503,
+          "end": 39.643
+        },
+        {
+          "text": "proprio",
+          "start": 39.723,
+          "end": 40.003
+        },
+        {
+          "text": "l'errore,",
+          "start": 40.063,
+          "end": 40.483
+        }
+      ]
+    },
+    {
+      "start": 40.723,
+      "end": 41.744,
+      "text": "perché i conti sono rapidi.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 40.723,
+          "end": 40.923
+        },
+        {
+          "text": "i",
+          "start": 40.943,
+          "end": 40.983
+        },
+        {
+          "text": "conti",
+          "start": 40.983,
+          "end": 41.183
+        },
+        {
+          "text": "sono",
+          "start": 41.223,
+          "end": 41.383
+        },
+        {
+          "text": "rapidi.",
+          "start": 41.423,
+          "end": 41.744
+        }
+      ]
+    }
+  ]
+}

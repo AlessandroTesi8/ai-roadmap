@@ -1,0 +1,438 @@
+{
+  "duration": 34.033,
+  "segments": [
+    {
+      "start": 1.388,
+      "end": 2.508,
+      "text": "La procedura è meccanica:",
+      "words": [
+        {
+          "text": "La",
+          "start": 1.388,
+          "end": 1.448
+        },
+        {
+          "text": "procedura",
+          "start": 1.488,
+          "end": 1.868
+        },
+        {
+          "text": "è",
+          "start": 1.908,
+          "end": 1.948
+        },
+        {
+          "text": "meccanica:",
+          "start": 1.988,
+          "end": 2.508
+        }
+      ]
+    },
+    {
+      "start": 3.148,
+      "end": 5.529,
+      "text": "minimo, unione, aggiornamento.",
+      "words": [
+        {
+          "text": "minimo,",
+          "start": 3.148,
+          "end": 3.508
+        },
+        {
+          "text": "unione,",
+          "start": 4.008,
+          "end": 4.468
+        },
+        {
+          "text": "aggiornamento.",
+          "start": 4.849,
+          "end": 5.529
+        }
+      ]
+    },
+    {
+      "start": 6.549,
+      "end": 10.309,
+      "text": "MIN e MAX sono i due estremi, e i loro difetti sono speculari.",
+      "words": [
+        {
+          "text": "MIN",
+          "start": 6.549,
+          "end": 6.769
+        },
+        {
+          "text": "e",
+          "start": 6.989,
+          "end": 7.029
+        },
+        {
+          "text": "MAX",
+          "start": 7.109,
+          "end": 7.309
+        },
+        {
+          "text": "sono",
+          "start": 7.629,
+          "end": 7.789
+        },
+        {
+          "text": "i",
+          "start": 7.829,
+          "end": 7.869
+        },
+        {
+          "text": "due",
+          "start": 7.869,
+          "end": 7.989
+        },
+        {
+          "text": "estremi,",
+          "start": 8.029,
+          "end": 8.409
+        },
+        {
+          "text": "e",
+          "start": 8.869,
+          "end": 8.909
+        },
+        {
+          "text": "i",
+          "start": 8.969,
+          "end": 9.009
+        },
+        {
+          "text": "loro",
+          "start": 9.049,
+          "end": 9.189
+        },
+        {
+          "text": "difetti",
+          "start": 9.229,
+          "end": 9.549
+        },
+        {
+          "text": "sono",
+          "start": 9.589,
+          "end": 9.749
+        },
+        {
+          "text": "speculari.",
+          "start": 9.789,
+          "end": 10.309
+        }
+      ]
+    },
+    {
+      "start": 11.05,
+      "end": 14.11,
+      "text": "La media sta in mezzo, e Ward ragiona come K-means.",
+      "words": [
+        {
+          "text": "La",
+          "start": 11.05,
+          "end": 11.11
+        },
+        {
+          "text": "media",
+          "start": 11.13,
+          "end": 11.33
+        },
+        {
+          "text": "sta",
+          "start": 11.37,
+          "end": 11.47
+        },
+        {
+          "text": "in",
+          "start": 11.53,
+          "end": 11.59
+        },
+        {
+          "text": "mezzo,",
+          "start": 11.63,
+          "end": 11.99
+        },
+        {
+          "text": "e",
+          "start": 12.51,
+          "end": 12.55
+        },
+        {
+          "text": "Ward",
+          "start": 12.63,
+          "end": 12.87
+        },
+        {
+          "text": "ragiona",
+          "start": 12.99,
+          "end": 13.27
+        },
+        {
+          "text": "come",
+          "start": 13.31,
+          "end": 13.49
+        },
+        {
+          "text": "K-means.",
+          "start": 13.55,
+          "end": 14.11
+        }
+      ]
+    },
+    {
+      "start": 15.03,
+      "end": 17.811,
+      "text": "Il numero di cluster lo decidi alla fine, guardando l'albero.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 15.03,
+          "end": 15.13
+        },
+        {
+          "text": "numero",
+          "start": 15.17,
+          "end": 15.41
+        },
+        {
+          "text": "di",
+          "start": 15.45,
+          "end": 15.51
+        },
+        {
+          "text": "cluster",
+          "start": 15.53,
+          "end": 15.95
+        },
+        {
+          "text": "lo",
+          "start": 16.03,
+          "end": 16.11
+        },
+        {
+          "text": "decidi",
+          "start": 16.15,
+          "end": 16.43
+        },
+        {
+          "text": "alla",
+          "start": 16.51,
+          "end": 16.65
+        },
+        {
+          "text": "fine,",
+          "start": 16.71,
+          "end": 16.97
+        },
+        {
+          "text": "guardando",
+          "start": 17.07,
+          "end": 17.41
+        },
+        {
+          "text": "l'albero.",
+          "start": 17.45,
+          "end": 17.811
+        }
+      ]
+    },
+    {
+      "start": 18.551,
+      "end": 20.671,
+      "text": "Ma paghi in memoria, e gli errori restano.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 18.551,
+          "end": 18.631
+        },
+        {
+          "text": "paghi",
+          "start": 18.711,
+          "end": 18.931
+        },
+        {
+          "text": "in",
+          "start": 18.991,
+          "end": 19.031
+        },
+        {
+          "text": "memoria,",
+          "start": 19.091,
+          "end": 19.571
+        },
+        {
+          "text": "e",
+          "start": 19.751,
+          "end": 19.791
+        },
+        {
+          "text": "gli",
+          "start": 19.811,
+          "end": 19.931
+        },
+        {
+          "text": "errori",
+          "start": 19.971,
+          "end": 20.231
+        },
+        {
+          "text": "restano.",
+          "start": 20.271,
+          "end": 20.671
+        }
+      ]
+    },
+    {
+      "start": 21.971,
+      "end": 26.632,
+      "text": "Il single link aveva un'idea bellissima, seguire le forme qualunque siano.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 21.971,
+          "end": 22.091
+        },
+        {
+          "text": "single",
+          "start": 22.191,
+          "end": 22.491
+        },
+        {
+          "text": "link",
+          "start": 22.551,
+          "end": 22.791
+        },
+        {
+          "text": "aveva",
+          "start": 22.951,
+          "end": 23.191
+        },
+        {
+          "text": "un'idea",
+          "start": 23.271,
+          "end": 23.531
+        },
+        {
+          "text": "bellissima,",
+          "start": 23.611,
+          "end": 24.272
+        },
+        {
+          "text": "seguire",
+          "start": 24.712,
+          "end": 25.132
+        },
+        {
+          "text": "le",
+          "start": 25.192,
+          "end": 25.252
+        },
+        {
+          "text": "forme",
+          "start": 25.312,
+          "end": 25.692
+        },
+        {
+          "text": "qualunque",
+          "start": 25.772,
+          "end": 26.212
+        },
+        {
+          "text": "siano.",
+          "start": 26.292,
+          "end": 26.632
+        }
+      ]
+    },
+    {
+      "start": 27.232,
+      "end": 29.352,
+      "text": "Gli mancava la capacità di riconoscere il rumore.",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 27.232,
+          "end": 27.332
+        },
+        {
+          "text": "mancava",
+          "start": 27.372,
+          "end": 27.692
+        },
+        {
+          "text": "la",
+          "start": 27.732,
+          "end": 27.792
+        },
+        {
+          "text": "capacità",
+          "start": 27.832,
+          "end": 28.232
+        },
+        {
+          "text": "di",
+          "start": 28.292,
+          "end": 28.352
+        },
+        {
+          "text": "riconoscere",
+          "start": 28.392,
+          "end": 28.912
+        },
+        {
+          "text": "il",
+          "start": 28.932,
+          "end": 28.992
+        },
+        {
+          "text": "rumore.",
+          "start": 29.032,
+          "end": 29.352
+        }
+      ]
+    },
+    {
+      "start": 30.232,
+      "end": 33.533,
+      "text": "L'algoritmo della prossima lezione aggiunge esattamente questo.",
+      "words": [
+        {
+          "text": "L'algoritmo",
+          "start": 30.232,
+          "end": 30.793
+        },
+        {
+          "text": "della",
+          "start": 30.833,
+          "end": 30.993
+        },
+        {
+          "text": "prossima",
+          "start": 31.033,
+          "end": 31.413
+        },
+        {
+          "text": "lezione",
+          "start": 31.473,
+          "end": 31.953
+        },
+        {
+          "text": "aggiunge",
+          "start": 32.113,
+          "end": 32.493
+        },
+        {
+          "text": "esattamente",
+          "start": 32.533,
+          "end": 33.173
+        },
+        {
+          "text": "questo.",
+          "start": 33.233,
+          "end": 33.533
+        }
+      ]
+    }
+  ]
+}

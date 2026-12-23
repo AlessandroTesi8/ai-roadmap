@@ -1,0 +1,677 @@
+{
+  "duration": 49.596,
+  "segments": [
+    {
+      "start": 0.433,
+      "end": 2.393,
+      "text": "X-Means mette insieme i pezzi.",
+      "words": [
+        {
+          "text": "X-Means",
+          "start": 0.433,
+          "end": 0.973
+        },
+        {
+          "text": "mette",
+          "start": 1.373,
+          "end": 1.613
+        },
+        {
+          "text": "insieme",
+          "start": 1.653,
+          "end": 1.953
+        },
+        {
+          "text": "i",
+          "start": 1.973,
+          "end": 2.013
+        },
+        {
+          "text": "pezzi.",
+          "start": 2.033,
+          "end": 2.393
+        }
+      ]
+    },
+    {
+      "start": 3.173,
+      "end": 6.353,
+      "text": "Tu dai un intervallo: fra tre e venti cluster,",
+      "words": [
+        {
+          "text": "Tu",
+          "start": 3.173,
+          "end": 3.253
+        },
+        {
+          "text": "dai",
+          "start": 3.333,
+          "end": 3.493
+        },
+        {
+          "text": "un",
+          "start": 3.533,
+          "end": 3.613
+        },
+        {
+          "text": "intervallo:",
+          "start": 3.653,
+          "end": 4.233
+        },
+        {
+          "text": "fra",
+          "start": 4.653,
+          "end": 4.773
+        },
+        {
+          "text": "tre",
+          "start": 4.873,
+          "end": 5.013
+        },
+        {
+          "text": "e",
+          "start": 5.333,
+          "end": 5.373
+        },
+        {
+          "text": "venti",
+          "start": 5.613,
+          "end": 5.853
+        },
+        {
+          "text": "cluster,",
+          "start": 5.893,
+          "end": 6.353
+        }
+      ]
+    },
+    {
+      "start": 6.433,
+      "end": 6.933,
+      "text": "per esempio.",
+      "words": [
+        {
+          "text": "per",
+          "start": 6.433,
+          "end": 6.533
+        },
+        {
+          "text": "esempio.",
+          "start": 6.553,
+          "end": 6.933
+        }
+      ]
+    },
+    {
+      "start": 7.613,
+      "end": 8.453,
+      "text": "Si parte dal minimo.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 7.613,
+          "end": 7.673
+        },
+        {
+          "text": "parte",
+          "start": 7.713,
+          "end": 7.933
+        },
+        {
+          "text": "dal",
+          "start": 7.973,
+          "end": 8.093
+        },
+        {
+          "text": "minimo.",
+          "start": 8.133,
+          "end": 8.453
+        }
+      ]
+    },
+    {
+      "start": 9.313,
+      "end": 10.653,
+      "text": "Ogni centro si sdoppia:",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 9.313,
+          "end": 9.493
+        },
+        {
+          "text": "centro",
+          "start": 9.553,
+          "end": 9.913
+        },
+        {
+          "text": "si",
+          "start": 10.093,
+          "end": 10.173
+        },
+        {
+          "text": "sdoppia:",
+          "start": 10.233,
+          "end": 10.653
+        }
+      ]
+    },
+    {
+      "start": 11.433,
+      "end": 16.914,
+      "text": "due figli, in direzioni opposte, a una distanza proporzionale alla grandezza della regione.",
+      "words": [
+        {
+          "text": "due",
+          "start": 11.433,
+          "end": 11.573
+        },
+        {
+          "text": "figli,",
+          "start": 11.613,
+          "end": 11.953
+        },
+        {
+          "text": "in",
+          "start": 12.453,
+          "end": 12.553
+        },
+        {
+          "text": "direzioni",
+          "start": 12.633,
+          "end": 13.074
+        },
+        {
+          "text": "opposte,",
+          "start": 13.134,
+          "end": 13.634
+        },
+        {
+          "text": "a",
+          "start": 14.014,
+          "end": 14.054
+        },
+        {
+          "text": "una",
+          "start": 14.114,
+          "end": 14.234
+        },
+        {
+          "text": "distanza",
+          "start": 14.274,
+          "end": 14.654
+        },
+        {
+          "text": "proporzionale",
+          "start": 14.694,
+          "end": 15.314
+        },
+        {
+          "text": "alla",
+          "start": 15.354,
+          "end": 15.514
+        },
+        {
+          "text": "grandezza",
+          "start": 15.574,
+          "end": 16.194
+        },
+        {
+          "text": "della",
+          "start": 16.254,
+          "end": 16.454
+        },
+        {
+          "text": "regione.",
+          "start": 16.494,
+          "end": 16.914
+        }
+      ]
+    },
+    {
+      "start": 17.794,
+      "end": 21.254,
+      "text": "Dentro ogni regione si fa un piccolo K-means con due centri.",
+      "words": [
+        {
+          "text": "Dentro",
+          "start": 17.794,
+          "end": 18.054
+        },
+        {
+          "text": "ogni",
+          "start": 18.114,
+          "end": 18.294
+        },
+        {
+          "text": "regione",
+          "start": 18.374,
+          "end": 18.754
+        },
+        {
+          "text": "si",
+          "start": 19.154,
+          "end": 19.214
+        },
+        {
+          "text": "fa",
+          "start": 19.254,
+          "end": 19.314
+        },
+        {
+          "text": "un",
+          "start": 19.394,
+          "end": 19.454
+        },
+        {
+          "text": "piccolo",
+          "start": 19.514,
+          "end": 19.874
+        },
+        {
+          "text": "K-means",
+          "start": 19.914,
+          "end": 20.374
+        },
+        {
+          "text": "con",
+          "start": 20.494,
+          "end": 20.614
+        },
+        {
+          "text": "due",
+          "start": 20.674,
+          "end": 20.814
+        },
+        {
+          "text": "centri.",
+          "start": 20.854,
+          "end": 21.254
+        }
+      ]
+    },
+    {
+      "start": 21.914,
+      "end": 23.674,
+      "text": "Poi il giudice, il BIC:",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 21.914,
+          "end": 22.094
+        },
+        {
+          "text": "il",
+          "start": 22.354,
+          "end": 22.434
+        },
+        {
+          "text": "giudice,",
+          "start": 22.494,
+          "end": 22.854
+        },
+        {
+          "text": "il",
+          "start": 23.274,
+          "end": 23.374
+        },
+        {
+          "text": "BIC:",
+          "start": 23.454,
+          "end": 23.674
+        }
+      ]
+    },
+    {
+      "start": 24.434,
+      "end": 27.635,
+      "text": "in questa zona erano meglio due centri, o ne bastava uno?",
+      "words": [
+        {
+          "text": "in",
+          "start": 24.434,
+          "end": 24.494
+        },
+        {
+          "text": "questa",
+          "start": 24.534,
+          "end": 24.754
+        },
+        {
+          "text": "zona",
+          "start": 24.834,
+          "end": 25.074
+        },
+        {
+          "text": "erano",
+          "start": 25.234,
+          "end": 25.474
+        },
+        {
+          "text": "meglio",
+          "start": 25.554,
+          "end": 25.834
+        },
+        {
+          "text": "due",
+          "start": 25.894,
+          "end": 26.014
+        },
+        {
+          "text": "centri,",
+          "start": 26.074,
+          "end": 26.514
+        },
+        {
+          "text": "o",
+          "start": 26.914,
+          "end": 26.954
+        },
+        {
+          "text": "ne",
+          "start": 26.994,
+          "end": 27.054
+        },
+        {
+          "text": "bastava",
+          "start": 27.094,
+          "end": 27.414
+        },
+        {
+          "text": "uno?",
+          "start": 27.495,
+          "end": 27.635
+        }
+      ]
+    },
+    {
+      "start": 28.435,
+      "end": 29.535,
+      "text": "Chi vince resta.",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 28.435,
+          "end": 28.515
+        },
+        {
+          "text": "vince",
+          "start": 28.575,
+          "end": 28.855
+        },
+        {
+          "text": "resta.",
+          "start": 29.195,
+          "end": 29.535
+        }
+      ]
+    },
+    {
+      "start": 30.475,
+      "end": 33.795,
+      "text": "Si ripete, il numero di cluster cresce solo dove serve,",
+      "words": [
+        {
+          "text": "Si",
+          "start": 30.475,
+          "end": 30.555
+        },
+        {
+          "text": "ripete,",
+          "start": 30.615,
+          "end": 30.995
+        },
+        {
+          "text": "il",
+          "start": 31.395,
+          "end": 31.475
+        },
+        {
+          "text": "numero",
+          "start": 31.515,
+          "end": 31.735
+        },
+        {
+          "text": "di",
+          "start": 31.775,
+          "end": 31.835
+        },
+        {
+          "text": "cluster",
+          "start": 31.895,
+          "end": 32.295
+        },
+        {
+          "text": "cresce",
+          "start": 32.355,
+          "end": 32.675
+        },
+        {
+          "text": "solo",
+          "start": 32.855,
+          "end": 33.135
+        },
+        {
+          "text": "dove",
+          "start": 33.175,
+          "end": 33.355
+        },
+        {
+          "text": "serve,",
+          "start": 33.415,
+          "end": 33.795
+        }
+      ]
+    },
+    {
+      "start": 34.435,
+      "end": 37.975,
+      "text": "e alla fine si restituisce il modello col punteggio complessivo migliore.",
+      "words": [
+        {
+          "text": "e",
+          "start": 34.435,
+          "end": 34.475
+        },
+        {
+          "text": "alla",
+          "start": 34.495,
+          "end": 34.615
+        },
+        {
+          "text": "fine",
+          "start": 34.655,
+          "end": 34.835
+        },
+        {
+          "text": "si",
+          "start": 34.895,
+          "end": 34.955
+        },
+        {
+          "text": "restituisce",
+          "start": 35.015,
+          "end": 35.535
+        },
+        {
+          "text": "il",
+          "start": 35.595,
+          "end": 35.655
+        },
+        {
+          "text": "modello",
+          "start": 35.695,
+          "end": 36.055
+        },
+        {
+          "text": "col",
+          "start": 36.095,
+          "end": 36.235
+        },
+        {
+          "text": "punteggio",
+          "start": 36.255,
+          "end": 36.655
+        },
+        {
+          "text": "complessivo",
+          "start": 36.755,
+          "end": 37.475
+        },
+        {
+          "text": "migliore.",
+          "start": 37.515,
+          "end": 37.975
+        }
+      ]
+    },
+    {
+      "start": 39.195,
+      "end": 40.615,
+      "text": "La domanda d'esame è proprio questa:",
+      "words": [
+        {
+          "text": "La",
+          "start": 39.195,
+          "end": 39.255
+        },
+        {
+          "text": "domanda",
+          "start": 39.295,
+          "end": 39.595
+        },
+        {
+          "text": "d'esame",
+          "start": 39.615,
+          "end": 39.895
+        },
+        {
+          "text": "è",
+          "start": 39.935,
+          "end": 39.975
+        },
+        {
+          "text": "proprio",
+          "start": 39.975,
+          "end": 40.235
+        },
+        {
+          "text": "questa:",
+          "start": 40.255,
+          "end": 40.615
+        }
+      ]
+    },
+    {
+      "start": 41.415,
+      "end": 42.856,
+      "text": "il BIC si usa due volte.",
+      "words": [
+        {
+          "text": "il",
+          "start": 41.415,
+          "end": 41.515
+        },
+        {
+          "text": "BIC",
+          "start": 41.595,
+          "end": 41.815
+        },
+        {
+          "text": "si",
+          "start": 41.936,
+          "end": 41.996
+        },
+        {
+          "text": "usa",
+          "start": 42.036,
+          "end": 42.176
+        },
+        {
+          "text": "due",
+          "start": 42.296,
+          "end": 42.456
+        },
+        {
+          "text": "volte.",
+          "start": 42.496,
+          "end": 42.856
+        }
+      ]
+    },
+    {
+      "start": 43.536,
+      "end": 45.216,
+      "text": "Locale, per ogni divisione.",
+      "words": [
+        {
+          "text": "Locale,",
+          "start": 43.536,
+          "end": 43.996
+        },
+        {
+          "text": "per",
+          "start": 44.356,
+          "end": 44.476
+        },
+        {
+          "text": "ogni",
+          "start": 44.516,
+          "end": 44.656
+        },
+        {
+          "text": "divisione.",
+          "start": 44.696,
+          "end": 45.216
+        }
+      ]
+    },
+    {
+      "start": 45.976,
+      "end": 49.096,
+      "text": "Globale, per scegliere quanti cluster dare in uscita.",
+      "words": [
+        {
+          "text": "Globale,",
+          "start": 45.976,
+          "end": 46.576
+        },
+        {
+          "text": "per",
+          "start": 46.936,
+          "end": 47.056
+        },
+        {
+          "text": "scegliere",
+          "start": 47.076,
+          "end": 47.416
+        },
+        {
+          "text": "quanti",
+          "start": 47.536,
+          "end": 47.896
+        },
+        {
+          "text": "cluster",
+          "start": 47.936,
+          "end": 48.356
+        },
+        {
+          "text": "dare",
+          "start": 48.436,
+          "end": 48.636
+        },
+        {
+          "text": "in",
+          "start": 48.656,
+          "end": 48.716
+        },
+        {
+          "text": "uscita.",
+          "start": 48.756,
+          "end": 49.096
+        }
+      ]
+    }
+  ]
+}

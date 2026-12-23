@@ -1,0 +1,681 @@
+{
+  "duration": 41.636,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.34,
+      "text": "Chiedi un mutuo, e un programma risponde di no.",
+      "words": [
+        {
+          "text": "Chiedi",
+          "start": 0.0,
+          "end": 0.26
+        },
+        {
+          "text": "un",
+          "start": 0.34,
+          "end": 0.4
+        },
+        {
+          "text": "mutuo,",
+          "start": 0.44,
+          "end": 0.82
+        },
+        {
+          "text": "e",
+          "start": 1.04,
+          "end": 1.08
+        },
+        {
+          "text": "un",
+          "start": 1.12,
+          "end": 1.18
+        },
+        {
+          "text": "programma",
+          "start": 1.2,
+          "end": 1.62
+        },
+        {
+          "text": "risponde",
+          "start": 1.7,
+          "end": 2.08
+        },
+        {
+          "text": "di",
+          "start": 2.14,
+          "end": 2.2
+        },
+        {
+          "text": "no.",
+          "start": 2.26,
+          "end": 2.34
+        }
+      ]
+    },
+    {
+      "start": 2.94,
+      "end": 4.6,
+      "text": "Chiedi perché, e nessuno lo sa.",
+      "words": [
+        {
+          "text": "Chiedi",
+          "start": 2.94,
+          "end": 3.18
+        },
+        {
+          "text": "perché,",
+          "start": 3.26,
+          "end": 3.6
+        },
+        {
+          "text": "e",
+          "start": 3.88,
+          "end": 3.92
+        },
+        {
+          "text": "nessuno",
+          "start": 3.98,
+          "end": 4.36
+        },
+        {
+          "text": "lo",
+          "start": 4.4,
+          "end": 4.46
+        },
+        {
+          "text": "sa.",
+          "start": 4.5,
+          "end": 4.6
+        }
+      ]
+    },
+    {
+      "start": 5.38,
+      "end": 7.621,
+      "text": "Il modello è una scatola nera: o è segreto,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 5.38,
+          "end": 5.46
+        },
+        {
+          "text": "modello",
+          "start": 5.5,
+          "end": 5.76
+        },
+        {
+          "text": "è",
+          "start": 5.78,
+          "end": 5.82
+        },
+        {
+          "text": "una",
+          "start": 5.82,
+          "end": 5.92
+        },
+        {
+          "text": "scatola",
+          "start": 5.96,
+          "end": 6.281
+        },
+        {
+          "text": "nera:",
+          "start": 6.321,
+          "end": 6.501
+        },
+        {
+          "text": "o",
+          "start": 6.901,
+          "end": 6.941
+        },
+        {
+          "text": "è",
+          "start": 7.001,
+          "end": 7.041
+        },
+        {
+          "text": "segreto,",
+          "start": 7.121,
+          "end": 7.621
+        }
+      ]
+    },
+    {
+      "start": 8.021,
+      "end": 10.521,
+      "text": "o lo puoi leggere ma sono dieci milioni di numeri.",
+      "words": [
+        {
+          "text": "o",
+          "start": 8.021,
+          "end": 8.061
+        },
+        {
+          "text": "lo",
+          "start": 8.101,
+          "end": 8.161
+        },
+        {
+          "text": "puoi",
+          "start": 8.201,
+          "end": 8.341
+        },
+        {
+          "text": "leggere",
+          "start": 8.381,
+          "end": 8.721
+        },
+        {
+          "text": "ma",
+          "start": 8.761,
+          "end": 8.801
+        },
+        {
+          "text": "sono",
+          "start": 8.861,
+          "end": 9.041
+        },
+        {
+          "text": "dieci",
+          "start": 9.321,
+          "end": 9.701
+        },
+        {
+          "text": "milioni",
+          "start": 9.741,
+          "end": 10.081
+        },
+        {
+          "text": "di",
+          "start": 10.121,
+          "end": 10.181
+        },
+        {
+          "text": "numeri.",
+          "start": 10.241,
+          "end": 10.521
+        }
+      ]
+    },
+    {
+      "start": 11.301,
+      "end": 15.621,
+      "text": "Negli Stati Uniti un software stimava il rischio che un imputato commettesse nuovi reati.",
+      "words": [
+        {
+          "text": "Negli",
+          "start": 11.301,
+          "end": 11.481
+        },
+        {
+          "text": "Stati",
+          "start": 11.501,
+          "end": 11.701
+        },
+        {
+          "text": "Uniti",
+          "start": 11.741,
+          "end": 11.941
+        },
+        {
+          "text": "un",
+          "start": 12.001,
+          "end": 12.081
+        },
+        {
+          "text": "software",
+          "start": 12.141,
+          "end": 12.601
+        },
+        {
+          "text": "stimava",
+          "start": 12.641,
+          "end": 12.961
+        },
+        {
+          "text": "il",
+          "start": 13.001,
+          "end": 13.041
+        },
+        {
+          "text": "rischio",
+          "start": 13.081,
+          "end": 13.361
+        },
+        {
+          "text": "che",
+          "start": 13.401,
+          "end": 13.501
+        },
+        {
+          "text": "un",
+          "start": 13.541,
+          "end": 13.601
+        },
+        {
+          "text": "imputato",
+          "start": 13.641,
+          "end": 14.201
+        },
+        {
+          "text": "commettesse",
+          "start": 14.281,
+          "end": 14.881
+        },
+        {
+          "text": "nuovi",
+          "start": 14.941,
+          "end": 15.161
+        },
+        {
+          "text": "reati.",
+          "start": 15.241,
+          "end": 15.621
+        }
+      ]
+    },
+    {
+      "start": 16.441,
+      "end": 20.662,
+      "text": "Un'analisi ha mostrato che gli errori non erano distribuiti allo stesso modo fra bianchi e",
+      "words": [
+        {
+          "text": "Un'analisi",
+          "start": 16.441,
+          "end": 17.161
+        },
+        {
+          "text": "ha",
+          "start": 17.441,
+          "end": 17.501
+        },
+        {
+          "text": "mostrato",
+          "start": 17.541,
+          "end": 17.861
+        },
+        {
+          "text": "che",
+          "start": 17.901,
+          "end": 17.981
+        },
+        {
+          "text": "gli",
+          "start": 17.981,
+          "end": 18.081
+        },
+        {
+          "text": "errori",
+          "start": 18.101,
+          "end": 18.342
+        },
+        {
+          "text": "non",
+          "start": 18.402,
+          "end": 18.522
+        },
+        {
+          "text": "erano",
+          "start": 18.582,
+          "end": 18.782
+        },
+        {
+          "text": "distribuiti",
+          "start": 18.842,
+          "end": 19.302
+        },
+        {
+          "text": "allo",
+          "start": 19.342,
+          "end": 19.482
+        },
+        {
+          "text": "stesso",
+          "start": 19.522,
+          "end": 19.822
+        },
+        {
+          "text": "modo",
+          "start": 19.862,
+          "end": 20.062
+        },
+        {
+          "text": "fra",
+          "start": 20.102,
+          "end": 20.182
+        },
+        {
+          "text": "bianchi",
+          "start": 20.262,
+          "end": 20.562
+        },
+        {
+          "text": "e",
+          "start": 20.622,
+          "end": 20.662
+        }
+      ]
+    },
+    {
+      "start": 20.682,
+      "end": 20.942,
+      "text": "neri.",
+      "words": [
+        {
+          "text": "neri.",
+          "start": 20.682,
+          "end": 20.942
+        }
+      ]
+    },
+    {
+      "start": 21.982,
+      "end": 23.982,
+      "text": "Un'altra storia, raccontata in ogni corso:",
+      "words": [
+        {
+          "text": "Un'altra",
+          "start": 21.982,
+          "end": 22.262
+        },
+        {
+          "text": "storia,",
+          "start": 22.322,
+          "end": 22.682
+        },
+        {
+          "text": "raccontata",
+          "start": 22.882,
+          "end": 23.282
+        },
+        {
+          "text": "in",
+          "start": 23.322,
+          "end": 23.382
+        },
+        {
+          "text": "ogni",
+          "start": 23.402,
+          "end": 23.562
+        },
+        {
+          "text": "corso:",
+          "start": 23.602,
+          "end": 23.982
+        }
+      ]
+    },
+    {
+      "start": 24.562,
+      "end": 26.982,
+      "text": "una rete che riconosceva i carri armati benissimo.",
+      "words": [
+        {
+          "text": "una",
+          "start": 24.562,
+          "end": 24.662
+        },
+        {
+          "text": "rete",
+          "start": 24.702,
+          "end": 24.882
+        },
+        {
+          "text": "che",
+          "start": 24.942,
+          "end": 25.022
+        },
+        {
+          "text": "riconosceva",
+          "start": 25.062,
+          "end": 25.582
+        },
+        {
+          "text": "i",
+          "start": 25.582,
+          "end": 25.622
+        },
+        {
+          "text": "carri",
+          "start": 25.622,
+          "end": 25.842
+        },
+        {
+          "text": "armati",
+          "start": 25.882,
+          "end": 26.182
+        },
+        {
+          "text": "benissimo.",
+          "start": 26.302,
+          "end": 26.982
+        }
+      ]
+    },
+    {
+      "start": 27.522,
+      "end": 29.662,
+      "text": "Finché si scoprì che guardava lo sfondo delle foto.",
+      "words": [
+        {
+          "text": "Finché",
+          "start": 27.522,
+          "end": 27.722
+        },
+        {
+          "text": "si",
+          "start": 27.762,
+          "end": 27.822
+        },
+        {
+          "text": "scoprì",
+          "start": 27.842,
+          "end": 28.082
+        },
+        {
+          "text": "che",
+          "start": 28.122,
+          "end": 28.202
+        },
+        {
+          "text": "guardava",
+          "start": 28.262,
+          "end": 28.622
+        },
+        {
+          "text": "lo",
+          "start": 28.682,
+          "end": 28.762
+        },
+        {
+          "text": "sfondo",
+          "start": 28.802,
+          "end": 29.182
+        },
+        {
+          "text": "delle",
+          "start": 29.222,
+          "end": 29.402
+        },
+        {
+          "text": "foto.",
+          "start": 29.422,
+          "end": 29.662
+        }
+      ]
+    },
+    {
+      "start": 30.302,
+      "end": 33.763,
+      "text": "L'accuratezza era altissima, e il modello non aveva capito niente.",
+      "words": [
+        {
+          "text": "L'accuratezza",
+          "start": 30.302,
+          "end": 30.823
+        },
+        {
+          "text": "era",
+          "start": 30.863,
+          "end": 30.943
+        },
+        {
+          "text": "altissima,",
+          "start": 30.983,
+          "end": 31.483
+        },
+        {
+          "text": "e",
+          "start": 31.683,
+          "end": 31.723
+        },
+        {
+          "text": "il",
+          "start": 31.763,
+          "end": 31.843
+        },
+        {
+          "text": "modello",
+          "start": 31.863,
+          "end": 32.243
+        },
+        {
+          "text": "non",
+          "start": 32.363,
+          "end": 32.503
+        },
+        {
+          "text": "aveva",
+          "start": 32.543,
+          "end": 32.743
+        },
+        {
+          "text": "capito",
+          "start": 32.783,
+          "end": 33.103
+        },
+        {
+          "text": "niente.",
+          "start": 33.363,
+          "end": 33.763
+        }
+      ]
+    },
+    {
+      "start": 34.883,
+      "end": 39.203,
+      "text": "Spiegare serve a questo: a scoprire gli errori, a fidarsi per buoni motivi,",
+      "words": [
+        {
+          "text": "Spiegare",
+          "start": 34.883,
+          "end": 35.243
+        },
+        {
+          "text": "serve",
+          "start": 35.343,
+          "end": 35.563
+        },
+        {
+          "text": "a",
+          "start": 35.603,
+          "end": 35.643
+        },
+        {
+          "text": "questo:",
+          "start": 35.663,
+          "end": 35.963
+        },
+        {
+          "text": "a",
+          "start": 36.363,
+          "end": 36.403
+        },
+        {
+          "text": "scoprire",
+          "start": 36.423,
+          "end": 36.783
+        },
+        {
+          "text": "gli",
+          "start": 36.843,
+          "end": 36.963
+        },
+        {
+          "text": "errori,",
+          "start": 37.003,
+          "end": 37.363
+        },
+        {
+          "text": "a",
+          "start": 37.843,
+          "end": 37.883
+        },
+        {
+          "text": "fidarsi",
+          "start": 37.923,
+          "end": 38.343
+        },
+        {
+          "text": "per",
+          "start": 38.423,
+          "end": 38.543
+        },
+        {
+          "text": "buoni",
+          "start": 38.583,
+          "end": 38.783
+        },
+        {
+          "text": "motivi,",
+          "start": 38.843,
+          "end": 39.203
+        }
+      ]
+    },
+    {
+      "start": 39.663,
+      "end": 41.023,
+      "text": "e in Europa è anche un diritto.",
+      "words": [
+        {
+          "text": "e",
+          "start": 39.663,
+          "end": 39.703
+        },
+        {
+          "text": "in",
+          "start": 39.763,
+          "end": 39.823
+        },
+        {
+          "text": "Europa",
+          "start": 39.863,
+          "end": 40.183
+        },
+        {
+          "text": "è",
+          "start": 40.343,
+          "end": 40.383
+        },
+        {
+          "text": "anche",
+          "start": 40.423,
+          "end": 40.583
+        },
+        {
+          "text": "un",
+          "start": 40.623,
+          "end": 40.663
+        },
+        {
+          "text": "diritto.",
+          "start": 40.683,
+          "end": 41.023
+        }
+      ]
+    }
+  ]
+}

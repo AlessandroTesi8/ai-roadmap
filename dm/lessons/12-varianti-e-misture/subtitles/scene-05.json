@@ -1,0 +1,775 @@
+{
+  "duration": 52.671,
+  "segments": [
+    {
+      "start": 0.624,
+      "end": 1.564,
+      "text": "C'è un circolo vizioso.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 0.624,
+          "end": 0.704
+        },
+        {
+          "text": "un",
+          "start": 0.724,
+          "end": 0.784
+        },
+        {
+          "text": "circolo",
+          "start": 0.804,
+          "end": 1.124
+        },
+        {
+          "text": "vizioso.",
+          "start": 1.144,
+          "end": 1.564
+        }
+      ]
+    },
+    {
+      "start": 2.144,
+      "end": 5.605,
+      "text": "Se sapessi da quale gaussiana viene ogni punto, stimerei i parametri.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 2.144,
+          "end": 2.224
+        },
+        {
+          "text": "sapessi",
+          "start": 2.284,
+          "end": 2.644
+        },
+        {
+          "text": "da",
+          "start": 2.664,
+          "end": 2.724
+        },
+        {
+          "text": "quale",
+          "start": 2.784,
+          "end": 2.964
+        },
+        {
+          "text": "gaussiana",
+          "start": 3.024,
+          "end": 3.504
+        },
+        {
+          "text": "viene",
+          "start": 3.564,
+          "end": 3.764
+        },
+        {
+          "text": "ogni",
+          "start": 3.824,
+          "end": 4.004
+        },
+        {
+          "text": "punto,",
+          "start": 4.064,
+          "end": 4.444
+        },
+        {
+          "text": "stimerei",
+          "start": 4.644,
+          "end": 5.024
+        },
+        {
+          "text": "i",
+          "start": 5.064,
+          "end": 5.104
+        },
+        {
+          "text": "parametri.",
+          "start": 5.104,
+          "end": 5.605
+        }
+      ]
+    },
+    {
+      "start": 6.165,
+      "end": 9.245,
+      "text": "Se conoscessi i parametri, saprei da dove viene ogni punto.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 6.165,
+          "end": 6.245
+        },
+        {
+          "text": "conoscessi",
+          "start": 6.285,
+          "end": 6.765
+        },
+        {
+          "text": "i",
+          "start": 6.825,
+          "end": 6.865
+        },
+        {
+          "text": "parametri,",
+          "start": 6.905,
+          "end": 7.445
+        },
+        {
+          "text": "saprei",
+          "start": 7.685,
+          "end": 8.005
+        },
+        {
+          "text": "da",
+          "start": 8.045,
+          "end": 8.105
+        },
+        {
+          "text": "dove",
+          "start": 8.225,
+          "end": 8.425
+        },
+        {
+          "text": "viene",
+          "start": 8.465,
+          "end": 8.665
+        },
+        {
+          "text": "ogni",
+          "start": 8.745,
+          "end": 8.885
+        },
+        {
+          "text": "punto.",
+          "start": 8.925,
+          "end": 9.245
+        }
+      ]
+    },
+    {
+      "start": 10.145,
+      "end": 14.186,
+      "text": "L'algoritmo EM lo risolve partendo a caso e alternando.",
+      "words": [
+        {
+          "text": "L'algoritmo",
+          "start": 10.145,
+          "end": 10.685
+        },
+        {
+          "text": "EM",
+          "start": 10.925,
+          "end": 11.325
+        },
+        {
+          "text": "lo",
+          "start": 11.765,
+          "end": 11.825
+        },
+        {
+          "text": "risolve",
+          "start": 11.885,
+          "end": 12.285
+        },
+        {
+          "text": "partendo",
+          "start": 12.406,
+          "end": 12.786
+        },
+        {
+          "text": "a",
+          "start": 12.826,
+          "end": 12.866
+        },
+        {
+          "text": "caso",
+          "start": 12.886,
+          "end": 13.186
+        },
+        {
+          "text": "e",
+          "start": 13.446,
+          "end": 13.486
+        },
+        {
+          "text": "alternando.",
+          "start": 13.546,
+          "end": 14.186
+        }
+      ]
+    },
+    {
+      "start": 14.886,
+      "end": 19.707,
+      "text": "Passo E: per ogni punto calcoli la probabilità che venga da ciascuna componente.",
+      "words": [
+        {
+          "text": "Passo",
+          "start": 14.886,
+          "end": 15.186
+        },
+        {
+          "text": "E:",
+          "start": 15.306,
+          "end": 15.346
+        },
+        {
+          "text": "per",
+          "start": 15.946,
+          "end": 16.066
+        },
+        {
+          "text": "ogni",
+          "start": 16.106,
+          "end": 16.266
+        },
+        {
+          "text": "punto",
+          "start": 16.306,
+          "end": 16.666
+        },
+        {
+          "text": "calcoli",
+          "start": 16.786,
+          "end": 17.166
+        },
+        {
+          "text": "la",
+          "start": 17.246,
+          "end": 17.306
+        },
+        {
+          "text": "probabilità",
+          "start": 17.326,
+          "end": 17.866
+        },
+        {
+          "text": "che",
+          "start": 18.026,
+          "end": 18.126
+        },
+        {
+          "text": "venga",
+          "start": 18.186,
+          "end": 18.446
+        },
+        {
+          "text": "da",
+          "start": 18.486,
+          "end": 18.546
+        },
+        {
+          "text": "ciascuna",
+          "start": 18.586,
+          "end": 18.986
+        },
+        {
+          "text": "componente.",
+          "start": 19.026,
+          "end": 19.707
+        }
+      ]
+    },
+    {
+      "start": 20.087,
+      "end": 21.087,
+      "text": "È la formula di Bayes.",
+      "words": [
+        {
+          "text": "È",
+          "start": 20.087,
+          "end": 20.127
+        },
+        {
+          "text": "la",
+          "start": 20.167,
+          "end": 20.227
+        },
+        {
+          "text": "formula",
+          "start": 20.267,
+          "end": 20.587
+        },
+        {
+          "text": "di",
+          "start": 20.607,
+          "end": 20.667
+        },
+        {
+          "text": "Bayes.",
+          "start": 20.707,
+          "end": 21.087
+        }
+      ]
+    },
+    {
+      "start": 21.787,
+      "end": 26.327,
+      "text": "Con centri in zero e in quattro, il punto uno viene dalla prima al novantotto",
+      "words": [
+        {
+          "text": "Con",
+          "start": 21.787,
+          "end": 21.907
+        },
+        {
+          "text": "centri",
+          "start": 21.927,
+          "end": 22.207
+        },
+        {
+          "text": "in",
+          "start": 22.367,
+          "end": 22.467
+        },
+        {
+          "text": "zero",
+          "start": 22.607,
+          "end": 22.927
+        },
+        {
+          "text": "e",
+          "start": 23.047,
+          "end": 23.087
+        },
+        {
+          "text": "in",
+          "start": 23.147,
+          "end": 23.227
+        },
+        {
+          "text": "quattro,",
+          "start": 23.307,
+          "end": 23.787
+        },
+        {
+          "text": "il",
+          "start": 24.187,
+          "end": 24.267
+        },
+        {
+          "text": "punto",
+          "start": 24.307,
+          "end": 24.547
+        },
+        {
+          "text": "uno",
+          "start": 24.647,
+          "end": 24.807
+        },
+        {
+          "text": "viene",
+          "start": 24.947,
+          "end": 25.127
+        },
+        {
+          "text": "dalla",
+          "start": 25.187,
+          "end": 25.367
+        },
+        {
+          "text": "prima",
+          "start": 25.387,
+          "end": 25.627
+        },
+        {
+          "text": "al",
+          "start": 25.687,
+          "end": 25.767
+        },
+        {
+          "text": "novantotto",
+          "start": 25.847,
+          "end": 26.327
+        }
+      ]
+    },
+    {
+      "start": 26.367,
+      "end": 26.868,
+      "text": "per cento.",
+      "words": [
+        {
+          "text": "per",
+          "start": 26.367,
+          "end": 26.487
+        },
+        {
+          "text": "cento.",
+          "start": 26.548,
+          "end": 26.868
+        }
+      ]
+    },
+    {
+      "start": 27.568,
+      "end": 34.169,
+      "text": "Passo M: ricalcoli frazioni, medie e varianze, facendo contare ogni punto in proporzione.",
+      "words": [
+        {
+          "text": "Passo",
+          "start": 27.568,
+          "end": 27.868
+        },
+        {
+          "text": "M:",
+          "start": 28.128,
+          "end": 28.168
+        },
+        {
+          "text": "ricalcoli",
+          "start": 28.708,
+          "end": 29.428
+        },
+        {
+          "text": "frazioni,",
+          "start": 29.608,
+          "end": 30.268
+        },
+        {
+          "text": "medie",
+          "start": 30.548,
+          "end": 30.848
+        },
+        {
+          "text": "e",
+          "start": 30.888,
+          "end": 30.928
+        },
+        {
+          "text": "varianze,",
+          "start": 30.988,
+          "end": 31.548
+        },
+        {
+          "text": "facendo",
+          "start": 31.928,
+          "end": 32.228
+        },
+        {
+          "text": "contare",
+          "start": 32.268,
+          "end": 32.608
+        },
+        {
+          "text": "ogni",
+          "start": 32.808,
+          "end": 33.028
+        },
+        {
+          "text": "punto",
+          "start": 33.108,
+          "end": 33.388
+        },
+        {
+          "text": "in",
+          "start": 33.428,
+          "end": 33.488
+        },
+        {
+          "text": "proporzione.",
+          "start": 33.508,
+          "end": 34.169
+        }
+      ]
+    },
+    {
+      "start": 34.889,
+      "end": 37.349,
+      "text": "Un punto incerto vota metà di qua e metà di là.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 34.889,
+          "end": 34.969
+        },
+        {
+          "text": "punto",
+          "start": 35.009,
+          "end": 35.229
+        },
+        {
+          "text": "incerto",
+          "start": 35.249,
+          "end": 35.609
+        },
+        {
+          "text": "vota",
+          "start": 35.649,
+          "end": 35.869
+        },
+        {
+          "text": "metà",
+          "start": 36.069,
+          "end": 36.269
+        },
+        {
+          "text": "di",
+          "start": 36.309,
+          "end": 36.369
+        },
+        {
+          "text": "qua",
+          "start": 36.429,
+          "end": 36.549
+        },
+        {
+          "text": "e",
+          "start": 36.869,
+          "end": 36.909
+        },
+        {
+          "text": "metà",
+          "start": 36.949,
+          "end": 37.129
+        },
+        {
+          "text": "di",
+          "start": 37.169,
+          "end": 37.229
+        },
+        {
+          "text": "là.",
+          "start": 37.269,
+          "end": 37.349
+        }
+      ]
+    },
+    {
+      "start": 38.249,
+      "end": 39.089,
+      "text": "Ti ricorda qualcosa?",
+      "words": [
+        {
+          "text": "Ti",
+          "start": 38.249,
+          "end": 38.309
+        },
+        {
+          "text": "ricorda",
+          "start": 38.349,
+          "end": 38.649
+        },
+        {
+          "text": "qualcosa?",
+          "start": 38.689,
+          "end": 39.089
+        }
+      ]
+    },
+    {
+      "start": 39.689,
+      "end": 42.29,
+      "text": "È K-means, ma con assegnazioni morbide.",
+      "words": [
+        {
+          "text": "È",
+          "start": 39.689,
+          "end": 39.729
+        },
+        {
+          "text": "K-means,",
+          "start": 39.829,
+          "end": 40.449
+        },
+        {
+          "text": "ma",
+          "start": 40.81,
+          "end": 40.87
+        },
+        {
+          "text": "con",
+          "start": 40.93,
+          "end": 41.05
+        },
+        {
+          "text": "assegnazioni",
+          "start": 41.09,
+          "end": 41.73
+        },
+        {
+          "text": "morbide.",
+          "start": 41.81,
+          "end": 42.29
+        }
+      ]
+    },
+    {
+      "start": 42.83,
+      "end": 45.45,
+      "text": "E sa trovare cluster di forma e larghezza diverse.",
+      "words": [
+        {
+          "text": "E",
+          "start": 42.83,
+          "end": 42.87
+        },
+        {
+          "text": "sa",
+          "start": 42.91,
+          "end": 43.01
+        },
+        {
+          "text": "trovare",
+          "start": 43.05,
+          "end": 43.31
+        },
+        {
+          "text": "cluster",
+          "start": 43.35,
+          "end": 43.83
+        },
+        {
+          "text": "di",
+          "start": 43.93,
+          "end": 44.01
+        },
+        {
+          "text": "forma",
+          "start": 44.07,
+          "end": 44.41
+        },
+        {
+          "text": "e",
+          "start": 44.55,
+          "end": 44.59
+        },
+        {
+          "text": "larghezza",
+          "start": 44.63,
+          "end": 44.97
+        },
+        {
+          "text": "diverse.",
+          "start": 45.01,
+          "end": 45.45
+        }
+      ]
+    },
+    {
+      "start": 46.11,
+      "end": 49.791,
+      "text": "In cambio è più lento, soffre con pochi dati e con gli outlier,",
+      "words": [
+        {
+          "text": "In",
+          "start": 46.11,
+          "end": 46.17
+        },
+        {
+          "text": "cambio",
+          "start": 46.21,
+          "end": 46.49
+        },
+        {
+          "text": "è",
+          "start": 46.53,
+          "end": 46.57
+        },
+        {
+          "text": "più",
+          "start": 46.61,
+          "end": 46.71
+        },
+        {
+          "text": "lento,",
+          "start": 46.81,
+          "end": 47.19
+        },
+        {
+          "text": "soffre",
+          "start": 47.61,
+          "end": 47.951
+        },
+        {
+          "text": "con",
+          "start": 47.991,
+          "end": 48.111
+        },
+        {
+          "text": "pochi",
+          "start": 48.151,
+          "end": 48.351
+        },
+        {
+          "text": "dati",
+          "start": 48.391,
+          "end": 48.711
+        },
+        {
+          "text": "e",
+          "start": 48.931,
+          "end": 48.971
+        },
+        {
+          "text": "con",
+          "start": 49.031,
+          "end": 49.151
+        },
+        {
+          "text": "gli",
+          "start": 49.151,
+          "end": 49.231
+        },
+        {
+          "text": "outlier,",
+          "start": 49.251,
+          "end": 49.791
+        }
+      ]
+    },
+    {
+      "start": 50.231,
+      "end": 52.171,
+      "text": "e anche lui si ferma in un ottimo locale.",
+      "words": [
+        {
+          "text": "e",
+          "start": 50.231,
+          "end": 50.271
+        },
+        {
+          "text": "anche",
+          "start": 50.331,
+          "end": 50.491
+        },
+        {
+          "text": "lui",
+          "start": 50.531,
+          "end": 50.711
+        },
+        {
+          "text": "si",
+          "start": 50.891,
+          "end": 50.971
+        },
+        {
+          "text": "ferma",
+          "start": 51.011,
+          "end": 51.251
+        },
+        {
+          "text": "in",
+          "start": 51.271,
+          "end": 51.331
+        },
+        {
+          "text": "un",
+          "start": 51.351,
+          "end": 51.431
+        },
+        {
+          "text": "ottimo",
+          "start": 51.471,
+          "end": 51.751
+        },
+        {
+          "text": "locale.",
+          "start": 51.811,
+          "end": 52.171
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,589 @@
+{
+  "duration": 37.038,
+  "segments": [
+    {
+      "start": 0.732,
+      "end": 4.693,
+      "text": "Quasi tutto quello che facciamo con le serie, dal clustering alla classificazione,",
+      "words": [
+        {
+          "text": "Quasi",
+          "start": 0.732,
+          "end": 0.972
+        },
+        {
+          "text": "tutto",
+          "start": 1.032,
+          "end": 1.312
+        },
+        {
+          "text": "quello",
+          "start": 1.352,
+          "end": 1.552
+        },
+        {
+          "text": "che",
+          "start": 1.592,
+          "end": 1.652
+        },
+        {
+          "text": "facciamo",
+          "start": 1.692,
+          "end": 1.992
+        },
+        {
+          "text": "con",
+          "start": 2.052,
+          "end": 2.152
+        },
+        {
+          "text": "le",
+          "start": 2.172,
+          "end": 2.252
+        },
+        {
+          "text": "serie,",
+          "start": 2.292,
+          "end": 2.653
+        },
+        {
+          "text": "dal",
+          "start": 2.893,
+          "end": 3.033
+        },
+        {
+          "text": "clustering",
+          "start": 3.073,
+          "end": 3.653
+        },
+        {
+          "text": "alla",
+          "start": 3.713,
+          "end": 3.853
+        },
+        {
+          "text": "classificazione,",
+          "start": 3.873,
+          "end": 4.693
+        }
+      ]
+    },
+    {
+      "start": 5.073,
+      "end": 6.293,
+      "text": "ha bisogno di una distanza.",
+      "words": [
+        {
+          "text": "ha",
+          "start": 5.073,
+          "end": 5.133
+        },
+        {
+          "text": "bisogno",
+          "start": 5.193,
+          "end": 5.513
+        },
+        {
+          "text": "di",
+          "start": 5.533,
+          "end": 5.573
+        },
+        {
+          "text": "una",
+          "start": 5.593,
+          "end": 5.713
+        },
+        {
+          "text": "distanza.",
+          "start": 5.753,
+          "end": 6.293
+        }
+      ]
+    },
+    {
+      "start": 6.793,
+      "end": 9.574,
+      "text": "La più semplice la conosci: il primo punto con il primo,",
+      "words": [
+        {
+          "text": "La",
+          "start": 6.793,
+          "end": 6.853
+        },
+        {
+          "text": "più",
+          "start": 6.893,
+          "end": 6.973
+        },
+        {
+          "text": "semplice",
+          "start": 7.033,
+          "end": 7.353
+        },
+        {
+          "text": "la",
+          "start": 7.393,
+          "end": 7.453
+        },
+        {
+          "text": "conosci:",
+          "start": 7.473,
+          "end": 7.873
+        },
+        {
+          "text": "il",
+          "start": 8.333,
+          "end": 8.413
+        },
+        {
+          "text": "primo",
+          "start": 8.453,
+          "end": 8.634
+        },
+        {
+          "text": "punto",
+          "start": 8.694,
+          "end": 8.934
+        },
+        {
+          "text": "con",
+          "start": 8.974,
+          "end": 9.094
+        },
+        {
+          "text": "il",
+          "start": 9.154,
+          "end": 9.234
+        },
+        {
+          "text": "primo,",
+          "start": 9.274,
+          "end": 9.574
+        }
+      ]
+    },
+    {
+      "start": 9.814,
+      "end": 11.734,
+      "text": "il secondo con il secondo, e così via.",
+      "words": [
+        {
+          "text": "il",
+          "start": 9.814,
+          "end": 9.894
+        },
+        {
+          "text": "secondo",
+          "start": 9.954,
+          "end": 10.374
+        },
+        {
+          "text": "con",
+          "start": 10.414,
+          "end": 10.534
+        },
+        {
+          "text": "il",
+          "start": 10.574,
+          "end": 10.654
+        },
+        {
+          "text": "secondo,",
+          "start": 10.714,
+          "end": 11.154
+        },
+        {
+          "text": "e",
+          "start": 11.234,
+          "end": 11.274
+        },
+        {
+          "text": "così",
+          "start": 11.314,
+          "end": 11.494
+        },
+        {
+          "text": "via.",
+          "start": 11.534,
+          "end": 11.734
+        }
+      ]
+    },
+    {
+      "start": 12.494,
+      "end": 16.915,
+      "text": "L'esempio delle slide: quattro differenze, i quadrati, la somma,",
+      "words": [
+        {
+          "text": "L'esempio",
+          "start": 12.494,
+          "end": 12.834
+        },
+        {
+          "text": "delle",
+          "start": 12.874,
+          "end": 13.034
+        },
+        {
+          "text": "slide:",
+          "start": 13.074,
+          "end": 13.434
+        },
+        {
+          "text": "quattro",
+          "start": 13.914,
+          "end": 14.214
+        },
+        {
+          "text": "differenze,",
+          "start": 14.234,
+          "end": 14.815
+        },
+        {
+          "text": "i",
+          "start": 15.355,
+          "end": 15.395
+        },
+        {
+          "text": "quadrati,",
+          "start": 15.415,
+          "end": 15.935
+        },
+        {
+          "text": "la",
+          "start": 16.455,
+          "end": 16.515
+        },
+        {
+          "text": "somma,",
+          "start": 16.595,
+          "end": 16.915
+        }
+      ]
+    },
+    {
+      "start": 17.395,
+      "end": 17.835,
+      "text": "la radice.",
+      "words": [
+        {
+          "text": "la",
+          "start": 17.395,
+          "end": 17.475
+        },
+        {
+          "text": "radice.",
+          "start": 17.515,
+          "end": 17.835
+        }
+      ]
+    },
+    {
+      "start": 18.275,
+      "end": 18.915,
+      "text": "Quasi novanta.",
+      "words": [
+        {
+          "text": "Quasi",
+          "start": 18.275,
+          "end": 18.495
+        },
+        {
+          "text": "novanta.",
+          "start": 18.555,
+          "end": 18.915
+        }
+      ]
+    },
+    {
+      "start": 19.835,
+      "end": 22.876,
+      "text": "Funziona se le serie hanno la stessa lunghezza e sono allineate.",
+      "words": [
+        {
+          "text": "Funziona",
+          "start": 19.835,
+          "end": 20.215
+        },
+        {
+          "text": "se",
+          "start": 20.275,
+          "end": 20.335
+        },
+        {
+          "text": "le",
+          "start": 20.375,
+          "end": 20.415
+        },
+        {
+          "text": "serie",
+          "start": 20.455,
+          "end": 20.655
+        },
+        {
+          "text": "hanno",
+          "start": 20.675,
+          "end": 20.835
+        },
+        {
+          "text": "la",
+          "start": 20.875,
+          "end": 20.936
+        },
+        {
+          "text": "stessa",
+          "start": 20.956,
+          "end": 21.236
+        },
+        {
+          "text": "lunghezza",
+          "start": 21.276,
+          "end": 21.776
+        },
+        {
+          "text": "e",
+          "start": 21.996,
+          "end": 22.036
+        },
+        {
+          "text": "sono",
+          "start": 22.116,
+          "end": 22.296
+        },
+        {
+          "text": "allineate.",
+          "start": 22.336,
+          "end": 22.876
+        }
+      ]
+    },
+    {
+      "start": 23.316,
+      "end": 24.176,
+      "text": "Ma è ingenua.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 23.316,
+          "end": 23.396
+        },
+        {
+          "text": "è",
+          "start": 23.576,
+          "end": 23.616
+        },
+        {
+          "text": "ingenua.",
+          "start": 23.716,
+          "end": 24.176
+        }
+      ]
+    },
+    {
+      "start": 24.736,
+      "end": 29.177,
+      "text": "Se due persone hanno lo stesso ritmo cardiaco e una ha il sensore tarato dieci",
+      "words": [
+        {
+          "text": "Se",
+          "start": 24.736,
+          "end": 24.796
+        },
+        {
+          "text": "due",
+          "start": 24.856,
+          "end": 24.956
+        },
+        {
+          "text": "persone",
+          "start": 24.976,
+          "end": 25.316
+        },
+        {
+          "text": "hanno",
+          "start": 25.416,
+          "end": 25.596
+        },
+        {
+          "text": "lo",
+          "start": 25.636,
+          "end": 25.696
+        },
+        {
+          "text": "stesso",
+          "start": 25.756,
+          "end": 26.056
+        },
+        {
+          "text": "ritmo",
+          "start": 26.096,
+          "end": 26.356
+        },
+        {
+          "text": "cardiaco",
+          "start": 26.416,
+          "end": 26.956
+        },
+        {
+          "text": "e",
+          "start": 27.377,
+          "end": 27.417
+        },
+        {
+          "text": "una",
+          "start": 27.517,
+          "end": 27.717
+        },
+        {
+          "text": "ha",
+          "start": 27.797,
+          "end": 27.857
+        },
+        {
+          "text": "il",
+          "start": 27.917,
+          "end": 27.997
+        },
+        {
+          "text": "sensore",
+          "start": 28.037,
+          "end": 28.417
+        },
+        {
+          "text": "tarato",
+          "start": 28.457,
+          "end": 28.757
+        },
+        {
+          "text": "dieci",
+          "start": 28.857,
+          "end": 29.177
+        }
+      ]
+    },
+    {
+      "start": 29.217,
+      "end": 32.257,
+      "text": "unità più in alto, per la distanza euclidea sono diversissime.",
+      "words": [
+        {
+          "text": "unità",
+          "start": 29.217,
+          "end": 29.417
+        },
+        {
+          "text": "più",
+          "start": 29.497,
+          "end": 29.577
+        },
+        {
+          "text": "in",
+          "start": 29.617,
+          "end": 29.677
+        },
+        {
+          "text": "alto,",
+          "start": 29.737,
+          "end": 30.017
+        },
+        {
+          "text": "per",
+          "start": 30.317,
+          "end": 30.437
+        },
+        {
+          "text": "la",
+          "start": 30.457,
+          "end": 30.517
+        },
+        {
+          "text": "distanza",
+          "start": 30.557,
+          "end": 30.877
+        },
+        {
+          "text": "euclidea",
+          "start": 30.897,
+          "end": 31.317
+        },
+        {
+          "text": "sono",
+          "start": 31.397,
+          "end": 31.577
+        },
+        {
+          "text": "diversissime.",
+          "start": 31.597,
+          "end": 32.257
+        }
+      ]
+    },
+    {
+      "start": 32.917,
+      "end": 36.538,
+      "text": "Prima di confrontare le forme, bisogna togliere quello che non è forma.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 32.917,
+          "end": 33.117
+        },
+        {
+          "text": "di",
+          "start": 33.157,
+          "end": 33.197
+        },
+        {
+          "text": "confrontare",
+          "start": 33.258,
+          "end": 33.778
+        },
+        {
+          "text": "le",
+          "start": 33.838,
+          "end": 33.898
+        },
+        {
+          "text": "forme,",
+          "start": 33.958,
+          "end": 34.338
+        },
+        {
+          "text": "bisogna",
+          "start": 34.638,
+          "end": 34.938
+        },
+        {
+          "text": "togliere",
+          "start": 34.978,
+          "end": 35.318
+        },
+        {
+          "text": "quello",
+          "start": 35.338,
+          "end": 35.578
+        },
+        {
+          "text": "che",
+          "start": 35.638,
+          "end": 35.738
+        },
+        {
+          "text": "non",
+          "start": 35.858,
+          "end": 36.018
+        },
+        {
+          "text": "è",
+          "start": 36.058,
+          "end": 36.098
+        },
+        {
+          "text": "forma.",
+          "start": 36.198,
+          "end": 36.538
+        }
+      ]
+    }
+  ]
+}

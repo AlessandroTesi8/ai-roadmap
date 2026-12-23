@@ -1,0 +1,614 @@
+{
+  "duration": 43.966,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.9,
+      "text": "Un orologio sa quanto dormi.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.02,
+          "end": 0.1
+        },
+        {
+          "text": "orologio",
+          "start": 0.14,
+          "end": 0.64
+        },
+        {
+          "text": "sa",
+          "start": 1.18,
+          "end": 1.24
+        },
+        {
+          "text": "quanto",
+          "start": 1.32,
+          "end": 1.56
+        },
+        {
+          "text": "dormi.",
+          "start": 1.6,
+          "end": 1.9
+        }
+      ]
+    },
+    {
+      "start": 2.72,
+      "end": 4.021,
+      "text": "Un'app sa dove vai.",
+      "words": [
+        {
+          "text": "Un'app",
+          "start": 2.72,
+          "end": 3.06
+        },
+        {
+          "text": "sa",
+          "start": 3.42,
+          "end": 3.501
+        },
+        {
+          "text": "dove",
+          "start": 3.601,
+          "end": 3.761
+        },
+        {
+          "text": "vai.",
+          "start": 3.821,
+          "end": 4.021
+        }
+      ]
+    },
+    {
+      "start": 4.821,
+      "end": 6.721,
+      "text": "Un motore di ricerca sa che malattia temi.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 4.821,
+          "end": 4.901
+        },
+        {
+          "text": "motore",
+          "start": 4.921,
+          "end": 5.161
+        },
+        {
+          "text": "di",
+          "start": 5.201,
+          "end": 5.241
+        },
+        {
+          "text": "ricerca",
+          "start": 5.281,
+          "end": 5.681
+        },
+        {
+          "text": "sa",
+          "start": 5.781,
+          "end": 5.841
+        },
+        {
+          "text": "che",
+          "start": 5.921,
+          "end": 6.001
+        },
+        {
+          "text": "malattia",
+          "start": 6.081,
+          "end": 6.441
+        },
+        {
+          "text": "temi.",
+          "start": 6.481,
+          "end": 6.721
+        }
+      ]
+    },
+    {
+      "start": 7.441,
+      "end": 9.861,
+      "text": "Messi insieme, questi dati possono salvare vite,",
+      "words": [
+        {
+          "text": "Messi",
+          "start": 7.441,
+          "end": 7.621
+        },
+        {
+          "text": "insieme,",
+          "start": 7.661,
+          "end": 8.081
+        },
+        {
+          "text": "questi",
+          "start": 8.501,
+          "end": 8.721
+        },
+        {
+          "text": "dati",
+          "start": 8.761,
+          "end": 8.921
+        },
+        {
+          "text": "possono",
+          "start": 8.981,
+          "end": 9.281
+        },
+        {
+          "text": "salvare",
+          "start": 9.321,
+          "end": 9.621
+        },
+        {
+          "text": "vite,",
+          "start": 9.641,
+          "end": 9.861
+        }
+      ]
+    },
+    {
+      "start": 10.642,
+      "end": 11.622,
+      "text": "o fare molti danni.",
+      "words": [
+        {
+          "text": "o",
+          "start": 10.642,
+          "end": 10.682
+        },
+        {
+          "text": "fare",
+          "start": 10.802,
+          "end": 10.982
+        },
+        {
+          "text": "molti",
+          "start": 11.042,
+          "end": 11.282
+        },
+        {
+          "text": "danni.",
+          "start": 11.322,
+          "end": 11.622
+        }
+      ]
+    },
+    {
+      "start": 12.582,
+      "end": 15.342,
+      "text": "L'Europa chiede che i sistemi intelligenti siano legali,",
+      "words": [
+        {
+          "text": "L'Europa",
+          "start": 12.582,
+          "end": 12.862
+        },
+        {
+          "text": "chiede",
+          "start": 12.922,
+          "end": 13.122
+        },
+        {
+          "text": "che",
+          "start": 13.182,
+          "end": 13.262
+        },
+        {
+          "text": "i",
+          "start": 13.302,
+          "end": 13.342
+        },
+        {
+          "text": "sistemi",
+          "start": 13.362,
+          "end": 13.642
+        },
+        {
+          "text": "intelligenti",
+          "start": 13.682,
+          "end": 14.242
+        },
+        {
+          "text": "siano",
+          "start": 14.322,
+          "end": 14.582
+        },
+        {
+          "text": "legali,",
+          "start": 14.882,
+          "end": 15.342
+        }
+      ]
+    },
+    {
+      "start": 15.902,
+      "end": 17.082,
+      "text": "etici e robusti.",
+      "words": [
+        {
+          "text": "etici",
+          "start": 15.902,
+          "end": 16.262
+        },
+        {
+          "text": "e",
+          "start": 16.522,
+          "end": 16.562
+        },
+        {
+          "text": "robusti.",
+          "start": 16.642,
+          "end": 17.082
+        }
+      ]
+    },
+    {
+      "start": 17.823,
+      "end": 19.283,
+      "text": "Al centro ci sono le persone.",
+      "words": [
+        {
+          "text": "Al",
+          "start": 17.823,
+          "end": 17.903
+        },
+        {
+          "text": "centro",
+          "start": 17.943,
+          "end": 18.203
+        },
+        {
+          "text": "ci",
+          "start": 18.303,
+          "end": 18.383
+        },
+        {
+          "text": "sono",
+          "start": 18.443,
+          "end": 18.643
+        },
+        {
+          "text": "le",
+          "start": 18.703,
+          "end": 18.783
+        },
+        {
+          "text": "persone.",
+          "start": 18.803,
+          "end": 19.283
+        }
+      ]
+    },
+    {
+      "start": 20.023,
+      "end": 20.983,
+      "text": "I requisiti sono sette.",
+      "words": [
+        {
+          "text": "I",
+          "start": 20.023,
+          "end": 20.063
+        },
+        {
+          "text": "requisiti",
+          "start": 20.103,
+          "end": 20.443
+        },
+        {
+          "text": "sono",
+          "start": 20.503,
+          "end": 20.643
+        },
+        {
+          "text": "sette.",
+          "start": 20.683,
+          "end": 20.983
+        }
+      ]
+    },
+    {
+      "start": 21.923,
+      "end": 23.523,
+      "text": "Un essere umano deve poter intervenire.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 21.923,
+          "end": 22.023
+        },
+        {
+          "text": "essere",
+          "start": 22.063,
+          "end": 22.283
+        },
+        {
+          "text": "umano",
+          "start": 22.303,
+          "end": 22.503
+        },
+        {
+          "text": "deve",
+          "start": 22.543,
+          "end": 22.703
+        },
+        {
+          "text": "poter",
+          "start": 22.743,
+          "end": 22.943
+        },
+        {
+          "text": "intervenire.",
+          "start": 22.983,
+          "end": 23.523
+        }
+      ]
+    },
+    {
+      "start": 24.164,
+      "end": 26.864,
+      "text": "Il sistema deve reggere ad attacchi ed errori.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 24.164,
+          "end": 24.244
+        },
+        {
+          "text": "sistema",
+          "start": 24.284,
+          "end": 24.624
+        },
+        {
+          "text": "deve",
+          "start": 24.684,
+          "end": 24.844
+        },
+        {
+          "text": "reggere",
+          "start": 24.904,
+          "end": 25.304
+        },
+        {
+          "text": "ad",
+          "start": 25.484,
+          "end": 25.584
+        },
+        {
+          "text": "attacchi",
+          "start": 25.604,
+          "end": 26.164
+        },
+        {
+          "text": "ed",
+          "start": 26.364,
+          "end": 26.444
+        },
+        {
+          "text": "errori.",
+          "start": 26.504,
+          "end": 26.864
+        }
+      ]
+    },
+    {
+      "start": 27.524,
+      "end": 28.604,
+      "text": "I dati vanno protetti.",
+      "words": [
+        {
+          "text": "I",
+          "start": 27.524,
+          "end": 27.564
+        },
+        {
+          "text": "dati",
+          "start": 27.624,
+          "end": 27.924
+        },
+        {
+          "text": "vanno",
+          "start": 27.964,
+          "end": 28.144
+        },
+        {
+          "text": "protetti.",
+          "start": 28.184,
+          "end": 28.604
+        }
+      ]
+    },
+    {
+      "start": 29.264,
+      "end": 31.985,
+      "text": "Le decisioni devono essere tracciabili e spiegabili.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 29.264,
+          "end": 29.344
+        },
+        {
+          "text": "decisioni",
+          "start": 29.384,
+          "end": 29.804
+        },
+        {
+          "text": "devono",
+          "start": 29.844,
+          "end": 30.064
+        },
+        {
+          "text": "essere",
+          "start": 30.104,
+          "end": 30.364
+        },
+        {
+          "text": "tracciabili",
+          "start": 30.424,
+          "end": 31.105
+        },
+        {
+          "text": "e",
+          "start": 31.285,
+          "end": 31.325
+        },
+        {
+          "text": "spiegabili.",
+          "start": 31.385,
+          "end": 31.985
+        }
+      ]
+    },
+    {
+      "start": 32.645,
+      "end": 34.165,
+      "text": "Nessuno va discriminato.",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 32.645,
+          "end": 33.185
+        },
+        {
+          "text": "va",
+          "start": 33.405,
+          "end": 33.465
+        },
+        {
+          "text": "discriminato.",
+          "start": 33.505,
+          "end": 34.165
+        }
+      ]
+    },
+    {
+      "start": 34.965,
+      "end": 37.285,
+      "text": "Conta l'impatto sulla società e sull'ambiente.",
+      "words": [
+        {
+          "text": "Conta",
+          "start": 34.965,
+          "end": 35.225
+        },
+        {
+          "text": "l'impatto",
+          "start": 35.265,
+          "end": 35.825
+        },
+        {
+          "text": "sulla",
+          "start": 35.965,
+          "end": 36.185
+        },
+        {
+          "text": "società",
+          "start": 36.245,
+          "end": 36.525
+        },
+        {
+          "text": "e",
+          "start": 36.605,
+          "end": 36.645
+        },
+        {
+          "text": "sull'ambiente.",
+          "start": 36.685,
+          "end": 37.285
+        }
+      ]
+    },
+    {
+      "start": 37.886,
+      "end": 38.986,
+      "text": "E qualcuno ne risponde.",
+      "words": [
+        {
+          "text": "E",
+          "start": 37.886,
+          "end": 37.926
+        },
+        {
+          "text": "qualcuno",
+          "start": 37.986,
+          "end": 38.366
+        },
+        {
+          "text": "ne",
+          "start": 38.406,
+          "end": 38.486
+        },
+        {
+          "text": "risponde.",
+          "start": 38.526,
+          "end": 38.986
+        }
+      ]
+    },
+    {
+      "start": 39.806,
+      "end": 43.466,
+      "text": "In questa parte ne approfondiamo due: la privacy e la trasparenza.",
+      "words": [
+        {
+          "text": "In",
+          "start": 39.806,
+          "end": 39.886
+        },
+        {
+          "text": "questa",
+          "start": 39.906,
+          "end": 40.086
+        },
+        {
+          "text": "parte",
+          "start": 40.126,
+          "end": 40.366
+        },
+        {
+          "text": "ne",
+          "start": 40.426,
+          "end": 40.466
+        },
+        {
+          "text": "approfondiamo",
+          "start": 40.486,
+          "end": 41.006
+        },
+        {
+          "text": "due:",
+          "start": 41.166,
+          "end": 41.406
+        },
+        {
+          "text": "la",
+          "start": 41.886,
+          "end": 41.946
+        },
+        {
+          "text": "privacy",
+          "start": 41.986,
+          "end": 42.426
+        },
+        {
+          "text": "e",
+          "start": 42.706,
+          "end": 42.746
+        },
+        {
+          "text": "la",
+          "start": 42.786,
+          "end": 42.826
+        },
+        {
+          "text": "trasparenza.",
+          "start": 42.866,
+          "end": 43.466
+        }
+      ]
+    }
+  ]
+}

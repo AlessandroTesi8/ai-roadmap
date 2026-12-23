@@ -1,0 +1,828 @@
+{
+  "duration": 54.5,
+  "segments": [
+    {
+      "start": 0.436,
+      "end": 2.616,
+      "text": "Come misuri se un clustering è buono?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 0.436,
+          "end": 0.636
+        },
+        {
+          "text": "misuri",
+          "start": 0.696,
+          "end": 1.116
+        },
+        {
+          "text": "se",
+          "start": 1.236,
+          "end": 1.316
+        },
+        {
+          "text": "un",
+          "start": 1.376,
+          "end": 1.456
+        },
+        {
+          "text": "clustering",
+          "start": 1.536,
+          "end": 2.136
+        },
+        {
+          "text": "è",
+          "start": 2.196,
+          "end": 2.236
+        },
+        {
+          "text": "buono?",
+          "start": 2.296,
+          "end": 2.616
+        }
+      ]
+    },
+    {
+      "start": 3.337,
+      "end": 6.757,
+      "text": "Con la SSE, la somma degli errori al quadrato:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 3.337,
+          "end": 3.477
+        },
+        {
+          "text": "la",
+          "start": 3.497,
+          "end": 3.577
+        },
+        {
+          "text": "SSE,",
+          "start": 3.837,
+          "end": 4.517
+        },
+        {
+          "text": "la",
+          "start": 5.197,
+          "end": 5.257
+        },
+        {
+          "text": "somma",
+          "start": 5.317,
+          "end": 5.597
+        },
+        {
+          "text": "degli",
+          "start": 5.677,
+          "end": 5.877
+        },
+        {
+          "text": "errori",
+          "start": 5.937,
+          "end": 6.177
+        },
+        {
+          "text": "al",
+          "start": 6.217,
+          "end": 6.297
+        },
+        {
+          "text": "quadrato:",
+          "start": 6.337,
+          "end": 6.757
+        }
+      ]
+    },
+    {
+      "start": 7.417,
+      "end": 9.477,
+      "text": "quanto dista ogni punto dal suo centro.",
+      "words": [
+        {
+          "text": "quanto",
+          "start": 7.417,
+          "end": 7.697
+        },
+        {
+          "text": "dista",
+          "start": 7.757,
+          "end": 8.037
+        },
+        {
+          "text": "ogni",
+          "start": 8.097,
+          "end": 8.277
+        },
+        {
+          "text": "punto",
+          "start": 8.337,
+          "end": 8.657
+        },
+        {
+          "text": "dal",
+          "start": 8.797,
+          "end": 8.917
+        },
+        {
+          "text": "suo",
+          "start": 8.977,
+          "end": 9.077
+        },
+        {
+          "text": "centro.",
+          "start": 9.117,
+          "end": 9.477
+        }
+      ]
+    },
+    {
+      "start": 10.397,
+      "end": 12.877,
+      "text": "Nell'esercizio di prima viene trentatré virgola quattro.",
+      "words": [
+        {
+          "text": "Nell'esercizio",
+          "start": 10.397,
+          "end": 11.057
+        },
+        {
+          "text": "di",
+          "start": 11.077,
+          "end": 11.137
+        },
+        {
+          "text": "prima",
+          "start": 11.177,
+          "end": 11.377
+        },
+        {
+          "text": "viene",
+          "start": 11.417,
+          "end": 11.597
+        },
+        {
+          "text": "trentatré",
+          "start": 11.657,
+          "end": 12.097
+        },
+        {
+          "text": "virgola",
+          "start": 12.197,
+          "end": 12.497
+        },
+        {
+          "text": "quattro.",
+          "start": 12.557,
+          "end": 12.877
+        }
+      ]
+    },
+    {
+      "start": 13.857,
+      "end": 16.257,
+      "text": "E questa formula spiega perché l'algoritmo si ferma.",
+      "words": [
+        {
+          "text": "E",
+          "start": 13.857,
+          "end": 13.897
+        },
+        {
+          "text": "questa",
+          "start": 13.997,
+          "end": 14.257
+        },
+        {
+          "text": "formula",
+          "start": 14.317,
+          "end": 14.717
+        },
+        {
+          "text": "spiega",
+          "start": 14.757,
+          "end": 14.997
+        },
+        {
+          "text": "perché",
+          "start": 15.037,
+          "end": 15.237
+        },
+        {
+          "text": "l'algoritmo",
+          "start": 15.297,
+          "end": 15.757
+        },
+        {
+          "text": "si",
+          "start": 15.817,
+          "end": 15.877
+        },
+        {
+          "text": "ferma.",
+          "start": 15.917,
+          "end": 16.257
+        }
+      ]
+    },
+    {
+      "start": 16.957,
+      "end": 19.698,
+      "text": "Se tieni fermi i centri e assegni al più vicino,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 16.957,
+          "end": 17.017
+        },
+        {
+          "text": "tieni",
+          "start": 17.077,
+          "end": 17.277
+        },
+        {
+          "text": "fermi",
+          "start": 17.317,
+          "end": 17.577
+        },
+        {
+          "text": "i",
+          "start": 17.678,
+          "end": 17.718
+        },
+        {
+          "text": "centri",
+          "start": 17.778,
+          "end": 18.218
+        },
+        {
+          "text": "e",
+          "start": 18.478,
+          "end": 18.518
+        },
+        {
+          "text": "assegni",
+          "start": 18.558,
+          "end": 18.918
+        },
+        {
+          "text": "al",
+          "start": 18.958,
+          "end": 19.018
+        },
+        {
+          "text": "più",
+          "start": 19.078,
+          "end": 19.178
+        },
+        {
+          "text": "vicino,",
+          "start": 19.238,
+          "end": 19.698
+        }
+      ]
+    },
+    {
+      "start": 20.118,
+      "end": 21.298,
+      "text": "l'errore non può salire.",
+      "words": [
+        {
+          "text": "l'errore",
+          "start": 20.118,
+          "end": 20.418
+        },
+        {
+          "text": "non",
+          "start": 20.558,
+          "end": 20.678
+        },
+        {
+          "text": "può",
+          "start": 20.738,
+          "end": 20.838
+        },
+        {
+          "text": "salire.",
+          "start": 20.958,
+          "end": 21.298
+        }
+      ]
+    },
+    {
+      "start": 22.038,
+      "end": 26.238,
+      "text": "Se tieni fermi i gruppi, il punto che minimizza la somma dei quadrati è proprio",
+      "words": [
+        {
+          "text": "Se",
+          "start": 22.038,
+          "end": 22.118
+        },
+        {
+          "text": "tieni",
+          "start": 22.178,
+          "end": 22.378
+        },
+        {
+          "text": "fermi",
+          "start": 22.418,
+          "end": 22.658
+        },
+        {
+          "text": "i",
+          "start": 22.718,
+          "end": 22.758
+        },
+        {
+          "text": "gruppi,",
+          "start": 22.778,
+          "end": 23.118
+        },
+        {
+          "text": "il",
+          "start": 23.578,
+          "end": 23.658
+        },
+        {
+          "text": "punto",
+          "start": 23.698,
+          "end": 23.938
+        },
+        {
+          "text": "che",
+          "start": 23.978,
+          "end": 24.058
+        },
+        {
+          "text": "minimizza",
+          "start": 24.178,
+          "end": 24.658
+        },
+        {
+          "text": "la",
+          "start": 24.718,
+          "end": 24.778
+        },
+        {
+          "text": "somma",
+          "start": 24.818,
+          "end": 25.018
+        },
+        {
+          "text": "dei",
+          "start": 25.058,
+          "end": 25.178
+        },
+        {
+          "text": "quadrati",
+          "start": 25.218,
+          "end": 25.618
+        },
+        {
+          "text": "è",
+          "start": 25.738,
+          "end": 25.778
+        },
+        {
+          "text": "proprio",
+          "start": 25.878,
+          "end": 26.238
+        }
+      ]
+    },
+    {
+      "start": 26.298,
+      "end": 26.698,
+      "text": "la media.",
+      "words": [
+        {
+          "text": "la",
+          "start": 26.298,
+          "end": 26.358
+        },
+        {
+          "text": "media.",
+          "start": 26.378,
+          "end": 26.698
+        }
+      ]
+    },
+    {
+      "start": 27.638,
+      "end": 29.798,
+      "text": "Un passo alla volta si scende sempre.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 27.638,
+          "end": 27.698
+        },
+        {
+          "text": "passo",
+          "start": 27.778,
+          "end": 28.018
+        },
+        {
+          "text": "alla",
+          "start": 28.078,
+          "end": 28.218
+        },
+        {
+          "text": "volta",
+          "start": 28.258,
+          "end": 28.598
+        },
+        {
+          "text": "si",
+          "start": 28.878,
+          "end": 28.958
+        },
+        {
+          "text": "scende",
+          "start": 29.018,
+          "end": 29.338
+        },
+        {
+          "text": "sempre.",
+          "start": 29.418,
+          "end": 29.798
+        }
+      ]
+    },
+    {
+      "start": 30.498,
+      "end": 32.799,
+      "text": "E siccome i modi di dividere i punti sono finiti,",
+      "words": [
+        {
+          "text": "E",
+          "start": 30.498,
+          "end": 30.538
+        },
+        {
+          "text": "siccome",
+          "start": 30.638,
+          "end": 30.938
+        },
+        {
+          "text": "i",
+          "start": 31.018,
+          "end": 31.058
+        },
+        {
+          "text": "modi",
+          "start": 31.098,
+          "end": 31.338
+        },
+        {
+          "text": "di",
+          "start": 31.398,
+          "end": 31.458
+        },
+        {
+          "text": "dividere",
+          "start": 31.498,
+          "end": 31.858
+        },
+        {
+          "text": "i",
+          "start": 31.898,
+          "end": 31.938
+        },
+        {
+          "text": "punti",
+          "start": 31.958,
+          "end": 32.199
+        },
+        {
+          "text": "sono",
+          "start": 32.259,
+          "end": 32.399
+        },
+        {
+          "text": "finiti,",
+          "start": 32.439,
+          "end": 32.799
+        }
+      ]
+    },
+    {
+      "start": 33.239,
+      "end": 34.399,
+      "text": "prima o poi ti fermi.",
+      "words": [
+        {
+          "text": "prima",
+          "start": 33.239,
+          "end": 33.459
+        },
+        {
+          "text": "o",
+          "start": 33.459,
+          "end": 33.499
+        },
+        {
+          "text": "poi",
+          "start": 33.599,
+          "end": 33.839
+        },
+        {
+          "text": "ti",
+          "start": 33.899,
+          "end": 33.979
+        },
+        {
+          "text": "fermi.",
+          "start": 34.039,
+          "end": 34.399
+        }
+      ]
+    },
+    {
+      "start": 35.219,
+      "end": 35.419,
+      "text": "Dove?",
+      "words": [
+        {
+          "text": "Dove?",
+          "start": 35.219,
+          "end": 35.419
+        }
+      ]
+    },
+    {
+      "start": 35.959,
+      "end": 37.159,
+      "text": "In un minimo locale:",
+      "words": [
+        {
+          "text": "In",
+          "start": 35.959,
+          "end": 36.079
+        },
+        {
+          "text": "un",
+          "start": 36.139,
+          "end": 36.219
+        },
+        {
+          "text": "minimo",
+          "start": 36.299,
+          "end": 36.659
+        },
+        {
+          "text": "locale:",
+          "start": 36.719,
+          "end": 37.159
+        }
+      ]
+    },
+    {
+      "start": 37.899,
+      "end": 41.319,
+      "text": "nessun piccolo passo migliora, ma altrove poteva andare meglio.",
+      "words": [
+        {
+          "text": "nessun",
+          "start": 37.899,
+          "end": 38.239
+        },
+        {
+          "text": "piccolo",
+          "start": 38.299,
+          "end": 38.639
+        },
+        {
+          "text": "passo",
+          "start": 38.659,
+          "end": 38.919
+        },
+        {
+          "text": "migliora,",
+          "start": 38.979,
+          "end": 39.419
+        },
+        {
+          "text": "ma",
+          "start": 39.739,
+          "end": 39.799
+        },
+        {
+          "text": "altrove",
+          "start": 39.919,
+          "end": 40.359
+        },
+        {
+          "text": "poteva",
+          "start": 40.439,
+          "end": 40.699
+        },
+        {
+          "text": "andare",
+          "start": 40.759,
+          "end": 40.999
+        },
+        {
+          "text": "meglio.",
+          "start": 41.019,
+          "end": 41.319
+        }
+      ]
+    },
+    {
+      "start": 42.199,
+      "end": 43.059,
+      "text": "Attenzione a scegliere K.",
+      "words": [
+        {
+          "text": "Attenzione",
+          "start": 42.199,
+          "end": 42.579
+        },
+        {
+          "text": "a",
+          "start": 42.599,
+          "end": 42.639
+        },
+        {
+          "text": "scegliere",
+          "start": 42.639,
+          "end": 42.979
+        },
+        {
+          "text": "K.",
+          "start": 43.019,
+          "end": 43.059
+        }
+      ]
+    },
+    {
+      "start": 43.859,
+      "end": 46.379,
+      "text": "Aumentandolo la SSE scende quasi sempre:",
+      "words": [
+        {
+          "text": "Aumentandolo",
+          "start": 43.859,
+          "end": 44.479
+        },
+        {
+          "text": "la",
+          "start": 44.519,
+          "end": 44.559
+        },
+        {
+          "text": "SSE",
+          "start": 44.719,
+          "end": 45.119
+        },
+        {
+          "text": "scende",
+          "start": 45.179,
+          "end": 45.499
+        },
+        {
+          "text": "quasi",
+          "start": 45.579,
+          "end": 45.899
+        },
+        {
+          "text": "sempre:",
+          "start": 45.979,
+          "end": 46.379
+        }
+      ]
+    },
+    {
+      "start": 47.0,
+      "end": 49.78,
+      "text": "con un cluster per punto è zero, e non hai imparato niente.",
+      "words": [
+        {
+          "text": "con",
+          "start": 47.0,
+          "end": 47.12
+        },
+        {
+          "text": "un",
+          "start": 47.14,
+          "end": 47.22
+        },
+        {
+          "text": "cluster",
+          "start": 47.24,
+          "end": 47.58
+        },
+        {
+          "text": "per",
+          "start": 47.62,
+          "end": 47.72
+        },
+        {
+          "text": "punto",
+          "start": 47.78,
+          "end": 48.0
+        },
+        {
+          "text": "è",
+          "start": 48.04,
+          "end": 48.08
+        },
+        {
+          "text": "zero,",
+          "start": 48.16,
+          "end": 48.4
+        },
+        {
+          "text": "e",
+          "start": 48.78,
+          "end": 48.82
+        },
+        {
+          "text": "non",
+          "start": 48.88,
+          "end": 48.98
+        },
+        {
+          "text": "hai",
+          "start": 49.0,
+          "end": 49.06
+        },
+        {
+          "text": "imparato",
+          "start": 49.08,
+          "end": 49.38
+        },
+        {
+          "text": "niente.",
+          "start": 49.44,
+          "end": 49.78
+        }
+      ]
+    },
+    {
+      "start": 50.5,
+      "end": 54.0,
+      "text": "Si cerca il gomito, dove la discesa smette di essere ripida.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 50.5,
+          "end": 50.56
+        },
+        {
+          "text": "cerca",
+          "start": 50.62,
+          "end": 50.88
+        },
+        {
+          "text": "il",
+          "start": 51.08,
+          "end": 51.16
+        },
+        {
+          "text": "gomito,",
+          "start": 51.26,
+          "end": 51.62
+        },
+        {
+          "text": "dove",
+          "start": 52.08,
+          "end": 52.24
+        },
+        {
+          "text": "la",
+          "start": 52.28,
+          "end": 52.34
+        },
+        {
+          "text": "discesa",
+          "start": 52.36,
+          "end": 52.78
+        },
+        {
+          "text": "smette",
+          "start": 52.86,
+          "end": 53.26
+        },
+        {
+          "text": "di",
+          "start": 53.3,
+          "end": 53.36
+        },
+        {
+          "text": "essere",
+          "start": 53.42,
+          "end": 53.68
+        },
+        {
+          "text": "ripida.",
+          "start": 53.72,
+          "end": 54.0
+        }
+      ]
+    }
+  ]
+}

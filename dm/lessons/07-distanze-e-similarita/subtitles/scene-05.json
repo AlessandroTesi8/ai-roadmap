@@ -1,0 +1,736 @@
+{
+  "duration": 55.323,
+  "segments": [
+    {
+      "start": 0.66,
+      "end": 4.76,
+      "text": "Un'ultima misura, che userai anche negli alberi e nella validazione dei cluster.",
+      "words": [
+        {
+          "text": "Un'ultima",
+          "start": 0.66,
+          "end": 1.04
+        },
+        {
+          "text": "misura,",
+          "start": 1.08,
+          "end": 1.44
+        },
+        {
+          "text": "che",
+          "start": 1.66,
+          "end": 1.74
+        },
+        {
+          "text": "userai",
+          "start": 1.82,
+          "end": 2.16
+        },
+        {
+          "text": "anche",
+          "start": 2.26,
+          "end": 2.46
+        },
+        {
+          "text": "negli",
+          "start": 2.52,
+          "end": 2.72
+        },
+        {
+          "text": "alberi",
+          "start": 2.8,
+          "end": 3.18
+        },
+        {
+          "text": "e",
+          "start": 3.32,
+          "end": 3.36
+        },
+        {
+          "text": "nella",
+          "start": 3.4,
+          "end": 3.62
+        },
+        {
+          "text": "validazione",
+          "start": 3.68,
+          "end": 4.18
+        },
+        {
+          "text": "dei",
+          "start": 4.22,
+          "end": 4.28
+        },
+        {
+          "text": "cluster.",
+          "start": 4.32,
+          "end": 4.76
+        }
+      ]
+    },
+    {
+      "start": 5.72,
+      "end": 7.34,
+      "text": "L'informazione è sorpresa.",
+      "words": [
+        {
+          "text": "L'informazione",
+          "start": 5.72,
+          "end": 6.38
+        },
+        {
+          "text": "è",
+          "start": 6.48,
+          "end": 6.5200000000000005
+        },
+        {
+          "text": "sorpresa.",
+          "start": 6.72,
+          "end": 7.34
+        }
+      ]
+    },
+    {
+      "start": 8.2,
+      "end": 10.341,
+      "text": "Una moneta con due teste non ti sorprende mai:",
+      "words": [
+        {
+          "text": "Una",
+          "start": 8.2,
+          "end": 8.32
+        },
+        {
+          "text": "moneta",
+          "start": 8.36,
+          "end": 8.62
+        },
+        {
+          "text": "con",
+          "start": 8.68,
+          "end": 8.8
+        },
+        {
+          "text": "due",
+          "start": 8.82,
+          "end": 8.94
+        },
+        {
+          "text": "teste",
+          "start": 8.96,
+          "end": 9.24
+        },
+        {
+          "text": "non",
+          "start": 9.38,
+          "end": 9.48
+        },
+        {
+          "text": "ti",
+          "start": 9.5,
+          "end": 9.56
+        },
+        {
+          "text": "sorprende",
+          "start": 9.6,
+          "end": 10.021
+        },
+        {
+          "text": "mai:",
+          "start": 10.101,
+          "end": 10.341
+        }
+      ]
+    },
+    {
+      "start": 11.001,
+      "end": 11.821,
+      "text": "zero informazione.",
+      "words": [
+        {
+          "text": "zero",
+          "start": 11.001,
+          "end": 11.201
+        },
+        {
+          "text": "informazione.",
+          "start": 11.261,
+          "end": 11.821
+        }
+      ]
+    },
+    {
+      "start": 12.581,
+      "end": 14.441,
+      "text": "L'entropia è la sorpresa media.",
+      "words": [
+        {
+          "text": "L'entropia",
+          "start": 12.581,
+          "end": 13.181
+        },
+        {
+          "text": "è",
+          "start": 13.481,
+          "end": 13.521
+        },
+        {
+          "text": "la",
+          "start": 13.581,
+          "end": 13.641
+        },
+        {
+          "text": "sorpresa",
+          "start": 13.681,
+          "end": 14.101
+        },
+        {
+          "text": "media.",
+          "start": 14.141,
+          "end": 14.441
+        }
+      ]
+    },
+    {
+      "start": 15.241,
+      "end": 16.501,
+      "text": "Moneta equa, un bit.",
+      "words": [
+        {
+          "text": "Moneta",
+          "start": 15.241,
+          "end": 15.521
+        },
+        {
+          "text": "equa,",
+          "start": 15.581,
+          "end": 15.781
+        },
+        {
+          "text": "un",
+          "start": 16.201,
+          "end": 16.281
+        },
+        {
+          "text": "bit.",
+          "start": 16.321,
+          "end": 16.501
+        }
+      ]
+    },
+    {
+      "start": 17.361,
+      "end": 21.101,
+      "text": "Con n casi ugualmente probabili, logaritmo in base due di n,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 17.361,
+          "end": 17.521
+        },
+        {
+          "text": "n",
+          "start": 17.801,
+          "end": 17.841
+        },
+        {
+          "text": "casi",
+          "start": 17.941,
+          "end": 18.181
+        },
+        {
+          "text": "ugualmente",
+          "start": 18.241,
+          "end": 18.741
+        },
+        {
+          "text": "probabili,",
+          "start": 18.781,
+          "end": 19.241
+        },
+        {
+          "text": "logaritmo",
+          "start": 19.661,
+          "end": 20.161
+        },
+        {
+          "text": "in",
+          "start": 20.221,
+          "end": 20.281
+        },
+        {
+          "text": "base",
+          "start": 20.321,
+          "end": 20.521
+        },
+        {
+          "text": "due",
+          "start": 20.561,
+          "end": 20.721
+        },
+        {
+          "text": "di",
+          "start": 20.761,
+          "end": 20.821
+        },
+        {
+          "text": "n,",
+          "start": 21.061,
+          "end": 21.101
+        }
+      ]
+    },
+    {
+      "start": 21.441,
+      "end": 22.201,
+      "text": "che è il massimo.",
+      "words": [
+        {
+          "text": "che",
+          "start": 21.441,
+          "end": 21.521
+        },
+        {
+          "text": "è",
+          "start": 21.581,
+          "end": 21.621
+        },
+        {
+          "text": "il",
+          "start": 21.661,
+          "end": 21.741
+        },
+        {
+          "text": "massimo.",
+          "start": 21.781,
+          "end": 22.201
+        }
+      ]
+    },
+    {
+      "start": 23.241,
+      "end": 24.021,
+      "text": "E con due variabili?",
+      "words": [
+        {
+          "text": "E",
+          "start": 23.241,
+          "end": 23.281
+        },
+        {
+          "text": "con",
+          "start": 23.341,
+          "end": 23.441
+        },
+        {
+          "text": "due",
+          "start": 23.461,
+          "end": 23.561
+        },
+        {
+          "text": "variabili?",
+          "start": 23.601,
+          "end": 24.021
+        }
+      ]
+    },
+    {
+      "start": 24.941,
+      "end": 27.722,
+      "text": "L'informazione mutua chiede: se ti dico una,",
+      "words": [
+        {
+          "text": "L'informazione",
+          "start": 24.941,
+          "end": 25.642
+        },
+        {
+          "text": "mutua",
+          "start": 25.702,
+          "end": 25.962
+        },
+        {
+          "text": "chiede:",
+          "start": 26.042,
+          "end": 26.422
+        },
+        {
+          "text": "se",
+          "start": 26.842,
+          "end": 26.922
+        },
+        {
+          "text": "ti",
+          "start": 26.962,
+          "end": 27.022
+        },
+        {
+          "text": "dico",
+          "start": 27.062,
+          "end": 27.242
+        },
+        {
+          "text": "una,",
+          "start": 27.482,
+          "end": 27.722
+        }
+      ]
+    },
+    {
+      "start": 28.322,
+      "end": 29.342,
+      "text": "quanto so dell'altra?",
+      "words": [
+        {
+          "text": "quanto",
+          "start": 28.322,
+          "end": 28.582
+        },
+        {
+          "text": "so",
+          "start": 28.642,
+          "end": 28.722
+        },
+        {
+          "text": "dell'altra?",
+          "start": 28.802,
+          "end": 29.342
+        }
+      ]
+    },
+    {
+      "start": 30.442,
+      "end": 33.282,
+      "text": "Cento studenti, triennali e magistrali, con i voti.",
+      "words": [
+        {
+          "text": "Cento",
+          "start": 30.442,
+          "end": 30.662
+        },
+        {
+          "text": "studenti,",
+          "start": 30.702,
+          "end": 31.142
+        },
+        {
+          "text": "triennali",
+          "start": 31.502,
+          "end": 31.982
+        },
+        {
+          "text": "e",
+          "start": 32.102,
+          "end": 32.142
+        },
+        {
+          "text": "magistrali,",
+          "start": 32.182,
+          "end": 32.762
+        },
+        {
+          "text": "con",
+          "start": 32.822,
+          "end": 32.942
+        },
+        {
+          "text": "i",
+          "start": 32.982,
+          "end": 33.022
+        },
+        {
+          "text": "voti.",
+          "start": 33.042,
+          "end": 33.282
+        }
+      ]
+    },
+    {
+      "start": 34.122,
+      "end": 36.762,
+      "text": "Sommi le due entropie, togli quella congiunta,",
+      "words": [
+        {
+          "text": "Sommi",
+          "start": 34.122,
+          "end": 34.362
+        },
+        {
+          "text": "le",
+          "start": 34.422,
+          "end": 34.482
+        },
+        {
+          "text": "due",
+          "start": 34.502,
+          "end": 34.622
+        },
+        {
+          "text": "entropie,",
+          "start": 34.642,
+          "end": 35.102
+        },
+        {
+          "text": "togli",
+          "start": 35.582,
+          "end": 35.842
+        },
+        {
+          "text": "quella",
+          "start": 35.902,
+          "end": 36.122
+        },
+        {
+          "text": "congiunta,",
+          "start": 36.182,
+          "end": 36.762
+        }
+      ]
+    },
+    {
+      "start": 37.402,
+      "end": 39.182,
+      "text": "e resta zero virgola sedici bit.",
+      "words": [
+        {
+          "text": "e",
+          "start": 37.402,
+          "end": 37.442
+        },
+        {
+          "text": "resta",
+          "start": 37.502,
+          "end": 37.742
+        },
+        {
+          "text": "zero",
+          "start": 38.042,
+          "end": 38.302
+        },
+        {
+          "text": "virgola",
+          "start": 38.342,
+          "end": 38.642
+        },
+        {
+          "text": "sedici",
+          "start": 38.682,
+          "end": 38.962
+        },
+        {
+          "text": "bit.",
+          "start": 39.002,
+          "end": 39.182
+        }
+      ]
+    },
+    {
+      "start": 40.102,
+      "end": 43.163,
+      "text": "Poco, ma non zero: i magistrali prendono più A.",
+      "words": [
+        {
+          "text": "Poco,",
+          "start": 40.102,
+          "end": 40.402
+        },
+        {
+          "text": "ma",
+          "start": 40.783,
+          "end": 40.863
+        },
+        {
+          "text": "non",
+          "start": 41.023,
+          "end": 41.183
+        },
+        {
+          "text": "zero:",
+          "start": 41.243,
+          "end": 41.503
+        },
+        {
+          "text": "i",
+          "start": 41.943,
+          "end": 41.983
+        },
+        {
+          "text": "magistrali",
+          "start": 42.023,
+          "end": 42.543
+        },
+        {
+          "text": "prendono",
+          "start": 42.583,
+          "end": 42.883
+        },
+        {
+          "text": "più",
+          "start": 42.923,
+          "end": 43.043
+        },
+        {
+          "text": "A.",
+          "start": 43.123,
+          "end": 43.163
+        }
+      ]
+    },
+    {
+      "start": 44.023,
+      "end": 47.223,
+      "text": "Il vantaggio rispetto a Pearson: funziona con le categorie,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 44.023,
+          "end": 44.103
+        },
+        {
+          "text": "vantaggio",
+          "start": 44.123,
+          "end": 44.483
+        },
+        {
+          "text": "rispetto",
+          "start": 44.523,
+          "end": 44.843
+        },
+        {
+          "text": "a",
+          "start": 44.863,
+          "end": 44.903
+        },
+        {
+          "text": "Pearson:",
+          "start": 44.943,
+          "end": 45.383
+        },
+        {
+          "text": "funziona",
+          "start": 45.903,
+          "end": 46.243
+        },
+        {
+          "text": "con",
+          "start": 46.343,
+          "end": 46.463
+        },
+        {
+          "text": "le",
+          "start": 46.503,
+          "end": 46.583
+        },
+        {
+          "text": "categorie,",
+          "start": 46.643,
+          "end": 47.223
+        }
+      ]
+    },
+    {
+      "start": 47.743,
+      "end": 50.683,
+      "text": "e vede qualunque tipo di dipendenza, non solo quella lineare.",
+      "words": [
+        {
+          "text": "e",
+          "start": 47.743,
+          "end": 47.783
+        },
+        {
+          "text": "vede",
+          "start": 47.823,
+          "end": 48.003
+        },
+        {
+          "text": "qualunque",
+          "start": 48.103,
+          "end": 48.623
+        },
+        {
+          "text": "tipo",
+          "start": 48.663,
+          "end": 48.843
+        },
+        {
+          "text": "di",
+          "start": 48.883,
+          "end": 48.943
+        },
+        {
+          "text": "dipendenza,",
+          "start": 48.983,
+          "end": 49.523
+        },
+        {
+          "text": "non",
+          "start": 49.583,
+          "end": 49.683
+        },
+        {
+          "text": "solo",
+          "start": 49.723,
+          "end": 49.923
+        },
+        {
+          "text": "quella",
+          "start": 49.963,
+          "end": 50.183
+        },
+        {
+          "text": "lineare.",
+          "start": 50.243,
+          "end": 50.683
+        }
+      ]
+    },
+    {
+      "start": 51.443,
+      "end": 54.823,
+      "text": "Se le variabili sono indipendenti, vale esattamente zero.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 51.443,
+          "end": 51.523
+        },
+        {
+          "text": "le",
+          "start": 51.563,
+          "end": 51.643
+        },
+        {
+          "text": "variabili",
+          "start": 51.663,
+          "end": 52.103
+        },
+        {
+          "text": "sono",
+          "start": 52.163,
+          "end": 52.323
+        },
+        {
+          "text": "indipendenti,",
+          "start": 52.383,
+          "end": 53.103
+        },
+        {
+          "text": "vale",
+          "start": 53.483,
+          "end": 53.703
+        },
+        {
+          "text": "esattamente",
+          "start": 53.763,
+          "end": 54.383
+        },
+        {
+          "text": "zero.",
+          "start": 54.563,
+          "end": 54.823
+        }
+      ]
+    }
+  ]
+}

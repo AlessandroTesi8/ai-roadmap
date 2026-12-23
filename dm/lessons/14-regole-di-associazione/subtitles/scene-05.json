@@ -1,0 +1,430 @@
+{
+  "duration": 27.819,
+  "segments": [
+    {
+      "start": 1.011,
+      "end": 1.431,
+      "text": "Due passi.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 1.011,
+          "end": 1.111
+        },
+        {
+          "text": "passi.",
+          "start": 1.151,
+          "end": 1.431
+        }
+      ]
+    },
+    {
+      "start": 2.051,
+      "end": 4.712,
+      "text": "Prima gli itemset frequenti, con la soglia di supporto.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 2.051,
+          "end": 2.311
+        },
+        {
+          "text": "gli",
+          "start": 2.451,
+          "end": 2.551
+        },
+        {
+          "text": "itemset",
+          "start": 2.651,
+          "end": 2.991
+        },
+        {
+          "text": "frequenti,",
+          "start": 3.031,
+          "end": 3.532
+        },
+        {
+          "text": "con",
+          "start": 3.692,
+          "end": 3.772
+        },
+        {
+          "text": "la",
+          "start": 3.812,
+          "end": 3.872
+        },
+        {
+          "text": "soglia",
+          "start": 3.892,
+          "end": 4.112
+        },
+        {
+          "text": "di",
+          "start": 4.132,
+          "end": 4.192
+        },
+        {
+          "text": "supporto.",
+          "start": 4.232,
+          "end": 4.712
+        }
+      ]
+    },
+    {
+      "start": 5.132,
+      "end": 7.013,
+      "text": "Poi le regole, con la soglia di confidenza.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 5.132,
+          "end": 5.312
+        },
+        {
+          "text": "le",
+          "start": 5.432,
+          "end": 5.492
+        },
+        {
+          "text": "regole,",
+          "start": 5.572,
+          "end": 5.892
+        },
+        {
+          "text": "con",
+          "start": 5.932,
+          "end": 6.012
+        },
+        {
+          "text": "la",
+          "start": 6.052,
+          "end": 6.112
+        },
+        {
+          "text": "soglia",
+          "start": 6.112,
+          "end": 6.332
+        },
+        {
+          "text": "di",
+          "start": 6.352,
+          "end": 6.412
+        },
+        {
+          "text": "confidenza.",
+          "start": 6.452,
+          "end": 7.013
+        }
+      ]
+    },
+    {
+      "start": 7.693,
+      "end": 12.194,
+      "text": "Le due formule vanno sapute a memoria, e soprattutto il denominatore della confidenza:",
+      "words": [
+        {
+          "text": "Le",
+          "start": 7.693,
+          "end": 7.753
+        },
+        {
+          "text": "due",
+          "start": 7.773,
+          "end": 7.893
+        },
+        {
+          "text": "formule",
+          "start": 7.933,
+          "end": 8.313
+        },
+        {
+          "text": "vanno",
+          "start": 8.353,
+          "end": 8.593
+        },
+        {
+          "text": "sapute",
+          "start": 8.773,
+          "end": 9.093
+        },
+        {
+          "text": "a",
+          "start": 9.153,
+          "end": 9.193
+        },
+        {
+          "text": "memoria,",
+          "start": 9.213,
+          "end": 9.774
+        },
+        {
+          "text": "e",
+          "start": 10.074,
+          "end": 10.114
+        },
+        {
+          "text": "soprattutto",
+          "start": 10.154,
+          "end": 10.614
+        },
+        {
+          "text": "il",
+          "start": 10.654,
+          "end": 10.734
+        },
+        {
+          "text": "denominatore",
+          "start": 10.754,
+          "end": 11.374
+        },
+        {
+          "text": "della",
+          "start": 11.394,
+          "end": 11.554
+        },
+        {
+          "text": "confidenza:",
+          "start": 11.574,
+          "end": 12.194
+        }
+      ]
+    },
+    {
+      "start": 12.534,
+      "end": 13.455,
+      "text": "solo la parte sinistra.",
+      "words": [
+        {
+          "text": "solo",
+          "start": 12.534,
+          "end": 12.714
+        },
+        {
+          "text": "la",
+          "start": 12.754,
+          "end": 12.814
+        },
+        {
+          "text": "parte",
+          "start": 12.834,
+          "end": 13.035
+        },
+        {
+          "text": "sinistra.",
+          "start": 13.075,
+          "end": 13.455
+        }
+      ]
+    },
+    {
+      "start": 14.315,
+      "end": 16.536,
+      "text": "Le regole sorelle hanno lo stesso supporto.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 14.315,
+          "end": 14.395
+        },
+        {
+          "text": "regole",
+          "start": 14.435,
+          "end": 14.715
+        },
+        {
+          "text": "sorelle",
+          "start": 14.775,
+          "end": 15.255
+        },
+        {
+          "text": "hanno",
+          "start": 15.395,
+          "end": 15.595
+        },
+        {
+          "text": "lo",
+          "start": 15.655,
+          "end": 15.715
+        },
+        {
+          "text": "stesso",
+          "start": 15.735,
+          "end": 15.955
+        },
+        {
+          "text": "supporto.",
+          "start": 16.015,
+          "end": 16.536
+        }
+      ]
+    },
+    {
+      "start": 17.256,
+      "end": 19.577,
+      "text": "Lo spazio di ricerca è esponenziale.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 17.256,
+          "end": 17.316
+        },
+        {
+          "text": "spazio",
+          "start": 17.376,
+          "end": 17.756
+        },
+        {
+          "text": "di",
+          "start": 17.796,
+          "end": 17.856
+        },
+        {
+          "text": "ricerca",
+          "start": 17.896,
+          "end": 18.256
+        },
+        {
+          "text": "è",
+          "start": 18.376,
+          "end": 18.416
+        },
+        {
+          "text": "esponenziale.",
+          "start": 18.676,
+          "end": 19.577
+        }
+      ]
+    },
+    {
+      "start": 20.117,
+      "end": 22.037,
+      "text": "E il principio Apriori lo pota.",
+      "words": [
+        {
+          "text": "E",
+          "start": 20.117,
+          "end": 20.157
+        },
+        {
+          "text": "il",
+          "start": 20.237,
+          "end": 20.297
+        },
+        {
+          "text": "principio",
+          "start": 20.337,
+          "end": 20.777
+        },
+        {
+          "text": "Apriori",
+          "start": 20.897,
+          "end": 21.377
+        },
+        {
+          "text": "lo",
+          "start": 21.637,
+          "end": 21.717
+        },
+        {
+          "text": "pota.",
+          "start": 21.777,
+          "end": 22.037
+        }
+      ]
+    },
+    {
+      "start": 22.798,
+      "end": 25.318,
+      "text": "Nella prossima lezione lo trasformiamo in un algoritmo vero,",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 22.798,
+          "end": 22.958
+        },
+        {
+          "text": "prossima",
+          "start": 22.978,
+          "end": 23.278
+        },
+        {
+          "text": "lezione",
+          "start": 23.318,
+          "end": 23.658
+        },
+        {
+          "text": "lo",
+          "start": 23.718,
+          "end": 23.758
+        },
+        {
+          "text": "trasformiamo",
+          "start": 23.798,
+          "end": 24.258
+        },
+        {
+          "text": "in",
+          "start": 24.278,
+          "end": 24.338
+        },
+        {
+          "text": "un",
+          "start": 24.358,
+          "end": 24.438
+        },
+        {
+          "text": "algoritmo",
+          "start": 24.478,
+          "end": 24.958
+        },
+        {
+          "text": "vero,",
+          "start": 25.038,
+          "end": 25.318
+        }
+      ]
+    },
+    {
+      "start": 25.658,
+      "end": 27.319,
+      "text": "e lo simuliamo a mano, come all'esame.",
+      "words": [
+        {
+          "text": "e",
+          "start": 25.658,
+          "end": 25.698
+        },
+        {
+          "text": "lo",
+          "start": 25.738,
+          "end": 25.778
+        },
+        {
+          "text": "simuliamo",
+          "start": 25.819,
+          "end": 26.179
+        },
+        {
+          "text": "a",
+          "start": 26.239,
+          "end": 26.279
+        },
+        {
+          "text": "mano,",
+          "start": 26.379,
+          "end": 26.639
+        },
+        {
+          "text": "come",
+          "start": 26.779,
+          "end": 26.919
+        },
+        {
+          "text": "all'esame.",
+          "start": 26.959,
+          "end": 27.319
+        }
+      ]
+    }
+  ]
+}

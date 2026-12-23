@@ -1,0 +1,631 @@
+{
+  "duration": 46.343,
+  "segments": [
+    {
+      "start": 1.899,
+      "end": 4.26,
+      "text": "Il test set non lo puoi guardare mentre costruisci.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 1.899,
+          "end": 1.999
+        },
+        {
+          "text": "test",
+          "start": 2.059,
+          "end": 2.279
+        },
+        {
+          "text": "set",
+          "start": 2.399,
+          "end": 2.6
+        },
+        {
+          "text": "non",
+          "start": 2.7,
+          "end": 2.82
+        },
+        {
+          "text": "lo",
+          "start": 2.84,
+          "end": 2.9
+        },
+        {
+          "text": "puoi",
+          "start": 2.94,
+          "end": 3.06
+        },
+        {
+          "text": "guardare",
+          "start": 3.08,
+          "end": 3.44
+        },
+        {
+          "text": "mentre",
+          "start": 3.46,
+          "end": 3.68
+        },
+        {
+          "text": "costruisci.",
+          "start": 3.72,
+          "end": 4.26
+        }
+      ]
+    },
+    {
+      "start": 4.94,
+      "end": 6.18,
+      "text": "E l'errore di training mente.",
+      "words": [
+        {
+          "text": "E",
+          "start": 4.94,
+          "end": 4.98
+        },
+        {
+          "text": "l'errore",
+          "start": 5.04,
+          "end": 5.36
+        },
+        {
+          "text": "di",
+          "start": 5.4,
+          "end": 5.46
+        },
+        {
+          "text": "training",
+          "start": 5.5,
+          "end": 5.82
+        },
+        {
+          "text": "mente.",
+          "start": 5.84,
+          "end": 6.18
+        }
+      ]
+    },
+    {
+      "start": 6.94,
+      "end": 8.56,
+      "text": "Come scegli la dimensione dell'albero?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 6.94,
+          "end": 7.08
+        },
+        {
+          "text": "scegli",
+          "start": 7.18,
+          "end": 7.52
+        },
+        {
+          "text": "la",
+          "start": 7.56,
+          "end": 7.62
+        },
+        {
+          "text": "dimensione",
+          "start": 7.64,
+          "end": 8.06
+        },
+        {
+          "text": "dell'albero?",
+          "start": 8.08,
+          "end": 8.56
+        }
+      ]
+    },
+    {
+      "start": 9.74,
+      "end": 13.6,
+      "text": "Fidarsi del training è la stima ottimistica: si chiama resubstitution.",
+      "words": [
+        {
+          "text": "Fidarsi",
+          "start": 9.74,
+          "end": 10.06
+        },
+        {
+          "text": "del",
+          "start": 10.1,
+          "end": 10.22
+        },
+        {
+          "text": "training",
+          "start": 10.28,
+          "end": 10.66
+        },
+        {
+          "text": "è",
+          "start": 10.78,
+          "end": 10.82
+        },
+        {
+          "text": "la",
+          "start": 10.86,
+          "end": 10.92
+        },
+        {
+          "text": "stima",
+          "start": 11.0,
+          "end": 11.22
+        },
+        {
+          "text": "ottimistica:",
+          "start": 11.26,
+          "end": 11.84
+        },
+        {
+          "text": "si",
+          "start": 12.32,
+          "end": 12.38
+        },
+        {
+          "text": "chiama",
+          "start": 12.42,
+          "end": 12.6
+        },
+        {
+          "text": "resubstitution.",
+          "start": 12.8,
+          "end": 13.6
+        }
+      ]
+    },
+    {
+      "start": 14.46,
+      "end": 17.641,
+      "text": "Più onesto è togliere un pezzo del training, il validation set,",
+      "words": [
+        {
+          "text": "Più",
+          "start": 14.46,
+          "end": 14.54
+        },
+        {
+          "text": "onesto",
+          "start": 14.58,
+          "end": 14.94
+        },
+        {
+          "text": "è",
+          "start": 15.04,
+          "end": 15.08
+        },
+        {
+          "text": "togliere",
+          "start": 15.16,
+          "end": 15.541
+        },
+        {
+          "text": "un",
+          "start": 15.601,
+          "end": 15.661
+        },
+        {
+          "text": "pezzo",
+          "start": 15.721,
+          "end": 15.941
+        },
+        {
+          "text": "del",
+          "start": 15.981,
+          "end": 16.081
+        },
+        {
+          "text": "training,",
+          "start": 16.121,
+          "end": 16.521
+        },
+        {
+          "text": "il",
+          "start": 16.801,
+          "end": 16.881
+        },
+        {
+          "text": "validation",
+          "start": 16.901,
+          "end": 17.341
+        },
+        {
+          "text": "set,",
+          "start": 17.421,
+          "end": 17.641
+        }
+      ]
+    },
+    {
+      "start": 18.221,
+      "end": 19.501,
+      "text": "e usarlo come prova generale.",
+      "words": [
+        {
+          "text": "e",
+          "start": 18.221,
+          "end": 18.261
+        },
+        {
+          "text": "usarlo",
+          "start": 18.301,
+          "end": 18.621
+        },
+        {
+          "text": "come",
+          "start": 18.641,
+          "end": 18.801
+        },
+        {
+          "text": "prova",
+          "start": 18.841,
+          "end": 19.041
+        },
+        {
+          "text": "generale.",
+          "start": 19.081,
+          "end": 19.501
+        }
+      ]
+    },
+    {
+      "start": 20.301,
+      "end": 22.461,
+      "text": "Costa: resta meno materiale per imparare.",
+      "words": [
+        {
+          "text": "Costa:",
+          "start": 20.301,
+          "end": 20.621
+        },
+        {
+          "text": "resta",
+          "start": 21.101,
+          "end": 21.301
+        },
+        {
+          "text": "meno",
+          "start": 21.381,
+          "end": 21.541
+        },
+        {
+          "text": "materiale",
+          "start": 21.581,
+          "end": 21.961
+        },
+        {
+          "text": "per",
+          "start": 21.981,
+          "end": 22.061
+        },
+        {
+          "text": "imparare.",
+          "start": 22.101,
+          "end": 22.461
+        }
+      ]
+    },
+    {
+      "start": 23.421,
+      "end": 26.201,
+      "text": "Oppure usi tutti i dati, ma fai pagare la complessità:",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 23.421,
+          "end": 23.661
+        },
+        {
+          "text": "usi",
+          "start": 23.761,
+          "end": 23.901
+        },
+        {
+          "text": "tutti",
+          "start": 23.941,
+          "end": 24.161
+        },
+        {
+          "text": "i",
+          "start": 24.201,
+          "end": 24.241
+        },
+        {
+          "text": "dati,",
+          "start": 24.241,
+          "end": 24.521
+        },
+        {
+          "text": "ma",
+          "start": 25.001,
+          "end": 25.061
+        },
+        {
+          "text": "fai",
+          "start": 25.121,
+          "end": 25.241
+        },
+        {
+          "text": "pagare",
+          "start": 25.261,
+          "end": 25.521
+        },
+        {
+          "text": "la",
+          "start": 25.581,
+          "end": 25.621
+        },
+        {
+          "text": "complessità:",
+          "start": 25.661,
+          "end": 26.201
+        }
+      ]
+    },
+    {
+      "start": 26.941,
+      "end": 28.762,
+      "text": "ogni foglia aggiunge una multa.",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 26.941,
+          "end": 27.161
+        },
+        {
+          "text": "foglia",
+          "start": 27.261,
+          "end": 27.641
+        },
+        {
+          "text": "aggiunge",
+          "start": 27.821,
+          "end": 28.221
+        },
+        {
+          "text": "una",
+          "start": 28.281,
+          "end": 28.382
+        },
+        {
+          "text": "multa.",
+          "start": 28.422,
+          "end": 28.762
+        }
+      ]
+    },
+    {
+      "start": 29.862,
+      "end": 32.842,
+      "text": "Oppure correggi l'errore di ogni foglia con un limite statistico:",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 29.862,
+          "end": 30.102
+        },
+        {
+          "text": "correggi",
+          "start": 30.162,
+          "end": 30.502
+        },
+        {
+          "text": "l'errore",
+          "start": 30.622,
+          "end": 31.042
+        },
+        {
+          "text": "di",
+          "start": 31.082,
+          "end": 31.122
+        },
+        {
+          "text": "ogni",
+          "start": 31.182,
+          "end": 31.342
+        },
+        {
+          "text": "foglia",
+          "start": 31.382,
+          "end": 31.622
+        },
+        {
+          "text": "con",
+          "start": 31.682,
+          "end": 31.802
+        },
+        {
+          "text": "un",
+          "start": 31.842,
+          "end": 31.902
+        },
+        {
+          "text": "limite",
+          "start": 31.942,
+          "end": 32.202
+        },
+        {
+          "text": "statistico:",
+          "start": 32.262,
+          "end": 32.842
+        }
+      ]
+    },
+    {
+      "start": 33.562,
+      "end": 38.062,
+      "text": "due sbagli su sette record sono molto meno rassicuranti di duecento su settecento.",
+      "words": [
+        {
+          "text": "due",
+          "start": 33.562,
+          "end": 33.722
+        },
+        {
+          "text": "sbagli",
+          "start": 33.762,
+          "end": 34.082
+        },
+        {
+          "text": "su",
+          "start": 34.122,
+          "end": 34.182
+        },
+        {
+          "text": "sette",
+          "start": 34.242,
+          "end": 34.462
+        },
+        {
+          "text": "record",
+          "start": 34.522,
+          "end": 34.882
+        },
+        {
+          "text": "sono",
+          "start": 34.982,
+          "end": 35.162
+        },
+        {
+          "text": "molto",
+          "start": 35.242,
+          "end": 35.522
+        },
+        {
+          "text": "meno",
+          "start": 35.562,
+          "end": 35.722
+        },
+        {
+          "text": "rassicuranti",
+          "start": 35.762,
+          "end": 36.402
+        },
+        {
+          "text": "di",
+          "start": 36.442,
+          "end": 36.502
+        },
+        {
+          "text": "duecento",
+          "start": 36.582,
+          "end": 37.182
+        },
+        {
+          "text": "su",
+          "start": 37.322,
+          "end": 37.382
+        },
+        {
+          "text": "settecento.",
+          "start": 37.462,
+          "end": 38.062
+        }
+      ]
+    },
+    {
+      "start": 39.282,
+      "end": 41.523,
+      "text": "Dietro c'è sempre il rasoio di Occam.",
+      "words": [
+        {
+          "text": "Dietro",
+          "start": 39.282,
+          "end": 39.562
+        },
+        {
+          "text": "c'è",
+          "start": 39.722,
+          "end": 39.842
+        },
+        {
+          "text": "sempre",
+          "start": 40.022,
+          "end": 40.442
+        },
+        {
+          "text": "il",
+          "start": 40.662,
+          "end": 40.742
+        },
+        {
+          "text": "rasoio",
+          "start": 40.782,
+          "end": 41.082
+        },
+        {
+          "text": "di",
+          "start": 41.122,
+          "end": 41.162
+        },
+        {
+          "text": "Occam.",
+          "start": 41.243,
+          "end": 41.523
+        }
+      ]
+    },
+    {
+      "start": 42.323,
+      "end": 45.843,
+      "text": "Fra due spiegazioni che funzionano ugualmente bene, tieni la più semplice.",
+      "words": [
+        {
+          "text": "Fra",
+          "start": 42.323,
+          "end": 42.423
+        },
+        {
+          "text": "due",
+          "start": 42.483,
+          "end": 42.603
+        },
+        {
+          "text": "spiegazioni",
+          "start": 42.643,
+          "end": 43.103
+        },
+        {
+          "text": "che",
+          "start": 43.123,
+          "end": 43.203
+        },
+        {
+          "text": "funzionano",
+          "start": 43.283,
+          "end": 43.743
+        },
+        {
+          "text": "ugualmente",
+          "start": 43.903,
+          "end": 44.343
+        },
+        {
+          "text": "bene,",
+          "start": 44.383,
+          "end": 44.603
+        },
+        {
+          "text": "tieni",
+          "start": 44.983,
+          "end": 45.183
+        },
+        {
+          "text": "la",
+          "start": 45.223,
+          "end": 45.283
+        },
+        {
+          "text": "più",
+          "start": 45.323,
+          "end": 45.403
+        },
+        {
+          "text": "semplice.",
+          "start": 45.463,
+          "end": 45.843
+        }
+      ]
+    }
+  ]
+}

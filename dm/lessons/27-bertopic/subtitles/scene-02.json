@@ -1,0 +1,784 @@
+{
+  "duration": 48.342,
+  "segments": [
+    {
+      "start": 0.977,
+      "end": 4.837,
+      "text": "Trecentottantaquattro dimensioni sono troppe per un algoritmo basato sulla densità.",
+      "words": [
+        {
+          "text": "Trecentottantaquattro",
+          "start": 0.977,
+          "end": 1.757
+        },
+        {
+          "text": "dimensioni",
+          "start": 1.797,
+          "end": 2.277
+        },
+        {
+          "text": "sono",
+          "start": 2.357,
+          "end": 2.537
+        },
+        {
+          "text": "troppe",
+          "start": 2.597,
+          "end": 3.037
+        },
+        {
+          "text": "per",
+          "start": 3.277,
+          "end": 3.377
+        },
+        {
+          "text": "un",
+          "start": 3.397,
+          "end": 3.457
+        },
+        {
+          "text": "algoritmo",
+          "start": 3.497,
+          "end": 3.917
+        },
+        {
+          "text": "basato",
+          "start": 3.977,
+          "end": 4.277
+        },
+        {
+          "text": "sulla",
+          "start": 4.317,
+          "end": 4.457
+        },
+        {
+          "text": "densità.",
+          "start": 4.497,
+          "end": 4.837
+        }
+      ]
+    },
+    {
+      "start": 5.398,
+      "end": 7.978,
+      "text": "La PCA conserva la varianza con proiezioni lineari.",
+      "words": [
+        {
+          "text": "La",
+          "start": 5.398,
+          "end": 5.458
+        },
+        {
+          "text": "PCA",
+          "start": 5.498,
+          "end": 5.798
+        },
+        {
+          "text": "conserva",
+          "start": 5.898,
+          "end": 6.318
+        },
+        {
+          "text": "la",
+          "start": 6.358,
+          "end": 6.418
+        },
+        {
+          "text": "varianza",
+          "start": 6.438,
+          "end": 6.838
+        },
+        {
+          "text": "con",
+          "start": 6.918,
+          "end": 7.038
+        },
+        {
+          "text": "proiezioni",
+          "start": 7.078,
+          "end": 7.518
+        },
+        {
+          "text": "lineari.",
+          "start": 7.578,
+          "end": 7.978
+        }
+      ]
+    },
+    {
+      "start": 8.698,
+      "end": 10.198,
+      "text": "UMAP conserva i vicini:",
+      "words": [
+        {
+          "text": "UMAP",
+          "start": 8.698,
+          "end": 9.078
+        },
+        {
+          "text": "conserva",
+          "start": 9.298,
+          "end": 9.718
+        },
+        {
+          "text": "i",
+          "start": 9.758,
+          "end": 9.798
+        },
+        {
+          "text": "vicini:",
+          "start": 9.818,
+          "end": 10.198
+        }
+      ]
+    },
+    {
+      "start": 10.758,
+      "end": 13.598,
+      "text": "se due documenti erano vicini prima, devono restarlo dopo.",
+      "words": [
+        {
+          "text": "se",
+          "start": 10.758,
+          "end": 10.818
+        },
+        {
+          "text": "due",
+          "start": 10.878,
+          "end": 10.998
+        },
+        {
+          "text": "documenti",
+          "start": 11.018,
+          "end": 11.398
+        },
+        {
+          "text": "erano",
+          "start": 11.458,
+          "end": 11.658
+        },
+        {
+          "text": "vicini",
+          "start": 11.698,
+          "end": 12.018
+        },
+        {
+          "text": "prima,",
+          "start": 12.078,
+          "end": 12.378
+        },
+        {
+          "text": "devono",
+          "start": 12.678,
+          "end": 12.918
+        },
+        {
+          "text": "restarlo",
+          "start": 12.958,
+          "end": 13.318
+        },
+        {
+          "text": "dopo.",
+          "start": 13.358,
+          "end": 13.598
+        }
+      ]
+    },
+    {
+      "start": 14.438,
+      "end": 17.299,
+      "text": "Costruisce un grafo, collegando ogni punto ai suoi vicini,",
+      "words": [
+        {
+          "text": "Costruisce",
+          "start": 14.438,
+          "end": 14.839
+        },
+        {
+          "text": "un",
+          "start": 14.879,
+          "end": 14.959
+        },
+        {
+          "text": "grafo,",
+          "start": 14.999,
+          "end": 15.359
+        },
+        {
+          "text": "collegando",
+          "start": 15.679,
+          "end": 16.099
+        },
+        {
+          "text": "ogni",
+          "start": 16.239,
+          "end": 16.419
+        },
+        {
+          "text": "punto",
+          "start": 16.479,
+          "end": 16.699
+        },
+        {
+          "text": "ai",
+          "start": 16.739,
+          "end": 16.799
+        },
+        {
+          "text": "suoi",
+          "start": 16.819,
+          "end": 16.919
+        },
+        {
+          "text": "vicini,",
+          "start": 16.959,
+          "end": 17.299
+        }
+      ]
+    },
+    {
+      "start": 17.739,
+      "end": 19.879,
+      "text": "e poi sistema i punti su uno spazio piccolo,",
+      "words": [
+        {
+          "text": "e",
+          "start": 17.739,
+          "end": 17.779
+        },
+        {
+          "text": "poi",
+          "start": 17.819,
+          "end": 17.959
+        },
+        {
+          "text": "sistema",
+          "start": 18.039,
+          "end": 18.439
+        },
+        {
+          "text": "i",
+          "start": 18.499,
+          "end": 18.539
+        },
+        {
+          "text": "punti",
+          "start": 18.559,
+          "end": 18.839
+        },
+        {
+          "text": "su",
+          "start": 18.899,
+          "end": 18.939
+        },
+        {
+          "text": "uno",
+          "start": 18.979,
+          "end": 19.079
+        },
+        {
+          "text": "spazio",
+          "start": 19.099,
+          "end": 19.399
+        },
+        {
+          "text": "piccolo,",
+          "start": 19.459,
+          "end": 19.879
+        }
+      ]
+    },
+    {
+      "start": 19.999,
+      "end": 21.259,
+      "text": "come se gli archi fossero molle.",
+      "words": [
+        {
+          "text": "come",
+          "start": 19.999,
+          "end": 20.159
+        },
+        {
+          "text": "se",
+          "start": 20.199,
+          "end": 20.259
+        },
+        {
+          "text": "gli",
+          "start": 20.279,
+          "end": 20.359
+        },
+        {
+          "text": "archi",
+          "start": 20.379,
+          "end": 20.559
+        },
+        {
+          "text": "fossero",
+          "start": 20.599,
+          "end": 20.899
+        },
+        {
+          "text": "molle.",
+          "start": 20.939,
+          "end": 21.259
+        }
+      ]
+    },
+    {
+      "start": 22.179,
+      "end": 26.78,
+      "text": "Il peso dell'arco decresce con la distanza, ma misurata con il metro locale di ogni",
+      "words": [
+        {
+          "text": "Il",
+          "start": 22.179,
+          "end": 22.279
+        },
+        {
+          "text": "peso",
+          "start": 22.379,
+          "end": 22.639
+        },
+        {
+          "text": "dell'arco",
+          "start": 22.679,
+          "end": 23.179
+        },
+        {
+          "text": "decresce",
+          "start": 23.279,
+          "end": 23.739
+        },
+        {
+          "text": "con",
+          "start": 23.799,
+          "end": 23.899
+        },
+        {
+          "text": "la",
+          "start": 23.939,
+          "end": 23.999
+        },
+        {
+          "text": "distanza,",
+          "start": 24.04,
+          "end": 24.66
+        },
+        {
+          "text": "ma",
+          "start": 24.98,
+          "end": 25.04
+        },
+        {
+          "text": "misurata",
+          "start": 25.22,
+          "end": 25.64
+        },
+        {
+          "text": "con",
+          "start": 25.68,
+          "end": 25.8
+        },
+        {
+          "text": "il",
+          "start": 25.84,
+          "end": 25.92
+        },
+        {
+          "text": "metro",
+          "start": 26.0,
+          "end": 26.22
+        },
+        {
+          "text": "locale",
+          "start": 26.26,
+          "end": 26.52
+        },
+        {
+          "text": "di",
+          "start": 26.56,
+          "end": 26.6
+        },
+        {
+          "text": "ogni",
+          "start": 26.64,
+          "end": 26.78
+        }
+      ]
+    },
+    {
+      "start": 26.82,
+      "end": 27.14,
+      "text": "punto.",
+      "words": [
+        {
+          "text": "punto.",
+          "start": 26.82,
+          "end": 27.14
+        }
+      ]
+    },
+    {
+      "start": 28.08,
+      "end": 31.54,
+      "text": "Rho è la distanza dal vicino più prossimo: per lui il peso è uno.",
+      "words": [
+        {
+          "text": "Rho",
+          "start": 28.08,
+          "end": 28.18
+        },
+        {
+          "text": "è",
+          "start": 28.6,
+          "end": 28.64
+        },
+        {
+          "text": "la",
+          "start": 28.68,
+          "end": 28.74
+        },
+        {
+          "text": "distanza",
+          "start": 28.78,
+          "end": 29.14
+        },
+        {
+          "text": "dal",
+          "start": 29.2,
+          "end": 29.3
+        },
+        {
+          "text": "vicino",
+          "start": 29.34,
+          "end": 29.6
+        },
+        {
+          "text": "più",
+          "start": 29.62,
+          "end": 29.7
+        },
+        {
+          "text": "prossimo:",
+          "start": 29.74,
+          "end": 30.16
+        },
+        {
+          "text": "per",
+          "start": 30.44,
+          "end": 30.56
+        },
+        {
+          "text": "lui",
+          "start": 30.6,
+          "end": 30.74
+        },
+        {
+          "text": "il",
+          "start": 30.88,
+          "end": 30.94
+        },
+        {
+          "text": "peso",
+          "start": 31.02,
+          "end": 31.24
+        },
+        {
+          "text": "è",
+          "start": 31.3,
+          "end": 31.34
+        },
+        {
+          "text": "uno.",
+          "start": 31.38,
+          "end": 31.54
+        }
+      ]
+    },
+    {
+      "start": 32.28,
+      "end": 34.341,
+      "text": "Sigma dice quanto in fretta si scende.",
+      "words": [
+        {
+          "text": "Sigma",
+          "start": 32.28,
+          "end": 32.6
+        },
+        {
+          "text": "dice",
+          "start": 32.72,
+          "end": 32.92
+        },
+        {
+          "text": "quanto",
+          "start": 33.04,
+          "end": 33.42
+        },
+        {
+          "text": "in",
+          "start": 33.5,
+          "end": 33.56
+        },
+        {
+          "text": "fretta",
+          "start": 33.621,
+          "end": 33.861
+        },
+        {
+          "text": "si",
+          "start": 33.901,
+          "end": 33.961
+        },
+        {
+          "text": "scende.",
+          "start": 34.001,
+          "end": 34.341
+        }
+      ]
+    },
+    {
+      "start": 34.881,
+      "end": 37.841,
+      "text": "Poiché ognuno ha il suo metro, i pesi nelle due direzioni differiscono,",
+      "words": [
+        {
+          "text": "Poiché",
+          "start": 34.881,
+          "end": 35.101
+        },
+        {
+          "text": "ognuno",
+          "start": 35.181,
+          "end": 35.421
+        },
+        {
+          "text": "ha",
+          "start": 35.421,
+          "end": 35.481
+        },
+        {
+          "text": "il",
+          "start": 35.481,
+          "end": 35.541
+        },
+        {
+          "text": "suo",
+          "start": 35.581,
+          "end": 35.681
+        },
+        {
+          "text": "metro,",
+          "start": 35.721,
+          "end": 35.961
+        },
+        {
+          "text": "i",
+          "start": 36.081,
+          "end": 36.121
+        },
+        {
+          "text": "pesi",
+          "start": 36.161,
+          "end": 36.381
+        },
+        {
+          "text": "nelle",
+          "start": 36.501,
+          "end": 36.681
+        },
+        {
+          "text": "due",
+          "start": 36.721,
+          "end": 36.821
+        },
+        {
+          "text": "direzioni",
+          "start": 36.861,
+          "end": 37.221
+        },
+        {
+          "text": "differiscono,",
+          "start": 37.261,
+          "end": 37.841
+        }
+      ]
+    },
+    {
+      "start": 37.941,
+      "end": 38.621,
+      "text": "e si combinano.",
+      "words": [
+        {
+          "text": "e",
+          "start": 37.941,
+          "end": 37.981
+        },
+        {
+          "text": "si",
+          "start": 38.041,
+          "end": 38.121
+        },
+        {
+          "text": "combinano.",
+          "start": 38.161,
+          "end": 38.621
+        }
+      ]
+    },
+    {
+      "start": 39.481,
+      "end": 40.521,
+      "text": "Tre avvertenze da esame.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 39.481,
+          "end": 39.621
+        },
+        {
+          "text": "avvertenze",
+          "start": 39.661,
+          "end": 40.101
+        },
+        {
+          "text": "da",
+          "start": 40.141,
+          "end": 40.201
+        },
+        {
+          "text": "esame.",
+          "start": 40.241,
+          "end": 40.521
+        }
+      ]
+    },
+    {
+      "start": 41.081,
+      "end": 42.421,
+      "text": "Le distanze non sono fedeli.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 41.081,
+          "end": 41.141
+        },
+        {
+          "text": "distanze",
+          "start": 41.181,
+          "end": 41.561
+        },
+        {
+          "text": "non",
+          "start": 41.721,
+          "end": 41.841
+        },
+        {
+          "text": "sono",
+          "start": 41.901,
+          "end": 42.061
+        },
+        {
+          "text": "fedeli.",
+          "start": 42.101,
+          "end": 42.421
+        }
+      ]
+    },
+    {
+      "start": 43.001,
+      "end": 45.082,
+      "text": "I vuoti fra i gruppi possono essere esagerati.",
+      "words": [
+        {
+          "text": "I",
+          "start": 43.001,
+          "end": 43.041
+        },
+        {
+          "text": "vuoti",
+          "start": 43.101,
+          "end": 43.422
+        },
+        {
+          "text": "fra",
+          "start": 43.462,
+          "end": 43.562
+        },
+        {
+          "text": "i",
+          "start": 43.602,
+          "end": 43.642
+        },
+        {
+          "text": "gruppi",
+          "start": 43.662,
+          "end": 43.922
+        },
+        {
+          "text": "possono",
+          "start": 43.982,
+          "end": 44.242
+        },
+        {
+          "text": "essere",
+          "start": 44.262,
+          "end": 44.462
+        },
+        {
+          "text": "esagerati.",
+          "start": 44.502,
+          "end": 45.082
+        }
+      ]
+    },
+    {
+      "start": 45.582,
+      "end": 47.842,
+      "text": "E gli assi del disegno non hanno significato.",
+      "words": [
+        {
+          "text": "E",
+          "start": 45.582,
+          "end": 45.622
+        },
+        {
+          "text": "gli",
+          "start": 45.702,
+          "end": 45.802
+        },
+        {
+          "text": "assi",
+          "start": 45.842,
+          "end": 46.042
+        },
+        {
+          "text": "del",
+          "start": 46.082,
+          "end": 46.202
+        },
+        {
+          "text": "disegno",
+          "start": 46.222,
+          "end": 46.622
+        },
+        {
+          "text": "non",
+          "start": 46.842,
+          "end": 47.002
+        },
+        {
+          "text": "hanno",
+          "start": 47.022,
+          "end": 47.242
+        },
+        {
+          "text": "significato.",
+          "start": 47.282,
+          "end": 47.842
+        }
+      ]
+    }
+  ]
+}

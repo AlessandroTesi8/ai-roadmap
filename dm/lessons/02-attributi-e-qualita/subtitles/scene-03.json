@@ -1,0 +1,644 @@
+{
+  "duration": 51.152,
+  "segments": [
+    {
+      "start": 0.409,
+      "end": 3.509,
+      "text": "Un attributo con due soli valori si chiama binario.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.409,
+          "end": 0.489
+        },
+        {
+          "text": "attributo",
+          "start": 0.529,
+          "end": 0.989
+        },
+        {
+          "text": "con",
+          "start": 1.069,
+          "end": 1.209
+        },
+        {
+          "text": "due",
+          "start": 1.369,
+          "end": 1.529
+        },
+        {
+          "text": "soli",
+          "start": 1.609,
+          "end": 1.789
+        },
+        {
+          "text": "valori",
+          "start": 1.829,
+          "end": 2.209
+        },
+        {
+          "text": "si",
+          "start": 2.469,
+          "end": 2.529
+        },
+        {
+          "text": "chiama",
+          "start": 2.569,
+          "end": 2.829
+        },
+        {
+          "text": "binario.",
+          "start": 3.029,
+          "end": 3.509
+        }
+      ]
+    },
+    {
+      "start": 4.029,
+      "end": 8.789,
+      "text": "Ma ce ne sono di due specie, e la differenza peserà quando misureremo le somiglianze.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 4.029,
+          "end": 4.089
+        },
+        {
+          "text": "ce",
+          "start": 4.189,
+          "end": 4.269
+        },
+        {
+          "text": "ne",
+          "start": 4.309,
+          "end": 4.369
+        },
+        {
+          "text": "sono",
+          "start": 4.409,
+          "end": 4.589
+        },
+        {
+          "text": "di",
+          "start": 4.729,
+          "end": 4.809
+        },
+        {
+          "text": "due",
+          "start": 4.849,
+          "end": 4.989
+        },
+        {
+          "text": "specie,",
+          "start": 5.029,
+          "end": 5.389
+        },
+        {
+          "text": "e",
+          "start": 5.769,
+          "end": 5.809
+        },
+        {
+          "text": "la",
+          "start": 5.909,
+          "end": 5.969
+        },
+        {
+          "text": "differenza",
+          "start": 5.989,
+          "end": 6.409
+        },
+        {
+          "text": "peserà",
+          "start": 6.529,
+          "end": 6.869
+        },
+        {
+          "text": "quando",
+          "start": 7.009,
+          "end": 7.289
+        },
+        {
+          "text": "misureremo",
+          "start": 7.369,
+          "end": 7.889
+        },
+        {
+          "text": "le",
+          "start": 7.969,
+          "end": 8.029
+        },
+        {
+          "text": "somiglianze.",
+          "start": 8.089,
+          "end": 8.789
+        }
+      ]
+    },
+    {
+      "start": 9.629,
+      "end": 12.509,
+      "text": "Simmetrico: i due valori sono sullo stesso piano.",
+      "words": [
+        {
+          "text": "Simmetrico:",
+          "start": 9.629,
+          "end": 10.209
+        },
+        {
+          "text": "i",
+          "start": 10.709,
+          "end": 10.749
+        },
+        {
+          "text": "due",
+          "start": 10.809,
+          "end": 10.929
+        },
+        {
+          "text": "valori",
+          "start": 10.949,
+          "end": 11.209
+        },
+        {
+          "text": "sono",
+          "start": 11.289,
+          "end": 11.489
+        },
+        {
+          "text": "sullo",
+          "start": 11.629,
+          "end": 11.869
+        },
+        {
+          "text": "stesso",
+          "start": 11.889,
+          "end": 12.169
+        },
+        {
+          "text": "piano.",
+          "start": 12.209,
+          "end": 12.509
+        }
+      ]
+    },
+    {
+      "start": 13.25,
+      "end": 16.37,
+      "text": "Asimmetrico: uno dei due è molto più informativo.",
+      "words": [
+        {
+          "text": "Asimmetrico:",
+          "start": 13.25,
+          "end": 14.03
+        },
+        {
+          "text": "uno",
+          "start": 14.49,
+          "end": 14.65
+        },
+        {
+          "text": "dei",
+          "start": 14.69,
+          "end": 14.81
+        },
+        {
+          "text": "due",
+          "start": 14.83,
+          "end": 14.99
+        },
+        {
+          "text": "è",
+          "start": 15.17,
+          "end": 15.21
+        },
+        {
+          "text": "molto",
+          "start": 15.33,
+          "end": 15.59
+        },
+        {
+          "text": "più",
+          "start": 15.63,
+          "end": 15.71
+        },
+        {
+          "text": "informativo.",
+          "start": 15.77,
+          "end": 16.37
+        }
+      ]
+    },
+    {
+      "start": 16.91,
+      "end": 19.99,
+      "text": "Un test medico positivo, un prodotto nel carrello.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 16.91,
+          "end": 17.03
+        },
+        {
+          "text": "test",
+          "start": 17.11,
+          "end": 17.35
+        },
+        {
+          "text": "medico",
+          "start": 17.43,
+          "end": 17.75
+        },
+        {
+          "text": "positivo,",
+          "start": 17.79,
+          "end": 18.23
+        },
+        {
+          "text": "un",
+          "start": 18.55,
+          "end": 18.65
+        },
+        {
+          "text": "prodotto",
+          "start": 18.73,
+          "end": 19.25
+        },
+        {
+          "text": "nel",
+          "start": 19.33,
+          "end": 19.47
+        },
+        {
+          "text": "carrello.",
+          "start": 19.53,
+          "end": 19.99
+        }
+      ]
+    },
+    {
+      "start": 20.81,
+      "end": 23.63,
+      "text": "Per convenzione si dà l'uno al caso importante.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 20.81,
+          "end": 20.93
+        },
+        {
+          "text": "convenzione",
+          "start": 20.95,
+          "end": 21.53
+        },
+        {
+          "text": "si",
+          "start": 21.73,
+          "end": 21.79
+        },
+        {
+          "text": "dà",
+          "start": 21.85,
+          "end": 21.93
+        },
+        {
+          "text": "l'uno",
+          "start": 22.19,
+          "end": 22.49
+        },
+        {
+          "text": "al",
+          "start": 22.71,
+          "end": 22.81
+        },
+        {
+          "text": "caso",
+          "start": 22.85,
+          "end": 23.03
+        },
+        {
+          "text": "importante.",
+          "start": 23.09,
+          "end": 23.63
+        }
+      ]
+    },
+    {
+      "start": 24.55,
+      "end": 28.891,
+      "text": "Pensa al supermercato: noi due non abbiamo comprato migliaia di prodotti.",
+      "words": [
+        {
+          "text": "Pensa",
+          "start": 24.55,
+          "end": 24.77
+        },
+        {
+          "text": "al",
+          "start": 24.79,
+          "end": 24.85
+        },
+        {
+          "text": "supermercato:",
+          "start": 24.87,
+          "end": 25.51
+        },
+        {
+          "text": "noi",
+          "start": 26.13,
+          "end": 26.29
+        },
+        {
+          "text": "due",
+          "start": 26.33,
+          "end": 26.51
+        },
+        {
+          "text": "non",
+          "start": 26.67,
+          "end": 26.81
+        },
+        {
+          "text": "abbiamo",
+          "start": 26.85,
+          "end": 27.17
+        },
+        {
+          "text": "comprato",
+          "start": 27.23,
+          "end": 27.63
+        },
+        {
+          "text": "migliaia",
+          "start": 27.71,
+          "end": 28.291
+        },
+        {
+          "text": "di",
+          "start": 28.351,
+          "end": 28.391
+        },
+        {
+          "text": "prodotti.",
+          "start": 28.431,
+          "end": 28.891
+        }
+      ]
+    },
+    {
+      "start": 29.611,
+      "end": 33.411,
+      "text": "Se contassi tutte quelle assenze in comune, sembreremmo identici.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 29.611,
+          "end": 29.691
+        },
+        {
+          "text": "contassi",
+          "start": 29.771,
+          "end": 30.231
+        },
+        {
+          "text": "tutte",
+          "start": 30.391,
+          "end": 30.731
+        },
+        {
+          "text": "quelle",
+          "start": 30.791,
+          "end": 31.011
+        },
+        {
+          "text": "assenze",
+          "start": 31.051,
+          "end": 31.451
+        },
+        {
+          "text": "in",
+          "start": 31.511,
+          "end": 31.551
+        },
+        {
+          "text": "comune,",
+          "start": 31.591,
+          "end": 32.011
+        },
+        {
+          "text": "sembreremmo",
+          "start": 32.411,
+          "end": 32.851
+        },
+        {
+          "text": "identici.",
+          "start": 32.931,
+          "end": 33.411
+        }
+      ]
+    },
+    {
+      "start": 33.991,
+      "end": 37.751,
+      "text": "Quindi nei dati asimmetrici gli zeri in comune si ignorano.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 33.991,
+          "end": 34.251
+        },
+        {
+          "text": "nei",
+          "start": 34.451,
+          "end": 34.611
+        },
+        {
+          "text": "dati",
+          "start": 34.651,
+          "end": 34.911
+        },
+        {
+          "text": "asimmetrici",
+          "start": 35.111,
+          "end": 35.951
+        },
+        {
+          "text": "gli",
+          "start": 36.251,
+          "end": 36.411
+        },
+        {
+          "text": "zeri",
+          "start": 36.511,
+          "end": 36.691
+        },
+        {
+          "text": "in",
+          "start": 36.731,
+          "end": 36.771
+        },
+        {
+          "text": "comune",
+          "start": 36.791,
+          "end": 37.111
+        },
+        {
+          "text": "si",
+          "start": 37.171,
+          "end": 37.231
+        },
+        {
+          "text": "ignorano.",
+          "start": 37.291,
+          "end": 37.751
+        }
+      ]
+    },
+    {
+      "start": 39.271,
+      "end": 43.632,
+      "text": "Un'altra distinzione: discreto, se i valori si possono contare.",
+      "words": [
+        {
+          "text": "Un'altra",
+          "start": 39.271,
+          "end": 39.591
+        },
+        {
+          "text": "distinzione:",
+          "start": 39.631,
+          "end": 40.211
+        },
+        {
+          "text": "discreto,",
+          "start": 40.931,
+          "end": 41.511
+        },
+        {
+          "text": "se",
+          "start": 41.871,
+          "end": 41.951
+        },
+        {
+          "text": "i",
+          "start": 42.031,
+          "end": 42.071
+        },
+        {
+          "text": "valori",
+          "start": 42.071,
+          "end": 42.371
+        },
+        {
+          "text": "si",
+          "start": 42.611,
+          "end": 42.691
+        },
+        {
+          "text": "possono",
+          "start": 42.731,
+          "end": 43.091
+        },
+        {
+          "text": "contare.",
+          "start": 43.132,
+          "end": 43.632
+        }
+      ]
+    },
+    {
+      "start": 44.272,
+      "end": 46.372,
+      "text": "Continuo, se sono numeri reali.",
+      "words": [
+        {
+          "text": "Continuo,",
+          "start": 44.272,
+          "end": 44.812
+        },
+        {
+          "text": "se",
+          "start": 45.212,
+          "end": 45.272
+        },
+        {
+          "text": "sono",
+          "start": 45.332,
+          "end": 45.512
+        },
+        {
+          "text": "numeri",
+          "start": 45.712,
+          "end": 45.992
+        },
+        {
+          "text": "reali.",
+          "start": 46.052,
+          "end": 46.372
+        }
+      ]
+    },
+    {
+      "start": 47.052,
+      "end": 50.652,
+      "text": "In pratica il computer li tronca, ma li trattiamo come continui.",
+      "words": [
+        {
+          "text": "In",
+          "start": 47.052,
+          "end": 47.112
+        },
+        {
+          "text": "pratica",
+          "start": 47.132,
+          "end": 47.472
+        },
+        {
+          "text": "il",
+          "start": 47.652,
+          "end": 47.732
+        },
+        {
+          "text": "computer",
+          "start": 47.792,
+          "end": 48.232
+        },
+        {
+          "text": "li",
+          "start": 48.292,
+          "end": 48.372
+        },
+        {
+          "text": "tronca,",
+          "start": 48.412,
+          "end": 48.772
+        },
+        {
+          "text": "ma",
+          "start": 49.172,
+          "end": 49.252
+        },
+        {
+          "text": "li",
+          "start": 49.412,
+          "end": 49.492
+        },
+        {
+          "text": "trattiamo",
+          "start": 49.532,
+          "end": 49.952
+        },
+        {
+          "text": "come",
+          "start": 50.012,
+          "end": 50.192
+        },
+        {
+          "text": "continui.",
+          "start": 50.232,
+          "end": 50.652
+        }
+      ]
+    }
+  ]
+}

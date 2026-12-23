@@ -1,0 +1,336 @@
+{
+  "duration": 25.414,
+  "segments": [
+    {
+      "start": 0.512,
+      "end": 3.252,
+      "text": "Precision e recall: cambia il denominatore.",
+      "words": [
+        {
+          "text": "Precision",
+          "start": 0.512,
+          "end": 1.092
+        },
+        {
+          "text": "e",
+          "start": 1.252,
+          "end": 1.292
+        },
+        {
+          "text": "recall:",
+          "start": 1.412,
+          "end": 1.752
+        },
+        {
+          "text": "cambia",
+          "start": 2.252,
+          "end": 2.532
+        },
+        {
+          "text": "il",
+          "start": 2.552,
+          "end": 2.612
+        },
+        {
+          "text": "denominatore.",
+          "start": 2.632,
+          "end": 3.252
+        }
+      ]
+    },
+    {
+      "start": 4.132,
+      "end": 6.173,
+      "text": "L'accuratezza da sola non basta quasi mai.",
+      "words": [
+        {
+          "text": "L'accuratezza",
+          "start": 4.132,
+          "end": 4.692
+        },
+        {
+          "text": "da",
+          "start": 4.732,
+          "end": 4.792
+        },
+        {
+          "text": "sola",
+          "start": 4.832,
+          "end": 5.052
+        },
+        {
+          "text": "non",
+          "start": 5.192,
+          "end": 5.312
+        },
+        {
+          "text": "basta",
+          "start": 5.352,
+          "end": 5.613
+        },
+        {
+          "text": "quasi",
+          "start": 5.673,
+          "end": 5.913
+        },
+        {
+          "text": "mai.",
+          "start": 5.953,
+          "end": 6.173
+        }
+      ]
+    },
+    {
+      "start": 6.833,
+      "end": 8.593,
+      "text": "La cross-validation è lo standard.",
+      "words": [
+        {
+          "text": "La",
+          "start": 6.833,
+          "end": 6.893
+        },
+        {
+          "text": "cross-validation",
+          "start": 6.933,
+          "end": 7.673
+        },
+        {
+          "text": "è",
+          "start": 7.873,
+          "end": 7.913
+        },
+        {
+          "text": "lo",
+          "start": 7.993,
+          "end": 8.073
+        },
+        {
+          "text": "standard.",
+          "start": 8.113,
+          "end": 8.593
+        }
+      ]
+    },
+    {
+      "start": 9.473,
+      "end": 12.913,
+      "text": "La ROC separa la qualità del modello dalla scelta della soglia.",
+      "words": [
+        {
+          "text": "La",
+          "start": 9.473,
+          "end": 9.533
+        },
+        {
+          "text": "ROC",
+          "start": 9.593,
+          "end": 9.853
+        },
+        {
+          "text": "separa",
+          "start": 10.173,
+          "end": 10.453
+        },
+        {
+          "text": "la",
+          "start": 10.513,
+          "end": 10.573
+        },
+        {
+          "text": "qualità",
+          "start": 10.633,
+          "end": 10.993
+        },
+        {
+          "text": "del",
+          "start": 11.053,
+          "end": 11.173
+        },
+        {
+          "text": "modello",
+          "start": 11.233,
+          "end": 11.673
+        },
+        {
+          "text": "dalla",
+          "start": 11.813,
+          "end": 12.013
+        },
+        {
+          "text": "scelta",
+          "start": 12.033,
+          "end": 12.333
+        },
+        {
+          "text": "della",
+          "start": 12.373,
+          "end": 12.533
+        },
+        {
+          "text": "soglia.",
+          "start": 12.573,
+          "end": 12.913
+        }
+      ]
+    },
+    {
+      "start": 13.533,
+      "end": 16.073,
+      "text": "E ogni misura ha un margine d'errore.",
+      "words": [
+        {
+          "text": "E",
+          "start": 13.533,
+          "end": 13.573
+        },
+        {
+          "text": "ogni",
+          "start": 14.013,
+          "end": 14.293
+        },
+        {
+          "text": "misura",
+          "start": 14.353,
+          "end": 14.793
+        },
+        {
+          "text": "ha",
+          "start": 15.153,
+          "end": 15.213
+        },
+        {
+          "text": "un",
+          "start": 15.273,
+          "end": 15.333
+        },
+        {
+          "text": "margine",
+          "start": 15.353,
+          "end": 15.673
+        },
+        {
+          "text": "d'errore.",
+          "start": 15.713,
+          "end": 16.073
+        }
+      ]
+    },
+    {
+      "start": 16.913,
+      "end": 19.554,
+      "text": "Con questi strumenti possiamo provare altri classificatori.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 16.913,
+          "end": 17.033
+        },
+        {
+          "text": "questi",
+          "start": 17.053,
+          "end": 17.253
+        },
+        {
+          "text": "strumenti",
+          "start": 17.293,
+          "end": 17.693
+        },
+        {
+          "text": "possiamo",
+          "start": 17.813,
+          "end": 18.133
+        },
+        {
+          "text": "provare",
+          "start": 18.173,
+          "end": 18.454
+        },
+        {
+          "text": "altri",
+          "start": 18.534,
+          "end": 18.774
+        },
+        {
+          "text": "classificatori.",
+          "start": 18.814,
+          "end": 19.554
+        }
+      ]
+    },
+    {
+      "start": 20.234,
+      "end": 22.934,
+      "text": "Il prossimo parla la lingua più naturale che ci sia:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 20.234,
+          "end": 20.314
+        },
+        {
+          "text": "prossimo",
+          "start": 20.394,
+          "end": 20.874
+        },
+        {
+          "text": "parla",
+          "start": 21.074,
+          "end": 21.294
+        },
+        {
+          "text": "la",
+          "start": 21.354,
+          "end": 21.394
+        },
+        {
+          "text": "lingua",
+          "start": 21.434,
+          "end": 21.674
+        },
+        {
+          "text": "più",
+          "start": 21.774,
+          "end": 21.874
+        },
+        {
+          "text": "naturale",
+          "start": 21.974,
+          "end": 22.394
+        },
+        {
+          "text": "che",
+          "start": 22.434,
+          "end": 22.514
+        },
+        {
+          "text": "ci",
+          "start": 22.554,
+          "end": 22.654
+        },
+        {
+          "text": "sia:",
+          "start": 22.714,
+          "end": 22.934
+        }
+      ]
+    },
+    {
+      "start": 23.734,
+      "end": 24.914,
+      "text": "se, allora.",
+      "words": [
+        {
+          "text": "se,",
+          "start": 23.734,
+          "end": 23.834
+        },
+        {
+          "text": "allora.",
+          "start": 24.594,
+          "end": 24.914
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,650 @@
+{
+  "duration": 44.203,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 2.68,
+      "text": "Prendi cento punti sparsi completamente a caso,",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 0.02,
+          "end": 0.28
+        },
+        {
+          "text": "cento",
+          "start": 0.42,
+          "end": 0.74
+        },
+        {
+          "text": "punti",
+          "start": 0.8,
+          "end": 1.1
+        },
+        {
+          "text": "sparsi",
+          "start": 1.16,
+          "end": 1.6
+        },
+        {
+          "text": "completamente",
+          "start": 1.68,
+          "end": 2.24
+        },
+        {
+          "text": "a",
+          "start": 2.28,
+          "end": 2.32
+        },
+        {
+          "text": "caso,",
+          "start": 2.36,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "start": 3.28,
+      "end": 6.04,
+      "text": "e dalli a K-means con K uguale tre.",
+      "words": [
+        {
+          "text": "e",
+          "start": 3.28,
+          "end": 3.32
+        },
+        {
+          "text": "dalli",
+          "start": 3.5,
+          "end": 3.74
+        },
+        {
+          "text": "a",
+          "start": 3.78,
+          "end": 3.82
+        },
+        {
+          "text": "K-means",
+          "start": 3.9,
+          "end": 4.38
+        },
+        {
+          "text": "con",
+          "start": 4.82,
+          "end": 5.0
+        },
+        {
+          "text": "K",
+          "start": 5.1,
+          "end": 5.14
+        },
+        {
+          "text": "uguale",
+          "start": 5.6,
+          "end": 5.86
+        },
+        {
+          "text": "tre.",
+          "start": 5.9,
+          "end": 6.04
+        }
+      ]
+    },
+    {
+      "start": 7.06,
+      "end": 10.301,
+      "text": "Ti restituirà tre cluster, con i loro centri, belli ordinati.",
+      "words": [
+        {
+          "text": "Ti",
+          "start": 7.06,
+          "end": 7.12
+        },
+        {
+          "text": "restituirà",
+          "start": 7.16,
+          "end": 7.581
+        },
+        {
+          "text": "tre",
+          "start": 7.681,
+          "end": 7.781
+        },
+        {
+          "text": "cluster,",
+          "start": 7.821,
+          "end": 8.221
+        },
+        {
+          "text": "con",
+          "start": 8.541,
+          "end": 8.661
+        },
+        {
+          "text": "i",
+          "start": 8.681,
+          "end": 8.721
+        },
+        {
+          "text": "loro",
+          "start": 8.741,
+          "end": 8.881
+        },
+        {
+          "text": "centri,",
+          "start": 8.941,
+          "end": 9.321
+        },
+        {
+          "text": "belli",
+          "start": 9.561,
+          "end": 9.801
+        },
+        {
+          "text": "ordinati.",
+          "start": 9.861,
+          "end": 10.301
+        }
+      ]
+    },
+    {
+      "start": 10.981,
+      "end": 12.961,
+      "text": "Non ti dirà mai che lì non c'era niente.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 10.981,
+          "end": 11.101
+        },
+        {
+          "text": "ti",
+          "start": 11.121,
+          "end": 11.201
+        },
+        {
+          "text": "dirà",
+          "start": 11.221,
+          "end": 11.381
+        },
+        {
+          "text": "mai",
+          "start": 11.521,
+          "end": 11.821
+        },
+        {
+          "text": "che",
+          "start": 12.061,
+          "end": 12.141
+        },
+        {
+          "text": "lì",
+          "start": 12.181,
+          "end": 12.241
+        },
+        {
+          "text": "non",
+          "start": 12.281,
+          "end": 12.401
+        },
+        {
+          "text": "c'era",
+          "start": 12.421,
+          "end": 12.601
+        },
+        {
+          "text": "niente.",
+          "start": 12.641,
+          "end": 12.961
+        }
+      ]
+    },
+    {
+      "start": 13.761,
+      "end": 14.721,
+      "text": "Per questo si valida.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 13.761,
+          "end": 13.881
+        },
+        {
+          "text": "questo",
+          "start": 13.941,
+          "end": 14.201
+        },
+        {
+          "text": "si",
+          "start": 14.261,
+          "end": 14.321
+        },
+        {
+          "text": "valida.",
+          "start": 14.381,
+          "end": 14.721
+        }
+      ]
+    },
+    {
+      "start": 15.221,
+      "end": 17.121,
+      "text": "La prima domanda è la più importante:",
+      "words": [
+        {
+          "text": "La",
+          "start": 15.221,
+          "end": 15.281
+        },
+        {
+          "text": "prima",
+          "start": 15.321,
+          "end": 15.501
+        },
+        {
+          "text": "domanda",
+          "start": 15.561,
+          "end": 15.961
+        },
+        {
+          "text": "è",
+          "start": 16.261,
+          "end": 16.301
+        },
+        {
+          "text": "la",
+          "start": 16.321,
+          "end": 16.381
+        },
+        {
+          "text": "più",
+          "start": 16.421,
+          "end": 16.501
+        },
+        {
+          "text": "importante:",
+          "start": 16.541,
+          "end": 17.121
+        }
+      ]
+    },
+    {
+      "start": 17.721,
+      "end": 18.461,
+      "text": "c'è struttura?",
+      "words": [
+        {
+          "text": "c'è",
+          "start": 17.721,
+          "end": 17.861
+        },
+        {
+          "text": "struttura?",
+          "start": 17.921,
+          "end": 18.461
+        }
+      ]
+    },
+    {
+      "start": 19.401,
+      "end": 21.621,
+      "text": "Poi: corrisponde a qualcosa che conosco già?",
+      "words": [
+        {
+          "text": "Poi:",
+          "start": 19.401,
+          "end": 19.561
+        },
+        {
+          "text": "corrisponde",
+          "start": 19.761,
+          "end": 20.261
+        },
+        {
+          "text": "a",
+          "start": 20.321,
+          "end": 20.361
+        },
+        {
+          "text": "qualcosa",
+          "start": 20.441,
+          "end": 20.981
+        },
+        {
+          "text": "che",
+          "start": 21.021,
+          "end": 21.101
+        },
+        {
+          "text": "conosco",
+          "start": 21.141,
+          "end": 21.461
+        },
+        {
+          "text": "già?",
+          "start": 21.521,
+          "end": 21.621
+        }
+      ]
+    },
+    {
+      "start": 22.442,
+      "end": 23.522,
+      "text": "Si adatta bene ai dati?",
+      "words": [
+        {
+          "text": "Si",
+          "start": 22.442,
+          "end": 22.502
+        },
+        {
+          "text": "adatta",
+          "start": 22.542,
+          "end": 22.802
+        },
+        {
+          "text": "bene",
+          "start": 22.882,
+          "end": 23.082
+        },
+        {
+          "text": "ai",
+          "start": 23.122,
+          "end": 23.222
+        },
+        {
+          "text": "dati?",
+          "start": 23.242,
+          "end": 23.522
+        }
+      ]
+    },
+    {
+      "start": 24.262,
+      "end": 26.222,
+      "text": "Fra due risultati, quale preferisco?",
+      "words": [
+        {
+          "text": "Fra",
+          "start": 24.262,
+          "end": 24.362
+        },
+        {
+          "text": "due",
+          "start": 24.442,
+          "end": 24.542
+        },
+        {
+          "text": "risultati,",
+          "start": 24.602,
+          "end": 25.202
+        },
+        {
+          "text": "quale",
+          "start": 25.382,
+          "end": 25.642
+        },
+        {
+          "text": "preferisco?",
+          "start": 25.682,
+          "end": 26.222
+        }
+      ]
+    },
+    {
+      "start": 26.822,
+      "end": 27.902,
+      "text": "E quanti cluster?",
+      "words": [
+        {
+          "text": "E",
+          "start": 26.822,
+          "end": 26.862
+        },
+        {
+          "text": "quanti",
+          "start": 27.022,
+          "end": 27.362
+        },
+        {
+          "text": "cluster?",
+          "start": 27.402,
+          "end": 27.902
+        }
+      ]
+    },
+    {
+      "start": 29.222,
+      "end": 32.482,
+      "text": "Le misure si dividono in interne, che guardano solo i dati,",
+      "words": [
+        {
+          "text": "Le",
+          "start": 29.222,
+          "end": 29.282
+        },
+        {
+          "text": "misure",
+          "start": 29.322,
+          "end": 29.602
+        },
+        {
+          "text": "si",
+          "start": 29.682,
+          "end": 29.742
+        },
+        {
+          "text": "dividono",
+          "start": 29.782,
+          "end": 30.142
+        },
+        {
+          "text": "in",
+          "start": 30.342,
+          "end": 30.442
+        },
+        {
+          "text": "interne,",
+          "start": 30.502,
+          "end": 31.042
+        },
+        {
+          "text": "che",
+          "start": 31.362,
+          "end": 31.442
+        },
+        {
+          "text": "guardano",
+          "start": 31.502,
+          "end": 31.842
+        },
+        {
+          "text": "solo",
+          "start": 31.902,
+          "end": 32.082
+        },
+        {
+          "text": "i",
+          "start": 32.122,
+          "end": 32.162
+        },
+        {
+          "text": "dati,",
+          "start": 32.182,
+          "end": 32.482
+        }
+      ]
+    },
+    {
+      "start": 32.882,
+      "end": 35.602,
+      "text": "ed esterne, che confrontano con etichette vere.",
+      "words": [
+        {
+          "text": "ed",
+          "start": 32.882,
+          "end": 33.002
+        },
+        {
+          "text": "esterne,",
+          "start": 33.042,
+          "end": 33.602
+        },
+        {
+          "text": "che",
+          "start": 33.962,
+          "end": 34.042
+        },
+        {
+          "text": "confrontano",
+          "start": 34.102,
+          "end": 34.702
+        },
+        {
+          "text": "con",
+          "start": 34.742,
+          "end": 34.862
+        },
+        {
+          "text": "etichette",
+          "start": 34.902,
+          "end": 35.302
+        },
+        {
+          "text": "vere.",
+          "start": 35.342,
+          "end": 35.602
+        }
+      ]
+    },
+    {
+      "start": 36.342,
+      "end": 39.683,
+      "text": "Quando le usi per confrontare due soluzioni, si chiamano relative.",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 36.342,
+          "end": 36.522
+        },
+        {
+          "text": "le",
+          "start": 36.562,
+          "end": 36.622
+        },
+        {
+          "text": "usi",
+          "start": 36.642,
+          "end": 36.782
+        },
+        {
+          "text": "per",
+          "start": 36.822,
+          "end": 36.922
+        },
+        {
+          "text": "confrontare",
+          "start": 36.962,
+          "end": 37.463
+        },
+        {
+          "text": "due",
+          "start": 37.563,
+          "end": 37.743
+        },
+        {
+          "text": "soluzioni,",
+          "start": 37.783,
+          "end": 38.343
+        },
+        {
+          "text": "si",
+          "start": 38.483,
+          "end": 38.543
+        },
+        {
+          "text": "chiamano",
+          "start": 38.603,
+          "end": 38.923
+        },
+        {
+          "text": "relative.",
+          "start": 39.163,
+          "end": 39.683
+        }
+      ]
+    },
+    {
+      "start": 40.443,
+      "end": 43.703,
+      "text": "Tieni ben distinte queste tre parole: sono la prima cosa che ti chiedono.",
+      "words": [
+        {
+          "text": "Tieni",
+          "start": 40.443,
+          "end": 40.643
+        },
+        {
+          "text": "ben",
+          "start": 40.743,
+          "end": 40.883
+        },
+        {
+          "text": "distinte",
+          "start": 40.903,
+          "end": 41.323
+        },
+        {
+          "text": "queste",
+          "start": 41.343,
+          "end": 41.563
+        },
+        {
+          "text": "tre",
+          "start": 41.603,
+          "end": 41.703
+        },
+        {
+          "text": "parole:",
+          "start": 41.763,
+          "end": 42.063
+        },
+        {
+          "text": "sono",
+          "start": 42.163,
+          "end": 42.323
+        },
+        {
+          "text": "la",
+          "start": 42.463,
+          "end": 42.523
+        },
+        {
+          "text": "prima",
+          "start": 42.563,
+          "end": 42.783
+        },
+        {
+          "text": "cosa",
+          "start": 42.863,
+          "end": 43.123
+        },
+        {
+          "text": "che",
+          "start": 43.163,
+          "end": 43.243
+        },
+        {
+          "text": "ti",
+          "start": 43.283,
+          "end": 43.343
+        },
+        {
+          "text": "chiedono.",
+          "start": 43.383,
+          "end": 43.703
+        }
+      ]
+    }
+  ]
+}

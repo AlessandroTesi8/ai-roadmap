@@ -1,0 +1,851 @@
+{
+  "duration": 52.867,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 2.76,
+      "text": "Come si calcola senza riempire la tabella gigante?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 0.08,
+          "end": 0.26
+        },
+        {
+          "text": "si",
+          "start": 0.3,
+          "end": 0.38
+        },
+        {
+          "text": "calcola",
+          "start": 0.44,
+          "end": 0.82
+        },
+        {
+          "text": "senza",
+          "start": 0.96,
+          "end": 1.34
+        },
+        {
+          "text": "riempire",
+          "start": 1.4,
+          "end": 1.8
+        },
+        {
+          "text": "la",
+          "start": 1.88,
+          "end": 1.94
+        },
+        {
+          "text": "tabella",
+          "start": 1.96,
+          "end": 2.26
+        },
+        {
+          "text": "gigante?",
+          "start": 2.28,
+          "end": 2.76
+        }
+      ]
+    },
+    {
+      "start": 3.66,
+      "end": 6.721,
+      "text": "Parti da infinito ovunque: non sai ancora niente.",
+      "words": [
+        {
+          "text": "Parti",
+          "start": 3.66,
+          "end": 3.981
+        },
+        {
+          "text": "da",
+          "start": 4.201,
+          "end": 4.281
+        },
+        {
+          "text": "infinito",
+          "start": 4.341,
+          "end": 4.741
+        },
+        {
+          "text": "ovunque:",
+          "start": 4.801,
+          "end": 5.201
+        },
+        {
+          "text": "non",
+          "start": 5.621,
+          "end": 5.741
+        },
+        {
+          "text": "sai",
+          "start": 5.761,
+          "end": 5.921
+        },
+        {
+          "text": "ancora",
+          "start": 5.981,
+          "end": 6.281
+        },
+        {
+          "text": "niente.",
+          "start": 6.361,
+          "end": 6.721
+        }
+      ]
+    },
+    {
+      "start": 7.341,
+      "end": 9.281,
+      "text": "Scegli una finestra a caso, la numero tre,",
+      "words": [
+        {
+          "text": "Scegli",
+          "start": 7.341,
+          "end": 7.601
+        },
+        {
+          "text": "una",
+          "start": 7.681,
+          "end": 7.781
+        },
+        {
+          "text": "finestra",
+          "start": 7.821,
+          "end": 8.161
+        },
+        {
+          "text": "a",
+          "start": 8.181,
+          "end": 8.221
+        },
+        {
+          "text": "caso,",
+          "start": 8.241,
+          "end": 8.561
+        },
+        {
+          "text": "la",
+          "start": 8.801,
+          "end": 8.861
+        },
+        {
+          "text": "numero",
+          "start": 8.881,
+          "end": 9.101
+        },
+        {
+          "text": "tre,",
+          "start": 9.141,
+          "end": 9.281
+        }
+      ]
+    },
+    {
+      "start": 9.901,
+      "end": 12.262,
+      "text": "e calcoli la sua distanza da tutte le altre.",
+      "words": [
+        {
+          "text": "e",
+          "start": 9.901,
+          "end": 9.941
+        },
+        {
+          "text": "calcoli",
+          "start": 10.041,
+          "end": 10.501
+        },
+        {
+          "text": "la",
+          "start": 10.541,
+          "end": 10.601
+        },
+        {
+          "text": "sua",
+          "start": 10.641,
+          "end": 10.781
+        },
+        {
+          "text": "distanza",
+          "start": 10.801,
+          "end": 11.341
+        },
+        {
+          "text": "da",
+          "start": 11.421,
+          "end": 11.481
+        },
+        {
+          "text": "tutte",
+          "start": 11.581,
+          "end": 11.841
+        },
+        {
+          "text": "le",
+          "start": 11.881,
+          "end": 11.942
+        },
+        {
+          "text": "altre.",
+          "start": 12.002,
+          "end": 12.262
+        }
+      ]
+    },
+    {
+      "start": 13.022,
+      "end": 15.982,
+      "text": "Aggiorni il profilo prendendo il minimo, posto per posto.",
+      "words": [
+        {
+          "text": "Aggiorni",
+          "start": 13.022,
+          "end": 13.362
+        },
+        {
+          "text": "il",
+          "start": 13.402,
+          "end": 13.462
+        },
+        {
+          "text": "profilo",
+          "start": 13.502,
+          "end": 13.842
+        },
+        {
+          "text": "prendendo",
+          "start": 13.882,
+          "end": 14.302
+        },
+        {
+          "text": "il",
+          "start": 14.342,
+          "end": 14.402
+        },
+        {
+          "text": "minimo,",
+          "start": 14.482,
+          "end": 14.822
+        },
+        {
+          "text": "posto",
+          "start": 15.082,
+          "end": 15.422
+        },
+        {
+          "text": "per",
+          "start": 15.462,
+          "end": 15.582
+        },
+        {
+          "text": "posto.",
+          "start": 15.642,
+          "end": 15.982
+        }
+      ]
+    },
+    {
+      "start": 16.662,
+      "end": 19.102,
+      "text": "Il confronto con sé stessa vale zero e non conta:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 16.662,
+          "end": 16.742
+        },
+        {
+          "text": "confronto",
+          "start": 16.762,
+          "end": 17.102
+        },
+        {
+          "text": "con",
+          "start": 17.122,
+          "end": 17.242
+        },
+        {
+          "text": "sé",
+          "start": 17.282,
+          "end": 17.362
+        },
+        {
+          "text": "stessa",
+          "start": 17.422,
+          "end": 17.742
+        },
+        {
+          "text": "vale",
+          "start": 17.802,
+          "end": 17.962
+        },
+        {
+          "text": "zero",
+          "start": 18.062,
+          "end": 18.342
+        },
+        {
+          "text": "e",
+          "start": 18.522,
+          "end": 18.562
+        },
+        {
+          "text": "non",
+          "start": 18.622,
+          "end": 18.722
+        },
+        {
+          "text": "conta:",
+          "start": 18.762,
+          "end": 19.102
+        }
+      ]
+    },
+    {
+      "start": 19.242,
+      "end": 20.203,
+      "text": "lì resta infinito.",
+      "words": [
+        {
+          "text": "lì",
+          "start": 19.242,
+          "end": 19.322
+        },
+        {
+          "text": "resta",
+          "start": 19.522,
+          "end": 19.722
+        },
+        {
+          "text": "infinito.",
+          "start": 19.762,
+          "end": 20.203
+        }
+      ]
+    },
+    {
+      "start": 20.863,
+      "end": 22.543,
+      "text": "Poi un'altra finestra, la dodici.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 20.863,
+          "end": 21.003
+        },
+        {
+          "text": "un'altra",
+          "start": 21.043,
+          "end": 21.303
+        },
+        {
+          "text": "finestra,",
+          "start": 21.343,
+          "end": 21.763
+        },
+        {
+          "text": "la",
+          "start": 22.103,
+          "end": 22.163
+        },
+        {
+          "text": "dodici.",
+          "start": 22.223,
+          "end": 22.543
+        }
+      ]
+    },
+    {
+      "start": 23.223,
+      "end": 26.003,
+      "text": "Di nuovo il minimo: dove la nuova distanza è più piccola,",
+      "words": [
+        {
+          "text": "Di",
+          "start": 23.223,
+          "end": 23.283
+        },
+        {
+          "text": "nuovo",
+          "start": 23.323,
+          "end": 23.523
+        },
+        {
+          "text": "il",
+          "start": 23.563,
+          "end": 23.623
+        },
+        {
+          "text": "minimo:",
+          "start": 23.663,
+          "end": 23.943
+        },
+        {
+          "text": "dove",
+          "start": 24.363,
+          "end": 24.523
+        },
+        {
+          "text": "la",
+          "start": 24.563,
+          "end": 24.603
+        },
+        {
+          "text": "nuova",
+          "start": 24.643,
+          "end": 24.823
+        },
+        {
+          "text": "distanza",
+          "start": 24.883,
+          "end": 25.363
+        },
+        {
+          "text": "è",
+          "start": 25.403,
+          "end": 25.443
+        },
+        {
+          "text": "più",
+          "start": 25.463,
+          "end": 25.563
+        },
+        {
+          "text": "piccola,",
+          "start": 25.643,
+          "end": 26.003
+        }
+      ]
+    },
+    {
+      "start": 26.163,
+      "end": 26.903,
+      "text": "si sostituisce.",
+      "words": [
+        {
+          "text": "si",
+          "start": 26.163,
+          "end": 26.243
+        },
+        {
+          "text": "sostituisce.",
+          "start": 26.303,
+          "end": 26.903
+        }
+      ]
+    },
+    {
+      "start": 27.503,
+      "end": 29.124,
+      "text": "E così finché non le hai usate tutte.",
+      "words": [
+        {
+          "text": "E",
+          "start": 27.503,
+          "end": 27.543
+        },
+        {
+          "text": "così",
+          "start": 27.603,
+          "end": 27.804
+        },
+        {
+          "text": "finché",
+          "start": 27.924,
+          "end": 28.164
+        },
+        {
+          "text": "non",
+          "start": 28.204,
+          "end": 28.304
+        },
+        {
+          "text": "le",
+          "start": 28.324,
+          "end": 28.404
+        },
+        {
+          "text": "hai",
+          "start": 28.424,
+          "end": 28.544
+        },
+        {
+          "text": "usate",
+          "start": 28.584,
+          "end": 28.804
+        },
+        {
+          "text": "tutte.",
+          "start": 28.844,
+          "end": 29.124
+        }
+      ]
+    },
+    {
+      "start": 30.104,
+      "end": 33.364,
+      "text": "Le distanze da una finestra a tutte le altre si calcolano in fretta,",
+      "words": [
+        {
+          "text": "Le",
+          "start": 30.104,
+          "end": 30.164
+        },
+        {
+          "text": "distanze",
+          "start": 30.204,
+          "end": 30.564
+        },
+        {
+          "text": "da",
+          "start": 30.584,
+          "end": 30.644
+        },
+        {
+          "text": "una",
+          "start": 30.664,
+          "end": 30.764
+        },
+        {
+          "text": "finestra",
+          "start": 30.804,
+          "end": 31.264
+        },
+        {
+          "text": "a",
+          "start": 31.324,
+          "end": 31.364
+        },
+        {
+          "text": "tutte",
+          "start": 31.384,
+          "end": 31.624
+        },
+        {
+          "text": "le",
+          "start": 31.664,
+          "end": 31.744
+        },
+        {
+          "text": "altre",
+          "start": 31.824,
+          "end": 32.124
+        },
+        {
+          "text": "si",
+          "start": 32.264,
+          "end": 32.344
+        },
+        {
+          "text": "calcolano",
+          "start": 32.384,
+          "end": 32.824
+        },
+        {
+          "text": "in",
+          "start": 32.864,
+          "end": 32.944
+        },
+        {
+          "text": "fretta,",
+          "start": 32.984,
+          "end": 33.364
+        }
+      ]
+    },
+    {
+      "start": 33.724,
+      "end": 36.525,
+      "text": "con la trasformata di Fourier: n logaritmo di n.",
+      "words": [
+        {
+          "text": "con",
+          "start": 33.724,
+          "end": 33.804
+        },
+        {
+          "text": "la",
+          "start": 33.844,
+          "end": 33.884
+        },
+        {
+          "text": "trasformata",
+          "start": 33.904,
+          "end": 34.424
+        },
+        {
+          "text": "di",
+          "start": 34.464,
+          "end": 34.524
+        },
+        {
+          "text": "Fourier:",
+          "start": 34.564,
+          "end": 35.444
+        },
+        {
+          "text": "n",
+          "start": 35.504,
+          "end": 35.544
+        },
+        {
+          "text": "logaritmo",
+          "start": 35.704,
+          "end": 36.185
+        },
+        {
+          "text": "di",
+          "start": 36.225,
+          "end": 36.285
+        },
+        {
+          "text": "n.",
+          "start": 36.485,
+          "end": 36.525
+        }
+      ]
+    },
+    {
+      "start": 37.305,
+      "end": 38.485,
+      "text": "Ripetuto n volte.",
+      "words": [
+        {
+          "text": "Ripetuto",
+          "start": 37.305,
+          "end": 37.765
+        },
+        {
+          "text": "n",
+          "start": 38.065,
+          "end": 38.105
+        },
+        {
+          "text": "volte.",
+          "start": 38.165,
+          "end": 38.485
+        }
+      ]
+    },
+    {
+      "start": 39.245,
+      "end": 41.345,
+      "text": "E c'è una comodità: se ti fermi a metà,",
+      "words": [
+        {
+          "text": "E",
+          "start": 39.245,
+          "end": 39.285
+        },
+        {
+          "text": "c'è",
+          "start": 39.425,
+          "end": 39.525
+        },
+        {
+          "text": "una",
+          "start": 39.545,
+          "end": 39.645
+        },
+        {
+          "text": "comodità:",
+          "start": 39.685,
+          "end": 40.065
+        },
+        {
+          "text": "se",
+          "start": 40.505,
+          "end": 40.585
+        },
+        {
+          "text": "ti",
+          "start": 40.625,
+          "end": 40.665
+        },
+        {
+          "text": "fermi",
+          "start": 40.705,
+          "end": 40.925
+        },
+        {
+          "text": "a",
+          "start": 41.005,
+          "end": 41.045
+        },
+        {
+          "text": "metà,",
+          "start": 41.105,
+          "end": 41.345
+        }
+      ]
+    },
+    {
+      "start": 41.745,
+      "end": 44.746,
+      "text": "hai già un'approssimazione, che può solo migliorare.",
+      "words": [
+        {
+          "text": "hai",
+          "start": 41.745,
+          "end": 41.885
+        },
+        {
+          "text": "già",
+          "start": 42.005,
+          "end": 42.105
+        },
+        {
+          "text": "un'approssimazione,",
+          "start": 42.225,
+          "end": 43.165
+        },
+        {
+          "text": "che",
+          "start": 43.505,
+          "end": 43.585
+        },
+        {
+          "text": "può",
+          "start": 43.625,
+          "end": 43.726
+        },
+        {
+          "text": "solo",
+          "start": 43.846,
+          "end": 44.086
+        },
+        {
+          "text": "migliorare.",
+          "start": 44.246,
+          "end": 44.746
+        }
+      ]
+    },
+    {
+      "start": 45.626,
+      "end": 50.226,
+      "text": "Nota per chi confronta con le slide: nell'ultimo aggiornamento lì sono cambiati solo i primi",
+      "words": [
+        {
+          "text": "Nota",
+          "start": 45.626,
+          "end": 45.846
+        },
+        {
+          "text": "per",
+          "start": 45.966,
+          "end": 46.086
+        },
+        {
+          "text": "chi",
+          "start": 46.106,
+          "end": 46.206
+        },
+        {
+          "text": "confronta",
+          "start": 46.246,
+          "end": 46.666
+        },
+        {
+          "text": "con",
+          "start": 46.746,
+          "end": 46.866
+        },
+        {
+          "text": "le",
+          "start": 46.906,
+          "end": 46.986
+        },
+        {
+          "text": "slide:",
+          "start": 47.046,
+          "end": 47.426
+        },
+        {
+          "text": "nell'ultimo",
+          "start": 47.846,
+          "end": 48.346
+        },
+        {
+          "text": "aggiornamento",
+          "start": 48.386,
+          "end": 49.006
+        },
+        {
+          "text": "lì",
+          "start": 49.046,
+          "end": 49.106
+        },
+        {
+          "text": "sono",
+          "start": 49.146,
+          "end": 49.286
+        },
+        {
+          "text": "cambiati",
+          "start": 49.326,
+          "end": 49.686
+        },
+        {
+          "text": "solo",
+          "start": 49.746,
+          "end": 49.926
+        },
+        {
+          "text": "i",
+          "start": 49.966,
+          "end": 50.006
+        },
+        {
+          "text": "primi",
+          "start": 50.006,
+          "end": 50.226
+        }
+      ]
+    },
+    {
+      "start": 50.266,
+      "end": 52.367,
+      "text": "tre valori, qui li ho aggiornati tutti.",
+      "words": [
+        {
+          "text": "tre",
+          "start": 50.266,
+          "end": 50.366
+        },
+        {
+          "text": "valori,",
+          "start": 50.446,
+          "end": 50.806
+        },
+        {
+          "text": "qui",
+          "start": 51.126,
+          "end": 51.266
+        },
+        {
+          "text": "li",
+          "start": 51.486,
+          "end": 51.546
+        },
+        {
+          "text": "ho",
+          "start": 51.546,
+          "end": 51.606
+        },
+        {
+          "text": "aggiornati",
+          "start": 51.626,
+          "end": 52.047
+        },
+        {
+          "text": "tutti.",
+          "start": 52.087,
+          "end": 52.367
+        }
+      ]
+    }
+  ]
+}

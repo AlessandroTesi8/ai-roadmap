@@ -1,0 +1,625 @@
+{
+  "duration": 45.511,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 1.56,
+      "text": "Ascolta una canzone che non conosci:",
+      "words": [
+        {
+          "text": "Ascolta",
+          "start": 0.04,
+          "end": 0.38
+        },
+        {
+          "text": "una",
+          "start": 0.42,
+          "end": 0.52
+        },
+        {
+          "text": "canzone",
+          "start": 0.58,
+          "end": 0.92
+        },
+        {
+          "text": "che",
+          "start": 0.94,
+          "end": 1.02
+        },
+        {
+          "text": "non",
+          "start": 1.06,
+          "end": 1.16
+        },
+        {
+          "text": "conosci:",
+          "start": 1.2,
+          "end": 1.56
+        }
+      ]
+    },
+    {
+      "start": 2.44,
+      "end": 4.3,
+      "text": "dopo poco riconosci il ritornello.",
+      "words": [
+        {
+          "text": "dopo",
+          "start": 2.44,
+          "end": 2.62
+        },
+        {
+          "text": "poco",
+          "start": 2.68,
+          "end": 2.96
+        },
+        {
+          "text": "riconosci",
+          "start": 3.24,
+          "end": 3.68
+        },
+        {
+          "text": "il",
+          "start": 3.72,
+          "end": 3.78
+        },
+        {
+          "text": "ritornello.",
+          "start": 3.8,
+          "end": 4.3
+        }
+      ]
+    },
+    {
+      "start": 5.0,
+      "end": 5.96,
+      "text": "Nessuno te l'ha indicato,",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 5.0,
+          "end": 5.32
+        },
+        {
+          "text": "te",
+          "start": 5.34,
+          "end": 5.42
+        },
+        {
+          "text": "l'ha",
+          "start": 5.42,
+          "end": 5.52
+        },
+        {
+          "text": "indicato,",
+          "start": 5.54,
+          "end": 5.96
+        }
+      ]
+    },
+    {
+      "start": 6.58,
+      "end": 8.121,
+      "text": "l'hai notato perché torna.",
+      "words": [
+        {
+          "text": "l'hai",
+          "start": 6.58,
+          "end": 6.74
+        },
+        {
+          "text": "notato",
+          "start": 6.76,
+          "end": 7.121
+        },
+        {
+          "text": "perché",
+          "start": 7.161,
+          "end": 7.421
+        },
+        {
+          "text": "torna.",
+          "start": 7.701,
+          "end": 8.121
+        }
+      ]
+    },
+    {
+      "start": 9.201,
+      "end": 11.181,
+      "text": "In una serie temporale si chiama motif:",
+      "words": [
+        {
+          "text": "In",
+          "start": 9.201,
+          "end": 9.281
+        },
+        {
+          "text": "una",
+          "start": 9.321,
+          "end": 9.421
+        },
+        {
+          "text": "serie",
+          "start": 9.481,
+          "end": 9.681
+        },
+        {
+          "text": "temporale",
+          "start": 9.701,
+          "end": 10.121
+        },
+        {
+          "text": "si",
+          "start": 10.181,
+          "end": 10.241
+        },
+        {
+          "text": "chiama",
+          "start": 10.281,
+          "end": 10.501
+        },
+        {
+          "text": "motif:",
+          "start": 10.761,
+          "end": 11.181
+        }
+      ]
+    },
+    {
+      "start": 11.841,
+      "end": 13.201,
+      "text": "un pezzo lungo m",
+      "words": [
+        {
+          "text": "un",
+          "start": 11.841,
+          "end": 11.921
+        },
+        {
+          "text": "pezzo",
+          "start": 11.981,
+          "end": 12.261
+        },
+        {
+          "text": "lungo",
+          "start": 12.321,
+          "end": 12.641
+        },
+        {
+          "text": "m",
+          "start": 13.161,
+          "end": 13.201
+        }
+      ]
+    },
+    {
+      "start": 13.781,
+      "end": 16.981,
+      "text": "che ricompare, non identico, ma molto simile.",
+      "words": [
+        {
+          "text": "che",
+          "start": 13.781,
+          "end": 13.881
+        },
+        {
+          "text": "ricompare,",
+          "start": 14.021,
+          "end": 14.661
+        },
+        {
+          "text": "non",
+          "start": 15.141,
+          "end": 15.281
+        },
+        {
+          "text": "identico,",
+          "start": 15.321,
+          "end": 15.861
+        },
+        {
+          "text": "ma",
+          "start": 16.081,
+          "end": 16.161
+        },
+        {
+          "text": "molto",
+          "start": 16.321,
+          "end": 16.581
+        },
+        {
+          "text": "simile.",
+          "start": 16.641,
+          "end": 16.981
+        }
+      ]
+    },
+    {
+      "start": 17.961,
+      "end": 18.461,
+      "text": "A che serve?",
+      "words": [
+        {
+          "text": "A",
+          "start": 17.961,
+          "end": 18.001
+        },
+        {
+          "text": "che",
+          "start": 18.021,
+          "end": 18.101
+        },
+        {
+          "text": "serve?",
+          "start": 18.161,
+          "end": 18.461
+        }
+      ]
+    },
+    {
+      "start": 19.241,
+      "end": 22.002,
+      "text": "Se vuoi scrivere regole del tipo quando succede questo,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 19.241,
+          "end": 19.321
+        },
+        {
+          "text": "vuoi",
+          "start": 19.361,
+          "end": 19.461
+        },
+        {
+          "text": "scrivere",
+          "start": 19.501,
+          "end": 19.821
+        },
+        {
+          "text": "regole",
+          "start": 19.881,
+          "end": 20.141
+        },
+        {
+          "text": "del",
+          "start": 20.181,
+          "end": 20.301
+        },
+        {
+          "text": "tipo",
+          "start": 20.341,
+          "end": 20.602
+        },
+        {
+          "text": "quando",
+          "start": 20.882,
+          "end": 21.182
+        },
+        {
+          "text": "succede",
+          "start": 21.222,
+          "end": 21.562
+        },
+        {
+          "text": "questo,",
+          "start": 21.602,
+          "end": 22.002
+        }
+      ]
+    },
+    {
+      "start": 22.222,
+      "end": 24.902,
+      "text": "poi succede quello, ti servono i pezzi elementari.",
+      "words": [
+        {
+          "text": "poi",
+          "start": 22.222,
+          "end": 22.362
+        },
+        {
+          "text": "succede",
+          "start": 22.402,
+          "end": 22.702
+        },
+        {
+          "text": "quello,",
+          "start": 22.762,
+          "end": 23.082
+        },
+        {
+          "text": "ti",
+          "start": 23.602,
+          "end": 23.662
+        },
+        {
+          "text": "servono",
+          "start": 23.702,
+          "end": 24.022
+        },
+        {
+          "text": "i",
+          "start": 24.062,
+          "end": 24.102
+        },
+        {
+          "text": "pezzi",
+          "start": 24.122,
+          "end": 24.342
+        },
+        {
+          "text": "elementari.",
+          "start": 24.402,
+          "end": 24.902
+        }
+      ]
+    },
+    {
+      "start": 25.942,
+      "end": 28.982,
+      "text": "Alcuni classificatori usano i motif come prototipi.",
+      "words": [
+        {
+          "text": "Alcuni",
+          "start": 25.942,
+          "end": 26.222
+        },
+        {
+          "text": "classificatori",
+          "start": 26.242,
+          "end": 26.982
+        },
+        {
+          "text": "usano",
+          "start": 27.122,
+          "end": 27.342
+        },
+        {
+          "text": "i",
+          "start": 27.382,
+          "end": 27.422
+        },
+        {
+          "text": "motif",
+          "start": 27.462,
+          "end": 27.762
+        },
+        {
+          "text": "come",
+          "start": 27.902,
+          "end": 28.102
+        },
+        {
+          "text": "prototipi.",
+          "start": 28.282,
+          "end": 28.982
+        }
+      ]
+    },
+    {
+      "start": 29.982,
+      "end": 31.542,
+      "text": "E chi cerca anomalie parte da qui:",
+      "words": [
+        {
+          "text": "E",
+          "start": 29.982,
+          "end": 30.022
+        },
+        {
+          "text": "chi",
+          "start": 30.042,
+          "end": 30.122
+        },
+        {
+          "text": "cerca",
+          "start": 30.182,
+          "end": 30.422
+        },
+        {
+          "text": "anomalie",
+          "start": 30.482,
+          "end": 30.902
+        },
+        {
+          "text": "parte",
+          "start": 31.062,
+          "end": 31.302
+        },
+        {
+          "text": "da",
+          "start": 31.342,
+          "end": 31.402
+        },
+        {
+          "text": "qui:",
+          "start": 31.442,
+          "end": 31.542
+        }
+      ]
+    },
+    {
+      "start": 32.202,
+      "end": 37.223,
+      "text": "se conosci tutte le forme normali, quello che non somiglia a nessuna è sospetto.",
+      "words": [
+        {
+          "text": "se",
+          "start": 32.202,
+          "end": 32.282
+        },
+        {
+          "text": "conosci",
+          "start": 32.322,
+          "end": 32.682
+        },
+        {
+          "text": "tutte",
+          "start": 32.802,
+          "end": 33.162
+        },
+        {
+          "text": "le",
+          "start": 33.222,
+          "end": 33.282
+        },
+        {
+          "text": "forme",
+          "start": 33.322,
+          "end": 33.562
+        },
+        {
+          "text": "normali,",
+          "start": 33.622,
+          "end": 34.183
+        },
+        {
+          "text": "quello",
+          "start": 34.643,
+          "end": 34.883
+        },
+        {
+          "text": "che",
+          "start": 34.903,
+          "end": 35.003
+        },
+        {
+          "text": "non",
+          "start": 35.123,
+          "end": 35.263
+        },
+        {
+          "text": "somiglia",
+          "start": 35.343,
+          "end": 35.743
+        },
+        {
+          "text": "a",
+          "start": 35.763,
+          "end": 35.803
+        },
+        {
+          "text": "nessuna",
+          "start": 35.843,
+          "end": 36.323
+        },
+        {
+          "text": "è",
+          "start": 36.643,
+          "end": 36.683
+        },
+        {
+          "text": "sospetto.",
+          "start": 36.723,
+          "end": 37.223
+        }
+      ]
+    },
+    {
+      "start": 38.183,
+      "end": 39.163,
+      "text": "Il problema è trovarli.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 38.183,
+          "end": 38.263
+        },
+        {
+          "text": "problema",
+          "start": 38.303,
+          "end": 38.603
+        },
+        {
+          "text": "è",
+          "start": 38.643,
+          "end": 38.683
+        },
+        {
+          "text": "trovarli.",
+          "start": 38.703,
+          "end": 39.163
+        }
+      ]
+    },
+    {
+      "start": 40.143,
+      "end": 44.503,
+      "text": "Le posizioni possibili sono tante quanti i punti, e le coppie sono il quadrato.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 40.143,
+          "end": 40.223
+        },
+        {
+          "text": "posizioni",
+          "start": 40.283,
+          "end": 40.723
+        },
+        {
+          "text": "possibili",
+          "start": 40.783,
+          "end": 41.263
+        },
+        {
+          "text": "sono",
+          "start": 41.323,
+          "end": 41.503
+        },
+        {
+          "text": "tante",
+          "start": 41.583,
+          "end": 41.923
+        },
+        {
+          "text": "quanti",
+          "start": 41.963,
+          "end": 42.303
+        },
+        {
+          "text": "i",
+          "start": 42.343,
+          "end": 42.383
+        },
+        {
+          "text": "punti,",
+          "start": 42.403,
+          "end": 42.783
+        },
+        {
+          "text": "e",
+          "start": 43.203,
+          "end": 43.243
+        },
+        {
+          "text": "le",
+          "start": 43.323,
+          "end": 43.383
+        },
+        {
+          "text": "coppie",
+          "start": 43.423,
+          "end": 43.683
+        },
+        {
+          "text": "sono",
+          "start": 43.723,
+          "end": 43.863
+        },
+        {
+          "text": "il",
+          "start": 43.903,
+          "end": 43.983
+        },
+        {
+          "text": "quadrato.",
+          "start": 44.023,
+          "end": 44.503
+        }
+      ]
+    }
+  ]
+}

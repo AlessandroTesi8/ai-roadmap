@@ -1,0 +1,662 @@
+{
+  "duration": 46.642,
+  "segments": [
+    {
+      "start": 0.339,
+      "end": 2.459,
+      "text": "Facciamo un conto a mano, su un esempio mio.",
+      "words": [
+        {
+          "text": "Facciamo",
+          "start": 0.339,
+          "end": 0.639
+        },
+        {
+          "text": "un",
+          "start": 0.679,
+          "end": 0.739
+        },
+        {
+          "text": "conto",
+          "start": 0.779,
+          "end": 1.019
+        },
+        {
+          "text": "a",
+          "start": 1.059,
+          "end": 1.099
+        },
+        {
+          "text": "mano,",
+          "start": 1.159,
+          "end": 1.439
+        },
+        {
+          "text": "su",
+          "start": 1.799,
+          "end": 1.859
+        },
+        {
+          "text": "un",
+          "start": 1.879,
+          "end": 1.939
+        },
+        {
+          "text": "esempio",
+          "start": 1.979,
+          "end": 2.259
+        },
+        {
+          "text": "mio.",
+          "start": 2.279,
+          "end": 2.459
+        }
+      ]
+    },
+    {
+      "start": 3.219,
+      "end": 5.639,
+      "text": "Due triangoli, collegati da un solo arco.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 3.219,
+          "end": 3.379
+        },
+        {
+          "text": "triangoli,",
+          "start": 3.439,
+          "end": 4.019
+        },
+        {
+          "text": "collegati",
+          "start": 4.239,
+          "end": 4.679
+        },
+        {
+          "text": "da",
+          "start": 4.739,
+          "end": 4.799
+        },
+        {
+          "text": "un",
+          "start": 4.879,
+          "end": 4.959
+        },
+        {
+          "text": "solo",
+          "start": 5.059,
+          "end": 5.279
+        },
+        {
+          "text": "arco.",
+          "start": 5.359,
+          "end": 5.639
+        }
+      ]
+    },
+    {
+      "start": 6.439,
+      "end": 7.299,
+      "text": "L'occhio non ha dubbi.",
+      "words": [
+        {
+          "text": "L'occhio",
+          "start": 6.439,
+          "end": 6.699
+        },
+        {
+          "text": "non",
+          "start": 6.779,
+          "end": 6.899
+        },
+        {
+          "text": "ha",
+          "start": 6.919,
+          "end": 6.979
+        },
+        {
+          "text": "dubbi.",
+          "start": 7.039,
+          "end": 7.299
+        }
+      ]
+    },
+    {
+      "start": 8.359,
+      "end": 12.76,
+      "text": "Sommare su tutte le coppie è noioso, ma la formula si riscrive per comunità:",
+      "words": [
+        {
+          "text": "Sommare",
+          "start": 8.359,
+          "end": 8.859
+        },
+        {
+          "text": "su",
+          "start": 8.919,
+          "end": 8.979
+        },
+        {
+          "text": "tutte",
+          "start": 9.039,
+          "end": 9.239
+        },
+        {
+          "text": "le",
+          "start": 9.279,
+          "end": 9.339
+        },
+        {
+          "text": "coppie",
+          "start": 9.359,
+          "end": 9.679
+        },
+        {
+          "text": "è",
+          "start": 9.999,
+          "end": 10.039
+        },
+        {
+          "text": "noioso,",
+          "start": 10.099,
+          "end": 10.559
+        },
+        {
+          "text": "ma",
+          "start": 10.999,
+          "end": 11.059
+        },
+        {
+          "text": "la",
+          "start": 11.119,
+          "end": 11.179
+        },
+        {
+          "text": "formula",
+          "start": 11.219,
+          "end": 11.519
+        },
+        {
+          "text": "si",
+          "start": 11.559,
+          "end": 11.619
+        },
+        {
+          "text": "riscrive",
+          "start": 11.659,
+          "end": 12.039
+        },
+        {
+          "text": "per",
+          "start": 12.119,
+          "end": 12.239
+        },
+        {
+          "text": "comunità:",
+          "start": 12.319,
+          "end": 12.76
+        }
+      ]
+    },
+    {
+      "start": 13.7,
+      "end": 18.02,
+      "text": "frazione di archi interni, meno il quadrato della frazione di gradi.",
+      "words": [
+        {
+          "text": "frazione",
+          "start": 13.7,
+          "end": 14.32
+        },
+        {
+          "text": "di",
+          "start": 14.34,
+          "end": 14.4
+        },
+        {
+          "text": "archi",
+          "start": 14.44,
+          "end": 14.62
+        },
+        {
+          "text": "interni,",
+          "start": 14.68,
+          "end": 15.2
+        },
+        {
+          "text": "meno",
+          "start": 15.72,
+          "end": 15.92
+        },
+        {
+          "text": "il",
+          "start": 15.98,
+          "end": 16.06
+        },
+        {
+          "text": "quadrato",
+          "start": 16.14,
+          "end": 16.72
+        },
+        {
+          "text": "della",
+          "start": 16.92,
+          "end": 17.08
+        },
+        {
+          "text": "frazione",
+          "start": 17.12,
+          "end": 17.58
+        },
+        {
+          "text": "di",
+          "start": 17.62,
+          "end": 17.66
+        },
+        {
+          "text": "gradi.",
+          "start": 17.7,
+          "end": 18.02
+        }
+      ]
+    },
+    {
+      "start": 18.56,
+      "end": 19.2,
+      "text": "È la stessa cosa.",
+      "words": [
+        {
+          "text": "È",
+          "start": 18.56,
+          "end": 18.6
+        },
+        {
+          "text": "la",
+          "start": 18.62,
+          "end": 18.68
+        },
+        {
+          "text": "stessa",
+          "start": 18.7,
+          "end": 18.92
+        },
+        {
+          "text": "cosa.",
+          "start": 18.96,
+          "end": 19.2
+        }
+      ]
+    },
+    {
+      "start": 20.24,
+      "end": 21.14,
+      "text": "Gli archi sono sette.",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 20.24,
+          "end": 20.32
+        },
+        {
+          "text": "archi",
+          "start": 20.36,
+          "end": 20.56
+        },
+        {
+          "text": "sono",
+          "start": 20.6,
+          "end": 20.76
+        },
+        {
+          "text": "sette.",
+          "start": 20.82,
+          "end": 21.14
+        }
+      ]
+    },
+    {
+      "start": 21.92,
+      "end": 23.82,
+      "text": "Ogni triangolo ha tre archi interni,",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 21.92,
+          "end": 22.1
+        },
+        {
+          "text": "triangolo",
+          "start": 22.14,
+          "end": 22.66
+        },
+        {
+          "text": "ha",
+          "start": 22.7,
+          "end": 22.74
+        },
+        {
+          "text": "tre",
+          "start": 22.84,
+          "end": 22.98
+        },
+        {
+          "text": "archi",
+          "start": 23.08,
+          "end": 23.28
+        },
+        {
+          "text": "interni,",
+          "start": 23.34,
+          "end": 23.82
+        }
+      ]
+    },
+    {
+      "start": 24.42,
+      "end": 25.68,
+      "text": "e la somma dei gradi fa sette.",
+      "words": [
+        {
+          "text": "e",
+          "start": 24.42,
+          "end": 24.46
+        },
+        {
+          "text": "la",
+          "start": 24.52,
+          "end": 24.56
+        },
+        {
+          "text": "somma",
+          "start": 24.6,
+          "end": 24.8
+        },
+        {
+          "text": "dei",
+          "start": 24.84,
+          "end": 24.92
+        },
+        {
+          "text": "gradi",
+          "start": 24.96,
+          "end": 25.18
+        },
+        {
+          "text": "fa",
+          "start": 25.24,
+          "end": 25.3
+        },
+        {
+          "text": "sette.",
+          "start": 25.36,
+          "end": 25.68
+        }
+      ]
+    },
+    {
+      "start": 26.721,
+      "end": 29.521,
+      "text": "Tre settimi meno un quarto, per due:",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 26.721,
+          "end": 26.841
+        },
+        {
+          "text": "settimi",
+          "start": 26.941,
+          "end": 27.381
+        },
+        {
+          "text": "meno",
+          "start": 27.861,
+          "end": 28.061
+        },
+        {
+          "text": "un",
+          "start": 28.121,
+          "end": 28.181
+        },
+        {
+          "text": "quarto,",
+          "start": 28.241,
+          "end": 28.641
+        },
+        {
+          "text": "per",
+          "start": 29.181,
+          "end": 29.301
+        },
+        {
+          "text": "due:",
+          "start": 29.361,
+          "end": 29.521
+        }
+      ]
+    },
+    {
+      "start": 30.581,
+      "end": 32.421,
+      "text": "zero virgola trecentocinquantasette.",
+      "words": [
+        {
+          "text": "zero",
+          "start": 30.581,
+          "end": 30.781
+        },
+        {
+          "text": "virgola",
+          "start": 30.841,
+          "end": 31.201
+        },
+        {
+          "text": "trecentocinquantasette.",
+          "start": 31.341,
+          "end": 32.421
+        }
+      ]
+    },
+    {
+      "start": 33.641,
+      "end": 36.561,
+      "text": "Con un gruppo unico farebbe sette settimi meno uno:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 33.641,
+          "end": 33.761
+        },
+        {
+          "text": "un",
+          "start": 33.781,
+          "end": 33.841
+        },
+        {
+          "text": "gruppo",
+          "start": 33.861,
+          "end": 34.081
+        },
+        {
+          "text": "unico",
+          "start": 34.181,
+          "end": 34.461
+        },
+        {
+          "text": "farebbe",
+          "start": 34.661,
+          "end": 34.961
+        },
+        {
+          "text": "sette",
+          "start": 35.181,
+          "end": 35.441
+        },
+        {
+          "text": "settimi",
+          "start": 35.481,
+          "end": 35.921
+        },
+        {
+          "text": "meno",
+          "start": 36.121,
+          "end": 36.301
+        },
+        {
+          "text": "uno:",
+          "start": 36.401,
+          "end": 36.561
+        }
+      ]
+    },
+    {
+      "start": 37.001,
+      "end": 37.261,
+      "text": "zero.",
+      "words": [
+        {
+          "text": "zero.",
+          "start": 37.001,
+          "end": 37.261
+        }
+      ]
+    },
+    {
+      "start": 38.161,
+      "end": 41.002,
+      "text": "Con ogni nodo per conto suo, un numero negativo,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 38.161,
+          "end": 38.321
+        },
+        {
+          "text": "ogni",
+          "start": 38.421,
+          "end": 38.661
+        },
+        {
+          "text": "nodo",
+          "start": 38.761,
+          "end": 38.981
+        },
+        {
+          "text": "per",
+          "start": 39.021,
+          "end": 39.121
+        },
+        {
+          "text": "conto",
+          "start": 39.161,
+          "end": 39.401
+        },
+        {
+          "text": "suo,",
+          "start": 39.482,
+          "end": 39.702
+        },
+        {
+          "text": "un",
+          "start": 40.162,
+          "end": 40.242
+        },
+        {
+          "text": "numero",
+          "start": 40.282,
+          "end": 40.522
+        },
+        {
+          "text": "negativo,",
+          "start": 40.562,
+          "end": 41.002
+        }
+      ]
+    },
+    {
+      "start": 41.362,
+      "end": 42.942,
+      "text": "perché non c'è nessun arco interno.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 41.362,
+          "end": 41.562
+        },
+        {
+          "text": "non",
+          "start": 41.602,
+          "end": 41.682
+        },
+        {
+          "text": "c'è",
+          "start": 41.722,
+          "end": 41.822
+        },
+        {
+          "text": "nessun",
+          "start": 41.882,
+          "end": 42.222
+        },
+        {
+          "text": "arco",
+          "start": 42.282,
+          "end": 42.462
+        },
+        {
+          "text": "interno.",
+          "start": 42.522,
+          "end": 42.942
+        }
+      ]
+    },
+    {
+      "start": 43.902,
+      "end": 46.142,
+      "text": "I due triangoli vincono, come dicevano gli occhi.",
+      "words": [
+        {
+          "text": "I",
+          "start": 43.902,
+          "end": 43.942
+        },
+        {
+          "text": "due",
+          "start": 43.962,
+          "end": 44.082
+        },
+        {
+          "text": "triangoli",
+          "start": 44.102,
+          "end": 44.502
+        },
+        {
+          "text": "vincono,",
+          "start": 44.522,
+          "end": 44.882
+        },
+        {
+          "text": "come",
+          "start": 45.262,
+          "end": 45.422
+        },
+        {
+          "text": "dicevano",
+          "start": 45.482,
+          "end": 45.802
+        },
+        {
+          "text": "gli",
+          "start": 45.822,
+          "end": 45.922
+        },
+        {
+          "text": "occhi.",
+          "start": 45.962,
+          "end": 46.142
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,697 @@
+{
+  "duration": 41.093,
+  "segments": [
+    {
+      "start": 0.489,
+      "end": 1.829,
+      "text": "Serve un voto per una divisione.",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 0.489,
+          "end": 0.709
+        },
+        {
+          "text": "un",
+          "start": 0.729,
+          "end": 0.789
+        },
+        {
+          "text": "voto",
+          "start": 0.809,
+          "end": 0.989
+        },
+        {
+          "text": "per",
+          "start": 1.029,
+          "end": 1.129
+        },
+        {
+          "text": "una",
+          "start": 1.169,
+          "end": 1.269
+        },
+        {
+          "text": "divisione.",
+          "start": 1.309,
+          "end": 1.829
+        }
+      ]
+    },
+    {
+      "start": 2.489,
+      "end": 6.769,
+      "text": "Contare gli archi interni non basta: con un gruppo solo sarebbero tutti interni.",
+      "words": [
+        {
+          "text": "Contare",
+          "start": 2.489,
+          "end": 2.829
+        },
+        {
+          "text": "gli",
+          "start": 2.849,
+          "end": 2.949
+        },
+        {
+          "text": "archi",
+          "start": 2.989,
+          "end": 3.169
+        },
+        {
+          "text": "interni",
+          "start": 3.209,
+          "end": 3.729
+        },
+        {
+          "text": "non",
+          "start": 3.789,
+          "end": 3.909
+        },
+        {
+          "text": "basta:",
+          "start": 3.969,
+          "end": 4.369
+        },
+        {
+          "text": "con",
+          "start": 4.649,
+          "end": 4.789
+        },
+        {
+          "text": "un",
+          "start": 4.809,
+          "end": 4.889
+        },
+        {
+          "text": "gruppo",
+          "start": 4.909,
+          "end": 5.149
+        },
+        {
+          "text": "solo",
+          "start": 5.189,
+          "end": 5.369
+        },
+        {
+          "text": "sarebbero",
+          "start": 5.389,
+          "end": 5.749
+        },
+        {
+          "text": "tutti",
+          "start": 5.869,
+          "end": 6.209
+        },
+        {
+          "text": "interni.",
+          "start": 6.269,
+          "end": 6.769
+        }
+      ]
+    },
+    {
+      "start": 7.489,
+      "end": 8.449,
+      "text": "La domanda giusta è:",
+      "words": [
+        {
+          "text": "La",
+          "start": 7.489,
+          "end": 7.569
+        },
+        {
+          "text": "domanda",
+          "start": 7.609,
+          "end": 7.929
+        },
+        {
+          "text": "giusta",
+          "start": 7.989,
+          "end": 8.309
+        },
+        {
+          "text": "è:",
+          "start": 8.409,
+          "end": 8.449
+        }
+      ]
+    },
+    {
+      "start": 9.189,
+      "end": 11.389,
+      "text": "ce ne sono più di quanti ne avrei per caso?",
+      "words": [
+        {
+          "text": "ce",
+          "start": 9.189,
+          "end": 9.309
+        },
+        {
+          "text": "ne",
+          "start": 9.369,
+          "end": 9.429
+        },
+        {
+          "text": "sono",
+          "start": 9.509,
+          "end": 9.709
+        },
+        {
+          "text": "più",
+          "start": 9.849,
+          "end": 9.989
+        },
+        {
+          "text": "di",
+          "start": 10.069,
+          "end": 10.129
+        },
+        {
+          "text": "quanti",
+          "start": 10.189,
+          "end": 10.509
+        },
+        {
+          "text": "ne",
+          "start": 10.549,
+          "end": 10.609
+        },
+        {
+          "text": "avrei",
+          "start": 10.649,
+          "end": 10.849
+        },
+        {
+          "text": "per",
+          "start": 10.869,
+          "end": 10.989
+        },
+        {
+          "text": "caso?",
+          "start": 11.069,
+          "end": 11.389
+        }
+      ]
+    },
+    {
+      "start": 12.069,
+      "end": 13.49,
+      "text": "Questa è la modularità.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 12.069,
+          "end": 12.469
+        },
+        {
+          "text": "è",
+          "start": 12.669,
+          "end": 12.709
+        },
+        {
+          "text": "la",
+          "start": 12.749,
+          "end": 12.809
+        },
+        {
+          "text": "modularità.",
+          "start": 12.889,
+          "end": 13.49
+        }
+      ]
+    },
+    {
+      "start": 14.57,
+      "end": 15.89,
+      "text": "Il primo pezzo è la realtà:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 14.57,
+          "end": 14.63
+        },
+        {
+          "text": "primo",
+          "start": 14.67,
+          "end": 14.85
+        },
+        {
+          "text": "pezzo",
+          "start": 14.89,
+          "end": 15.19
+        },
+        {
+          "text": "è",
+          "start": 15.31,
+          "end": 15.35
+        },
+        {
+          "text": "la",
+          "start": 15.45,
+          "end": 15.51
+        },
+        {
+          "text": "realtà:",
+          "start": 15.55,
+          "end": 15.89
+        }
+      ]
+    },
+    {
+      "start": 16.65,
+      "end": 17.63,
+      "text": "l'arco c'è o non c'è.",
+      "words": [
+        {
+          "text": "l'arco",
+          "start": 16.65,
+          "end": 16.87
+        },
+        {
+          "text": "c'è",
+          "start": 16.93,
+          "end": 17.03
+        },
+        {
+          "text": "o",
+          "start": 17.31,
+          "end": 17.35
+        },
+        {
+          "text": "non",
+          "start": 17.39,
+          "end": 17.49
+        },
+        {
+          "text": "c'è.",
+          "start": 17.53,
+          "end": 17.63
+        }
+      ]
+    },
+    {
+      "start": 18.29,
+      "end": 19.37,
+      "text": "Il secondo è l'attesa:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 18.29,
+          "end": 18.37
+        },
+        {
+          "text": "secondo",
+          "start": 18.41,
+          "end": 18.79
+        },
+        {
+          "text": "è",
+          "start": 18.83,
+          "end": 18.87
+        },
+        {
+          "text": "l'attesa:",
+          "start": 18.91,
+          "end": 19.37
+        }
+      ]
+    },
+    {
+      "start": 20.15,
+      "end": 22.81,
+      "text": "prendi la stessa rete, taglia tutti gli archi a metà,",
+      "words": [
+        {
+          "text": "prendi",
+          "start": 20.15,
+          "end": 20.37
+        },
+        {
+          "text": "la",
+          "start": 20.41,
+          "end": 20.47
+        },
+        {
+          "text": "stessa",
+          "start": 20.49,
+          "end": 20.73
+        },
+        {
+          "text": "rete,",
+          "start": 20.79,
+          "end": 21.05
+        },
+        {
+          "text": "taglia",
+          "start": 21.47,
+          "end": 21.75
+        },
+        {
+          "text": "tutti",
+          "start": 21.85,
+          "end": 22.13
+        },
+        {
+          "text": "gli",
+          "start": 22.17,
+          "end": 22.27
+        },
+        {
+          "text": "archi",
+          "start": 22.31,
+          "end": 22.49
+        },
+        {
+          "text": "a",
+          "start": 22.55,
+          "end": 22.59
+        },
+        {
+          "text": "metà,",
+          "start": 22.59,
+          "end": 22.81
+        }
+      ]
+    },
+    {
+      "start": 23.39,
+      "end": 24.51,
+      "text": "e ricollega i pezzi a caso.",
+      "words": [
+        {
+          "text": "e",
+          "start": 23.39,
+          "end": 23.43
+        },
+        {
+          "text": "ricollega",
+          "start": 23.49,
+          "end": 23.85
+        },
+        {
+          "text": "i",
+          "start": 23.89,
+          "end": 23.93
+        },
+        {
+          "text": "pezzi",
+          "start": 23.93,
+          "end": 24.15
+        },
+        {
+          "text": "a",
+          "start": 24.19,
+          "end": 24.23
+        },
+        {
+          "text": "caso.",
+          "start": 24.25,
+          "end": 24.51
+        }
+      ]
+    },
+    {
+      "start": 25.61,
+      "end": 28.091,
+      "text": "Due nodi con molti legami si troverebbero spesso anche così.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 25.61,
+          "end": 25.75
+        },
+        {
+          "text": "nodi",
+          "start": 25.77,
+          "end": 25.95
+        },
+        {
+          "text": "con",
+          "start": 25.99,
+          "end": 26.09
+        },
+        {
+          "text": "molti",
+          "start": 26.11,
+          "end": 26.31
+        },
+        {
+          "text": "legami",
+          "start": 26.37,
+          "end": 26.65
+        },
+        {
+          "text": "si",
+          "start": 26.71,
+          "end": 26.79
+        },
+        {
+          "text": "troverebbero",
+          "start": 26.83,
+          "end": 27.311
+        },
+        {
+          "text": "spesso",
+          "start": 27.351,
+          "end": 27.631
+        },
+        {
+          "text": "anche",
+          "start": 27.691,
+          "end": 27.851
+        },
+        {
+          "text": "così.",
+          "start": 27.891,
+          "end": 28.091
+        }
+      ]
+    },
+    {
+      "start": 28.931,
+      "end": 31.131,
+      "text": "Il delta tiene solo le coppie nella stessa comunità.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 28.931,
+          "end": 29.031
+        },
+        {
+          "text": "delta",
+          "start": 29.091,
+          "end": 29.311
+        },
+        {
+          "text": "tiene",
+          "start": 29.351,
+          "end": 29.531
+        },
+        {
+          "text": "solo",
+          "start": 29.611,
+          "end": 29.791
+        },
+        {
+          "text": "le",
+          "start": 29.831,
+          "end": 29.891
+        },
+        {
+          "text": "coppie",
+          "start": 29.911,
+          "end": 30.171
+        },
+        {
+          "text": "nella",
+          "start": 30.211,
+          "end": 30.391
+        },
+        {
+          "text": "stessa",
+          "start": 30.431,
+          "end": 30.671
+        },
+        {
+          "text": "comunità.",
+          "start": 30.711,
+          "end": 31.131
+        }
+      ]
+    },
+    {
+      "start": 32.111,
+      "end": 35.171,
+      "text": "Se metti tutti insieme, la realtà e l'attesa si compensano,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 32.111,
+          "end": 32.191
+        },
+        {
+          "text": "metti",
+          "start": 32.231,
+          "end": 32.411
+        },
+        {
+          "text": "tutti",
+          "start": 32.451,
+          "end": 32.651
+        },
+        {
+          "text": "insieme,",
+          "start": 32.731,
+          "end": 33.231
+        },
+        {
+          "text": "la",
+          "start": 33.571,
+          "end": 33.631
+        },
+        {
+          "text": "realtà",
+          "start": 33.691,
+          "end": 33.931
+        },
+        {
+          "text": "e",
+          "start": 33.991,
+          "end": 34.031
+        },
+        {
+          "text": "l'attesa",
+          "start": 34.051,
+          "end": 34.331
+        },
+        {
+          "text": "si",
+          "start": 34.391,
+          "end": 34.451
+        },
+        {
+          "text": "compensano,",
+          "start": 34.511,
+          "end": 35.171
+        }
+      ]
+    },
+    {
+      "start": 35.371,
+      "end": 35.871,
+      "text": "e fa zero.",
+      "words": [
+        {
+          "text": "e",
+          "start": 35.371,
+          "end": 35.411
+        },
+        {
+          "text": "fa",
+          "start": 35.451,
+          "end": 35.511
+        },
+        {
+          "text": "zero.",
+          "start": 35.631,
+          "end": 35.871
+        }
+      ]
+    },
+    {
+      "start": 36.731,
+      "end": 40.011,
+      "text": "Un valore alto dice che i gruppi sono molto più fitti di quanto il caso",
+      "words": [
+        {
+          "text": "Un",
+          "start": 36.731,
+          "end": 36.811
+        },
+        {
+          "text": "valore",
+          "start": 36.831,
+          "end": 37.071
+        },
+        {
+          "text": "alto",
+          "start": 37.131,
+          "end": 37.331
+        },
+        {
+          "text": "dice",
+          "start": 37.371,
+          "end": 37.531
+        },
+        {
+          "text": "che",
+          "start": 37.571,
+          "end": 37.651
+        },
+        {
+          "text": "i",
+          "start": 37.671,
+          "end": 37.711
+        },
+        {
+          "text": "gruppi",
+          "start": 37.711,
+          "end": 37.951
+        },
+        {
+          "text": "sono",
+          "start": 38.011,
+          "end": 38.211
+        },
+        {
+          "text": "molto",
+          "start": 38.371,
+          "end": 38.711
+        },
+        {
+          "text": "più",
+          "start": 38.771,
+          "end": 38.871
+        },
+        {
+          "text": "fitti",
+          "start": 38.991,
+          "end": 39.351
+        },
+        {
+          "text": "di",
+          "start": 39.391,
+          "end": 39.451
+        },
+        {
+          "text": "quanto",
+          "start": 39.491,
+          "end": 39.711
+        },
+        {
+          "text": "il",
+          "start": 39.731,
+          "end": 39.791
+        },
+        {
+          "text": "caso",
+          "start": 39.811,
+          "end": 40.011
+        }
+      ]
+    },
+    {
+      "start": 40.051,
+      "end": 40.412,
+      "text": "spieghi.",
+      "words": [
+        {
+          "text": "spieghi.",
+          "start": 40.051,
+          "end": 40.412
+        }
+      ]
+    }
+  ]
+}

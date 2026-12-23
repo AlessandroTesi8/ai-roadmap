@@ -1,0 +1,798 @@
+{
+  "duration": 49.941,
+  "segments": [
+    {
+      "start": 0.858,
+      "end": 2.478,
+      "text": "Facciamo insieme l'esercizio delle slide.",
+      "words": [
+        {
+          "text": "Facciamo",
+          "start": 0.858,
+          "end": 1.098
+        },
+        {
+          "text": "insieme",
+          "start": 1.098,
+          "end": 1.318
+        },
+        {
+          "text": "l'esercizio",
+          "start": 1.338,
+          "end": 1.838
+        },
+        {
+          "text": "delle",
+          "start": 1.898,
+          "end": 2.058
+        },
+        {
+          "text": "slide.",
+          "start": 2.118,
+          "end": 2.478
+        }
+      ]
+    },
+    {
+      "start": 2.998,
+      "end": 6.138,
+      "text": "Nove punti, e i centri iniziali sono P due e P uno.",
+      "words": [
+        {
+          "text": "Nove",
+          "start": 2.998,
+          "end": 3.138
+        },
+        {
+          "text": "punti,",
+          "start": 3.198,
+          "end": 3.518
+        },
+        {
+          "text": "e",
+          "start": 3.858,
+          "end": 3.898
+        },
+        {
+          "text": "i",
+          "start": 3.898,
+          "end": 3.938
+        },
+        {
+          "text": "centri",
+          "start": 3.958,
+          "end": 4.178
+        },
+        {
+          "text": "iniziali",
+          "start": 4.218,
+          "end": 4.558
+        },
+        {
+          "text": "sono",
+          "start": 4.598,
+          "end": 4.778
+        },
+        {
+          "text": "P",
+          "start": 4.898,
+          "end": 4.938
+        },
+        {
+          "text": "due",
+          "start": 5.078,
+          "end": 5.278
+        },
+        {
+          "text": "e",
+          "start": 5.598,
+          "end": 5.638
+        },
+        {
+          "text": "P",
+          "start": 5.778,
+          "end": 5.818
+        },
+        {
+          "text": "uno.",
+          "start": 5.978,
+          "end": 6.138
+        }
+      ]
+    },
+    {
+      "start": 6.918,
+      "end": 10.279,
+      "text": "Quasi tutti i punti sono facili: quelli in alto a destra vanno con P uno,",
+      "words": [
+        {
+          "text": "Quasi",
+          "start": 6.918,
+          "end": 7.118
+        },
+        {
+          "text": "tutti",
+          "start": 7.158,
+          "end": 7.318
+        },
+        {
+          "text": "i",
+          "start": 7.338,
+          "end": 7.378
+        },
+        {
+          "text": "punti",
+          "start": 7.378,
+          "end": 7.598
+        },
+        {
+          "text": "sono",
+          "start": 7.638,
+          "end": 7.778
+        },
+        {
+          "text": "facili:",
+          "start": 7.818,
+          "end": 8.158
+        },
+        {
+          "text": "quelli",
+          "start": 8.518,
+          "end": 8.698
+        },
+        {
+          "text": "in",
+          "start": 8.718,
+          "end": 8.778
+        },
+        {
+          "text": "alto",
+          "start": 8.798,
+          "end": 8.979
+        },
+        {
+          "text": "a",
+          "start": 8.999,
+          "end": 9.039
+        },
+        {
+          "text": "destra",
+          "start": 9.079,
+          "end": 9.419
+        },
+        {
+          "text": "vanno",
+          "start": 9.479,
+          "end": 9.679
+        },
+        {
+          "text": "con",
+          "start": 9.759,
+          "end": 9.879
+        },
+        {
+          "text": "P",
+          "start": 9.919,
+          "end": 9.959
+        },
+        {
+          "text": "uno,",
+          "start": 10.119,
+          "end": 10.279
+        }
+      ]
+    },
+    {
+      "start": 10.739,
+      "end": 11.719,
+      "text": "quelli in basso con P due.",
+      "words": [
+        {
+          "text": "quelli",
+          "start": 10.739,
+          "end": 10.919
+        },
+        {
+          "text": "in",
+          "start": 10.939,
+          "end": 10.979
+        },
+        {
+          "text": "basso",
+          "start": 10.999,
+          "end": 11.239
+        },
+        {
+          "text": "con",
+          "start": 11.279,
+          "end": 11.399
+        },
+        {
+          "text": "P",
+          "start": 11.419,
+          "end": 11.459
+        },
+        {
+          "text": "due.",
+          "start": 11.559,
+          "end": 11.719
+        }
+      ]
+    },
+    {
+      "start": 12.259,
+      "end": 13.079,
+      "text": "Il dubbio è P otto.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 12.259,
+          "end": 12.339
+        },
+        {
+          "text": "dubbio",
+          "start": 12.379,
+          "end": 12.599
+        },
+        {
+          "text": "è",
+          "start": 12.639,
+          "end": 12.679
+        },
+        {
+          "text": "P",
+          "start": 12.679,
+          "end": 12.719
+        },
+        {
+          "text": "otto.",
+          "start": 12.839,
+          "end": 13.079
+        }
+      ]
+    },
+    {
+      "start": 13.899,
+      "end": 16.419,
+      "text": "Confronta le distanze al quadrato, la radice non serve:",
+      "words": [
+        {
+          "text": "Confronta",
+          "start": 13.899,
+          "end": 14.339
+        },
+        {
+          "text": "le",
+          "start": 14.379,
+          "end": 14.419
+        },
+        {
+          "text": "distanze",
+          "start": 14.459,
+          "end": 14.779
+        },
+        {
+          "text": "al",
+          "start": 14.819,
+          "end": 14.899
+        },
+        {
+          "text": "quadrato,",
+          "start": 14.939,
+          "end": 15.359
+        },
+        {
+          "text": "la",
+          "start": 15.579,
+          "end": 15.639
+        },
+        {
+          "text": "radice",
+          "start": 15.679,
+          "end": 15.919
+        },
+        {
+          "text": "non",
+          "start": 15.959,
+          "end": 16.079
+        },
+        {
+          "text": "serve:",
+          "start": 16.119,
+          "end": 16.419
+        }
+      ]
+    },
+    {
+      "start": 17.079,
+      "end": 18.479,
+      "text": "otto contro dieci.",
+      "words": [
+        {
+          "text": "otto",
+          "start": 17.079,
+          "end": 17.359
+        },
+        {
+          "text": "contro",
+          "start": 17.719,
+          "end": 18.019
+        },
+        {
+          "text": "dieci.",
+          "start": 18.199,
+          "end": 18.479
+        }
+      ]
+    },
+    {
+      "start": 19.039,
+      "end": 19.599,
+      "text": "Va con il primo.",
+      "words": [
+        {
+          "text": "Va",
+          "start": 19.039,
+          "end": 19.099
+        },
+        {
+          "text": "con",
+          "start": 19.139,
+          "end": 19.259
+        },
+        {
+          "text": "il",
+          "start": 19.279,
+          "end": 19.359
+        },
+        {
+          "text": "primo.",
+          "start": 19.379,
+          "end": 19.599
+        }
+      ]
+    },
+    {
+      "start": 20.819,
+      "end": 21.439,
+      "text": "Adesso le medie.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 20.819,
+          "end": 21.079
+        },
+        {
+          "text": "le",
+          "start": 21.119,
+          "end": 21.179
+        },
+        {
+          "text": "medie.",
+          "start": 21.219,
+          "end": 21.439
+        }
+      ]
+    },
+    {
+      "start": 22.079,
+      "end": 24.74,
+      "text": "Primo cluster: le x sommano a ventidue,",
+      "words": [
+        {
+          "text": "Primo",
+          "start": 22.079,
+          "end": 22.319
+        },
+        {
+          "text": "cluster:",
+          "start": 22.359,
+          "end": 22.799
+        },
+        {
+          "text": "le",
+          "start": 23.139,
+          "end": 23.219
+        },
+        {
+          "text": "x",
+          "start": 23.339,
+          "end": 23.379
+        },
+        {
+          "text": "sommano",
+          "start": 23.66,
+          "end": 24.02
+        },
+        {
+          "text": "a",
+          "start": 24.08,
+          "end": 24.12
+        },
+        {
+          "text": "ventidue,",
+          "start": 24.2,
+          "end": 24.74
+        }
+      ]
+    },
+    {
+      "start": 25.32,
+      "end": 28.24,
+      "text": "diviso cinque fa quattro virgola quattro.",
+      "words": [
+        {
+          "text": "diviso",
+          "start": 25.32,
+          "end": 25.62
+        },
+        {
+          "text": "cinque",
+          "start": 25.68,
+          "end": 25.98
+        },
+        {
+          "text": "fa",
+          "start": 26.02,
+          "end": 26.08
+        },
+        {
+          "text": "quattro",
+          "start": 26.24,
+          "end": 26.54
+        },
+        {
+          "text": "virgola",
+          "start": 26.58,
+          "end": 27.88
+        },
+        {
+          "text": "quattro.",
+          "start": 28.0,
+          "end": 28.24
+        }
+      ]
+    },
+    {
+      "start": 28.26,
+      "end": 30.5,
+      "text": "Le y sommano a dodici: due virgola quattro.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 28.26,
+          "end": 28.32
+        },
+        {
+          "text": "y",
+          "start": 28.32,
+          "end": 28.36
+        },
+        {
+          "text": "sommano",
+          "start": 28.44,
+          "end": 28.74
+        },
+        {
+          "text": "a",
+          "start": 28.78,
+          "end": 28.82
+        },
+        {
+          "text": "dodici:",
+          "start": 28.92,
+          "end": 29.26
+        },
+        {
+          "text": "due",
+          "start": 29.78,
+          "end": 29.92
+        },
+        {
+          "text": "virgola",
+          "start": 29.94,
+          "end": 30.2
+        },
+        {
+          "text": "quattro.",
+          "start": 30.22,
+          "end": 30.5
+        }
+      ]
+    },
+    {
+      "start": 31.5,
+      "end": 34.42,
+      "text": "Secondo cluster: otto, e sei virgola cinque.",
+      "words": [
+        {
+          "text": "Secondo",
+          "start": 31.5,
+          "end": 31.76
+        },
+        {
+          "text": "cluster:",
+          "start": 31.78,
+          "end": 32.14
+        },
+        {
+          "text": "otto,",
+          "start": 32.78,
+          "end": 33.08
+        },
+        {
+          "text": "e",
+          "start": 33.52,
+          "end": 33.56
+        },
+        {
+          "text": "sei",
+          "start": 33.72,
+          "end": 33.86
+        },
+        {
+          "text": "virgola",
+          "start": 33.88,
+          "end": 34.12
+        },
+        {
+          "text": "cinque.",
+          "start": 34.18,
+          "end": 34.42
+        }
+      ]
+    },
+    {
+      "start": 35.54,
+      "end": 37.12,
+      "text": "Rifai le assegnazioni con i nuovi centri:",
+      "words": [
+        {
+          "text": "Rifai",
+          "start": 35.54,
+          "end": 35.74
+        },
+        {
+          "text": "le",
+          "start": 35.76,
+          "end": 35.8
+        },
+        {
+          "text": "assegnazioni",
+          "start": 35.8,
+          "end": 36.28
+        },
+        {
+          "text": "con",
+          "start": 36.32,
+          "end": 36.44
+        },
+        {
+          "text": "i",
+          "start": 36.48,
+          "end": 36.52
+        },
+        {
+          "text": "nuovi",
+          "start": 36.56,
+          "end": 36.74
+        },
+        {
+          "text": "centri:",
+          "start": 36.78,
+          "end": 37.12
+        }
+      ]
+    },
+    {
+      "start": 37.72,
+      "end": 39.141,
+      "text": "nessuno cambia, quindi ti fermi.",
+      "words": [
+        {
+          "text": "nessuno",
+          "start": 37.72,
+          "end": 38.02
+        },
+        {
+          "text": "cambia,",
+          "start": 38.06,
+          "end": 38.341
+        },
+        {
+          "text": "quindi",
+          "start": 38.461,
+          "end": 38.661
+        },
+        {
+          "text": "ti",
+          "start": 38.761,
+          "end": 38.821
+        },
+        {
+          "text": "fermi.",
+          "start": 38.861,
+          "end": 39.141
+        }
+      ]
+    },
+    {
+      "start": 40.201,
+      "end": 41.261,
+      "text": "Due consigli per lo scritto.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 40.201,
+          "end": 40.321
+        },
+        {
+          "text": "consigli",
+          "start": 40.341,
+          "end": 40.661
+        },
+        {
+          "text": "per",
+          "start": 40.701,
+          "end": 40.781
+        },
+        {
+          "text": "lo",
+          "start": 40.821,
+          "end": 40.881
+        },
+        {
+          "text": "scritto.",
+          "start": 40.901,
+          "end": 41.261
+        }
+      ]
+    },
+    {
+      "start": 41.961,
+      "end": 45.121,
+      "text": "Scrivi sempre la composizione dei cluster a ogni iterazione.",
+      "words": [
+        {
+          "text": "Scrivi",
+          "start": 41.961,
+          "end": 42.221
+        },
+        {
+          "text": "sempre",
+          "start": 42.261,
+          "end": 42.541
+        },
+        {
+          "text": "la",
+          "start": 42.621,
+          "end": 42.661
+        },
+        {
+          "text": "composizione",
+          "start": 42.721,
+          "end": 43.381
+        },
+        {
+          "text": "dei",
+          "start": 43.421,
+          "end": 43.541
+        },
+        {
+          "text": "cluster",
+          "start": 43.561,
+          "end": 44.001
+        },
+        {
+          "text": "a",
+          "start": 44.141,
+          "end": 44.181
+        },
+        {
+          "text": "ogni",
+          "start": 44.241,
+          "end": 44.421
+        },
+        {
+          "text": "iterazione.",
+          "start": 44.481,
+          "end": 45.121
+        }
+      ]
+    },
+    {
+      "start": 45.561,
+      "end": 48.061,
+      "text": "E fai l'ultimo giro, quello in cui non cambia niente:",
+      "words": [
+        {
+          "text": "E",
+          "start": 45.561,
+          "end": 45.601
+        },
+        {
+          "text": "fai",
+          "start": 45.741,
+          "end": 45.901
+        },
+        {
+          "text": "l'ultimo",
+          "start": 45.941,
+          "end": 46.301
+        },
+        {
+          "text": "giro,",
+          "start": 46.361,
+          "end": 46.601
+        },
+        {
+          "text": "quello",
+          "start": 46.781,
+          "end": 46.981
+        },
+        {
+          "text": "in",
+          "start": 47.001,
+          "end": 47.061
+        },
+        {
+          "text": "cui",
+          "start": 47.101,
+          "end": 47.241
+        },
+        {
+          "text": "non",
+          "start": 47.301,
+          "end": 47.421
+        },
+        {
+          "text": "cambia",
+          "start": 47.481,
+          "end": 47.701
+        },
+        {
+          "text": "niente:",
+          "start": 47.761,
+          "end": 48.061
+        }
+      ]
+    },
+    {
+      "start": 48.621,
+      "end": 49.441,
+      "text": "è la prova che hai finito.",
+      "words": [
+        {
+          "text": "è",
+          "start": 48.621,
+          "end": 48.661
+        },
+        {
+          "text": "la",
+          "start": 48.681,
+          "end": 48.741
+        },
+        {
+          "text": "prova",
+          "start": 48.761,
+          "end": 48.941
+        },
+        {
+          "text": "che",
+          "start": 48.961,
+          "end": 49.041
+        },
+        {
+          "text": "hai",
+          "start": 49.041,
+          "end": 49.121
+        },
+        {
+          "text": "finito.",
+          "start": 49.141,
+          "end": 49.441
+        }
+      ]
+    }
+  ]
+}

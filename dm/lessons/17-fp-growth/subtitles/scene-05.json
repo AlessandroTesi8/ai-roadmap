@@ -1,0 +1,615 @@
+{
+  "duration": 47.469,
+  "segments": [
+    {
+      "start": 0.725,
+      "end": 1.365,
+      "text": "Due filosofie.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 0.725,
+          "end": 0.845
+        },
+        {
+          "text": "filosofie.",
+          "start": 0.885,
+          "end": 1.365
+        }
+      ]
+    },
+    {
+      "start": 1.885,
+      "end": 4.265,
+      "text": "Apriori va in larghezza, un livello alla volta.",
+      "words": [
+        {
+          "text": "Apriori",
+          "start": 1.885,
+          "end": 2.305
+        },
+        {
+          "text": "va",
+          "start": 2.485,
+          "end": 2.545
+        },
+        {
+          "text": "in",
+          "start": 2.605,
+          "end": 2.665
+        },
+        {
+          "text": "larghezza,",
+          "start": 2.705,
+          "end": 3.165
+        },
+        {
+          "text": "un",
+          "start": 3.485,
+          "end": 3.545
+        },
+        {
+          "text": "livello",
+          "start": 3.585,
+          "end": 3.865
+        },
+        {
+          "text": "alla",
+          "start": 3.865,
+          "end": 4.005
+        },
+        {
+          "text": "volta.",
+          "start": 4.025,
+          "end": 4.265
+        }
+      ]
+    },
+    {
+      "start": 4.965,
+      "end": 7.905,
+      "text": "FP-growth va in profondità, un suffisso alla volta.",
+      "words": [
+        {
+          "text": "FP-growth",
+          "start": 4.965,
+          "end": 5.665
+        },
+        {
+          "text": "va",
+          "start": 5.885,
+          "end": 5.945
+        },
+        {
+          "text": "in",
+          "start": 6.025,
+          "end": 6.085
+        },
+        {
+          "text": "profondità,",
+          "start": 6.125,
+          "end": 6.625
+        },
+        {
+          "text": "un",
+          "start": 6.945,
+          "end": 7.045
+        },
+        {
+          "text": "suffisso",
+          "start": 7.085,
+          "end": 7.485
+        },
+        {
+          "text": "alla",
+          "start": 7.505,
+          "end": 7.625
+        },
+        {
+          "text": "volta.",
+          "start": 7.645,
+          "end": 7.905
+        }
+      ]
+    },
+    {
+      "start": 8.825,
+      "end": 10.926,
+      "text": "Uno genera candidati, l'altro mai.",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 8.825,
+          "end": 8.985
+        },
+        {
+          "text": "genera",
+          "start": 9.105,
+          "end": 9.365
+        },
+        {
+          "text": "candidati,",
+          "start": 9.405,
+          "end": 9.945
+        },
+        {
+          "text": "l'altro",
+          "start": 10.345,
+          "end": 10.686
+        },
+        {
+          "text": "mai.",
+          "start": 10.726,
+          "end": 10.926
+        }
+      ]
+    },
+    {
+      "start": 11.606,
+      "end": 13.886,
+      "text": "Uno rilegge i dati, l'altro li comprime.",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 11.606,
+          "end": 11.766
+        },
+        {
+          "text": "rilegge",
+          "start": 11.826,
+          "end": 12.206
+        },
+        {
+          "text": "i",
+          "start": 12.266,
+          "end": 12.306
+        },
+        {
+          "text": "dati,",
+          "start": 12.326,
+          "end": 12.646
+        },
+        {
+          "text": "l'altro",
+          "start": 13.026,
+          "end": 13.326
+        },
+        {
+          "text": "li",
+          "start": 13.386,
+          "end": 13.466
+        },
+        {
+          "text": "comprime.",
+          "start": 13.506,
+          "end": 13.886
+        }
+      ]
+    },
+    {
+      "start": 14.826,
+      "end": 16.406,
+      "text": "Ma non esiste il vincitore assoluto.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 14.826,
+          "end": 14.886
+        },
+        {
+          "text": "non",
+          "start": 14.966,
+          "end": 15.066
+        },
+        {
+          "text": "esiste",
+          "start": 15.106,
+          "end": 15.386
+        },
+        {
+          "text": "il",
+          "start": 15.406,
+          "end": 15.466
+        },
+        {
+          "text": "vincitore",
+          "start": 15.486,
+          "end": 15.886
+        },
+        {
+          "text": "assoluto.",
+          "start": 15.926,
+          "end": 16.406
+        }
+      ]
+    },
+    {
+      "start": 17.086,
+      "end": 20.746,
+      "text": "Se gli scontrini hanno poco in comune, l'albero è un cespuglio enorme,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 17.086,
+          "end": 17.146
+        },
+        {
+          "text": "gli",
+          "start": 17.166,
+          "end": 17.286
+        },
+        {
+          "text": "scontrini",
+          "start": 17.326,
+          "end": 17.746
+        },
+        {
+          "text": "hanno",
+          "start": 17.766,
+          "end": 17.946
+        },
+        {
+          "text": "poco",
+          "start": 18.006,
+          "end": 18.186
+        },
+        {
+          "text": "in",
+          "start": 18.226,
+          "end": 18.286
+        },
+        {
+          "text": "comune,",
+          "start": 18.326,
+          "end": 18.726
+        },
+        {
+          "text": "l'albero",
+          "start": 19.206,
+          "end": 19.506
+        },
+        {
+          "text": "è",
+          "start": 19.586,
+          "end": 19.626
+        },
+        {
+          "text": "un",
+          "start": 19.686,
+          "end": 19.746
+        },
+        {
+          "text": "cespuglio",
+          "start": 19.786,
+          "end": 20.306
+        },
+        {
+          "text": "enorme,",
+          "start": 20.346,
+          "end": 20.746
+        }
+      ]
+    },
+    {
+      "start": 21.167,
+      "end": 22.627,
+      "text": "e i sottoproblemi si moltiplicano.",
+      "words": [
+        {
+          "text": "e",
+          "start": 21.167,
+          "end": 21.207
+        },
+        {
+          "text": "i",
+          "start": 21.267,
+          "end": 21.307
+        },
+        {
+          "text": "sottoproblemi",
+          "start": 21.327,
+          "end": 21.887
+        },
+        {
+          "text": "si",
+          "start": 21.947,
+          "end": 22.027
+        },
+        {
+          "text": "moltiplicano.",
+          "start": 22.067,
+          "end": 22.627
+        }
+      ]
+    },
+    {
+      "start": 23.847,
+      "end": 27.567,
+      "text": "La procedura è sempre la stessa sequenza, imparala come una filastrocca:",
+      "words": [
+        {
+          "text": "La",
+          "start": 23.847,
+          "end": 23.907
+        },
+        {
+          "text": "procedura",
+          "start": 23.927,
+          "end": 24.347
+        },
+        {
+          "text": "è",
+          "start": 24.467,
+          "end": 24.507
+        },
+        {
+          "text": "sempre",
+          "start": 24.567,
+          "end": 24.807
+        },
+        {
+          "text": "la",
+          "start": 24.887,
+          "end": 24.947
+        },
+        {
+          "text": "stessa",
+          "start": 24.987,
+          "end": 25.307
+        },
+        {
+          "text": "sequenza,",
+          "start": 25.387,
+          "end": 25.847
+        },
+        {
+          "text": "imparala",
+          "start": 26.247,
+          "end": 26.647
+        },
+        {
+          "text": "come",
+          "start": 26.687,
+          "end": 26.807
+        },
+        {
+          "text": "una",
+          "start": 26.867,
+          "end": 26.967
+        },
+        {
+          "text": "filastrocca:",
+          "start": 26.987,
+          "end": 27.567
+        }
+      ]
+    },
+    {
+      "start": 28.187,
+      "end": 31.628,
+      "text": "cammini, somma, ricalcola, togli,",
+      "words": [
+        {
+          "text": "cammini,",
+          "start": 28.187,
+          "end": 28.647
+        },
+        {
+          "text": "somma,",
+          "start": 29.267,
+          "end": 29.567
+        },
+        {
+          "text": "ricalcola,",
+          "start": 30.107,
+          "end": 30.687
+        },
+        {
+          "text": "togli,",
+          "start": 31.267,
+          "end": 31.628
+        }
+      ]
+    },
+    {
+      "start": 32.188,
+      "end": 33.308,
+      "text": "pota, ripeti.",
+      "words": [
+        {
+          "text": "pota,",
+          "start": 32.188,
+          "end": 32.468
+        },
+        {
+          "text": "ripeti.",
+          "start": 32.988,
+          "end": 33.308
+        }
+      ]
+    },
+    {
+      "start": 34.288,
+      "end": 38.068,
+      "text": "Il risultato è identico a quello di Apriori, quindi puoi usarlo per controllarti.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 34.288,
+          "end": 34.368
+        },
+        {
+          "text": "risultato",
+          "start": 34.408,
+          "end": 34.788
+        },
+        {
+          "text": "è",
+          "start": 34.848,
+          "end": 34.888
+        },
+        {
+          "text": "identico",
+          "start": 34.908,
+          "end": 35.268
+        },
+        {
+          "text": "a",
+          "start": 35.308,
+          "end": 35.348
+        },
+        {
+          "text": "quello",
+          "start": 35.348,
+          "end": 35.548
+        },
+        {
+          "text": "di",
+          "start": 35.588,
+          "end": 35.628
+        },
+        {
+          "text": "Apriori,",
+          "start": 35.668,
+          "end": 36.108
+        },
+        {
+          "text": "quindi",
+          "start": 36.568,
+          "end": 36.788
+        },
+        {
+          "text": "puoi",
+          "start": 36.828,
+          "end": 36.968
+        },
+        {
+          "text": "usarlo",
+          "start": 37.008,
+          "end": 37.288
+        },
+        {
+          "text": "per",
+          "start": 37.328,
+          "end": 37.428
+        },
+        {
+          "text": "controllarti.",
+          "start": 37.488,
+          "end": 38.068
+        }
+      ]
+    },
+    {
+      "start": 39.028,
+      "end": 41.548,
+      "text": "Finora però abbiamo buttato via un'informazione preziosa:",
+      "words": [
+        {
+          "text": "Finora",
+          "start": 39.028,
+          "end": 39.308
+        },
+        {
+          "text": "però",
+          "start": 39.348,
+          "end": 39.488
+        },
+        {
+          "text": "abbiamo",
+          "start": 39.608,
+          "end": 39.848
+        },
+        {
+          "text": "buttato",
+          "start": 39.928,
+          "end": 40.228
+        },
+        {
+          "text": "via",
+          "start": 40.268,
+          "end": 40.388
+        },
+        {
+          "text": "un'informazione",
+          "start": 40.408,
+          "end": 40.988
+        },
+        {
+          "text": "preziosa:",
+          "start": 41.008,
+          "end": 41.548
+        }
+      ]
+    },
+    {
+      "start": 42.149,
+      "end": 43.809,
+      "text": "quando sono state comprate le cose.",
+      "words": [
+        {
+          "text": "quando",
+          "start": 42.149,
+          "end": 42.509
+        },
+        {
+          "text": "sono",
+          "start": 42.549,
+          "end": 42.689
+        },
+        {
+          "text": "state",
+          "start": 42.729,
+          "end": 42.949
+        },
+        {
+          "text": "comprate",
+          "start": 42.989,
+          "end": 43.389
+        },
+        {
+          "text": "le",
+          "start": 43.429,
+          "end": 43.489
+        },
+        {
+          "text": "cose.",
+          "start": 43.529,
+          "end": 43.809
+        }
+      ]
+    },
+    {
+      "start": 44.849,
+      "end": 46.969,
+      "text": "Dalla prossima lezione, l'ordine conta.",
+      "words": [
+        {
+          "text": "Dalla",
+          "start": 44.849,
+          "end": 45.049
+        },
+        {
+          "text": "prossima",
+          "start": 45.069,
+          "end": 45.389
+        },
+        {
+          "text": "lezione,",
+          "start": 45.429,
+          "end": 45.809
+        },
+        {
+          "text": "l'ordine",
+          "start": 46.249,
+          "end": 46.629
+        },
+        {
+          "text": "conta.",
+          "start": 46.669,
+          "end": 46.969
+        }
+      ]
+    }
+  ]
+}

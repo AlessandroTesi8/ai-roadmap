@@ -1,0 +1,579 @@
+{
+  "duration": 37.191,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 0.76,
+      "text": "La frase è questa.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.02,
+          "end": 0.08
+        },
+        {
+          "text": "frase",
+          "start": 0.12,
+          "end": 0.34
+        },
+        {
+          "text": "è",
+          "start": 0.4,
+          "end": 0.44
+        },
+        {
+          "text": "questa.",
+          "start": 0.46,
+          "end": 0.76
+        }
+      ]
+    },
+    {
+      "start": 1.58,
+      "end": 5.102,
+      "text": "Aggiungendo un prodotto, il supporto non può crescere.",
+      "words": [
+        {
+          "text": "Aggiungendo",
+          "start": 1.58,
+          "end": 2.221
+        },
+        {
+          "text": "un",
+          "start": 2.261,
+          "end": 2.321
+        },
+        {
+          "text": "prodotto,",
+          "start": 2.361,
+          "end": 2.881
+        },
+        {
+          "text": "il",
+          "start": 3.261,
+          "end": 3.361
+        },
+        {
+          "text": "supporto",
+          "start": 3.481,
+          "end": 4.081
+        },
+        {
+          "text": "non",
+          "start": 4.241,
+          "end": 4.401
+        },
+        {
+          "text": "può",
+          "start": 4.481,
+          "end": 4.601
+        },
+        {
+          "text": "crescere.",
+          "start": 4.681,
+          "end": 5.102
+        }
+      ]
+    },
+    {
+      "start": 5.922,
+      "end": 10.703,
+      "text": "Ovvio: ogni scontrino che contiene pane, latte e uova contiene anche pane e latte.",
+      "words": [
+        {
+          "text": "Ovvio:",
+          "start": 5.922,
+          "end": 6.142
+        },
+        {
+          "text": "ogni",
+          "start": 6.782,
+          "end": 6.922
+        },
+        {
+          "text": "scontrino",
+          "start": 6.962,
+          "end": 7.382
+        },
+        {
+          "text": "che",
+          "start": 7.422,
+          "end": 7.502
+        },
+        {
+          "text": "contiene",
+          "start": 7.642,
+          "end": 7.982
+        },
+        {
+          "text": "pane,",
+          "start": 8.263,
+          "end": 8.603
+        },
+        {
+          "text": "latte",
+          "start": 8.683,
+          "end": 8.983
+        },
+        {
+          "text": "e",
+          "start": 9.003,
+          "end": 9.043
+        },
+        {
+          "text": "uova",
+          "start": 9.063,
+          "end": 9.303
+        },
+        {
+          "text": "contiene",
+          "start": 9.423,
+          "end": 9.743
+        },
+        {
+          "text": "anche",
+          "start": 9.823,
+          "end": 10.003
+        },
+        {
+          "text": "pane",
+          "start": 10.103,
+          "end": 10.303
+        },
+        {
+          "text": "e",
+          "start": 10.323,
+          "end": 10.363
+        },
+        {
+          "text": "latte.",
+          "start": 10.403,
+          "end": 10.703
+        }
+      ]
+    },
+    {
+      "start": 11.203,
+      "end": 14.304,
+      "text": "Quindi se un gruppo è frequente, lo sono tutti i suoi pezzi.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 11.203,
+          "end": 11.404
+        },
+        {
+          "text": "se",
+          "start": 11.564,
+          "end": 11.644
+        },
+        {
+          "text": "un",
+          "start": 11.724,
+          "end": 11.804
+        },
+        {
+          "text": "gruppo",
+          "start": 11.844,
+          "end": 12.084
+        },
+        {
+          "text": "è",
+          "start": 12.124,
+          "end": 12.164
+        },
+        {
+          "text": "frequente,",
+          "start": 12.224,
+          "end": 12.744
+        },
+        {
+          "text": "lo",
+          "start": 12.904,
+          "end": 12.984
+        },
+        {
+          "text": "sono",
+          "start": 13.024,
+          "end": 13.204
+        },
+        {
+          "text": "tutti",
+          "start": 13.344,
+          "end": 13.664
+        },
+        {
+          "text": "i",
+          "start": 13.704,
+          "end": 13.744
+        },
+        {
+          "text": "suoi",
+          "start": 13.764,
+          "end": 13.904
+        },
+        {
+          "text": "pezzi.",
+          "start": 13.944,
+          "end": 14.304
+        }
+      ]
+    },
+    {
+      "start": 14.865,
+      "end": 17.185,
+      "text": "E leggila al contrario, che è la forma utile:",
+      "words": [
+        {
+          "text": "E",
+          "start": 14.865,
+          "end": 14.905
+        },
+        {
+          "text": "leggila",
+          "start": 15.085,
+          "end": 15.505
+        },
+        {
+          "text": "al",
+          "start": 15.525,
+          "end": 15.605
+        },
+        {
+          "text": "contrario,",
+          "start": 15.645,
+          "end": 16.185
+        },
+        {
+          "text": "che",
+          "start": 16.365,
+          "end": 16.445
+        },
+        {
+          "text": "è",
+          "start": 16.465,
+          "end": 16.505
+        },
+        {
+          "text": "la",
+          "start": 16.505,
+          "end": 16.545
+        },
+        {
+          "text": "forma",
+          "start": 16.585,
+          "end": 16.805
+        },
+        {
+          "text": "utile:",
+          "start": 16.905,
+          "end": 17.185
+        }
+      ]
+    },
+    {
+      "start": 17.826,
+      "end": 19.006,
+      "text": "se un gruppo è raro,",
+      "words": [
+        {
+          "text": "se",
+          "start": 17.826,
+          "end": 17.906
+        },
+        {
+          "text": "un",
+          "start": 18.026,
+          "end": 18.106
+        },
+        {
+          "text": "gruppo",
+          "start": 18.146,
+          "end": 18.426
+        },
+        {
+          "text": "è",
+          "start": 18.506,
+          "end": 18.546
+        },
+        {
+          "text": "raro,",
+          "start": 18.686,
+          "end": 19.006
+        }
+      ]
+    },
+    {
+      "start": 19.566,
+      "end": 21.327,
+      "text": "aggiungere altro non lo salverà mai.",
+      "words": [
+        {
+          "text": "aggiungere",
+          "start": 19.566,
+          "end": 20.006
+        },
+        {
+          "text": "altro",
+          "start": 20.166,
+          "end": 20.486
+        },
+        {
+          "text": "non",
+          "start": 20.526,
+          "end": 20.626
+        },
+        {
+          "text": "lo",
+          "start": 20.646,
+          "end": 20.706
+        },
+        {
+          "text": "salverà",
+          "start": 20.746,
+          "end": 21.047
+        },
+        {
+          "text": "mai.",
+          "start": 21.127,
+          "end": 21.327
+        }
+      ]
+    },
+    {
+      "start": 22.167,
+      "end": 23.987,
+      "text": "Scopro che A e B insieme sono rari?",
+      "words": [
+        {
+          "text": "Scopro",
+          "start": 22.167,
+          "end": 22.447
+        },
+        {
+          "text": "che",
+          "start": 22.487,
+          "end": 22.587
+        },
+        {
+          "text": "A",
+          "start": 22.807,
+          "end": 22.847
+        },
+        {
+          "text": "e",
+          "start": 22.947,
+          "end": 22.987
+        },
+        {
+          "text": "B",
+          "start": 23.067,
+          "end": 23.107
+        },
+        {
+          "text": "insieme",
+          "start": 23.227,
+          "end": 23.507
+        },
+        {
+          "text": "sono",
+          "start": 23.567,
+          "end": 23.727
+        },
+        {
+          "text": "rari?",
+          "start": 23.767,
+          "end": 23.987
+        }
+      ]
+    },
+    {
+      "start": 24.488,
+      "end": 27.148,
+      "text": "Non devo nemmeno guardare i sette gruppi più grandi che li contengono.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 24.488,
+          "end": 24.608
+        },
+        {
+          "text": "devo",
+          "start": 24.608,
+          "end": 24.768
+        },
+        {
+          "text": "nemmeno",
+          "start": 24.808,
+          "end": 25.068
+        },
+        {
+          "text": "guardare",
+          "start": 25.088,
+          "end": 25.408
+        },
+        {
+          "text": "i",
+          "start": 25.448,
+          "end": 25.488
+        },
+        {
+          "text": "sette",
+          "start": 25.508,
+          "end": 25.728
+        },
+        {
+          "text": "gruppi",
+          "start": 25.768,
+          "end": 25.968
+        },
+        {
+          "text": "più",
+          "start": 26.008,
+          "end": 26.088
+        },
+        {
+          "text": "grandi",
+          "start": 26.128,
+          "end": 26.388
+        },
+        {
+          "text": "che",
+          "start": 26.428,
+          "end": 26.488
+        },
+        {
+          "text": "li",
+          "start": 26.528,
+          "end": 26.588
+        },
+        {
+          "text": "contengono.",
+          "start": 26.608,
+          "end": 27.148
+        }
+      ]
+    },
+    {
+      "start": 27.449,
+      "end": 29.709,
+      "text": "Un conteggio, otto itemset eliminati.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 27.449,
+          "end": 27.529
+        },
+        {
+          "text": "conteggio,",
+          "start": 27.589,
+          "end": 28.049
+        },
+        {
+          "text": "otto",
+          "start": 28.349,
+          "end": 28.649
+        },
+        {
+          "text": "itemset",
+          "start": 28.829,
+          "end": 29.209
+        },
+        {
+          "text": "eliminati.",
+          "start": 29.269,
+          "end": 29.709
+        }
+      ]
+    },
+    {
+      "start": 30.65,
+      "end": 32.77,
+      "text": "Ricorda la parola: antimonotonia.",
+      "words": [
+        {
+          "text": "Ricorda",
+          "start": 30.65,
+          "end": 30.95
+        },
+        {
+          "text": "la",
+          "start": 30.99,
+          "end": 31.05
+        },
+        {
+          "text": "parola:",
+          "start": 31.07,
+          "end": 31.33
+        },
+        {
+          "text": "antimonotonia.",
+          "start": 31.61,
+          "end": 32.77
+        }
+      ]
+    },
+    {
+      "start": 33.49,
+      "end": 36.691,
+      "text": "Tornerà con le sequenze, e tornerà soprattutto quando smetterà di valere.",
+      "words": [
+        {
+          "text": "Tornerà",
+          "start": 33.49,
+          "end": 33.79
+        },
+        {
+          "text": "con",
+          "start": 33.83,
+          "end": 33.911
+        },
+        {
+          "text": "le",
+          "start": 33.951,
+          "end": 33.991
+        },
+        {
+          "text": "sequenze,",
+          "start": 34.011,
+          "end": 34.491
+        },
+        {
+          "text": "e",
+          "start": 34.931,
+          "end": 34.971
+        },
+        {
+          "text": "tornerà",
+          "start": 35.011,
+          "end": 35.291
+        },
+        {
+          "text": "soprattutto",
+          "start": 35.351,
+          "end": 35.771
+        },
+        {
+          "text": "quando",
+          "start": 35.791,
+          "end": 35.971
+        },
+        {
+          "text": "smetterà",
+          "start": 35.991,
+          "end": 36.291
+        },
+        {
+          "text": "di",
+          "start": 36.331,
+          "end": 36.391
+        },
+        {
+          "text": "valere.",
+          "start": 36.411,
+          "end": 36.691
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,814 @@
+{
+  "duration": 53.521,
+  "segments": [
+    {
+      "start": 1.117,
+      "end": 4.078,
+      "text": "Il primo modo di trovarle: supporre una distribuzione,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 1.117,
+          "end": 1.197
+        },
+        {
+          "text": "primo",
+          "start": 1.237,
+          "end": 1.457
+        },
+        {
+          "text": "modo",
+          "start": 1.497,
+          "end": 1.677
+        },
+        {
+          "text": "di",
+          "start": 1.718,
+          "end": 1.778
+        },
+        {
+          "text": "trovarle:",
+          "start": 1.818,
+          "end": 2.298
+        },
+        {
+          "text": "supporre",
+          "start": 2.758,
+          "end": 3.098
+        },
+        {
+          "text": "una",
+          "start": 3.158,
+          "end": 3.278
+        },
+        {
+          "text": "distribuzione,",
+          "start": 3.318,
+          "end": 4.078
+        }
+      ]
+    },
+    {
+      "start": 4.678,
+      "end": 5.918,
+      "text": "e segnalare chi sta nelle code.",
+      "words": [
+        {
+          "text": "e",
+          "start": 4.678,
+          "end": 4.718
+        },
+        {
+          "text": "segnalare",
+          "start": 4.778,
+          "end": 5.178
+        },
+        {
+          "text": "chi",
+          "start": 5.218,
+          "end": 5.298
+        },
+        {
+          "text": "sta",
+          "start": 5.338,
+          "end": 5.438
+        },
+        {
+          "text": "nelle",
+          "start": 5.478,
+          "end": 5.658
+        },
+        {
+          "text": "code.",
+          "start": 5.678,
+          "end": 5.918
+        }
+      ]
+    },
+    {
+      "start": 6.898,
+      "end": 9.558,
+      "text": "Con i quartili: qui la lezione prende la mediana,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 6.898,
+          "end": 7.018
+        },
+        {
+          "text": "i",
+          "start": 7.038,
+          "end": 7.078
+        },
+        {
+          "text": "quartili:",
+          "start": 7.098,
+          "end": 7.518
+        },
+        {
+          "text": "qui",
+          "start": 8.238,
+          "end": 8.358
+        },
+        {
+          "text": "la",
+          "start": 8.398,
+          "end": 8.458
+        },
+        {
+          "text": "lezione",
+          "start": 8.498,
+          "end": 8.798
+        },
+        {
+          "text": "prende",
+          "start": 8.818,
+          "end": 9.038
+        },
+        {
+          "text": "la",
+          "start": 9.078,
+          "end": 9.138
+        },
+        {
+          "text": "mediana,",
+          "start": 9.178,
+          "end": 9.558
+        }
+      ]
+    },
+    {
+      "start": 10.058,
+      "end": 12.718,
+      "text": "più o meno una volta e mezzo la distanza fra i quartili.",
+      "words": [
+        {
+          "text": "più",
+          "start": 10.058,
+          "end": 10.178
+        },
+        {
+          "text": "o",
+          "start": 10.238,
+          "end": 10.278
+        },
+        {
+          "text": "meno",
+          "start": 10.318,
+          "end": 10.538
+        },
+        {
+          "text": "una",
+          "start": 10.698,
+          "end": 10.818
+        },
+        {
+          "text": "volta",
+          "start": 10.858,
+          "end": 11.098
+        },
+        {
+          "text": "e",
+          "start": 11.138,
+          "end": 11.178
+        },
+        {
+          "text": "mezzo",
+          "start": 11.218,
+          "end": 11.438
+        },
+        {
+          "text": "la",
+          "start": 11.498,
+          "end": 11.558
+        },
+        {
+          "text": "distanza",
+          "start": 11.598,
+          "end": 12.018
+        },
+        {
+          "text": "fra",
+          "start": 12.058,
+          "end": 12.158
+        },
+        {
+          "text": "i",
+          "start": 12.218,
+          "end": 12.258
+        },
+        {
+          "text": "quartili.",
+          "start": 12.258,
+          "end": 12.718
+        }
+      ]
+    },
+    {
+      "start": 13.258,
+      "end": 16.359,
+      "text": "Attenzione, il box plot classico parte invece dai quartili,",
+      "words": [
+        {
+          "text": "Attenzione,",
+          "start": 13.258,
+          "end": 13.698
+        },
+        {
+          "text": "il",
+          "start": 13.858,
+          "end": 13.938
+        },
+        {
+          "text": "box",
+          "start": 14.018,
+          "end": 14.178
+        },
+        {
+          "text": "plot",
+          "start": 14.278,
+          "end": 14.458
+        },
+        {
+          "text": "classico",
+          "start": 14.518,
+          "end": 15.018
+        },
+        {
+          "text": "parte",
+          "start": 15.178,
+          "end": 15.378
+        },
+        {
+          "text": "invece",
+          "start": 15.418,
+          "end": 15.678
+        },
+        {
+          "text": "dai",
+          "start": 15.738,
+          "end": 15.879
+        },
+        {
+          "text": "quartili,",
+          "start": 15.919,
+          "end": 16.359
+        }
+      ]
+    },
+    {
+      "start": 16.419,
+      "end": 17.219,
+      "text": "non dalla mediana.",
+      "words": [
+        {
+          "text": "non",
+          "start": 16.419,
+          "end": 16.579
+        },
+        {
+          "text": "dalla",
+          "start": 16.619,
+          "end": 16.799
+        },
+        {
+          "text": "mediana.",
+          "start": 16.839,
+          "end": 17.219
+        }
+      ]
+    },
+    {
+      "start": 17.719,
+      "end": 18.819,
+      "text": "All'esame scrivi quale usi.",
+      "words": [
+        {
+          "text": "All'esame",
+          "start": 17.719,
+          "end": 18.059
+        },
+        {
+          "text": "scrivi",
+          "start": 18.119,
+          "end": 18.379
+        },
+        {
+          "text": "quale",
+          "start": 18.419,
+          "end": 18.599
+        },
+        {
+          "text": "usi.",
+          "start": 18.639,
+          "end": 18.819
+        }
+      ]
+    },
+    {
+      "start": 19.839,
+      "end": 23.179,
+      "text": "Con il MAD: la mediana delle distanze dalla mediana.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 19.839,
+          "end": 19.979
+        },
+        {
+          "text": "il",
+          "start": 19.999,
+          "end": 20.079
+        },
+        {
+          "text": "MAD:",
+          "start": 20.119,
+          "end": 20.339
+        },
+        {
+          "text": "la",
+          "start": 21.039,
+          "end": 21.099
+        },
+        {
+          "text": "mediana",
+          "start": 21.139,
+          "end": 21.539
+        },
+        {
+          "text": "delle",
+          "start": 21.699,
+          "end": 21.899
+        },
+        {
+          "text": "distanze",
+          "start": 21.919,
+          "end": 22.439
+        },
+        {
+          "text": "dalla",
+          "start": 22.579,
+          "end": 22.759
+        },
+        {
+          "text": "mediana.",
+          "start": 22.799,
+          "end": 23.179
+        }
+      ]
+    },
+    {
+      "start": 23.759,
+      "end": 26.079,
+      "text": "Qui vale due, e quarantadue è lontanissimo.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 23.759,
+          "end": 23.899
+        },
+        {
+          "text": "vale",
+          "start": 23.939,
+          "end": 24.099
+        },
+        {
+          "text": "due,",
+          "start": 24.159,
+          "end": 24.379
+        },
+        {
+          "text": "e",
+          "start": 24.619,
+          "end": 24.659
+        },
+        {
+          "text": "quarantadue",
+          "start": 24.719,
+          "end": 25.199
+        },
+        {
+          "text": "è",
+          "start": 25.299,
+          "end": 25.339
+        },
+        {
+          "text": "lontanissimo.",
+          "start": 25.419,
+          "end": 26.079
+        }
+      ]
+    },
+    {
+      "start": 27.139,
+      "end": 31.26,
+      "text": "Il test di Grubbs assume la gaussiana, prende il valore più estremo,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 27.139,
+          "end": 27.219
+        },
+        {
+          "text": "test",
+          "start": 27.259,
+          "end": 27.439
+        },
+        {
+          "text": "di",
+          "start": 27.519,
+          "end": 27.579
+        },
+        {
+          "text": "Grubbs",
+          "start": 27.619,
+          "end": 27.999
+        },
+        {
+          "text": "assume",
+          "start": 28.399,
+          "end": 28.679
+        },
+        {
+          "text": "la",
+          "start": 28.719,
+          "end": 28.779
+        },
+        {
+          "text": "gaussiana,",
+          "start": 28.839,
+          "end": 29.419
+        },
+        {
+          "text": "prende",
+          "start": 29.96,
+          "end": 30.18
+        },
+        {
+          "text": "il",
+          "start": 30.22,
+          "end": 30.28
+        },
+        {
+          "text": "valore",
+          "start": 30.3,
+          "end": 30.56
+        },
+        {
+          "text": "più",
+          "start": 30.6,
+          "end": 30.7
+        },
+        {
+          "text": "estremo,",
+          "start": 30.76,
+          "end": 31.26
+        }
+      ]
+    },
+    {
+      "start": 31.82,
+      "end": 34.48,
+      "text": "decide, lo toglie, e ricomincia.",
+      "words": [
+        {
+          "text": "decide,",
+          "start": 31.82,
+          "end": 32.26
+        },
+        {
+          "text": "lo",
+          "start": 32.94,
+          "end": 33.02
+        },
+        {
+          "text": "toglie,",
+          "start": 33.08,
+          "end": 33.48
+        },
+        {
+          "text": "e",
+          "start": 33.96,
+          "end": 34.0
+        },
+        {
+          "text": "ricomincia.",
+          "start": 34.04,
+          "end": 34.48
+        }
+      ]
+    },
+    {
+      "start": 35.28,
+      "end": 38.9,
+      "text": "Il quarantadue da solo sposta la media e gonfia la deviazione standard:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 35.28,
+          "end": 35.36
+        },
+        {
+          "text": "quarantadue",
+          "start": 35.4,
+          "end": 35.82
+        },
+        {
+          "text": "da",
+          "start": 35.84,
+          "end": 35.9
+        },
+        {
+          "text": "solo",
+          "start": 35.94,
+          "end": 36.14
+        },
+        {
+          "text": "sposta",
+          "start": 36.18,
+          "end": 36.48
+        },
+        {
+          "text": "la",
+          "start": 36.54,
+          "end": 36.58
+        },
+        {
+          "text": "media",
+          "start": 36.6,
+          "end": 36.9
+        },
+        {
+          "text": "e",
+          "start": 37.28,
+          "end": 37.32
+        },
+        {
+          "text": "gonfia",
+          "start": 37.4,
+          "end": 37.8
+        },
+        {
+          "text": "la",
+          "start": 37.9,
+          "end": 37.96
+        },
+        {
+          "text": "deviazione",
+          "start": 38.0,
+          "end": 38.4
+        },
+        {
+          "text": "standard:",
+          "start": 38.46,
+          "end": 38.9
+        }
+      ]
+    },
+    {
+      "start": 39.4,
+      "end": 40.94,
+      "text": "rovina il metro con cui lo misuri.",
+      "words": [
+        {
+          "text": "rovina",
+          "start": 39.4,
+          "end": 39.7
+        },
+        {
+          "text": "il",
+          "start": 39.76,
+          "end": 39.82
+        },
+        {
+          "text": "metro",
+          "start": 39.9,
+          "end": 40.22
+        },
+        {
+          "text": "con",
+          "start": 40.26,
+          "end": 40.36
+        },
+        {
+          "text": "cui",
+          "start": 40.42,
+          "end": 40.52
+        },
+        {
+          "text": "lo",
+          "start": 40.56,
+          "end": 40.6
+        },
+        {
+          "text": "misuri.",
+          "start": 40.64,
+          "end": 40.94
+        }
+      ]
+    },
+    {
+      "start": 41.64,
+      "end": 42.52,
+      "text": "La mediana non si muove.",
+      "words": [
+        {
+          "text": "La",
+          "start": 41.64,
+          "end": 41.7
+        },
+        {
+          "text": "mediana",
+          "start": 41.72,
+          "end": 42.0
+        },
+        {
+          "text": "non",
+          "start": 42.04,
+          "end": 42.12
+        },
+        {
+          "text": "si",
+          "start": 42.16,
+          "end": 42.22
+        },
+        {
+          "text": "muove.",
+          "start": 42.26,
+          "end": 42.52
+        }
+      ]
+    },
+    {
+      "start": 43.82,
+      "end": 47.621,
+      "text": "E un limite comune: se i dati stanno intorno a meno uno e a più",
+      "words": [
+        {
+          "text": "E",
+          "start": 43.82,
+          "end": 43.86
+        },
+        {
+          "text": "un",
+          "start": 44.041,
+          "end": 44.121
+        },
+        {
+          "text": "limite",
+          "start": 44.161,
+          "end": 44.421
+        },
+        {
+          "text": "comune:",
+          "start": 44.461,
+          "end": 44.821
+        },
+        {
+          "text": "se",
+          "start": 45.201,
+          "end": 45.261
+        },
+        {
+          "text": "i",
+          "start": 45.321,
+          "end": 45.361
+        },
+        {
+          "text": "dati",
+          "start": 45.361,
+          "end": 45.541
+        },
+        {
+          "text": "stanno",
+          "start": 45.581,
+          "end": 45.781
+        },
+        {
+          "text": "intorno",
+          "start": 45.821,
+          "end": 46.181
+        },
+        {
+          "text": "a",
+          "start": 46.241,
+          "end": 46.281
+        },
+        {
+          "text": "meno",
+          "start": 46.541,
+          "end": 46.761
+        },
+        {
+          "text": "uno",
+          "start": 46.901,
+          "end": 47.101
+        },
+        {
+          "text": "e",
+          "start": 47.301,
+          "end": 47.341
+        },
+        {
+          "text": "a",
+          "start": 47.401,
+          "end": 47.441
+        },
+        {
+          "text": "più",
+          "start": 47.481,
+          "end": 47.621
+        }
+      ]
+    },
+    {
+      "start": 47.781,
+      "end": 51.061,
+      "text": "uno, lo zero è stranissimo, ma non è estremo.",
+      "words": [
+        {
+          "text": "uno,",
+          "start": 47.781,
+          "end": 47.961
+        },
+        {
+          "text": "lo",
+          "start": 48.521,
+          "end": 48.601
+        },
+        {
+          "text": "zero",
+          "start": 48.681,
+          "end": 48.861
+        },
+        {
+          "text": "è",
+          "start": 48.901,
+          "end": 48.941
+        },
+        {
+          "text": "stranissimo,",
+          "start": 48.981,
+          "end": 49.641
+        },
+        {
+          "text": "ma",
+          "start": 50.121,
+          "end": 50.201
+        },
+        {
+          "text": "non",
+          "start": 50.281,
+          "end": 50.441
+        },
+        {
+          "text": "è",
+          "start": 50.481,
+          "end": 50.521
+        },
+        {
+          "text": "estremo.",
+          "start": 50.601,
+          "end": 51.061
+        }
+      ]
+    },
+    {
+      "start": 51.721,
+      "end": 53.021,
+      "text": "Nessuno di questi metodi lo vede.",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 51.721,
+          "end": 52.041
+        },
+        {
+          "text": "di",
+          "start": 52.061,
+          "end": 52.121
+        },
+        {
+          "text": "questi",
+          "start": 52.161,
+          "end": 52.381
+        },
+        {
+          "text": "metodi",
+          "start": 52.421,
+          "end": 52.681
+        },
+        {
+          "text": "lo",
+          "start": 52.721,
+          "end": 52.781
+        },
+        {
+          "text": "vede.",
+          "start": 52.801,
+          "end": 53.021
+        }
+      ]
+    }
+  ]
+}

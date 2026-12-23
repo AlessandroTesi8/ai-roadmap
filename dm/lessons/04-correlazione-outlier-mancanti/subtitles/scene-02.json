@@ -1,0 +1,718 @@
+{
+  "duration": 50.644,
+  "segments": [
+    {
+      "start": 0.177,
+      "end": 3.037,
+      "text": "La soluzione è dividere per le due deviazioni standard.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.177,
+          "end": 0.237
+        },
+        {
+          "text": "soluzione",
+          "start": 0.297,
+          "end": 0.777
+        },
+        {
+          "text": "è",
+          "start": 0.917,
+          "end": 0.9570000000000001
+        },
+        {
+          "text": "dividere",
+          "start": 1.017,
+          "end": 1.397
+        },
+        {
+          "text": "per",
+          "start": 1.437,
+          "end": 1.557
+        },
+        {
+          "text": "le",
+          "start": 1.637,
+          "end": 1.717
+        },
+        {
+          "text": "due",
+          "start": 1.797,
+          "end": 1.997
+        },
+        {
+          "text": "deviazioni",
+          "start": 2.057,
+          "end": 2.557
+        },
+        {
+          "text": "standard.",
+          "start": 2.597,
+          "end": 3.037
+        }
+      ]
+    },
+    {
+      "start": 3.817,
+      "end": 7.778,
+      "text": "Nasce il coefficiente di Pearson, che sta sempre fra meno uno e uno,",
+      "words": [
+        {
+          "text": "Nasce",
+          "start": 3.817,
+          "end": 4.138
+        },
+        {
+          "text": "il",
+          "start": 4.198,
+          "end": 4.238
+        },
+        {
+          "text": "coefficiente",
+          "start": 4.298,
+          "end": 4.898
+        },
+        {
+          "text": "di",
+          "start": 4.938,
+          "end": 4.998
+        },
+        {
+          "text": "Pearson,",
+          "start": 5.038,
+          "end": 5.438
+        },
+        {
+          "text": "che",
+          "start": 5.818,
+          "end": 5.898
+        },
+        {
+          "text": "sta",
+          "start": 5.958,
+          "end": 6.038
+        },
+        {
+          "text": "sempre",
+          "start": 6.138,
+          "end": 6.418
+        },
+        {
+          "text": "fra",
+          "start": 6.478,
+          "end": 6.598
+        },
+        {
+          "text": "meno",
+          "start": 6.678,
+          "end": 6.858
+        },
+        {
+          "text": "uno",
+          "start": 6.958,
+          "end": 7.138
+        },
+        {
+          "text": "e",
+          "start": 7.438,
+          "end": 7.478
+        },
+        {
+          "text": "uno,",
+          "start": 7.598,
+          "end": 7.778
+        }
+      ]
+    },
+    {
+      "start": 8.018,
+      "end": 9.038,
+      "text": "qualunque unità usi.",
+      "words": [
+        {
+          "text": "qualunque",
+          "start": 8.018,
+          "end": 8.458
+        },
+        {
+          "text": "unità",
+          "start": 8.518,
+          "end": 8.738
+        },
+        {
+          "text": "usi.",
+          "start": 8.838,
+          "end": 9.038
+        }
+      ]
+    },
+    {
+      "start": 9.778,
+      "end": 13.719,
+      "text": "Se vale uno o meno uno, i punti sono allineati alla perfezione.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 9.778,
+          "end": 9.858
+        },
+        {
+          "text": "vale",
+          "start": 9.918,
+          "end": 10.118
+        },
+        {
+          "text": "uno",
+          "start": 10.218,
+          "end": 10.398
+        },
+        {
+          "text": "o",
+          "start": 10.598,
+          "end": 10.638
+        },
+        {
+          "text": "meno",
+          "start": 10.718,
+          "end": 10.918
+        },
+        {
+          "text": "uno,",
+          "start": 11.038,
+          "end": 11.238
+        },
+        {
+          "text": "i",
+          "start": 11.619,
+          "end": 11.659
+        },
+        {
+          "text": "punti",
+          "start": 11.719,
+          "end": 11.999
+        },
+        {
+          "text": "sono",
+          "start": 12.059,
+          "end": 12.299
+        },
+        {
+          "text": "allineati",
+          "start": 12.359,
+          "end": 12.899
+        },
+        {
+          "text": "alla",
+          "start": 12.959,
+          "end": 13.079
+        },
+        {
+          "text": "perfezione.",
+          "start": 13.119,
+          "end": 13.719
+        }
+      ]
+    },
+    {
+      "start": 14.619,
+      "end": 18.439,
+      "text": "Con i nostri tre punti: due e mezzo diviso due virgola sessantacinque,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 14.619,
+          "end": 14.759
+        },
+        {
+          "text": "i",
+          "start": 14.799,
+          "end": 14.839
+        },
+        {
+          "text": "nostri",
+          "start": 14.879,
+          "end": 15.199
+        },
+        {
+          "text": "tre",
+          "start": 15.259,
+          "end": 15.339
+        },
+        {
+          "text": "punti:",
+          "start": 15.439,
+          "end": 15.759
+        },
+        {
+          "text": "due",
+          "start": 16.019,
+          "end": 16.159
+        },
+        {
+          "text": "e",
+          "start": 16.179,
+          "end": 16.219
+        },
+        {
+          "text": "mezzo",
+          "start": 16.259,
+          "end": 16.599
+        },
+        {
+          "text": "diviso",
+          "start": 16.639,
+          "end": 16.939
+        },
+        {
+          "text": "due",
+          "start": 17.079,
+          "end": 17.259
+        },
+        {
+          "text": "virgola",
+          "start": 17.299,
+          "end": 17.619
+        },
+        {
+          "text": "sessantacinque,",
+          "start": 17.659,
+          "end": 18.439
+        }
+      ]
+    },
+    {
+      "start": 18.82,
+      "end": 20.5,
+      "text": "circa zero virgola novantacinque.",
+      "words": [
+        {
+          "text": "circa",
+          "start": 18.82,
+          "end": 19.1
+        },
+        {
+          "text": "zero",
+          "start": 19.24,
+          "end": 19.44
+        },
+        {
+          "text": "virgola",
+          "start": 19.48,
+          "end": 19.8
+        },
+        {
+          "text": "novantacinque.",
+          "start": 19.84,
+          "end": 20.5
+        }
+      ]
+    },
+    {
+      "start": 21.08,
+      "end": 22.4,
+      "text": "Una relazione lineare forte.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 21.08,
+          "end": 21.22
+        },
+        {
+          "text": "relazione",
+          "start": 21.26,
+          "end": 21.66
+        },
+        {
+          "text": "lineare",
+          "start": 21.72,
+          "end": 22.04
+        },
+        {
+          "text": "forte.",
+          "start": 22.06,
+          "end": 22.4
+        }
+      ]
+    },
+    {
+      "start": 23.22,
+      "end": 25.72,
+      "text": "Ma attento alla parola lineare.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 23.22,
+          "end": 23.3
+        },
+        {
+          "text": "attento",
+          "start": 23.38,
+          "end": 23.96
+        },
+        {
+          "text": "alla",
+          "start": 24.16,
+          "end": 24.34
+        },
+        {
+          "text": "parola",
+          "start": 24.4,
+          "end": 24.74
+        },
+        {
+          "text": "lineare.",
+          "start": 25.08,
+          "end": 25.72
+        }
+      ]
+    },
+    {
+      "start": 26.481,
+      "end": 30.881,
+      "text": "Prendi x da meno due a due, e y uguale a x al quadrato.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 26.481,
+          "end": 26.841
+        },
+        {
+          "text": "x",
+          "start": 26.881,
+          "end": 26.921
+        },
+        {
+          "text": "da",
+          "start": 27.221,
+          "end": 27.281
+        },
+        {
+          "text": "meno",
+          "start": 27.341,
+          "end": 27.501
+        },
+        {
+          "text": "due",
+          "start": 27.561,
+          "end": 27.701
+        },
+        {
+          "text": "a",
+          "start": 27.761,
+          "end": 27.801
+        },
+        {
+          "text": "due,",
+          "start": 27.861,
+          "end": 28.661
+        },
+        {
+          "text": "e",
+          "start": 28.861,
+          "end": 28.901
+        },
+        {
+          "text": "y",
+          "start": 29.121,
+          "end": 29.161
+        },
+        {
+          "text": "uguale",
+          "start": 29.461,
+          "end": 29.821
+        },
+        {
+          "text": "a",
+          "start": 30.001,
+          "end": 30.041
+        },
+        {
+          "text": "x",
+          "start": 30.201,
+          "end": 30.241
+        },
+        {
+          "text": "al",
+          "start": 30.361,
+          "end": 30.441
+        },
+        {
+          "text": "quadrato.",
+          "start": 30.461,
+          "end": 30.881
+        }
+      ]
+    },
+    {
+      "start": 31.521,
+      "end": 35.922,
+      "text": "Conosci x, conosci y con certezza: eppure Pearson dà zero,",
+      "words": [
+        {
+          "text": "Conosci",
+          "start": 31.521,
+          "end": 31.901
+        },
+        {
+          "text": "x,",
+          "start": 31.961,
+          "end": 32.001
+        },
+        {
+          "text": "conosci",
+          "start": 32.401,
+          "end": 32.841
+        },
+        {
+          "text": "y",
+          "start": 33.081,
+          "end": 33.121
+        },
+        {
+          "text": "con",
+          "start": 33.302,
+          "end": 33.442
+        },
+        {
+          "text": "certezza:",
+          "start": 33.482,
+          "end": 33.962
+        },
+        {
+          "text": "eppure",
+          "start": 34.422,
+          "end": 34.802
+        },
+        {
+          "text": "Pearson",
+          "start": 34.842,
+          "end": 35.282
+        },
+        {
+          "text": "dà",
+          "start": 35.342,
+          "end": 35.422
+        },
+        {
+          "text": "zero,",
+          "start": 35.622,
+          "end": 35.922
+        }
+      ]
+    },
+    {
+      "start": 36.342,
+      "end": 38.682,
+      "text": "perché la metà che scende cancella la metà che sale.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 36.342,
+          "end": 36.582
+        },
+        {
+          "text": "la",
+          "start": 36.622,
+          "end": 36.682
+        },
+        {
+          "text": "metà",
+          "start": 36.722,
+          "end": 36.882
+        },
+        {
+          "text": "che",
+          "start": 36.922,
+          "end": 36.982
+        },
+        {
+          "text": "scende",
+          "start": 37.022,
+          "end": 37.362
+        },
+        {
+          "text": "cancella",
+          "start": 37.482,
+          "end": 37.922
+        },
+        {
+          "text": "la",
+          "start": 37.982,
+          "end": 38.022
+        },
+        {
+          "text": "metà",
+          "start": 38.042,
+          "end": 38.202
+        },
+        {
+          "text": "che",
+          "start": 38.262,
+          "end": 38.342
+        },
+        {
+          "text": "sale.",
+          "start": 38.422,
+          "end": 38.682
+        }
+      ]
+    },
+    {
+      "start": 39.422,
+      "end": 42.543,
+      "text": "Quindi correlazione zero non vuol dire indipendenza.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 39.422,
+          "end": 39.682
+        },
+        {
+          "text": "correlazione",
+          "start": 39.942,
+          "end": 40.603
+        },
+        {
+          "text": "zero",
+          "start": 40.703,
+          "end": 40.903
+        },
+        {
+          "text": "non",
+          "start": 41.003,
+          "end": 41.163
+        },
+        {
+          "text": "vuol",
+          "start": 41.243,
+          "end": 41.443
+        },
+        {
+          "text": "dire",
+          "start": 41.523,
+          "end": 41.783
+        },
+        {
+          "text": "indipendenza.",
+          "start": 41.843,
+          "end": 42.543
+        }
+      ]
+    },
+    {
+      "start": 43.423,
+      "end": 47.323,
+      "text": "In una slide del corso trovi scritto che con covarianza zero le due dimensioni sono",
+      "words": [
+        {
+          "text": "In",
+          "start": 43.423,
+          "end": 43.503
+        },
+        {
+          "text": "una",
+          "start": 43.543,
+          "end": 43.663
+        },
+        {
+          "text": "slide",
+          "start": 43.703,
+          "end": 43.983
+        },
+        {
+          "text": "del",
+          "start": 44.023,
+          "end": 44.123
+        },
+        {
+          "text": "corso",
+          "start": 44.163,
+          "end": 44.463
+        },
+        {
+          "text": "trovi",
+          "start": 44.523,
+          "end": 44.723
+        },
+        {
+          "text": "scritto",
+          "start": 44.763,
+          "end": 45.063
+        },
+        {
+          "text": "che",
+          "start": 45.123,
+          "end": 45.203
+        },
+        {
+          "text": "con",
+          "start": 45.283,
+          "end": 45.423
+        },
+        {
+          "text": "covarianza",
+          "start": 45.483,
+          "end": 46.003
+        },
+        {
+          "text": "zero",
+          "start": 46.103,
+          "end": 46.343
+        },
+        {
+          "text": "le",
+          "start": 46.383,
+          "end": 46.463
+        },
+        {
+          "text": "due",
+          "start": 46.503,
+          "end": 46.623
+        },
+        {
+          "text": "dimensioni",
+          "start": 46.643,
+          "end": 47.103
+        },
+        {
+          "text": "sono",
+          "start": 47.163,
+          "end": 47.323
+        }
+      ]
+    },
+    {
+      "start": 47.363,
+      "end": 50.144,
+      "text": "indipendenti: prendila come una semplificazione.",
+      "words": [
+        {
+          "text": "indipendenti:",
+          "start": 47.363,
+          "end": 47.944
+        },
+        {
+          "text": "prendila",
+          "start": 48.504,
+          "end": 48.904
+        },
+        {
+          "text": "come",
+          "start": 48.944,
+          "end": 49.104
+        },
+        {
+          "text": "una",
+          "start": 49.144,
+          "end": 49.264
+        },
+        {
+          "text": "semplificazione.",
+          "start": 49.304,
+          "end": 50.144
+        }
+      ]
+    }
+  ]
+}

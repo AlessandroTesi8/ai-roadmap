@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Regole e vicini</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Regole e vicini</h1><p>Lezioni 33 e 34 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · RIPPER passo passo</h2>
+<p class="lead">I dati dell'esercizio. Clic su una condizione per aggiungerla alla regola.</p>
+<div class="btns"><button id="r0">Regola da capo</button><button id="rn">Accetta la regola potata e passa alla prossima</button></div>
+<div id="rr"></div>
+<div class="row"><div class="col scroll"><b>Crescita</b><div id="rg"></div></div><div class="col scroll"><b>Potatura</b><div id="rp"></div></div><div class="col"><div class="calc" id="ro"></div></div></div>
+</section>
+<section class="card">
+<h2>2 · kNN sul piano</h2>
+<p class="lead">Trascina il punto nero. Lo sfondo mostra la classe che ogni zona riceverebbe.</p>
+<label class="ctl"><span class="n">k</span><input type="range" id="kk" min="1" max="15" value="3" step="2"><output id="kko"></output></label>
+<label class="ctl"><span class="n">Scala di x nella distanza</span><select id="kx"><option value="1">× 1</option><option value="10">× 10</option><option value="0.1">× 0.1</option></select></label>
+<div class="row"><div class="col"><canvas id="kcv" width="520" height="420"></canvas></div><div class="col"><div class="calc" id="ko"></div></div></div>
+</section>
+</main>
+<script>
+{
+  const mk = (s, p) => s.split(" ").map((r, i) => ({ id: p + (i + 1), A: "a" + r[0], B: "b" + r[1], C: "c" + r[2], y: r[3] })), G0 = mk("111+ 112+ 111+ 121- 122+ 211- 222- 212- 311+ 321-", "g"), P0 = mk("111+ 121+ 122+ 112- 211- 312+ 322-", "r");
+  let G, P, rule, done; const cov = (D, r) => D.filter((d) => r.every(([a, v]) => d[a] === v)), cnt = (D) => [D.filter((d) => d.y === "+").length, D.filter((d) => d.y === "-").length], txt = (r) => (r.length ? r.map(([a, v]) => `${a} = ${v}`).join(" ∧ ") : "{ }") + " → +", vv = (r) => { const [p, n] = cnt(cov(P, r)); return p + n ? (p - n) / (p + n) : -Infinity; };
+  const best = () => { let b = rule; for (let k = rule.length - 1; k > 0; k--) if (vv(rule.slice(0, k)) > vv(b)) b = rule.slice(0, k); return b; };
+  const draw = () => {
+    const cur = cov(G, rule), [p0, n0] = cnt(cur), base = p0 ? Math.log2(p0 / (p0 + n0)) : NaN, used = rule.map((r) => r[0]), ca = ["A", "B", "C"].filter((a) => !used.includes(a)).flatMap((a) => [...new Set(G0.map((d) => d[a]))].sort().map((v) => { const [p, n] = cnt(cov(cur, [[a, v]])); return { a, v, p, n, g: p ? p * (Math.log2(p / (p + n)) - base) : 0 }; })), M = Math.max(...ca.map((c) => c.g));
+    $("#rr").innerHTML = p0 && n0 ? ca.filter((c) => c.p + c.n).map((c) => `<button class="${c.g === M && M > 0 ? "on" : ""}" data-q="${c.a},${c.v}" style="margin:2px">${c.a} = ${c.v} · (${c.p}, ${c.n}) · ${f2(c.g, 3)}</button>`).join("") : `<p class="hint">${p0 ? "La regola è pura sui dati di crescita: adesso si pota." : "Non restano positivi da coprire: l'algoritmo si ferma. Default: −"}</p>`;
+    $$("#rr button").forEach((b) => (b.onclick = () => { rule.push(b.dataset.q.split(",")); draw(); }));
+    const T = (D) => { const c = new Set(cov(D, rule).map((d) => d.id)); return D.map((d) => [d.id, ...["A", "B", "C", "y"].map((k) => { const t = d[k] === "-" ? "−" : d[k]; return c.has(d.id) ? `<mark>${t}</mark>` : t; })]); }; table($("#rg"), ["", "A", "B", "C", "cl."], T(G)); table($("#rp"), ["", "A", "B", "C", "cl."], T(P));
+    $("#ro").innerHTML = `${done.length ? `trovate: ${done.map(txt).join("\n")}\n\n` : ""}regola: <b>${txt(rule)}</b>\ncopre (${p0}, ${n0}) nella crescita${p0 && n0 ? `\nbase log₂(${p0}/${p0 + n0}) = ${f2(base, 3)}` : ""}\n\npotatura, v = (p − n)/(p + n):\n${rule.map((_, i) => { const r = rule.slice(0, rule.length - i), [p, n] = cnt(cov(P, r)); return `${txt(r)}: (${p}, ${n}) → ${f2(vv(r))}${r.length === best().length ? "  <b>← tengo</b>" : ""}`; }).join("\n") || "aggiungi prima una condizione"}`;
+  };
+  const init = () => { G = G0; P = P0; rule = []; done = []; draw(); };
+  click("r0", init); click("rn", () => { if (!rule.length) return; const b = best(), o = (D) => { const c = cov(D, b); return D.filter((d) => !c.includes(d)); }; done.push(b); G = o(G); P = o(P); rule = []; draw(); }); init();
+}
+{
+  const R = seed(6), D = [[3, 3.2], [7, 6]].flatMap(([x, y], c) => Array.from({ length: 22 }, () => [x + gauss(R) * 1.5, y + gauss(R) * 1.4, c])), q = [[5, 4.8]]; let v;
+  const nn = (p, k, s) => D.map((d, i) => [Math.hypot(s * (d[0] - p[0]), d[1] - p[1]), i]).sort((a, b) => a[0] - b[0]).slice(0, k), cl = (n) => +(sum(n.map(([, i]) => D[i][2])) > n.length / 2);
+  const draw = () => {
+    const k = val("kk"), s = +val("kx"), n = nn(q[0], k, s); v = plot($("#kcv"), n.map(([, i]) => ({ pts: [q[0], D[i]], color: "#8a9097", w: 1.5 })), [0, 10, 0, 10]); const g = $("#kcv").getContext("2d"), w = 0.25; g.globalAlpha = 0.16; for (let x = 0; x < 10; x += w) for (let y = 0; y < 10; y += w) { g.fillStyle = PAL[cl(nn([x + w / 2, y + w / 2], k, s))]; g.fillRect(v.X(x), v.Y(y + w), v.X(w) - v.X(0) + 0.5, v.Y(0) - v.Y(w) + 0.5); } g.globalAlpha = 1;
+    D.forEach((d) => { g.fillStyle = PAL[d[2]]; g.beginPath(); g.arc(v.X(d[0]), v.Y(d[1]), 5, 0, 7); g.fill(); }); g.fillStyle = "#1f2328"; g.beginPath(); g.arc(v.X(q[0][0]), v.Y(q[0][1]), 8, 0, 7); g.fill();
+    const a = n.filter(([, i]) => !D[i][2]).length, W = (c) => sum(n.map(([d, i]) => (D[i][2] === c ? 1 / (d * d + 1e-9) : 0))); let e = 0; D.forEach((d) => (e += cl(nn(d, k, s)) !== d[2]));
+    $("#ko").innerHTML = `${k} vicini: ${a} blu, ${k - a} rossi → <b>${a > k - a ? "blu" : "rosso"}</b>\npesati con 1/d²: ${W(0) > W(1) ? "blu" : "rosso"}\nerrore sul training: ${e}/44${s !== 1 ? `\nLe differenze in x contano ${s > 1 ? "10 volte di più: i vicini stanno in una striscia verticale" : "10 volte di meno: i vicini stanno in una striscia orizzontale"}.` : ""}`;
+  };
+  on("kk kx", draw); drag($("#kcv"), () => ({ v, pts: q }), draw);
+}
+</script>
+</body></html>

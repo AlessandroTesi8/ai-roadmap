@@ -1,0 +1,839 @@
+{
+  "duration": 50.318,
+  "segments": [
+    {
+      "start": 0.851,
+      "end": 3.652,
+      "text": "Come si passa dalle terne alle quaterne senza provarle tutte?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 0.851,
+          "end": 0.991
+        },
+        {
+          "text": "si",
+          "start": 1.031,
+          "end": 1.111
+        },
+        {
+          "text": "passa",
+          "start": 1.151,
+          "end": 1.371
+        },
+        {
+          "text": "dalle",
+          "start": 1.411,
+          "end": 1.632
+        },
+        {
+          "text": "terne",
+          "start": 1.652,
+          "end": 1.952
+        },
+        {
+          "text": "alle",
+          "start": 1.992,
+          "end": 2.172
+        },
+        {
+          "text": "quaterne",
+          "start": 2.212,
+          "end": 2.652
+        },
+        {
+          "text": "senza",
+          "start": 2.712,
+          "end": 2.952
+        },
+        {
+          "text": "provarle",
+          "start": 2.992,
+          "end": 3.332
+        },
+        {
+          "text": "tutte?",
+          "start": 3.372,
+          "end": 3.652
+        }
+      ]
+    },
+    {
+      "start": 4.512,
+      "end": 6.452,
+      "text": "Scrivi gli item sempre nello stesso ordine.",
+      "words": [
+        {
+          "text": "Scrivi",
+          "start": 4.512,
+          "end": 4.812
+        },
+        {
+          "text": "gli",
+          "start": 4.852,
+          "end": 4.952
+        },
+        {
+          "text": "item",
+          "start": 5.092,
+          "end": 5.272
+        },
+        {
+          "text": "sempre",
+          "start": 5.352,
+          "end": 5.612
+        },
+        {
+          "text": "nello",
+          "start": 5.652,
+          "end": 5.812
+        },
+        {
+          "text": "stesso",
+          "start": 5.832,
+          "end": 6.052
+        },
+        {
+          "text": "ordine.",
+          "start": 6.152,
+          "end": 6.452
+        }
+      ]
+    },
+    {
+      "start": 7.112,
+      "end": 10.013,
+      "text": "Unisci due terne solo se hanno i primi due elementi uguali.",
+      "words": [
+        {
+          "text": "Unisci",
+          "start": 7.112,
+          "end": 7.452
+        },
+        {
+          "text": "due",
+          "start": 7.532,
+          "end": 7.692
+        },
+        {
+          "text": "terne",
+          "start": 7.732,
+          "end": 8.052
+        },
+        {
+          "text": "solo",
+          "start": 8.112,
+          "end": 8.292
+        },
+        {
+          "text": "se",
+          "start": 8.332,
+          "end": 8.392
+        },
+        {
+          "text": "hanno",
+          "start": 8.432,
+          "end": 8.612
+        },
+        {
+          "text": "i",
+          "start": 8.673,
+          "end": 8.713
+        },
+        {
+          "text": "primi",
+          "start": 8.773,
+          "end": 9.093
+        },
+        {
+          "text": "due",
+          "start": 9.173,
+          "end": 9.313
+        },
+        {
+          "text": "elementi",
+          "start": 9.353,
+          "end": 9.653
+        },
+        {
+          "text": "uguali.",
+          "start": 9.713,
+          "end": 10.013
+        }
+      ]
+    },
+    {
+      "start": 10.633,
+      "end": 13.553,
+      "text": "A B C e A B D diventano A B C D.",
+      "words": [
+        {
+          "text": "A",
+          "start": 10.633,
+          "end": 10.673
+        },
+        {
+          "text": "B",
+          "start": 10.733,
+          "end": 10.773
+        },
+        {
+          "text": "C",
+          "start": 10.913,
+          "end": 10.953
+        },
+        {
+          "text": "e",
+          "start": 11.213,
+          "end": 11.253
+        },
+        {
+          "text": "A",
+          "start": 11.453,
+          "end": 11.493
+        },
+        {
+          "text": "B",
+          "start": 11.573,
+          "end": 11.613
+        },
+        {
+          "text": "D",
+          "start": 11.773,
+          "end": 11.813
+        },
+        {
+          "text": "diventano",
+          "start": 12.273,
+          "end": 12.693
+        },
+        {
+          "text": "A",
+          "start": 12.953,
+          "end": 12.993
+        },
+        {
+          "text": "B",
+          "start": 13.093,
+          "end": 13.133
+        },
+        {
+          "text": "C",
+          "start": 13.273,
+          "end": 13.313
+        },
+        {
+          "text": "D.",
+          "start": 13.513,
+          "end": 13.553
+        }
+      ]
+    },
+    {
+      "start": 14.313,
+      "end": 16.274,
+      "text": "Poi controlli le quattro terne che contiene:",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 14.313,
+          "end": 14.473
+        },
+        {
+          "text": "controlli",
+          "start": 14.513,
+          "end": 14.893
+        },
+        {
+          "text": "le",
+          "start": 14.953,
+          "end": 15.013
+        },
+        {
+          "text": "quattro",
+          "start": 15.093,
+          "end": 15.433
+        },
+        {
+          "text": "terne",
+          "start": 15.473,
+          "end": 15.713
+        },
+        {
+          "text": "che",
+          "start": 15.753,
+          "end": 15.834
+        },
+        {
+          "text": "contiene:",
+          "start": 15.874,
+          "end": 16.274
+        }
+      ]
+    },
+    {
+      "start": 16.854,
+      "end": 18.454,
+      "text": "ci sono tutte, sopravvive.",
+      "words": [
+        {
+          "text": "ci",
+          "start": 16.854,
+          "end": 16.914
+        },
+        {
+          "text": "sono",
+          "start": 16.954,
+          "end": 17.114
+        },
+        {
+          "text": "tutte,",
+          "start": 17.154,
+          "end": 17.394
+        },
+        {
+          "text": "sopravvive.",
+          "start": 17.934,
+          "end": 18.454
+        }
+      ]
+    },
+    {
+      "start": 19.414,
+      "end": 22.134,
+      "text": "A B C più A B E dà A B C E,",
+      "words": [
+        {
+          "text": "A",
+          "start": 19.414,
+          "end": 19.454
+        },
+        {
+          "text": "B",
+          "start": 19.534,
+          "end": 19.574
+        },
+        {
+          "text": "C",
+          "start": 19.714,
+          "end": 19.754
+        },
+        {
+          "text": "più",
+          "start": 19.954,
+          "end": 20.094
+        },
+        {
+          "text": "A",
+          "start": 20.294,
+          "end": 20.334
+        },
+        {
+          "text": "B",
+          "start": 20.434,
+          "end": 20.474
+        },
+        {
+          "text": "E",
+          "start": 20.674,
+          "end": 20.714
+        },
+        {
+          "text": "dà",
+          "start": 20.974,
+          "end": 21.054
+        },
+        {
+          "text": "A",
+          "start": 21.354,
+          "end": 21.394
+        },
+        {
+          "text": "B",
+          "start": 21.514,
+          "end": 21.554
+        },
+        {
+          "text": "C",
+          "start": 21.734,
+          "end": 21.774
+        },
+        {
+          "text": "E,",
+          "start": 22.094,
+          "end": 22.134
+        }
+      ]
+    },
+    {
+      "start": 22.694,
+      "end": 24.855,
+      "text": "ma A C E non è frequente: potato.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 22.694,
+          "end": 22.754
+        },
+        {
+          "text": "A",
+          "start": 22.934,
+          "end": 22.974
+        },
+        {
+          "text": "C",
+          "start": 23.055,
+          "end": 23.095
+        },
+        {
+          "text": "E",
+          "start": 23.255,
+          "end": 23.295
+        },
+        {
+          "text": "non",
+          "start": 23.355,
+          "end": 23.475
+        },
+        {
+          "text": "è",
+          "start": 23.495,
+          "end": 23.535
+        },
+        {
+          "text": "frequente:",
+          "start": 23.575,
+          "end": 24.015
+        },
+        {
+          "text": "potato.",
+          "start": 24.455,
+          "end": 24.855
+        }
+      ]
+    },
+    {
+      "start": 25.775,
+      "end": 27.215,
+      "text": "Anche A B D E cade.",
+      "words": [
+        {
+          "text": "Anche",
+          "start": 25.775,
+          "end": 25.975
+        },
+        {
+          "text": "A",
+          "start": 26.235,
+          "end": 26.275
+        },
+        {
+          "text": "B",
+          "start": 26.375,
+          "end": 26.415
+        },
+        {
+          "text": "D",
+          "start": 26.555,
+          "end": 26.595
+        },
+        {
+          "text": "E",
+          "start": 26.795,
+          "end": 26.835
+        },
+        {
+          "text": "cade.",
+          "start": 26.935,
+          "end": 27.215
+        }
+      ]
+    },
+    {
+      "start": 28.155,
+      "end": 29.435,
+      "text": "E A B D con A C D?",
+      "words": [
+        {
+          "text": "E",
+          "start": 28.155,
+          "end": 28.195
+        },
+        {
+          "text": "A",
+          "start": 28.375,
+          "end": 28.415
+        },
+        {
+          "text": "B",
+          "start": 28.515,
+          "end": 28.555
+        },
+        {
+          "text": "D",
+          "start": 28.695,
+          "end": 28.735
+        },
+        {
+          "text": "con",
+          "start": 28.875,
+          "end": 29.055
+        },
+        {
+          "text": "A",
+          "start": 29.095,
+          "end": 29.135
+        },
+        {
+          "text": "C",
+          "start": 29.195,
+          "end": 29.235
+        },
+        {
+          "text": "D?",
+          "start": 29.395,
+          "end": 29.435
+        }
+      ]
+    },
+    {
+      "start": 30.216,
+      "end": 32.696,
+      "text": "Condividono solo la A, quindi non si uniscono.",
+      "words": [
+        {
+          "text": "Condividono",
+          "start": 30.216,
+          "end": 30.696
+        },
+        {
+          "text": "solo",
+          "start": 30.756,
+          "end": 30.936
+        },
+        {
+          "text": "la",
+          "start": 30.996,
+          "end": 31.116
+        },
+        {
+          "text": "A,",
+          "start": 31.136,
+          "end": 31.176
+        },
+        {
+          "text": "quindi",
+          "start": 31.596,
+          "end": 31.836
+        },
+        {
+          "text": "non",
+          "start": 31.916,
+          "end": 32.056
+        },
+        {
+          "text": "si",
+          "start": 32.116,
+          "end": 32.176
+        },
+        {
+          "text": "uniscono.",
+          "start": 32.236,
+          "end": 32.696
+        }
+      ]
+    },
+    {
+      "start": 33.316,
+      "end": 36.196,
+      "text": "Non perdi niente: se A B C D fosse buono,",
+      "words": [
+        {
+          "text": "Non",
+          "start": 33.316,
+          "end": 33.416
+        },
+        {
+          "text": "perdi",
+          "start": 33.436,
+          "end": 33.676
+        },
+        {
+          "text": "niente:",
+          "start": 33.716,
+          "end": 34.056
+        },
+        {
+          "text": "se",
+          "start": 34.616,
+          "end": 34.696
+        },
+        {
+          "text": "A",
+          "start": 34.856,
+          "end": 34.896
+        },
+        {
+          "text": "B",
+          "start": 34.976,
+          "end": 35.016
+        },
+        {
+          "text": "C",
+          "start": 35.136,
+          "end": 35.176
+        },
+        {
+          "text": "D",
+          "start": 35.356,
+          "end": 35.396
+        },
+        {
+          "text": "fosse",
+          "start": 35.536,
+          "end": 35.796
+        },
+        {
+          "text": "buono,",
+          "start": 35.856,
+          "end": 36.196
+        }
+      ]
+    },
+    {
+      "start": 36.456,
+      "end": 37.557,
+      "text": "uscirebbe da un'altra coppia.",
+      "words": [
+        {
+          "text": "uscirebbe",
+          "start": 36.456,
+          "end": 36.856
+        },
+        {
+          "text": "da",
+          "start": 36.896,
+          "end": 36.956
+        },
+        {
+          "text": "un'altra",
+          "start": 36.976,
+          "end": 37.236
+        },
+        {
+          "text": "coppia.",
+          "start": 37.276,
+          "end": 37.557
+        }
+      ]
+    },
+    {
+      "start": 38.137,
+      "end": 38.857,
+      "text": "Infatti è già uscito.",
+      "words": [
+        {
+          "text": "Infatti",
+          "start": 38.137,
+          "end": 38.397
+        },
+        {
+          "text": "è",
+          "start": 38.437,
+          "end": 38.477
+        },
+        {
+          "text": "già",
+          "start": 38.477,
+          "end": 38.557
+        },
+        {
+          "text": "uscito.",
+          "start": 38.577,
+          "end": 38.857
+        }
+      ]
+    },
+    {
+      "start": 39.977,
+      "end": 44.097,
+      "text": "C'è un secondo metodo, che incolla la coda del primo con la testa del secondo.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 39.977,
+          "end": 40.097
+        },
+        {
+          "text": "un",
+          "start": 40.137,
+          "end": 40.197
+        },
+        {
+          "text": "secondo",
+          "start": 40.257,
+          "end": 40.677
+        },
+        {
+          "text": "metodo,",
+          "start": 40.717,
+          "end": 41.057
+        },
+        {
+          "text": "che",
+          "start": 41.337,
+          "end": 41.457
+        },
+        {
+          "text": "incolla",
+          "start": 41.537,
+          "end": 41.977
+        },
+        {
+          "text": "la",
+          "start": 42.057,
+          "end": 42.097
+        },
+        {
+          "text": "coda",
+          "start": 42.177,
+          "end": 42.377
+        },
+        {
+          "text": "del",
+          "start": 42.417,
+          "end": 42.537
+        },
+        {
+          "text": "primo",
+          "start": 42.597,
+          "end": 42.877
+        },
+        {
+          "text": "con",
+          "start": 43.077,
+          "end": 43.177
+        },
+        {
+          "text": "la",
+          "start": 43.197,
+          "end": 43.257
+        },
+        {
+          "text": "testa",
+          "start": 43.297,
+          "end": 43.497
+        },
+        {
+          "text": "del",
+          "start": 43.537,
+          "end": 43.637
+        },
+        {
+          "text": "secondo.",
+          "start": 43.697,
+          "end": 44.097
+        }
+      ]
+    },
+    {
+      "start": 44.598,
+      "end": 47.498,
+      "text": "Genera altri candidati, ma dopo la potatura resta lo stesso.",
+      "words": [
+        {
+          "text": "Genera",
+          "start": 44.598,
+          "end": 44.878
+        },
+        {
+          "text": "altri",
+          "start": 44.978,
+          "end": 45.198
+        },
+        {
+          "text": "candidati,",
+          "start": 45.238,
+          "end": 45.698
+        },
+        {
+          "text": "ma",
+          "start": 46.038,
+          "end": 46.098
+        },
+        {
+          "text": "dopo",
+          "start": 46.138,
+          "end": 46.298
+        },
+        {
+          "text": "la",
+          "start": 46.338,
+          "end": 46.398
+        },
+        {
+          "text": "potatura",
+          "start": 46.418,
+          "end": 46.798
+        },
+        {
+          "text": "resta",
+          "start": 46.878,
+          "end": 47.078
+        },
+        {
+          "text": "lo",
+          "start": 47.118,
+          "end": 47.178
+        },
+        {
+          "text": "stesso.",
+          "start": 47.198,
+          "end": 47.498
+        }
+      ]
+    },
+    {
+      "start": 48.258,
+      "end": 49.818,
+      "text": "È l'idea che useremo per le sequenze.",
+      "words": [
+        {
+          "text": "È",
+          "start": 48.258,
+          "end": 48.298
+        },
+        {
+          "text": "l'idea",
+          "start": 48.338,
+          "end": 48.598
+        },
+        {
+          "text": "che",
+          "start": 48.678,
+          "end": 48.758
+        },
+        {
+          "text": "useremo",
+          "start": 48.818,
+          "end": 49.138
+        },
+        {
+          "text": "per",
+          "start": 49.178,
+          "end": 49.278
+        },
+        {
+          "text": "le",
+          "start": 49.318,
+          "end": 49.378
+        },
+        {
+          "text": "sequenze.",
+          "start": 49.418,
+          "end": 49.818
+        }
+      ]
+    }
+  ]
+}

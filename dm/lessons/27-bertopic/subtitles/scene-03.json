@@ -1,0 +1,779 @@
+{
+  "duration": 49.645,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 2.32,
+      "text": "DBSCAN aveva un solo raggio,",
+      "words": [
+        {
+          "text": "DBSCAN",
+          "start": 0.08,
+          "end": 0.78
+        },
+        {
+          "text": "aveva",
+          "start": 1.24,
+          "end": 1.46
+        },
+        {
+          "text": "un",
+          "start": 1.52,
+          "end": 1.6
+        },
+        {
+          "text": "solo",
+          "start": 1.7,
+          "end": 1.92
+        },
+        {
+          "text": "raggio,",
+          "start": 1.98,
+          "end": 2.32
+        }
+      ]
+    },
+    {
+      "start": 2.94,
+      "end": 4.881,
+      "text": "e andava in crisi con densità diverse.",
+      "words": [
+        {
+          "text": "e",
+          "start": 2.94,
+          "end": 2.98
+        },
+        {
+          "text": "andava",
+          "start": 3.06,
+          "end": 3.3
+        },
+        {
+          "text": "in",
+          "start": 3.36,
+          "end": 3.42
+        },
+        {
+          "text": "crisi",
+          "start": 3.46,
+          "end": 3.781
+        },
+        {
+          "text": "con",
+          "start": 3.841,
+          "end": 3.961
+        },
+        {
+          "text": "densità",
+          "start": 4.001,
+          "end": 4.361
+        },
+        {
+          "text": "diverse.",
+          "start": 4.421,
+          "end": 4.881
+        }
+      ]
+    },
+    {
+      "start": 5.861,
+      "end": 7.701,
+      "text": "HDBSCAN li prova tutti.",
+      "words": [
+        {
+          "text": "HDBSCAN",
+          "start": 5.861,
+          "end": 6.581
+        },
+        {
+          "text": "li",
+          "start": 7.041,
+          "end": 7.121
+        },
+        {
+          "text": "prova",
+          "start": 7.161,
+          "end": 7.361
+        },
+        {
+          "text": "tutti.",
+          "start": 7.401,
+          "end": 7.701
+        }
+      ]
+    },
+    {
+      "start": 8.581,
+      "end": 11.282,
+      "text": "Prima misura quanto è affollata la zona di ogni punto:",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 8.581,
+          "end": 8.781
+        },
+        {
+          "text": "misura",
+          "start": 8.981,
+          "end": 9.261
+        },
+        {
+          "text": "quanto",
+          "start": 9.361,
+          "end": 9.661
+        },
+        {
+          "text": "è",
+          "start": 9.681,
+          "end": 9.721
+        },
+        {
+          "text": "affollata",
+          "start": 9.761,
+          "end": 10.261
+        },
+        {
+          "text": "la",
+          "start": 10.321,
+          "end": 10.381
+        },
+        {
+          "text": "zona",
+          "start": 10.441,
+          "end": 10.621
+        },
+        {
+          "text": "di",
+          "start": 10.661,
+          "end": 10.721
+        },
+        {
+          "text": "ogni",
+          "start": 10.781,
+          "end": 10.921
+        },
+        {
+          "text": "punto:",
+          "start": 10.961,
+          "end": 11.282
+        }
+      ]
+    },
+    {
+      "start": 11.702,
+      "end": 13.522,
+      "text": "la distanza dal k-esimo vicino.",
+      "words": [
+        {
+          "text": "la",
+          "start": 11.702,
+          "end": 11.762
+        },
+        {
+          "text": "distanza",
+          "start": 11.802,
+          "end": 12.202
+        },
+        {
+          "text": "dal",
+          "start": 12.262,
+          "end": 12.422
+        },
+        {
+          "text": "k-esimo",
+          "start": 12.522,
+          "end": 13.122
+        },
+        {
+          "text": "vicino.",
+          "start": 13.162,
+          "end": 13.522
+        }
+      ]
+    },
+    {
+      "start": 14.222,
+      "end": 15.602,
+      "text": "Poi corregge le distanze:",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 14.222,
+          "end": 14.382
+        },
+        {
+          "text": "corregge",
+          "start": 14.442,
+          "end": 14.842
+        },
+        {
+          "text": "le",
+          "start": 14.882,
+          "end": 14.942
+        },
+        {
+          "text": "distanze:",
+          "start": 14.982,
+          "end": 15.602
+        }
+      ]
+    },
+    {
+      "start": 16.222,
+      "end": 18.883,
+      "text": "due punti sono vicini solo se sono vicini davvero,",
+      "words": [
+        {
+          "text": "due",
+          "start": 16.222,
+          "end": 16.342
+        },
+        {
+          "text": "punti",
+          "start": 16.362,
+          "end": 16.602
+        },
+        {
+          "text": "sono",
+          "start": 16.662,
+          "end": 16.822
+        },
+        {
+          "text": "vicini",
+          "start": 16.862,
+          "end": 17.182
+        },
+        {
+          "text": "solo",
+          "start": 17.302,
+          "end": 17.502
+        },
+        {
+          "text": "se",
+          "start": 17.582,
+          "end": 17.682
+        },
+        {
+          "text": "sono",
+          "start": 17.782,
+          "end": 17.962
+        },
+        {
+          "text": "vicini",
+          "start": 18.062,
+          "end": 18.442
+        },
+        {
+          "text": "davvero,",
+          "start": 18.483,
+          "end": 18.883
+        }
+      ]
+    },
+    {
+      "start": 19.443,
+      "end": 21.503,
+      "text": "e se stanno entrambi in una zona densa.",
+      "words": [
+        {
+          "text": "e",
+          "start": 19.443,
+          "end": 19.483
+        },
+        {
+          "text": "se",
+          "start": 19.523,
+          "end": 19.583
+        },
+        {
+          "text": "stanno",
+          "start": 19.623,
+          "end": 19.843
+        },
+        {
+          "text": "entrambi",
+          "start": 19.903,
+          "end": 20.423
+        },
+        {
+          "text": "in",
+          "start": 20.583,
+          "end": 20.663
+        },
+        {
+          "text": "una",
+          "start": 20.683,
+          "end": 20.823
+        },
+        {
+          "text": "zona",
+          "start": 20.903,
+          "end": 21.083
+        },
+        {
+          "text": "densa.",
+          "start": 21.123,
+          "end": 21.503
+        }
+      ]
+    },
+    {
+      "start": 22.243,
+      "end": 23.903,
+      "text": "Così i ponti di rumore si allungano.",
+      "words": [
+        {
+          "text": "Così",
+          "start": 22.243,
+          "end": 22.423
+        },
+        {
+          "text": "i",
+          "start": 22.563,
+          "end": 22.603
+        },
+        {
+          "text": "ponti",
+          "start": 22.643,
+          "end": 22.883
+        },
+        {
+          "text": "di",
+          "start": 22.923,
+          "end": 22.983
+        },
+        {
+          "text": "rumore",
+          "start": 23.043,
+          "end": 23.303
+        },
+        {
+          "text": "si",
+          "start": 23.343,
+          "end": 23.403
+        },
+        {
+          "text": "allungano.",
+          "start": 23.443,
+          "end": 23.903
+        }
+      ]
+    },
+    {
+      "start": 24.623,
+      "end": 29.144,
+      "text": "Su queste distanze costruisce l'albero minimo, e taglia gli archi dal più lungo.",
+      "words": [
+        {
+          "text": "Su",
+          "start": 24.623,
+          "end": 24.683
+        },
+        {
+          "text": "queste",
+          "start": 24.743,
+          "end": 24.963
+        },
+        {
+          "text": "distanze",
+          "start": 24.983,
+          "end": 25.563
+        },
+        {
+          "text": "costruisce",
+          "start": 25.723,
+          "end": 26.204
+        },
+        {
+          "text": "l'albero",
+          "start": 26.264,
+          "end": 26.624
+        },
+        {
+          "text": "minimo,",
+          "start": 26.664,
+          "end": 27.024
+        },
+        {
+          "text": "e",
+          "start": 27.284,
+          "end": 27.324
+        },
+        {
+          "text": "taglia",
+          "start": 27.504,
+          "end": 27.844
+        },
+        {
+          "text": "gli",
+          "start": 27.884,
+          "end": 28.024
+        },
+        {
+          "text": "archi",
+          "start": 28.064,
+          "end": 28.344
+        },
+        {
+          "text": "dal",
+          "start": 28.424,
+          "end": 28.564
+        },
+        {
+          "text": "più",
+          "start": 28.624,
+          "end": 28.724
+        },
+        {
+          "text": "lungo.",
+          "start": 28.844,
+          "end": 29.144
+        }
+      ]
+    },
+    {
+      "start": 29.844,
+      "end": 31.324,
+      "text": "È il single link che conosciamo.",
+      "words": [
+        {
+          "text": "È",
+          "start": 29.844,
+          "end": 29.884
+        },
+        {
+          "text": "il",
+          "start": 29.944,
+          "end": 30.004
+        },
+        {
+          "text": "single",
+          "start": 30.064,
+          "end": 30.344
+        },
+        {
+          "text": "link",
+          "start": 30.384,
+          "end": 30.604
+        },
+        {
+          "text": "che",
+          "start": 30.724,
+          "end": 30.804
+        },
+        {
+          "text": "conosciamo.",
+          "start": 30.844,
+          "end": 31.324
+        }
+      ]
+    },
+    {
+      "start": 32.624,
+      "end": 33.865,
+      "text": "Non ogni taglio conta.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 32.624,
+          "end": 32.784
+        },
+        {
+          "text": "ogni",
+          "start": 32.944,
+          "end": 33.144
+        },
+        {
+          "text": "taglio",
+          "start": 33.245,
+          "end": 33.505
+        },
+        {
+          "text": "conta.",
+          "start": 33.545,
+          "end": 33.865
+        }
+      ]
+    },
+    {
+      "start": 34.605,
+      "end": 37.905,
+      "text": "Se da venti punti se ne staccano due, non è nato un cluster:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 34.605,
+          "end": 34.685
+        },
+        {
+          "text": "da",
+          "start": 34.725,
+          "end": 34.785
+        },
+        {
+          "text": "venti",
+          "start": 34.825,
+          "end": 35.045
+        },
+        {
+          "text": "punti",
+          "start": 35.085,
+          "end": 35.325
+        },
+        {
+          "text": "se",
+          "start": 35.365,
+          "end": 35.425
+        },
+        {
+          "text": "ne",
+          "start": 35.465,
+          "end": 35.525
+        },
+        {
+          "text": "staccano",
+          "start": 35.565,
+          "end": 35.905
+        },
+        {
+          "text": "due,",
+          "start": 35.945,
+          "end": 36.165
+        },
+        {
+          "text": "non",
+          "start": 36.705,
+          "end": 36.825
+        },
+        {
+          "text": "è",
+          "start": 36.865,
+          "end": 36.905
+        },
+        {
+          "text": "nato",
+          "start": 36.985,
+          "end": 37.185
+        },
+        {
+          "text": "un",
+          "start": 37.225,
+          "end": 37.305
+        },
+        {
+          "text": "cluster:",
+          "start": 37.345,
+          "end": 37.905
+        }
+      ]
+    },
+    {
+      "start": 38.405,
+      "end": 39.865,
+      "text": "il gruppo ha solo perso due punti.",
+      "words": [
+        {
+          "text": "il",
+          "start": 38.405,
+          "end": 38.485
+        },
+        {
+          "text": "gruppo",
+          "start": 38.525,
+          "end": 38.765
+        },
+        {
+          "text": "ha",
+          "start": 38.785,
+          "end": 38.845
+        },
+        {
+          "text": "solo",
+          "start": 38.925,
+          "end": 39.085
+        },
+        {
+          "text": "perso",
+          "start": 39.105,
+          "end": 39.345
+        },
+        {
+          "text": "due",
+          "start": 39.405,
+          "end": 39.525
+        },
+        {
+          "text": "punti.",
+          "start": 39.545,
+          "end": 39.865
+        }
+      ]
+    },
+    {
+      "start": 40.746,
+      "end": 44.826,
+      "text": "Alla fine sceglie i rami che sopravvivono più a lungo mentre il raggio si stringe.",
+      "words": [
+        {
+          "text": "Alla",
+          "start": 40.746,
+          "end": 40.906
+        },
+        {
+          "text": "fine",
+          "start": 40.946,
+          "end": 41.166
+        },
+        {
+          "text": "sceglie",
+          "start": 41.306,
+          "end": 41.606
+        },
+        {
+          "text": "i",
+          "start": 41.646,
+          "end": 41.686
+        },
+        {
+          "text": "rami",
+          "start": 41.726,
+          "end": 41.906
+        },
+        {
+          "text": "che",
+          "start": 41.946,
+          "end": 42.026
+        },
+        {
+          "text": "sopravvivono",
+          "start": 42.086,
+          "end": 42.626
+        },
+        {
+          "text": "più",
+          "start": 42.706,
+          "end": 42.806
+        },
+        {
+          "text": "a",
+          "start": 42.866,
+          "end": 42.906
+        },
+        {
+          "text": "lungo",
+          "start": 43.006,
+          "end": 43.326
+        },
+        {
+          "text": "mentre",
+          "start": 43.466,
+          "end": 43.826
+        },
+        {
+          "text": "il",
+          "start": 43.866,
+          "end": 43.906
+        },
+        {
+          "text": "raggio",
+          "start": 43.966,
+          "end": 44.226
+        },
+        {
+          "text": "si",
+          "start": 44.286,
+          "end": 44.366
+        },
+        {
+          "text": "stringe.",
+          "start": 44.426,
+          "end": 44.826
+        }
+      ]
+    },
+    {
+      "start": 45.606,
+      "end": 47.106,
+      "text": "Il numero di cluster non lo devi dare,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 45.606,
+          "end": 45.686
+        },
+        {
+          "text": "numero",
+          "start": 45.726,
+          "end": 45.946
+        },
+        {
+          "text": "di",
+          "start": 45.966,
+          "end": 46.026
+        },
+        {
+          "text": "cluster",
+          "start": 46.066,
+          "end": 46.406
+        },
+        {
+          "text": "non",
+          "start": 46.486,
+          "end": 46.586
+        },
+        {
+          "text": "lo",
+          "start": 46.626,
+          "end": 46.686
+        },
+        {
+          "text": "devi",
+          "start": 46.706,
+          "end": 46.866
+        },
+        {
+          "text": "dare,",
+          "start": 46.906,
+          "end": 47.106
+        }
+      ]
+    },
+    {
+      "start": 47.666,
+      "end": 48.987,
+      "text": "e i punti fuori sono rumore.",
+      "words": [
+        {
+          "text": "e",
+          "start": 47.666,
+          "end": 47.706
+        },
+        {
+          "text": "i",
+          "start": 47.746,
+          "end": 47.786
+        },
+        {
+          "text": "punti",
+          "start": 47.806,
+          "end": 48.047
+        },
+        {
+          "text": "fuori",
+          "start": 48.087,
+          "end": 48.327
+        },
+        {
+          "text": "sono",
+          "start": 48.467,
+          "end": 48.647
+        },
+        {
+          "text": "rumore.",
+          "start": 48.687,
+          "end": 48.987
+        }
+      ]
+    }
+  ]
+}

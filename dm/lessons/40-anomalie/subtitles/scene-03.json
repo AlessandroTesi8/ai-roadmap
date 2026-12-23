@@ -1,0 +1,582 @@
+{
+  "duration": 40.365,
+  "segments": [
+    {
+      "start": 0.262,
+      "end": 3.842,
+      "text": "Secondo modo: niente distribuzioni, solo distanze.",
+      "words": [
+        {
+          "text": "Secondo",
+          "start": 0.262,
+          "end": 0.622
+        },
+        {
+          "text": "modo:",
+          "start": 0.682,
+          "end": 0.962
+        },
+        {
+          "text": "niente",
+          "start": 1.362,
+          "end": 1.782
+        },
+        {
+          "text": "distribuzioni,",
+          "start": 1.822,
+          "end": 2.602
+        },
+        {
+          "text": "solo",
+          "start": 2.902,
+          "end": 3.142
+        },
+        {
+          "text": "distanze.",
+          "start": 3.242,
+          "end": 3.842
+        }
+      ]
+    },
+    {
+      "start": 4.602,
+      "end": 6.603,
+      "text": "Un punto normale ha vicini vicini.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 4.602,
+          "end": 4.662
+        },
+        {
+          "text": "punto",
+          "start": 4.702,
+          "end": 4.923
+        },
+        {
+          "text": "normale",
+          "start": 4.983,
+          "end": 5.483
+        },
+        {
+          "text": "ha",
+          "start": 5.683,
+          "end": 5.743
+        },
+        {
+          "text": "vicini",
+          "start": 5.883,
+          "end": 6.203
+        },
+        {
+          "text": "vicini.",
+          "start": 6.243,
+          "end": 6.603
+        }
+      ]
+    },
+    {
+      "start": 7.203,
+      "end": 11.263,
+      "text": "Il punteggio è la distanza dal k-esimo vicino, oppure la media sui k.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 7.203,
+          "end": 7.283
+        },
+        {
+          "text": "punteggio",
+          "start": 7.323,
+          "end": 7.723
+        },
+        {
+          "text": "è",
+          "start": 7.783,
+          "end": 7.823
+        },
+        {
+          "text": "la",
+          "start": 7.863,
+          "end": 7.943
+        },
+        {
+          "text": "distanza",
+          "start": 8.003,
+          "end": 8.563
+        },
+        {
+          "text": "dal",
+          "start": 8.643,
+          "end": 8.783
+        },
+        {
+          "text": "k-esimo",
+          "start": 8.883,
+          "end": 9.663
+        },
+        {
+          "text": "vicino,",
+          "start": 9.723,
+          "end": 10.163
+        },
+        {
+          "text": "oppure",
+          "start": 10.303,
+          "end": 10.563
+        },
+        {
+          "text": "la",
+          "start": 10.683,
+          "end": 10.743
+        },
+        {
+          "text": "media",
+          "start": 10.783,
+          "end": 11.023
+        },
+        {
+          "text": "sui",
+          "start": 11.083,
+          "end": 11.203
+        },
+        {
+          "text": "k.",
+          "start": 11.223,
+          "end": 11.263
+        }
+      ]
+    },
+    {
+      "start": 12.403,
+      "end": 15.123,
+      "text": "Con k uguale a uno trovi un outlier solitario.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 12.403,
+          "end": 12.523
+        },
+        {
+          "text": "k",
+          "start": 12.563,
+          "end": 12.603
+        },
+        {
+          "text": "uguale",
+          "start": 12.823,
+          "end": 13.083
+        },
+        {
+          "text": "a",
+          "start": 13.123,
+          "end": 13.163
+        },
+        {
+          "text": "uno",
+          "start": 13.203,
+          "end": 13.363
+        },
+        {
+          "text": "trovi",
+          "start": 13.643,
+          "end": 13.863
+        },
+        {
+          "text": "un",
+          "start": 14.003,
+          "end": 14.063
+        },
+        {
+          "text": "outlier",
+          "start": 14.123,
+          "end": 14.563
+        },
+        {
+          "text": "solitario.",
+          "start": 14.623,
+          "end": 15.123
+        }
+      ]
+    },
+    {
+      "start": 15.543,
+      "end": 19.264,
+      "text": "Ma se sono in due, uno accanto all'altro, ognuno ha un vicino,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 15.543,
+          "end": 15.603
+        },
+        {
+          "text": "se",
+          "start": 15.663,
+          "end": 15.743
+        },
+        {
+          "text": "sono",
+          "start": 15.823,
+          "end": 15.983
+        },
+        {
+          "text": "in",
+          "start": 16.043,
+          "end": 16.143
+        },
+        {
+          "text": "due,",
+          "start": 16.243,
+          "end": 16.503
+        },
+        {
+          "text": "uno",
+          "start": 16.823,
+          "end": 16.923
+        },
+        {
+          "text": "accanto",
+          "start": 16.943,
+          "end": 17.223
+        },
+        {
+          "text": "all'altro,",
+          "start": 17.243,
+          "end": 17.683
+        },
+        {
+          "text": "ognuno",
+          "start": 18.123,
+          "end": 18.503
+        },
+        {
+          "text": "ha",
+          "start": 18.623,
+          "end": 18.683
+        },
+        {
+          "text": "un",
+          "start": 18.783,
+          "end": 18.844
+        },
+        {
+          "text": "vicino,",
+          "start": 18.884,
+          "end": 19.264
+        }
+      ]
+    },
+    {
+      "start": 19.784,
+      "end": 21.524,
+      "text": "e sfuggono: è il masking.",
+      "words": [
+        {
+          "text": "e",
+          "start": 19.784,
+          "end": 19.824
+        },
+        {
+          "text": "sfuggono:",
+          "start": 19.844,
+          "end": 20.284
+        },
+        {
+          "text": "è",
+          "start": 20.784,
+          "end": 20.824
+        },
+        {
+          "text": "il",
+          "start": 20.864,
+          "end": 20.924
+        },
+        {
+          "text": "masking.",
+          "start": 20.984,
+          "end": 21.524
+        }
+      ]
+    },
+    {
+      "start": 22.424,
+      "end": 25.744,
+      "text": "Se alzi k, un gruppetto piccolo ma normale viene accusato.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 22.424,
+          "end": 22.484
+        },
+        {
+          "text": "alzi",
+          "start": 22.524,
+          "end": 22.724
+        },
+        {
+          "text": "k,",
+          "start": 22.784,
+          "end": 22.824
+        },
+        {
+          "text": "un",
+          "start": 23.304,
+          "end": 23.364
+        },
+        {
+          "text": "gruppetto",
+          "start": 23.404,
+          "end": 23.764
+        },
+        {
+          "text": "piccolo",
+          "start": 23.844,
+          "end": 24.304
+        },
+        {
+          "text": "ma",
+          "start": 24.344,
+          "end": 24.404
+        },
+        {
+          "text": "normale",
+          "start": 24.484,
+          "end": 24.944
+        },
+        {
+          "text": "viene",
+          "start": 24.984,
+          "end": 25.164
+        },
+        {
+          "text": "accusato.",
+          "start": 25.204,
+          "end": 25.744
+        }
+      ]
+    },
+    {
+      "start": 26.524,
+      "end": 29.664,
+      "text": "E con densità diverse non c'è un valore che vada bene ovunque.",
+      "words": [
+        {
+          "text": "E",
+          "start": 26.524,
+          "end": 26.564
+        },
+        {
+          "text": "con",
+          "start": 26.644,
+          "end": 26.784
+        },
+        {
+          "text": "densità",
+          "start": 26.804,
+          "end": 27.124
+        },
+        {
+          "text": "diverse",
+          "start": 27.184,
+          "end": 27.724
+        },
+        {
+          "text": "non",
+          "start": 27.944,
+          "end": 28.084
+        },
+        {
+          "text": "c'è",
+          "start": 28.124,
+          "end": 28.244
+        },
+        {
+          "text": "un",
+          "start": 28.324,
+          "end": 28.404
+        },
+        {
+          "text": "valore",
+          "start": 28.464,
+          "end": 28.764
+        },
+        {
+          "text": "che",
+          "start": 28.784,
+          "end": 28.864
+        },
+        {
+          "text": "vada",
+          "start": 28.904,
+          "end": 29.044
+        },
+        {
+          "text": "bene",
+          "start": 29.084,
+          "end": 29.244
+        },
+        {
+          "text": "ovunque.",
+          "start": 29.264,
+          "end": 29.664
+        }
+      ]
+    },
+    {
+      "start": 30.624,
+      "end": 33.625,
+      "text": "Una variante conta quanti punti ci sono entro un raggio.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 30.624,
+          "end": 30.744
+        },
+        {
+          "text": "variante",
+          "start": 30.784,
+          "end": 31.244
+        },
+        {
+          "text": "conta",
+          "start": 31.324,
+          "end": 31.544
+        },
+        {
+          "text": "quanti",
+          "start": 31.644,
+          "end": 31.964
+        },
+        {
+          "text": "punti",
+          "start": 32.024,
+          "end": 32.264
+        },
+        {
+          "text": "ci",
+          "start": 32.324,
+          "end": 32.404
+        },
+        {
+          "text": "sono",
+          "start": 32.464,
+          "end": 32.684
+        },
+        {
+          "text": "entro",
+          "start": 32.844,
+          "end": 33.105
+        },
+        {
+          "text": "un",
+          "start": 33.165,
+          "end": 33.225
+        },
+        {
+          "text": "raggio.",
+          "start": 33.285,
+          "end": 33.625
+        }
+      ]
+    },
+    {
+      "start": 34.445,
+      "end": 37.705,
+      "text": "Il vantaggio è pratico: appena ne trovi abbastanza ti fermi,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 34.445,
+          "end": 34.525
+        },
+        {
+          "text": "vantaggio",
+          "start": 34.565,
+          "end": 34.925
+        },
+        {
+          "text": "è",
+          "start": 34.965,
+          "end": 35.005
+        },
+        {
+          "text": "pratico:",
+          "start": 35.025,
+          "end": 35.465
+        },
+        {
+          "text": "appena",
+          "start": 35.925,
+          "end": 36.185
+        },
+        {
+          "text": "ne",
+          "start": 36.225,
+          "end": 36.285
+        },
+        {
+          "text": "trovi",
+          "start": 36.325,
+          "end": 36.525
+        },
+        {
+          "text": "abbastanza",
+          "start": 36.585,
+          "end": 37.145
+        },
+        {
+          "text": "ti",
+          "start": 37.265,
+          "end": 37.345
+        },
+        {
+          "text": "fermi,",
+          "start": 37.385,
+          "end": 37.705
+        }
+      ]
+    },
+    {
+      "start": 38.145,
+      "end": 39.865,
+      "text": "e per i punti normali succede subito.",
+      "words": [
+        {
+          "text": "e",
+          "start": 38.145,
+          "end": 38.185
+        },
+        {
+          "text": "per",
+          "start": 38.225,
+          "end": 38.325
+        },
+        {
+          "text": "i",
+          "start": 38.345,
+          "end": 38.385
+        },
+        {
+          "text": "punti",
+          "start": 38.385,
+          "end": 38.605
+        },
+        {
+          "text": "normali",
+          "start": 38.665,
+          "end": 39.005
+        },
+        {
+          "text": "succede",
+          "start": 39.205,
+          "end": 39.505
+        },
+        {
+          "text": "subito.",
+          "start": 39.565,
+          "end": 39.865
+        }
+      ]
+    }
+  ]
+}

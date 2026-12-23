@@ -1,0 +1,814 @@
+{
+  "duration": 49.744,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 0.76,
+      "text": "Passo all'indietro.",
+      "words": [
+        {
+          "text": "Passo",
+          "start": 0.02,
+          "end": 0.22
+        },
+        {
+          "text": "all'indietro.",
+          "start": 0.24,
+          "end": 0.76
+        }
+      ]
+    },
+    {
+      "start": 1.42,
+      "end": 3.64,
+      "text": "L'errore è meno zero settantotto,",
+      "words": [
+        {
+          "text": "L'errore",
+          "start": 1.42,
+          "end": 1.9
+        },
+        {
+          "text": "è",
+          "start": 2.1,
+          "end": 2.14
+        },
+        {
+          "text": "meno",
+          "start": 2.32,
+          "end": 2.58
+        },
+        {
+          "text": "zero",
+          "start": 2.74,
+          "end": 2.94
+        },
+        {
+          "text": "settantotto,",
+          "start": 3.0,
+          "end": 3.64
+        }
+      ]
+    },
+    {
+      "start": 4.32,
+      "end": 8.261,
+      "text": "per la derivata: delta sette vale meno zero centotrentatré.",
+      "words": [
+        {
+          "text": "per",
+          "start": 4.32,
+          "end": 4.44
+        },
+        {
+          "text": "la",
+          "start": 4.48,
+          "end": 4.54
+        },
+        {
+          "text": "derivata:",
+          "start": 4.58,
+          "end": 5.06
+        },
+        {
+          "text": "delta",
+          "start": 5.54,
+          "end": 5.8
+        },
+        {
+          "text": "sette",
+          "start": 5.84,
+          "end": 6.101
+        },
+        {
+          "text": "vale",
+          "start": 6.141,
+          "end": 6.361
+        },
+        {
+          "text": "meno",
+          "start": 6.741,
+          "end": 7.001
+        },
+        {
+          "text": "zero",
+          "start": 7.141,
+          "end": 7.421
+        },
+        {
+          "text": "centotrentatré.",
+          "start": 7.541,
+          "end": 8.261
+        }
+      ]
+    },
+    {
+      "start": 9.041,
+      "end": 10.521,
+      "text": "Il segno meno dice: scendi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 9.041,
+          "end": 9.101
+        },
+        {
+          "text": "segno",
+          "start": 9.141,
+          "end": 9.361
+        },
+        {
+          "text": "meno",
+          "start": 9.401,
+          "end": 9.581
+        },
+        {
+          "text": "dice:",
+          "start": 9.621,
+          "end": 9.861
+        },
+        {
+          "text": "scendi.",
+          "start": 10.121,
+          "end": 10.521
+        }
+      ]
+    },
+    {
+      "start": 11.601,
+      "end": 15.181,
+      "text": "Per i nascosti: la loro derivata, per il delta di sette,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 11.601,
+          "end": 11.721
+        },
+        {
+          "text": "i",
+          "start": 11.741,
+          "end": 11.781
+        },
+        {
+          "text": "nascosti:",
+          "start": 11.821,
+          "end": 12.281
+        },
+        {
+          "text": "la",
+          "start": 13.001,
+          "end": 13.081
+        },
+        {
+          "text": "loro",
+          "start": 13.141,
+          "end": 13.321
+        },
+        {
+          "text": "derivata,",
+          "start": 13.361,
+          "end": 13.861
+        },
+        {
+          "text": "per",
+          "start": 14.141,
+          "end": 14.281
+        },
+        {
+          "text": "il",
+          "start": 14.321,
+          "end": 14.401
+        },
+        {
+          "text": "delta",
+          "start": 14.441,
+          "end": 14.681
+        },
+        {
+          "text": "di",
+          "start": 14.721,
+          "end": 14.781
+        },
+        {
+          "text": "sette,",
+          "start": 14.881,
+          "end": 15.181
+        }
+      ]
+    },
+    {
+      "start": 15.241,
+      "end": 15.841,
+      "text": "per un mezzo.",
+      "words": [
+        {
+          "text": "per",
+          "start": 15.241,
+          "end": 15.361
+        },
+        {
+          "text": "un",
+          "start": 15.401,
+          "end": 15.461
+        },
+        {
+          "text": "mezzo.",
+          "start": 15.521,
+          "end": 15.841
+        }
+      ]
+    },
+    {
+      "start": 16.461,
+      "end": 18.542,
+      "text": "Poco più di meno zero zero uno.",
+      "words": [
+        {
+          "text": "Poco",
+          "start": 16.461,
+          "end": 16.681
+        },
+        {
+          "text": "più",
+          "start": 16.721,
+          "end": 16.841
+        },
+        {
+          "text": "di",
+          "start": 16.921,
+          "end": 17.001
+        },
+        {
+          "text": "meno",
+          "start": 17.101,
+          "end": 17.361
+        },
+        {
+          "text": "zero",
+          "start": 17.561,
+          "end": 17.902
+        },
+        {
+          "text": "zero",
+          "start": 18.022,
+          "end": 18.282
+        },
+        {
+          "text": "uno.",
+          "start": 18.382,
+          "end": 18.542
+        }
+      ]
+    },
+    {
+      "start": 19.542,
+      "end": 20.222,
+      "text": "E ora i pesi.",
+      "words": [
+        {
+          "text": "E",
+          "start": 19.542,
+          "end": 19.582
+        },
+        {
+          "text": "ora",
+          "start": 19.642,
+          "end": 19.762
+        },
+        {
+          "text": "i",
+          "start": 19.902,
+          "end": 19.942
+        },
+        {
+          "text": "pesi.",
+          "start": 19.982,
+          "end": 20.222
+        }
+      ]
+    },
+    {
+      "start": 21.002,
+      "end": 23.202,
+      "text": "Quelli che arrivano al sette si correggono di un decimo.",
+      "words": [
+        {
+          "text": "Quelli",
+          "start": 21.002,
+          "end": 21.202
+        },
+        {
+          "text": "che",
+          "start": 21.222,
+          "end": 21.302
+        },
+        {
+          "text": "arrivano",
+          "start": 21.322,
+          "end": 21.582
+        },
+        {
+          "text": "al",
+          "start": 21.622,
+          "end": 21.682
+        },
+        {
+          "text": "sette",
+          "start": 21.742,
+          "end": 22.002
+        },
+        {
+          "text": "si",
+          "start": 22.082,
+          "end": 22.162
+        },
+        {
+          "text": "correggono",
+          "start": 22.202,
+          "end": 22.602
+        },
+        {
+          "text": "di",
+          "start": 22.642,
+          "end": 22.702
+        },
+        {
+          "text": "un",
+          "start": 22.722,
+          "end": 22.782
+        },
+        {
+          "text": "decimo.",
+          "start": 22.822,
+          "end": 23.202
+        }
+      ]
+    },
+    {
+      "start": 23.642,
+      "end": 25.942,
+      "text": "Il bias un po' di più, perché il suo ingresso è uno.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 23.642,
+          "end": 23.722
+        },
+        {
+          "text": "bias",
+          "start": 23.782,
+          "end": 24.042
+        },
+        {
+          "text": "un",
+          "start": 24.102,
+          "end": 24.162
+        },
+        {
+          "text": "po'",
+          "start": 24.182,
+          "end": 24.242
+        },
+        {
+          "text": "di",
+          "start": 24.302,
+          "end": 24.362
+        },
+        {
+          "text": "più,",
+          "start": 24.402,
+          "end": 24.522
+        },
+        {
+          "text": "perché",
+          "start": 24.802,
+          "end": 25.002
+        },
+        {
+          "text": "il",
+          "start": 25.022,
+          "end": 25.082
+        },
+        {
+          "text": "suo",
+          "start": 25.082,
+          "end": 25.182
+        },
+        {
+          "text": "ingresso",
+          "start": 25.202,
+          "end": 25.542
+        },
+        {
+          "text": "è",
+          "start": 25.642,
+          "end": 25.682
+        },
+        {
+          "text": "uno.",
+          "start": 25.782,
+          "end": 25.942
+        }
+      ]
+    },
+    {
+      "start": 26.722,
+      "end": 29.102,
+      "text": "Quelli dello strato nascosto si spostano appena.",
+      "words": [
+        {
+          "text": "Quelli",
+          "start": 26.722,
+          "end": 26.962
+        },
+        {
+          "text": "dello",
+          "start": 27.002,
+          "end": 27.182
+        },
+        {
+          "text": "strato",
+          "start": 27.222,
+          "end": 27.482
+        },
+        {
+          "text": "nascosto",
+          "start": 27.522,
+          "end": 27.962
+        },
+        {
+          "text": "si",
+          "start": 28.162,
+          "end": 28.242
+        },
+        {
+          "text": "spostano",
+          "start": 28.302,
+          "end": 28.722
+        },
+        {
+          "text": "appena.",
+          "start": 28.762,
+          "end": 29.102
+        }
+      ]
+    },
+    {
+      "start": 29.662,
+      "end": 33.483,
+      "text": "Ed è la cosa da notare: a ogni strato il segnale si moltiplica per una",
+      "words": [
+        {
+          "text": "Ed",
+          "start": 29.662,
+          "end": 29.742
+        },
+        {
+          "text": "è",
+          "start": 29.762,
+          "end": 29.802
+        },
+        {
+          "text": "la",
+          "start": 29.843,
+          "end": 29.903
+        },
+        {
+          "text": "cosa",
+          "start": 29.923,
+          "end": 30.103
+        },
+        {
+          "text": "da",
+          "start": 30.163,
+          "end": 30.223
+        },
+        {
+          "text": "notare:",
+          "start": 30.263,
+          "end": 30.623
+        },
+        {
+          "text": "a",
+          "start": 31.043,
+          "end": 31.083
+        },
+        {
+          "text": "ogni",
+          "start": 31.143,
+          "end": 31.323
+        },
+        {
+          "text": "strato",
+          "start": 31.403,
+          "end": 31.823
+        },
+        {
+          "text": "il",
+          "start": 31.983,
+          "end": 32.083
+        },
+        {
+          "text": "segnale",
+          "start": 32.123,
+          "end": 32.503
+        },
+        {
+          "text": "si",
+          "start": 32.543,
+          "end": 32.623
+        },
+        {
+          "text": "moltiplica",
+          "start": 32.663,
+          "end": 33.103
+        },
+        {
+          "text": "per",
+          "start": 33.183,
+          "end": 33.303
+        },
+        {
+          "text": "una",
+          "start": 33.343,
+          "end": 33.483
+        }
+      ]
+    },
+    {
+      "start": 33.563,
+      "end": 35.923,
+      "text": "derivata, che al massimo è un quarto.",
+      "words": [
+        {
+          "text": "derivata,",
+          "start": 33.563,
+          "end": 34.163
+        },
+        {
+          "text": "che",
+          "start": 34.563,
+          "end": 34.643
+        },
+        {
+          "text": "al",
+          "start": 34.663,
+          "end": 34.723
+        },
+        {
+          "text": "massimo",
+          "start": 34.763,
+          "end": 35.083
+        },
+        {
+          "text": "è",
+          "start": 35.203,
+          "end": 35.243
+        },
+        {
+          "text": "un",
+          "start": 35.383,
+          "end": 35.463
+        },
+        {
+          "text": "quarto.",
+          "start": 35.523,
+          "end": 35.923
+        }
+      ]
+    },
+    {
+      "start": 36.583,
+      "end": 37.903,
+      "text": "In una rete profonda svanisce.",
+      "words": [
+        {
+          "text": "In",
+          "start": 36.583,
+          "end": 36.643
+        },
+        {
+          "text": "una",
+          "start": 36.683,
+          "end": 36.783
+        },
+        {
+          "text": "rete",
+          "start": 36.823,
+          "end": 37.003
+        },
+        {
+          "text": "profonda",
+          "start": 37.043,
+          "end": 37.403
+        },
+        {
+          "text": "svanisce.",
+          "start": 37.443,
+          "end": 37.903
+        }
+      ]
+    },
+    {
+      "start": 38.483,
+      "end": 40.083,
+      "text": "È il problema per cui si usa la ReLU.",
+      "words": [
+        {
+          "text": "È",
+          "start": 38.483,
+          "end": 38.523
+        },
+        {
+          "text": "il",
+          "start": 38.583,
+          "end": 38.663
+        },
+        {
+          "text": "problema",
+          "start": 38.703,
+          "end": 39.043
+        },
+        {
+          "text": "per",
+          "start": 39.083,
+          "end": 39.203
+        },
+        {
+          "text": "cui",
+          "start": 39.223,
+          "end": 39.363
+        },
+        {
+          "text": "si",
+          "start": 39.403,
+          "end": 39.483
+        },
+        {
+          "text": "usa",
+          "start": 39.563,
+          "end": 39.683
+        },
+        {
+          "text": "la",
+          "start": 39.743,
+          "end": 39.803
+        },
+        {
+          "text": "ReLU.",
+          "start": 39.863,
+          "end": 40.083
+        }
+      ]
+    },
+    {
+      "start": 41.043,
+      "end": 44.104,
+      "text": "Se confronti con le slide, lì i numeri sono arrotondati a ogni passo,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 41.043,
+          "end": 41.123
+        },
+        {
+          "text": "confronti",
+          "start": 41.163,
+          "end": 41.523
+        },
+        {
+          "text": "con",
+          "start": 41.563,
+          "end": 41.663
+        },
+        {
+          "text": "le",
+          "start": 41.703,
+          "end": 41.763
+        },
+        {
+          "text": "slide,",
+          "start": 41.804,
+          "end": 42.144
+        },
+        {
+          "text": "lì",
+          "start": 42.224,
+          "end": 42.304
+        },
+        {
+          "text": "i",
+          "start": 42.344,
+          "end": 42.384
+        },
+        {
+          "text": "numeri",
+          "start": 42.404,
+          "end": 42.684
+        },
+        {
+          "text": "sono",
+          "start": 42.744,
+          "end": 42.904
+        },
+        {
+          "text": "arrotondati",
+          "start": 42.924,
+          "end": 43.404
+        },
+        {
+          "text": "a",
+          "start": 43.444,
+          "end": 43.484
+        },
+        {
+          "text": "ogni",
+          "start": 43.524,
+          "end": 43.684
+        },
+        {
+          "text": "passo,",
+          "start": 43.744,
+          "end": 44.104
+        }
+      ]
+    },
+    {
+      "start": 44.524,
+      "end": 49.244,
+      "text": "e in una compare meno zero undici al posto di meno zero zero undici.",
+      "words": [
+        {
+          "text": "e",
+          "start": 44.524,
+          "end": 44.564
+        },
+        {
+          "text": "in",
+          "start": 44.604,
+          "end": 44.664
+        },
+        {
+          "text": "una",
+          "start": 44.684,
+          "end": 44.824
+        },
+        {
+          "text": "compare",
+          "start": 44.964,
+          "end": 45.344
+        },
+        {
+          "text": "meno",
+          "start": 45.524,
+          "end": 45.764
+        },
+        {
+          "text": "zero",
+          "start": 45.904,
+          "end": 46.104
+        },
+        {
+          "text": "undici",
+          "start": 46.204,
+          "end": 46.584
+        },
+        {
+          "text": "al",
+          "start": 46.804,
+          "end": 46.884
+        },
+        {
+          "text": "posto",
+          "start": 46.924,
+          "end": 47.164
+        },
+        {
+          "text": "di",
+          "start": 47.204,
+          "end": 47.284
+        },
+        {
+          "text": "meno",
+          "start": 47.564,
+          "end": 47.804
+        },
+        {
+          "text": "zero",
+          "start": 47.984,
+          "end": 48.324
+        },
+        {
+          "text": "zero",
+          "start": 48.584,
+          "end": 48.804
+        },
+        {
+          "text": "undici.",
+          "start": 48.904,
+          "end": 49.244
+        }
+      ]
+    }
+  ]
+}

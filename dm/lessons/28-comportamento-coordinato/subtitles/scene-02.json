@@ -1,0 +1,640 @@
+{
+  "duration": 42.496,
+  "segments": [
+    {
+      "start": 0.694,
+      "end": 3.894,
+      "text": "Per descrivere un gruppo coordinato servono quattro manopole.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 0.694,
+          "end": 0.814
+        },
+        {
+          "text": "descrivere",
+          "start": 0.854,
+          "end": 1.274
+        },
+        {
+          "text": "un",
+          "start": 1.294,
+          "end": 1.354
+        },
+        {
+          "text": "gruppo",
+          "start": 1.394,
+          "end": 1.654
+        },
+        {
+          "text": "coordinato",
+          "start": 1.734,
+          "end": 2.414
+        },
+        {
+          "text": "servono",
+          "start": 2.694,
+          "end": 2.994
+        },
+        {
+          "text": "quattro",
+          "start": 3.234,
+          "end": 3.494
+        },
+        {
+          "text": "manopole.",
+          "start": 3.514,
+          "end": 3.894
+        }
+      ]
+    },
+    {
+      "start": 4.694,
+      "end": 5.354,
+      "text": "È autentico?",
+      "words": [
+        {
+          "text": "È",
+          "start": 4.694,
+          "end": 4.734
+        },
+        {
+          "text": "autentico?",
+          "start": 4.794,
+          "end": 5.354
+        }
+      ]
+    },
+    {
+      "start": 5.814,
+      "end": 7.374,
+      "text": "Persone vere, o account finti?",
+      "words": [
+        {
+          "text": "Persone",
+          "start": 5.814,
+          "end": 6.154
+        },
+        {
+          "text": "vere,",
+          "start": 6.194,
+          "end": 6.494
+        },
+        {
+          "text": "o",
+          "start": 6.714,
+          "end": 6.7540000000000004
+        },
+        {
+          "text": "account",
+          "start": 6.774,
+          "end": 7.054
+        },
+        {
+          "text": "finti?",
+          "start": 7.054,
+          "end": 7.374
+        }
+      ]
+    },
+    {
+      "start": 8.134,
+      "end": 8.814,
+      "text": "È dannoso?",
+      "words": [
+        {
+          "text": "È",
+          "start": 8.134,
+          "end": 8.174
+        },
+        {
+          "text": "dannoso?",
+          "start": 8.254,
+          "end": 8.814
+        }
+      ]
+    },
+    {
+      "start": 9.234,
+      "end": 12.474,
+      "text": "Qui attenzione, perché dipende dal punto di vista: per un regime,",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 9.234,
+          "end": 9.354
+        },
+        {
+          "text": "attenzione,",
+          "start": 9.474,
+          "end": 9.994
+        },
+        {
+          "text": "perché",
+          "start": 10.154,
+          "end": 10.354
+        },
+        {
+          "text": "dipende",
+          "start": 10.394,
+          "end": 10.654
+        },
+        {
+          "text": "dal",
+          "start": 10.694,
+          "end": 10.794
+        },
+        {
+          "text": "punto",
+          "start": 10.814,
+          "end": 11.014
+        },
+        {
+          "text": "di",
+          "start": 11.034,
+          "end": 11.094
+        },
+        {
+          "text": "vista:",
+          "start": 11.134,
+          "end": 11.454
+        },
+        {
+          "text": "per",
+          "start": 11.754,
+          "end": 11.874
+        },
+        {
+          "text": "un",
+          "start": 11.914,
+          "end": 11.994
+        },
+        {
+          "text": "regime,",
+          "start": 12.054,
+          "end": 12.474
+        }
+      ]
+    },
+    {
+      "start": 12.634,
+      "end": 14.194,
+      "text": "un dissidente è dannoso.",
+      "words": [
+        {
+          "text": "un",
+          "start": 12.634,
+          "end": 12.734
+        },
+        {
+          "text": "dissidente",
+          "start": 12.774,
+          "end": 13.394
+        },
+        {
+          "text": "è",
+          "start": 13.614,
+          "end": 13.654
+        },
+        {
+          "text": "dannoso.",
+          "start": 13.734,
+          "end": 14.194
+        }
+      ]
+    },
+    {
+      "start": 15.175,
+      "end": 15.875,
+      "text": "È orchestrato?",
+      "words": [
+        {
+          "text": "È",
+          "start": 15.175,
+          "end": 15.215
+        },
+        {
+          "text": "orchestrato?",
+          "start": 15.275,
+          "end": 15.875
+        }
+      ]
+    },
+    {
+      "start": 16.455,
+      "end": 20.275,
+      "text": "C'è una regia, un partito, un'agenzia, oppure è nato dal basso?",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 16.455,
+          "end": 16.555
+        },
+        {
+          "text": "una",
+          "start": 16.555,
+          "end": 16.655
+        },
+        {
+          "text": "regia,",
+          "start": 16.695,
+          "end": 17.075
+        },
+        {
+          "text": "un",
+          "start": 17.435,
+          "end": 17.515
+        },
+        {
+          "text": "partito,",
+          "start": 17.535,
+          "end": 18.035
+        },
+        {
+          "text": "un'agenzia,",
+          "start": 18.095,
+          "end": 18.735
+        },
+        {
+          "text": "oppure",
+          "start": 19.155,
+          "end": 19.435
+        },
+        {
+          "text": "è",
+          "start": 19.495,
+          "end": 19.535
+        },
+        {
+          "text": "nato",
+          "start": 19.575,
+          "end": 19.735
+        },
+        {
+          "text": "dal",
+          "start": 19.775,
+          "end": 19.895
+        },
+        {
+          "text": "basso?",
+          "start": 19.935,
+          "end": 20.275
+        }
+      ]
+    },
+    {
+      "start": 21.015,
+      "end": 21.875,
+      "text": "E cambia nel tempo?",
+      "words": [
+        {
+          "text": "E",
+          "start": 21.015,
+          "end": 21.055
+        },
+        {
+          "text": "cambia",
+          "start": 21.115,
+          "end": 21.395
+        },
+        {
+          "text": "nel",
+          "start": 21.435,
+          "end": 21.575
+        },
+        {
+          "text": "tempo?",
+          "start": 21.615,
+          "end": 21.875
+        }
+      ]
+    },
+    {
+      "start": 22.395,
+      "end": 25.855,
+      "text": "Le comunità perdono e guadagnano membri, come la nave di Teseo.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 22.395,
+          "end": 22.455
+        },
+        {
+          "text": "comunità",
+          "start": 22.475,
+          "end": 22.855
+        },
+        {
+          "text": "perdono",
+          "start": 23.255,
+          "end": 23.675
+        },
+        {
+          "text": "e",
+          "start": 23.735,
+          "end": 23.775
+        },
+        {
+          "text": "guadagnano",
+          "start": 23.775,
+          "end": 24.215
+        },
+        {
+          "text": "membri,",
+          "start": 24.255,
+          "end": 24.575
+        },
+        {
+          "text": "come",
+          "start": 24.955,
+          "end": 25.095
+        },
+        {
+          "text": "la",
+          "start": 25.135,
+          "end": 25.175
+        },
+        {
+          "text": "nave",
+          "start": 25.215,
+          "end": 25.375
+        },
+        {
+          "text": "di",
+          "start": 25.415,
+          "end": 25.475
+        },
+        {
+          "text": "Teseo.",
+          "start": 25.515,
+          "end": 25.855
+        }
+      ]
+    },
+    {
+      "start": 26.895,
+      "end": 30.216,
+      "text": "Un'operazione di troll pagati da uno stato sta tutta da una parte.",
+      "words": [
+        {
+          "text": "Un'operazione",
+          "start": 26.895,
+          "end": 27.395
+        },
+        {
+          "text": "di",
+          "start": 27.435,
+          "end": 27.515
+        },
+        {
+          "text": "troll",
+          "start": 27.555,
+          "end": 27.795
+        },
+        {
+          "text": "pagati",
+          "start": 27.875,
+          "end": 28.195
+        },
+        {
+          "text": "da",
+          "start": 28.235,
+          "end": 28.295
+        },
+        {
+          "text": "uno",
+          "start": 28.335,
+          "end": 28.455
+        },
+        {
+          "text": "stato",
+          "start": 28.515,
+          "end": 28.836
+        },
+        {
+          "text": "sta",
+          "start": 29.036,
+          "end": 29.136
+        },
+        {
+          "text": "tutta",
+          "start": 29.276,
+          "end": 29.596
+        },
+        {
+          "text": "da",
+          "start": 29.656,
+          "end": 29.696
+        },
+        {
+          "text": "una",
+          "start": 29.756,
+          "end": 29.836
+        },
+        {
+          "text": "parte.",
+          "start": 29.876,
+          "end": 30.216
+        }
+      ]
+    },
+    {
+      "start": 30.756,
+      "end": 32.536,
+      "text": "Un gruppo di attivisti sta dall'altra.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 30.756,
+          "end": 30.836
+        },
+        {
+          "text": "gruppo",
+          "start": 30.856,
+          "end": 31.096
+        },
+        {
+          "text": "di",
+          "start": 31.136,
+          "end": 31.176
+        },
+        {
+          "text": "attivisti",
+          "start": 31.216,
+          "end": 31.716
+        },
+        {
+          "text": "sta",
+          "start": 31.936,
+          "end": 32.036
+        },
+        {
+          "text": "dall'altra.",
+          "start": 32.096,
+          "end": 32.536
+        }
+      ]
+    },
+    {
+      "start": 33.136,
+      "end": 34.856,
+      "text": "In mezzo ci sono i casi difficili.",
+      "words": [
+        {
+          "text": "In",
+          "start": 33.136,
+          "end": 33.196
+        },
+        {
+          "text": "mezzo",
+          "start": 33.256,
+          "end": 33.536
+        },
+        {
+          "text": "ci",
+          "start": 33.796,
+          "end": 33.896
+        },
+        {
+          "text": "sono",
+          "start": 33.936,
+          "end": 34.056
+        },
+        {
+          "text": "i",
+          "start": 34.096,
+          "end": 34.136
+        },
+        {
+          "text": "casi",
+          "start": 34.136,
+          "end": 34.336
+        },
+        {
+          "text": "difficili.",
+          "start": 34.376,
+          "end": 34.856
+        }
+      ]
+    },
+    {
+      "start": 35.716,
+      "end": 38.096,
+      "text": "Un algoritmo può dirti che un gruppo è coordinato.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 35.716,
+          "end": 35.796
+        },
+        {
+          "text": "algoritmo",
+          "start": 35.836,
+          "end": 36.276
+        },
+        {
+          "text": "può",
+          "start": 36.396,
+          "end": 36.456
+        },
+        {
+          "text": "dirti",
+          "start": 36.516,
+          "end": 36.756
+        },
+        {
+          "text": "che",
+          "start": 36.796,
+          "end": 36.876
+        },
+        {
+          "text": "un",
+          "start": 36.896,
+          "end": 36.936
+        },
+        {
+          "text": "gruppo",
+          "start": 36.956,
+          "end": 37.196
+        },
+        {
+          "text": "è",
+          "start": 37.276,
+          "end": 37.316
+        },
+        {
+          "text": "coordinato.",
+          "start": 37.376,
+          "end": 38.096
+        }
+      ]
+    },
+    {
+      "start": 38.736,
+      "end": 41.996,
+      "text": "Se è un problema, è un'altra domanda, e non è solo tecnica.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 38.736,
+          "end": 38.816
+        },
+        {
+          "text": "è",
+          "start": 38.896,
+          "end": 38.936
+        },
+        {
+          "text": "un",
+          "start": 38.996,
+          "end": 39.076
+        },
+        {
+          "text": "problema,",
+          "start": 39.116,
+          "end": 39.656
+        },
+        {
+          "text": "è",
+          "start": 39.916,
+          "end": 39.956
+        },
+        {
+          "text": "un'altra",
+          "start": 39.996,
+          "end": 40.236
+        },
+        {
+          "text": "domanda,",
+          "start": 40.276,
+          "end": 40.616
+        },
+        {
+          "text": "e",
+          "start": 41.136,
+          "end": 41.176
+        },
+        {
+          "text": "non",
+          "start": 41.196,
+          "end": 41.316
+        },
+        {
+          "text": "è",
+          "start": 41.336,
+          "end": 41.376
+        },
+        {
+          "text": "solo",
+          "start": 41.436,
+          "end": 41.596
+        },
+        {
+          "text": "tecnica.",
+          "start": 41.616,
+          "end": 41.996
+        }
+      ]
+    }
+  ]
+}

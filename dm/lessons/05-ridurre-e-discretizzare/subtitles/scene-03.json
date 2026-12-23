@@ -1,0 +1,742 @@
+{
+  "duration": 45.423,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 1.06,
+      "text": "Che fare con i buchi?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 0.08,
+          "end": 0.16
+        },
+        {
+          "text": "fare",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "text": "con",
+          "start": 0.52,
+          "end": 0.64
+        },
+        {
+          "text": "i",
+          "start": 0.68,
+          "end": 0.7200000000000001
+        },
+        {
+          "text": "buchi?",
+          "start": 0.74,
+          "end": 1.06
+        }
+      ]
+    },
+    {
+      "start": 1.84,
+      "end": 4.78,
+      "text": "Puoi buttare via le righe, se sono poche e mancano a caso.",
+      "words": [
+        {
+          "text": "Puoi",
+          "start": 1.84,
+          "end": 1.98
+        },
+        {
+          "text": "buttare",
+          "start": 2.02,
+          "end": 2.36
+        },
+        {
+          "text": "via",
+          "start": 2.4,
+          "end": 2.52
+        },
+        {
+          "text": "le",
+          "start": 2.56,
+          "end": 2.62
+        },
+        {
+          "text": "righe,",
+          "start": 2.68,
+          "end": 2.94
+        },
+        {
+          "text": "se",
+          "start": 3.16,
+          "end": 3.24
+        },
+        {
+          "text": "sono",
+          "start": 3.3,
+          "end": 3.5
+        },
+        {
+          "text": "poche",
+          "start": 3.54,
+          "end": 3.86
+        },
+        {
+          "text": "e",
+          "start": 3.9,
+          "end": 3.94
+        },
+        {
+          "text": "mancano",
+          "start": 3.98,
+          "end": 4.34
+        },
+        {
+          "text": "a",
+          "start": 4.38,
+          "end": 4.42
+        },
+        {
+          "text": "caso.",
+          "start": 4.46,
+          "end": 4.78
+        }
+      ]
+    },
+    {
+      "start": 5.32,
+      "end": 6.08,
+      "text": "Oppure riempi.",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 5.32,
+          "end": 5.64
+        },
+        {
+          "text": "riempi.",
+          "start": 5.7,
+          "end": 6.08
+        }
+      ]
+    },
+    {
+      "start": 6.7,
+      "end": 9.941,
+      "text": "Il modo più comune è la media, o la moda per le categorie.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 6.7,
+          "end": 6.78
+        },
+        {
+          "text": "modo",
+          "start": 6.82,
+          "end": 7.02
+        },
+        {
+          "text": "più",
+          "start": 7.06,
+          "end": 7.161
+        },
+        {
+          "text": "comune",
+          "start": 7.221,
+          "end": 7.601
+        },
+        {
+          "text": "è",
+          "start": 7.761,
+          "end": 7.801
+        },
+        {
+          "text": "la",
+          "start": 7.841,
+          "end": 7.901
+        },
+        {
+          "text": "media,",
+          "start": 7.941,
+          "end": 8.281
+        },
+        {
+          "text": "o",
+          "start": 8.561,
+          "end": 8.601
+        },
+        {
+          "text": "la",
+          "start": 8.741,
+          "end": 8.821
+        },
+        {
+          "text": "moda",
+          "start": 8.861,
+          "end": 9.121
+        },
+        {
+          "text": "per",
+          "start": 9.161,
+          "end": 9.281
+        },
+        {
+          "text": "le",
+          "start": 9.321,
+          "end": 9.401
+        },
+        {
+          "text": "categorie.",
+          "start": 9.421,
+          "end": 9.941
+        }
+      ]
+    },
+    {
+      "start": 10.721,
+      "end": 12.241,
+      "text": "È facile, ma ha un prezzo.",
+      "words": [
+        {
+          "text": "È",
+          "start": 10.721,
+          "end": 10.761
+        },
+        {
+          "text": "facile,",
+          "start": 10.821,
+          "end": 11.221
+        },
+        {
+          "text": "ma",
+          "start": 11.481,
+          "end": 11.561
+        },
+        {
+          "text": "ha",
+          "start": 11.601,
+          "end": 11.661
+        },
+        {
+          "text": "un",
+          "start": 11.701,
+          "end": 11.761
+        },
+        {
+          "text": "prezzo.",
+          "start": 11.821,
+          "end": 12.241
+        }
+      ]
+    },
+    {
+      "start": 12.981,
+      "end": 15.621,
+      "text": "Tre valori: due, quattro, sei.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 12.981,
+          "end": 13.101
+        },
+        {
+          "text": "valori:",
+          "start": 13.161,
+          "end": 13.501
+        },
+        {
+          "text": "due,",
+          "start": 14.081,
+          "end": 14.321
+        },
+        {
+          "text": "quattro,",
+          "start": 14.661,
+          "end": 15.081
+        },
+        {
+          "text": "sei.",
+          "start": 15.421,
+          "end": 15.621
+        }
+      ]
+    },
+    {
+      "start": 16.341,
+      "end": 18.301,
+      "text": "Ne mancano due, e metto quattro.",
+      "words": [
+        {
+          "text": "Ne",
+          "start": 16.341,
+          "end": 16.401
+        },
+        {
+          "text": "mancano",
+          "start": 16.441,
+          "end": 16.801
+        },
+        {
+          "text": "due,",
+          "start": 16.901,
+          "end": 17.161
+        },
+        {
+          "text": "e",
+          "start": 17.401,
+          "end": 17.441
+        },
+        {
+          "text": "metto",
+          "start": 17.501,
+          "end": 17.741
+        },
+        {
+          "text": "quattro.",
+          "start": 17.921,
+          "end": 18.301
+        }
+      ]
+    },
+    {
+      "start": 18.781,
+      "end": 23.202,
+      "text": "La media non cambia, ma la varianza scende da due virgola sette a uno virgola",
+      "words": [
+        {
+          "text": "La",
+          "start": 18.781,
+          "end": 18.841
+        },
+        {
+          "text": "media",
+          "start": 18.881,
+          "end": 19.081
+        },
+        {
+          "text": "non",
+          "start": 19.121,
+          "end": 19.221
+        },
+        {
+          "text": "cambia,",
+          "start": 19.261,
+          "end": 19.601
+        },
+        {
+          "text": "ma",
+          "start": 20.041,
+          "end": 20.101
+        },
+        {
+          "text": "la",
+          "start": 20.201,
+          "end": 20.261
+        },
+        {
+          "text": "varianza",
+          "start": 20.281,
+          "end": 20.661
+        },
+        {
+          "text": "scende",
+          "start": 20.721,
+          "end": 21.061
+        },
+        {
+          "text": "da",
+          "start": 21.121,
+          "end": 21.201
+        },
+        {
+          "text": "due",
+          "start": 21.342,
+          "end": 21.522
+        },
+        {
+          "text": "virgola",
+          "start": 21.562,
+          "end": 21.922
+        },
+        {
+          "text": "sette",
+          "start": 21.982,
+          "end": 22.322
+        },
+        {
+          "text": "a",
+          "start": 22.502,
+          "end": 22.542
+        },
+        {
+          "text": "uno",
+          "start": 22.662,
+          "end": 22.842
+        },
+        {
+          "text": "virgola",
+          "start": 22.882,
+          "end": 23.202
+        }
+      ]
+    },
+    {
+      "start": 23.262,
+      "end": 23.462,
+      "text": "sei.",
+      "words": [
+        {
+          "text": "sei.",
+          "start": 23.262,
+          "end": 23.462
+        }
+      ]
+    },
+    {
+      "start": 24.202,
+      "end": 26.702,
+      "text": "Ho reso i dati più uniformi di quanto siano davvero.",
+      "words": [
+        {
+          "text": "Ho",
+          "start": 24.202,
+          "end": 24.262
+        },
+        {
+          "text": "reso",
+          "start": 24.362,
+          "end": 24.562
+        },
+        {
+          "text": "i",
+          "start": 24.602,
+          "end": 24.642
+        },
+        {
+          "text": "dati",
+          "start": 24.642,
+          "end": 24.882
+        },
+        {
+          "text": "più",
+          "start": 24.982,
+          "end": 25.102
+        },
+        {
+          "text": "uniformi",
+          "start": 25.182,
+          "end": 25.662
+        },
+        {
+          "text": "di",
+          "start": 25.702,
+          "end": 25.762
+        },
+        {
+          "text": "quanto",
+          "start": 25.802,
+          "end": 26.042
+        },
+        {
+          "text": "siano",
+          "start": 26.102,
+          "end": 26.322
+        },
+        {
+          "text": "davvero.",
+          "start": 26.362,
+          "end": 26.702
+        }
+      ]
+    },
+    {
+      "start": 27.602,
+      "end": 31.202,
+      "text": "Meglio pescare dalla distribuzione dei valori che ho: la forma si conserva.",
+      "words": [
+        {
+          "text": "Meglio",
+          "start": 27.602,
+          "end": 27.842
+        },
+        {
+          "text": "pescare",
+          "start": 27.922,
+          "end": 28.342
+        },
+        {
+          "text": "dalla",
+          "start": 28.402,
+          "end": 28.582
+        },
+        {
+          "text": "distribuzione",
+          "start": 28.622,
+          "end": 29.222
+        },
+        {
+          "text": "dei",
+          "start": 29.262,
+          "end": 29.362
+        },
+        {
+          "text": "valori",
+          "start": 29.382,
+          "end": 29.642
+        },
+        {
+          "text": "che",
+          "start": 29.682,
+          "end": 29.782
+        },
+        {
+          "text": "ho:",
+          "start": 29.802,
+          "end": 29.862
+        },
+        {
+          "text": "la",
+          "start": 30.242,
+          "end": 30.302
+        },
+        {
+          "text": "forma",
+          "start": 30.342,
+          "end": 30.542
+        },
+        {
+          "text": "si",
+          "start": 30.582,
+          "end": 30.662
+        },
+        {
+          "text": "conserva.",
+          "start": 30.702,
+          "end": 31.202
+        }
+      ]
+    },
+    {
+      "start": 32.042,
+      "end": 36.243,
+      "text": "O dividere in segmenti: per l'altezza mancante di un bambino uso la media dei bambini,",
+      "words": [
+        {
+          "text": "O",
+          "start": 32.042,
+          "end": 32.082
+        },
+        {
+          "text": "dividere",
+          "start": 32.162,
+          "end": 32.502
+        },
+        {
+          "text": "in",
+          "start": 32.522,
+          "end": 32.582
+        },
+        {
+          "text": "segmenti:",
+          "start": 32.622,
+          "end": 33.162
+        },
+        {
+          "text": "per",
+          "start": 33.522,
+          "end": 33.642
+        },
+        {
+          "text": "l'altezza",
+          "start": 33.662,
+          "end": 34.042
+        },
+        {
+          "text": "mancante",
+          "start": 34.082,
+          "end": 34.442
+        },
+        {
+          "text": "di",
+          "start": 34.482,
+          "end": 34.522
+        },
+        {
+          "text": "un",
+          "start": 34.542,
+          "end": 34.602
+        },
+        {
+          "text": "bambino",
+          "start": 34.622,
+          "end": 35.002
+        },
+        {
+          "text": "uso",
+          "start": 35.142,
+          "end": 35.302
+        },
+        {
+          "text": "la",
+          "start": 35.362,
+          "end": 35.422
+        },
+        {
+          "text": "media",
+          "start": 35.463,
+          "end": 35.683
+        },
+        {
+          "text": "dei",
+          "start": 35.723,
+          "end": 35.823
+        },
+        {
+          "text": "bambini,",
+          "start": 35.843,
+          "end": 36.243
+        }
+      ]
+    },
+    {
+      "start": 36.403,
+      "end": 37.163,
+      "text": "non quella di tutti.",
+      "words": [
+        {
+          "text": "non",
+          "start": 36.403,
+          "end": 36.543
+        },
+        {
+          "text": "quella",
+          "start": 36.563,
+          "end": 36.763
+        },
+        {
+          "text": "di",
+          "start": 36.783,
+          "end": 36.823
+        },
+        {
+          "text": "tutti.",
+          "start": 36.863,
+          "end": 37.163
+        }
+      ]
+    },
+    {
+      "start": 38.003,
+      "end": 40.643,
+      "text": "O costruire un modello che la preveda dagli altri attributi.",
+      "words": [
+        {
+          "text": "O",
+          "start": 38.003,
+          "end": 38.043
+        },
+        {
+          "text": "costruire",
+          "start": 38.123,
+          "end": 38.583
+        },
+        {
+          "text": "un",
+          "start": 38.623,
+          "end": 38.703
+        },
+        {
+          "text": "modello",
+          "start": 38.743,
+          "end": 39.123
+        },
+        {
+          "text": "che",
+          "start": 39.163,
+          "end": 39.243
+        },
+        {
+          "text": "la",
+          "start": 39.263,
+          "end": 39.323
+        },
+        {
+          "text": "preveda",
+          "start": 39.363,
+          "end": 39.683
+        },
+        {
+          "text": "dagli",
+          "start": 39.743,
+          "end": 39.923
+        },
+        {
+          "text": "altri",
+          "start": 39.963,
+          "end": 40.163
+        },
+        {
+          "text": "attributi.",
+          "start": 40.203,
+          "end": 40.643
+        }
+      ]
+    },
+    {
+      "start": 41.103,
+      "end": 43.523,
+      "text": "In ogni caso stai inventando dati ragionevoli.",
+      "words": [
+        {
+          "text": "In",
+          "start": 41.103,
+          "end": 41.183
+        },
+        {
+          "text": "ogni",
+          "start": 41.203,
+          "end": 41.363
+        },
+        {
+          "text": "caso",
+          "start": 41.423,
+          "end": 41.723
+        },
+        {
+          "text": "stai",
+          "start": 41.843,
+          "end": 41.983
+        },
+        {
+          "text": "inventando",
+          "start": 42.023,
+          "end": 42.603
+        },
+        {
+          "text": "dati",
+          "start": 42.683,
+          "end": 42.903
+        },
+        {
+          "text": "ragionevoli.",
+          "start": 42.983,
+          "end": 43.523
+        }
+      ]
+    },
+    {
+      "start": 43.903,
+      "end": 44.923,
+      "text": "Dichiaralo sempre.",
+      "words": [
+        {
+          "text": "Dichiaralo",
+          "start": 43.903,
+          "end": 44.423
+        },
+        {
+          "text": "sempre.",
+          "start": 44.563,
+          "end": 44.923
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,601 @@
+{
+  "duration": 43.076,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 0.62,
+      "text": "Tre storie.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 0.02,
+          "end": 0.12
+        },
+        {
+          "text": "storie.",
+          "start": 0.22,
+          "end": 0.62
+        }
+      ]
+    },
+    {
+      "start": 1.46,
+      "end": 4.561,
+      "text": "Latte e poi biscotti: magari li mangia insieme.",
+      "words": [
+        {
+          "text": "Latte",
+          "start": 1.46,
+          "end": 1.88
+        },
+        {
+          "text": "e",
+          "start": 2.08,
+          "end": 2.12
+        },
+        {
+          "text": "poi",
+          "start": 2.18,
+          "end": 2.3
+        },
+        {
+          "text": "biscotti:",
+          "start": 2.34,
+          "end": 2.96
+        },
+        {
+          "text": "magari",
+          "start": 3.46,
+          "end": 3.721
+        },
+        {
+          "text": "li",
+          "start": 3.761,
+          "end": 3.841
+        },
+        {
+          "text": "mangia",
+          "start": 3.861,
+          "end": 4.101
+        },
+        {
+          "text": "insieme.",
+          "start": 4.161,
+          "end": 4.561
+        }
+      ]
+    },
+    {
+      "start": 4.901,
+      "end": 7.481,
+      "text": "Ma se passano sei mesi, la spiegazione non regge.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 4.901,
+          "end": 4.941
+        },
+        {
+          "text": "se",
+          "start": 5.001,
+          "end": 5.081
+        },
+        {
+          "text": "passano",
+          "start": 5.141,
+          "end": 5.501
+        },
+        {
+          "text": "sei",
+          "start": 5.621,
+          "end": 5.801
+        },
+        {
+          "text": "mesi,",
+          "start": 5.861,
+          "end": 6.181
+        },
+        {
+          "text": "la",
+          "start": 6.341,
+          "end": 6.401
+        },
+        {
+          "text": "spiegazione",
+          "start": 6.441,
+          "end": 6.941
+        },
+        {
+          "text": "non",
+          "start": 6.981,
+          "end": 7.121
+        },
+        {
+          "text": "regge.",
+          "start": 7.161,
+          "end": 7.481
+        }
+      ]
+    },
+    {
+      "start": 8.401,
+      "end": 10.161,
+      "text": "Formaggio A e poi formaggio B:",
+      "words": [
+        {
+          "text": "Formaggio",
+          "start": 8.401,
+          "end": 8.881
+        },
+        {
+          "text": "A",
+          "start": 8.981,
+          "end": 9.021
+        },
+        {
+          "text": "e",
+          "start": 9.401,
+          "end": 9.441
+        },
+        {
+          "text": "poi",
+          "start": 9.481,
+          "end": 9.601
+        },
+        {
+          "text": "formaggio",
+          "start": 9.661,
+          "end": 10.061
+        },
+        {
+          "text": "B:",
+          "start": 10.121,
+          "end": 10.161
+        }
+      ]
+    },
+    {
+      "start": 10.822,
+      "end": 13.842,
+      "text": "forse il primo gli è piaciuto e ha provato l'altro della stessa marca.",
+      "words": [
+        {
+          "text": "forse",
+          "start": 10.822,
+          "end": 11.082
+        },
+        {
+          "text": "il",
+          "start": 11.122,
+          "end": 11.182
+        },
+        {
+          "text": "primo",
+          "start": 11.222,
+          "end": 11.422
+        },
+        {
+          "text": "gli",
+          "start": 11.462,
+          "end": 11.542
+        },
+        {
+          "text": "è",
+          "start": 11.582,
+          "end": 11.622
+        },
+        {
+          "text": "piaciuto",
+          "start": 11.662,
+          "end": 12.102
+        },
+        {
+          "text": "e",
+          "start": 12.182,
+          "end": 12.222
+        },
+        {
+          "text": "ha",
+          "start": 12.202,
+          "end": 12.282
+        },
+        {
+          "text": "provato",
+          "start": 12.342,
+          "end": 12.642
+        },
+        {
+          "text": "l'altro",
+          "start": 12.682,
+          "end": 12.982
+        },
+        {
+          "text": "della",
+          "start": 13.022,
+          "end": 13.182
+        },
+        {
+          "text": "stessa",
+          "start": 13.222,
+          "end": 13.462
+        },
+        {
+          "text": "marca.",
+          "start": 13.502,
+          "end": 13.842
+        }
+      ]
+    },
+    {
+      "start": 14.542,
+      "end": 19.203,
+      "text": "Se però passano venti minuti, è semplicemente tornato indietro perché se l'era scordato.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 14.542,
+          "end": 14.622
+        },
+        {
+          "text": "però",
+          "start": 14.662,
+          "end": 14.802
+        },
+        {
+          "text": "passano",
+          "start": 14.882,
+          "end": 15.222
+        },
+        {
+          "text": "venti",
+          "start": 15.302,
+          "end": 15.622
+        },
+        {
+          "text": "minuti,",
+          "start": 15.682,
+          "end": 16.102
+        },
+        {
+          "text": "è",
+          "start": 16.542,
+          "end": 16.582
+        },
+        {
+          "text": "semplicemente",
+          "start": 16.742,
+          "end": 17.323
+        },
+        {
+          "text": "tornato",
+          "start": 17.403,
+          "end": 17.723
+        },
+        {
+          "text": "indietro",
+          "start": 17.783,
+          "end": 18.163
+        },
+        {
+          "text": "perché",
+          "start": 18.203,
+          "end": 18.383
+        },
+        {
+          "text": "se",
+          "start": 18.443,
+          "end": 18.503
+        },
+        {
+          "text": "l'era",
+          "start": 18.523,
+          "end": 18.703
+        },
+        {
+          "text": "scordato.",
+          "start": 18.723,
+          "end": 19.203
+        }
+      ]
+    },
+    {
+      "start": 20.403,
+      "end": 23.543,
+      "text": "Computer, stampante, richiesta di riparazione:",
+      "words": [
+        {
+          "text": "Computer,",
+          "start": 20.403,
+          "end": 21.083
+        },
+        {
+          "text": "stampante,",
+          "start": 21.323,
+          "end": 22.023
+        },
+        {
+          "text": "richiesta",
+          "start": 22.263,
+          "end": 22.683
+        },
+        {
+          "text": "di",
+          "start": 22.743,
+          "end": 22.783
+        },
+        {
+          "text": "riparazione:",
+          "start": 22.823,
+          "end": 23.543
+        }
+      ]
+    },
+    {
+      "start": 24.264,
+      "end": 26.344,
+      "text": "è un buon segno o un cattivo segno?",
+      "words": [
+        {
+          "text": "è",
+          "start": 24.264,
+          "end": 24.304
+        },
+        {
+          "text": "un",
+          "start": 24.384,
+          "end": 24.464
+        },
+        {
+          "text": "buon",
+          "start": 24.504,
+          "end": 24.704
+        },
+        {
+          "text": "segno",
+          "start": 24.804,
+          "end": 25.144
+        },
+        {
+          "text": "o",
+          "start": 25.424,
+          "end": 25.464
+        },
+        {
+          "text": "un",
+          "start": 25.484,
+          "end": 25.564
+        },
+        {
+          "text": "cattivo",
+          "start": 25.604,
+          "end": 25.924
+        },
+        {
+          "text": "segno?",
+          "start": 26.024,
+          "end": 26.344
+        }
+      ]
+    },
+    {
+      "start": 27.204,
+      "end": 29.884,
+      "text": "Se succede in un mese, hai venduto roba scadente.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 27.204,
+          "end": 27.264
+        },
+        {
+          "text": "succede",
+          "start": 27.324,
+          "end": 27.624
+        },
+        {
+          "text": "in",
+          "start": 27.684,
+          "end": 27.764
+        },
+        {
+          "text": "un",
+          "start": 27.804,
+          "end": 27.884
+        },
+        {
+          "text": "mese,",
+          "start": 27.964,
+          "end": 28.304
+        },
+        {
+          "text": "hai",
+          "start": 28.624,
+          "end": 28.764
+        },
+        {
+          "text": "venduto",
+          "start": 28.824,
+          "end": 29.124
+        },
+        {
+          "text": "roba",
+          "start": 29.164,
+          "end": 29.344
+        },
+        {
+          "text": "scadente.",
+          "start": 29.384,
+          "end": 29.884
+        }
+      ]
+    },
+    {
+      "start": 30.224,
+      "end": 31.665,
+      "text": "In cinque anni, è la vita.",
+      "words": [
+        {
+          "text": "In",
+          "start": 30.224,
+          "end": 30.304
+        },
+        {
+          "text": "cinque",
+          "start": 30.344,
+          "end": 30.664
+        },
+        {
+          "text": "anni,",
+          "start": 30.744,
+          "end": 30.984
+        },
+        {
+          "text": "è",
+          "start": 31.265,
+          "end": 31.305
+        },
+        {
+          "text": "la",
+          "start": 31.345,
+          "end": 31.405
+        },
+        {
+          "text": "vita.",
+          "start": 31.445,
+          "end": 31.665
+        }
+      ]
+    },
+    {
+      "start": 32.625,
+      "end": 35.025,
+      "text": "L'ordine non basta, servono le distanze.",
+      "words": [
+        {
+          "text": "L'ordine",
+          "start": 32.625,
+          "end": 32.985
+        },
+        {
+          "text": "non",
+          "start": 33.105,
+          "end": 33.245
+        },
+        {
+          "text": "basta,",
+          "start": 33.325,
+          "end": 33.665
+        },
+        {
+          "text": "servono",
+          "start": 33.965,
+          "end": 34.305
+        },
+        {
+          "text": "le",
+          "start": 34.365,
+          "end": 34.445
+        },
+        {
+          "text": "distanze.",
+          "start": 34.485,
+          "end": 35.025
+        }
+      ]
+    },
+    {
+      "start": 35.685,
+      "end": 38.045,
+      "text": "Quindi mettiamo condizioni sulle istanze:",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 35.685,
+          "end": 35.905
+        },
+        {
+          "text": "mettiamo",
+          "start": 35.965,
+          "end": 36.245
+        },
+        {
+          "text": "condizioni",
+          "start": 36.305,
+          "end": 36.865
+        },
+        {
+          "text": "sulle",
+          "start": 36.965,
+          "end": 37.225
+        },
+        {
+          "text": "istanze:",
+          "start": 37.425,
+          "end": 38.045
+        }
+      ]
+    },
+    {
+      "start": 38.626,
+      "end": 42.246,
+      "text": "non troppo tardi, non troppo presto, non troppo lungo in tutto.",
+      "words": [
+        {
+          "text": "non",
+          "start": 38.626,
+          "end": 38.766
+        },
+        {
+          "text": "troppo",
+          "start": 38.806,
+          "end": 39.046
+        },
+        {
+          "text": "tardi,",
+          "start": 39.086,
+          "end": 39.486
+        },
+        {
+          "text": "non",
+          "start": 39.766,
+          "end": 39.926
+        },
+        {
+          "text": "troppo",
+          "start": 39.986,
+          "end": 40.266
+        },
+        {
+          "text": "presto,",
+          "start": 40.306,
+          "end": 40.746
+        },
+        {
+          "text": "non",
+          "start": 41.086,
+          "end": 41.226
+        },
+        {
+          "text": "troppo",
+          "start": 41.266,
+          "end": 41.526
+        },
+        {
+          "text": "lungo",
+          "start": 41.586,
+          "end": 41.806
+        },
+        {
+          "text": "in",
+          "start": 41.866,
+          "end": 41.926
+        },
+        {
+          "text": "tutto.",
+          "start": 41.946,
+          "end": 42.246
+        }
+      ]
+    }
+  ]
+}

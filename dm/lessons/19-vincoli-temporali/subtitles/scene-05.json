@@ -1,0 +1,804 @@
+{
+  "duration": 55.349,
+  "segments": [
+    {
+      "start": 0.686,
+      "end": 2.986,
+      "text": "La soluzione è potare con prudenza.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.686,
+          "end": 0.746
+        },
+        {
+          "text": "soluzione",
+          "start": 0.786,
+          "end": 1.266
+        },
+        {
+          "text": "è",
+          "start": 1.486,
+          "end": 1.526
+        },
+        {
+          "text": "potare",
+          "start": 1.766,
+          "end": 2.226
+        },
+        {
+          "text": "con",
+          "start": 2.266,
+          "end": 2.406
+        },
+        {
+          "text": "prudenza.",
+          "start": 2.446,
+          "end": 2.986
+        }
+      ]
+    },
+    {
+      "start": 3.526,
+      "end": 7.386,
+      "text": "Il problema nasce quando sparisce un elemento interno, perché si apre un salto.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 3.526,
+          "end": 3.606
+        },
+        {
+          "text": "problema",
+          "start": 3.626,
+          "end": 3.946
+        },
+        {
+          "text": "nasce",
+          "start": 3.986,
+          "end": 4.206
+        },
+        {
+          "text": "quando",
+          "start": 4.246,
+          "end": 4.466
+        },
+        {
+          "text": "sparisce",
+          "start": 4.486,
+          "end": 4.846
+        },
+        {
+          "text": "un",
+          "start": 4.886,
+          "end": 4.966
+        },
+        {
+          "text": "elemento",
+          "start": 5.006,
+          "end": 5.386
+        },
+        {
+          "text": "interno,",
+          "start": 5.466,
+          "end": 6.066
+        },
+        {
+          "text": "perché",
+          "start": 6.406,
+          "end": 6.626
+        },
+        {
+          "text": "si",
+          "start": 6.666,
+          "end": 6.726
+        },
+        {
+          "text": "apre",
+          "start": 6.786,
+          "end": 6.926
+        },
+        {
+          "text": "un",
+          "start": 6.966,
+          "end": 7.026
+        },
+        {
+          "text": "salto.",
+          "start": 7.066,
+          "end": 7.386
+        }
+      ]
+    },
+    {
+      "start": 7.966,
+      "end": 10.906,
+      "text": "Allora consideriamo solo le sottosequenze contigue:",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 7.966,
+          "end": 8.266
+        },
+        {
+          "text": "consideriamo",
+          "start": 8.446,
+          "end": 9.006
+        },
+        {
+          "text": "solo",
+          "start": 9.106,
+          "end": 9.306
+        },
+        {
+          "text": "le",
+          "start": 9.366,
+          "end": 9.426
+        },
+        {
+          "text": "sottosequenze",
+          "start": 9.486,
+          "end": 10.186
+        },
+        {
+          "text": "contigue:",
+          "start": 10.306,
+          "end": 10.906
+        }
+      ]
+    },
+    {
+      "start": 11.466,
+      "end": 12.967,
+      "text": "quelle che non aprono salti.",
+      "words": [
+        {
+          "text": "quelle",
+          "start": 11.466,
+          "end": 11.726
+        },
+        {
+          "text": "che",
+          "start": 11.786,
+          "end": 11.886
+        },
+        {
+          "text": "non",
+          "start": 12.006,
+          "end": 12.186
+        },
+        {
+          "text": "aprono",
+          "start": 12.246,
+          "end": 12.566
+        },
+        {
+          "text": "salti.",
+          "start": 12.626,
+          "end": 12.967
+        }
+      ]
+    },
+    {
+      "start": 13.487,
+      "end": 16.487,
+      "text": "Puoi togliere un evento dal primo o dall'ultimo elemento,",
+      "words": [
+        {
+          "text": "Puoi",
+          "start": 13.487,
+          "end": 13.607
+        },
+        {
+          "text": "togliere",
+          "start": 13.647,
+          "end": 13.967
+        },
+        {
+          "text": "un",
+          "start": 14.007,
+          "end": 14.087
+        },
+        {
+          "text": "evento",
+          "start": 14.107,
+          "end": 14.467
+        },
+        {
+          "text": "dal",
+          "start": 14.587,
+          "end": 14.747
+        },
+        {
+          "text": "primo",
+          "start": 14.847,
+          "end": 15.227
+        },
+        {
+          "text": "o",
+          "start": 15.467,
+          "end": 15.507
+        },
+        {
+          "text": "dall'ultimo",
+          "start": 15.587,
+          "end": 16.047
+        },
+        {
+          "text": "elemento,",
+          "start": 16.087,
+          "end": 16.487
+        }
+      ]
+    },
+    {
+      "start": 16.967,
+      "end": 19.027,
+      "text": "oppure da un elemento che ne ha almeno due,",
+      "words": [
+        {
+          "text": "oppure",
+          "start": 16.967,
+          "end": 17.267
+        },
+        {
+          "text": "da",
+          "start": 17.307,
+          "end": 17.347
+        },
+        {
+          "text": "un",
+          "start": 17.407,
+          "end": 17.467
+        },
+        {
+          "text": "elemento",
+          "start": 17.507,
+          "end": 17.847
+        },
+        {
+          "text": "che",
+          "start": 17.887,
+          "end": 17.987
+        },
+        {
+          "text": "ne",
+          "start": 18.007,
+          "end": 18.087
+        },
+        {
+          "text": "ha",
+          "start": 18.107,
+          "end": 18.167
+        },
+        {
+          "text": "almeno",
+          "start": 18.367,
+          "end": 18.747
+        },
+        {
+          "text": "due,",
+          "start": 18.807,
+          "end": 19.027
+        }
+      ]
+    },
+    {
+      "start": 19.327,
+      "end": 21.327,
+      "text": "perché l'elemento resta al suo posto.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 19.327,
+          "end": 19.587
+        },
+        {
+          "text": "l'elemento",
+          "start": 19.687,
+          "end": 20.247
+        },
+        {
+          "text": "resta",
+          "start": 20.367,
+          "end": 20.627
+        },
+        {
+          "text": "al",
+          "start": 20.667,
+          "end": 20.747
+        },
+        {
+          "text": "suo",
+          "start": 20.787,
+          "end": 20.947
+        },
+        {
+          "text": "posto.",
+          "start": 20.987,
+          "end": 21.327
+        }
+      ]
+    },
+    {
+      "start": 22.067,
+      "end": 24.307,
+      "text": "Da uno e due-tre,",
+      "words": [
+        {
+          "text": "Da",
+          "start": 22.067,
+          "end": 22.167
+        },
+        {
+          "text": "uno",
+          "start": 22.527,
+          "end": 22.727
+        },
+        {
+          "text": "e",
+          "start": 23.147,
+          "end": 23.187
+        },
+        {
+          "text": "due-tre,",
+          "start": 23.747,
+          "end": 24.307
+        }
+      ]
+    },
+    {
+      "start": 25.007,
+      "end": 26.187,
+      "text": "togliere il tre va bene.",
+      "words": [
+        {
+          "text": "togliere",
+          "start": 25.007,
+          "end": 25.367
+        },
+        {
+          "text": "il",
+          "start": 25.407,
+          "end": 25.467
+        },
+        {
+          "text": "tre",
+          "start": 25.527,
+          "end": 25.667
+        },
+        {
+          "text": "va",
+          "start": 25.867,
+          "end": 25.927
+        },
+        {
+          "text": "bene.",
+          "start": 25.967,
+          "end": 26.187
+        }
+      ]
+    },
+    {
+      "start": 26.967,
+      "end": 32.108,
+      "text": "Da uno, tre, due, togliere il tre no: il posto di mezzo sparisce.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 26.967,
+          "end": 27.067
+        },
+        {
+          "text": "uno,",
+          "start": 27.527,
+          "end": 27.767
+        },
+        {
+          "text": "tre,",
+          "start": 28.208,
+          "end": 28.408
+        },
+        {
+          "text": "due,",
+          "start": 28.868,
+          "end": 29.168
+        },
+        {
+          "text": "togliere",
+          "start": 29.648,
+          "end": 29.948
+        },
+        {
+          "text": "il",
+          "start": 29.988,
+          "end": 30.028
+        },
+        {
+          "text": "tre",
+          "start": 30.068,
+          "end": 30.188
+        },
+        {
+          "text": "no:",
+          "start": 30.348,
+          "end": 30.428
+        },
+        {
+          "text": "il",
+          "start": 30.888,
+          "end": 30.968
+        },
+        {
+          "text": "posto",
+          "start": 30.988,
+          "end": 31.208
+        },
+        {
+          "text": "di",
+          "start": 31.248,
+          "end": 31.308
+        },
+        {
+          "text": "mezzo",
+          "start": 31.348,
+          "end": 31.588
+        },
+        {
+          "text": "sparisce.",
+          "start": 31.688,
+          "end": 32.108
+        }
+      ]
+    },
+    {
+      "start": 33.028,
+      "end": 38.548,
+      "text": "Con il max-gap, un candidato si pota solo se è rara una sua sottosequenza contigua.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 33.028,
+          "end": 33.168
+        },
+        {
+          "text": "il",
+          "start": 33.228,
+          "end": 33.308
+        },
+        {
+          "text": "max-gap,",
+          "start": 33.348,
+          "end": 33.868
+        },
+        {
+          "text": "un",
+          "start": 34.328,
+          "end": 34.408
+        },
+        {
+          "text": "candidato",
+          "start": 34.448,
+          "end": 34.888
+        },
+        {
+          "text": "si",
+          "start": 34.928,
+          "end": 35.008
+        },
+        {
+          "text": "pota",
+          "start": 35.048,
+          "end": 35.248
+        },
+        {
+          "text": "solo",
+          "start": 35.388,
+          "end": 35.688
+        },
+        {
+          "text": "se",
+          "start": 35.848,
+          "end": 35.948
+        },
+        {
+          "text": "è",
+          "start": 35.988,
+          "end": 36.028
+        },
+        {
+          "text": "rara",
+          "start": 36.088,
+          "end": 36.308
+        },
+        {
+          "text": "una",
+          "start": 36.348,
+          "end": 36.488
+        },
+        {
+          "text": "sua",
+          "start": 36.528,
+          "end": 36.668
+        },
+        {
+          "text": "sottosequenza",
+          "start": 36.728,
+          "end": 37.468
+        },
+        {
+          "text": "contigua.",
+          "start": 37.828,
+          "end": 38.548
+        }
+      ]
+    },
+    {
+      "start": 39.188,
+      "end": 41.528,
+      "text": "Il prezzo è che si pota meno, e si conta di più.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 39.188,
+          "end": 39.268
+        },
+        {
+          "text": "prezzo",
+          "start": 39.288,
+          "end": 39.528
+        },
+        {
+          "text": "è",
+          "start": 39.608,
+          "end": 39.648
+        },
+        {
+          "text": "che",
+          "start": 39.688,
+          "end": 39.768
+        },
+        {
+          "text": "si",
+          "start": 39.828,
+          "end": 39.908
+        },
+        {
+          "text": "pota",
+          "start": 39.948,
+          "end": 40.148
+        },
+        {
+          "text": "meno,",
+          "start": 40.188,
+          "end": 40.388
+        },
+        {
+          "text": "e",
+          "start": 40.728,
+          "end": 40.768
+        },
+        {
+          "text": "si",
+          "start": 40.888,
+          "end": 40.968
+        },
+        {
+          "text": "conta",
+          "start": 41.028,
+          "end": 41.268
+        },
+        {
+          "text": "di",
+          "start": 41.308,
+          "end": 41.368
+        },
+        {
+          "text": "più.",
+          "start": 41.428,
+          "end": 41.528
+        }
+      ]
+    },
+    {
+      "start": 42.648,
+      "end": 44.449,
+      "text": "E l'esercizio delle slide sulla potatura?",
+      "words": [
+        {
+          "text": "E",
+          "start": 42.648,
+          "end": 42.688
+        },
+        {
+          "text": "l'esercizio",
+          "start": 42.728,
+          "end": 43.208
+        },
+        {
+          "text": "delle",
+          "start": 43.248,
+          "end": 43.409
+        },
+        {
+          "text": "slide",
+          "start": 43.449,
+          "end": 43.829
+        },
+        {
+          "text": "sulla",
+          "start": 43.889,
+          "end": 44.049
+        },
+        {
+          "text": "potatura?",
+          "start": 44.069,
+          "end": 44.449
+        }
+      ]
+    },
+    {
+      "start": 45.209,
+      "end": 48.949,
+      "text": "A, D, C, D senza vincoli cade perché manca A,",
+      "words": [
+        {
+          "text": "A,",
+          "start": 45.209,
+          "end": 45.249
+        },
+        {
+          "text": "D,",
+          "start": 45.609,
+          "end": 45.649
+        },
+        {
+          "text": "C,",
+          "start": 46.009,
+          "end": 46.049
+        },
+        {
+          "text": "D",
+          "start": 46.389,
+          "end": 46.429
+        },
+        {
+          "text": "senza",
+          "start": 46.969,
+          "end": 47.209
+        },
+        {
+          "text": "vincoli",
+          "start": 47.249,
+          "end": 47.589
+        },
+        {
+          "text": "cade",
+          "start": 47.649,
+          "end": 47.969
+        },
+        {
+          "text": "perché",
+          "start": 48.169,
+          "end": 48.389
+        },
+        {
+          "text": "manca",
+          "start": 48.429,
+          "end": 48.689
+        },
+        {
+          "text": "A,",
+          "start": 48.909,
+          "end": 48.949
+        }
+      ]
+    },
+    {
+      "start": 49.189,
+      "end": 49.549,
+      "text": "D, D.",
+      "words": [
+        {
+          "text": "D,",
+          "start": 49.189,
+          "end": 49.229
+        },
+        {
+          "text": "D.",
+          "start": 49.509,
+          "end": 49.549
+        }
+      ]
+    },
+    {
+      "start": 50.129,
+      "end": 54.209,
+      "text": "Con il max-gap quel controllo non vale: la C è un elemento interno,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 50.129,
+          "end": 50.289
+        },
+        {
+          "text": "il",
+          "start": 50.329,
+          "end": 50.409
+        },
+        {
+          "text": "max-gap",
+          "start": 50.469,
+          "end": 50.989
+        },
+        {
+          "text": "quel",
+          "start": 51.169,
+          "end": 51.309
+        },
+        {
+          "text": "controllo",
+          "start": 51.349,
+          "end": 51.729
+        },
+        {
+          "text": "non",
+          "start": 51.769,
+          "end": 51.869
+        },
+        {
+          "text": "vale:",
+          "start": 51.909,
+          "end": 52.149
+        },
+        {
+          "text": "la",
+          "start": 52.669,
+          "end": 52.749
+        },
+        {
+          "text": "C",
+          "start": 52.849,
+          "end": 52.889
+        },
+        {
+          "text": "è",
+          "start": 53.189,
+          "end": 53.229
+        },
+        {
+          "text": "un",
+          "start": 53.269,
+          "end": 53.329
+        },
+        {
+          "text": "elemento",
+          "start": 53.369,
+          "end": 53.689
+        },
+        {
+          "text": "interno,",
+          "start": 53.749,
+          "end": 54.209
+        }
+      ]
+    },
+    {
+      "start": 54.509,
+      "end": 54.849,
+      "text": "da solo.",
+      "words": [
+        {
+          "text": "da",
+          "start": 54.509,
+          "end": 54.589
+        },
+        {
+          "text": "solo.",
+          "start": 54.649,
+          "end": 54.849
+        }
+      ]
+    }
+  ]
+}

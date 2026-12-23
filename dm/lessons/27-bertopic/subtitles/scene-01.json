@@ -1,0 +1,762 @@
+{
+  "duration": 47.885,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 2.9,
+      "text": "Diecimila recensioni, e nessuno che le legga tutte.",
+      "words": [
+        {
+          "text": "Diecimila",
+          "start": 0.08,
+          "end": 0.66
+        },
+        {
+          "text": "recensioni,",
+          "start": 0.7,
+          "end": 1.38
+        },
+        {
+          "text": "e",
+          "start": 1.7,
+          "end": 1.74
+        },
+        {
+          "text": "nessuno",
+          "start": 1.8,
+          "end": 2.16
+        },
+        {
+          "text": "che",
+          "start": 2.18,
+          "end": 2.26
+        },
+        {
+          "text": "le",
+          "start": 2.28,
+          "end": 2.32
+        },
+        {
+          "text": "legga",
+          "start": 2.38,
+          "end": 2.56
+        },
+        {
+          "text": "tutte.",
+          "start": 2.6,
+          "end": 2.9
+        }
+      ]
+    },
+    {
+      "start": 3.76,
+      "end": 6.061,
+      "text": "Il topic modeling cerca i temi ricorrenti da solo.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 3.76,
+          "end": 3.84
+        },
+        {
+          "text": "topic",
+          "start": 3.88,
+          "end": 4.14
+        },
+        {
+          "text": "modeling",
+          "start": 4.2,
+          "end": 4.56
+        },
+        {
+          "text": "cerca",
+          "start": 4.68,
+          "end": 4.941
+        },
+        {
+          "text": "i",
+          "start": 4.961,
+          "end": 5.001
+        },
+        {
+          "text": "temi",
+          "start": 5.021,
+          "end": 5.181
+        },
+        {
+          "text": "ricorrenti",
+          "start": 5.221,
+          "end": 5.681
+        },
+        {
+          "text": "da",
+          "start": 5.701,
+          "end": 5.761
+        },
+        {
+          "text": "solo.",
+          "start": 5.841,
+          "end": 6.061
+        }
+      ]
+    },
+    {
+      "start": 6.581,
+      "end": 8.241,
+      "text": "BERTopic lo fa in quattro passi:",
+      "words": [
+        {
+          "text": "BERTopic",
+          "start": 6.581,
+          "end": 7.141
+        },
+        {
+          "text": "lo",
+          "start": 7.261,
+          "end": 7.321
+        },
+        {
+          "text": "fa",
+          "start": 7.361,
+          "end": 7.421
+        },
+        {
+          "text": "in",
+          "start": 7.501,
+          "end": 7.561
+        },
+        {
+          "text": "quattro",
+          "start": 7.581,
+          "end": 7.841
+        },
+        {
+          "text": "passi:",
+          "start": 7.881,
+          "end": 8.241
+        }
+      ]
+    },
+    {
+      "start": 8.801,
+      "end": 12.001,
+      "text": "trasforma ogni testo in un vettore, riduce le dimensioni,",
+      "words": [
+        {
+          "text": "trasforma",
+          "start": 8.801,
+          "end": 9.221
+        },
+        {
+          "text": "ogni",
+          "start": 9.381,
+          "end": 9.541
+        },
+        {
+          "text": "testo",
+          "start": 9.581,
+          "end": 9.821
+        },
+        {
+          "text": "in",
+          "start": 9.861,
+          "end": 9.921
+        },
+        {
+          "text": "un",
+          "start": 9.941,
+          "end": 10.021
+        },
+        {
+          "text": "vettore,",
+          "start": 10.041,
+          "end": 10.461
+        },
+        {
+          "text": "riduce",
+          "start": 10.961,
+          "end": 11.261
+        },
+        {
+          "text": "le",
+          "start": 11.301,
+          "end": 11.361
+        },
+        {
+          "text": "dimensioni,",
+          "start": 11.381,
+          "end": 12.001
+        }
+      ]
+    },
+    {
+      "start": 12.381,
+      "end": 15.382,
+      "text": "raggruppa, e alla fine trova le parole che descrivono ogni gruppo.",
+      "words": [
+        {
+          "text": "raggruppa,",
+          "start": 12.381,
+          "end": 12.961
+        },
+        {
+          "text": "e",
+          "start": 13.321,
+          "end": 13.361
+        },
+        {
+          "text": "alla",
+          "start": 13.401,
+          "end": 13.521
+        },
+        {
+          "text": "fine",
+          "start": 13.541,
+          "end": 13.721
+        },
+        {
+          "text": "trova",
+          "start": 13.761,
+          "end": 13.961
+        },
+        {
+          "text": "le",
+          "start": 14.001,
+          "end": 14.061
+        },
+        {
+          "text": "parole",
+          "start": 14.101,
+          "end": 14.342
+        },
+        {
+          "text": "che",
+          "start": 14.382,
+          "end": 14.442
+        },
+        {
+          "text": "descrivono",
+          "start": 14.482,
+          "end": 14.882
+        },
+        {
+          "text": "ogni",
+          "start": 14.902,
+          "end": 15.062
+        },
+        {
+          "text": "gruppo.",
+          "start": 15.082,
+          "end": 15.382
+        }
+      ]
+    },
+    {
+      "start": 16.302,
+      "end": 16.782,
+      "text": "Primo passo.",
+      "words": [
+        {
+          "text": "Primo",
+          "start": 16.302,
+          "end": 16.482
+        },
+        {
+          "text": "passo.",
+          "start": 16.522,
+          "end": 16.782
+        }
+      ]
+    },
+    {
+      "start": 17.562,
+      "end": 21.582,
+      "text": "La vecchia maniera era contare le parole, ma due frasi con lo stesso significato possono",
+      "words": [
+        {
+          "text": "La",
+          "start": 17.562,
+          "end": 17.602
+        },
+        {
+          "text": "vecchia",
+          "start": 17.642,
+          "end": 17.842
+        },
+        {
+          "text": "maniera",
+          "start": 17.882,
+          "end": 18.222
+        },
+        {
+          "text": "era",
+          "start": 18.322,
+          "end": 18.442
+        },
+        {
+          "text": "contare",
+          "start": 18.582,
+          "end": 18.922
+        },
+        {
+          "text": "le",
+          "start": 18.962,
+          "end": 19.002
+        },
+        {
+          "text": "parole,",
+          "start": 19.022,
+          "end": 19.342
+        },
+        {
+          "text": "ma",
+          "start": 19.702,
+          "end": 19.762
+        },
+        {
+          "text": "due",
+          "start": 19.862,
+          "end": 19.962
+        },
+        {
+          "text": "frasi",
+          "start": 19.982,
+          "end": 20.182
+        },
+        {
+          "text": "con",
+          "start": 20.242,
+          "end": 20.342
+        },
+        {
+          "text": "lo",
+          "start": 20.362,
+          "end": 20.422
+        },
+        {
+          "text": "stesso",
+          "start": 20.442,
+          "end": 20.662
+        },
+        {
+          "text": "significato",
+          "start": 20.702,
+          "end": 21.222
+        },
+        {
+          "text": "possono",
+          "start": 21.282,
+          "end": 21.582
+        }
+      ]
+    },
+    {
+      "start": 21.682,
+      "end": 22.822,
+      "text": "non averne nessuna in comune.",
+      "words": [
+        {
+          "text": "non",
+          "start": 21.682,
+          "end": 21.802
+        },
+        {
+          "text": "averne",
+          "start": 21.822,
+          "end": 22.082
+        },
+        {
+          "text": "nessuna",
+          "start": 22.122,
+          "end": 22.442
+        },
+        {
+          "text": "in",
+          "start": 22.462,
+          "end": 22.502
+        },
+        {
+          "text": "comune.",
+          "start": 22.522,
+          "end": 22.822
+        }
+      ]
+    },
+    {
+      "start": 23.662,
+      "end": 27.103,
+      "text": "Un encoder già addestrato produce invece un vettore denso,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 23.662,
+          "end": 23.762
+        },
+        {
+          "text": "encoder",
+          "start": 23.802,
+          "end": 24.243
+        },
+        {
+          "text": "già",
+          "start": 24.363,
+          "end": 24.463
+        },
+        {
+          "text": "addestrato",
+          "start": 24.523,
+          "end": 25.243
+        },
+        {
+          "text": "produce",
+          "start": 25.423,
+          "end": 25.743
+        },
+        {
+          "text": "invece",
+          "start": 25.783,
+          "end": 26.043
+        },
+        {
+          "text": "un",
+          "start": 26.083,
+          "end": 26.163
+        },
+        {
+          "text": "vettore",
+          "start": 26.203,
+          "end": 26.563
+        },
+        {
+          "text": "denso,",
+          "start": 26.623,
+          "end": 27.103
+        }
+      ]
+    },
+    {
+      "start": 27.383,
+      "end": 28.383,
+      "text": "che riassume il senso:",
+      "words": [
+        {
+          "text": "che",
+          "start": 27.383,
+          "end": 27.463
+        },
+        {
+          "text": "riassume",
+          "start": 27.523,
+          "end": 27.863
+        },
+        {
+          "text": "il",
+          "start": 27.903,
+          "end": 27.963
+        },
+        {
+          "text": "senso:",
+          "start": 28.023,
+          "end": 28.383
+        }
+      ]
+    },
+    {
+      "start": 28.983,
+      "end": 31.463,
+      "text": "frasi vicine nel significato, vettori vicini.",
+      "words": [
+        {
+          "text": "frasi",
+          "start": 28.983,
+          "end": 29.243
+        },
+        {
+          "text": "vicine",
+          "start": 29.323,
+          "end": 29.683
+        },
+        {
+          "text": "nel",
+          "start": 29.723,
+          "end": 29.823
+        },
+        {
+          "text": "significato,",
+          "start": 29.863,
+          "end": 30.463
+        },
+        {
+          "text": "vettori",
+          "start": 30.803,
+          "end": 31.103
+        },
+        {
+          "text": "vicini.",
+          "start": 31.143,
+          "end": 31.463
+        }
+      ]
+    },
+    {
+      "start": 32.363,
+      "end": 34.844,
+      "text": "Trecentottantaquattro numeri, nel modello più usato.",
+      "words": [
+        {
+          "text": "Trecentottantaquattro",
+          "start": 32.363,
+          "end": 33.403
+        },
+        {
+          "text": "numeri,",
+          "start": 33.464,
+          "end": 33.724
+        },
+        {
+          "text": "nel",
+          "start": 34.044,
+          "end": 34.144
+        },
+        {
+          "text": "modello",
+          "start": 34.164,
+          "end": 34.424
+        },
+        {
+          "text": "più",
+          "start": 34.444,
+          "end": 34.524
+        },
+        {
+          "text": "usato.",
+          "start": 34.564,
+          "end": 34.844
+        }
+      ]
+    },
+    {
+      "start": 35.424,
+      "end": 39.104,
+      "text": "E la stessa parola prende significati diversi secondo le parole intorno.",
+      "words": [
+        {
+          "text": "E",
+          "start": 35.424,
+          "end": 35.464
+        },
+        {
+          "text": "la",
+          "start": 35.544,
+          "end": 35.604
+        },
+        {
+          "text": "stessa",
+          "start": 35.624,
+          "end": 35.844
+        },
+        {
+          "text": "parola",
+          "start": 35.884,
+          "end": 36.124
+        },
+        {
+          "text": "prende",
+          "start": 36.164,
+          "end": 36.404
+        },
+        {
+          "text": "significati",
+          "start": 36.524,
+          "end": 37.064
+        },
+        {
+          "text": "diversi",
+          "start": 37.104,
+          "end": 37.544
+        },
+        {
+          "text": "secondo",
+          "start": 37.724,
+          "end": 38.224
+        },
+        {
+          "text": "le",
+          "start": 38.284,
+          "end": 38.344
+        },
+        {
+          "text": "parole",
+          "start": 38.384,
+          "end": 38.644
+        },
+        {
+          "text": "intorno.",
+          "start": 38.684,
+          "end": 39.104
+        }
+      ]
+    },
+    {
+      "start": 39.764,
+      "end": 41.184,
+      "text": "BERT dà un vettore per ogni token:",
+      "words": [
+        {
+          "text": "BERT",
+          "start": 39.764,
+          "end": 39.984
+        },
+        {
+          "text": "dà",
+          "start": 40.084,
+          "end": 40.144
+        },
+        {
+          "text": "un",
+          "start": 40.184,
+          "end": 40.264
+        },
+        {
+          "text": "vettore",
+          "start": 40.284,
+          "end": 40.564
+        },
+        {
+          "text": "per",
+          "start": 40.604,
+          "end": 40.704
+        },
+        {
+          "text": "ogni",
+          "start": 40.724,
+          "end": 40.864
+        },
+        {
+          "text": "token:",
+          "start": 40.884,
+          "end": 41.184
+        }
+      ]
+    },
+    {
+      "start": 41.804,
+      "end": 44.145,
+      "text": "di solito si fa la media, e si ottiene quello del documento.",
+      "words": [
+        {
+          "text": "di",
+          "start": 41.804,
+          "end": 41.864
+        },
+        {
+          "text": "solito",
+          "start": 41.904,
+          "end": 42.144
+        },
+        {
+          "text": "si",
+          "start": 42.184,
+          "end": 42.244
+        },
+        {
+          "text": "fa",
+          "start": 42.284,
+          "end": 42.344
+        },
+        {
+          "text": "la",
+          "start": 42.404,
+          "end": 42.444
+        },
+        {
+          "text": "media,",
+          "start": 42.484,
+          "end": 42.764
+        },
+        {
+          "text": "e",
+          "start": 42.904,
+          "end": 42.944
+        },
+        {
+          "text": "si",
+          "start": 43.005,
+          "end": 43.065
+        },
+        {
+          "text": "ottiene",
+          "start": 43.085,
+          "end": 43.325
+        },
+        {
+          "text": "quello",
+          "start": 43.365,
+          "end": 43.545
+        },
+        {
+          "text": "del",
+          "start": 43.565,
+          "end": 43.665
+        },
+        {
+          "text": "documento.",
+          "start": 43.685,
+          "end": 44.145
+        }
+      ]
+    },
+    {
+      "start": 44.745,
+      "end": 47.385,
+      "text": "Nonostante il nome, BERTopic non obbliga a usare BERT.",
+      "words": [
+        {
+          "text": "Nonostante",
+          "start": 44.745,
+          "end": 45.125
+        },
+        {
+          "text": "il",
+          "start": 45.165,
+          "end": 45.205
+        },
+        {
+          "text": "nome,",
+          "start": 45.225,
+          "end": 45.385
+        },
+        {
+          "text": "BERTopic",
+          "start": 45.545,
+          "end": 46.005
+        },
+        {
+          "text": "non",
+          "start": 46.225,
+          "end": 46.385
+        },
+        {
+          "text": "obbliga",
+          "start": 46.465,
+          "end": 46.805
+        },
+        {
+          "text": "a",
+          "start": 46.845,
+          "end": 46.885
+        },
+        {
+          "text": "usare",
+          "start": 46.885,
+          "end": 47.105
+        },
+        {
+          "text": "BERT.",
+          "start": 47.145,
+          "end": 47.385
+        }
+      ]
+    }
+  ]
+}

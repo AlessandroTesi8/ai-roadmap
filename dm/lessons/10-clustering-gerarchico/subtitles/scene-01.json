@@ -1,0 +1,723 @@
+{
+  "duration": 45.203,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 3.16,
+      "text": "Immagina di avere tutti gli oggetti sparsi, ognuno per conto suo.",
+      "words": [
+        {
+          "text": "Immagina",
+          "start": 0.04,
+          "end": 0.42
+        },
+        {
+          "text": "di",
+          "start": 0.46,
+          "end": 0.52
+        },
+        {
+          "text": "avere",
+          "start": 0.54,
+          "end": 0.76
+        },
+        {
+          "text": "tutti",
+          "start": 0.86,
+          "end": 1.14
+        },
+        {
+          "text": "gli",
+          "start": 1.16,
+          "end": 1.24
+        },
+        {
+          "text": "oggetti",
+          "start": 1.28,
+          "end": 1.58
+        },
+        {
+          "text": "sparsi,",
+          "start": 1.62,
+          "end": 2.08
+        },
+        {
+          "text": "ognuno",
+          "start": 2.36,
+          "end": 2.64
+        },
+        {
+          "text": "per",
+          "start": 2.66,
+          "end": 2.76
+        },
+        {
+          "text": "conto",
+          "start": 2.78,
+          "end": 2.96
+        },
+        {
+          "text": "suo.",
+          "start": 3.02,
+          "end": 3.16
+        }
+      ]
+    },
+    {
+      "start": 3.86,
+      "end": 6.18,
+      "text": "Prendi i due più vicini e legali.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 3.86,
+          "end": 4.22
+        },
+        {
+          "text": "i",
+          "start": 4.44,
+          "end": 4.48
+        },
+        {
+          "text": "due",
+          "start": 4.6,
+          "end": 4.78
+        },
+        {
+          "text": "più",
+          "start": 4.82,
+          "end": 4.92
+        },
+        {
+          "text": "vicini",
+          "start": 4.96,
+          "end": 5.4
+        },
+        {
+          "text": "e",
+          "start": 5.74,
+          "end": 5.78
+        },
+        {
+          "text": "legali.",
+          "start": 5.82,
+          "end": 6.18
+        }
+      ]
+    },
+    {
+      "start": 6.66,
+      "end": 8.881,
+      "text": "Poi di nuovo i due più vicini, e così via,",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 6.66,
+          "end": 6.861
+        },
+        {
+          "text": "di",
+          "start": 7.041,
+          "end": 7.101
+        },
+        {
+          "text": "nuovo",
+          "start": 7.161,
+          "end": 7.421
+        },
+        {
+          "text": "i",
+          "start": 7.461,
+          "end": 7.501
+        },
+        {
+          "text": "due",
+          "start": 7.521,
+          "end": 7.621
+        },
+        {
+          "text": "più",
+          "start": 7.661,
+          "end": 7.741
+        },
+        {
+          "text": "vicini,",
+          "start": 7.761,
+          "end": 8.101
+        },
+        {
+          "text": "e",
+          "start": 8.401,
+          "end": 8.441
+        },
+        {
+          "text": "così",
+          "start": 8.461,
+          "end": 8.641
+        },
+        {
+          "text": "via,",
+          "start": 8.701,
+          "end": 8.881
+        }
+      ]
+    },
+    {
+      "start": 9.181,
+      "end": 10.461,
+      "text": "finché resta un gruppo solo.",
+      "words": [
+        {
+          "text": "finché",
+          "start": 9.181,
+          "end": 9.461
+        },
+        {
+          "text": "resta",
+          "start": 9.561,
+          "end": 9.801
+        },
+        {
+          "text": "un",
+          "start": 9.841,
+          "end": 9.901
+        },
+        {
+          "text": "gruppo",
+          "start": 9.941,
+          "end": 10.161
+        },
+        {
+          "text": "solo.",
+          "start": 10.221,
+          "end": 10.461
+        }
+      ]
+    },
+    {
+      "start": 10.941,
+      "end": 13.801,
+      "text": "Questo è il clustering agglomerativo, il più usato.",
+      "words": [
+        {
+          "text": "Questo",
+          "start": 10.941,
+          "end": 11.201
+        },
+        {
+          "text": "è",
+          "start": 11.341,
+          "end": 11.381
+        },
+        {
+          "text": "il",
+          "start": 11.441,
+          "end": 11.521
+        },
+        {
+          "text": "clustering",
+          "start": 11.601,
+          "end": 12.121
+        },
+        {
+          "text": "agglomerativo,",
+          "start": 12.301,
+          "end": 12.981
+        },
+        {
+          "text": "il",
+          "start": 13.281,
+          "end": 13.361
+        },
+        {
+          "text": "più",
+          "start": 13.381,
+          "end": 13.461
+        },
+        {
+          "text": "usato.",
+          "start": 13.501,
+          "end": 13.801
+        }
+      ]
+    },
+    {
+      "start": 14.741,
+      "end": 18.641,
+      "text": "Il divisivo fa il contrario: parte da tutti insieme e taglia.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 14.741,
+          "end": 14.821
+        },
+        {
+          "text": "divisivo",
+          "start": 14.861,
+          "end": 15.461
+        },
+        {
+          "text": "fa",
+          "start": 15.721,
+          "end": 15.781
+        },
+        {
+          "text": "il",
+          "start": 15.821,
+          "end": 15.861
+        },
+        {
+          "text": "contrario:",
+          "start": 15.881,
+          "end": 16.301
+        },
+        {
+          "text": "parte",
+          "start": 16.721,
+          "end": 17.021
+        },
+        {
+          "text": "da",
+          "start": 17.101,
+          "end": 17.161
+        },
+        {
+          "text": "tutti",
+          "start": 17.301,
+          "end": 17.541
+        },
+        {
+          "text": "insieme",
+          "start": 17.581,
+          "end": 17.961
+        },
+        {
+          "text": "e",
+          "start": 18.181,
+          "end": 18.221
+        },
+        {
+          "text": "taglia.",
+          "start": 18.301,
+          "end": 18.641
+        }
+      ]
+    },
+    {
+      "start": 19.641,
+      "end": 22.362,
+      "text": "La storia delle unioni si disegna così, con un dendrogramma.",
+      "words": [
+        {
+          "text": "La",
+          "start": 19.641,
+          "end": 19.701
+        },
+        {
+          "text": "storia",
+          "start": 19.761,
+          "end": 20.001
+        },
+        {
+          "text": "delle",
+          "start": 20.021,
+          "end": 20.181
+        },
+        {
+          "text": "unioni",
+          "start": 20.221,
+          "end": 20.501
+        },
+        {
+          "text": "si",
+          "start": 20.602,
+          "end": 20.682
+        },
+        {
+          "text": "disegna",
+          "start": 20.722,
+          "end": 21.022
+        },
+        {
+          "text": "così,",
+          "start": 21.062,
+          "end": 21.262
+        },
+        {
+          "text": "con",
+          "start": 21.422,
+          "end": 21.562
+        },
+        {
+          "text": "un",
+          "start": 21.622,
+          "end": 21.702
+        },
+        {
+          "text": "dendrogramma.",
+          "start": 21.742,
+          "end": 22.362
+        }
+      ]
+    },
+    {
+      "start": 23.102,
+      "end": 26.822,
+      "text": "L'altezza a cui due rami si incontrano dice quanto erano distanti.",
+      "words": [
+        {
+          "text": "L'altezza",
+          "start": 23.102,
+          "end": 23.522
+        },
+        {
+          "text": "a",
+          "start": 23.622,
+          "end": 23.662
+        },
+        {
+          "text": "cui",
+          "start": 23.702,
+          "end": 23.862
+        },
+        {
+          "text": "due",
+          "start": 23.922,
+          "end": 24.042
+        },
+        {
+          "text": "rami",
+          "start": 24.082,
+          "end": 24.242
+        },
+        {
+          "text": "si",
+          "start": 24.342,
+          "end": 24.402
+        },
+        {
+          "text": "incontrano",
+          "start": 24.482,
+          "end": 25.182
+        },
+        {
+          "text": "dice",
+          "start": 25.402,
+          "end": 25.602
+        },
+        {
+          "text": "quanto",
+          "start": 25.702,
+          "end": 26.022
+        },
+        {
+          "text": "erano",
+          "start": 26.062,
+          "end": 26.262
+        },
+        {
+          "text": "distanti.",
+          "start": 26.302,
+          "end": 26.822
+        }
+      ]
+    },
+    {
+      "start": 27.542,
+      "end": 29.322,
+      "text": "E adesso guarda la linea tratteggiata:",
+      "words": [
+        {
+          "text": "E",
+          "start": 27.542,
+          "end": 27.582
+        },
+        {
+          "text": "adesso",
+          "start": 27.602,
+          "end": 27.822
+        },
+        {
+          "text": "guarda",
+          "start": 27.982,
+          "end": 28.262
+        },
+        {
+          "text": "la",
+          "start": 28.422,
+          "end": 28.482
+        },
+        {
+          "text": "linea",
+          "start": 28.542,
+          "end": 28.742
+        },
+        {
+          "text": "tratteggiata:",
+          "start": 28.762,
+          "end": 29.322
+        }
+      ]
+    },
+    {
+      "start": 30.002,
+      "end": 33.502,
+      "text": "se tagli l'albero lì, conti i rami attraversati e hai i tuoi cluster.",
+      "words": [
+        {
+          "text": "se",
+          "start": 30.002,
+          "end": 30.082
+        },
+        {
+          "text": "tagli",
+          "start": 30.122,
+          "end": 30.322
+        },
+        {
+          "text": "l'albero",
+          "start": 30.362,
+          "end": 30.662
+        },
+        {
+          "text": "lì,",
+          "start": 30.702,
+          "end": 30.782
+        },
+        {
+          "text": "conti",
+          "start": 31.082,
+          "end": 31.382
+        },
+        {
+          "text": "i",
+          "start": 31.402,
+          "end": 31.442
+        },
+        {
+          "text": "rami",
+          "start": 31.462,
+          "end": 31.622
+        },
+        {
+          "text": "attraversati",
+          "start": 31.682,
+          "end": 32.342
+        },
+        {
+          "text": "e",
+          "start": 32.602,
+          "end": 32.642
+        },
+        {
+          "text": "hai",
+          "start": 32.682,
+          "end": 32.842
+        },
+        {
+          "text": "i",
+          "start": 32.862,
+          "end": 32.902
+        },
+        {
+          "text": "tuoi",
+          "start": 32.882,
+          "end": 33.042
+        },
+        {
+          "text": "cluster.",
+          "start": 33.082,
+          "end": 33.502
+        }
+      ]
+    },
+    {
+      "start": 34.242,
+      "end": 35.683,
+      "text": "Tagli più in alto, ne hai meno.",
+      "words": [
+        {
+          "text": "Tagli",
+          "start": 34.242,
+          "end": 34.463
+        },
+        {
+          "text": "più",
+          "start": 34.523,
+          "end": 34.623
+        },
+        {
+          "text": "in",
+          "start": 34.663,
+          "end": 34.743
+        },
+        {
+          "text": "alto,",
+          "start": 34.783,
+          "end": 35.043
+        },
+        {
+          "text": "ne",
+          "start": 35.303,
+          "end": 35.363
+        },
+        {
+          "text": "hai",
+          "start": 35.383,
+          "end": 35.443
+        },
+        {
+          "text": "meno.",
+          "start": 35.483,
+          "end": 35.683
+        }
+      ]
+    },
+    {
+      "start": 36.043,
+      "end": 37.003,
+      "text": "Più in basso, di più.",
+      "words": [
+        {
+          "text": "Più",
+          "start": 36.043,
+          "end": 36.103
+        },
+        {
+          "text": "in",
+          "start": 36.143,
+          "end": 36.183
+        },
+        {
+          "text": "basso,",
+          "start": 36.203,
+          "end": 36.483
+        },
+        {
+          "text": "di",
+          "start": 36.763,
+          "end": 36.843
+        },
+        {
+          "text": "più.",
+          "start": 36.883,
+          "end": 37.003
+        }
+      ]
+    },
+    {
+      "start": 37.703,
+      "end": 39.483,
+      "text": "Non hai dovuto scegliere K prima.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 37.703,
+          "end": 37.823
+        },
+        {
+          "text": "hai",
+          "start": 37.823,
+          "end": 37.903
+        },
+        {
+          "text": "dovuto",
+          "start": 37.923,
+          "end": 38.183
+        },
+        {
+          "text": "scegliere",
+          "start": 38.203,
+          "end": 38.563
+        },
+        {
+          "text": "K",
+          "start": 38.623,
+          "end": 38.663
+        },
+        {
+          "text": "prima.",
+          "start": 38.843,
+          "end": 39.483
+        }
+      ]
+    },
+    {
+      "start": 40.203,
+      "end": 44.703,
+      "text": "E a volte l'albero stesso ha un significato, come nella classificazione delle specie viventi.",
+      "words": [
+        {
+          "text": "E",
+          "start": 40.203,
+          "end": 40.243
+        },
+        {
+          "text": "a",
+          "start": 40.303,
+          "end": 40.343
+        },
+        {
+          "text": "volte",
+          "start": 40.363,
+          "end": 40.583
+        },
+        {
+          "text": "l'albero",
+          "start": 40.723,
+          "end": 41.023
+        },
+        {
+          "text": "stesso",
+          "start": 41.083,
+          "end": 41.423
+        },
+        {
+          "text": "ha",
+          "start": 41.463,
+          "end": 41.503
+        },
+        {
+          "text": "un",
+          "start": 41.523,
+          "end": 41.583
+        },
+        {
+          "text": "significato,",
+          "start": 41.623,
+          "end": 42.243
+        },
+        {
+          "text": "come",
+          "start": 42.663,
+          "end": 42.803
+        },
+        {
+          "text": "nella",
+          "start": 42.903,
+          "end": 43.063
+        },
+        {
+          "text": "classificazione",
+          "start": 43.103,
+          "end": 43.823
+        },
+        {
+          "text": "delle",
+          "start": 43.863,
+          "end": 44.023
+        },
+        {
+          "text": "specie",
+          "start": 44.043,
+          "end": 44.283
+        },
+        {
+          "text": "viventi.",
+          "start": 44.323,
+          "end": 44.703
+        }
+      ]
+    }
+  ]
+}

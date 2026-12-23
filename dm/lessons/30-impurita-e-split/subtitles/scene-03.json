@@ -1,0 +1,630 @@
+{
+  "duration": 43.454,
+  "segments": [
+    {
+      "start": 0.528,
+      "end": 1.288,
+      "text": "C'è una falla.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 0.528,
+          "end": 0.668
+        },
+        {
+          "text": "una",
+          "start": 0.748,
+          "end": 0.888
+        },
+        {
+          "text": "falla.",
+          "start": 0.948,
+          "end": 1.288
+        }
+      ]
+    },
+    {
+      "start": 2.168,
+      "end": 5.368,
+      "text": "Dividi per codice cliente: ogni figlio ha una persona sola,",
+      "words": [
+        {
+          "text": "Dividi",
+          "start": 2.168,
+          "end": 2.508
+        },
+        {
+          "text": "per",
+          "start": 2.568,
+          "end": 2.688
+        },
+        {
+          "text": "codice",
+          "start": 2.748,
+          "end": 3.088
+        },
+        {
+          "text": "cliente:",
+          "start": 3.128,
+          "end": 3.628
+        },
+        {
+          "text": "ogni",
+          "start": 4.108,
+          "end": 4.268
+        },
+        {
+          "text": "figlio",
+          "start": 4.308,
+          "end": 4.568
+        },
+        {
+          "text": "ha",
+          "start": 4.608,
+          "end": 4.648
+        },
+        {
+          "text": "una",
+          "start": 4.688,
+          "end": 4.788
+        },
+        {
+          "text": "persona",
+          "start": 4.828,
+          "end": 5.128
+        },
+        {
+          "text": "sola,",
+          "start": 5.168,
+          "end": 5.368
+        }
+      ]
+    },
+    {
+      "start": 5.528,
+      "end": 6.088,
+      "text": "quindi è puro.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 5.528,
+          "end": 5.728
+        },
+        {
+          "text": "è",
+          "start": 5.788,
+          "end": 5.828
+        },
+        {
+          "text": "puro.",
+          "start": 5.848,
+          "end": 6.088
+        }
+      ]
+    },
+    {
+      "start": 6.668,
+      "end": 7.389,
+      "text": "Guadagno massimo.",
+      "words": [
+        {
+          "text": "Guadagno",
+          "start": 6.668,
+          "end": 6.989
+        },
+        {
+          "text": "massimo.",
+          "start": 7.029,
+          "end": 7.389
+        }
+      ]
+    },
+    {
+      "start": 8.049,
+      "end": 10.869,
+      "text": "Ma un cliente nuovo ha un codice mai visto,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 8.049,
+          "end": 8.109
+        },
+        {
+          "text": "un",
+          "start": 8.289,
+          "end": 8.369
+        },
+        {
+          "text": "cliente",
+          "start": 8.429,
+          "end": 8.869
+        },
+        {
+          "text": "nuovo",
+          "start": 8.949,
+          "end": 9.349
+        },
+        {
+          "text": "ha",
+          "start": 9.709,
+          "end": 9.749
+        },
+        {
+          "text": "un",
+          "start": 9.809,
+          "end": 9.889
+        },
+        {
+          "text": "codice",
+          "start": 9.929,
+          "end": 10.309
+        },
+        {
+          "text": "mai",
+          "start": 10.349,
+          "end": 10.489
+        },
+        {
+          "text": "visto,",
+          "start": 10.549,
+          "end": 10.869
+        }
+      ]
+    },
+    {
+      "start": 11.409,
+      "end": 12.689,
+      "text": "e l'albero non sa che fare.",
+      "words": [
+        {
+          "text": "e",
+          "start": 11.409,
+          "end": 11.449
+        },
+        {
+          "text": "l'albero",
+          "start": 11.549,
+          "end": 12.009
+        },
+        {
+          "text": "non",
+          "start": 12.069,
+          "end": 12.169
+        },
+        {
+          "text": "sa",
+          "start": 12.209,
+          "end": 12.289
+        },
+        {
+          "text": "che",
+          "start": 12.349,
+          "end": 12.429
+        },
+        {
+          "text": "fare.",
+          "start": 12.469,
+          "end": 12.689
+        }
+      ]
+    },
+    {
+      "start": 13.69,
+      "end": 17.01,
+      "text": "Le misure d'impurità amano le divisioni in tanti pezzetti.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 13.69,
+          "end": 13.75
+        },
+        {
+          "text": "misure",
+          "start": 13.79,
+          "end": 14.09
+        },
+        {
+          "text": "d'impurità",
+          "start": 14.13,
+          "end": 14.65
+        },
+        {
+          "text": "amano",
+          "start": 14.93,
+          "end": 15.25
+        },
+        {
+          "text": "le",
+          "start": 15.31,
+          "end": 15.39
+        },
+        {
+          "text": "divisioni",
+          "start": 15.43,
+          "end": 15.89
+        },
+        {
+          "text": "in",
+          "start": 15.93,
+          "end": 15.99
+        },
+        {
+          "text": "tanti",
+          "start": 16.05,
+          "end": 16.37
+        },
+        {
+          "text": "pezzetti.",
+          "start": 16.41,
+          "end": 17.01
+        }
+      ]
+    },
+    {
+      "start": 17.79,
+      "end": 20.071,
+      "text": "Il gain ratio aggiunge una penalità:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 17.79,
+          "end": 17.89
+        },
+        {
+          "text": "gain",
+          "start": 18.01,
+          "end": 18.27
+        },
+        {
+          "text": "ratio",
+          "start": 18.37,
+          "end": 18.73
+        },
+        {
+          "text": "aggiunge",
+          "start": 18.99,
+          "end": 19.35
+        },
+        {
+          "text": "una",
+          "start": 19.47,
+          "end": 19.59
+        },
+        {
+          "text": "penalità:",
+          "start": 19.65,
+          "end": 20.071
+        }
+      ]
+    },
+    {
+      "start": 20.771,
+      "end": 25.611,
+      "text": "divide il guadagno per l'entropia della divisione stessa, cioè per quanto hai sminuzzato.",
+      "words": [
+        {
+          "text": "divide",
+          "start": 20.771,
+          "end": 21.051
+        },
+        {
+          "text": "il",
+          "start": 21.111,
+          "end": 21.171
+        },
+        {
+          "text": "guadagno",
+          "start": 21.231,
+          "end": 21.791
+        },
+        {
+          "text": "per",
+          "start": 21.851,
+          "end": 21.991
+        },
+        {
+          "text": "l'entropia",
+          "start": 22.051,
+          "end": 22.651
+        },
+        {
+          "text": "della",
+          "start": 22.711,
+          "end": 22.871
+        },
+        {
+          "text": "divisione",
+          "start": 22.911,
+          "end": 23.291
+        },
+        {
+          "text": "stessa,",
+          "start": 23.351,
+          "end": 23.711
+        },
+        {
+          "text": "cioè",
+          "start": 24.231,
+          "end": 24.391
+        },
+        {
+          "text": "per",
+          "start": 24.531,
+          "end": 24.631
+        },
+        {
+          "text": "quanto",
+          "start": 24.671,
+          "end": 24.911
+        },
+        {
+          "text": "hai",
+          "start": 24.911,
+          "end": 25.011
+        },
+        {
+          "text": "sminuzzato.",
+          "start": 25.031,
+          "end": 25.611
+        }
+      ]
+    },
+    {
+      "start": 26.551,
+      "end": 27.452,
+      "text": "Guarda i tipi di auto.",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 26.551,
+          "end": 26.792
+        },
+        {
+          "text": "i",
+          "start": 26.832,
+          "end": 26.872
+        },
+        {
+          "text": "tipi",
+          "start": 26.892,
+          "end": 27.052
+        },
+        {
+          "text": "di",
+          "start": 27.112,
+          "end": 27.152
+        },
+        {
+          "text": "auto.",
+          "start": 27.232,
+          "end": 27.452
+        }
+      ]
+    },
+    {
+      "start": 28.772,
+      "end": 31.012,
+      "text": "Tre rami danno un Gini appena migliore di due,",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 28.772,
+          "end": 28.912
+        },
+        {
+          "text": "rami",
+          "start": 28.992,
+          "end": 29.192
+        },
+        {
+          "text": "danno",
+          "start": 29.312,
+          "end": 29.532
+        },
+        {
+          "text": "un",
+          "start": 29.532,
+          "end": 29.592
+        },
+        {
+          "text": "Gini",
+          "start": 29.632,
+          "end": 29.812
+        },
+        {
+          "text": "appena",
+          "start": 29.872,
+          "end": 30.152
+        },
+        {
+          "text": "migliore",
+          "start": 30.212,
+          "end": 30.612
+        },
+        {
+          "text": "di",
+          "start": 30.652,
+          "end": 30.732
+        },
+        {
+          "text": "due,",
+          "start": 30.792,
+          "end": 31.012
+        }
+      ]
+    },
+    {
+      "start": 31.472,
+      "end": 33.453,
+      "text": "ma il denominatore è molto più grande:",
+      "words": [
+        {
+          "text": "ma",
+          "start": 31.472,
+          "end": 31.532
+        },
+        {
+          "text": "il",
+          "start": 31.712,
+          "end": 31.812
+        },
+        {
+          "text": "denominatore",
+          "start": 31.872,
+          "end": 32.492
+        },
+        {
+          "text": "è",
+          "start": 32.592,
+          "end": 32.632
+        },
+        {
+          "text": "molto",
+          "start": 32.712,
+          "end": 32.952
+        },
+        {
+          "text": "più",
+          "start": 32.972,
+          "end": 33.052
+        },
+        {
+          "text": "grande:",
+          "start": 33.092,
+          "end": 33.453
+        }
+      ]
+    },
+    {
+      "start": 34.013,
+      "end": 35.413,
+      "text": "conviene la divisione binaria.",
+      "words": [
+        {
+          "text": "conviene",
+          "start": 34.013,
+          "end": 34.433
+        },
+        {
+          "text": "la",
+          "start": 34.493,
+          "end": 34.553
+        },
+        {
+          "text": "divisione",
+          "start": 34.593,
+          "end": 35.013
+        },
+        {
+          "text": "binaria.",
+          "start": 35.033,
+          "end": 35.413
+        }
+      ]
+    },
+    {
+      "start": 36.413,
+      "end": 40.554,
+      "text": "CART risolve alla radice, facendo solo domande con due risposte.",
+      "words": [
+        {
+          "text": "CART",
+          "start": 36.413,
+          "end": 36.653
+        },
+        {
+          "text": "risolve",
+          "start": 36.873,
+          "end": 37.293
+        },
+        {
+          "text": "alla",
+          "start": 37.413,
+          "end": 37.593
+        },
+        {
+          "text": "radice,",
+          "start": 37.653,
+          "end": 38.013
+        },
+        {
+          "text": "facendo",
+          "start": 38.353,
+          "end": 38.673
+        },
+        {
+          "text": "solo",
+          "start": 38.773,
+          "end": 39.013
+        },
+        {
+          "text": "domande",
+          "start": 39.073,
+          "end": 39.473
+        },
+        {
+          "text": "con",
+          "start": 39.553,
+          "end": 39.693
+        },
+        {
+          "text": "due",
+          "start": 39.794,
+          "end": 39.974
+        },
+        {
+          "text": "risposte.",
+          "start": 40.014,
+          "end": 40.554
+        }
+      ]
+    },
+    {
+      "start": 41.194,
+      "end": 42.954,
+      "text": "C quattro e mezzo usa il gain ratio.",
+      "words": [
+        {
+          "text": "C",
+          "start": 41.194,
+          "end": 41.234
+        },
+        {
+          "text": "quattro",
+          "start": 41.334,
+          "end": 41.574
+        },
+        {
+          "text": "e",
+          "start": 41.594,
+          "end": 41.634
+        },
+        {
+          "text": "mezzo",
+          "start": 41.654,
+          "end": 41.914
+        },
+        {
+          "text": "usa",
+          "start": 42.094,
+          "end": 42.254
+        },
+        {
+          "text": "il",
+          "start": 42.314,
+          "end": 42.374
+        },
+        {
+          "text": "gain",
+          "start": 42.394,
+          "end": 42.594
+        },
+        {
+          "text": "ratio.",
+          "start": 42.654,
+          "end": 42.954
+        }
+      ]
+    }
+  ]
+}

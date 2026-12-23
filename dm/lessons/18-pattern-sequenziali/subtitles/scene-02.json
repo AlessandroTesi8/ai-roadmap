@@ -1,0 +1,769 @@
+{
+  "duration": 52.924,
+  "segments": [
+    {
+      "start": 0.12,
+      "end": 2.8,
+      "text": "Quando una sequenza è contenuta in un'altra?",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 0.12,
+          "end": 0.38
+        },
+        {
+          "text": "una",
+          "start": 0.44,
+          "end": 0.56
+        },
+        {
+          "text": "sequenza",
+          "start": 0.62,
+          "end": 1.24
+        },
+        {
+          "text": "è",
+          "start": 1.56,
+          "end": 1.6
+        },
+        {
+          "text": "contenuta",
+          "start": 1.7,
+          "end": 2.26
+        },
+        {
+          "text": "in",
+          "start": 2.32,
+          "end": 2.38
+        },
+        {
+          "text": "un'altra?",
+          "start": 2.4,
+          "end": 2.8
+        }
+      ]
+    },
+    {
+      "start": 3.68,
+      "end": 7.521,
+      "text": "Quando ogni suo elemento trova posto dentro un elemento dell'altra,",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 3.68,
+          "end": 4.0
+        },
+        {
+          "text": "ogni",
+          "start": 4.2,
+          "end": 4.42
+        },
+        {
+          "text": "suo",
+          "start": 4.5,
+          "end": 4.62
+        },
+        {
+          "text": "elemento",
+          "start": 4.68,
+          "end": 5.201
+        },
+        {
+          "text": "trova",
+          "start": 5.481,
+          "end": 5.661
+        },
+        {
+          "text": "posto",
+          "start": 5.721,
+          "end": 6.001
+        },
+        {
+          "text": "dentro",
+          "start": 6.161,
+          "end": 6.481
+        },
+        {
+          "text": "un",
+          "start": 6.521,
+          "end": 6.601
+        },
+        {
+          "text": "elemento",
+          "start": 6.641,
+          "end": 6.981
+        },
+        {
+          "text": "dell'altra,",
+          "start": 7.021,
+          "end": 7.521
+        }
+      ]
+    },
+    {
+      "start": 7.901,
+      "end": 8.761,
+      "text": "rispettando l'ordine.",
+      "words": [
+        {
+          "text": "rispettando",
+          "start": 7.901,
+          "end": 8.361
+        },
+        {
+          "text": "l'ordine.",
+          "start": 8.401,
+          "end": 8.761
+        }
+      ]
+    },
+    {
+      "start": 9.381,
+      "end": 11.701,
+      "text": "Si può saltare, non si può tornare indietro.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 9.381,
+          "end": 9.461
+        },
+        {
+          "text": "può",
+          "start": 9.501,
+          "end": 9.581
+        },
+        {
+          "text": "saltare,",
+          "start": 9.641,
+          "end": 10.061
+        },
+        {
+          "text": "non",
+          "start": 10.461,
+          "end": 10.621
+        },
+        {
+          "text": "si",
+          "start": 10.681,
+          "end": 10.761
+        },
+        {
+          "text": "può",
+          "start": 10.801,
+          "end": 10.881
+        },
+        {
+          "text": "tornare",
+          "start": 10.961,
+          "end": 11.301
+        },
+        {
+          "text": "indietro.",
+          "start": 11.341,
+          "end": 11.701
+        }
+      ]
+    },
+    {
+      "start": 13.081,
+      "end": 15.941,
+      "text": "Due sta nel primo, tre e cinque stanno insieme nel secondo:",
+      "words": [
+        {
+          "text": "Due",
+          "start": 13.081,
+          "end": 13.261
+        },
+        {
+          "text": "sta",
+          "start": 13.281,
+          "end": 13.401
+        },
+        {
+          "text": "nel",
+          "start": 13.441,
+          "end": 13.561
+        },
+        {
+          "text": "primo,",
+          "start": 13.621,
+          "end": 13.901
+        },
+        {
+          "text": "tre",
+          "start": 14.181,
+          "end": 14.321
+        },
+        {
+          "text": "e",
+          "start": 14.381,
+          "end": 14.421
+        },
+        {
+          "text": "cinque",
+          "start": 14.461,
+          "end": 14.761
+        },
+        {
+          "text": "stanno",
+          "start": 14.781,
+          "end": 14.981
+        },
+        {
+          "text": "insieme",
+          "start": 15.021,
+          "end": 15.301
+        },
+        {
+          "text": "nel",
+          "start": 15.341,
+          "end": 15.461
+        },
+        {
+          "text": "secondo:",
+          "start": 15.521,
+          "end": 15.941
+        }
+      ]
+    },
+    {
+      "start": 16.121,
+      "end": 16.221,
+      "text": "sì.",
+      "words": [
+        {
+          "text": "sì.",
+          "start": 16.121,
+          "end": 16.221
+        }
+      ]
+    },
+    {
+      "start": 17.401,
+      "end": 20.842,
+      "text": "Uno e poi due, dentro uno-due insieme: no.",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 17.401,
+          "end": 17.601
+        },
+        {
+          "text": "e",
+          "start": 17.661,
+          "end": 17.701
+        },
+        {
+          "text": "poi",
+          "start": 17.781,
+          "end": 17.961
+        },
+        {
+          "text": "due,",
+          "start": 18.041,
+          "end": 18.321
+        },
+        {
+          "text": "dentro",
+          "start": 18.661,
+          "end": 18.961
+        },
+        {
+          "text": "uno-due",
+          "start": 19.341,
+          "end": 19.702
+        },
+        {
+          "text": "insieme:",
+          "start": 19.762,
+          "end": 20.222
+        },
+        {
+          "text": "no.",
+          "start": 20.762,
+          "end": 20.842
+        }
+      ]
+    },
+    {
+      "start": 21.662,
+      "end": 23.382,
+      "text": "Contemporaneo non vuol dire dopo.",
+      "words": [
+        {
+          "text": "Contemporaneo",
+          "start": 21.662,
+          "end": 22.322
+        },
+        {
+          "text": "non",
+          "start": 22.542,
+          "end": 22.682
+        },
+        {
+          "text": "vuol",
+          "start": 22.742,
+          "end": 22.882
+        },
+        {
+          "text": "dire",
+          "start": 22.922,
+          "end": 23.122
+        },
+        {
+          "text": "dopo.",
+          "start": 23.182,
+          "end": 23.382
+        }
+      ]
+    },
+    {
+      "start": 24.862,
+      "end": 26.922,
+      "text": "Uno stesso pattern può comparire in più modi:",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 24.862,
+          "end": 25.002
+        },
+        {
+          "text": "stesso",
+          "start": 25.042,
+          "end": 25.342
+        },
+        {
+          "text": "pattern",
+          "start": 25.402,
+          "end": 25.762
+        },
+        {
+          "text": "può",
+          "start": 25.862,
+          "end": 25.942
+        },
+        {
+          "text": "comparire",
+          "start": 25.982,
+          "end": 26.362
+        },
+        {
+          "text": "in",
+          "start": 26.402,
+          "end": 26.462
+        },
+        {
+          "text": "più",
+          "start": 26.482,
+          "end": 26.602
+        },
+        {
+          "text": "modi:",
+          "start": 26.682,
+          "end": 26.922
+        }
+      ]
+    },
+    {
+      "start": 27.582,
+      "end": 29.182,
+      "text": "ognuno si chiama istanza.",
+      "words": [
+        {
+          "text": "ognuno",
+          "start": 27.582,
+          "end": 27.922
+        },
+        {
+          "text": "si",
+          "start": 28.122,
+          "end": 28.182
+        },
+        {
+          "text": "chiama",
+          "start": 28.222,
+          "end": 28.442
+        },
+        {
+          "text": "istanza.",
+          "start": 28.662,
+          "end": 29.182
+        }
+      ]
+    },
+    {
+      "start": 30.142,
+      "end": 32.042,
+      "text": "A, poi ancora A, poi D:",
+      "words": [
+        {
+          "text": "A,",
+          "start": 30.142,
+          "end": 30.182
+        },
+        {
+          "text": "poi",
+          "start": 30.682,
+          "end": 30.842
+        },
+        {
+          "text": "ancora",
+          "start": 30.902,
+          "end": 31.202
+        },
+        {
+          "text": "A,",
+          "start": 31.302,
+          "end": 31.342
+        },
+        {
+          "text": "poi",
+          "start": 31.762,
+          "end": 31.922
+        },
+        {
+          "text": "D:",
+          "start": 32.002,
+          "end": 32.042
+        }
+      ]
+    },
+    {
+      "start": 32.842,
+      "end": 36.163,
+      "text": "la prima A al tempo zero, la seconda per forza al tempo tre,",
+      "words": [
+        {
+          "text": "la",
+          "start": 32.842,
+          "end": 32.922
+        },
+        {
+          "text": "prima",
+          "start": 32.942,
+          "end": 33.142
+        },
+        {
+          "text": "A",
+          "start": 33.242,
+          "end": 33.282
+        },
+        {
+          "text": "al",
+          "start": 33.282,
+          "end": 33.342
+        },
+        {
+          "text": "tempo",
+          "start": 33.382,
+          "end": 33.602
+        },
+        {
+          "text": "zero,",
+          "start": 33.722,
+          "end": 33.983
+        },
+        {
+          "text": "la",
+          "start": 34.343,
+          "end": 34.403
+        },
+        {
+          "text": "seconda",
+          "start": 34.443,
+          "end": 34.803
+        },
+        {
+          "text": "per",
+          "start": 34.923,
+          "end": 35.063
+        },
+        {
+          "text": "forza",
+          "start": 35.143,
+          "end": 35.523
+        },
+        {
+          "text": "al",
+          "start": 35.563,
+          "end": 35.643
+        },
+        {
+          "text": "tempo",
+          "start": 35.683,
+          "end": 35.923
+        },
+        {
+          "text": "tre,",
+          "start": 36.003,
+          "end": 36.163
+        }
+      ]
+    },
+    {
+      "start": 36.523,
+      "end": 38.103,
+      "text": "perché dopo l'ultima ci deve essere una D.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 36.523,
+          "end": 36.723
+        },
+        {
+          "text": "dopo",
+          "start": 36.803,
+          "end": 36.963
+        },
+        {
+          "text": "l'ultima",
+          "start": 36.983,
+          "end": 37.323
+        },
+        {
+          "text": "ci",
+          "start": 37.363,
+          "end": 37.443
+        },
+        {
+          "text": "deve",
+          "start": 37.463,
+          "end": 37.583
+        },
+        {
+          "text": "essere",
+          "start": 37.623,
+          "end": 37.863
+        },
+        {
+          "text": "una",
+          "start": 37.903,
+          "end": 38.003
+        },
+        {
+          "text": "D.",
+          "start": 38.063,
+          "end": 38.103
+        }
+      ]
+    },
+    {
+      "start": 39.043,
+      "end": 41.843,
+      "text": "E la D può essere al quattro o al sei.",
+      "words": [
+        {
+          "text": "E",
+          "start": 39.043,
+          "end": 39.083
+        },
+        {
+          "text": "la",
+          "start": 39.183,
+          "end": 39.243
+        },
+        {
+          "text": "D",
+          "start": 39.343,
+          "end": 39.383
+        },
+        {
+          "text": "può",
+          "start": 39.923,
+          "end": 40.003
+        },
+        {
+          "text": "essere",
+          "start": 40.043,
+          "end": 40.323
+        },
+        {
+          "text": "al",
+          "start": 40.543,
+          "end": 40.663
+        },
+        {
+          "text": "quattro",
+          "start": 40.763,
+          "end": 41.223
+        },
+        {
+          "text": "o",
+          "start": 41.403,
+          "end": 41.443
+        },
+        {
+          "text": "al",
+          "start": 41.483,
+          "end": 41.563
+        },
+        {
+          "text": "sei.",
+          "start": 41.623,
+          "end": 41.843
+        }
+      ]
+    },
+    {
+      "start": 42.783,
+      "end": 45.303,
+      "text": "Allo scritto te le fanno elencare tutte, con i tempi.",
+      "words": [
+        {
+          "text": "Allo",
+          "start": 42.783,
+          "end": 42.923
+        },
+        {
+          "text": "scritto",
+          "start": 42.943,
+          "end": 43.203
+        },
+        {
+          "text": "te",
+          "start": 43.243,
+          "end": 43.303
+        },
+        {
+          "text": "le",
+          "start": 43.323,
+          "end": 43.383
+        },
+        {
+          "text": "fanno",
+          "start": 43.403,
+          "end": 43.583
+        },
+        {
+          "text": "elencare",
+          "start": 43.583,
+          "end": 43.943
+        },
+        {
+          "text": "tutte,",
+          "start": 44.043,
+          "end": 44.443
+        },
+        {
+          "text": "con",
+          "start": 44.743,
+          "end": 44.883
+        },
+        {
+          "text": "i",
+          "start": 44.903,
+          "end": 44.943
+        },
+        {
+          "text": "tempi.",
+          "start": 44.983,
+          "end": 45.303
+        }
+      ]
+    },
+    {
+      "start": 46.463,
+      "end": 51.184,
+      "text": "Il metodo: fissa la prima posizione possibile, e per ognuna scorri tutte le seconde,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 46.463,
+          "end": 46.543
+        },
+        {
+          "text": "metodo:",
+          "start": 46.563,
+          "end": 46.843
+        },
+        {
+          "text": "fissa",
+          "start": 47.363,
+          "end": 47.643
+        },
+        {
+          "text": "la",
+          "start": 47.723,
+          "end": 47.763
+        },
+        {
+          "text": "prima",
+          "start": 47.823,
+          "end": 48.003
+        },
+        {
+          "text": "posizione",
+          "start": 48.043,
+          "end": 48.464
+        },
+        {
+          "text": "possibile,",
+          "start": 48.504,
+          "end": 49.004
+        },
+        {
+          "text": "e",
+          "start": 49.344,
+          "end": 49.384
+        },
+        {
+          "text": "per",
+          "start": 49.424,
+          "end": 49.544
+        },
+        {
+          "text": "ognuna",
+          "start": 49.584,
+          "end": 49.864
+        },
+        {
+          "text": "scorri",
+          "start": 49.904,
+          "end": 50.204
+        },
+        {
+          "text": "tutte",
+          "start": 50.304,
+          "end": 50.564
+        },
+        {
+          "text": "le",
+          "start": 50.604,
+          "end": 50.664
+        },
+        {
+          "text": "seconde,",
+          "start": 50.704,
+          "end": 51.184
+        }
+      ]
+    },
+    {
+      "start": 51.404,
+      "end": 52.424,
+      "text": "poi tutte le terze.",
+      "words": [
+        {
+          "text": "poi",
+          "start": 51.404,
+          "end": 51.564
+        },
+        {
+          "text": "tutte",
+          "start": 51.624,
+          "end": 51.864
+        },
+        {
+          "text": "le",
+          "start": 51.904,
+          "end": 51.984
+        },
+        {
+          "text": "terze.",
+          "start": 52.004,
+          "end": 52.424
+        }
+      ]
+    }
+  ]
+}

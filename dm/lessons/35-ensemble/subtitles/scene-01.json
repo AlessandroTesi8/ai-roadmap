@@ -1,0 +1,628 @@
+{
+  "duration": 43.043,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.76,
+      "text": "Venticinque giudici, ognuno sbaglia trentacinque volte su cento.",
+      "words": [
+        {
+          "text": "Venticinque",
+          "start": 0.08,
+          "end": 0.66
+        },
+        {
+          "text": "giudici,",
+          "start": 0.72,
+          "end": 1.08
+        },
+        {
+          "text": "ognuno",
+          "start": 1.48,
+          "end": 1.82
+        },
+        {
+          "text": "sbaglia",
+          "start": 1.88,
+          "end": 2.22
+        },
+        {
+          "text": "trentacinque",
+          "start": 2.3,
+          "end": 2.98
+        },
+        {
+          "text": "volte",
+          "start": 3.02,
+          "end": 3.24
+        },
+        {
+          "text": "su",
+          "start": 3.28,
+          "end": 3.34
+        },
+        {
+          "text": "cento.",
+          "start": 3.44,
+          "end": 3.76
+        }
+      ]
+    },
+    {
+      "start": 4.66,
+      "end": 5.16,
+      "text": "Non un granché.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 4.66,
+          "end": 4.8
+        },
+        {
+          "text": "un",
+          "start": 4.82,
+          "end": 4.88
+        },
+        {
+          "text": "granché.",
+          "start": 4.92,
+          "end": 5.16
+        }
+      ]
+    },
+    {
+      "start": 6.0,
+      "end": 8.741,
+      "text": "Ma se votano, l'errore scende al sei per cento.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 6.0,
+          "end": 6.06
+        },
+        {
+          "text": "se",
+          "start": 6.18,
+          "end": 6.28
+        },
+        {
+          "text": "votano,",
+          "start": 6.38,
+          "end": 6.76
+        },
+        {
+          "text": "l'errore",
+          "start": 7.12,
+          "end": 7.501
+        },
+        {
+          "text": "scende",
+          "start": 7.541,
+          "end": 7.801
+        },
+        {
+          "text": "al",
+          "start": 7.841,
+          "end": 7.941
+        },
+        {
+          "text": "sei",
+          "start": 8.041,
+          "end": 8.201
+        },
+        {
+          "text": "per",
+          "start": 8.241,
+          "end": 8.341
+        },
+        {
+          "text": "cento.",
+          "start": 8.421,
+          "end": 8.741
+        }
+      ]
+    },
+    {
+      "start": 9.341,
+      "end": 9.541,
+      "text": "Perché?",
+      "words": [
+        {
+          "text": "Perché?",
+          "start": 9.341,
+          "end": 9.541
+        }
+      ]
+    },
+    {
+      "start": 10.201,
+      "end": 15.261,
+      "text": "La giuria sbaglia solo se almeno tredici giudici sbagliano insieme sullo stesso caso,",
+      "words": [
+        {
+          "text": "La",
+          "start": 10.201,
+          "end": 10.261
+        },
+        {
+          "text": "giuria",
+          "start": 10.321,
+          "end": 10.541
+        },
+        {
+          "text": "sbaglia",
+          "start": 10.601,
+          "end": 10.921
+        },
+        {
+          "text": "solo",
+          "start": 11.101,
+          "end": 11.421
+        },
+        {
+          "text": "se",
+          "start": 11.521,
+          "end": 11.601
+        },
+        {
+          "text": "almeno",
+          "start": 11.661,
+          "end": 11.941
+        },
+        {
+          "text": "tredici",
+          "start": 12.061,
+          "end": 12.541
+        },
+        {
+          "text": "giudici",
+          "start": 12.621,
+          "end": 13.021
+        },
+        {
+          "text": "sbagliano",
+          "start": 13.081,
+          "end": 13.521
+        },
+        {
+          "text": "insieme",
+          "start": 13.681,
+          "end": 14.281
+        },
+        {
+          "text": "sullo",
+          "start": 14.481,
+          "end": 14.681
+        },
+        {
+          "text": "stesso",
+          "start": 14.701,
+          "end": 14.941
+        },
+        {
+          "text": "caso,",
+          "start": 14.981,
+          "end": 15.261
+        }
+      ]
+    },
+    {
+      "start": 15.781,
+      "end": 16.181,
+      "text": "ed è raro.",
+      "words": [
+        {
+          "text": "ed",
+          "start": 15.781,
+          "end": 15.861
+        },
+        {
+          "text": "è",
+          "start": 15.881,
+          "end": 15.921
+        },
+        {
+          "text": "raro.",
+          "start": 15.981,
+          "end": 16.181
+        }
+      ]
+    },
+    {
+      "start": 16.861,
+      "end": 20.021,
+      "text": "Ma attenzione: il voto amplifica quello che c'è.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 16.861,
+          "end": 16.921
+        },
+        {
+          "text": "attenzione:",
+          "start": 17.261,
+          "end": 17.701
+        },
+        {
+          "text": "il",
+          "start": 18.261,
+          "end": 18.341
+        },
+        {
+          "text": "voto",
+          "start": 18.381,
+          "end": 18.581
+        },
+        {
+          "text": "amplifica",
+          "start": 18.781,
+          "end": 19.401
+        },
+        {
+          "text": "quello",
+          "start": 19.501,
+          "end": 19.721
+        },
+        {
+          "text": "che",
+          "start": 19.761,
+          "end": 19.841
+        },
+        {
+          "text": "c'è.",
+          "start": 19.921,
+          "end": 20.021
+        }
+      ]
+    },
+    {
+      "start": 20.581,
+      "end": 23.822,
+      "text": "Se ognuno fa meglio di una moneta, la giuria fa molto meglio.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 20.581,
+          "end": 20.641
+        },
+        {
+          "text": "ognuno",
+          "start": 20.681,
+          "end": 20.921
+        },
+        {
+          "text": "fa",
+          "start": 21.021,
+          "end": 21.081
+        },
+        {
+          "text": "meglio",
+          "start": 21.241,
+          "end": 21.621
+        },
+        {
+          "text": "di",
+          "start": 21.661,
+          "end": 21.701
+        },
+        {
+          "text": "una",
+          "start": 21.721,
+          "end": 21.821
+        },
+        {
+          "text": "moneta,",
+          "start": 21.862,
+          "end": 22.182
+        },
+        {
+          "text": "la",
+          "start": 22.482,
+          "end": 22.542
+        },
+        {
+          "text": "giuria",
+          "start": 22.582,
+          "end": 22.802
+        },
+        {
+          "text": "fa",
+          "start": 22.842,
+          "end": 22.922
+        },
+        {
+          "text": "molto",
+          "start": 23.102,
+          "end": 23.462
+        },
+        {
+          "text": "meglio.",
+          "start": 23.502,
+          "end": 23.822
+        }
+      ]
+    },
+    {
+      "start": 24.242,
+      "end": 26.502,
+      "text": "Se ognuno fa peggio, la giuria è un disastro.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 24.242,
+          "end": 24.302
+        },
+        {
+          "text": "ognuno",
+          "start": 24.342,
+          "end": 24.542
+        },
+        {
+          "text": "fa",
+          "start": 24.582,
+          "end": 24.642
+        },
+        {
+          "text": "peggio,",
+          "start": 24.722,
+          "end": 25.002
+        },
+        {
+          "text": "la",
+          "start": 25.282,
+          "end": 25.342
+        },
+        {
+          "text": "giuria",
+          "start": 25.402,
+          "end": 25.642
+        },
+        {
+          "text": "è",
+          "start": 25.802,
+          "end": 25.842
+        },
+        {
+          "text": "un",
+          "start": 25.902,
+          "end": 25.982
+        },
+        {
+          "text": "disastro.",
+          "start": 26.022,
+          "end": 26.502
+        }
+      ]
+    },
+    {
+      "start": 27.342,
+      "end": 28.682,
+      "text": "E c'è una condizione nascosta:",
+      "words": [
+        {
+          "text": "E",
+          "start": 27.342,
+          "end": 27.382
+        },
+        {
+          "text": "c'è",
+          "start": 27.442,
+          "end": 27.562
+        },
+        {
+          "text": "una",
+          "start": 27.602,
+          "end": 27.682
+        },
+        {
+          "text": "condizione",
+          "start": 27.722,
+          "end": 28.122
+        },
+        {
+          "text": "nascosta:",
+          "start": 28.182,
+          "end": 28.682
+        }
+      ]
+    },
+    {
+      "start": 29.262,
+      "end": 31.442,
+      "text": "devono sbagliare in casi diversi.",
+      "words": [
+        {
+          "text": "devono",
+          "start": 29.262,
+          "end": 29.522
+        },
+        {
+          "text": "sbagliare",
+          "start": 29.582,
+          "end": 30.142
+        },
+        {
+          "text": "in",
+          "start": 30.282,
+          "end": 30.382
+        },
+        {
+          "text": "casi",
+          "start": 30.462,
+          "end": 30.762
+        },
+        {
+          "text": "diversi.",
+          "start": 30.982,
+          "end": 31.442
+        }
+      ]
+    },
+    {
+      "start": 32.102,
+      "end": 34.962,
+      "text": "Venticinque copie dello stesso giudice danno lo stesso verdetto.",
+      "words": [
+        {
+          "text": "Venticinque",
+          "start": 32.102,
+          "end": 32.582
+        },
+        {
+          "text": "copie",
+          "start": 32.622,
+          "end": 32.862
+        },
+        {
+          "text": "dello",
+          "start": 32.902,
+          "end": 33.062
+        },
+        {
+          "text": "stesso",
+          "start": 33.102,
+          "end": 33.402
+        },
+        {
+          "text": "giudice",
+          "start": 33.462,
+          "end": 33.822
+        },
+        {
+          "text": "danno",
+          "start": 34.022,
+          "end": 34.222
+        },
+        {
+          "text": "lo",
+          "start": 34.262,
+          "end": 34.322
+        },
+        {
+          "text": "stesso",
+          "start": 34.342,
+          "end": 34.562
+        },
+        {
+          "text": "verdetto.",
+          "start": 34.602,
+          "end": 34.962
+        }
+      ]
+    },
+    {
+      "start": 35.702,
+      "end": 39.283,
+      "text": "Quindi due ingredienti: meglio del caso, e diversi fra loro.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 35.702,
+          "end": 35.922
+        },
+        {
+          "text": "due",
+          "start": 36.162,
+          "end": 36.322
+        },
+        {
+          "text": "ingredienti:",
+          "start": 36.342,
+          "end": 36.863
+        },
+        {
+          "text": "meglio",
+          "start": 37.423,
+          "end": 37.683
+        },
+        {
+          "text": "del",
+          "start": 37.723,
+          "end": 37.823
+        },
+        {
+          "text": "caso,",
+          "start": 37.863,
+          "end": 38.143
+        },
+        {
+          "text": "e",
+          "start": 38.403,
+          "end": 38.443
+        },
+        {
+          "text": "diversi",
+          "start": 38.503,
+          "end": 38.883
+        },
+        {
+          "text": "fra",
+          "start": 38.923,
+          "end": 39.023
+        },
+        {
+          "text": "loro.",
+          "start": 39.103,
+          "end": 39.283
+        }
+      ]
+    },
+    {
+      "start": 39.963,
+      "end": 42.543,
+      "text": "Tutta la lezione è un modo per ottenere la diversità.",
+      "words": [
+        {
+          "text": "Tutta",
+          "start": 39.963,
+          "end": 40.203
+        },
+        {
+          "text": "la",
+          "start": 40.223,
+          "end": 40.283
+        },
+        {
+          "text": "lezione",
+          "start": 40.323,
+          "end": 40.703
+        },
+        {
+          "text": "è",
+          "start": 40.763,
+          "end": 40.803
+        },
+        {
+          "text": "un",
+          "start": 40.823,
+          "end": 40.883
+        },
+        {
+          "text": "modo",
+          "start": 40.943,
+          "end": 41.163
+        },
+        {
+          "text": "per",
+          "start": 41.203,
+          "end": 41.303
+        },
+        {
+          "text": "ottenere",
+          "start": 41.343,
+          "end": 41.703
+        },
+        {
+          "text": "la",
+          "start": 41.843,
+          "end": 41.923
+        },
+        {
+          "text": "diversità.",
+          "start": 42.023,
+          "end": 42.543
+        }
+      ]
+    }
+  ]
+}

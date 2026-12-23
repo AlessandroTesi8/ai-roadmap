@@ -1,0 +1,391 @@
+{
+  "duration": 26.787,
+  "segments": [
+    {
+      "start": 0.602,
+      "end": 3.523,
+      "text": "Il divario fra training e test è il sintomo.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.602,
+          "end": 0.682
+        },
+        {
+          "text": "divario",
+          "start": 0.722,
+          "end": 1.123
+        },
+        {
+          "text": "fra",
+          "start": 1.163,
+          "end": 1.283
+        },
+        {
+          "text": "training",
+          "start": 1.383,
+          "end": 1.883
+        },
+        {
+          "text": "e",
+          "start": 1.943,
+          "end": 1.983
+        },
+        {
+          "text": "test",
+          "start": 2.063,
+          "end": 2.383
+        },
+        {
+          "text": "è",
+          "start": 2.723,
+          "end": 2.763
+        },
+        {
+          "text": "il",
+          "start": 2.883,
+          "end": 2.963
+        },
+        {
+          "text": "sintomo.",
+          "start": 3.063,
+          "end": 3.523
+        }
+      ]
+    },
+    {
+      "start": 4.183,
+      "end": 7.364,
+      "text": "La formula con omega è un esercizio quasi garantito.",
+      "words": [
+        {
+          "text": "La",
+          "start": 4.183,
+          "end": 4.243
+        },
+        {
+          "text": "formula",
+          "start": 4.283,
+          "end": 4.623
+        },
+        {
+          "text": "con",
+          "start": 4.703,
+          "end": 4.843
+        },
+        {
+          "text": "omega",
+          "start": 4.903,
+          "end": 5.243
+        },
+        {
+          "text": "è",
+          "start": 5.503,
+          "end": 5.543
+        },
+        {
+          "text": "un",
+          "start": 5.583,
+          "end": 5.643
+        },
+        {
+          "text": "esercizio",
+          "start": 5.683,
+          "end": 6.183
+        },
+        {
+          "text": "quasi",
+          "start": 6.383,
+          "end": 6.784
+        },
+        {
+          "text": "garantito.",
+          "start": 6.824,
+          "end": 7.364
+        }
+      ]
+    },
+    {
+      "start": 8.364,
+      "end": 9.184,
+      "text": "Due modi di potare.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 8.364,
+          "end": 8.484
+        },
+        {
+          "text": "modi",
+          "start": 8.524,
+          "end": 8.704
+        },
+        {
+          "text": "di",
+          "start": 8.744,
+          "end": 8.804
+        },
+        {
+          "text": "potare.",
+          "start": 8.844,
+          "end": 9.184
+        }
+      ]
+    },
+    {
+      "start": 9.924,
+      "end": 12.885,
+      "text": "E tre insiemi di dati, con tre compiti diversi.",
+      "words": [
+        {
+          "text": "E",
+          "start": 9.924,
+          "end": 9.964
+        },
+        {
+          "text": "tre",
+          "start": 10.084,
+          "end": 10.244
+        },
+        {
+          "text": "insiemi",
+          "start": 10.304,
+          "end": 10.684
+        },
+        {
+          "text": "di",
+          "start": 10.744,
+          "end": 10.804
+        },
+        {
+          "text": "dati,",
+          "start": 10.844,
+          "end": 11.164
+        },
+        {
+          "text": "con",
+          "start": 11.404,
+          "end": 11.584
+        },
+        {
+          "text": "tre",
+          "start": 11.684,
+          "end": 11.824
+        },
+        {
+          "text": "compiti",
+          "start": 12.004,
+          "end": 12.425
+        },
+        {
+          "text": "diversi.",
+          "start": 12.465,
+          "end": 12.885
+        }
+      ]
+    },
+    {
+      "start": 13.925,
+      "end": 15.705,
+      "text": "Finora un errore valeva un errore.",
+      "words": [
+        {
+          "text": "Finora",
+          "start": 13.925,
+          "end": 14.225
+        },
+        {
+          "text": "un",
+          "start": 14.305,
+          "end": 14.385
+        },
+        {
+          "text": "errore",
+          "start": 14.425,
+          "end": 14.785
+        },
+        {
+          "text": "valeva",
+          "start": 14.945,
+          "end": 15.205
+        },
+        {
+          "text": "un",
+          "start": 15.265,
+          "end": 15.345
+        },
+        {
+          "text": "errore.",
+          "start": 15.385,
+          "end": 15.705
+        }
+      ]
+    },
+    {
+      "start": 16.565,
+      "end": 18.206,
+      "text": "Ma dire a un malato che è sano,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 16.565,
+          "end": 16.625
+        },
+        {
+          "text": "dire",
+          "start": 16.705,
+          "end": 16.885
+        },
+        {
+          "text": "a",
+          "start": 16.925,
+          "end": 16.965
+        },
+        {
+          "text": "un",
+          "start": 16.985,
+          "end": 17.045
+        },
+        {
+          "text": "malato",
+          "start": 17.085,
+          "end": 17.405
+        },
+        {
+          "text": "che",
+          "start": 17.465,
+          "end": 17.545
+        },
+        {
+          "text": "è",
+          "start": 17.605,
+          "end": 17.645
+        },
+        {
+          "text": "sano,",
+          "start": 17.825,
+          "end": 18.206
+        }
+      ]
+    },
+    {
+      "start": 18.786,
+      "end": 21.786,
+      "text": "e dire a un sano che è malato, non pesano uguale.",
+      "words": [
+        {
+          "text": "e",
+          "start": 18.786,
+          "end": 18.826
+        },
+        {
+          "text": "dire",
+          "start": 18.886,
+          "end": 19.086
+        },
+        {
+          "text": "a",
+          "start": 19.146,
+          "end": 19.186
+        },
+        {
+          "text": "un",
+          "start": 19.206,
+          "end": 19.306
+        },
+        {
+          "text": "sano",
+          "start": 19.426,
+          "end": 19.706
+        },
+        {
+          "text": "che",
+          "start": 19.786,
+          "end": 19.866
+        },
+        {
+          "text": "è",
+          "start": 19.906,
+          "end": 19.946
+        },
+        {
+          "text": "malato,",
+          "start": 20.026,
+          "end": 20.426
+        },
+        {
+          "text": "non",
+          "start": 20.866,
+          "end": 21.006
+        },
+        {
+          "text": "pesano",
+          "start": 21.086,
+          "end": 21.426
+        },
+        {
+          "text": "uguale.",
+          "start": 21.486,
+          "end": 21.786
+        }
+      ]
+    },
+    {
+      "start": 22.546,
+      "end": 26.287,
+      "text": "Nella prossima lezione impariamo a giudicare un classificatore sul serio.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 22.546,
+          "end": 22.726
+        },
+        {
+          "text": "prossima",
+          "start": 22.746,
+          "end": 23.026
+        },
+        {
+          "text": "lezione",
+          "start": 23.066,
+          "end": 23.406
+        },
+        {
+          "text": "impariamo",
+          "start": 23.567,
+          "end": 23.907
+        },
+        {
+          "text": "a",
+          "start": 23.947,
+          "end": 23.987
+        },
+        {
+          "text": "giudicare",
+          "start": 24.027,
+          "end": 24.487
+        },
+        {
+          "text": "un",
+          "start": 24.587,
+          "end": 24.667
+        },
+        {
+          "text": "classificatore",
+          "start": 24.707,
+          "end": 25.467
+        },
+        {
+          "text": "sul",
+          "start": 25.727,
+          "end": 25.907
+        },
+        {
+          "text": "serio.",
+          "start": 25.967,
+          "end": 26.287
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,695 @@
+{
+  "duration": 49.581,
+  "segments": [
+    {
+      "start": 0.557,
+      "end": 2.217,
+      "text": "Il perceptron impara così.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.557,
+          "end": 0.657
+        },
+        {
+          "text": "perceptron",
+          "start": 0.717,
+          "end": 1.417
+        },
+        {
+          "text": "impara",
+          "start": 1.657,
+          "end": 1.937
+        },
+        {
+          "text": "così.",
+          "start": 1.997,
+          "end": 2.217
+        }
+      ]
+    },
+    {
+      "start": 2.937,
+      "end": 5.297,
+      "text": "Mostra un esempio, guarda la risposta.",
+      "words": [
+        {
+          "text": "Mostra",
+          "start": 2.937,
+          "end": 3.217
+        },
+        {
+          "text": "un",
+          "start": 3.277,
+          "end": 3.337
+        },
+        {
+          "text": "esempio,",
+          "start": 3.377,
+          "end": 3.817
+        },
+        {
+          "text": "guarda",
+          "start": 4.377,
+          "end": 4.637
+        },
+        {
+          "text": "la",
+          "start": 4.697,
+          "end": 4.757
+        },
+        {
+          "text": "risposta.",
+          "start": 4.797,
+          "end": 5.297
+        }
+      ]
+    },
+    {
+      "start": 6.157,
+      "end": 6.477,
+      "text": "Giusta?",
+      "words": [
+        {
+          "text": "Giusta?",
+          "start": 6.157,
+          "end": 6.477
+        }
+      ]
+    },
+    {
+      "start": 6.777,
+      "end": 7.698,
+      "text": "Non toccare niente.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 6.777,
+          "end": 6.917
+        },
+        {
+          "text": "toccare",
+          "start": 6.977,
+          "end": 7.298
+        },
+        {
+          "text": "niente.",
+          "start": 7.338,
+          "end": 7.698
+        }
+      ]
+    },
+    {
+      "start": 8.478,
+      "end": 8.978,
+      "text": "Sbagliata?",
+      "words": [
+        {
+          "text": "Sbagliata?",
+          "start": 8.478,
+          "end": 8.978
+        }
+      ]
+    },
+    {
+      "start": 9.578,
+      "end": 10.198,
+      "text": "Sposta i pesi.",
+      "words": [
+        {
+          "text": "Sposta",
+          "start": 9.578,
+          "end": 9.918
+        },
+        {
+          "text": "i",
+          "start": 9.938,
+          "end": 9.978
+        },
+        {
+          "text": "pesi.",
+          "start": 9.978,
+          "end": 10.198
+        }
+      ]
+    },
+    {
+      "start": 11.358,
+      "end": 15.818,
+      "text": "Se dovevi dire uno e hai detto zero, alza i pesi degli ingressi accesi e",
+      "words": [
+        {
+          "text": "Se",
+          "start": 11.358,
+          "end": 11.438
+        },
+        {
+          "text": "dovevi",
+          "start": 11.518,
+          "end": 11.778
+        },
+        {
+          "text": "dire",
+          "start": 11.818,
+          "end": 12.018
+        },
+        {
+          "text": "uno",
+          "start": 12.218,
+          "end": 12.438
+        },
+        {
+          "text": "e",
+          "start": 12.618,
+          "end": 12.658
+        },
+        {
+          "text": "hai",
+          "start": 12.658,
+          "end": 12.758
+        },
+        {
+          "text": "detto",
+          "start": 12.778,
+          "end": 12.978
+        },
+        {
+          "text": "zero,",
+          "start": 13.098,
+          "end": 13.418
+        },
+        {
+          "text": "alza",
+          "start": 13.778,
+          "end": 14.058
+        },
+        {
+          "text": "i",
+          "start": 14.118,
+          "end": 14.158
+        },
+        {
+          "text": "pesi",
+          "start": 14.158,
+          "end": 14.378
+        },
+        {
+          "text": "degli",
+          "start": 14.398,
+          "end": 14.598
+        },
+        {
+          "text": "ingressi",
+          "start": 14.618,
+          "end": 14.978
+        },
+        {
+          "text": "accesi",
+          "start": 15.018,
+          "end": 15.478
+        },
+        {
+          "text": "e",
+          "start": 15.778,
+          "end": 15.818
+        }
+      ]
+    },
+    {
+      "start": 15.838,
+      "end": 16.658,
+      "text": "abbassa la soglia.",
+      "words": [
+        {
+          "text": "abbassa",
+          "start": 15.838,
+          "end": 16.178
+        },
+        {
+          "text": "la",
+          "start": 16.238,
+          "end": 16.298
+        },
+        {
+          "text": "soglia.",
+          "start": 16.318,
+          "end": 16.658
+        }
+      ]
+    },
+    {
+      "start": 17.278,
+      "end": 18.918,
+      "text": "Se è il contrario, fai l'opposto.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 17.278,
+          "end": 17.378
+        },
+        {
+          "text": "è",
+          "start": 17.398,
+          "end": 17.438
+        },
+        {
+          "text": "il",
+          "start": 17.458,
+          "end": 17.538
+        },
+        {
+          "text": "contrario,",
+          "start": 17.598,
+          "end": 18.118
+        },
+        {
+          "text": "fai",
+          "start": 18.358,
+          "end": 18.478
+        },
+        {
+          "text": "l'opposto.",
+          "start": 18.498,
+          "end": 18.918
+        }
+      ]
+    },
+    {
+      "start": 20.118,
+      "end": 21.679,
+      "text": "Un ingresso spento non ha colpe,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 20.118,
+          "end": 20.198
+        },
+        {
+          "text": "ingresso",
+          "start": 20.218,
+          "end": 20.538
+        },
+        {
+          "text": "spento",
+          "start": 20.598,
+          "end": 20.999
+        },
+        {
+          "text": "non",
+          "start": 21.059,
+          "end": 21.179
+        },
+        {
+          "text": "ha",
+          "start": 21.199,
+          "end": 21.239
+        },
+        {
+          "text": "colpe,",
+          "start": 21.339,
+          "end": 21.679
+        }
+      ]
+    },
+    {
+      "start": 22.379,
+      "end": 23.419,
+      "text": "e il suo peso non cambia.",
+      "words": [
+        {
+          "text": "e",
+          "start": 22.379,
+          "end": 22.419
+        },
+        {
+          "text": "il",
+          "start": 22.439,
+          "end": 22.519
+        },
+        {
+          "text": "suo",
+          "start": 22.539,
+          "end": 22.639
+        },
+        {
+          "text": "peso",
+          "start": 22.659,
+          "end": 22.879
+        },
+        {
+          "text": "non",
+          "start": 22.919,
+          "end": 23.019
+        },
+        {
+          "text": "cambia.",
+          "start": 23.079,
+          "end": 23.419
+        }
+      ]
+    },
+    {
+      "start": 24.439,
+      "end": 28.059,
+      "text": "Impariamo l'AND: sì solo se entrambi sono accesi.",
+      "words": [
+        {
+          "text": "Impariamo",
+          "start": 24.439,
+          "end": 24.799
+        },
+        {
+          "text": "l'AND:",
+          "start": 25.019,
+          "end": 25.319
+        },
+        {
+          "text": "sì",
+          "start": 26.299,
+          "end": 26.379
+        },
+        {
+          "text": "solo",
+          "start": 26.659,
+          "end": 26.839
+        },
+        {
+          "text": "se",
+          "start": 26.879,
+          "end": 26.939
+        },
+        {
+          "text": "entrambi",
+          "start": 26.999,
+          "end": 27.439
+        },
+        {
+          "text": "sono",
+          "start": 27.499,
+          "end": 27.619
+        },
+        {
+          "text": "accesi.",
+          "start": 27.659,
+          "end": 28.059
+        }
+      ]
+    },
+    {
+      "start": 28.919,
+      "end": 30.119,
+      "text": "Tutto parte da zero.",
+      "words": [
+        {
+          "text": "Tutto",
+          "start": 28.919,
+          "end": 29.259
+        },
+        {
+          "text": "parte",
+          "start": 29.439,
+          "end": 29.699
+        },
+        {
+          "text": "da",
+          "start": 29.739,
+          "end": 29.799
+        },
+        {
+          "text": "zero.",
+          "start": 29.879,
+          "end": 30.119
+        }
+      ]
+    },
+    {
+      "start": 30.879,
+      "end": 32.819,
+      "text": "Il primo errore è sul caso uno, uno.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 30.879,
+          "end": 30.979
+        },
+        {
+          "text": "primo",
+          "start": 31.019,
+          "end": 31.219
+        },
+        {
+          "text": "errore",
+          "start": 31.259,
+          "end": 31.539
+        },
+        {
+          "text": "è",
+          "start": 31.579,
+          "end": 31.619
+        },
+        {
+          "text": "sul",
+          "start": 31.679,
+          "end": 31.819
+        },
+        {
+          "text": "caso",
+          "start": 31.879,
+          "end": 32.139
+        },
+        {
+          "text": "uno,",
+          "start": 32.319,
+          "end": 32.519
+        },
+        {
+          "text": "uno.",
+          "start": 32.639,
+          "end": 32.819
+        }
+      ]
+    },
+    {
+      "start": 33.559,
+      "end": 35.44,
+      "text": "Poi si esagera, e si corregge.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 33.559,
+          "end": 33.739
+        },
+        {
+          "text": "si",
+          "start": 33.859,
+          "end": 33.899
+        },
+        {
+          "text": "esagera,",
+          "start": 33.959,
+          "end": 34.419
+        },
+        {
+          "text": "e",
+          "start": 34.76,
+          "end": 34.8
+        },
+        {
+          "text": "si",
+          "start": 34.88,
+          "end": 34.96
+        },
+        {
+          "text": "corregge.",
+          "start": 35.02,
+          "end": 35.44
+        }
+      ]
+    },
+    {
+      "start": 36.22,
+      "end": 38.1,
+      "text": "Alla sesta epoca nessun errore:",
+      "words": [
+        {
+          "text": "Alla",
+          "start": 36.22,
+          "end": 36.4
+        },
+        {
+          "text": "sesta",
+          "start": 36.46,
+          "end": 36.74
+        },
+        {
+          "text": "epoca",
+          "start": 36.84,
+          "end": 37.16
+        },
+        {
+          "text": "nessun",
+          "start": 37.4,
+          "end": 37.72
+        },
+        {
+          "text": "errore:",
+          "start": 37.78,
+          "end": 38.1
+        }
+      ]
+    },
+    {
+      "start": 38.76,
+      "end": 41.02,
+      "text": "pesi due e uno, soglia due.",
+      "words": [
+        {
+          "text": "pesi",
+          "start": 38.76,
+          "end": 39.06
+        },
+        {
+          "text": "due",
+          "start": 39.3,
+          "end": 39.5
+        },
+        {
+          "text": "e",
+          "start": 39.7,
+          "end": 39.74
+        },
+        {
+          "text": "uno,",
+          "start": 39.84,
+          "end": 40.02
+        },
+        {
+          "text": "soglia",
+          "start": 40.46,
+          "end": 40.72
+        },
+        {
+          "text": "due.",
+          "start": 40.84,
+          "end": 41.02
+        }
+      ]
+    },
+    {
+      "start": 41.94,
+      "end": 44.64,
+      "text": "Verifica: due più uno fa tre, più di due.",
+      "words": [
+        {
+          "text": "Verifica:",
+          "start": 41.94,
+          "end": 42.36
+        },
+        {
+          "text": "due",
+          "start": 43.24,
+          "end": 43.36
+        },
+        {
+          "text": "più",
+          "start": 43.38,
+          "end": 43.46
+        },
+        {
+          "text": "uno",
+          "start": 43.5,
+          "end": 43.62
+        },
+        {
+          "text": "fa",
+          "start": 43.68,
+          "end": 43.74
+        },
+        {
+          "text": "tre,",
+          "start": 43.84,
+          "end": 43.98
+        },
+        {
+          "text": "più",
+          "start": 44.2,
+          "end": 44.3
+        },
+        {
+          "text": "di",
+          "start": 44.36,
+          "end": 44.42
+        },
+        {
+          "text": "due.",
+          "start": 44.46,
+          "end": 44.64
+        }
+      ]
+    },
+    {
+      "start": 45.4,
+      "end": 46.32,
+      "text": "Da soli non bastano.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 45.4,
+          "end": 45.46
+        },
+        {
+          "text": "soli",
+          "start": 45.52,
+          "end": 45.7
+        },
+        {
+          "text": "non",
+          "start": 45.76,
+          "end": 45.86
+        },
+        {
+          "text": "bastano.",
+          "start": 45.92,
+          "end": 46.32
+        }
+      ]
+    },
+    {
+      "start": 47.42,
+      "end": 49.081,
+      "text": "Lambda è la grandezza del passo.",
+      "words": [
+        {
+          "text": "Lambda",
+          "start": 47.42,
+          "end": 47.72
+        },
+        {
+          "text": "è",
+          "start": 47.9,
+          "end": 47.94
+        },
+        {
+          "text": "la",
+          "start": 47.98,
+          "end": 48.04
+        },
+        {
+          "text": "grandezza",
+          "start": 48.1,
+          "end": 48.521
+        },
+        {
+          "text": "del",
+          "start": 48.561,
+          "end": 48.681
+        },
+        {
+          "text": "passo.",
+          "start": 48.741,
+          "end": 49.081
+        }
+      ]
+    }
+  ]
+}

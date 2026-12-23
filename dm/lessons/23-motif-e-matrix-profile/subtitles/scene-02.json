@@ -1,0 +1,760 @@
+{
+  "duration": 48.276,
+  "segments": [
+    {
+      "start": 0.192,
+      "end": 3.173,
+      "text": "L'idea che ha semplificato tutto si chiama matrix profile.",
+      "words": [
+        {
+          "text": "L'idea",
+          "start": 0.192,
+          "end": 0.452
+        },
+        {
+          "text": "che",
+          "start": 0.472,
+          "end": 0.532
+        },
+        {
+          "text": "ha",
+          "start": 0.552,
+          "end": 0.5920000000000001
+        },
+        {
+          "text": "semplificato",
+          "start": 0.612,
+          "end": 1.132
+        },
+        {
+          "text": "tutto",
+          "start": 1.172,
+          "end": 1.412
+        },
+        {
+          "text": "si",
+          "start": 1.452,
+          "end": 1.532
+        },
+        {
+          "text": "chiama",
+          "start": 1.572,
+          "end": 1.772
+        },
+        {
+          "text": "matrix",
+          "start": 2.012,
+          "end": 2.433
+        },
+        {
+          "text": "profile.",
+          "start": 2.573,
+          "end": 3.173
+        }
+      ]
+    },
+    {
+      "start": 4.093,
+      "end": 6.633,
+      "text": "Fai scorrere una finestra e prendi tutti i pezzi.",
+      "words": [
+        {
+          "text": "Fai",
+          "start": 4.093,
+          "end": 4.273
+        },
+        {
+          "text": "scorrere",
+          "start": 4.313,
+          "end": 4.673
+        },
+        {
+          "text": "una",
+          "start": 4.713,
+          "end": 4.813
+        },
+        {
+          "text": "finestra",
+          "start": 4.853,
+          "end": 5.293
+        },
+        {
+          "text": "e",
+          "start": 5.533,
+          "end": 5.573
+        },
+        {
+          "text": "prendi",
+          "start": 5.613,
+          "end": 5.893
+        },
+        {
+          "text": "tutti",
+          "start": 5.993,
+          "end": 6.213
+        },
+        {
+          "text": "i",
+          "start": 6.253,
+          "end": 6.293
+        },
+        {
+          "text": "pezzi.",
+          "start": 6.293,
+          "end": 6.633
+        }
+      ]
+    },
+    {
+      "start": 7.493,
+      "end": 10.533,
+      "text": "Immagina la tabella di tutte le distanze: sarebbe enorme.",
+      "words": [
+        {
+          "text": "Immagina",
+          "start": 7.493,
+          "end": 7.893
+        },
+        {
+          "text": "la",
+          "start": 7.933,
+          "end": 7.993
+        },
+        {
+          "text": "tabella",
+          "start": 8.013,
+          "end": 8.313
+        },
+        {
+          "text": "di",
+          "start": 8.333,
+          "end": 8.393
+        },
+        {
+          "text": "tutte",
+          "start": 8.473,
+          "end": 8.713
+        },
+        {
+          "text": "le",
+          "start": 8.753,
+          "end": 8.813
+        },
+        {
+          "text": "distanze:",
+          "start": 8.853,
+          "end": 9.373
+        },
+        {
+          "text": "sarebbe",
+          "start": 9.793,
+          "end": 10.073
+        },
+        {
+          "text": "enorme.",
+          "start": 10.133,
+          "end": 10.533
+        }
+      ]
+    },
+    {
+      "start": 11.233,
+      "end": 11.873,
+      "text": "Ma non ti serve.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 11.233,
+          "end": 11.293
+        },
+        {
+          "text": "non",
+          "start": 11.333,
+          "end": 11.453
+        },
+        {
+          "text": "ti",
+          "start": 11.473,
+          "end": 11.533
+        },
+        {
+          "text": "serve.",
+          "start": 11.593,
+          "end": 11.873
+        }
+      ]
+    },
+    {
+      "start": 12.633,
+      "end": 14.533,
+      "text": "Di ogni pezzo vuoi sapere solo una cosa:",
+      "words": [
+        {
+          "text": "Di",
+          "start": 12.633,
+          "end": 12.673
+        },
+        {
+          "text": "ogni",
+          "start": 12.733,
+          "end": 12.893
+        },
+        {
+          "text": "pezzo",
+          "start": 12.993,
+          "end": 13.333
+        },
+        {
+          "text": "vuoi",
+          "start": 13.373,
+          "end": 13.473
+        },
+        {
+          "text": "sapere",
+          "start": 13.513,
+          "end": 13.773
+        },
+        {
+          "text": "solo",
+          "start": 13.853,
+          "end": 14.053
+        },
+        {
+          "text": "una",
+          "start": 14.093,
+          "end": 14.213
+        },
+        {
+          "text": "cosa:",
+          "start": 14.253,
+          "end": 14.533
+        }
+      ]
+    },
+    {
+      "start": 15.153,
+      "end": 17.254,
+      "text": "quanto dista da quello che gli somiglia di più.",
+      "words": [
+        {
+          "text": "quanto",
+          "start": 15.153,
+          "end": 15.493
+        },
+        {
+          "text": "dista",
+          "start": 15.553,
+          "end": 15.914
+        },
+        {
+          "text": "da",
+          "start": 16.174,
+          "end": 16.234
+        },
+        {
+          "text": "quello",
+          "start": 16.294,
+          "end": 16.514
+        },
+        {
+          "text": "che",
+          "start": 16.554,
+          "end": 16.614
+        },
+        {
+          "text": "gli",
+          "start": 16.634,
+          "end": 16.714
+        },
+        {
+          "text": "somiglia",
+          "start": 16.754,
+          "end": 17.034
+        },
+        {
+          "text": "di",
+          "start": 17.074,
+          "end": 17.134
+        },
+        {
+          "text": "più.",
+          "start": 17.154,
+          "end": 17.254
+        }
+      ]
+    },
+    {
+      "start": 18.574,
+      "end": 21.374,
+      "text": "Mettendo in fila questi numeri ottieni una nuova serie,",
+      "words": [
+        {
+          "text": "Mettendo",
+          "start": 18.574,
+          "end": 18.894
+        },
+        {
+          "text": "in",
+          "start": 18.934,
+          "end": 18.994
+        },
+        {
+          "text": "fila",
+          "start": 19.034,
+          "end": 19.254
+        },
+        {
+          "text": "questi",
+          "start": 19.274,
+          "end": 19.514
+        },
+        {
+          "text": "numeri",
+          "start": 19.574,
+          "end": 19.854
+        },
+        {
+          "text": "ottieni",
+          "start": 19.974,
+          "end": 20.354
+        },
+        {
+          "text": "una",
+          "start": 20.414,
+          "end": 20.514
+        },
+        {
+          "text": "nuova",
+          "start": 20.614,
+          "end": 20.934
+        },
+        {
+          "text": "serie,",
+          "start": 21.014,
+          "end": 21.374
+        }
+      ]
+    },
+    {
+      "start": 21.794,
+      "end": 22.934,
+      "text": "lunga quasi come la prima.",
+      "words": [
+        {
+          "text": "lunga",
+          "start": 21.794,
+          "end": 22.014
+        },
+        {
+          "text": "quasi",
+          "start": 22.114,
+          "end": 22.374
+        },
+        {
+          "text": "come",
+          "start": 22.414,
+          "end": 22.554
+        },
+        {
+          "text": "la",
+          "start": 22.614,
+          "end": 22.654
+        },
+        {
+          "text": "prima.",
+          "start": 22.694,
+          "end": 22.934
+        }
+      ]
+    },
+    {
+      "start": 23.454,
+      "end": 24.934,
+      "text": "È il matrix profile.",
+      "words": [
+        {
+          "text": "È",
+          "start": 23.454,
+          "end": 23.494
+        },
+        {
+          "text": "il",
+          "start": 23.594,
+          "end": 23.694
+        },
+        {
+          "text": "matrix",
+          "start": 23.794,
+          "end": 24.194
+        },
+        {
+          "text": "profile.",
+          "start": 24.334,
+          "end": 24.934
+        }
+      ]
+    },
+    {
+      "start": 25.994,
+      "end": 28.454,
+      "text": "E in una seconda lista ti segni dove sta quel vicino.",
+      "words": [
+        {
+          "text": "E",
+          "start": 25.994,
+          "end": 26.034
+        },
+        {
+          "text": "in",
+          "start": 26.134,
+          "end": 26.214
+        },
+        {
+          "text": "una",
+          "start": 26.254,
+          "end": 26.354
+        },
+        {
+          "text": "seconda",
+          "start": 26.394,
+          "end": 26.694
+        },
+        {
+          "text": "lista",
+          "start": 26.734,
+          "end": 26.954
+        },
+        {
+          "text": "ti",
+          "start": 26.994,
+          "end": 27.054
+        },
+        {
+          "text": "segni",
+          "start": 27.114,
+          "end": 27.354
+        },
+        {
+          "text": "dove",
+          "start": 27.474,
+          "end": 27.674
+        },
+        {
+          "text": "sta",
+          "start": 27.714,
+          "end": 27.834
+        },
+        {
+          "text": "quel",
+          "start": 27.914,
+          "end": 28.054
+        },
+        {
+          "text": "vicino.",
+          "start": 28.094,
+          "end": 28.454
+        }
+      ]
+    },
+    {
+      "start": 29.434,
+      "end": 32.075,
+      "text": "Attento a un dettaglio: non è un'amicizia ricambiata.",
+      "words": [
+        {
+          "text": "Attento",
+          "start": 29.434,
+          "end": 29.735
+        },
+        {
+          "text": "a",
+          "start": 29.755,
+          "end": 29.795
+        },
+        {
+          "text": "un",
+          "start": 29.795,
+          "end": 29.855
+        },
+        {
+          "text": "dettaglio:",
+          "start": 29.855,
+          "end": 30.295
+        },
+        {
+          "text": "non",
+          "start": 30.715,
+          "end": 30.895
+        },
+        {
+          "text": "è",
+          "start": 30.935,
+          "end": 30.975
+        },
+        {
+          "text": "un'amicizia",
+          "start": 31.035,
+          "end": 31.535
+        },
+        {
+          "text": "ricambiata.",
+          "start": 31.555,
+          "end": 32.075
+        }
+      ]
+    },
+    {
+      "start": 32.755,
+      "end": 35.255,
+      "text": "Io posso somigliare a te più che a chiunque altro,",
+      "words": [
+        {
+          "text": "Io",
+          "start": 32.755,
+          "end": 32.875
+        },
+        {
+          "text": "posso",
+          "start": 32.915,
+          "end": 33.115
+        },
+        {
+          "text": "somigliare",
+          "start": 33.155,
+          "end": 33.555
+        },
+        {
+          "text": "a",
+          "start": 33.595,
+          "end": 33.635
+        },
+        {
+          "text": "te",
+          "start": 33.675,
+          "end": 33.775
+        },
+        {
+          "text": "più",
+          "start": 34.015,
+          "end": 34.175
+        },
+        {
+          "text": "che",
+          "start": 34.255,
+          "end": 34.335
+        },
+        {
+          "text": "a",
+          "start": 34.375,
+          "end": 34.415
+        },
+        {
+          "text": "chiunque",
+          "start": 34.435,
+          "end": 34.835
+        },
+        {
+          "text": "altro,",
+          "start": 34.915,
+          "end": 35.255
+        }
+      ]
+    },
+    {
+      "start": 35.555,
+      "end": 37.235,
+      "text": "e tu somigliare di più a un terzo.",
+      "words": [
+        {
+          "text": "e",
+          "start": 35.555,
+          "end": 35.595
+        },
+        {
+          "text": "tu",
+          "start": 35.695,
+          "end": 35.755
+        },
+        {
+          "text": "somigliare",
+          "start": 35.835,
+          "end": 36.255
+        },
+        {
+          "text": "di",
+          "start": 36.295,
+          "end": 36.375
+        },
+        {
+          "text": "più",
+          "start": 36.415,
+          "end": 36.535
+        },
+        {
+          "text": "a",
+          "start": 36.715,
+          "end": 36.755
+        },
+        {
+          "text": "un",
+          "start": 36.815,
+          "end": 36.875
+        },
+        {
+          "text": "terzo.",
+          "start": 36.915,
+          "end": 37.235
+        }
+      ]
+    },
+    {
+      "start": 38.495,
+      "end": 44.036,
+      "text": "Un'altra cosa pratica, che nelle slide resta implicita: si escludono le finestre quasi sovrapposte alla",
+      "words": [
+        {
+          "text": "Un'altra",
+          "start": 38.495,
+          "end": 38.775
+        },
+        {
+          "text": "cosa",
+          "start": 38.815,
+          "end": 38.975
+        },
+        {
+          "text": "pratica,",
+          "start": 39.015,
+          "end": 39.375
+        },
+        {
+          "text": "che",
+          "start": 39.695,
+          "end": 39.775
+        },
+        {
+          "text": "nelle",
+          "start": 39.835,
+          "end": 39.995
+        },
+        {
+          "text": "slide",
+          "start": 40.035,
+          "end": 40.375
+        },
+        {
+          "text": "resta",
+          "start": 40.415,
+          "end": 40.575
+        },
+        {
+          "text": "implicita:",
+          "start": 40.615,
+          "end": 41.055
+        },
+        {
+          "text": "si",
+          "start": 41.595,
+          "end": 41.655
+        },
+        {
+          "text": "escludono",
+          "start": 41.715,
+          "end": 42.195
+        },
+        {
+          "text": "le",
+          "start": 42.255,
+          "end": 42.315
+        },
+        {
+          "text": "finestre",
+          "start": 42.355,
+          "end": 42.795
+        },
+        {
+          "text": "quasi",
+          "start": 42.955,
+          "end": 43.296
+        },
+        {
+          "text": "sovrapposte",
+          "start": 43.336,
+          "end": 43.876
+        },
+        {
+          "text": "alla",
+          "start": 43.916,
+          "end": 44.036
+        }
+      ]
+    },
+    {
+      "start": 44.056,
+      "end": 47.776,
+      "text": "mia, altrimenti il mio sosia sarei io stesso, spostato di un passo.",
+      "words": [
+        {
+          "text": "mia,",
+          "start": 44.056,
+          "end": 44.236
+        },
+        {
+          "text": "altrimenti",
+          "start": 44.716,
+          "end": 45.116
+        },
+        {
+          "text": "il",
+          "start": 45.156,
+          "end": 45.216
+        },
+        {
+          "text": "mio",
+          "start": 45.256,
+          "end": 45.356
+        },
+        {
+          "text": "sosia",
+          "start": 45.416,
+          "end": 45.696
+        },
+        {
+          "text": "sarei",
+          "start": 45.776,
+          "end": 45.976
+        },
+        {
+          "text": "io",
+          "start": 46.076,
+          "end": 46.176
+        },
+        {
+          "text": "stesso,",
+          "start": 46.256,
+          "end": 46.656
+        },
+        {
+          "text": "spostato",
+          "start": 46.876,
+          "end": 47.236
+        },
+        {
+          "text": "di",
+          "start": 47.276,
+          "end": 47.316
+        },
+        {
+          "text": "un",
+          "start": 47.356,
+          "end": 47.416
+        },
+        {
+          "text": "passo.",
+          "start": 47.456,
+          "end": 47.776
+        }
+      ]
+    }
+  ]
+}

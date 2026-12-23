@@ -1,0 +1,833 @@
+{
+  "duration": 56.999,
+  "segments": [
+    {
+      "start": 0.892,
+      "end": 4.693,
+      "text": "Togliere a caso dalla maggioranza è facile, ma butti informazione.",
+      "words": [
+        {
+          "text": "Togliere",
+          "start": 0.892,
+          "end": 1.212
+        },
+        {
+          "text": "a",
+          "start": 1.272,
+          "end": 1.312
+        },
+        {
+          "text": "caso",
+          "start": 1.372,
+          "end": 1.572
+        },
+        {
+          "text": "dalla",
+          "start": 1.612,
+          "end": 1.772
+        },
+        {
+          "text": "maggioranza",
+          "start": 1.812,
+          "end": 2.332
+        },
+        {
+          "text": "è",
+          "start": 2.672,
+          "end": 2.712
+        },
+        {
+          "text": "facile,",
+          "start": 2.792,
+          "end": 3.252
+        },
+        {
+          "text": "ma",
+          "start": 3.612,
+          "end": 3.672
+        },
+        {
+          "text": "butti",
+          "start": 3.772,
+          "end": 3.973
+        },
+        {
+          "text": "informazione.",
+          "start": 4.073,
+          "end": 4.693
+        }
+      ]
+    },
+    {
+      "start": 5.673,
+      "end": 6.733,
+      "text": "Due modi più furbi.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 5.673,
+          "end": 5.913
+        },
+        {
+          "text": "modi",
+          "start": 5.973,
+          "end": 6.173
+        },
+        {
+          "text": "più",
+          "start": 6.213,
+          "end": 6.313
+        },
+        {
+          "text": "furbi.",
+          "start": 6.413,
+          "end": 6.733
+        }
+      ]
+    },
+    {
+      "start": 7.653,
+      "end": 11.554,
+      "text": "Il condensed nearest neighbor tiene solo i punti che servono.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 7.653,
+          "end": 7.773
+        },
+        {
+          "text": "condensed",
+          "start": 7.993,
+          "end": 8.593
+        },
+        {
+          "text": "nearest",
+          "start": 8.733,
+          "end": 9.093
+        },
+        {
+          "text": "neighbor",
+          "start": 9.153,
+          "end": 9.493
+        },
+        {
+          "text": "tiene",
+          "start": 9.793,
+          "end": 9.993
+        },
+        {
+          "text": "solo",
+          "start": 10.113,
+          "end": 10.373
+        },
+        {
+          "text": "i",
+          "start": 10.553,
+          "end": 10.593
+        },
+        {
+          "text": "punti",
+          "start": 10.633,
+          "end": 10.913
+        },
+        {
+          "text": "che",
+          "start": 10.953,
+          "end": 11.053
+        },
+        {
+          "text": "servono.",
+          "start": 11.133,
+          "end": 11.554
+        }
+      ]
+    },
+    {
+      "start": 12.194,
+      "end": 14.154,
+      "text": "Se un punto è già classificato bene da quelli che ho,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 12.194,
+          "end": 12.254
+        },
+        {
+          "text": "un",
+          "start": 12.294,
+          "end": 12.354
+        },
+        {
+          "text": "punto",
+          "start": 12.354,
+          "end": 12.594
+        },
+        {
+          "text": "è",
+          "start": 12.634,
+          "end": 12.674
+        },
+        {
+          "text": "già",
+          "start": 12.694,
+          "end": 12.774
+        },
+        {
+          "text": "classificato",
+          "start": 12.814,
+          "end": 13.394
+        },
+        {
+          "text": "bene",
+          "start": 13.434,
+          "end": 13.614
+        },
+        {
+          "text": "da",
+          "start": 13.654,
+          "end": 13.714
+        },
+        {
+          "text": "quelli",
+          "start": 13.754,
+          "end": 13.934
+        },
+        {
+          "text": "che",
+          "start": 13.974,
+          "end": 14.054
+        },
+        {
+          "text": "ho,",
+          "start": 14.094,
+          "end": 14.154
+        }
+      ]
+    },
+    {
+      "start": 14.514,
+      "end": 15.174,
+      "text": "è ridondante.",
+      "words": [
+        {
+          "text": "è",
+          "start": 14.514,
+          "end": 14.554
+        },
+        {
+          "text": "ridondante.",
+          "start": 14.594,
+          "end": 15.174
+        }
+      ]
+    },
+    {
+      "start": 15.714,
+      "end": 17.054,
+      "text": "Se viene sbagliato, serve.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 15.714,
+          "end": 15.774
+        },
+        {
+          "text": "viene",
+          "start": 15.814,
+          "end": 15.974
+        },
+        {
+          "text": "sbagliato,",
+          "start": 15.994,
+          "end": 16.474
+        },
+        {
+          "text": "serve.",
+          "start": 16.754,
+          "end": 17.054
+        }
+      ]
+    },
+    {
+      "start": 18.094,
+      "end": 19.295,
+      "text": "L'esercizio del corso.",
+      "words": [
+        {
+          "text": "L'esercizio",
+          "start": 18.094,
+          "end": 18.654
+        },
+        {
+          "text": "del",
+          "start": 18.694,
+          "end": 18.814
+        },
+        {
+          "text": "corso.",
+          "start": 18.894,
+          "end": 19.295
+        }
+      ]
+    },
+    {
+      "start": 19.875,
+      "end": 24.215,
+      "text": "Si parte con A, che è maggioranza, più i due di minoranza F e G.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 19.875,
+          "end": 19.955
+        },
+        {
+          "text": "parte",
+          "start": 19.995,
+          "end": 20.235
+        },
+        {
+          "text": "con",
+          "start": 20.335,
+          "end": 20.515
+        },
+        {
+          "text": "A,",
+          "start": 20.595,
+          "end": 20.635
+        },
+        {
+          "text": "che",
+          "start": 20.975,
+          "end": 21.055
+        },
+        {
+          "text": "è",
+          "start": 21.095,
+          "end": 21.135
+        },
+        {
+          "text": "maggioranza,",
+          "start": 21.155,
+          "end": 21.755
+        },
+        {
+          "text": "più",
+          "start": 22.175,
+          "end": 22.335
+        },
+        {
+          "text": "i",
+          "start": 22.535,
+          "end": 22.575
+        },
+        {
+          "text": "due",
+          "start": 22.675,
+          "end": 22.855
+        },
+        {
+          "text": "di",
+          "start": 22.915,
+          "end": 22.975
+        },
+        {
+          "text": "minoranza",
+          "start": 23.015,
+          "end": 23.555
+        },
+        {
+          "text": "F",
+          "start": 23.875,
+          "end": 23.915
+        },
+        {
+          "text": "e",
+          "start": 23.975,
+          "end": 24.015
+        },
+        {
+          "text": "G.",
+          "start": 24.175,
+          "end": 24.215
+        }
+      ]
+    },
+    {
+      "start": 25.295,
+      "end": 26.515,
+      "text": "B e C sono vicini ad A:",
+      "words": [
+        {
+          "text": "B",
+          "start": 25.295,
+          "end": 25.335
+        },
+        {
+          "text": "e",
+          "start": 25.435,
+          "end": 25.475
+        },
+        {
+          "text": "C",
+          "start": 25.535,
+          "end": 25.575
+        },
+        {
+          "text": "sono",
+          "start": 25.835,
+          "end": 25.995
+        },
+        {
+          "text": "vicini",
+          "start": 26.035,
+          "end": 26.315
+        },
+        {
+          "text": "ad",
+          "start": 26.355,
+          "end": 26.435
+        },
+        {
+          "text": "A:",
+          "start": 26.475,
+          "end": 26.515
+        }
+      ]
+    },
+    {
+      "start": 27.076,
+      "end": 27.456,
+      "text": "inutili.",
+      "words": [
+        {
+          "text": "inutili.",
+          "start": 27.076,
+          "end": 27.456
+        }
+      ]
+    },
+    {
+      "start": 28.216,
+      "end": 31.776,
+      "text": "D è equidistante da tutti e tre, e l'alfabeto decide per A.",
+      "words": [
+        {
+          "text": "D",
+          "start": 28.216,
+          "end": 28.256
+        },
+        {
+          "text": "è",
+          "start": 28.536,
+          "end": 28.576
+        },
+        {
+          "text": "equidistante",
+          "start": 28.676,
+          "end": 29.336
+        },
+        {
+          "text": "da",
+          "start": 29.376,
+          "end": 29.436
+        },
+        {
+          "text": "tutti",
+          "start": 29.476,
+          "end": 29.676
+        },
+        {
+          "text": "e",
+          "start": 29.736,
+          "end": 29.776
+        },
+        {
+          "text": "tre,",
+          "start": 29.776,
+          "end": 29.916
+        },
+        {
+          "text": "e",
+          "start": 30.316,
+          "end": 30.356
+        },
+        {
+          "text": "l'alfabeto",
+          "start": 30.376,
+          "end": 30.876
+        },
+        {
+          "text": "decide",
+          "start": 30.996,
+          "end": 31.336
+        },
+        {
+          "text": "per",
+          "start": 31.396,
+          "end": 31.556
+        },
+        {
+          "text": "A.",
+          "start": 31.736,
+          "end": 31.776
+        }
+      ]
+    },
+    {
+      "start": 32.816,
+      "end": 34.236,
+      "text": "E sta accanto a F e a G:",
+      "words": [
+        {
+          "text": "E",
+          "start": 32.816,
+          "end": 32.856
+        },
+        {
+          "text": "sta",
+          "start": 32.916,
+          "end": 33.036
+        },
+        {
+          "text": "accanto",
+          "start": 33.096,
+          "end": 33.436
+        },
+        {
+          "text": "a",
+          "start": 33.496,
+          "end": 33.536
+        },
+        {
+          "text": "F",
+          "start": 33.716,
+          "end": 33.756
+        },
+        {
+          "text": "e",
+          "start": 33.996,
+          "end": 34.036
+        },
+        {
+          "text": "a",
+          "start": 34.096,
+          "end": 34.136
+        },
+        {
+          "text": "G:",
+          "start": 34.196,
+          "end": 34.236
+        }
+      ]
+    },
+    {
+      "start": 34.917,
+      "end": 36.137,
+      "text": "sbagliato, entra.",
+      "words": [
+        {
+          "text": "sbagliato,",
+          "start": 34.917,
+          "end": 35.357
+        },
+        {
+          "text": "entra.",
+          "start": 35.897,
+          "end": 36.137
+        }
+      ]
+    },
+    {
+      "start": 37.017,
+      "end": 38.577,
+      "text": "Al secondo giro non cambia niente.",
+      "words": [
+        {
+          "text": "Al",
+          "start": 37.017,
+          "end": 37.097
+        },
+        {
+          "text": "secondo",
+          "start": 37.137,
+          "end": 37.417
+        },
+        {
+          "text": "giro",
+          "start": 37.457,
+          "end": 37.657
+        },
+        {
+          "text": "non",
+          "start": 37.797,
+          "end": 37.917
+        },
+        {
+          "text": "cambia",
+          "start": 37.957,
+          "end": 38.197
+        },
+        {
+          "text": "niente.",
+          "start": 38.257,
+          "end": 38.577
+        }
+      ]
+    },
+    {
+      "start": 38.877,
+      "end": 41.037,
+      "text": "Restano A, E, F, G.",
+      "words": [
+        {
+          "text": "Restano",
+          "start": 38.877,
+          "end": 39.237
+        },
+        {
+          "text": "A,",
+          "start": 39.477,
+          "end": 39.517
+        },
+        {
+          "text": "E,",
+          "start": 39.977,
+          "end": 40.017
+        },
+        {
+          "text": "F,",
+          "start": 40.657,
+          "end": 40.697
+        },
+        {
+          "text": "G.",
+          "start": 40.997,
+          "end": 41.037
+        }
+      ]
+    },
+    {
+      "start": 42.237,
+      "end": 44.078,
+      "text": "I Tomek link lavorano al contrario:",
+      "words": [
+        {
+          "text": "I",
+          "start": 42.237,
+          "end": 42.277
+        },
+        {
+          "text": "Tomek",
+          "start": 42.378,
+          "end": 42.678
+        },
+        {
+          "text": "link",
+          "start": 42.738,
+          "end": 42.938
+        },
+        {
+          "text": "lavorano",
+          "start": 43.138,
+          "end": 43.458
+        },
+        {
+          "text": "al",
+          "start": 43.478,
+          "end": 43.558
+        },
+        {
+          "text": "contrario:",
+          "start": 43.578,
+          "end": 44.078
+        }
+      ]
+    },
+    {
+      "start": 44.658,
+      "end": 49.178,
+      "text": "cercano coppie di nemici che sono l'uno il vicino più prossimo dell'altro.",
+      "words": [
+        {
+          "text": "cercano",
+          "start": 44.658,
+          "end": 44.998
+        },
+        {
+          "text": "coppie",
+          "start": 45.178,
+          "end": 45.578
+        },
+        {
+          "text": "di",
+          "start": 45.598,
+          "end": 45.678
+        },
+        {
+          "text": "nemici",
+          "start": 45.718,
+          "end": 46.118
+        },
+        {
+          "text": "che",
+          "start": 46.498,
+          "end": 46.578
+        },
+        {
+          "text": "sono",
+          "start": 46.638,
+          "end": 46.838
+        },
+        {
+          "text": "l'uno",
+          "start": 47.038,
+          "end": 47.338
+        },
+        {
+          "text": "il",
+          "start": 47.498,
+          "end": 47.578
+        },
+        {
+          "text": "vicino",
+          "start": 47.618,
+          "end": 47.938
+        },
+        {
+          "text": "più",
+          "start": 48.018,
+          "end": 48.138
+        },
+        {
+          "text": "prossimo",
+          "start": 48.218,
+          "end": 48.638
+        },
+        {
+          "text": "dell'altro.",
+          "start": 48.678,
+          "end": 49.178
+        }
+      ]
+    },
+    {
+      "start": 49.958,
+      "end": 53.199,
+      "text": "Lì le classi si toccano, e si toglie il punto della maggioranza.",
+      "words": [
+        {
+          "text": "Lì",
+          "start": 49.958,
+          "end": 50.018
+        },
+        {
+          "text": "le",
+          "start": 50.139,
+          "end": 50.219
+        },
+        {
+          "text": "classi",
+          "start": 50.239,
+          "end": 50.579
+        },
+        {
+          "text": "si",
+          "start": 50.739,
+          "end": 50.819
+        },
+        {
+          "text": "toccano,",
+          "start": 50.879,
+          "end": 51.319
+        },
+        {
+          "text": "e",
+          "start": 51.679,
+          "end": 51.719
+        },
+        {
+          "text": "si",
+          "start": 51.779,
+          "end": 51.839
+        },
+        {
+          "text": "toglie",
+          "start": 51.899,
+          "end": 52.119
+        },
+        {
+          "text": "il",
+          "start": 52.139,
+          "end": 52.199
+        },
+        {
+          "text": "punto",
+          "start": 52.219,
+          "end": 52.439
+        },
+        {
+          "text": "della",
+          "start": 52.459,
+          "end": 52.619
+        },
+        {
+          "text": "maggioranza.",
+          "start": 52.659,
+          "end": 53.199
+        }
+      ]
+    },
+    {
+      "start": 53.879,
+      "end": 56.499,
+      "text": "Ne toglie pochi: serve a pulire, non a pareggiare.",
+      "words": [
+        {
+          "text": "Ne",
+          "start": 53.879,
+          "end": 53.959
+        },
+        {
+          "text": "toglie",
+          "start": 53.999,
+          "end": 54.179
+        },
+        {
+          "text": "pochi:",
+          "start": 54.239,
+          "end": 54.559
+        },
+        {
+          "text": "serve",
+          "start": 54.839,
+          "end": 55.039
+        },
+        {
+          "text": "a",
+          "start": 55.099,
+          "end": 55.139
+        },
+        {
+          "text": "pulire,",
+          "start": 55.179,
+          "end": 55.579
+        },
+        {
+          "text": "non",
+          "start": 55.819,
+          "end": 55.939
+        },
+        {
+          "text": "a",
+          "start": 55.959,
+          "end": 55.999
+        },
+        {
+          "text": "pareggiare.",
+          "start": 56.039,
+          "end": 56.499
+        }
+      ]
+    }
+  ]
+}

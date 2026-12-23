@@ -1,0 +1,707 @@
+{
+  "duration": 49.403,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 2.5,
+      "text": "Millesettecentotrentacinque, Königsberg.",
+      "words": [
+        {
+          "text": "Millesettecentotrentacinque,",
+          "start": 0.02,
+          "end": 2.02
+        },
+        {
+          "text": "Königsberg.",
+          "start": 2.02,
+          "end": 2.5
+        }
+      ]
+    },
+    {
+      "start": 3.32,
+      "end": 6.18,
+      "text": "Sette ponti, e una domanda da domenica pomeriggio:",
+      "words": [
+        {
+          "text": "Sette",
+          "start": 3.32,
+          "end": 3.62
+        },
+        {
+          "text": "ponti,",
+          "start": 3.68,
+          "end": 4.06
+        },
+        {
+          "text": "e",
+          "start": 4.46,
+          "end": 4.5
+        },
+        {
+          "text": "una",
+          "start": 4.54,
+          "end": 4.66
+        },
+        {
+          "text": "domanda",
+          "start": 4.72,
+          "end": 5.12
+        },
+        {
+          "text": "da",
+          "start": 5.18,
+          "end": 5.24
+        },
+        {
+          "text": "domenica",
+          "start": 5.28,
+          "end": 5.68
+        },
+        {
+          "text": "pomeriggio:",
+          "start": 5.7,
+          "end": 6.18
+        }
+      ]
+    },
+    {
+      "start": 6.98,
+      "end": 10.441,
+      "text": "si può passeggiare attraversandoli tutti, ognuno una volta sola?",
+      "words": [
+        {
+          "text": "si",
+          "start": 6.98,
+          "end": 7.06
+        },
+        {
+          "text": "può",
+          "start": 7.1,
+          "end": 7.18
+        },
+        {
+          "text": "passeggiare",
+          "start": 7.24,
+          "end": 7.74
+        },
+        {
+          "text": "attraversandoli",
+          "start": 7.78,
+          "end": 8.441
+        },
+        {
+          "text": "tutti,",
+          "start": 8.481,
+          "end": 8.801
+        },
+        {
+          "text": "ognuno",
+          "start": 9.081,
+          "end": 9.621
+        },
+        {
+          "text": "una",
+          "start": 9.701,
+          "end": 9.841
+        },
+        {
+          "text": "volta",
+          "start": 9.881,
+          "end": 10.141
+        },
+        {
+          "text": "sola?",
+          "start": 10.221,
+          "end": 10.441
+        }
+      ]
+    },
+    {
+      "start": 11.541,
+      "end": 14.221,
+      "text": "Eulero ha un'idea che fonda una scienza.",
+      "words": [
+        {
+          "text": "Eulero",
+          "start": 11.541,
+          "end": 11.941
+        },
+        {
+          "text": "ha",
+          "start": 11.981,
+          "end": 12.041
+        },
+        {
+          "text": "un'idea",
+          "start": 12.121,
+          "end": 12.541
+        },
+        {
+          "text": "che",
+          "start": 12.921,
+          "end": 13.021
+        },
+        {
+          "text": "fonda",
+          "start": 13.201,
+          "end": 13.521
+        },
+        {
+          "text": "una",
+          "start": 13.581,
+          "end": 13.701
+        },
+        {
+          "text": "scienza.",
+          "start": 13.761,
+          "end": 14.221
+        }
+      ]
+    },
+    {
+      "start": 14.941,
+      "end": 18.101,
+      "text": "La forma della città non conta, le distanze nemmeno.",
+      "words": [
+        {
+          "text": "La",
+          "start": 14.941,
+          "end": 15.001
+        },
+        {
+          "text": "forma",
+          "start": 15.041,
+          "end": 15.261
+        },
+        {
+          "text": "della",
+          "start": 15.301,
+          "end": 15.461
+        },
+        {
+          "text": "città",
+          "start": 15.521,
+          "end": 15.761
+        },
+        {
+          "text": "non",
+          "start": 15.981,
+          "end": 16.101
+        },
+        {
+          "text": "conta,",
+          "start": 16.141,
+          "end": 16.441
+        },
+        {
+          "text": "le",
+          "start": 16.881,
+          "end": 16.961
+        },
+        {
+          "text": "distanze",
+          "start": 17.001,
+          "end": 17.481
+        },
+        {
+          "text": "nemmeno.",
+          "start": 17.701,
+          "end": 18.101
+        }
+      ]
+    },
+    {
+      "start": 18.841,
+      "end": 20.921,
+      "text": "Contano solo i pezzi di terra e i ponti:",
+      "words": [
+        {
+          "text": "Contano",
+          "start": 18.841,
+          "end": 19.141
+        },
+        {
+          "text": "solo",
+          "start": 19.201,
+          "end": 19.341
+        },
+        {
+          "text": "i",
+          "start": 19.381,
+          "end": 19.421
+        },
+        {
+          "text": "pezzi",
+          "start": 19.441,
+          "end": 19.681
+        },
+        {
+          "text": "di",
+          "start": 19.721,
+          "end": 19.781
+        },
+        {
+          "text": "terra",
+          "start": 19.821,
+          "end": 20.101
+        },
+        {
+          "text": "e",
+          "start": 20.381,
+          "end": 20.421
+        },
+        {
+          "text": "i",
+          "start": 20.481,
+          "end": 20.521
+        },
+        {
+          "text": "ponti:",
+          "start": 20.561,
+          "end": 20.921
+        }
+      ]
+    },
+    {
+      "start": 21.481,
+      "end": 22.601,
+      "text": "nodi e archi.",
+      "words": [
+        {
+          "text": "nodi",
+          "start": 21.481,
+          "end": 21.741
+        },
+        {
+          "text": "e",
+          "start": 22.161,
+          "end": 22.201
+        },
+        {
+          "text": "archi.",
+          "start": 22.281,
+          "end": 22.601
+        }
+      ]
+    },
+    {
+      "start": 23.441,
+      "end": 25.742,
+      "text": "Ogni volta che entri in un quartiere devi anche uscirne,",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 23.441,
+          "end": 23.581
+        },
+        {
+          "text": "volta",
+          "start": 23.622,
+          "end": 23.842
+        },
+        {
+          "text": "che",
+          "start": 23.882,
+          "end": 23.962
+        },
+        {
+          "text": "entri",
+          "start": 24.002,
+          "end": 24.182
+        },
+        {
+          "text": "in",
+          "start": 24.202,
+          "end": 24.262
+        },
+        {
+          "text": "un",
+          "start": 24.282,
+          "end": 24.342
+        },
+        {
+          "text": "quartiere",
+          "start": 24.362,
+          "end": 24.762
+        },
+        {
+          "text": "devi",
+          "start": 24.922,
+          "end": 25.102
+        },
+        {
+          "text": "anche",
+          "start": 25.162,
+          "end": 25.322
+        },
+        {
+          "text": "uscirne,",
+          "start": 25.342,
+          "end": 25.742
+        }
+      ]
+    },
+    {
+      "start": 26.062,
+      "end": 27.302,
+      "text": "quindi i ponti si usano a coppie.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 26.062,
+          "end": 26.242
+        },
+        {
+          "text": "i",
+          "start": 26.282,
+          "end": 26.322
+        },
+        {
+          "text": "ponti",
+          "start": 26.322,
+          "end": 26.542
+        },
+        {
+          "text": "si",
+          "start": 26.602,
+          "end": 26.662
+        },
+        {
+          "text": "usano",
+          "start": 26.702,
+          "end": 26.902
+        },
+        {
+          "text": "a",
+          "start": 26.922,
+          "end": 26.962
+        },
+        {
+          "text": "coppie.",
+          "start": 27.002,
+          "end": 27.302
+        }
+      ]
+    },
+    {
+      "start": 27.962,
+      "end": 29.982,
+      "text": "Solo all'inizio e alla fine può avanzarne uno.",
+      "words": [
+        {
+          "text": "Solo",
+          "start": 27.962,
+          "end": 28.122
+        },
+        {
+          "text": "all'inizio",
+          "start": 28.142,
+          "end": 28.602
+        },
+        {
+          "text": "e",
+          "start": 28.662,
+          "end": 28.702
+        },
+        {
+          "text": "alla",
+          "start": 28.742,
+          "end": 28.882
+        },
+        {
+          "text": "fine",
+          "start": 28.922,
+          "end": 29.122
+        },
+        {
+          "text": "può",
+          "start": 29.162,
+          "end": 29.242
+        },
+        {
+          "text": "avanzarne",
+          "start": 29.282,
+          "end": 29.742
+        },
+        {
+          "text": "uno.",
+          "start": 29.822,
+          "end": 29.982
+        }
+      ]
+    },
+    {
+      "start": 30.482,
+      "end": 34.582,
+      "text": "Perciò i nodi con un numero dispari di ponti possono essere al massimo due.",
+      "words": [
+        {
+          "text": "Perciò",
+          "start": 30.482,
+          "end": 30.702
+        },
+        {
+          "text": "i",
+          "start": 30.962,
+          "end": 31.002
+        },
+        {
+          "text": "nodi",
+          "start": 31.022,
+          "end": 31.202
+        },
+        {
+          "text": "con",
+          "start": 31.262,
+          "end": 31.382
+        },
+        {
+          "text": "un",
+          "start": 31.422,
+          "end": 31.482
+        },
+        {
+          "text": "numero",
+          "start": 31.522,
+          "end": 31.762
+        },
+        {
+          "text": "dispari",
+          "start": 31.842,
+          "end": 32.342
+        },
+        {
+          "text": "di",
+          "start": 32.402,
+          "end": 32.482
+        },
+        {
+          "text": "ponti",
+          "start": 32.542,
+          "end": 32.942
+        },
+        {
+          "text": "possono",
+          "start": 33.162,
+          "end": 33.462
+        },
+        {
+          "text": "essere",
+          "start": 33.502,
+          "end": 33.742
+        },
+        {
+          "text": "al",
+          "start": 33.782,
+          "end": 33.862
+        },
+        {
+          "text": "massimo",
+          "start": 33.902,
+          "end": 34.302
+        },
+        {
+          "text": "due.",
+          "start": 34.362,
+          "end": 34.582
+        }
+      ]
+    },
+    {
+      "start": 35.302,
+      "end": 37.862,
+      "text": "A Königsberg sono quattro: cinque, tre,",
+      "words": [
+        {
+          "text": "A",
+          "start": 35.302,
+          "end": 35.342
+        },
+        {
+          "text": "Königsberg",
+          "start": 35.422,
+          "end": 35.922
+        },
+        {
+          "text": "sono",
+          "start": 36.042,
+          "end": 36.202
+        },
+        {
+          "text": "quattro:",
+          "start": 36.222,
+          "end": 36.542
+        },
+        {
+          "text": "cinque,",
+          "start": 36.942,
+          "end": 37.242
+        },
+        {
+          "text": "tre,",
+          "start": 37.722,
+          "end": 37.862
+        }
+      ]
+    },
+    {
+      "start": 38.542,
+      "end": 39.282,
+      "text": "tre e tre.",
+      "words": [
+        {
+          "text": "tre",
+          "start": 38.542,
+          "end": 38.642
+        },
+        {
+          "text": "e",
+          "start": 39.022,
+          "end": 39.062
+        },
+        {
+          "text": "tre.",
+          "start": 39.142,
+          "end": 39.282
+        }
+      ]
+    },
+    {
+      "start": 39.903,
+      "end": 40.443,
+      "text": "Impossibile.",
+      "words": [
+        {
+          "text": "Impossibile.",
+          "start": 39.903,
+          "end": 40.443
+        }
+      ]
+    },
+    {
+      "start": 41.523,
+      "end": 45.743,
+      "text": "E non confonderlo con il cammino hamiltoniano, che passa una volta per ogni nodo:",
+      "words": [
+        {
+          "text": "E",
+          "start": 41.523,
+          "end": 41.563
+        },
+        {
+          "text": "non",
+          "start": 41.703,
+          "end": 41.823
+        },
+        {
+          "text": "confonderlo",
+          "start": 41.863,
+          "end": 42.423
+        },
+        {
+          "text": "con",
+          "start": 42.463,
+          "end": 42.603
+        },
+        {
+          "text": "il",
+          "start": 42.643,
+          "end": 42.723
+        },
+        {
+          "text": "cammino",
+          "start": 42.763,
+          "end": 43.123
+        },
+        {
+          "text": "hamiltoniano,",
+          "start": 43.163,
+          "end": 43.943
+        },
+        {
+          "text": "che",
+          "start": 44.023,
+          "end": 44.103
+        },
+        {
+          "text": "passa",
+          "start": 44.163,
+          "end": 44.443
+        },
+        {
+          "text": "una",
+          "start": 44.663,
+          "end": 44.803
+        },
+        {
+          "text": "volta",
+          "start": 44.843,
+          "end": 45.123
+        },
+        {
+          "text": "per",
+          "start": 45.163,
+          "end": 45.283
+        },
+        {
+          "text": "ogni",
+          "start": 45.323,
+          "end": 45.463
+        },
+        {
+          "text": "nodo:",
+          "start": 45.523,
+          "end": 45.743
+        }
+      ]
+    },
+    {
+      "start": 46.263,
+      "end": 48.903,
+      "text": "quello è un altro problema, molto più difficile.",
+      "words": [
+        {
+          "text": "quello",
+          "start": 46.263,
+          "end": 46.543
+        },
+        {
+          "text": "è",
+          "start": 46.663,
+          "end": 46.703
+        },
+        {
+          "text": "un",
+          "start": 46.763,
+          "end": 46.843
+        },
+        {
+          "text": "altro",
+          "start": 46.883,
+          "end": 47.103
+        },
+        {
+          "text": "problema,",
+          "start": 47.143,
+          "end": 47.503
+        },
+        {
+          "text": "molto",
+          "start": 47.963,
+          "end": 48.263
+        },
+        {
+          "text": "più",
+          "start": 48.303,
+          "end": 48.383
+        },
+        {
+          "text": "difficile.",
+          "start": 48.423,
+          "end": 48.903
+        }
+      ]
+    }
+  ]
+}

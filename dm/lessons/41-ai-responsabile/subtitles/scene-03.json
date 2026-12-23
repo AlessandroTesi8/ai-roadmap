@@ -1,0 +1,665 @@
+{
+  "duration": 46.358,
+  "segments": [
+    {
+      "start": 0.771,
+      "end": 2.392,
+      "text": "Le regole europee hanno due epoche.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 0.771,
+          "end": 0.831
+        },
+        {
+          "text": "regole",
+          "start": 0.871,
+          "end": 1.091
+        },
+        {
+          "text": "europee",
+          "start": 1.111,
+          "end": 1.432
+        },
+        {
+          "text": "hanno",
+          "start": 1.532,
+          "end": 1.752
+        },
+        {
+          "text": "due",
+          "start": 1.832,
+          "end": 1.972
+        },
+        {
+          "text": "epoche.",
+          "start": 2.072,
+          "end": 2.392
+        }
+      ]
+    },
+    {
+      "start": 2.972,
+      "end": 6.492,
+      "text": "Prima una direttiva, che ogni stato traduceva in legge a modo suo.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 2.972,
+          "end": 3.192
+        },
+        {
+          "text": "una",
+          "start": 3.232,
+          "end": 3.352
+        },
+        {
+          "text": "direttiva,",
+          "start": 3.392,
+          "end": 3.912
+        },
+        {
+          "text": "che",
+          "start": 4.272,
+          "end": 4.352
+        },
+        {
+          "text": "ogni",
+          "start": 4.412,
+          "end": 4.592
+        },
+        {
+          "text": "stato",
+          "start": 4.652,
+          "end": 4.912
+        },
+        {
+          "text": "traduceva",
+          "start": 4.972,
+          "end": 5.452
+        },
+        {
+          "text": "in",
+          "start": 5.512,
+          "end": 5.572
+        },
+        {
+          "text": "legge",
+          "start": 5.632,
+          "end": 5.912
+        },
+        {
+          "text": "a",
+          "start": 5.972,
+          "end": 6.0120000000000005
+        },
+        {
+          "text": "modo",
+          "start": 6.052,
+          "end": 6.212
+        },
+        {
+          "text": "suo.",
+          "start": 6.272,
+          "end": 6.492
+        }
+      ]
+    },
+    {
+      "start": 7.312,
+      "end": 12.113,
+      "text": "Poi un regolamento, il GDPR, che vale direttamente e uguale per tutti.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 7.312,
+          "end": 7.432
+        },
+        {
+          "text": "un",
+          "start": 7.492,
+          "end": 7.572
+        },
+        {
+          "text": "regolamento,",
+          "start": 7.612,
+          "end": 8.193
+        },
+        {
+          "text": "il",
+          "start": 8.553,
+          "end": 8.653
+        },
+        {
+          "text": "GDPR,",
+          "start": 8.733,
+          "end": 9.453
+        },
+        {
+          "text": "che",
+          "start": 9.933,
+          "end": 9.993
+        },
+        {
+          "text": "vale",
+          "start": 10.053,
+          "end": 10.213
+        },
+        {
+          "text": "direttamente",
+          "start": 10.293,
+          "end": 11.033
+        },
+        {
+          "text": "e",
+          "start": 11.353,
+          "end": 11.393
+        },
+        {
+          "text": "uguale",
+          "start": 11.453,
+          "end": 11.693
+        },
+        {
+          "text": "per",
+          "start": 11.733,
+          "end": 11.833
+        },
+        {
+          "text": "tutti.",
+          "start": 11.873,
+          "end": 12.113
+        }
+      ]
+    },
+    {
+      "start": 13.293,
+      "end": 14.673,
+      "text": "I principi sono di buon senso,",
+      "words": [
+        {
+          "text": "I",
+          "start": 13.293,
+          "end": 13.333
+        },
+        {
+          "text": "principi",
+          "start": 13.353,
+          "end": 13.693
+        },
+        {
+          "text": "sono",
+          "start": 13.733,
+          "end": 13.893
+        },
+        {
+          "text": "di",
+          "start": 13.913,
+          "end": 13.973
+        },
+        {
+          "text": "buon",
+          "start": 14.033,
+          "end": 14.193
+        },
+        {
+          "text": "senso,",
+          "start": 14.273,
+          "end": 14.673
+        }
+      ]
+    },
+    {
+      "start": 15.274,
+      "end": 15.854,
+      "text": "ma scomodi.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 15.274,
+          "end": 15.354
+        },
+        {
+          "text": "scomodi.",
+          "start": 15.414,
+          "end": 15.854
+        }
+      ]
+    },
+    {
+      "start": 16.694,
+      "end": 20.694,
+      "text": "Raccogli dati per uno scopo preciso, non perché un giorno potrebbero servire.",
+      "words": [
+        {
+          "text": "Raccogli",
+          "start": 16.694,
+          "end": 17.034
+        },
+        {
+          "text": "dati",
+          "start": 17.074,
+          "end": 17.294
+        },
+        {
+          "text": "per",
+          "start": 17.334,
+          "end": 17.434
+        },
+        {
+          "text": "uno",
+          "start": 17.474,
+          "end": 17.574
+        },
+        {
+          "text": "scopo",
+          "start": 17.594,
+          "end": 17.834
+        },
+        {
+          "text": "preciso,",
+          "start": 17.854,
+          "end": 18.294
+        },
+        {
+          "text": "non",
+          "start": 18.814,
+          "end": 18.934
+        },
+        {
+          "text": "perché",
+          "start": 18.954,
+          "end": 19.174
+        },
+        {
+          "text": "un",
+          "start": 19.294,
+          "end": 19.414
+        },
+        {
+          "text": "giorno",
+          "start": 19.514,
+          "end": 19.834
+        },
+        {
+          "text": "potrebbero",
+          "start": 19.874,
+          "end": 20.254
+        },
+        {
+          "text": "servire.",
+          "start": 20.314,
+          "end": 20.694
+        }
+      ]
+    },
+    {
+      "start": 21.754,
+      "end": 24.235,
+      "text": "Solo quelli necessari, e non per sempre.",
+      "words": [
+        {
+          "text": "Solo",
+          "start": 21.754,
+          "end": 21.955
+        },
+        {
+          "text": "quelli",
+          "start": 21.995,
+          "end": 22.175
+        },
+        {
+          "text": "necessari,",
+          "start": 22.235,
+          "end": 22.815
+        },
+        {
+          "text": "e",
+          "start": 23.455,
+          "end": 23.495
+        },
+        {
+          "text": "non",
+          "start": 23.575,
+          "end": 23.695
+        },
+        {
+          "text": "per",
+          "start": 23.735,
+          "end": 23.855
+        },
+        {
+          "text": "sempre.",
+          "start": 23.915,
+          "end": 24.235
+        }
+      ]
+    },
+    {
+      "start": 24.915,
+      "end": 25.615,
+      "text": "Proteggili.",
+      "words": [
+        {
+          "text": "Proteggili.",
+          "start": 24.915,
+          "end": 25.615
+        }
+      ]
+    },
+    {
+      "start": 26.455,
+      "end": 28.956,
+      "text": "C'è un responsabile con un nome, il titolare,",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 26.455,
+          "end": 26.555
+        },
+        {
+          "text": "un",
+          "start": 26.575,
+          "end": 26.635
+        },
+        {
+          "text": "responsabile",
+          "start": 26.655,
+          "end": 27.235
+        },
+        {
+          "text": "con",
+          "start": 27.275,
+          "end": 27.395
+        },
+        {
+          "text": "un",
+          "start": 27.475,
+          "end": 27.555
+        },
+        {
+          "text": "nome,",
+          "start": 27.655,
+          "end": 27.935
+        },
+        {
+          "text": "il",
+          "start": 28.415,
+          "end": 28.495
+        },
+        {
+          "text": "titolare,",
+          "start": 28.535,
+          "end": 28.956
+        }
+      ]
+    },
+    {
+      "start": 29.556,
+      "end": 31.316,
+      "text": "e una violazione non è solo un furto:",
+      "words": [
+        {
+          "text": "e",
+          "start": 29.556,
+          "end": 29.596
+        },
+        {
+          "text": "una",
+          "start": 29.676,
+          "end": 29.776
+        },
+        {
+          "text": "violazione",
+          "start": 29.816,
+          "end": 30.296
+        },
+        {
+          "text": "non",
+          "start": 30.436,
+          "end": 30.536
+        },
+        {
+          "text": "è",
+          "start": 30.576,
+          "end": 30.616
+        },
+        {
+          "text": "solo",
+          "start": 30.676,
+          "end": 30.816
+        },
+        {
+          "text": "un",
+          "start": 30.856,
+          "end": 30.896
+        },
+        {
+          "text": "furto:",
+          "start": 30.956,
+          "end": 31.316
+        }
+      ]
+    },
+    {
+      "start": 31.936,
+      "end": 33.916,
+      "text": "anche perdere o alterare i dati lo è.",
+      "words": [
+        {
+          "text": "anche",
+          "start": 31.936,
+          "end": 32.136
+        },
+        {
+          "text": "perdere",
+          "start": 32.216,
+          "end": 32.656
+        },
+        {
+          "text": "o",
+          "start": 32.796,
+          "end": 32.836
+        },
+        {
+          "text": "alterare",
+          "start": 32.896,
+          "end": 33.376
+        },
+        {
+          "text": "i",
+          "start": 33.396,
+          "end": 33.436
+        },
+        {
+          "text": "dati",
+          "start": 33.456,
+          "end": 33.696
+        },
+        {
+          "text": "lo",
+          "start": 33.756,
+          "end": 33.816
+        },
+        {
+          "text": "è.",
+          "start": 33.876,
+          "end": 33.916
+        }
+      ]
+    },
+    {
+      "start": 34.816,
+      "end": 38.237,
+      "text": "E prima di un trattamento rischioso bisogna fare una valutazione d'impatto,",
+      "words": [
+        {
+          "text": "E",
+          "start": 34.816,
+          "end": 34.856
+        },
+        {
+          "text": "prima",
+          "start": 34.956,
+          "end": 35.156
+        },
+        {
+          "text": "di",
+          "start": 35.196,
+          "end": 35.236
+        },
+        {
+          "text": "un",
+          "start": 35.276,
+          "end": 35.336
+        },
+        {
+          "text": "trattamento",
+          "start": 35.356,
+          "end": 35.797
+        },
+        {
+          "text": "rischioso",
+          "start": 35.837,
+          "end": 36.237
+        },
+        {
+          "text": "bisogna",
+          "start": 36.557,
+          "end": 36.797
+        },
+        {
+          "text": "fare",
+          "start": 36.837,
+          "end": 36.997
+        },
+        {
+          "text": "una",
+          "start": 37.037,
+          "end": 37.137
+        },
+        {
+          "text": "valutazione",
+          "start": 37.177,
+          "end": 37.657
+        },
+        {
+          "text": "d'impatto,",
+          "start": 37.677,
+          "end": 38.237
+        }
+      ]
+    },
+    {
+      "start": 38.737,
+      "end": 39.137,
+      "text": "scritta.",
+      "words": [
+        {
+          "text": "scritta.",
+          "start": 38.737,
+          "end": 39.137
+        }
+      ]
+    },
+    {
+      "start": 40.377,
+      "end": 43.738,
+      "text": "Nota la tensione con il data mining, che vorrebbe tenere tutto,",
+      "words": [
+        {
+          "text": "Nota",
+          "start": 40.377,
+          "end": 40.577
+        },
+        {
+          "text": "la",
+          "start": 40.617,
+          "end": 40.697
+        },
+        {
+          "text": "tensione",
+          "start": 40.737,
+          "end": 41.357
+        },
+        {
+          "text": "con",
+          "start": 41.537,
+          "end": 41.677
+        },
+        {
+          "text": "il",
+          "start": 41.697,
+          "end": 41.797
+        },
+        {
+          "text": "data",
+          "start": 41.857,
+          "end": 42.057
+        },
+        {
+          "text": "mining,",
+          "start": 42.117,
+          "end": 42.598
+        },
+        {
+          "text": "che",
+          "start": 42.698,
+          "end": 42.778
+        },
+        {
+          "text": "vorrebbe",
+          "start": 42.818,
+          "end": 43.098
+        },
+        {
+          "text": "tenere",
+          "start": 43.138,
+          "end": 43.398
+        },
+        {
+          "text": "tutto,",
+          "start": 43.438,
+          "end": 43.738
+        }
+      ]
+    },
+    {
+      "start": 43.958,
+      "end": 45.858,
+      "text": "per sempre, e cercare a caso.",
+      "words": [
+        {
+          "text": "per",
+          "start": 43.958,
+          "end": 44.078
+        },
+        {
+          "text": "sempre,",
+          "start": 44.158,
+          "end": 44.498
+        },
+        {
+          "text": "e",
+          "start": 45.078,
+          "end": 45.118
+        },
+        {
+          "text": "cercare",
+          "start": 45.158,
+          "end": 45.478
+        },
+        {
+          "text": "a",
+          "start": 45.518,
+          "end": 45.558
+        },
+        {
+          "text": "caso.",
+          "start": 45.598,
+          "end": 45.858
+        }
+      ]
+    }
+  ]
+}

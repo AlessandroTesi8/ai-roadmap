@@ -1,0 +1,667 @@
+{
+  "duration": 46.583,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 0.94,
+      "text": "Cinque scontrini.",
+      "words": [
+        {
+          "text": "Cinque",
+          "start": 0.04,
+          "end": 0.4
+        },
+        {
+          "text": "scontrini.",
+          "start": 0.44,
+          "end": 0.94
+        }
+      ]
+    },
+    {
+      "start": 1.42,
+      "end": 3.06,
+      "text": "Bastano per capire tutta la teoria.",
+      "words": [
+        {
+          "text": "Bastano",
+          "start": 1.42,
+          "end": 1.76
+        },
+        {
+          "text": "per",
+          "start": 1.8,
+          "end": 1.9
+        },
+        {
+          "text": "capire",
+          "start": 1.92,
+          "end": 2.22
+        },
+        {
+          "text": "tutta",
+          "start": 2.3,
+          "end": 2.54
+        },
+        {
+          "text": "la",
+          "start": 2.6,
+          "end": 2.66
+        },
+        {
+          "text": "teoria.",
+          "start": 2.7,
+          "end": 3.06
+        }
+      ]
+    },
+    {
+      "start": 3.72,
+      "end": 7.661,
+      "text": "Ogni riga è una transazione: l'insieme di quello che è finito nel carrello.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 3.72,
+          "end": 3.88
+        },
+        {
+          "text": "riga",
+          "start": 3.94,
+          "end": 4.16
+        },
+        {
+          "text": "è",
+          "start": 4.36,
+          "end": 4.4
+        },
+        {
+          "text": "una",
+          "start": 4.46,
+          "end": 4.56
+        },
+        {
+          "text": "transazione:",
+          "start": 4.6,
+          "end": 5.26
+        },
+        {
+          "text": "l'insieme",
+          "start": 5.74,
+          "end": 6.1
+        },
+        {
+          "text": "di",
+          "start": 6.22,
+          "end": 6.28
+        },
+        {
+          "text": "quello",
+          "start": 6.34,
+          "end": 6.54
+        },
+        {
+          "text": "che",
+          "start": 6.56,
+          "end": 6.62
+        },
+        {
+          "text": "è",
+          "start": 6.66,
+          "end": 6.7
+        },
+        {
+          "text": "finito",
+          "start": 6.74,
+          "end": 7.04
+        },
+        {
+          "text": "nel",
+          "start": 7.08,
+          "end": 7.201
+        },
+        {
+          "text": "carrello.",
+          "start": 7.241,
+          "end": 7.661
+        }
+      ]
+    },
+    {
+      "start": 8.181,
+      "end": 9.821,
+      "text": "Niente quantità, niente ordine.",
+      "words": [
+        {
+          "text": "Niente",
+          "start": 8.181,
+          "end": 8.441
+        },
+        {
+          "text": "quantità,",
+          "start": 8.481,
+          "end": 8.821
+        },
+        {
+          "text": "niente",
+          "start": 9.121,
+          "end": 9.401
+        },
+        {
+          "text": "ordine.",
+          "start": 9.501,
+          "end": 9.821
+        }
+      ]
+    },
+    {
+      "start": 10.501,
+      "end": 12.581,
+      "text": "Un gruppo di prodotti si chiama itemset.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 10.501,
+          "end": 10.581
+        },
+        {
+          "text": "gruppo",
+          "start": 10.621,
+          "end": 10.881
+        },
+        {
+          "text": "di",
+          "start": 10.921,
+          "end": 10.981
+        },
+        {
+          "text": "prodotti",
+          "start": 11.021,
+          "end": 11.381
+        },
+        {
+          "text": "si",
+          "start": 11.441,
+          "end": 11.501
+        },
+        {
+          "text": "chiama",
+          "start": 11.541,
+          "end": 11.781
+        },
+        {
+          "text": "itemset.",
+          "start": 12.081,
+          "end": 12.581
+        }
+      ]
+    },
+    {
+      "start": 13.421,
+      "end": 15.721,
+      "text": "La prima domanda è quante volte compare.",
+      "words": [
+        {
+          "text": "La",
+          "start": 13.421,
+          "end": 13.481
+        },
+        {
+          "text": "prima",
+          "start": 13.521,
+          "end": 13.701
+        },
+        {
+          "text": "domanda",
+          "start": 13.741,
+          "end": 14.041
+        },
+        {
+          "text": "è",
+          "start": 14.161,
+          "end": 14.201
+        },
+        {
+          "text": "quante",
+          "start": 14.661,
+          "end": 14.961
+        },
+        {
+          "text": "volte",
+          "start": 15.001,
+          "end": 15.221
+        },
+        {
+          "text": "compare.",
+          "start": 15.261,
+          "end": 15.721
+        }
+      ]
+    },
+    {
+      "start": 16.461,
+      "end": 20.961,
+      "text": "Latte, pane e pannolini insieme stanno negli scontrini quattro e cinque:",
+      "words": [
+        {
+          "text": "Latte,",
+          "start": 16.461,
+          "end": 16.881
+        },
+        {
+          "text": "pane",
+          "start": 17.121,
+          "end": 17.361
+        },
+        {
+          "text": "e",
+          "start": 17.381,
+          "end": 17.421
+        },
+        {
+          "text": "pannolini",
+          "start": 17.481,
+          "end": 17.881
+        },
+        {
+          "text": "insieme",
+          "start": 17.921,
+          "end": 18.381
+        },
+        {
+          "text": "stanno",
+          "start": 18.801,
+          "end": 19.001
+        },
+        {
+          "text": "negli",
+          "start": 19.041,
+          "end": 19.241
+        },
+        {
+          "text": "scontrini",
+          "start": 19.281,
+          "end": 19.721
+        },
+        {
+          "text": "quattro",
+          "start": 19.781,
+          "end": 20.221
+        },
+        {
+          "text": "e",
+          "start": 20.401,
+          "end": 20.441
+        },
+        {
+          "text": "cinque:",
+          "start": 20.541,
+          "end": 20.961
+        }
+      ]
+    },
+    {
+      "start": 21.421,
+      "end": 23.882,
+      "text": "due su cinque, supporto zero virgola quattro.",
+      "words": [
+        {
+          "text": "due",
+          "start": 21.421,
+          "end": 21.542
+        },
+        {
+          "text": "su",
+          "start": 21.582,
+          "end": 21.642
+        },
+        {
+          "text": "cinque,",
+          "start": 21.722,
+          "end": 22.062
+        },
+        {
+          "text": "supporto",
+          "start": 22.302,
+          "end": 22.822
+        },
+        {
+          "text": "zero",
+          "start": 23.022,
+          "end": 23.182
+        },
+        {
+          "text": "virgola",
+          "start": 23.222,
+          "end": 23.502
+        },
+        {
+          "text": "quattro.",
+          "start": 23.542,
+          "end": 23.882
+        }
+      ]
+    },
+    {
+      "start": 24.542,
+      "end": 26.822,
+      "text": "Se il supporto supera una soglia che scegli tu,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 24.542,
+          "end": 24.622
+        },
+        {
+          "text": "il",
+          "start": 24.662,
+          "end": 24.742
+        },
+        {
+          "text": "supporto",
+          "start": 24.782,
+          "end": 25.282
+        },
+        {
+          "text": "supera",
+          "start": 25.342,
+          "end": 25.622
+        },
+        {
+          "text": "una",
+          "start": 25.742,
+          "end": 25.882
+        },
+        {
+          "text": "soglia",
+          "start": 25.962,
+          "end": 26.302
+        },
+        {
+          "text": "che",
+          "start": 26.342,
+          "end": 26.422
+        },
+        {
+          "text": "scegli",
+          "start": 26.442,
+          "end": 26.702
+        },
+        {
+          "text": "tu,",
+          "start": 26.742,
+          "end": 26.822
+        }
+      ]
+    },
+    {
+      "start": 27.222,
+      "end": 28.562,
+      "text": "l'itemset è frequente.",
+      "words": [
+        {
+          "text": "l'itemset",
+          "start": 27.222,
+          "end": 27.782
+        },
+        {
+          "text": "è",
+          "start": 27.922,
+          "end": 27.962
+        },
+        {
+          "text": "frequente.",
+          "start": 28.042,
+          "end": 28.562
+        }
+      ]
+    },
+    {
+      "start": 29.242,
+      "end": 30.302,
+      "text": "Serve per due motivi:",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 29.242,
+          "end": 29.482
+        },
+        {
+          "text": "per",
+          "start": 29.622,
+          "end": 29.742
+        },
+        {
+          "text": "due",
+          "start": 29.802,
+          "end": 29.902
+        },
+        {
+          "text": "motivi:",
+          "start": 29.962,
+          "end": 30.302
+        }
+      ]
+    },
+    {
+      "start": 30.862,
+      "end": 34.482,
+      "text": "scartare le coincidenze, e scartare quello che, anche se vero,",
+      "words": [
+        {
+          "text": "scartare",
+          "start": 30.862,
+          "end": 31.322
+        },
+        {
+          "text": "le",
+          "start": 31.382,
+          "end": 31.462
+        },
+        {
+          "text": "coincidenze,",
+          "start": 31.482,
+          "end": 32.202
+        },
+        {
+          "text": "e",
+          "start": 32.582,
+          "end": 32.622
+        },
+        {
+          "text": "scartare",
+          "start": 32.682,
+          "end": 33.082
+        },
+        {
+          "text": "quello",
+          "start": 33.122,
+          "end": 33.322
+        },
+        {
+          "text": "che,",
+          "start": 33.362,
+          "end": 33.462
+        },
+        {
+          "text": "anche",
+          "start": 33.722,
+          "end": 33.962
+        },
+        {
+          "text": "se",
+          "start": 34.022,
+          "end": 34.082
+        },
+        {
+          "text": "vero,",
+          "start": 34.202,
+          "end": 34.482
+        }
+      ]
+    },
+    {
+      "start": 34.982,
+      "end": 37.143,
+      "text": "riguarda troppo poche persone per essere utile.",
+      "words": [
+        {
+          "text": "riguarda",
+          "start": 34.982,
+          "end": 35.322
+        },
+        {
+          "text": "troppo",
+          "start": 35.382,
+          "end": 35.602
+        },
+        {
+          "text": "poche",
+          "start": 35.642,
+          "end": 35.823
+        },
+        {
+          "text": "persone",
+          "start": 35.843,
+          "end": 36.263
+        },
+        {
+          "text": "per",
+          "start": 36.403,
+          "end": 36.523
+        },
+        {
+          "text": "essere",
+          "start": 36.563,
+          "end": 36.823
+        },
+        {
+          "text": "utile.",
+          "start": 36.883,
+          "end": 37.143
+        }
+      ]
+    },
+    {
+      "start": 37.643,
+      "end": 41.623,
+      "text": "E attenzione: quando scriveremo che dai pannolini segue la birra,",
+      "words": [
+        {
+          "text": "E",
+          "start": 37.643,
+          "end": 37.683
+        },
+        {
+          "text": "attenzione:",
+          "start": 37.723,
+          "end": 38.203
+        },
+        {
+          "text": "quando",
+          "start": 38.383,
+          "end": 38.623
+        },
+        {
+          "text": "scriveremo",
+          "start": 38.663,
+          "end": 39.183
+        },
+        {
+          "text": "che",
+          "start": 39.523,
+          "end": 39.603
+        },
+        {
+          "text": "dai",
+          "start": 39.663,
+          "end": 39.823
+        },
+        {
+          "text": "pannolini",
+          "start": 39.883,
+          "end": 40.583
+        },
+        {
+          "text": "segue",
+          "start": 40.803,
+          "end": 41.083
+        },
+        {
+          "text": "la",
+          "start": 41.123,
+          "end": 41.183
+        },
+        {
+          "text": "birra,",
+          "start": 41.243,
+          "end": 41.623
+        }
+      ]
+    },
+    {
+      "start": 42.123,
+      "end": 43.983,
+      "text": "intendiamo che compaiono insieme.",
+      "words": [
+        {
+          "text": "intendiamo",
+          "start": 42.123,
+          "end": 42.603
+        },
+        {
+          "text": "che",
+          "start": 42.643,
+          "end": 42.723
+        },
+        {
+          "text": "compaiono",
+          "start": 42.783,
+          "end": 43.243
+        },
+        {
+          "text": "insieme.",
+          "start": 43.403,
+          "end": 43.983
+        }
+      ]
+    },
+    {
+      "start": 44.483,
+      "end": 46.083,
+      "text": "Non che i pannolini mettano sete.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 44.483,
+          "end": 44.623
+        },
+        {
+          "text": "che",
+          "start": 44.683,
+          "end": 44.763
+        },
+        {
+          "text": "i",
+          "start": 44.823,
+          "end": 44.863
+        },
+        {
+          "text": "pannolini",
+          "start": 44.883,
+          "end": 45.383
+        },
+        {
+          "text": "mettano",
+          "start": 45.443,
+          "end": 45.763
+        },
+        {
+          "text": "sete.",
+          "start": 45.823,
+          "end": 46.083
+        }
+      ]
+    }
+  ]
+}

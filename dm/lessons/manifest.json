@@ -1,0 +1,538 @@
+{
+  "course": {
+    "title": "Data Mining",
+    "code": "dm-unipi",
+    "university": "Università di Pisa",
+    "academic_year": "2026/27",
+    "professor": "Anna Monreale e Lorenzo Mannocci"
+  },
+  "parts": [
+    {
+      "id": "parte-1",
+      "label": "Parte I",
+      "title": "Conoscere i dati"
+    },
+    {
+      "id": "parte-2",
+      "label": "Parte II",
+      "title": "Clustering"
+    },
+    {
+      "id": "parte-3",
+      "label": "Parte III",
+      "title": "Pattern"
+    },
+    {
+      "id": "parte-4",
+      "label": "Parte IV",
+      "title": "Serie, reti e testi"
+    },
+    {
+      "id": "parte-5",
+      "label": "Parte V",
+      "title": "Classificazione"
+    },
+    {
+      "id": "parte-6",
+      "label": "Parte VI",
+      "title": "Data mining affidabile"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "01-che-cose-il-data-mining",
+      "chapter": 1,
+      "part": "parte-1",
+      "icon": "roadmap",
+      "title": "Che cos'è il data mining",
+      "summary": "Definizione, processo KDD, compiti predittivi e descrittivi, le sfide, com'è fatto l'esame.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 4
+    },
+    {
+      "id": "02-attributi-e-qualita",
+      "chapter": 2,
+      "part": "parte-1",
+      "icon": "matrix",
+      "title": "Attributi e qualità dei dati",
+      "summary": "Tipi di dataset, nominale, ordinale, intervallo e rapporto, discreti e continui, problemi di qualità, duplicati.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 4
+    },
+    {
+      "id": "03-statistiche-e-grafici",
+      "chapter": 3,
+      "part": "parte-1",
+      "icon": "bars",
+      "title": "Statistiche e grafici",
+      "summary": "Media, mediana, moda, dispersione, istogrammi e numero di bin, box plot, scatter, coordinate parallele.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 5
+    },
+    {
+      "id": "04-correlazione-outlier-mancanti",
+      "chapter": 4,
+      "part": "parte-1",
+      "icon": "curve",
+      "title": "Correlazione, outlier, valori mancanti",
+      "summary": "Covarianza, Pearson, Spearman, correlazione e causa, outlier come rumore o come obiettivo, dati mancanti nascosti.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 5
+    },
+    {
+      "id": "05-ridurre-e-discretizzare",
+      "chapter": 5,
+      "part": "parte-1",
+      "icon": "flow",
+      "title": "Ridurre e discretizzare",
+      "summary": "Aggregazione, campionamento, selezione di attributi, valori mancanti, binning naturale, a frequenza uguale, con entropia, binarizzazione.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 5
+    },
+    {
+      "id": "06-trasformazioni-e-pca",
+      "chapter": 6,
+      "part": "parte-1",
+      "icon": "formula",
+      "title": "Trasformazioni e PCA",
+      "summary": "Normalizzazioni, logaritmo, maledizione della dimensionalità, i cinque passi della PCA, sostituire gli outlier.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 5
+    },
+    {
+      "id": "07-distanze-e-similarita",
+      "chapter": 7,
+      "part": "parte-1",
+      "icon": "graph",
+      "title": "Distanze e similarità",
+      "summary": "Minkowski e le proprietà di una metrica, SMC e Jaccard, coseno, pesi, entropia e informazione mutua.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 5
+    },
+    {
+      "id": "08-che-cose-un-cluster",
+      "chapter": 8,
+      "part": "parte-2",
+      "icon": "graph",
+      "title": "Che cos'è un cluster",
+      "summary": "Obiettivo del clustering, che cosa non è, partizionale e gerarchico, le famiglie di cluster, i dati contano.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 4
+    },
+    {
+      "id": "09-k-means",
+      "chapter": 9,
+      "part": "parte-2",
+      "icon": "flow",
+      "title": "K-means",
+      "summary": "L'algoritmo passo per passo, l'esercizio delle slide, SSE e convergenza, inizializzazione, cluster vuoti, limiti.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 5
+    },
+    {
+      "id": "10-clustering-gerarchico",
+      "chapter": 10,
+      "part": "parte-2",
+      "icon": "tree",
+      "title": "Clustering gerarchico",
+      "summary": "Agglomerativo e divisivo, dendrogramma, single, complete, average, Ward, l'esempio a sei punti, costi e limiti.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 4
+    },
+    {
+      "id": "11-dbscan",
+      "chapter": 11,
+      "part": "parte-2",
+      "icon": "graph",
+      "title": "DBSCAN",
+      "summary": "Core, border e noise, i passi, la simulazione del corso, scegliere Eps e MinPts, quando funziona e quando no.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 4
+    },
+    {
+      "id": "12-varianti-e-misture",
+      "chapter": 12,
+      "part": "parte-2",
+      "icon": "curve",
+      "title": "Varianti di K-means e modelli a mistura",
+      "summary": "Bisecting K-means, BIC e X-Means, verosimiglianza, mistura di gaussiane, algoritmo EM.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 5
+    },
+    {
+      "id": "13-validare-i-cluster",
+      "chapter": 13,
+      "part": "parte-2",
+      "icon": "bars",
+      "title": "Validare i cluster",
+      "summary": "Cluster nel rumore, indici interni, esterni e relativi, coesione e separazione, silhouette, entropia e purezza, quadro statistico.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 5
+    },
+    {
+      "id": "14-regole-di-associazione",
+      "chapter": 14,
+      "part": "parte-3",
+      "icon": "graph",
+      "title": "Regole di associazione",
+      "summary": "Itemset, supporto, confidenza, il principio Apriori, il reticolo e perché la forza bruta non funziona.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 3
+    },
+    {
+      "id": "15-apriori",
+      "chapter": 15,
+      "part": "parte-3",
+      "icon": "flow",
+      "title": "L'algoritmo Apriori",
+      "summary": "Generare, potare, contare, eliminare; l'esempio con minsup 3, il metodo F×F, itemset massimali e chiusi.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 4
+    },
+    {
+      "id": "16-dalle-regole-al-lift",
+      "chapter": 16,
+      "part": "parte-3",
+      "icon": "bars",
+      "title": "Dalle regole al lift",
+      "summary": "Generare regole dagli itemset, quando la confidenza inganna, lift e altre misure, attributi continui, gerarchie di concetti.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 5
+    },
+    {
+      "id": "17-fp-growth",
+      "chapter": 17,
+      "part": "parte-3",
+      "icon": "tree",
+      "title": "FP-growth",
+      "summary": "L'FP-tree, l'ordine degli item, i cammini prefisso, l'albero condizionale, l'esempio completo su E.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 4
+    },
+    {
+      "id": "18-pattern-sequenziali",
+      "chapter": 18,
+      "part": "parte-3",
+      "icon": "flow",
+      "title": "Pattern sequenziali",
+      "summary": "Sequenze, elementi ed eventi, k-sequenze, contenimento, istanze e supporto, GSP con generazione e potatura.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 4
+    },
+    {
+      "id": "19-vincoli-temporali",
+      "chapter": 19,
+      "part": "parte-3",
+      "icon": "curve",
+      "title": "Vincoli temporali",
+      "summary": "Max-gap, min-gap, max-span, gli esercizi del corso, quando il principio Apriori si rompe, sottosequenze contigue.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 5
+    },
+    {
+      "id": "20-serie-temporali",
+      "chapter": 20,
+      "part": "parte-4",
+      "icon": "curve",
+      "title": "Serie temporali",
+      "summary": "Livello, trend, stagionalità, rumore; distanza euclidea; le quattro distorsioni e come toglierle; forma e struttura.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 3
+    },
+    {
+      "id": "21-dynamic-time-warping",
+      "chapter": 21,
+      "part": "parte-4",
+      "icon": "matrix",
+      "title": "Dynamic Time Warping",
+      "summary": "Allineare serie sfasate, la matrice dei costi, la ricorsione, l'esercizio completo, Sakoe-Chiba e Itakura.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 4
+    },
+    {
+      "id": "22-approssimare-e-raggruppare-serie",
+      "chapter": 22,
+      "part": "parte-4",
+      "icon": "bars",
+      "title": "Approssimare e raggruppare le serie",
+      "summary": "DFT, PLA, PAA, APCA, SAX con un esempio, quale scegliere, e i modi di fare clustering di serie.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 4
+    },
+    {
+      "id": "23-motif-e-matrix-profile",
+      "chapter": 23,
+      "part": "parte-4",
+      "icon": "curve",
+      "title": "Motif e matrix profile",
+      "summary": "Pattern ripetuti in una serie, il matrix profile e il suo indice, come si calcola, motif e anomalie.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 4
+    },
+    {
+      "id": "24-reti-e-centralita",
+      "chapter": 24,
+      "part": "parte-4",
+      "icon": "graph",
+      "title": "Reti e centralità",
+      "summary": "Dai ponti di Königsberg ai grafi, grado, densità, clustering, centralità, omofilia e assortatività.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 5
+    },
+    {
+      "id": "25-comunita",
+      "chapter": 25,
+      "part": "parte-4",
+      "icon": "graph",
+      "title": "Comunità",
+      "summary": "Un problema mal posto, la modularità con un esempio, l'algoritmo di Louvain, limiti.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 4
+    },
+    {
+      "id": "26-dati-eterogenei",
+      "chapter": 26,
+      "part": "parte-4",
+      "icon": "layers",
+      "title": "Dati eterogenei e multi-view",
+      "summary": "K-modes, K-prototypes, Gower, fusione early, late e joint, consenso con MCLA, multi-view K-means e spectral.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 4
+    },
+    {
+      "id": "27-bertopic",
+      "chapter": 27,
+      "part": "parte-4",
+      "icon": "layers",
+      "title": "Scoprire i temi con BERTopic",
+      "summary": "Dal conteggio delle parole agli embedding, UMAP, HDBSCAN con core distance e stabilità, c-TF-IDF con esempio.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 5
+    },
+    {
+      "id": "28-comportamento-coordinato",
+      "chapter": 28,
+      "part": "parte-4",
+      "icon": "graph",
+      "title": "Comportamento coordinato online",
+      "summary": "Definizione, quattro dimensioni, co-azioni e reti di coordinamento, il flusso in quattro passi, multimodalità.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 4
+    },
+    {
+      "id": "29-alberi-di-decisione",
+      "chapter": 29,
+      "part": "parte-5",
+      "icon": "tree",
+      "title": "Alberi di decisione",
+      "summary": "Che cos'è la classificazione, come si legge un albero, l'algoritmo di Hunt, i test sugli attributi, i confini di decisione.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 4
+    },
+    {
+      "id": "30-impurita-e-split",
+      "chapter": 30,
+      "part": "parte-5",
+      "icon": "formula",
+      "title": "Impurità e scelta dello split",
+      "summary": "Gini, entropia, errore di classificazione, guadagno, gain ratio e l'esercizio completo di costruzione dell'albero.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 4
+    },
+    {
+      "id": "31-overfitting-e-potatura",
+      "chapter": 31,
+      "part": "parte-5",
+      "icon": "curve",
+      "title": "Overfitting e potatura",
+      "summary": "Errore di training e di generalizzazione, cause, validation set, stima pessimistica, MDL, pre e post pruning.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 4
+    },
+    {
+      "id": "32-valutare-un-classificatore",
+      "chapter": 32,
+      "part": "parte-5",
+      "icon": "matrix",
+      "title": "Valutare un classificatore",
+      "summary": "Matrice di confusione, precision, recall, F1, costi, holdout e cross-validation, ROC, intervalli di confidenza.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 4
+    },
+    {
+      "id": "33-classificatori-a-regole",
+      "chapter": 33,
+      "part": "parte-5",
+      "icon": "code",
+      "title": "Classificatori a regole",
+      "summary": "Copertura e accuratezza, regole in conflitto, sequential covering, FOIL gain, RIPPER con l'esercizio completo, C4.5rules.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 4
+    },
+    {
+      "id": "34-k-nearest-neighbors",
+      "chapter": 34,
+      "part": "parte-5",
+      "icon": "graph",
+      "title": "I vicini più prossimi",
+      "summary": "L'idea del kNN, scegliere k, voto pesato, scala e dimensionalità, distanze fra categorie con MVDM, l'esercizio del medico.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 4
+    },
+    {
+      "id": "35-ensemble",
+      "chapter": 35,
+      "part": "parte-5",
+      "icon": "layers",
+      "title": "Metodi ensemble",
+      "summary": "Perché votare funziona, bagging e out-of-bag, boosting e AdaBoost con i conti, random forest.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 4
+    },
+    {
+      "id": "36-reti-neurali",
+      "chapter": 36,
+      "part": "parte-5",
+      "icon": "layers",
+      "title": "Reti neurali",
+      "summary": "Il neurone artificiale, il perceptron e la sua regola con l'AND, il limite dello XOR, strati nascosti e funzioni di attivazione.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 4
+    },
+    {
+      "id": "37-backpropagation",
+      "chapter": 37,
+      "part": "parte-5",
+      "icon": "flow",
+      "title": "Backpropagation",
+      "summary": "Discesa del gradiente, segnali d'errore, l'esempio completo del corso con tutti i pesi, epoche, mini-batch, scelte di progetto.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 4
+    },
+    {
+      "id": "38-dati-sbilanciati",
+      "chapter": 38,
+      "part": "parte-5",
+      "icon": "bars",
+      "title": "Classi sbilanciate e dati sintetici",
+      "summary": "Il classificatore banale, undersampling con CNN e Tomek, SMOTE, pesi e costi, GAN, CTGAN, VAE.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 5
+    },
+    {
+      "id": "39-shapelet",
+      "chapter": 39,
+      "part": "parte-5",
+      "icon": "curve",
+      "title": "Shapelet",
+      "summary": "Classificare serie con un pezzetto, distanza da una sottosequenza, scelta con l'information gain, le due accelerazioni.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 3
+    },
+    {
+      "id": "40-anomalie",
+      "chapter": 40,
+      "part": "parte-6",
+      "icon": "graph",
+      "title": "Anomalie",
+      "summary": "Che cos'è un outlier, metodi statistici (IQR, MAD, Grubbs), distanza, densità relativa con LOF calcolato a mano, clustering.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 4
+    },
+    {
+      "id": "41-ai-responsabile",
+      "chapter": 41,
+      "part": "parte-6",
+      "icon": "roadmap",
+      "title": "Analisi dei dati responsabile",
+      "summary": "I requisiti per una AI affidabile, dati personali e sensibili, GDPR, pseudonimi e anonimi, privacy by design.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 3
+    },
+    {
+      "id": "42-tecniche-di-privacy",
+      "chapter": 42,
+      "part": "parte-6",
+      "icon": "matrix",
+      "title": "Proteggere i dati",
+      "summary": "Attacchi di collegamento, k-anonymity, l-diversity, perturbazione, differential privacy e meccanismo di Laplace con i conti.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 4
+    },
+    {
+      "id": "43-spiegare-i-modelli",
+      "chapter": 43,
+      "part": "parte-6",
+      "icon": "layers",
+      "title": "Spiegare i modelli",
+      "summary": "Perché serve, che cos'è una black box, proprietà di una spiegazione, i quattro problemi, spiegazioni globali con TREPAN.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 3
+    },
+    {
+      "id": "44-spiegazioni-locali",
+      "chapter": 44,
+      "part": "parte-6",
+      "icon": "formula",
+      "title": "LIME, LORE, SHAP, EchoForest",
+      "summary": "Spiegare una singola decisione con modelli locali, regole controfattuali, valori di Shapley, e un surrogato che protegge anche la privacy.",
+      "status": "ready",
+      "scenes_count": 5,
+      "duration_min": 4
+    },
+    {
+      "id": "45-preparare-lesame",
+      "chapter": 45,
+      "part": "parte-6",
+      "icon": "roadmap",
+      "title": "Preparare l'esame",
+      "summary": "La mappa degli esercizi, quattro esercizi del corso risolti e gli errori che costano punti.",
+      "status": "ready",
+      "scenes_count": 6,
+      "duration_min": 4
+    }
+  ]
+}

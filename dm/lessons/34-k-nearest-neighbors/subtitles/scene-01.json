@@ -1,0 +1,574 @@
+{
+  "duration": 42.246,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 5.261,
+      "text": "Se cammina come un'anatra e starnazza come un'anatra, probabilmente è un'anatra.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 0.06,
+          "end": 0.14
+        },
+        {
+          "text": "cammina",
+          "start": 0.18,
+          "end": 0.48
+        },
+        {
+          "text": "come",
+          "start": 0.52,
+          "end": 0.7
+        },
+        {
+          "text": "un'anatra",
+          "start": 0.78,
+          "end": 1.32
+        },
+        {
+          "text": "e",
+          "start": 1.78,
+          "end": 1.82
+        },
+        {
+          "text": "starnazza",
+          "start": 1.92,
+          "end": 2.54
+        },
+        {
+          "text": "come",
+          "start": 2.6,
+          "end": 2.78
+        },
+        {
+          "text": "un'anatra,",
+          "start": 2.86,
+          "end": 3.321
+        },
+        {
+          "text": "probabilmente",
+          "start": 3.821,
+          "end": 4.521
+        },
+        {
+          "text": "è",
+          "start": 4.761,
+          "end": 4.801
+        },
+        {
+          "text": "un'anatra.",
+          "start": 4.861,
+          "end": 5.261
+        }
+      ]
+    },
+    {
+      "start": 6.301,
+      "end": 9.481,
+      "text": "Il classificatore più semplice del corso è tutto qui.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 6.301,
+          "end": 6.381
+        },
+        {
+          "text": "classificatore",
+          "start": 6.421,
+          "end": 7.081
+        },
+        {
+          "text": "più",
+          "start": 7.181,
+          "end": 7.281
+        },
+        {
+          "text": "semplice",
+          "start": 7.481,
+          "end": 8.001
+        },
+        {
+          "text": "del",
+          "start": 8.041,
+          "end": 8.181
+        },
+        {
+          "text": "corso",
+          "start": 8.261,
+          "end": 8.681
+        },
+        {
+          "text": "è",
+          "start": 8.901,
+          "end": 8.941
+        },
+        {
+          "text": "tutto",
+          "start": 9.041,
+          "end": 9.301
+        },
+        {
+          "text": "qui.",
+          "start": 9.361,
+          "end": 9.481
+        }
+      ]
+    },
+    {
+      "start": 10.422,
+      "end": 13.662,
+      "text": "Arriva un caso nuovo: lo confronti con tutti quelli che ricordi.",
+      "words": [
+        {
+          "text": "Arriva",
+          "start": 10.422,
+          "end": 10.662
+        },
+        {
+          "text": "un",
+          "start": 10.682,
+          "end": 10.742
+        },
+        {
+          "text": "caso",
+          "start": 10.762,
+          "end": 10.942
+        },
+        {
+          "text": "nuovo:",
+          "start": 11.002,
+          "end": 11.302
+        },
+        {
+          "text": "lo",
+          "start": 11.742,
+          "end": 11.802
+        },
+        {
+          "text": "confronti",
+          "start": 11.842,
+          "end": 12.242
+        },
+        {
+          "text": "con",
+          "start": 12.302,
+          "end": 12.442
+        },
+        {
+          "text": "tutti",
+          "start": 12.542,
+          "end": 12.822
+        },
+        {
+          "text": "quelli",
+          "start": 12.882,
+          "end": 13.082
+        },
+        {
+          "text": "che",
+          "start": 13.102,
+          "end": 13.182
+        },
+        {
+          "text": "ricordi.",
+          "start": 13.222,
+          "end": 13.662
+        }
+      ]
+    },
+    {
+      "start": 14.222,
+      "end": 15.142,
+      "text": "Prendi i più simili.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 14.222,
+          "end": 14.482
+        },
+        {
+          "text": "i",
+          "start": 14.502,
+          "end": 14.542
+        },
+        {
+          "text": "più",
+          "start": 14.542,
+          "end": 14.642
+        },
+        {
+          "text": "simili.",
+          "start": 14.782,
+          "end": 15.142
+        }
+      ]
+    },
+    {
+      "start": 15.662,
+      "end": 16.263,
+      "text": "E li fai votare.",
+      "words": [
+        {
+          "text": "E",
+          "start": 15.662,
+          "end": 15.702
+        },
+        {
+          "text": "li",
+          "start": 15.742,
+          "end": 15.802
+        },
+        {
+          "text": "fai",
+          "start": 15.822,
+          "end": 15.922
+        },
+        {
+          "text": "votare.",
+          "start": 15.962,
+          "end": 16.263
+        }
+      ]
+    },
+    {
+      "start": 17.183,
+      "end": 20.403,
+      "text": "Lo chiamano pigro, perché non impara niente in anticipo:",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 17.183,
+          "end": 17.263
+        },
+        {
+          "text": "chiamano",
+          "start": 17.303,
+          "end": 17.623
+        },
+        {
+          "text": "pigro,",
+          "start": 17.743,
+          "end": 18.123
+        },
+        {
+          "text": "perché",
+          "start": 18.503,
+          "end": 18.743
+        },
+        {
+          "text": "non",
+          "start": 18.803,
+          "end": 18.903
+        },
+        {
+          "text": "impara",
+          "start": 18.943,
+          "end": 19.263
+        },
+        {
+          "text": "niente",
+          "start": 19.323,
+          "end": 19.683
+        },
+        {
+          "text": "in",
+          "start": 19.723,
+          "end": 19.803
+        },
+        {
+          "text": "anticipo:",
+          "start": 19.843,
+          "end": 20.403
+        }
+      ]
+    },
+    {
+      "start": 20.983,
+      "end": 23.064,
+      "text": "mette i dati in un cassetto e aspetta.",
+      "words": [
+        {
+          "text": "mette",
+          "start": 20.983,
+          "end": 21.203
+        },
+        {
+          "text": "i",
+          "start": 21.243,
+          "end": 21.283
+        },
+        {
+          "text": "dati",
+          "start": 21.303,
+          "end": 21.503
+        },
+        {
+          "text": "in",
+          "start": 21.523,
+          "end": 21.583
+        },
+        {
+          "text": "un",
+          "start": 21.603,
+          "end": 21.683
+        },
+        {
+          "text": "cassetto",
+          "start": 21.723,
+          "end": 22.323
+        },
+        {
+          "text": "e",
+          "start": 22.604,
+          "end": 22.644
+        },
+        {
+          "text": "aspetta.",
+          "start": 22.684,
+          "end": 23.064
+        }
+      ]
+    },
+    {
+      "start": 23.804,
+      "end": 25.964,
+      "text": "Quando arriva la domanda, deve guardarli tutti.",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 23.804,
+          "end": 23.984
+        },
+        {
+          "text": "arriva",
+          "start": 23.984,
+          "end": 24.184
+        },
+        {
+          "text": "la",
+          "start": 24.224,
+          "end": 24.264
+        },
+        {
+          "text": "domanda,",
+          "start": 24.284,
+          "end": 24.704
+        },
+        {
+          "text": "deve",
+          "start": 25.044,
+          "end": 25.224
+        },
+        {
+          "text": "guardarli",
+          "start": 25.244,
+          "end": 25.664
+        },
+        {
+          "text": "tutti.",
+          "start": 25.684,
+          "end": 25.964
+        }
+      ]
+    },
+    {
+      "start": 26.844,
+      "end": 30.565,
+      "text": "Un albero fa l'opposto: fatica prima e risponde in un attimo.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 26.844,
+          "end": 26.904
+        },
+        {
+          "text": "albero",
+          "start": 26.924,
+          "end": 27.164
+        },
+        {
+          "text": "fa",
+          "start": 27.224,
+          "end": 27.284
+        },
+        {
+          "text": "l'opposto:",
+          "start": 27.344,
+          "end": 27.884
+        },
+        {
+          "text": "fatica",
+          "start": 28.244,
+          "end": 28.584
+        },
+        {
+          "text": "prima",
+          "start": 28.624,
+          "end": 28.985
+        },
+        {
+          "text": "e",
+          "start": 29.305,
+          "end": 29.345
+        },
+        {
+          "text": "risponde",
+          "start": 29.445,
+          "end": 30.025
+        },
+        {
+          "text": "in",
+          "start": 30.065,
+          "end": 30.125
+        },
+        {
+          "text": "un",
+          "start": 30.145,
+          "end": 30.205
+        },
+        {
+          "text": "attimo.",
+          "start": 30.245,
+          "end": 30.565
+        }
+      ]
+    },
+    {
+      "start": 31.665,
+      "end": 35.566,
+      "text": "Nota gli ingredienti: i dati, una distanza e un numero.",
+      "words": [
+        {
+          "text": "Nota",
+          "start": 31.665,
+          "end": 31.865
+        },
+        {
+          "text": "gli",
+          "start": 31.865,
+          "end": 31.965
+        },
+        {
+          "text": "ingredienti:",
+          "start": 31.985,
+          "end": 32.545
+        },
+        {
+          "text": "i",
+          "start": 33.065,
+          "end": 33.105
+        },
+        {
+          "text": "dati,",
+          "start": 33.125,
+          "end": 33.405
+        },
+        {
+          "text": "una",
+          "start": 33.945,
+          "end": 34.065
+        },
+        {
+          "text": "distanza",
+          "start": 34.105,
+          "end": 34.665
+        },
+        {
+          "text": "e",
+          "start": 35.145,
+          "end": 35.185
+        },
+        {
+          "text": "un",
+          "start": 35.205,
+          "end": 35.265
+        },
+        {
+          "text": "numero.",
+          "start": 35.305,
+          "end": 35.566
+        }
+      ]
+    },
+    {
+      "start": 36.486,
+      "end": 38.326,
+      "text": "La distanza è tutto.",
+      "words": [
+        {
+          "text": "La",
+          "start": 36.486,
+          "end": 36.546
+        },
+        {
+          "text": "distanza",
+          "start": 36.626,
+          "end": 37.366
+        },
+        {
+          "text": "è",
+          "start": 37.686,
+          "end": 37.726
+        },
+        {
+          "text": "tutto.",
+          "start": 37.926,
+          "end": 38.326
+        }
+      ]
+    },
+    {
+      "start": 39.026,
+      "end": 41.746,
+      "text": "Se è sbagliata, i vicini non sono vicini davvero.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 39.026,
+          "end": 39.086
+        },
+        {
+          "text": "è",
+          "start": 39.126,
+          "end": 39.166
+        },
+        {
+          "text": "sbagliata,",
+          "start": 39.186,
+          "end": 39.726
+        },
+        {
+          "text": "i",
+          "start": 40.026,
+          "end": 40.066
+        },
+        {
+          "text": "vicini",
+          "start": 40.086,
+          "end": 40.466
+        },
+        {
+          "text": "non",
+          "start": 40.666,
+          "end": 40.806
+        },
+        {
+          "text": "sono",
+          "start": 40.886,
+          "end": 41.066
+        },
+        {
+          "text": "vicini",
+          "start": 41.106,
+          "end": 41.366
+        },
+        {
+          "text": "davvero.",
+          "start": 41.406,
+          "end": 41.746
+        }
+      ]
+    }
+  ]
+}

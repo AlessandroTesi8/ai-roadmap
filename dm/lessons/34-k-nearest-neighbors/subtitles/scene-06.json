@@ -1,0 +1,336 @@
+{
+  "duration": 25.839,
+  "segments": [
+    {
+      "start": 0.137,
+      "end": 0.737,
+      "text": "Tre passi.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 0.137,
+          "end": 0.297
+        },
+        {
+          "text": "passi.",
+          "start": 0.377,
+          "end": 0.737
+        }
+      ]
+    },
+    {
+      "start": 1.817,
+      "end": 3.477,
+      "text": "Un parametro, con un compromesso.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 1.817,
+          "end": 1.897
+        },
+        {
+          "text": "parametro,",
+          "start": 1.937,
+          "end": 2.377
+        },
+        {
+          "text": "con",
+          "start": 2.717,
+          "end": 2.837
+        },
+        {
+          "text": "un",
+          "start": 2.857,
+          "end": 2.937
+        },
+        {
+          "text": "compromesso.",
+          "start": 2.957,
+          "end": 3.477
+        }
+      ]
+    },
+    {
+      "start": 4.197,
+      "end": 5.677,
+      "text": "Un obbligo: la scala.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 4.197,
+          "end": 4.297
+        },
+        {
+          "text": "obbligo:",
+          "start": 4.357,
+          "end": 4.757
+        },
+        {
+          "text": "la",
+          "start": 5.217,
+          "end": 5.277
+        },
+        {
+          "text": "scala.",
+          "start": 5.337,
+          "end": 5.677
+        }
+      ]
+    },
+    {
+      "start": 6.477,
+      "end": 11.398,
+      "text": "E un pregio: decide guardando solo i dintorni, quindi può seguire confini di ogni forma.",
+      "words": [
+        {
+          "text": "E",
+          "start": 6.477,
+          "end": 6.517
+        },
+        {
+          "text": "un",
+          "start": 6.577,
+          "end": 6.637
+        },
+        {
+          "text": "pregio:",
+          "start": 6.657,
+          "end": 6.937
+        },
+        {
+          "text": "decide",
+          "start": 7.457,
+          "end": 7.717
+        },
+        {
+          "text": "guardando",
+          "start": 7.777,
+          "end": 8.137
+        },
+        {
+          "text": "solo",
+          "start": 8.237,
+          "end": 8.437
+        },
+        {
+          "text": "i",
+          "start": 8.457,
+          "end": 8.498
+        },
+        {
+          "text": "dintorni,",
+          "start": 8.518,
+          "end": 9.038
+        },
+        {
+          "text": "quindi",
+          "start": 9.398,
+          "end": 9.638
+        },
+        {
+          "text": "può",
+          "start": 9.778,
+          "end": 9.878
+        },
+        {
+          "text": "seguire",
+          "start": 9.958,
+          "end": 10.278
+        },
+        {
+          "text": "confini",
+          "start": 10.338,
+          "end": 10.738
+        },
+        {
+          "text": "di",
+          "start": 10.778,
+          "end": 10.838
+        },
+        {
+          "text": "ogni",
+          "start": 10.878,
+          "end": 11.038
+        },
+        {
+          "text": "forma.",
+          "start": 11.078,
+          "end": 11.398
+        }
+      ]
+    },
+    {
+      "start": 12.418,
+      "end": 13.798,
+      "text": "Far votare i vicini funziona.",
+      "words": [
+        {
+          "text": "Far",
+          "start": 12.418,
+          "end": 12.518
+        },
+        {
+          "text": "votare",
+          "start": 12.558,
+          "end": 12.778
+        },
+        {
+          "text": "i",
+          "start": 12.798,
+          "end": 12.838
+        },
+        {
+          "text": "vicini",
+          "start": 12.838,
+          "end": 13.098
+        },
+        {
+          "text": "funziona.",
+          "start": 13.318,
+          "end": 13.798
+        }
+      ]
+    },
+    {
+      "start": 14.598,
+      "end": 16.458,
+      "text": "E se facessimo votare i modelli?",
+      "words": [
+        {
+          "text": "E",
+          "start": 14.598,
+          "end": 14.638
+        },
+        {
+          "text": "se",
+          "start": 14.658,
+          "end": 14.738
+        },
+        {
+          "text": "facessimo",
+          "start": 14.758,
+          "end": 15.178
+        },
+        {
+          "text": "votare",
+          "start": 15.438,
+          "end": 15.938
+        },
+        {
+          "text": "i",
+          "start": 15.978,
+          "end": 16.018
+        },
+        {
+          "text": "modelli?",
+          "start": 16.038,
+          "end": 16.458
+        }
+      ]
+    },
+    {
+      "start": 17.458,
+      "end": 21.559,
+      "text": "Tanti classificatori mediocri, messi insieme, possono battere un esperto.",
+      "words": [
+        {
+          "text": "Tanti",
+          "start": 17.458,
+          "end": 17.758
+        },
+        {
+          "text": "classificatori",
+          "start": 17.838,
+          "end": 18.538
+        },
+        {
+          "text": "mediocri,",
+          "start": 18.578,
+          "end": 19.078
+        },
+        {
+          "text": "messi",
+          "start": 19.138,
+          "end": 19.378
+        },
+        {
+          "text": "insieme,",
+          "start": 19.438,
+          "end": 19.959
+        },
+        {
+          "text": "possono",
+          "start": 20.339,
+          "end": 20.619
+        },
+        {
+          "text": "battere",
+          "start": 20.679,
+          "end": 21.019
+        },
+        {
+          "text": "un",
+          "start": 21.039,
+          "end": 21.099
+        },
+        {
+          "text": "esperto.",
+          "start": 21.119,
+          "end": 21.559
+        }
+      ]
+    },
+    {
+      "start": 22.239,
+      "end": 25.339,
+      "text": "Con una condizione precisa, che scopriamo nella prossima lezione.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 22.239,
+          "end": 22.359
+        },
+        {
+          "text": "una",
+          "start": 22.399,
+          "end": 22.539
+        },
+        {
+          "text": "condizione",
+          "start": 22.599,
+          "end": 23.019
+        },
+        {
+          "text": "precisa,",
+          "start": 23.039,
+          "end": 23.399
+        },
+        {
+          "text": "che",
+          "start": 23.799,
+          "end": 23.879
+        },
+        {
+          "text": "scopriamo",
+          "start": 23.919,
+          "end": 24.279
+        },
+        {
+          "text": "nella",
+          "start": 24.439,
+          "end": 24.619
+        },
+        {
+          "text": "prossima",
+          "start": 24.639,
+          "end": 24.939
+        },
+        {
+          "text": "lezione.",
+          "start": 24.979,
+          "end": 25.339
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,661 @@
+{
+  "duration": 48.363,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.72,
+      "text": "K-means calcola medie.",
+      "words": [
+        {
+          "text": "K-means",
+          "start": 0.02,
+          "end": 0.66
+        },
+        {
+          "text": "calcola",
+          "start": 0.86,
+          "end": 1.3
+        },
+        {
+          "text": "medie.",
+          "start": 1.36,
+          "end": 1.72
+        }
+      ]
+    },
+    {
+      "start": 2.38,
+      "end": 5.28,
+      "text": "E la media fra Italia, Francia e Germania?",
+      "words": [
+        {
+          "text": "E",
+          "start": 2.38,
+          "end": 2.42
+        },
+        {
+          "text": "la",
+          "start": 2.62,
+          "end": 2.68
+        },
+        {
+          "text": "media",
+          "start": 2.72,
+          "end": 3.02
+        },
+        {
+          "text": "fra",
+          "start": 3.22,
+          "end": 3.34
+        },
+        {
+          "text": "Italia,",
+          "start": 3.44,
+          "end": 3.88
+        },
+        {
+          "text": "Francia",
+          "start": 4.18,
+          "end": 4.58
+        },
+        {
+          "text": "e",
+          "start": 4.72,
+          "end": 4.76
+        },
+        {
+          "text": "Germania?",
+          "start": 4.82,
+          "end": 5.28
+        }
+      ]
+    },
+    {
+      "start": 6.06,
+      "end": 9.421,
+      "text": "Puoi dare un numero a ogni paese, ma il risultato è privo di senso,",
+      "words": [
+        {
+          "text": "Puoi",
+          "start": 6.06,
+          "end": 6.2
+        },
+        {
+          "text": "dare",
+          "start": 6.24,
+          "end": 6.4
+        },
+        {
+          "text": "un",
+          "start": 6.42,
+          "end": 6.48
+        },
+        {
+          "text": "numero",
+          "start": 6.5,
+          "end": 6.74
+        },
+        {
+          "text": "a",
+          "start": 6.78,
+          "end": 6.82
+        },
+        {
+          "text": "ogni",
+          "start": 6.84,
+          "end": 7.0
+        },
+        {
+          "text": "paese,",
+          "start": 7.06,
+          "end": 7.44
+        },
+        {
+          "text": "ma",
+          "start": 7.861,
+          "end": 7.921
+        },
+        {
+          "text": "il",
+          "start": 7.981,
+          "end": 8.061
+        },
+        {
+          "text": "risultato",
+          "start": 8.121,
+          "end": 8.541
+        },
+        {
+          "text": "è",
+          "start": 8.581,
+          "end": 8.621
+        },
+        {
+          "text": "privo",
+          "start": 8.641,
+          "end": 8.861
+        },
+        {
+          "text": "di",
+          "start": 8.901,
+          "end": 8.981
+        },
+        {
+          "text": "senso,",
+          "start": 9.021,
+          "end": 9.421
+        }
+      ]
+    },
+    {
+      "start": 9.701,
+      "end": 11.761,
+      "text": "e per giunta dipende da come li hai numerati.",
+      "words": [
+        {
+          "text": "e",
+          "start": 9.701,
+          "end": 9.741
+        },
+        {
+          "text": "per",
+          "start": 9.801,
+          "end": 9.941
+        },
+        {
+          "text": "giunta",
+          "start": 10.001,
+          "end": 10.321
+        },
+        {
+          "text": "dipende",
+          "start": 10.561,
+          "end": 10.841
+        },
+        {
+          "text": "da",
+          "start": 10.881,
+          "end": 10.921
+        },
+        {
+          "text": "come",
+          "start": 10.981,
+          "end": 11.121
+        },
+        {
+          "text": "li",
+          "start": 11.161,
+          "end": 11.221
+        },
+        {
+          "text": "hai",
+          "start": 11.241,
+          "end": 11.301
+        },
+        {
+          "text": "numerati.",
+          "start": 11.341,
+          "end": 11.761
+        }
+      ]
+    },
+    {
+      "start": 12.801,
+      "end": 15.461,
+      "text": "K-modes cambia due pezzi e tiene il resto.",
+      "words": [
+        {
+          "text": "K-modes",
+          "start": 12.801,
+          "end": 13.501
+        },
+        {
+          "text": "cambia",
+          "start": 13.701,
+          "end": 13.961
+        },
+        {
+          "text": "due",
+          "start": 14.021,
+          "end": 14.161
+        },
+        {
+          "text": "pezzi",
+          "start": 14.221,
+          "end": 14.561
+        },
+        {
+          "text": "e",
+          "start": 14.741,
+          "end": 14.781
+        },
+        {
+          "text": "tiene",
+          "start": 14.821,
+          "end": 15.041
+        },
+        {
+          "text": "il",
+          "start": 15.061,
+          "end": 15.121
+        },
+        {
+          "text": "resto.",
+          "start": 15.161,
+          "end": 15.461
+        }
+      ]
+    },
+    {
+      "start": 16.081,
+      "end": 19.101,
+      "text": "Al posto della media usa la moda: per ogni attributo,",
+      "words": [
+        {
+          "text": "Al",
+          "start": 16.081,
+          "end": 16.161
+        },
+        {
+          "text": "posto",
+          "start": 16.201,
+          "end": 16.421
+        },
+        {
+          "text": "della",
+          "start": 16.441,
+          "end": 16.601
+        },
+        {
+          "text": "media",
+          "start": 16.641,
+          "end": 16.941
+        },
+        {
+          "text": "usa",
+          "start": 17.141,
+          "end": 17.321
+        },
+        {
+          "text": "la",
+          "start": 17.521,
+          "end": 17.601
+        },
+        {
+          "text": "moda:",
+          "start": 17.641,
+          "end": 17.921
+        },
+        {
+          "text": "per",
+          "start": 18.361,
+          "end": 18.461
+        },
+        {
+          "text": "ogni",
+          "start": 18.501,
+          "end": 18.621
+        },
+        {
+          "text": "attributo,",
+          "start": 18.661,
+          "end": 19.101
+        }
+      ]
+    },
+    {
+      "start": 19.361,
+      "end": 20.521,
+      "text": "il valore più frequente.",
+      "words": [
+        {
+          "text": "il",
+          "start": 19.361,
+          "end": 19.441
+        },
+        {
+          "text": "valore",
+          "start": 19.481,
+          "end": 19.761
+        },
+        {
+          "text": "più",
+          "start": 19.841,
+          "end": 19.941
+        },
+        {
+          "text": "frequente.",
+          "start": 20.001,
+          "end": 20.521
+        }
+      ]
+    },
+    {
+      "start": 21.281,
+      "end": 26.162,
+      "text": "Al posto della distanza euclidea conta le differenze: quanti attributi non coincidono.",
+      "words": [
+        {
+          "text": "Al",
+          "start": 21.281,
+          "end": 21.361
+        },
+        {
+          "text": "posto",
+          "start": 21.401,
+          "end": 21.661
+        },
+        {
+          "text": "della",
+          "start": 21.701,
+          "end": 21.861
+        },
+        {
+          "text": "distanza",
+          "start": 21.901,
+          "end": 22.301
+        },
+        {
+          "text": "euclidea",
+          "start": 22.301,
+          "end": 22.742
+        },
+        {
+          "text": "conta",
+          "start": 22.962,
+          "end": 23.302
+        },
+        {
+          "text": "le",
+          "start": 23.482,
+          "end": 23.542
+        },
+        {
+          "text": "differenze:",
+          "start": 23.582,
+          "end": 24.162
+        },
+        {
+          "text": "quanti",
+          "start": 24.622,
+          "end": 24.842
+        },
+        {
+          "text": "attributi",
+          "start": 24.882,
+          "end": 25.322
+        },
+        {
+          "text": "non",
+          "start": 25.502,
+          "end": 25.602
+        },
+        {
+          "text": "coincidono.",
+          "start": 25.642,
+          "end": 26.162
+        }
+      ]
+    },
+    {
+      "start": 27.002,
+      "end": 30.442,
+      "text": "Qui il rappresentante è Italia, medico, blu.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 27.002,
+          "end": 27.122
+        },
+        {
+          "text": "il",
+          "start": 27.362,
+          "end": 27.462
+        },
+        {
+          "text": "rappresentante",
+          "start": 27.542,
+          "end": 28.262
+        },
+        {
+          "text": "è",
+          "start": 28.342,
+          "end": 28.382
+        },
+        {
+          "text": "Italia,",
+          "start": 28.722,
+          "end": 29.162
+        },
+        {
+          "text": "medico,",
+          "start": 29.562,
+          "end": 29.982
+        },
+        {
+          "text": "blu.",
+          "start": 30.282,
+          "end": 30.442
+        }
+      ]
+    },
+    {
+      "start": 31.222,
+      "end": 35.342,
+      "text": "La seconda persona differisce in un attributo solo, quindi la distanza è uno.",
+      "words": [
+        {
+          "text": "La",
+          "start": 31.222,
+          "end": 31.282
+        },
+        {
+          "text": "seconda",
+          "start": 31.342,
+          "end": 31.602
+        },
+        {
+          "text": "persona",
+          "start": 31.642,
+          "end": 31.982
+        },
+        {
+          "text": "differisce",
+          "start": 32.262,
+          "end": 32.742
+        },
+        {
+          "text": "in",
+          "start": 32.802,
+          "end": 32.862
+        },
+        {
+          "text": "un",
+          "start": 32.882,
+          "end": 32.962
+        },
+        {
+          "text": "attributo",
+          "start": 32.982,
+          "end": 33.362
+        },
+        {
+          "text": "solo,",
+          "start": 33.422,
+          "end": 33.662
+        },
+        {
+          "text": "quindi",
+          "start": 34.002,
+          "end": 34.282
+        },
+        {
+          "text": "la",
+          "start": 34.342,
+          "end": 34.382
+        },
+        {
+          "text": "distanza",
+          "start": 34.422,
+          "end": 34.862
+        },
+        {
+          "text": "è",
+          "start": 35.062,
+          "end": 35.102
+        },
+        {
+          "text": "uno.",
+          "start": 35.202,
+          "end": 35.342
+        }
+      ]
+    },
+    {
+      "start": 36.202,
+      "end": 37.823,
+      "text": "Poi l'algoritmo è identico:",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 36.202,
+          "end": 36.382
+        },
+        {
+          "text": "l'algoritmo",
+          "start": 36.582,
+          "end": 37.122
+        },
+        {
+          "text": "è",
+          "start": 37.262,
+          "end": 37.302
+        },
+        {
+          "text": "identico:",
+          "start": 37.342,
+          "end": 37.823
+        }
+      ]
+    },
+    {
+      "start": 38.403,
+      "end": 42.203,
+      "text": "scegli le mode iniziali, assegna, ricalcola, ripeti.",
+      "words": [
+        {
+          "text": "scegli",
+          "start": 38.403,
+          "end": 38.683
+        },
+        {
+          "text": "le",
+          "start": 38.743,
+          "end": 38.803
+        },
+        {
+          "text": "mode",
+          "start": 38.843,
+          "end": 39.003
+        },
+        {
+          "text": "iniziali,",
+          "start": 39.043,
+          "end": 39.543
+        },
+        {
+          "text": "assegna,",
+          "start": 39.943,
+          "end": 40.403
+        },
+        {
+          "text": "ricalcola,",
+          "start": 40.863,
+          "end": 41.443
+        },
+        {
+          "text": "ripeti.",
+          "start": 41.803,
+          "end": 42.203
+        }
+      ]
+    },
+    {
+      "start": 43.123,
+      "end": 47.863,
+      "text": "Nota una cosa: la moda può essere una combinazione che nessun oggetto ha davvero.",
+      "words": [
+        {
+          "text": "Nota",
+          "start": 43.123,
+          "end": 43.323
+        },
+        {
+          "text": "una",
+          "start": 43.363,
+          "end": 43.483
+        },
+        {
+          "text": "cosa:",
+          "start": 43.503,
+          "end": 43.783
+        },
+        {
+          "text": "la",
+          "start": 44.463,
+          "end": 44.523
+        },
+        {
+          "text": "moda",
+          "start": 44.563,
+          "end": 44.823
+        },
+        {
+          "text": "può",
+          "start": 44.923,
+          "end": 44.983
+        },
+        {
+          "text": "essere",
+          "start": 45.043,
+          "end": 45.283
+        },
+        {
+          "text": "una",
+          "start": 45.323,
+          "end": 45.403
+        },
+        {
+          "text": "combinazione",
+          "start": 45.443,
+          "end": 46.063
+        },
+        {
+          "text": "che",
+          "start": 46.203,
+          "end": 46.283
+        },
+        {
+          "text": "nessun",
+          "start": 46.403,
+          "end": 46.743
+        },
+        {
+          "text": "oggetto",
+          "start": 46.783,
+          "end": 47.243
+        },
+        {
+          "text": "ha",
+          "start": 47.343,
+          "end": 47.403
+        },
+        {
+          "text": "davvero.",
+          "start": 47.483,
+          "end": 47.863
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,748 @@
+{
+  "duration": 47.195,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 2.52,
+      "text": "Il box plot disegna i cinque numeri.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.06,
+          "end": 0.16
+        },
+        {
+          "text": "box",
+          "start": 0.24,
+          "end": 0.42
+        },
+        {
+          "text": "plot",
+          "start": 0.54,
+          "end": 0.86
+        },
+        {
+          "text": "disegna",
+          "start": 1.26,
+          "end": 1.68
+        },
+        {
+          "text": "i",
+          "start": 1.76,
+          "end": 1.8
+        },
+        {
+          "text": "cinque",
+          "start": 1.88,
+          "end": 2.18
+        },
+        {
+          "text": "numeri.",
+          "start": 2.22,
+          "end": 2.52
+        }
+      ]
+    },
+    {
+      "start": 3.3,
+      "end": 7.301,
+      "text": "La scatola va dal primo al terzo quartile, la linea dentro è la mediana,",
+      "words": [
+        {
+          "text": "La",
+          "start": 3.3,
+          "end": 3.38
+        },
+        {
+          "text": "scatola",
+          "start": 3.42,
+          "end": 3.8
+        },
+        {
+          "text": "va",
+          "start": 4.04,
+          "end": 4.12
+        },
+        {
+          "text": "dal",
+          "start": 4.18,
+          "end": 4.34
+        },
+        {
+          "text": "primo",
+          "start": 4.4,
+          "end": 4.64
+        },
+        {
+          "text": "al",
+          "start": 4.68,
+          "end": 4.76
+        },
+        {
+          "text": "terzo",
+          "start": 4.8,
+          "end": 5.06
+        },
+        {
+          "text": "quartile,",
+          "start": 5.1,
+          "end": 5.54
+        },
+        {
+          "text": "la",
+          "start": 6.04,
+          "end": 6.1
+        },
+        {
+          "text": "linea",
+          "start": 6.141,
+          "end": 6.361
+        },
+        {
+          "text": "dentro",
+          "start": 6.381,
+          "end": 6.661
+        },
+        {
+          "text": "è",
+          "start": 6.701,
+          "end": 6.741
+        },
+        {
+          "text": "la",
+          "start": 6.761,
+          "end": 6.821
+        },
+        {
+          "text": "mediana,",
+          "start": 6.861,
+          "end": 7.301
+        }
+      ]
+    },
+    {
+      "start": 7.741,
+      "end": 9.221,
+      "text": "i baffi arrivano agli estremi.",
+      "words": [
+        {
+          "text": "i",
+          "start": 7.741,
+          "end": 7.781
+        },
+        {
+          "text": "baffi",
+          "start": 7.841,
+          "end": 8.161
+        },
+        {
+          "text": "arrivano",
+          "start": 8.341,
+          "end": 8.681
+        },
+        {
+          "text": "agli",
+          "start": 8.701,
+          "end": 8.841
+        },
+        {
+          "text": "estremi.",
+          "start": 8.861,
+          "end": 9.221
+        }
+      ]
+    },
+    {
+      "start": 10.101,
+      "end": 14.181,
+      "text": "Di solito però i baffi si fermano a una volta e mezza l'IQR oltre la",
+      "words": [
+        {
+          "text": "Di",
+          "start": 10.101,
+          "end": 10.161
+        },
+        {
+          "text": "solito",
+          "start": 10.221,
+          "end": 10.581
+        },
+        {
+          "text": "però",
+          "start": 10.621,
+          "end": 10.781
+        },
+        {
+          "text": "i",
+          "start": 10.901,
+          "end": 10.941
+        },
+        {
+          "text": "baffi",
+          "start": 11.001,
+          "end": 11.301
+        },
+        {
+          "text": "si",
+          "start": 11.381,
+          "end": 11.461
+        },
+        {
+          "text": "fermano",
+          "start": 11.521,
+          "end": 11.861
+        },
+        {
+          "text": "a",
+          "start": 11.921,
+          "end": 11.961
+        },
+        {
+          "text": "una",
+          "start": 12.041,
+          "end": 12.161
+        },
+        {
+          "text": "volta",
+          "start": 12.201,
+          "end": 12.421
+        },
+        {
+          "text": "e",
+          "start": 12.461,
+          "end": 12.501
+        },
+        {
+          "text": "mezza",
+          "start": 12.561,
+          "end": 12.841
+        },
+        {
+          "text": "l'IQR",
+          "start": 13.041,
+          "end": 13.621
+        },
+        {
+          "text": "oltre",
+          "start": 13.821,
+          "end": 14.061
+        },
+        {
+          "text": "la",
+          "start": 14.121,
+          "end": 14.181
+        }
+      ]
+    },
+    {
+      "start": 14.221,
+      "end": 17.801,
+      "text": "scatola, e tutto quello che sta fuori è un candidato outlier.",
+      "words": [
+        {
+          "text": "scatola,",
+          "start": 14.221,
+          "end": 14.621
+        },
+        {
+          "text": "e",
+          "start": 15.181,
+          "end": 15.221
+        },
+        {
+          "text": "tutto",
+          "start": 15.361,
+          "end": 15.621
+        },
+        {
+          "text": "quello",
+          "start": 15.661,
+          "end": 15.861
+        },
+        {
+          "text": "che",
+          "start": 15.861,
+          "end": 15.941
+        },
+        {
+          "text": "sta",
+          "start": 15.981,
+          "end": 16.061
+        },
+        {
+          "text": "fuori",
+          "start": 16.121,
+          "end": 16.381
+        },
+        {
+          "text": "è",
+          "start": 16.561,
+          "end": 16.601
+        },
+        {
+          "text": "un",
+          "start": 16.661,
+          "end": 16.741
+        },
+        {
+          "text": "candidato",
+          "start": 16.801,
+          "end": 17.241
+        },
+        {
+          "text": "outlier.",
+          "start": 17.301,
+          "end": 17.801
+        }
+      ]
+    },
+    {
+      "start": 18.742,
+      "end": 20.202,
+      "text": "Il suo punto forte è il confronto.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 18.742,
+          "end": 18.822
+        },
+        {
+          "text": "suo",
+          "start": 18.882,
+          "end": 18.982
+        },
+        {
+          "text": "punto",
+          "start": 19.022,
+          "end": 19.262
+        },
+        {
+          "text": "forte",
+          "start": 19.302,
+          "end": 19.562
+        },
+        {
+          "text": "è",
+          "start": 19.582,
+          "end": 19.622
+        },
+        {
+          "text": "il",
+          "start": 19.622,
+          "end": 19.682
+        },
+        {
+          "text": "confronto.",
+          "start": 19.702,
+          "end": 20.202
+        }
+      ]
+    },
+    {
+      "start": 20.942,
+      "end": 24.182,
+      "text": "Prendi i centocinquanta iris del dataset più famoso del mondo,",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 20.942,
+          "end": 21.202
+        },
+        {
+          "text": "i",
+          "start": 21.322,
+          "end": 21.362
+        },
+        {
+          "text": "centocinquanta",
+          "start": 21.422,
+          "end": 22.182
+        },
+        {
+          "text": "iris",
+          "start": 22.282,
+          "end": 22.522
+        },
+        {
+          "text": "del",
+          "start": 22.662,
+          "end": 22.762
+        },
+        {
+          "text": "dataset",
+          "start": 22.802,
+          "end": 23.182
+        },
+        {
+          "text": "più",
+          "start": 23.262,
+          "end": 23.362
+        },
+        {
+          "text": "famoso",
+          "start": 23.382,
+          "end": 23.702
+        },
+        {
+          "text": "del",
+          "start": 23.742,
+          "end": 23.862
+        },
+        {
+          "text": "mondo,",
+          "start": 23.902,
+          "end": 24.182
+        }
+      ]
+    },
+    {
+      "start": 24.702,
+      "end": 26.562,
+      "text": "tre specie, cinquanta fiori ciascuna.",
+      "words": [
+        {
+          "text": "tre",
+          "start": 24.702,
+          "end": 24.842
+        },
+        {
+          "text": "specie,",
+          "start": 24.882,
+          "end": 25.242
+        },
+        {
+          "text": "cinquanta",
+          "start": 25.562,
+          "end": 25.942
+        },
+        {
+          "text": "fiori",
+          "start": 25.962,
+          "end": 26.142
+        },
+        {
+          "text": "ciascuna.",
+          "start": 26.182,
+          "end": 26.562
+        }
+      ]
+    },
+    {
+      "start": 27.222,
+      "end": 31.163,
+      "text": "Metti un box per specie, e vedi al volo che la lunghezza del petalo le",
+      "words": [
+        {
+          "text": "Metti",
+          "start": 27.222,
+          "end": 27.462
+        },
+        {
+          "text": "un",
+          "start": 27.682,
+          "end": 27.782
+        },
+        {
+          "text": "box",
+          "start": 27.862,
+          "end": 28.022
+        },
+        {
+          "text": "per",
+          "start": 28.142,
+          "end": 28.262
+        },
+        {
+          "text": "specie,",
+          "start": 28.322,
+          "end": 28.662
+        },
+        {
+          "text": "e",
+          "start": 29.062,
+          "end": 29.102
+        },
+        {
+          "text": "vedi",
+          "start": 29.122,
+          "end": 29.282
+        },
+        {
+          "text": "al",
+          "start": 29.342,
+          "end": 29.422
+        },
+        {
+          "text": "volo",
+          "start": 29.522,
+          "end": 29.762
+        },
+        {
+          "text": "che",
+          "start": 29.922,
+          "end": 30.002
+        },
+        {
+          "text": "la",
+          "start": 30.042,
+          "end": 30.102
+        },
+        {
+          "text": "lunghezza",
+          "start": 30.142,
+          "end": 30.482
+        },
+        {
+          "text": "del",
+          "start": 30.522,
+          "end": 30.623
+        },
+        {
+          "text": "petalo",
+          "start": 30.683,
+          "end": 30.983
+        },
+        {
+          "text": "le",
+          "start": 31.103,
+          "end": 31.163
+        }
+      ]
+    },
+    {
+      "start": 31.223,
+      "end": 33.803,
+      "text": "separa molto meglio della larghezza del sepalo.",
+      "words": [
+        {
+          "text": "separa",
+          "start": 31.223,
+          "end": 31.503
+        },
+        {
+          "text": "molto",
+          "start": 31.703,
+          "end": 32.123
+        },
+        {
+          "text": "meglio",
+          "start": 32.163,
+          "end": 32.503
+        },
+        {
+          "text": "della",
+          "start": 32.683,
+          "end": 32.863
+        },
+        {
+          "text": "larghezza",
+          "start": 32.903,
+          "end": 33.283
+        },
+        {
+          "text": "del",
+          "start": 33.323,
+          "end": 33.443
+        },
+        {
+          "text": "sepalo.",
+          "start": 33.483,
+          "end": 33.803
+        }
+      ]
+    },
+    {
+      "start": 34.623,
+      "end": 36.883,
+      "text": "Il punto debole: cinque numeri sono pochi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 34.623,
+          "end": 34.703
+        },
+        {
+          "text": "punto",
+          "start": 34.743,
+          "end": 34.963
+        },
+        {
+          "text": "debole:",
+          "start": 35.003,
+          "end": 35.263
+        },
+        {
+          "text": "cinque",
+          "start": 35.843,
+          "end": 36.163
+        },
+        {
+          "text": "numeri",
+          "start": 36.203,
+          "end": 36.443
+        },
+        {
+          "text": "sono",
+          "start": 36.483,
+          "end": 36.623
+        },
+        {
+          "text": "pochi.",
+          "start": 36.643,
+          "end": 36.883
+        }
+      ]
+    },
+    {
+      "start": 37.643,
+      "end": 42.043,
+      "text": "Una distribuzione con una gobba e una con due possono avere lo stesso identico box",
+      "words": [
+        {
+          "text": "Una",
+          "start": 37.643,
+          "end": 37.763
+        },
+        {
+          "text": "distribuzione",
+          "start": 37.823,
+          "end": 38.523
+        },
+        {
+          "text": "con",
+          "start": 38.643,
+          "end": 38.803
+        },
+        {
+          "text": "una",
+          "start": 38.863,
+          "end": 39.023
+        },
+        {
+          "text": "gobba",
+          "start": 39.083,
+          "end": 39.443
+        },
+        {
+          "text": "e",
+          "start": 39.703,
+          "end": 39.743
+        },
+        {
+          "text": "una",
+          "start": 39.783,
+          "end": 39.923
+        },
+        {
+          "text": "con",
+          "start": 39.983,
+          "end": 40.123
+        },
+        {
+          "text": "due",
+          "start": 40.203,
+          "end": 40.403
+        },
+        {
+          "text": "possono",
+          "start": 40.463,
+          "end": 40.743
+        },
+        {
+          "text": "avere",
+          "start": 40.763,
+          "end": 40.943
+        },
+        {
+          "text": "lo",
+          "start": 41.043,
+          "end": 41.123
+        },
+        {
+          "text": "stesso",
+          "start": 41.183,
+          "end": 41.483
+        },
+        {
+          "text": "identico",
+          "start": 41.523,
+          "end": 41.863
+        },
+        {
+          "text": "box",
+          "start": 41.903,
+          "end": 42.043
+        }
+      ]
+    },
+    {
+      "start": 42.123,
+      "end": 42.343,
+      "text": "plot.",
+      "words": [
+        {
+          "text": "plot.",
+          "start": 42.123,
+          "end": 42.343
+        }
+      ]
+    },
+    {
+      "start": 42.964,
+      "end": 46.364,
+      "text": "Quindi box plot per confrontare, istogramma per vedere la forma.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 42.964,
+          "end": 43.164
+        },
+        {
+          "text": "box",
+          "start": 43.404,
+          "end": 43.544
+        },
+        {
+          "text": "plot",
+          "start": 43.644,
+          "end": 43.824
+        },
+        {
+          "text": "per",
+          "start": 43.884,
+          "end": 43.984
+        },
+        {
+          "text": "confrontare,",
+          "start": 44.044,
+          "end": 44.604
+        },
+        {
+          "text": "istogramma",
+          "start": 45.024,
+          "end": 45.504
+        },
+        {
+          "text": "per",
+          "start": 45.624,
+          "end": 45.724
+        },
+        {
+          "text": "vedere",
+          "start": 45.764,
+          "end": 45.984
+        },
+        {
+          "text": "la",
+          "start": 46.024,
+          "end": 46.084
+        },
+        {
+          "text": "forma.",
+          "start": 46.104,
+          "end": 46.364
+        }
+      ]
+    }
+  ]
+}

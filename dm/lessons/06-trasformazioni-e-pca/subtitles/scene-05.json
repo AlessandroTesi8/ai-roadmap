@@ -1,0 +1,715 @@
+{
+  "duration": 50.236,
+  "segments": [
+    {
+      "start": 0.289,
+      "end": 3.129,
+      "text": "Ultimo tema della preparazione: hai trovato un outlier,",
+      "words": [
+        {
+          "text": "Ultimo",
+          "start": 0.289,
+          "end": 0.589
+        },
+        {
+          "text": "tema",
+          "start": 0.629,
+          "end": 0.789
+        },
+        {
+          "text": "della",
+          "start": 0.829,
+          "end": 0.989
+        },
+        {
+          "text": "preparazione:",
+          "start": 1.029,
+          "end": 1.589
+        },
+        {
+          "text": "hai",
+          "start": 2.069,
+          "end": 2.169
+        },
+        {
+          "text": "trovato",
+          "start": 2.209,
+          "end": 2.469
+        },
+        {
+          "text": "un",
+          "start": 2.509,
+          "end": 2.569
+        },
+        {
+          "text": "outlier,",
+          "start": 2.609,
+          "end": 3.129
+        }
+      ]
+    },
+    {
+      "start": 3.71,
+      "end": 4.11,
+      "text": "che ne fai?",
+      "words": [
+        {
+          "text": "che",
+          "start": 3.71,
+          "end": 3.79
+        },
+        {
+          "text": "ne",
+          "start": 3.83,
+          "end": 3.89
+        },
+        {
+          "text": "fai?",
+          "start": 3.91,
+          "end": 4.11
+        }
+      ]
+    },
+    {
+      "start": 5.01,
+      "end": 6.01,
+      "text": "Due regole per trovarlo.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 5.01,
+          "end": 5.15
+        },
+        {
+          "text": "regole",
+          "start": 5.19,
+          "end": 5.43
+        },
+        {
+          "text": "per",
+          "start": 5.45,
+          "end": 5.55
+        },
+        {
+          "text": "trovarlo.",
+          "start": 5.59,
+          "end": 6.01
+        }
+      ]
+    },
+    {
+      "start": 6.61,
+      "end": 8.91,
+      "text": "Con l'IQR, tutto quello che esce dai limiti.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 6.61,
+          "end": 6.77
+        },
+        {
+          "text": "l'IQR,",
+          "start": 6.81,
+          "end": 7.27
+        },
+        {
+          "text": "tutto",
+          "start": 7.61,
+          "end": 7.89
+        },
+        {
+          "text": "quello",
+          "start": 7.93,
+          "end": 8.11
+        },
+        {
+          "text": "che",
+          "start": 8.13,
+          "end": 8.19
+        },
+        {
+          "text": "esce",
+          "start": 8.23,
+          "end": 8.43
+        },
+        {
+          "text": "dai",
+          "start": 8.47,
+          "end": 8.59
+        },
+        {
+          "text": "limiti.",
+          "start": 8.63,
+          "end": 8.91
+        }
+      ]
+    },
+    {
+      "start": 9.57,
+      "end": 13.951,
+      "text": "Con lo z-score, il valore abituale è tre virgola ventinove deviazioni.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 9.57,
+          "end": 9.71
+        },
+        {
+          "text": "lo",
+          "start": 9.75,
+          "end": 9.83
+        },
+        {
+          "text": "z-score,",
+          "start": 9.89,
+          "end": 10.45
+        },
+        {
+          "text": "il",
+          "start": 10.911,
+          "end": 11.011
+        },
+        {
+          "text": "valore",
+          "start": 11.051,
+          "end": 11.271
+        },
+        {
+          "text": "abituale",
+          "start": 11.311,
+          "end": 11.751
+        },
+        {
+          "text": "è",
+          "start": 11.831,
+          "end": 11.871
+        },
+        {
+          "text": "tre",
+          "start": 12.031,
+          "end": 12.171
+        },
+        {
+          "text": "virgola",
+          "start": 12.251,
+          "end": 12.571
+        },
+        {
+          "text": "ventinove",
+          "start": 12.611,
+          "end": 13.051
+        },
+        {
+          "text": "deviazioni.",
+          "start": 13.211,
+          "end": 13.951
+        }
+      ]
+    },
+    {
+      "start": 14.791,
+      "end": 18.712,
+      "text": "In una normale il novantacinque per cento dei valori sta entro uno virgola novantasei,",
+      "words": [
+        {
+          "text": "In",
+          "start": 14.791,
+          "end": 14.851
+        },
+        {
+          "text": "una",
+          "start": 14.891,
+          "end": 14.991
+        },
+        {
+          "text": "normale",
+          "start": 15.051,
+          "end": 15.411
+        },
+        {
+          "text": "il",
+          "start": 15.471,
+          "end": 15.531
+        },
+        {
+          "text": "novantacinque",
+          "start": 15.531,
+          "end": 16.071
+        },
+        {
+          "text": "per",
+          "start": 16.091,
+          "end": 16.171
+        },
+        {
+          "text": "cento",
+          "start": 16.231,
+          "end": 16.431
+        },
+        {
+          "text": "dei",
+          "start": 16.471,
+          "end": 16.551
+        },
+        {
+          "text": "valori",
+          "start": 16.571,
+          "end": 16.831
+        },
+        {
+          "text": "sta",
+          "start": 16.871,
+          "end": 17.011
+        },
+        {
+          "text": "entro",
+          "start": 17.251,
+          "end": 17.591
+        },
+        {
+          "text": "uno",
+          "start": 17.631,
+          "end": 17.792
+        },
+        {
+          "text": "virgola",
+          "start": 17.832,
+          "end": 18.132
+        },
+        {
+          "text": "novantasei,",
+          "start": 18.172,
+          "end": 18.712
+        }
+      ]
+    },
+    {
+      "start": 19.152,
+      "end": 21.392,
+      "text": "e il novantanove entro due virgola cinquantotto:",
+      "words": [
+        {
+          "text": "e",
+          "start": 19.152,
+          "end": 19.192
+        },
+        {
+          "text": "il",
+          "start": 19.232,
+          "end": 19.292
+        },
+        {
+          "text": "novantanove",
+          "start": 19.312,
+          "end": 19.732
+        },
+        {
+          "text": "entro",
+          "start": 19.812,
+          "end": 20.032
+        },
+        {
+          "text": "due",
+          "start": 20.112,
+          "end": 20.272
+        },
+        {
+          "text": "virgola",
+          "start": 20.312,
+          "end": 20.632
+        },
+        {
+          "text": "cinquantotto:",
+          "start": 20.692,
+          "end": 21.392
+        }
+      ]
+    },
+    {
+      "start": 21.992,
+      "end": 24.192,
+      "text": "oltre tre virgola ventinove resta pochissimo.",
+      "words": [
+        {
+          "text": "oltre",
+          "start": 21.992,
+          "end": 22.312
+        },
+        {
+          "text": "tre",
+          "start": 22.412,
+          "end": 22.512
+        },
+        {
+          "text": "virgola",
+          "start": 22.572,
+          "end": 22.872
+        },
+        {
+          "text": "ventinove",
+          "start": 22.912,
+          "end": 23.352
+        },
+        {
+          "text": "resta",
+          "start": 23.392,
+          "end": 23.632
+        },
+        {
+          "text": "pochissimo.",
+          "start": 23.692,
+          "end": 24.192
+        }
+      ]
+    },
+    {
+      "start": 25.493,
+      "end": 28.493,
+      "text": "Puoi sostituirlo con il limite, cioè tagliare la coda,",
+      "words": [
+        {
+          "text": "Puoi",
+          "start": 25.493,
+          "end": 25.673
+        },
+        {
+          "text": "sostituirlo",
+          "start": 25.713,
+          "end": 26.313
+        },
+        {
+          "text": "con",
+          "start": 26.373,
+          "end": 26.493
+        },
+        {
+          "text": "il",
+          "start": 26.553,
+          "end": 26.633
+        },
+        {
+          "text": "limite,",
+          "start": 26.673,
+          "end": 26.973
+        },
+        {
+          "text": "cioè",
+          "start": 27.373,
+          "end": 27.533
+        },
+        {
+          "text": "tagliare",
+          "start": 27.813,
+          "end": 28.133
+        },
+        {
+          "text": "la",
+          "start": 28.173,
+          "end": 28.213
+        },
+        {
+          "text": "coda,",
+          "start": 28.253,
+          "end": 28.493
+        }
+      ]
+    },
+    {
+      "start": 28.933,
+      "end": 30.793,
+      "text": "oppure con la mediana o la media.",
+      "words": [
+        {
+          "text": "oppure",
+          "start": 28.933,
+          "end": 29.213
+        },
+        {
+          "text": "con",
+          "start": 29.273,
+          "end": 29.393
+        },
+        {
+          "text": "la",
+          "start": 29.433,
+          "end": 29.493
+        },
+        {
+          "text": "mediana",
+          "start": 29.533,
+          "end": 29.913
+        },
+        {
+          "text": "o",
+          "start": 30.373,
+          "end": 30.413
+        },
+        {
+          "text": "la",
+          "start": 30.453,
+          "end": 30.513
+        },
+        {
+          "text": "media.",
+          "start": 30.553,
+          "end": 30.793
+        }
+      ]
+    },
+    {
+      "start": 31.693,
+      "end": 32.634,
+      "text": "Attento a un paradosso.",
+      "words": [
+        {
+          "text": "Attento",
+          "start": 31.693,
+          "end": 31.994
+        },
+        {
+          "text": "a",
+          "start": 32.034,
+          "end": 32.074
+        },
+        {
+          "text": "un",
+          "start": 32.074,
+          "end": 32.134
+        },
+        {
+          "text": "paradosso.",
+          "start": 32.154,
+          "end": 32.634
+        }
+      ]
+    },
+    {
+      "start": 33.314,
+      "end": 38.534,
+      "text": "Lo z-score usa media e deviazione standard, che l'outlier stesso ha gonfiato.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 33.314,
+          "end": 33.394
+        },
+        {
+          "text": "z-score",
+          "start": 33.454,
+          "end": 34.014
+        },
+        {
+          "text": "usa",
+          "start": 34.214,
+          "end": 34.394
+        },
+        {
+          "text": "media",
+          "start": 34.634,
+          "end": 34.994
+        },
+        {
+          "text": "e",
+          "start": 35.174,
+          "end": 35.214
+        },
+        {
+          "text": "deviazione",
+          "start": 35.254,
+          "end": 35.714
+        },
+        {
+          "text": "standard,",
+          "start": 35.774,
+          "end": 36.234
+        },
+        {
+          "text": "che",
+          "start": 36.614,
+          "end": 36.714
+        },
+        {
+          "text": "l'outlier",
+          "start": 36.774,
+          "end": 37.354
+        },
+        {
+          "text": "stesso",
+          "start": 37.454,
+          "end": 37.814
+        },
+        {
+          "text": "ha",
+          "start": 37.834,
+          "end": 37.894
+        },
+        {
+          "text": "gonfiato.",
+          "start": 37.954,
+          "end": 38.534
+        }
+      ]
+    },
+    {
+      "start": 39.315,
+      "end": 43.375,
+      "text": "Un valore folle può alzare così tanto la deviazione da sembrare normale.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 39.315,
+          "end": 39.395
+        },
+        {
+          "text": "valore",
+          "start": 39.435,
+          "end": 39.675
+        },
+        {
+          "text": "folle",
+          "start": 39.715,
+          "end": 40.115
+        },
+        {
+          "text": "può",
+          "start": 40.495,
+          "end": 40.595
+        },
+        {
+          "text": "alzare",
+          "start": 40.635,
+          "end": 40.955
+        },
+        {
+          "text": "così",
+          "start": 41.055,
+          "end": 41.295
+        },
+        {
+          "text": "tanto",
+          "start": 41.415,
+          "end": 41.655
+        },
+        {
+          "text": "la",
+          "start": 41.695,
+          "end": 41.755
+        },
+        {
+          "text": "deviazione",
+          "start": 41.775,
+          "end": 42.295
+        },
+        {
+          "text": "da",
+          "start": 42.355,
+          "end": 42.415
+        },
+        {
+          "text": "sembrare",
+          "start": 42.495,
+          "end": 42.895
+        },
+        {
+          "text": "normale.",
+          "start": 42.955,
+          "end": 43.375
+        }
+      ]
+    },
+    {
+      "start": 44.015,
+      "end": 45.755,
+      "text": "I quartili invece non si lasciano ingannare.",
+      "words": [
+        {
+          "text": "I",
+          "start": 44.015,
+          "end": 44.055
+        },
+        {
+          "text": "quartili",
+          "start": 44.075,
+          "end": 44.395
+        },
+        {
+          "text": "invece",
+          "start": 44.435,
+          "end": 44.715
+        },
+        {
+          "text": "non",
+          "start": 44.795,
+          "end": 44.915
+        },
+        {
+          "text": "si",
+          "start": 44.955,
+          "end": 45.035
+        },
+        {
+          "text": "lasciano",
+          "start": 45.075,
+          "end": 45.315
+        },
+        {
+          "text": "ingannare.",
+          "start": 45.335,
+          "end": 45.755
+        }
+      ]
+    },
+    {
+      "start": 46.456,
+      "end": 49.736,
+      "text": "Ecco perché, con pochi dati, l'IQR è più affidabile.",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 46.456,
+          "end": 46.616
+        },
+        {
+          "text": "perché,",
+          "start": 46.636,
+          "end": 46.896
+        },
+        {
+          "text": "con",
+          "start": 47.136,
+          "end": 47.276
+        },
+        {
+          "text": "pochi",
+          "start": 47.356,
+          "end": 47.556
+        },
+        {
+          "text": "dati,",
+          "start": 47.596,
+          "end": 47.876
+        },
+        {
+          "text": "l'IQR",
+          "start": 48.196,
+          "end": 48.696
+        },
+        {
+          "text": "è",
+          "start": 49.036,
+          "end": 49.076
+        },
+        {
+          "text": "più",
+          "start": 49.136,
+          "end": 49.216
+        },
+        {
+          "text": "affidabile.",
+          "start": 49.256,
+          "end": 49.736
+        }
+      ]
+    }
+  ]
+}

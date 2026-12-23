@@ -1,0 +1,766 @@
+{
+  "duration": 52.208,
+  "segments": [
+    {
+      "start": 0.784,
+      "end": 1.504,
+      "text": "Un ultimo aspetto.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.784,
+          "end": 0.864
+        },
+        {
+          "text": "ultimo",
+          "start": 0.904,
+          "end": 1.124
+        },
+        {
+          "text": "aspetto.",
+          "start": 1.164,
+          "end": 1.504
+        }
+      ]
+    },
+    {
+      "start": 2.064,
+      "end": 3.784,
+      "text": "I prodotti stanno in una gerarchia:",
+      "words": [
+        {
+          "text": "I",
+          "start": 2.064,
+          "end": 2.104
+        },
+        {
+          "text": "prodotti",
+          "start": 2.144,
+          "end": 2.564
+        },
+        {
+          "text": "stanno",
+          "start": 2.684,
+          "end": 2.964
+        },
+        {
+          "text": "in",
+          "start": 3.004,
+          "end": 3.064
+        },
+        {
+          "text": "una",
+          "start": 3.104,
+          "end": 3.224
+        },
+        {
+          "text": "gerarchia:",
+          "start": 3.284,
+          "end": 3.784
+        }
+      ]
+    },
+    {
+      "start": 4.464,
+      "end": 7.004,
+      "text": "il latte scremato è latte, che è cibo.",
+      "words": [
+        {
+          "text": "il",
+          "start": 4.464,
+          "end": 4.524
+        },
+        {
+          "text": "latte",
+          "start": 4.544,
+          "end": 4.784
+        },
+        {
+          "text": "scremato",
+          "start": 4.804,
+          "end": 5.224
+        },
+        {
+          "text": "è",
+          "start": 5.464,
+          "end": 5.5040000000000004
+        },
+        {
+          "text": "latte,",
+          "start": 5.624,
+          "end": 5.984
+        },
+        {
+          "text": "che",
+          "start": 6.404,
+          "end": 6.504
+        },
+        {
+          "text": "è",
+          "start": 6.604,
+          "end": 6.644
+        },
+        {
+          "text": "cibo.",
+          "start": 6.724,
+          "end": 7.004
+        }
+      ]
+    },
+    {
+      "start": 7.924,
+      "end": 9.364,
+      "text": "A quale livello cerchi le regole?",
+      "words": [
+        {
+          "text": "A",
+          "start": 7.924,
+          "end": 7.964
+        },
+        {
+          "text": "quale",
+          "start": 8.024,
+          "end": 8.204
+        },
+        {
+          "text": "livello",
+          "start": 8.264,
+          "end": 8.584
+        },
+        {
+          "text": "cerchi",
+          "start": 8.684,
+          "end": 8.924
+        },
+        {
+          "text": "le",
+          "start": 8.964,
+          "end": 9.024
+        },
+        {
+          "text": "regole?",
+          "start": 9.064,
+          "end": 9.364
+        }
+      ]
+    },
+    {
+      "start": 10.184,
+      "end": 13.485,
+      "text": "In basso trovi cose come latte scremato e pane integrale,",
+      "words": [
+        {
+          "text": "In",
+          "start": 10.184,
+          "end": 10.264
+        },
+        {
+          "text": "basso",
+          "start": 10.284,
+          "end": 10.504
+        },
+        {
+          "text": "trovi",
+          "start": 10.564,
+          "end": 10.764
+        },
+        {
+          "text": "cose",
+          "start": 10.804,
+          "end": 11.025
+        },
+        {
+          "text": "come",
+          "start": 11.065,
+          "end": 11.265
+        },
+        {
+          "text": "latte",
+          "start": 11.585,
+          "end": 11.925
+        },
+        {
+          "text": "scremato",
+          "start": 11.945,
+          "end": 12.445
+        },
+        {
+          "text": "e",
+          "start": 12.505,
+          "end": 12.545
+        },
+        {
+          "text": "pane",
+          "start": 12.625,
+          "end": 12.845
+        },
+        {
+          "text": "integrale,",
+          "start": 12.905,
+          "end": 13.485
+        }
+      ]
+    },
+    {
+      "start": 13.705,
+      "end": 14.985,
+      "text": "con pochissimo supporto.",
+      "words": [
+        {
+          "text": "con",
+          "start": 13.705,
+          "end": 13.865
+        },
+        {
+          "text": "pochissimo",
+          "start": 13.925,
+          "end": 14.425
+        },
+        {
+          "text": "supporto.",
+          "start": 14.485,
+          "end": 14.985
+        }
+      ]
+    },
+    {
+      "start": 15.825,
+      "end": 18.265,
+      "text": "In alto trovi che chi compra cibo compra cibo.",
+      "words": [
+        {
+          "text": "In",
+          "start": 15.825,
+          "end": 15.925
+        },
+        {
+          "text": "alto",
+          "start": 15.965,
+          "end": 16.165
+        },
+        {
+          "text": "trovi",
+          "start": 16.205,
+          "end": 16.465
+        },
+        {
+          "text": "che",
+          "start": 16.565,
+          "end": 16.645
+        },
+        {
+          "text": "chi",
+          "start": 16.685,
+          "end": 16.765
+        },
+        {
+          "text": "compra",
+          "start": 16.805,
+          "end": 17.065
+        },
+        {
+          "text": "cibo",
+          "start": 17.145,
+          "end": 17.405
+        },
+        {
+          "text": "compra",
+          "start": 17.665,
+          "end": 17.965
+        },
+        {
+          "text": "cibo.",
+          "start": 18.025,
+          "end": 18.265
+        }
+      ]
+    },
+    {
+      "start": 19.205,
+      "end": 20.645,
+      "text": "La verità utile sta nel mezzo.",
+      "words": [
+        {
+          "text": "La",
+          "start": 19.205,
+          "end": 19.265
+        },
+        {
+          "text": "verità",
+          "start": 19.285,
+          "end": 19.545
+        },
+        {
+          "text": "utile",
+          "start": 19.625,
+          "end": 19.885
+        },
+        {
+          "text": "sta",
+          "start": 20.005,
+          "end": 20.105
+        },
+        {
+          "text": "nel",
+          "start": 20.165,
+          "end": 20.285
+        },
+        {
+          "text": "mezzo.",
+          "start": 20.325,
+          "end": 20.645
+        }
+      ]
+    },
+    {
+      "start": 21.605,
+      "end": 25.266,
+      "text": "Salendo, il supporto del padre è al massimo la somma di quello dei figli:",
+      "words": [
+        {
+          "text": "Salendo,",
+          "start": 21.605,
+          "end": 22.045
+        },
+        {
+          "text": "il",
+          "start": 22.185,
+          "end": 22.265
+        },
+        {
+          "text": "supporto",
+          "start": 22.305,
+          "end": 22.645
+        },
+        {
+          "text": "del",
+          "start": 22.685,
+          "end": 22.805
+        },
+        {
+          "text": "padre",
+          "start": 22.845,
+          "end": 23.125
+        },
+        {
+          "text": "è",
+          "start": 23.305,
+          "end": 23.345
+        },
+        {
+          "text": "al",
+          "start": 23.425,
+          "end": 23.525
+        },
+        {
+          "text": "massimo",
+          "start": 23.605,
+          "end": 24.065
+        },
+        {
+          "text": "la",
+          "start": 24.105,
+          "end": 24.165
+        },
+        {
+          "text": "somma",
+          "start": 24.206,
+          "end": 24.426
+        },
+        {
+          "text": "di",
+          "start": 24.466,
+          "end": 24.526
+        },
+        {
+          "text": "quello",
+          "start": 24.566,
+          "end": 24.766
+        },
+        {
+          "text": "dei",
+          "start": 24.786,
+          "end": 24.906
+        },
+        {
+          "text": "figli:",
+          "start": 24.946,
+          "end": 25.266
+        }
+      ]
+    },
+    {
+      "start": 26.006,
+      "end": 27.766,
+      "text": "minore, se qualcuno compra entrambi.",
+      "words": [
+        {
+          "text": "minore,",
+          "start": 26.006,
+          "end": 26.346
+        },
+        {
+          "text": "se",
+          "start": 26.566,
+          "end": 26.646
+        },
+        {
+          "text": "qualcuno",
+          "start": 26.686,
+          "end": 27.046
+        },
+        {
+          "text": "compra",
+          "start": 27.106,
+          "end": 27.346
+        },
+        {
+          "text": "entrambi.",
+          "start": 27.386,
+          "end": 27.766
+        }
+      ]
+    },
+    {
+      "start": 28.746,
+      "end": 32.466,
+      "text": "E se generalizzi solo la parte destra, la confidenza non può scendere.",
+      "words": [
+        {
+          "text": "E",
+          "start": 28.746,
+          "end": 28.786
+        },
+        {
+          "text": "se",
+          "start": 28.846,
+          "end": 28.926
+        },
+        {
+          "text": "generalizzi",
+          "start": 28.986,
+          "end": 29.566
+        },
+        {
+          "text": "solo",
+          "start": 29.706,
+          "end": 29.946
+        },
+        {
+          "text": "la",
+          "start": 29.986,
+          "end": 30.046
+        },
+        {
+          "text": "parte",
+          "start": 30.086,
+          "end": 30.346
+        },
+        {
+          "text": "destra,",
+          "start": 30.386,
+          "end": 30.766
+        },
+        {
+          "text": "la",
+          "start": 31.086,
+          "end": 31.146
+        },
+        {
+          "text": "confidenza",
+          "start": 31.206,
+          "end": 31.726
+        },
+        {
+          "text": "non",
+          "start": 31.766,
+          "end": 31.866
+        },
+        {
+          "text": "può",
+          "start": 31.886,
+          "end": 31.966
+        },
+        {
+          "text": "scendere.",
+          "start": 32.046,
+          "end": 32.466
+        }
+      ]
+    },
+    {
+      "start": 33.206,
+      "end": 34.166,
+      "text": "Ci sono due approcci.",
+      "words": [
+        {
+          "text": "Ci",
+          "start": 33.206,
+          "end": 33.286
+        },
+        {
+          "text": "sono",
+          "start": 33.346,
+          "end": 33.526
+        },
+        {
+          "text": "due",
+          "start": 33.586,
+          "end": 33.706
+        },
+        {
+          "text": "approcci.",
+          "start": 33.746,
+          "end": 34.166
+        }
+      ]
+    },
+    {
+      "start": 34.906,
+      "end": 37.006,
+      "text": "Aggiungi a ogni scontrino anche gli antenati:",
+      "words": [
+        {
+          "text": "Aggiungi",
+          "start": 34.906,
+          "end": 35.286
+        },
+        {
+          "text": "a",
+          "start": 35.366,
+          "end": 35.406
+        },
+        {
+          "text": "ogni",
+          "start": 35.466,
+          "end": 35.626
+        },
+        {
+          "text": "scontrino",
+          "start": 35.666,
+          "end": 36.166
+        },
+        {
+          "text": "anche",
+          "start": 36.226,
+          "end": 36.406
+        },
+        {
+          "text": "gli",
+          "start": 36.426,
+          "end": 36.506
+        },
+        {
+          "text": "antenati:",
+          "start": 36.546,
+          "end": 37.006
+        }
+      ]
+    },
+    {
+      "start": 37.727,
+      "end": 39.967,
+      "text": "latte scremato, latte, cibo.",
+      "words": [
+        {
+          "text": "latte",
+          "start": 37.727,
+          "end": 37.967
+        },
+        {
+          "text": "scremato,",
+          "start": 38.007,
+          "end": 38.447
+        },
+        {
+          "text": "latte,",
+          "start": 38.887,
+          "end": 39.247
+        },
+        {
+          "text": "cibo.",
+          "start": 39.687,
+          "end": 39.967
+        }
+      ]
+    },
+    {
+      "start": 40.787,
+      "end": 42.947,
+      "text": "Semplice, ma gli item in alto sono ovunque.",
+      "words": [
+        {
+          "text": "Semplice,",
+          "start": 40.787,
+          "end": 41.227
+        },
+        {
+          "text": "ma",
+          "start": 41.487,
+          "end": 41.567
+        },
+        {
+          "text": "gli",
+          "start": 41.607,
+          "end": 41.707
+        },
+        {
+          "text": "item",
+          "start": 41.827,
+          "end": 42.007
+        },
+        {
+          "text": "in",
+          "start": 42.027,
+          "end": 42.107
+        },
+        {
+          "text": "alto",
+          "start": 42.167,
+          "end": 42.367
+        },
+        {
+          "text": "sono",
+          "start": 42.427,
+          "end": 42.587
+        },
+        {
+          "text": "ovunque.",
+          "start": 42.607,
+          "end": 42.947
+        }
+      ]
+    },
+    {
+      "start": 43.867,
+      "end": 45.887,
+      "text": "O procedi livello per livello, dall'alto.",
+      "words": [
+        {
+          "text": "O",
+          "start": 43.867,
+          "end": 43.907
+        },
+        {
+          "text": "procedi",
+          "start": 43.967,
+          "end": 44.347
+        },
+        {
+          "text": "livello",
+          "start": 44.387,
+          "end": 44.687
+        },
+        {
+          "text": "per",
+          "start": 44.707,
+          "end": 44.807
+        },
+        {
+          "text": "livello,",
+          "start": 44.847,
+          "end": 45.227
+        },
+        {
+          "text": "dall'alto.",
+          "start": 45.447,
+          "end": 45.887
+        }
+      ]
+    },
+    {
+      "start": 46.647,
+      "end": 51.388,
+      "text": "Costa più letture, e non vedrai mai una regola fra latte scremato e la categoria",
+      "words": [
+        {
+          "text": "Costa",
+          "start": 46.647,
+          "end": 46.907
+        },
+        {
+          "text": "più",
+          "start": 47.007,
+          "end": 47.087
+        },
+        {
+          "text": "letture,",
+          "start": 47.167,
+          "end": 47.567
+        },
+        {
+          "text": "e",
+          "start": 48.087,
+          "end": 48.127
+        },
+        {
+          "text": "non",
+          "start": 48.167,
+          "end": 48.287
+        },
+        {
+          "text": "vedrai",
+          "start": 48.307,
+          "end": 48.587
+        },
+        {
+          "text": "mai",
+          "start": 48.647,
+          "end": 48.827
+        },
+        {
+          "text": "una",
+          "start": 48.867,
+          "end": 48.967
+        },
+        {
+          "text": "regola",
+          "start": 49.027,
+          "end": 49.307
+        },
+        {
+          "text": "fra",
+          "start": 49.347,
+          "end": 49.467
+        },
+        {
+          "text": "latte",
+          "start": 49.607,
+          "end": 49.947
+        },
+        {
+          "text": "scremato",
+          "start": 49.987,
+          "end": 50.507
+        },
+        {
+          "text": "e",
+          "start": 50.727,
+          "end": 50.767
+        },
+        {
+          "text": "la",
+          "start": 50.827,
+          "end": 50.887
+        },
+        {
+          "text": "categoria",
+          "start": 50.928,
+          "end": 51.388
+        }
+      ]
+    },
+    {
+      "start": 51.428,
+      "end": 51.708,
+      "text": "pane.",
+      "words": [
+        {
+          "text": "pane.",
+          "start": 51.428,
+          "end": 51.708
+        }
+      ]
+    }
+  ]
+}

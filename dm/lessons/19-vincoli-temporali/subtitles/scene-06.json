@@ -1,0 +1,539 @@
+{
+  "duration": 41.918,
+  "segments": [
+    {
+      "start": 0.355,
+      "end": 3.936,
+      "text": "Gap e span: uno è locale, l'altro è globale.",
+      "words": [
+        {
+          "text": "Gap",
+          "start": 0.355,
+          "end": 0.695
+        },
+        {
+          "text": "e",
+          "start": 1.115,
+          "end": 1.155
+        },
+        {
+          "text": "span:",
+          "start": 1.215,
+          "end": 1.575
+        },
+        {
+          "text": "uno",
+          "start": 2.195,
+          "end": 2.335
+        },
+        {
+          "text": "è",
+          "start": 2.375,
+          "end": 2.415
+        },
+        {
+          "text": "locale,",
+          "start": 2.455,
+          "end": 2.835
+        },
+        {
+          "text": "l'altro",
+          "start": 3.195,
+          "end": 3.476
+        },
+        {
+          "text": "è",
+          "start": 3.496,
+          "end": 3.536
+        },
+        {
+          "text": "globale.",
+          "start": 3.556,
+          "end": 3.936
+        }
+      ]
+    },
+    {
+      "start": 4.876,
+      "end": 7.396,
+      "text": "Negli esercizi, metodo e pazienza:",
+      "words": [
+        {
+          "text": "Negli",
+          "start": 4.876,
+          "end": 5.056
+        },
+        {
+          "text": "esercizi,",
+          "start": 5.076,
+          "end": 5.676
+        },
+        {
+          "text": "metodo",
+          "start": 6.076,
+          "end": 6.516
+        },
+        {
+          "text": "e",
+          "start": 6.716,
+          "end": 6.756
+        },
+        {
+          "text": "pazienza:",
+          "start": 6.816,
+          "end": 7.396
+        }
+      ]
+    },
+    {
+      "start": 7.996,
+      "end": 9.436,
+      "text": "elenca, poi filtra.",
+      "words": [
+        {
+          "text": "elenca,",
+          "start": 7.996,
+          "end": 8.496
+        },
+        {
+          "text": "poi",
+          "start": 8.936,
+          "end": 9.096
+        },
+        {
+          "text": "filtra.",
+          "start": 9.136,
+          "end": 9.436
+        }
+      ]
+    },
+    {
+      "start": 10.416,
+      "end": 15.556,
+      "text": "Il max-gap rompe Apriori, e devi saperlo dimostrare con un controesempio di tre elementi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 10.416,
+          "end": 10.496
+        },
+        {
+          "text": "max-gap",
+          "start": 10.556,
+          "end": 11.096
+        },
+        {
+          "text": "rompe",
+          "start": 11.416,
+          "end": 11.736
+        },
+        {
+          "text": "Apriori,",
+          "start": 11.796,
+          "end": 12.316
+        },
+        {
+          "text": "e",
+          "start": 12.496,
+          "end": 12.536
+        },
+        {
+          "text": "devi",
+          "start": 12.716,
+          "end": 12.876
+        },
+        {
+          "text": "saperlo",
+          "start": 12.976,
+          "end": 13.276
+        },
+        {
+          "text": "dimostrare",
+          "start": 13.296,
+          "end": 13.836
+        },
+        {
+          "text": "con",
+          "start": 13.896,
+          "end": 14.016
+        },
+        {
+          "text": "un",
+          "start": 14.056,
+          "end": 14.136
+        },
+        {
+          "text": "controesempio",
+          "start": 14.176,
+          "end": 14.816
+        },
+        {
+          "text": "di",
+          "start": 14.856,
+          "end": 14.916
+        },
+        {
+          "text": "tre",
+          "start": 14.976,
+          "end": 15.076
+        },
+        {
+          "text": "elementi.",
+          "start": 15.136,
+          "end": 15.556
+        }
+      ]
+    },
+    {
+      "start": 16.176,
+      "end": 17.696,
+      "text": "E il rimedio sono le contigue.",
+      "words": [
+        {
+          "text": "E",
+          "start": 16.176,
+          "end": 16.216
+        },
+        {
+          "text": "il",
+          "start": 16.276,
+          "end": 16.356
+        },
+        {
+          "text": "rimedio",
+          "start": 16.396,
+          "end": 16.796
+        },
+        {
+          "text": "sono",
+          "start": 17.016,
+          "end": 17.196
+        },
+        {
+          "text": "le",
+          "start": 17.236,
+          "end": 17.296
+        },
+        {
+          "text": "contigue.",
+          "start": 17.316,
+          "end": 17.696
+        }
+      ]
+    },
+    {
+      "start": 18.857,
+      "end": 22.617,
+      "text": "E se invece di mille clienti avessi un'unica sequenza lunghissima,",
+      "words": [
+        {
+          "text": "E",
+          "start": 18.857,
+          "end": 18.897
+        },
+        {
+          "text": "se",
+          "start": 18.937,
+          "end": 18.997
+        },
+        {
+          "text": "invece",
+          "start": 19.037,
+          "end": 19.317
+        },
+        {
+          "text": "di",
+          "start": 19.357,
+          "end": 19.417
+        },
+        {
+          "text": "mille",
+          "start": 19.517,
+          "end": 19.717
+        },
+        {
+          "text": "clienti",
+          "start": 19.757,
+          "end": 20.137
+        },
+        {
+          "text": "avessi",
+          "start": 20.177,
+          "end": 20.537
+        },
+        {
+          "text": "un'unica",
+          "start": 20.857,
+          "end": 21.357
+        },
+        {
+          "text": "sequenza",
+          "start": 21.417,
+          "end": 21.817
+        },
+        {
+          "text": "lunghissima,",
+          "start": 21.897,
+          "end": 22.617
+        }
+      ]
+    },
+    {
+      "start": 22.917,
+      "end": 24.197,
+      "text": "come il registro di una rete?",
+      "words": [
+        {
+          "text": "come",
+          "start": 22.917,
+          "end": 23.077
+        },
+        {
+          "text": "il",
+          "start": 23.157,
+          "end": 23.257
+        },
+        {
+          "text": "registro",
+          "start": 23.337,
+          "end": 23.717
+        },
+        {
+          "text": "di",
+          "start": 23.757,
+          "end": 23.817
+        },
+        {
+          "text": "una",
+          "start": 23.837,
+          "end": 23.937
+        },
+        {
+          "text": "rete?",
+          "start": 23.977,
+          "end": 24.197
+        }
+      ]
+    },
+    {
+      "start": 25.057,
+      "end": 27.037,
+      "text": "Allora si cercano gli episodi frequenti,",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 25.057,
+          "end": 25.317
+        },
+        {
+          "text": "si",
+          "start": 25.437,
+          "end": 25.497
+        },
+        {
+          "text": "cercano",
+          "start": 25.557,
+          "end": 25.877
+        },
+        {
+          "text": "gli",
+          "start": 25.897,
+          "end": 26.017
+        },
+        {
+          "text": "episodi",
+          "start": 26.057,
+          "end": 26.457
+        },
+        {
+          "text": "frequenti,",
+          "start": 26.517,
+          "end": 27.037
+        }
+      ]
+    },
+    {
+      "start": 27.717,
+      "end": 30.597,
+      "text": "e il problema diventa decidere quali istanze contare.",
+      "words": [
+        {
+          "text": "e",
+          "start": 27.717,
+          "end": 27.757
+        },
+        {
+          "text": "il",
+          "start": 27.857,
+          "end": 27.917
+        },
+        {
+          "text": "problema",
+          "start": 27.957,
+          "end": 28.357
+        },
+        {
+          "text": "diventa",
+          "start": 28.397,
+          "end": 28.717
+        },
+        {
+          "text": "decidere",
+          "start": 28.777,
+          "end": 29.217
+        },
+        {
+          "text": "quali",
+          "start": 29.417,
+          "end": 29.717
+        },
+        {
+          "text": "istanze",
+          "start": 29.757,
+          "end": 30.157
+        },
+        {
+          "text": "contare.",
+          "start": 30.177,
+          "end": 30.597
+        }
+      ]
+    },
+    {
+      "start": 31.977,
+      "end": 34.038,
+      "text": "E se al posto degli eventi ci sono misure,",
+      "words": [
+        {
+          "text": "E",
+          "start": 31.977,
+          "end": 32.017
+        },
+        {
+          "text": "se",
+          "start": 32.217,
+          "end": 32.277
+        },
+        {
+          "text": "al",
+          "start": 32.317,
+          "end": 32.397
+        },
+        {
+          "text": "posto",
+          "start": 32.437,
+          "end": 32.677
+        },
+        {
+          "text": "degli",
+          "start": 32.697,
+          "end": 32.857
+        },
+        {
+          "text": "eventi",
+          "start": 32.877,
+          "end": 33.177
+        },
+        {
+          "text": "ci",
+          "start": 33.217,
+          "end": 33.297
+        },
+        {
+          "text": "sono",
+          "start": 33.377,
+          "end": 33.537
+        },
+        {
+          "text": "misure,",
+          "start": 33.577,
+          "end": 34.038
+        }
+      ]
+    },
+    {
+      "start": 34.478,
+      "end": 37.678,
+      "text": "temperatura, pressione, prezzo, minuto dopo minuto?",
+      "words": [
+        {
+          "text": "temperatura,",
+          "start": 34.478,
+          "end": 35.118
+        },
+        {
+          "text": "pressione,",
+          "start": 35.298,
+          "end": 35.898
+        },
+        {
+          "text": "prezzo,",
+          "start": 35.938,
+          "end": 36.418
+        },
+        {
+          "text": "minuto",
+          "start": 36.738,
+          "end": 37.078
+        },
+        {
+          "text": "dopo",
+          "start": 37.118,
+          "end": 37.278
+        },
+        {
+          "text": "minuto?",
+          "start": 37.318,
+          "end": 37.678
+        }
+      ]
+    },
+    {
+      "start": 38.558,
+      "end": 41.418,
+      "text": "Allora siamo nella quarta parte: le serie temporali.",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 38.558,
+          "end": 38.798
+        },
+        {
+          "text": "siamo",
+          "start": 38.938,
+          "end": 39.118
+        },
+        {
+          "text": "nella",
+          "start": 39.158,
+          "end": 39.318
+        },
+        {
+          "text": "quarta",
+          "start": 39.398,
+          "end": 39.698
+        },
+        {
+          "text": "parte:",
+          "start": 39.738,
+          "end": 40.058
+        },
+        {
+          "text": "le",
+          "start": 40.518,
+          "end": 40.578
+        },
+        {
+          "text": "serie",
+          "start": 40.678,
+          "end": 40.898
+        },
+        {
+          "text": "temporali.",
+          "start": 40.938,
+          "end": 41.418
+        }
+      ]
+    }
+  ]
+}

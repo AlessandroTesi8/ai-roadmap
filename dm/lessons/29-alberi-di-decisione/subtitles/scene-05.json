@@ -1,0 +1,745 @@
+{
+  "duration": 50.064,
+  "segments": [
+    {
+      "start": 0.18,
+      "end": 1.84,
+      "text": "Ogni domanda taglia lo spazio in due.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 0.18,
+          "end": 0.36
+        },
+        {
+          "text": "domanda",
+          "start": 0.4,
+          "end": 0.72
+        },
+        {
+          "text": "taglia",
+          "start": 0.84,
+          "end": 1.1
+        },
+        {
+          "text": "lo",
+          "start": 1.14,
+          "end": 1.2
+        },
+        {
+          "text": "spazio",
+          "start": 1.22,
+          "end": 1.52
+        },
+        {
+          "text": "in",
+          "start": 1.54,
+          "end": 1.6
+        },
+        {
+          "text": "due.",
+          "start": 1.64,
+          "end": 1.84
+        }
+      ]
+    },
+    {
+      "start": 2.44,
+      "end": 5.54,
+      "text": "E siccome guarda un attributo solo, il taglio è sempre dritto:",
+      "words": [
+        {
+          "text": "E",
+          "start": 2.44,
+          "end": 2.48
+        },
+        {
+          "text": "siccome",
+          "start": 2.52,
+          "end": 2.78
+        },
+        {
+          "text": "guarda",
+          "start": 2.88,
+          "end": 3.14
+        },
+        {
+          "text": "un",
+          "start": 3.18,
+          "end": 3.24
+        },
+        {
+          "text": "attributo",
+          "start": 3.26,
+          "end": 3.64
+        },
+        {
+          "text": "solo,",
+          "start": 3.7,
+          "end": 3.96
+        },
+        {
+          "text": "il",
+          "start": 4.32,
+          "end": 4.4
+        },
+        {
+          "text": "taglio",
+          "start": 4.44,
+          "end": 4.68
+        },
+        {
+          "text": "è",
+          "start": 4.72,
+          "end": 4.76
+        },
+        {
+          "text": "sempre",
+          "start": 4.84,
+          "end": 5.14
+        },
+        {
+          "text": "dritto:",
+          "start": 5.2,
+          "end": 5.54
+        }
+      ]
+    },
+    {
+      "start": 5.98,
+      "end": 7.34,
+      "text": "verticale o orizzontale.",
+      "words": [
+        {
+          "text": "verticale",
+          "start": 5.98,
+          "end": 6.46
+        },
+        {
+          "text": "o",
+          "start": 6.68,
+          "end": 6.72
+        },
+        {
+          "text": "orizzontale.",
+          "start": 6.72,
+          "end": 7.34
+        }
+      ]
+    },
+    {
+      "start": 8.0,
+      "end": 11.461,
+      "text": "Se il vero confine è obliquo, l'albero lo imita con tanti gradini.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 8.0,
+          "end": 8.06
+        },
+        {
+          "text": "il",
+          "start": 8.08,
+          "end": 8.14
+        },
+        {
+          "text": "vero",
+          "start": 8.16,
+          "end": 8.3
+        },
+        {
+          "text": "confine",
+          "start": 8.32,
+          "end": 8.64
+        },
+        {
+          "text": "è",
+          "start": 8.68,
+          "end": 8.72
+        },
+        {
+          "text": "obliquo,",
+          "start": 8.74,
+          "end": 9.22
+        },
+        {
+          "text": "l'albero",
+          "start": 9.54,
+          "end": 9.88
+        },
+        {
+          "text": "lo",
+          "start": 9.96,
+          "end": 10.04
+        },
+        {
+          "text": "imita",
+          "start": 10.16,
+          "end": 10.52
+        },
+        {
+          "text": "con",
+          "start": 10.64,
+          "end": 10.761
+        },
+        {
+          "text": "tanti",
+          "start": 10.801,
+          "end": 11.041
+        },
+        {
+          "text": "gradini.",
+          "start": 11.081,
+          "end": 11.461
+        }
+      ]
+    },
+    {
+      "start": 12.121,
+      "end": 16.381,
+      "text": "Esistono alberi obliqui, con test su più attributi, ma trovarli costa molto di più.",
+      "words": [
+        {
+          "text": "Esistono",
+          "start": 12.121,
+          "end": 12.481
+        },
+        {
+          "text": "alberi",
+          "start": 12.541,
+          "end": 12.821
+        },
+        {
+          "text": "obliqui,",
+          "start": 12.901,
+          "end": 13.341
+        },
+        {
+          "text": "con",
+          "start": 13.581,
+          "end": 13.721
+        },
+        {
+          "text": "test",
+          "start": 13.761,
+          "end": 13.941
+        },
+        {
+          "text": "su",
+          "start": 14.041,
+          "end": 14.101
+        },
+        {
+          "text": "più",
+          "start": 14.201,
+          "end": 14.301
+        },
+        {
+          "text": "attributi,",
+          "start": 14.381,
+          "end": 14.881
+        },
+        {
+          "text": "ma",
+          "start": 14.981,
+          "end": 15.061
+        },
+        {
+          "text": "trovarli",
+          "start": 15.181,
+          "end": 15.581
+        },
+        {
+          "text": "costa",
+          "start": 15.621,
+          "end": 15.861
+        },
+        {
+          "text": "molto",
+          "start": 15.921,
+          "end": 16.141
+        },
+        {
+          "text": "di",
+          "start": 16.181,
+          "end": 16.241
+        },
+        {
+          "text": "più.",
+          "start": 16.261,
+          "end": 16.381
+        }
+      ]
+    },
+    {
+      "start": 17.481,
+      "end": 18.741,
+      "text": "C'è un caso più insidioso.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 17.481,
+          "end": 17.581
+        },
+        {
+          "text": "un",
+          "start": 17.601,
+          "end": 17.661
+        },
+        {
+          "text": "caso",
+          "start": 17.681,
+          "end": 17.861
+        },
+        {
+          "text": "più",
+          "start": 17.961,
+          "end": 18.061
+        },
+        {
+          "text": "insidioso.",
+          "start": 18.141,
+          "end": 18.741
+        }
+      ]
+    },
+    {
+      "start": 19.761,
+      "end": 23.102,
+      "text": "Se due attributi separano le classi solo presi insieme,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 19.761,
+          "end": 19.821
+        },
+        {
+          "text": "due",
+          "start": 19.921,
+          "end": 20.061
+        },
+        {
+          "text": "attributi",
+          "start": 20.101,
+          "end": 20.621
+        },
+        {
+          "text": "separano",
+          "start": 20.701,
+          "end": 21.081
+        },
+        {
+          "text": "le",
+          "start": 21.161,
+          "end": 21.221
+        },
+        {
+          "text": "classi",
+          "start": 21.241,
+          "end": 21.621
+        },
+        {
+          "text": "solo",
+          "start": 21.821,
+          "end": 22.141
+        },
+        {
+          "text": "presi",
+          "start": 22.181,
+          "end": 22.462
+        },
+        {
+          "text": "insieme,",
+          "start": 22.522,
+          "end": 23.102
+        }
+      ]
+    },
+    {
+      "start": 23.722,
+      "end": 28.622,
+      "text": "ognuno da solo sembra inutile, e l'algoritmo avido può preferirgli un attributo casuale.",
+      "words": [
+        {
+          "text": "ognuno",
+          "start": 23.722,
+          "end": 24.002
+        },
+        {
+          "text": "da",
+          "start": 24.042,
+          "end": 24.102
+        },
+        {
+          "text": "solo",
+          "start": 24.142,
+          "end": 24.342
+        },
+        {
+          "text": "sembra",
+          "start": 24.382,
+          "end": 24.602
+        },
+        {
+          "text": "inutile,",
+          "start": 24.642,
+          "end": 25.002
+        },
+        {
+          "text": "e",
+          "start": 25.442,
+          "end": 25.482
+        },
+        {
+          "text": "l'algoritmo",
+          "start": 25.502,
+          "end": 25.982
+        },
+        {
+          "text": "avido",
+          "start": 26.082,
+          "end": 26.322
+        },
+        {
+          "text": "può",
+          "start": 26.442,
+          "end": 26.542
+        },
+        {
+          "text": "preferirgli",
+          "start": 26.642,
+          "end": 27.322
+        },
+        {
+          "text": "un",
+          "start": 27.522,
+          "end": 27.622
+        },
+        {
+          "text": "attributo",
+          "start": 27.662,
+          "end": 28.042
+        },
+        {
+          "text": "casuale.",
+          "start": 28.102,
+          "end": 28.622
+        }
+      ]
+    },
+    {
+      "start": 29.582,
+      "end": 32.062,
+      "text": "E scendendo i record diminuiscono:",
+      "words": [
+        {
+          "text": "E",
+          "start": 29.582,
+          "end": 29.622
+        },
+        {
+          "text": "scendendo",
+          "start": 29.682,
+          "end": 30.322
+        },
+        {
+          "text": "i",
+          "start": 30.882,
+          "end": 30.922
+        },
+        {
+          "text": "record",
+          "start": 31.002,
+          "end": 31.282
+        },
+        {
+          "text": "diminuiscono:",
+          "start": 31.362,
+          "end": 32.062
+        }
+      ]
+    },
+    {
+      "start": 32.802,
+      "end": 35.983,
+      "text": "nelle foglie profonde decidi con due o tre esempi.",
+      "words": [
+        {
+          "text": "nelle",
+          "start": 32.802,
+          "end": 32.962
+        },
+        {
+          "text": "foglie",
+          "start": 33.002,
+          "end": 33.242
+        },
+        {
+          "text": "profonde",
+          "start": 33.282,
+          "end": 33.882
+        },
+        {
+          "text": "decidi",
+          "start": 34.323,
+          "end": 34.603
+        },
+        {
+          "text": "con",
+          "start": 34.683,
+          "end": 34.843
+        },
+        {
+          "text": "due",
+          "start": 34.943,
+          "end": 35.143
+        },
+        {
+          "text": "o",
+          "start": 35.223,
+          "end": 35.263
+        },
+        {
+          "text": "tre",
+          "start": 35.303,
+          "end": 35.423
+        },
+        {
+          "text": "esempi.",
+          "start": 35.523,
+          "end": 35.983
+        }
+      ]
+    },
+    {
+      "start": 36.823,
+      "end": 38.043,
+      "text": "I pregi però restano tanti.",
+      "words": [
+        {
+          "text": "I",
+          "start": 36.823,
+          "end": 36.863
+        },
+        {
+          "text": "pregi",
+          "start": 36.883,
+          "end": 37.123
+        },
+        {
+          "text": "però",
+          "start": 37.163,
+          "end": 37.323
+        },
+        {
+          "text": "restano",
+          "start": 37.403,
+          "end": 37.703
+        },
+        {
+          "text": "tanti.",
+          "start": 37.743,
+          "end": 38.043
+        }
+      ]
+    },
+    {
+      "start": 38.703,
+      "end": 41.483,
+      "text": "Se manca un valore, C quattro e mezzo fa una cosa elegante:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 38.703,
+          "end": 38.783
+        },
+        {
+          "text": "manca",
+          "start": 38.803,
+          "end": 38.983
+        },
+        {
+          "text": "un",
+          "start": 39.003,
+          "end": 39.063
+        },
+        {
+          "text": "valore,",
+          "start": 39.083,
+          "end": 39.403
+        },
+        {
+          "text": "C",
+          "start": 39.623,
+          "end": 39.663
+        },
+        {
+          "text": "quattro",
+          "start": 39.803,
+          "end": 40.043
+        },
+        {
+          "text": "e",
+          "start": 40.083,
+          "end": 40.123
+        },
+        {
+          "text": "mezzo",
+          "start": 40.143,
+          "end": 40.403
+        },
+        {
+          "text": "fa",
+          "start": 40.443,
+          "end": 40.523
+        },
+        {
+          "text": "una",
+          "start": 40.583,
+          "end": 40.683
+        },
+        {
+          "text": "cosa",
+          "start": 40.703,
+          "end": 40.883
+        },
+        {
+          "text": "elegante:",
+          "start": 40.943,
+          "end": 41.483
+        }
+      ]
+    },
+    {
+      "start": 42.043,
+      "end": 44.823,
+      "text": "divide il record fra i rami, con pesi proporzionali.",
+      "words": [
+        {
+          "text": "divide",
+          "start": 42.043,
+          "end": 42.303
+        },
+        {
+          "text": "il",
+          "start": 42.323,
+          "end": 42.363
+        },
+        {
+          "text": "record",
+          "start": 42.403,
+          "end": 42.743
+        },
+        {
+          "text": "fra",
+          "start": 42.843,
+          "end": 42.943
+        },
+        {
+          "text": "i",
+          "start": 43.043,
+          "end": 43.083
+        },
+        {
+          "text": "rami,",
+          "start": 43.123,
+          "end": 43.483
+        },
+        {
+          "text": "con",
+          "start": 43.703,
+          "end": 43.823
+        },
+        {
+          "text": "pesi",
+          "start": 43.863,
+          "end": 44.063
+        },
+        {
+          "text": "proporzionali.",
+          "start": 44.103,
+          "end": 44.823
+        }
+      ]
+    },
+    {
+      "start": 45.503,
+      "end": 47.224,
+      "text": "Tre conosciuti su nove dicono sì?",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 45.503,
+          "end": 45.623
+        },
+        {
+          "text": "conosciuti",
+          "start": 45.683,
+          "end": 46.184
+        },
+        {
+          "text": "su",
+          "start": 46.244,
+          "end": 46.324
+        },
+        {
+          "text": "nove",
+          "start": 46.484,
+          "end": 46.744
+        },
+        {
+          "text": "dicono",
+          "start": 46.784,
+          "end": 47.044
+        },
+        {
+          "text": "sì?",
+          "start": 47.104,
+          "end": 47.224
+        }
+      ]
+    },
+    {
+      "start": 47.864,
+      "end": 49.564,
+      "text": "Un terzo del record va a sinistra.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 47.864,
+          "end": 47.964
+        },
+        {
+          "text": "terzo",
+          "start": 48.064,
+          "end": 48.364
+        },
+        {
+          "text": "del",
+          "start": 48.404,
+          "end": 48.504
+        },
+        {
+          "text": "record",
+          "start": 48.544,
+          "end": 48.864
+        },
+        {
+          "text": "va",
+          "start": 48.944,
+          "end": 49.024
+        },
+        {
+          "text": "a",
+          "start": 49.064,
+          "end": 49.104
+        },
+        {
+          "text": "sinistra.",
+          "start": 49.124,
+          "end": 49.564
+        }
+      ]
+    }
+  ]
+}

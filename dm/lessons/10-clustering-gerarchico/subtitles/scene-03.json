@@ -1,0 +1,690 @@
+{
+  "duration": 45.968,
+  "segments": [
+    {
+      "start": 0.445,
+      "end": 3.025,
+      "text": "Sei punti, e la matrice delle distanze.",
+      "words": [
+        {
+          "text": "Sei",
+          "start": 0.445,
+          "end": 0.585
+        },
+        {
+          "text": "punti,",
+          "start": 0.645,
+          "end": 0.984
+        },
+        {
+          "text": "e",
+          "start": 1.544,
+          "end": 1.585
+        },
+        {
+          "text": "la",
+          "start": 1.725,
+          "end": 1.785
+        },
+        {
+          "text": "matrice",
+          "start": 1.825,
+          "end": 2.245
+        },
+        {
+          "text": "delle",
+          "start": 2.285,
+          "end": 2.465
+        },
+        {
+          "text": "distanze.",
+          "start": 2.484,
+          "end": 3.025
+        }
+      ]
+    },
+    {
+      "start": 3.844,
+      "end": 7.544,
+      "text": "Il numero più piccolo è zero virgola undici: tre e sei.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 3.844,
+          "end": 3.904
+        },
+        {
+          "text": "numero",
+          "start": 3.945,
+          "end": 4.184
+        },
+        {
+          "text": "più",
+          "start": 4.225,
+          "end": 4.305
+        },
+        {
+          "text": "piccolo",
+          "start": 4.365,
+          "end": 4.684
+        },
+        {
+          "text": "è",
+          "start": 4.865,
+          "end": 4.905
+        },
+        {
+          "text": "zero",
+          "start": 5.085,
+          "end": 5.325
+        },
+        {
+          "text": "virgola",
+          "start": 5.385,
+          "end": 5.745
+        },
+        {
+          "text": "undici:",
+          "start": 5.844,
+          "end": 6.184
+        },
+        {
+          "text": "tre",
+          "start": 6.665,
+          "end": 6.825
+        },
+        {
+          "text": "e",
+          "start": 7.204,
+          "end": 7.245
+        },
+        {
+          "text": "sei.",
+          "start": 7.325,
+          "end": 7.544
+        }
+      ]
+    },
+    {
+      "start": 8.085,
+      "end": 8.645,
+      "text": "Prima unione.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 8.085,
+          "end": 8.305
+        },
+        {
+          "text": "unione.",
+          "start": 8.365,
+          "end": 8.645
+        }
+      ]
+    },
+    {
+      "start": 9.665,
+      "end": 14.505,
+      "text": "Ora la riga del nuovo gruppo: per ogni altro punto prendi la distanza minore fra",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 9.665,
+          "end": 9.805
+        },
+        {
+          "text": "la",
+          "start": 10.064,
+          "end": 10.124
+        },
+        {
+          "text": "riga",
+          "start": 10.184,
+          "end": 10.404
+        },
+        {
+          "text": "del",
+          "start": 10.465,
+          "end": 10.585
+        },
+        {
+          "text": "nuovo",
+          "start": 10.624,
+          "end": 10.844
+        },
+        {
+          "text": "gruppo:",
+          "start": 10.885,
+          "end": 11.204
+        },
+        {
+          "text": "per",
+          "start": 11.746,
+          "end": 11.865
+        },
+        {
+          "text": "ogni",
+          "start": 11.945,
+          "end": 12.106
+        },
+        {
+          "text": "altro",
+          "start": 12.186,
+          "end": 12.445
+        },
+        {
+          "text": "punto",
+          "start": 12.486,
+          "end": 12.865
+        },
+        {
+          "text": "prendi",
+          "start": 13.046,
+          "end": 13.326
+        },
+        {
+          "text": "la",
+          "start": 13.365,
+          "end": 13.425
+        },
+        {
+          "text": "distanza",
+          "start": 13.466,
+          "end": 13.886
+        },
+        {
+          "text": "minore",
+          "start": 13.945,
+          "end": 14.326
+        },
+        {
+          "text": "fra",
+          "start": 14.406,
+          "end": 14.505
+        }
+      ]
+    },
+    {
+      "start": 14.585,
+      "end": 16.266,
+      "text": "quella da tre e quella da sei.",
+      "words": [
+        {
+          "text": "quella",
+          "start": 14.585,
+          "end": 14.826
+        },
+        {
+          "text": "da",
+          "start": 14.865,
+          "end": 14.925
+        },
+        {
+          "text": "tre",
+          "start": 14.986,
+          "end": 15.126
+        },
+        {
+          "text": "e",
+          "start": 15.505,
+          "end": 15.546
+        },
+        {
+          "text": "quella",
+          "start": 15.666,
+          "end": 15.886
+        },
+        {
+          "text": "da",
+          "start": 15.925,
+          "end": 15.986
+        },
+        {
+          "text": "sei.",
+          "start": 16.066,
+          "end": 16.266
+        }
+      ]
+    },
+    {
+      "start": 17.026,
+      "end": 20.725,
+      "text": "Il più piccolo che resta è zero quattordici: due e cinque.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 17.026,
+          "end": 17.106
+        },
+        {
+          "text": "più",
+          "start": 17.126,
+          "end": 17.225
+        },
+        {
+          "text": "piccolo",
+          "start": 17.266,
+          "end": 17.526
+        },
+        {
+          "text": "che",
+          "start": 17.566,
+          "end": 17.645
+        },
+        {
+          "text": "resta",
+          "start": 17.725,
+          "end": 18.026
+        },
+        {
+          "text": "è",
+          "start": 18.246,
+          "end": 18.286
+        },
+        {
+          "text": "zero",
+          "start": 18.445,
+          "end": 18.645
+        },
+        {
+          "text": "quattordici:",
+          "start": 18.686,
+          "end": 19.305
+        },
+        {
+          "text": "due",
+          "start": 19.666,
+          "end": 19.886
+        },
+        {
+          "text": "e",
+          "start": 20.246,
+          "end": 20.286
+        },
+        {
+          "text": "cinque.",
+          "start": 20.386,
+          "end": 20.725
+        }
+      ]
+    },
+    {
+      "start": 21.846,
+      "end": 23.585,
+      "text": "Fra i due gruppi ci sono quattro coppie.",
+      "words": [
+        {
+          "text": "Fra",
+          "start": 21.846,
+          "end": 21.945
+        },
+        {
+          "text": "i",
+          "start": 21.986,
+          "end": 22.026
+        },
+        {
+          "text": "due",
+          "start": 22.046,
+          "end": 22.145
+        },
+        {
+          "text": "gruppi",
+          "start": 22.166,
+          "end": 22.365
+        },
+        {
+          "text": "ci",
+          "start": 22.425,
+          "end": 22.505
+        },
+        {
+          "text": "sono",
+          "start": 22.566,
+          "end": 22.725
+        },
+        {
+          "text": "quattro",
+          "start": 22.826,
+          "end": 23.126
+        },
+        {
+          "text": "coppie.",
+          "start": 23.186,
+          "end": 23.585
+        }
+      ]
+    },
+    {
+      "start": 24.066,
+      "end": 25.847,
+      "text": "La minore è due con tre:",
+      "words": [
+        {
+          "text": "La",
+          "start": 24.066,
+          "end": 24.145
+        },
+        {
+          "text": "minore",
+          "start": 24.186,
+          "end": 24.505
+        },
+        {
+          "text": "è",
+          "start": 24.606,
+          "end": 24.646
+        },
+        {
+          "text": "due",
+          "start": 24.966,
+          "end": 25.207
+        },
+        {
+          "text": "con",
+          "start": 25.407,
+          "end": 25.587
+        },
+        {
+          "text": "tre:",
+          "start": 25.686,
+          "end": 25.847
+        }
+      ]
+    },
+    {
+      "start": 26.487,
+      "end": 27.147,
+      "text": "zero quindici.",
+      "words": [
+        {
+          "text": "zero",
+          "start": 26.487,
+          "end": 26.666
+        },
+        {
+          "text": "quindici.",
+          "start": 26.707,
+          "end": 27.147
+        }
+      ]
+    },
+    {
+      "start": 28.046,
+      "end": 30.987,
+      "text": "C'è un pareggio, anche quattro sta a zero quindici da tre:",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 28.046,
+          "end": 28.127
+        },
+        {
+          "text": "un",
+          "start": 28.147,
+          "end": 28.187
+        },
+        {
+          "text": "pareggio,",
+          "start": 28.207,
+          "end": 28.546
+        },
+        {
+          "text": "anche",
+          "start": 28.987,
+          "end": 29.186
+        },
+        {
+          "text": "quattro",
+          "start": 29.246,
+          "end": 29.627
+        },
+        {
+          "text": "sta",
+          "start": 29.707,
+          "end": 29.826
+        },
+        {
+          "text": "a",
+          "start": 29.907,
+          "end": 29.947
+        },
+        {
+          "text": "zero",
+          "start": 30.046,
+          "end": 30.246
+        },
+        {
+          "text": "quindici",
+          "start": 30.306,
+          "end": 30.707
+        },
+        {
+          "text": "da",
+          "start": 30.746,
+          "end": 30.806
+        },
+        {
+          "text": "tre:",
+          "start": 30.867,
+          "end": 30.987
+        }
+      ]
+    },
+    {
+      "start": 31.466,
+      "end": 32.386,
+      "text": "si unisce subito dopo.",
+      "words": [
+        {
+          "text": "si",
+          "start": 31.466,
+          "end": 31.526
+        },
+        {
+          "text": "unisce",
+          "start": 31.567,
+          "end": 31.826
+        },
+        {
+          "text": "subito",
+          "start": 31.886,
+          "end": 32.147
+        },
+        {
+          "text": "dopo.",
+          "start": 32.186,
+          "end": 32.386
+        }
+      ]
+    },
+    {
+      "start": 33.186,
+      "end": 35.127,
+      "text": "Resta solo l'uno, a zero ventidue.",
+      "words": [
+        {
+          "text": "Resta",
+          "start": 33.186,
+          "end": 33.407
+        },
+        {
+          "text": "solo",
+          "start": 33.466,
+          "end": 33.647
+        },
+        {
+          "text": "l'uno,",
+          "start": 33.686,
+          "end": 33.927
+        },
+        {
+          "text": "a",
+          "start": 34.227,
+          "end": 34.267
+        },
+        {
+          "text": "zero",
+          "start": 34.407,
+          "end": 34.606
+        },
+        {
+          "text": "ventidue.",
+          "start": 34.666,
+          "end": 35.127
+        }
+      ]
+    },
+    {
+      "start": 36.267,
+      "end": 39.487,
+      "text": "Il metodo all'esame è sempre lo stesso: trova il minimo,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 36.267,
+          "end": 36.347
+        },
+        {
+          "text": "metodo",
+          "start": 36.386,
+          "end": 36.687
+        },
+        {
+          "text": "all'esame",
+          "start": 36.826,
+          "end": 37.247
+        },
+        {
+          "text": "è",
+          "start": 37.307,
+          "end": 37.347
+        },
+        {
+          "text": "sempre",
+          "start": 37.407,
+          "end": 37.706
+        },
+        {
+          "text": "lo",
+          "start": 37.766,
+          "end": 37.826
+        },
+        {
+          "text": "stesso:",
+          "start": 37.886,
+          "end": 38.326
+        },
+        {
+          "text": "trova",
+          "start": 38.767,
+          "end": 39.008
+        },
+        {
+          "text": "il",
+          "start": 39.047,
+          "end": 39.108
+        },
+        {
+          "text": "minimo,",
+          "start": 39.147,
+          "end": 39.487
+        }
+      ]
+    },
+    {
+      "start": 39.927,
+      "end": 42.707,
+      "text": "unisci, riscrivi la matrice con una riga in meno.",
+      "words": [
+        {
+          "text": "unisci,",
+          "start": 39.927,
+          "end": 40.408
+        },
+        {
+          "text": "riscrivi",
+          "start": 40.767,
+          "end": 41.207
+        },
+        {
+          "text": "la",
+          "start": 41.247,
+          "end": 41.307
+        },
+        {
+          "text": "matrice",
+          "start": 41.348,
+          "end": 41.747
+        },
+        {
+          "text": "con",
+          "start": 41.807,
+          "end": 41.948
+        },
+        {
+          "text": "una",
+          "start": 41.987,
+          "end": 42.108
+        },
+        {
+          "text": "riga",
+          "start": 42.168,
+          "end": 42.328
+        },
+        {
+          "text": "in",
+          "start": 42.388,
+          "end": 42.428
+        },
+        {
+          "text": "meno.",
+          "start": 42.487,
+          "end": 42.707
+        }
+      ]
+    },
+    {
+      "start": 43.267,
+      "end": 45.468,
+      "text": "In caso di pareggio, dichiara quale scegli.",
+      "words": [
+        {
+          "text": "In",
+          "start": 43.267,
+          "end": 43.348
+        },
+        {
+          "text": "caso",
+          "start": 43.388,
+          "end": 43.587
+        },
+        {
+          "text": "di",
+          "start": 43.628,
+          "end": 43.688
+        },
+        {
+          "text": "pareggio,",
+          "start": 43.707,
+          "end": 44.108
+        },
+        {
+          "text": "dichiara",
+          "start": 44.348,
+          "end": 44.788
+        },
+        {
+          "text": "quale",
+          "start": 44.848,
+          "end": 45.047
+        },
+        {
+          "text": "scegli.",
+          "start": 45.087,
+          "end": 45.468
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "duration": 40.201,
+  "segments": [
+    {
+      "start": 0.755,
+      "end": 3.975,
+      "text": "Adesso i numeri: è un esempio che il corso ripete due volte,",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 0.755,
+          "end": 1.075
+        },
+        {
+          "text": "i",
+          "start": 1.135,
+          "end": 1.175
+        },
+        {
+          "text": "numeri:",
+          "start": 1.215,
+          "end": 1.515
+        },
+        {
+          "text": "è",
+          "start": 2.175,
+          "end": 2.215
+        },
+        {
+          "text": "un",
+          "start": 2.255,
+          "end": 2.315
+        },
+        {
+          "text": "esempio",
+          "start": 2.335,
+          "end": 2.695
+        },
+        {
+          "text": "che",
+          "start": 2.755,
+          "end": 2.815
+        },
+        {
+          "text": "il",
+          "start": 2.855,
+          "end": 2.915
+        },
+        {
+          "text": "corso",
+          "start": 2.955,
+          "end": 3.235
+        },
+        {
+          "text": "ripete",
+          "start": 3.275,
+          "end": 3.535
+        },
+        {
+          "text": "due",
+          "start": 3.575,
+          "end": 3.675
+        },
+        {
+          "text": "volte,",
+          "start": 3.695,
+          "end": 3.975
+        }
+      ]
+    },
+    {
+      "start": 4.015,
+      "end": 5.516,
+      "text": "quindi va saputo fare.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 4.015,
+          "end": 4.235
+        },
+        {
+          "text": "va",
+          "start": 4.836,
+          "end": 4.916
+        },
+        {
+          "text": "saputo",
+          "start": 4.976,
+          "end": 5.236
+        },
+        {
+          "text": "fare.",
+          "start": 5.276,
+          "end": 5.516
+        }
+      ]
+    },
+    {
+      "start": 6.676,
+      "end": 8.956,
+      "text": "Due ingressi, zero nove e zero sei,",
+      "words": [
+        {
+          "text": "Due",
+          "start": 6.676,
+          "end": 6.816
+        },
+        {
+          "text": "ingressi,",
+          "start": 6.856,
+          "end": 7.356
+        },
+        {
+          "text": "zero",
+          "start": 7.796,
+          "end": 7.976
+        },
+        {
+          "text": "nove",
+          "start": 8.036,
+          "end": 8.256
+        },
+        {
+          "text": "e",
+          "start": 8.476,
+          "end": 8.516
+        },
+        {
+          "text": "zero",
+          "start": 8.576,
+          "end": 8.736
+        },
+        {
+          "text": "sei,",
+          "start": 8.776,
+          "end": 8.956
+        }
+      ]
+    },
+    {
+      "start": 9.576,
+      "end": 14.577,
+      "text": "due neuroni nascosti, uno di uscita, e due nodi di bias che valgono sempre uno.",
+      "words": [
+        {
+          "text": "due",
+          "start": 9.576,
+          "end": 9.736
+        },
+        {
+          "text": "neuroni",
+          "start": 9.816,
+          "end": 10.136
+        },
+        {
+          "text": "nascosti,",
+          "start": 10.176,
+          "end": 10.696
+        },
+        {
+          "text": "uno",
+          "start": 10.957,
+          "end": 11.117
+        },
+        {
+          "text": "di",
+          "start": 11.177,
+          "end": 11.217
+        },
+        {
+          "text": "uscita,",
+          "start": 11.277,
+          "end": 11.737
+        },
+        {
+          "text": "e",
+          "start": 12.217,
+          "end": 12.257
+        },
+        {
+          "text": "due",
+          "start": 12.337,
+          "end": 12.497
+        },
+        {
+          "text": "nodi",
+          "start": 12.537,
+          "end": 12.717
+        },
+        {
+          "text": "di",
+          "start": 12.757,
+          "end": 12.817
+        },
+        {
+          "text": "bias",
+          "start": 12.897,
+          "end": 13.337
+        },
+        {
+          "text": "che",
+          "start": 13.537,
+          "end": 13.617
+        },
+        {
+          "text": "valgono",
+          "start": 13.637,
+          "end": 13.937
+        },
+        {
+          "text": "sempre",
+          "start": 14.037,
+          "end": 14.337
+        },
+        {
+          "text": "uno.",
+          "start": 14.417,
+          "end": 14.577
+        }
+      ]
+    },
+    {
+      "start": 15.437,
+      "end": 18.118,
+      "text": "Tutti i pesi sono un mezzo, e la risposta giusta è zero.",
+      "words": [
+        {
+          "text": "Tutti",
+          "start": 15.437,
+          "end": 15.677
+        },
+        {
+          "text": "i",
+          "start": 15.717,
+          "end": 15.757
+        },
+        {
+          "text": "pesi",
+          "start": 15.757,
+          "end": 15.957
+        },
+        {
+          "text": "sono",
+          "start": 15.997,
+          "end": 16.137
+        },
+        {
+          "text": "un",
+          "start": 16.177,
+          "end": 16.217
+        },
+        {
+          "text": "mezzo,",
+          "start": 16.257,
+          "end": 16.537
+        },
+        {
+          "text": "e",
+          "start": 16.977,
+          "end": 17.017
+        },
+        {
+          "text": "la",
+          "start": 17.077,
+          "end": 17.137
+        },
+        {
+          "text": "risposta",
+          "start": 17.177,
+          "end": 17.498
+        },
+        {
+          "text": "giusta",
+          "start": 17.538,
+          "end": 17.758
+        },
+        {
+          "text": "è",
+          "start": 17.798,
+          "end": 17.838
+        },
+        {
+          "text": "zero.",
+          "start": 17.878,
+          "end": 18.118
+        }
+      ]
+    },
+    {
+      "start": 18.958,
+      "end": 19.778,
+      "text": "Passo in avanti.",
+      "words": [
+        {
+          "text": "Passo",
+          "start": 18.958,
+          "end": 19.258
+        },
+        {
+          "text": "in",
+          "start": 19.318,
+          "end": 19.378
+        },
+        {
+          "text": "avanti.",
+          "start": 19.398,
+          "end": 19.778
+        }
+      ]
+    },
+    {
+      "start": 20.938,
+      "end": 23.298,
+      "text": "Il neurone quattro riceve uno e venticinque.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 20.938,
+          "end": 21.018
+        },
+        {
+          "text": "neurone",
+          "start": 21.078,
+          "end": 21.378
+        },
+        {
+          "text": "quattro",
+          "start": 21.438,
+          "end": 21.818
+        },
+        {
+          "text": "riceve",
+          "start": 21.858,
+          "end": 22.178
+        },
+        {
+          "text": "uno",
+          "start": 22.358,
+          "end": 22.518
+        },
+        {
+          "text": "e",
+          "start": 22.538,
+          "end": 22.578
+        },
+        {
+          "text": "venticinque.",
+          "start": 22.638,
+          "end": 23.298
+        }
+      ]
+    },
+    {
+      "start": 23.919,
+      "end": 26.539,
+      "text": "La sigmoide lo porta a zero settecentosettantasette.",
+      "words": [
+        {
+          "text": "La",
+          "start": 23.919,
+          "end": 23.979
+        },
+        {
+          "text": "sigmoide",
+          "start": 24.019,
+          "end": 24.459
+        },
+        {
+          "text": "lo",
+          "start": 24.499,
+          "end": 24.559
+        },
+        {
+          "text": "porta",
+          "start": 24.599,
+          "end": 24.879
+        },
+        {
+          "text": "a",
+          "start": 24.939,
+          "end": 24.979
+        },
+        {
+          "text": "zero",
+          "start": 25.079,
+          "end": 25.299
+        },
+        {
+          "text": "settecentosettantasette.",
+          "start": 25.359,
+          "end": 26.539
+        }
+      ]
+    },
+    {
+      "start": 27.219,
+      "end": 29.039,
+      "text": "Il cinque è identico, perché ha gli stessi pesi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 27.219,
+          "end": 27.299
+        },
+        {
+          "text": "cinque",
+          "start": 27.339,
+          "end": 27.619
+        },
+        {
+          "text": "è",
+          "start": 27.639,
+          "end": 27.679
+        },
+        {
+          "text": "identico,",
+          "start": 27.659,
+          "end": 28.079
+        },
+        {
+          "text": "perché",
+          "start": 28.119,
+          "end": 28.319
+        },
+        {
+          "text": "ha",
+          "start": 28.339,
+          "end": 28.379
+        },
+        {
+          "text": "gli",
+          "start": 28.379,
+          "end": 28.499
+        },
+        {
+          "text": "stessi",
+          "start": 28.519,
+          "end": 28.759
+        },
+        {
+          "text": "pesi.",
+          "start": 28.799,
+          "end": 29.039
+        }
+      ]
+    },
+    {
+      "start": 29.879,
+      "end": 34.24,
+      "text": "Il sette riceve uno virgola ventotto, e risponde zero settantotto.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 29.879,
+          "end": 29.979
+        },
+        {
+          "text": "sette",
+          "start": 30.099,
+          "end": 30.56
+        },
+        {
+          "text": "riceve",
+          "start": 30.9,
+          "end": 31.18
+        },
+        {
+          "text": "uno",
+          "start": 31.36,
+          "end": 31.52
+        },
+        {
+          "text": "virgola",
+          "start": 31.54,
+          "end": 31.82
+        },
+        {
+          "text": "ventotto,",
+          "start": 31.86,
+          "end": 32.32
+        },
+        {
+          "text": "e",
+          "start": 32.7,
+          "end": 32.74
+        },
+        {
+          "text": "risponde",
+          "start": 32.76,
+          "end": 33.22
+        },
+        {
+          "text": "zero",
+          "start": 33.42,
+          "end": 33.6
+        },
+        {
+          "text": "settantotto.",
+          "start": 33.66,
+          "end": 34.24
+        }
+      ]
+    },
+    {
+      "start": 35.08,
+      "end": 35.84,
+      "text": "Doveva dire zero.",
+      "words": [
+        {
+          "text": "Doveva",
+          "start": 35.08,
+          "end": 35.32
+        },
+        {
+          "text": "dire",
+          "start": 35.36,
+          "end": 35.54
+        },
+        {
+          "text": "zero.",
+          "start": 35.62,
+          "end": 35.84
+        }
+      ]
+    },
+    {
+      "start": 36.761,
+      "end": 39.701,
+      "text": "C'è molto da correggere, e l'uscita deve scendere.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 36.761,
+          "end": 36.841
+        },
+        {
+          "text": "molto",
+          "start": 36.901,
+          "end": 37.181
+        },
+        {
+          "text": "da",
+          "start": 37.221,
+          "end": 37.281
+        },
+        {
+          "text": "correggere,",
+          "start": 37.321,
+          "end": 37.821
+        },
+        {
+          "text": "e",
+          "start": 38.261,
+          "end": 38.301
+        },
+        {
+          "text": "l'uscita",
+          "start": 38.361,
+          "end": 38.821
+        },
+        {
+          "text": "deve",
+          "start": 39.101,
+          "end": 39.301
+        },
+        {
+          "text": "scendere.",
+          "start": 39.301,
+          "end": 39.701
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,743 @@
+{
+  "duration": 46.784,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.62,
+      "text": "SAX fa un passo in più, e trasforma i numeri in lettere.",
+      "words": [
+        {
+          "text": "SAX",
+          "start": 0.08,
+          "end": 0.36
+        },
+        {
+          "text": "fa",
+          "start": 0.7,
+          "end": 0.78
+        },
+        {
+          "text": "un",
+          "start": 0.88,
+          "end": 0.96
+        },
+        {
+          "text": "passo",
+          "start": 1.0,
+          "end": 1.22
+        },
+        {
+          "text": "in",
+          "start": 1.26,
+          "end": 1.32
+        },
+        {
+          "text": "più,",
+          "start": 1.34,
+          "end": 1.46
+        },
+        {
+          "text": "e",
+          "start": 1.88,
+          "end": 1.92
+        },
+        {
+          "text": "trasforma",
+          "start": 2.0,
+          "end": 2.44
+        },
+        {
+          "text": "i",
+          "start": 2.5,
+          "end": 2.54
+        },
+        {
+          "text": "numeri",
+          "start": 2.58,
+          "end": 2.94
+        },
+        {
+          "text": "in",
+          "start": 3.1,
+          "end": 3.18
+        },
+        {
+          "text": "lettere.",
+          "start": 3.24,
+          "end": 3.62
+        }
+      ]
+    },
+    {
+      "start": 4.26,
+      "end": 9.121,
+      "text": "Normalizzi la serie, fai la PAA, e poi guardi in quale fascia cade ogni media.",
+      "words": [
+        {
+          "text": "Normalizzi",
+          "start": 4.26,
+          "end": 4.76
+        },
+        {
+          "text": "la",
+          "start": 4.82,
+          "end": 4.88
+        },
+        {
+          "text": "serie,",
+          "start": 4.94,
+          "end": 5.32
+        },
+        {
+          "text": "fai",
+          "start": 5.54,
+          "end": 5.7
+        },
+        {
+          "text": "la",
+          "start": 5.76,
+          "end": 5.82
+        },
+        {
+          "text": "PAA,",
+          "start": 5.92,
+          "end": 6.401
+        },
+        {
+          "text": "e",
+          "start": 6.921,
+          "end": 6.961
+        },
+        {
+          "text": "poi",
+          "start": 7.001,
+          "end": 7.121
+        },
+        {
+          "text": "guardi",
+          "start": 7.161,
+          "end": 7.481
+        },
+        {
+          "text": "in",
+          "start": 7.541,
+          "end": 7.601
+        },
+        {
+          "text": "quale",
+          "start": 7.661,
+          "end": 7.881
+        },
+        {
+          "text": "fascia",
+          "start": 7.921,
+          "end": 8.281
+        },
+        {
+          "text": "cade",
+          "start": 8.341,
+          "end": 8.521
+        },
+        {
+          "text": "ogni",
+          "start": 8.601,
+          "end": 8.761
+        },
+        {
+          "text": "media.",
+          "start": 8.841,
+          "end": 9.121
+        }
+      ]
+    },
+    {
+      "start": 9.781,
+      "end": 11.341,
+      "text": "Le fasce non sono larghe uguali.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 9.781,
+          "end": 9.841
+        },
+        {
+          "text": "fasce",
+          "start": 9.881,
+          "end": 10.141
+        },
+        {
+          "text": "non",
+          "start": 10.201,
+          "end": 10.321
+        },
+        {
+          "text": "sono",
+          "start": 10.361,
+          "end": 10.581
+        },
+        {
+          "text": "larghe",
+          "start": 10.621,
+          "end": 10.861
+        },
+        {
+          "text": "uguali.",
+          "start": 10.921,
+          "end": 11.341
+        }
+      ]
+    },
+    {
+      "start": 11.641,
+      "end": 14.481,
+      "text": "Una serie normalizzata segue più o meno una gaussiana,",
+      "words": [
+        {
+          "text": "Una",
+          "start": 11.641,
+          "end": 11.761
+        },
+        {
+          "text": "serie",
+          "start": 11.821,
+          "end": 12.021
+        },
+        {
+          "text": "normalizzata",
+          "start": 12.081,
+          "end": 12.781
+        },
+        {
+          "text": "segue",
+          "start": 12.841,
+          "end": 13.081
+        },
+        {
+          "text": "più",
+          "start": 13.181,
+          "end": 13.341
+        },
+        {
+          "text": "o",
+          "start": 13.461,
+          "end": 13.501
+        },
+        {
+          "text": "meno",
+          "start": 13.561,
+          "end": 13.761
+        },
+        {
+          "text": "una",
+          "start": 13.801,
+          "end": 13.901
+        },
+        {
+          "text": "gaussiana,",
+          "start": 13.961,
+          "end": 14.481
+        }
+      ]
+    },
+    {
+      "start": 14.941,
+      "end": 17.441,
+      "text": "e la si taglia in regioni di uguale probabilità.",
+      "words": [
+        {
+          "text": "e",
+          "start": 14.941,
+          "end": 14.981
+        },
+        {
+          "text": "la",
+          "start": 15.161,
+          "end": 15.241
+        },
+        {
+          "text": "si",
+          "start": 15.321,
+          "end": 15.401
+        },
+        {
+          "text": "taglia",
+          "start": 15.481,
+          "end": 15.821
+        },
+        {
+          "text": "in",
+          "start": 15.881,
+          "end": 15.961
+        },
+        {
+          "text": "regioni",
+          "start": 16.021,
+          "end": 16.381
+        },
+        {
+          "text": "di",
+          "start": 16.441,
+          "end": 16.481
+        },
+        {
+          "text": "uguale",
+          "start": 16.541,
+          "end": 16.861
+        },
+        {
+          "text": "probabilità.",
+          "start": 16.901,
+          "end": 17.441
+        }
+      ]
+    },
+    {
+      "start": 18.021,
+      "end": 20.362,
+      "text": "Così ogni lettera ha la stessa possibilità di uscire.",
+      "words": [
+        {
+          "text": "Così",
+          "start": 18.021,
+          "end": 18.202
+        },
+        {
+          "text": "ogni",
+          "start": 18.362,
+          "end": 18.522
+        },
+        {
+          "text": "lettera",
+          "start": 18.582,
+          "end": 18.882
+        },
+        {
+          "text": "ha",
+          "start": 18.902,
+          "end": 18.942
+        },
+        {
+          "text": "la",
+          "start": 19.002,
+          "end": 19.062
+        },
+        {
+          "text": "stessa",
+          "start": 19.082,
+          "end": 19.382
+        },
+        {
+          "text": "possibilità",
+          "start": 19.422,
+          "end": 19.902
+        },
+        {
+          "text": "di",
+          "start": 19.942,
+          "end": 20.002
+        },
+        {
+          "text": "uscire.",
+          "start": 20.042,
+          "end": 20.362
+        }
+      ]
+    },
+    {
+      "start": 21.062,
+      "end": 25.082,
+      "text": "Se la b fosse molto più probabile, la parola con tre b sarebbe frequente per",
+      "words": [
+        {
+          "text": "Se",
+          "start": 21.062,
+          "end": 21.122
+        },
+        {
+          "text": "la",
+          "start": 21.182,
+          "end": 21.242
+        },
+        {
+          "text": "b",
+          "start": 21.282,
+          "end": 21.322
+        },
+        {
+          "text": "fosse",
+          "start": 21.502,
+          "end": 21.742
+        },
+        {
+          "text": "molto",
+          "start": 21.842,
+          "end": 22.082
+        },
+        {
+          "text": "più",
+          "start": 22.122,
+          "end": 22.202
+        },
+        {
+          "text": "probabile,",
+          "start": 22.242,
+          "end": 22.782
+        },
+        {
+          "text": "la",
+          "start": 22.962,
+          "end": 23.022
+        },
+        {
+          "text": "parola",
+          "start": 23.062,
+          "end": 23.302
+        },
+        {
+          "text": "con",
+          "start": 23.362,
+          "end": 23.502
+        },
+        {
+          "text": "tre",
+          "start": 23.602,
+          "end": 23.782
+        },
+        {
+          "text": "b",
+          "start": 23.902,
+          "end": 23.942
+        },
+        {
+          "text": "sarebbe",
+          "start": 24.082,
+          "end": 24.382
+        },
+        {
+          "text": "frequente",
+          "start": 24.442,
+          "end": 24.922
+        },
+        {
+          "text": "per",
+          "start": 24.962,
+          "end": 25.082
+        }
+      ]
+    },
+    {
+      "start": 25.122,
+      "end": 26.602,
+      "text": "colpa nostra, non dei dati.",
+      "words": [
+        {
+          "text": "colpa",
+          "start": 25.122,
+          "end": 25.362
+        },
+        {
+          "text": "nostra,",
+          "start": 25.402,
+          "end": 25.742
+        },
+        {
+          "text": "non",
+          "start": 26.042,
+          "end": 26.162
+        },
+        {
+          "text": "dei",
+          "start": 26.202,
+          "end": 26.322
+        },
+        {
+          "text": "dati.",
+          "start": 26.342,
+          "end": 26.602
+        }
+      ]
+    },
+    {
+      "start": 27.622,
+      "end": 31.783,
+      "text": "Con tre lettere, le soglie sono meno zero quarantatré e più zero quarantatré.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 27.622,
+          "end": 27.742
+        },
+        {
+          "text": "tre",
+          "start": 27.782,
+          "end": 27.902
+        },
+        {
+          "text": "lettere,",
+          "start": 27.962,
+          "end": 28.282
+        },
+        {
+          "text": "le",
+          "start": 28.362,
+          "end": 28.422
+        },
+        {
+          "text": "soglie",
+          "start": 28.462,
+          "end": 28.682
+        },
+        {
+          "text": "sono",
+          "start": 28.742,
+          "end": 28.942
+        },
+        {
+          "text": "meno",
+          "start": 29.202,
+          "end": 29.462
+        },
+        {
+          "text": "zero",
+          "start": 29.582,
+          "end": 29.782
+        },
+        {
+          "text": "quarantatré",
+          "start": 29.822,
+          "end": 30.343
+        },
+        {
+          "text": "e",
+          "start": 30.583,
+          "end": 30.623
+        },
+        {
+          "text": "più",
+          "start": 30.763,
+          "end": 30.923
+        },
+        {
+          "text": "zero",
+          "start": 31.103,
+          "end": 31.303
+        },
+        {
+          "text": "quarantatré.",
+          "start": 31.323,
+          "end": 31.783
+        }
+      ]
+    },
+    {
+      "start": 32.443,
+      "end": 34.583,
+      "text": "La serie di prima diventa: a, a, c, c.",
+      "words": [
+        {
+          "text": "La",
+          "start": 32.443,
+          "end": 32.503
+        },
+        {
+          "text": "serie",
+          "start": 32.543,
+          "end": 32.743
+        },
+        {
+          "text": "di",
+          "start": 32.783,
+          "end": 32.843
+        },
+        {
+          "text": "prima",
+          "start": 32.863,
+          "end": 33.063
+        },
+        {
+          "text": "diventa:",
+          "start": 33.103,
+          "end": 33.443
+        },
+        {
+          "text": "a,",
+          "start": 33.743,
+          "end": 33.783
+        },
+        {
+          "text": "a,",
+          "start": 33.963,
+          "end": 34.003
+        },
+        {
+          "text": "c,",
+          "start": 34.343,
+          "end": 34.383
+        },
+        {
+          "text": "c.",
+          "start": 34.543,
+          "end": 34.583
+        }
+      ]
+    },
+    {
+      "start": 35.243,
+      "end": 36.383,
+      "text": "Bassa e poi alta.",
+      "words": [
+        {
+          "text": "Bassa",
+          "start": 35.243,
+          "end": 35.603
+        },
+        {
+          "text": "e",
+          "start": 35.863,
+          "end": 35.903
+        },
+        {
+          "text": "poi",
+          "start": 35.943,
+          "end": 36.063
+        },
+        {
+          "text": "alta.",
+          "start": 36.143,
+          "end": 36.383
+        }
+      ]
+    },
+    {
+      "start": 37.163,
+      "end": 37.763,
+      "text": "Perché farlo?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 37.163,
+          "end": 37.383
+        },
+        {
+          "text": "farlo?",
+          "start": 37.463,
+          "end": 37.763
+        }
+      ]
+    },
+    {
+      "start": 38.243,
+      "end": 41.043,
+      "text": "Perché adesso puoi usare tutto quello che esiste per le parole:",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 38.243,
+          "end": 38.463
+        },
+        {
+          "text": "adesso",
+          "start": 38.503,
+          "end": 38.803
+        },
+        {
+          "text": "puoi",
+          "start": 38.863,
+          "end": 38.983
+        },
+        {
+          "text": "usare",
+          "start": 39.043,
+          "end": 39.263
+        },
+        {
+          "text": "tutto",
+          "start": 39.403,
+          "end": 39.743
+        },
+        {
+          "text": "quello",
+          "start": 39.803,
+          "end": 40.023
+        },
+        {
+          "text": "che",
+          "start": 40.063,
+          "end": 40.143
+        },
+        {
+          "text": "esiste",
+          "start": 40.163,
+          "end": 40.443
+        },
+        {
+          "text": "per",
+          "start": 40.483,
+          "end": 40.583
+        },
+        {
+          "text": "le",
+          "start": 40.643,
+          "end": 40.703
+        },
+        {
+          "text": "parole:",
+          "start": 40.723,
+          "end": 41.043
+        }
+      ]
+    },
+    {
+      "start": 41.463,
+      "end": 46.284,
+      "text": "hash, ricerca di sottostringhe, regole di associazione, pattern sequenziali.",
+      "words": [
+        {
+          "text": "hash,",
+          "start": 41.463,
+          "end": 41.783
+        },
+        {
+          "text": "ricerca",
+          "start": 42.063,
+          "end": 42.404
+        },
+        {
+          "text": "di",
+          "start": 42.444,
+          "end": 42.504
+        },
+        {
+          "text": "sottostringhe,",
+          "start": 42.564,
+          "end": 43.264
+        },
+        {
+          "text": "regole",
+          "start": 43.724,
+          "end": 44.044
+        },
+        {
+          "text": "di",
+          "start": 44.084,
+          "end": 44.124
+        },
+        {
+          "text": "associazione,",
+          "start": 44.164,
+          "end": 44.884
+        },
+        {
+          "text": "pattern",
+          "start": 45.184,
+          "end": 45.584
+        },
+        {
+          "text": "sequenziali.",
+          "start": 45.704,
+          "end": 46.284
+        }
+      ]
+    }
+  ]
+}

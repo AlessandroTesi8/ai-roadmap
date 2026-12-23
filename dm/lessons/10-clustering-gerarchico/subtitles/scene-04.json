@@ -1,0 +1,695 @@
+{
+  "duration": 46.107,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 2.6,
+      "text": "Rifacciamo gli stessi punti con altre regole.",
+      "words": [
+        {
+          "text": "Rifacciamo",
+          "start": 0.08,
+          "end": 0.58
+        },
+        {
+          "text": "gli",
+          "start": 0.62,
+          "end": 0.78
+        },
+        {
+          "text": "stessi",
+          "start": 0.82,
+          "end": 1.2
+        },
+        {
+          "text": "punti",
+          "start": 1.26,
+          "end": 1.64
+        },
+        {
+          "text": "con",
+          "start": 1.78,
+          "end": 1.92
+        },
+        {
+          "text": "altre",
+          "start": 1.98,
+          "end": 2.2
+        },
+        {
+          "text": "regole.",
+          "start": 2.26,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "start": 3.221,
+      "end": 7.621,
+      "text": "Le prime due unioni sono uguali per tutti: fra punti singoli la distanza è una",
+      "words": [
+        {
+          "text": "Le",
+          "start": 3.221,
+          "end": 3.281
+        },
+        {
+          "text": "prime",
+          "start": 3.321,
+          "end": 3.521
+        },
+        {
+          "text": "due",
+          "start": 3.581,
+          "end": 3.701
+        },
+        {
+          "text": "unioni",
+          "start": 3.781,
+          "end": 4.081
+        },
+        {
+          "text": "sono",
+          "start": 4.221,
+          "end": 4.361
+        },
+        {
+          "text": "uguali",
+          "start": 4.401,
+          "end": 4.621
+        },
+        {
+          "text": "per",
+          "start": 4.661,
+          "end": 4.761
+        },
+        {
+          "text": "tutti:",
+          "start": 4.821,
+          "end": 5.101
+        },
+        {
+          "text": "fra",
+          "start": 5.461,
+          "end": 5.561
+        },
+        {
+          "text": "punti",
+          "start": 5.661,
+          "end": 5.941
+        },
+        {
+          "text": "singoli",
+          "start": 6.001,
+          "end": 6.421
+        },
+        {
+          "text": "la",
+          "start": 6.561,
+          "end": 6.641
+        },
+        {
+          "text": "distanza",
+          "start": 6.681,
+          "end": 7.121
+        },
+        {
+          "text": "è",
+          "start": 7.301,
+          "end": 7.341
+        },
+        {
+          "text": "una",
+          "start": 7.481,
+          "end": 7.621
+        }
+      ]
+    },
+    {
+      "start": 7.681,
+      "end": 7.961,
+      "text": "sola.",
+      "words": [
+        {
+          "text": "sola.",
+          "start": 7.681,
+          "end": 7.961
+        }
+      ]
+    },
+    {
+      "start": 8.941,
+      "end": 10.222,
+      "text": "Alla terza si separano.",
+      "words": [
+        {
+          "text": "Alla",
+          "start": 8.941,
+          "end": 9.101
+        },
+        {
+          "text": "terza",
+          "start": 9.141,
+          "end": 9.441
+        },
+        {
+          "text": "si",
+          "start": 9.641,
+          "end": 9.722
+        },
+        {
+          "text": "separano.",
+          "start": 9.782,
+          "end": 10.222
+        }
+      ]
+    },
+    {
+      "start": 11.042,
+      "end": 15.502,
+      "text": "Con MAX, i gruppi tre-sei e due-cinque distano zero trentanove,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 11.042,
+          "end": 11.202
+        },
+        {
+          "text": "MAX,",
+          "start": 11.282,
+          "end": 11.482
+        },
+        {
+          "text": "i",
+          "start": 11.962,
+          "end": 12.002
+        },
+        {
+          "text": "gruppi",
+          "start": 12.022,
+          "end": 12.322
+        },
+        {
+          "text": "tre-sei",
+          "start": 12.442,
+          "end": 13.062
+        },
+        {
+          "text": "e",
+          "start": 13.222,
+          "end": 13.262
+        },
+        {
+          "text": "due-cinque",
+          "start": 13.342,
+          "end": 13.982
+        },
+        {
+          "text": "distano",
+          "start": 14.262,
+          "end": 14.582
+        },
+        {
+          "text": "zero",
+          "start": 14.702,
+          "end": 14.902
+        },
+        {
+          "text": "trentanove,",
+          "start": 14.942,
+          "end": 15.502
+        }
+      ]
+    },
+    {
+      "start": 15.662,
+      "end": 16.903,
+      "text": "perché conta la coppia peggiore.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 15.662,
+          "end": 15.862
+        },
+        {
+          "text": "conta",
+          "start": 15.902,
+          "end": 16.123
+        },
+        {
+          "text": "la",
+          "start": 16.163,
+          "end": 16.223
+        },
+        {
+          "text": "coppia",
+          "start": 16.263,
+          "end": 16.483
+        },
+        {
+          "text": "peggiore.",
+          "start": 16.523,
+          "end": 16.903
+        }
+      ]
+    },
+    {
+      "start": 17.443,
+      "end": 19.863,
+      "text": "Molto meglio aggiungere il quattro, a zero ventidue.",
+      "words": [
+        {
+          "text": "Molto",
+          "start": 17.443,
+          "end": 17.663
+        },
+        {
+          "text": "meglio",
+          "start": 17.703,
+          "end": 17.903
+        },
+        {
+          "text": "aggiungere",
+          "start": 17.923,
+          "end": 18.263
+        },
+        {
+          "text": "il",
+          "start": 18.283,
+          "end": 18.343
+        },
+        {
+          "text": "quattro,",
+          "start": 18.383,
+          "end": 18.783
+        },
+        {
+          "text": "a",
+          "start": 19.003,
+          "end": 19.043
+        },
+        {
+          "text": "zero",
+          "start": 19.163,
+          "end": 19.343
+        },
+        {
+          "text": "ventidue.",
+          "start": 19.403,
+          "end": 19.863
+        }
+      ]
+    },
+    {
+      "start": 20.703,
+      "end": 24.024,
+      "text": "Poi l'uno va con due e cinque, a zero trentaquattro.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 20.703,
+          "end": 20.863
+        },
+        {
+          "text": "l'uno",
+          "start": 20.963,
+          "end": 21.263
+        },
+        {
+          "text": "va",
+          "start": 21.443,
+          "end": 21.523
+        },
+        {
+          "text": "con",
+          "start": 21.603,
+          "end": 21.763
+        },
+        {
+          "text": "due",
+          "start": 21.883,
+          "end": 22.103
+        },
+        {
+          "text": "e",
+          "start": 22.143,
+          "end": 22.183
+        },
+        {
+          "text": "cinque,",
+          "start": 22.263,
+          "end": 22.744
+        },
+        {
+          "text": "a",
+          "start": 23.004,
+          "end": 23.044
+        },
+        {
+          "text": "zero",
+          "start": 23.124,
+          "end": 23.284
+        },
+        {
+          "text": "trentaquattro.",
+          "start": 23.324,
+          "end": 24.024
+        }
+      ]
+    },
+    {
+      "start": 24.564,
+      "end": 26.164,
+      "text": "E alla fine si chiude a zero trentanove.",
+      "words": [
+        {
+          "text": "E",
+          "start": 24.564,
+          "end": 24.604
+        },
+        {
+          "text": "alla",
+          "start": 24.664,
+          "end": 24.804
+        },
+        {
+          "text": "fine",
+          "start": 24.824,
+          "end": 25.004
+        },
+        {
+          "text": "si",
+          "start": 25.064,
+          "end": 25.124
+        },
+        {
+          "text": "chiude",
+          "start": 25.164,
+          "end": 25.364
+        },
+        {
+          "text": "a",
+          "start": 25.404,
+          "end": 25.444
+        },
+        {
+          "text": "zero",
+          "start": 25.484,
+          "end": 25.644
+        },
+        {
+          "text": "trentanove.",
+          "start": 25.664,
+          "end": 26.164
+        }
+      ]
+    },
+    {
+      "start": 27.024,
+      "end": 29.645,
+      "text": "Con la media, sommi tutte le coppie fra i due gruppi,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 27.024,
+          "end": 27.144
+        },
+        {
+          "text": "la",
+          "start": 27.184,
+          "end": 27.244
+        },
+        {
+          "text": "media,",
+          "start": 27.284,
+          "end": 27.624
+        },
+        {
+          "text": "sommi",
+          "start": 27.824,
+          "end": 28.024
+        },
+        {
+          "text": "tutte",
+          "start": 28.144,
+          "end": 28.464
+        },
+        {
+          "text": "le",
+          "start": 28.504,
+          "end": 28.584
+        },
+        {
+          "text": "coppie",
+          "start": 28.624,
+          "end": 28.964
+        },
+        {
+          "text": "fra",
+          "start": 29.004,
+          "end": 29.085
+        },
+        {
+          "text": "i",
+          "start": 29.145,
+          "end": 29.185
+        },
+        {
+          "text": "due",
+          "start": 29.185,
+          "end": 29.285
+        },
+        {
+          "text": "gruppi,",
+          "start": 29.325,
+          "end": 29.645
+        }
+      ]
+    },
+    {
+      "start": 29.785,
+      "end": 32.205,
+      "text": "e dividi per quante sono: tre per due, sei.",
+      "words": [
+        {
+          "text": "e",
+          "start": 29.785,
+          "end": 29.825
+        },
+        {
+          "text": "dividi",
+          "start": 29.865,
+          "end": 30.165
+        },
+        {
+          "text": "per",
+          "start": 30.265,
+          "end": 30.385
+        },
+        {
+          "text": "quante",
+          "start": 30.425,
+          "end": 30.705
+        },
+        {
+          "text": "sono:",
+          "start": 30.745,
+          "end": 31.025
+        },
+        {
+          "text": "tre",
+          "start": 31.405,
+          "end": 31.525
+        },
+        {
+          "text": "per",
+          "start": 31.565,
+          "end": 31.685
+        },
+        {
+          "text": "due,",
+          "start": 31.745,
+          "end": 31.885
+        },
+        {
+          "text": "sei.",
+          "start": 31.965,
+          "end": 32.205
+        }
+      ]
+    },
+    {
+      "start": 32.945,
+      "end": 33.665,
+      "text": "Zero ventisei.",
+      "words": [
+        {
+          "text": "Zero",
+          "start": 32.945,
+          "end": 33.145
+        },
+        {
+          "text": "ventisei.",
+          "start": 33.185,
+          "end": 33.665
+        }
+      ]
+    },
+    {
+      "start": 34.905,
+      "end": 38.286,
+      "text": "Nella figura delle slide l'average unisce prima l'uno:",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 34.905,
+          "end": 35.125
+        },
+        {
+          "text": "figura",
+          "start": 35.205,
+          "end": 35.486
+        },
+        {
+          "text": "delle",
+          "start": 35.526,
+          "end": 35.706
+        },
+        {
+          "text": "slide",
+          "start": 35.766,
+          "end": 36.266
+        },
+        {
+          "text": "l'average",
+          "start": 36.466,
+          "end": 37.046
+        },
+        {
+          "text": "unisce",
+          "start": 37.146,
+          "end": 37.466
+        },
+        {
+          "text": "prima",
+          "start": 37.566,
+          "end": 37.906
+        },
+        {
+          "text": "l'uno:",
+          "start": 38.006,
+          "end": 38.286
+        }
+      ]
+    },
+    {
+      "start": 38.906,
+      "end": 42.007,
+      "text": "con questa matrice arrotondata i conti danno l'ordine della tabella.",
+      "words": [
+        {
+          "text": "con",
+          "start": 38.906,
+          "end": 39.006
+        },
+        {
+          "text": "questa",
+          "start": 39.026,
+          "end": 39.226
+        },
+        {
+          "text": "matrice",
+          "start": 39.266,
+          "end": 39.606
+        },
+        {
+          "text": "arrotondata",
+          "start": 39.646,
+          "end": 40.266
+        },
+        {
+          "text": "i",
+          "start": 40.386,
+          "end": 40.426
+        },
+        {
+          "text": "conti",
+          "start": 40.486,
+          "end": 40.726
+        },
+        {
+          "text": "danno",
+          "start": 40.786,
+          "end": 40.986
+        },
+        {
+          "text": "l'ordine",
+          "start": 41.026,
+          "end": 41.326
+        },
+        {
+          "text": "della",
+          "start": 41.366,
+          "end": 41.526
+        },
+        {
+          "text": "tabella.",
+          "start": 41.566,
+          "end": 42.007
+        }
+      ]
+    },
+    {
+      "start": 42.367,
+      "end": 45.607,
+      "text": "All'esame conta il procedimento, quindi scrivi sempre i numeri.",
+      "words": [
+        {
+          "text": "All'esame",
+          "start": 42.367,
+          "end": 42.727
+        },
+        {
+          "text": "conta",
+          "start": 42.827,
+          "end": 43.047
+        },
+        {
+          "text": "il",
+          "start": 43.087,
+          "end": 43.147
+        },
+        {
+          "text": "procedimento,",
+          "start": 43.167,
+          "end": 43.867
+        },
+        {
+          "text": "quindi",
+          "start": 44.167,
+          "end": 44.367
+        },
+        {
+          "text": "scrivi",
+          "start": 44.487,
+          "end": 44.827
+        },
+        {
+          "text": "sempre",
+          "start": 44.907,
+          "end": 45.227
+        },
+        {
+          "text": "i",
+          "start": 45.267,
+          "end": 45.307
+        },
+        {
+          "text": "numeri.",
+          "start": 45.307,
+          "end": 45.607
+        }
+      ]
+    }
+  ]
+}

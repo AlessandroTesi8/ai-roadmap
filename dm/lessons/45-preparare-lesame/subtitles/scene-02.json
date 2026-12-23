@@ -1,0 +1,727 @@
+{
+  "duration": 49.926,
+  "segments": [
+    {
+      "start": 0.882,
+      "end": 2.802,
+      "text": "Primo esercizio, dai fogli di dicembre.",
+      "words": [
+        {
+          "text": "Primo",
+          "start": 0.882,
+          "end": 1.062
+        },
+        {
+          "text": "esercizio,",
+          "start": 1.102,
+          "end": 1.622
+        },
+        {
+          "text": "dai",
+          "start": 1.882,
+          "end": 2.002
+        },
+        {
+          "text": "fogli",
+          "start": 2.042,
+          "end": 2.262
+        },
+        {
+          "text": "di",
+          "start": 2.302,
+          "end": 2.342
+        },
+        {
+          "text": "dicembre.",
+          "start": 2.382,
+          "end": 2.802
+        }
+      ]
+    },
+    {
+      "start": 3.522,
+      "end": 4.182,
+      "text": "Cinque scontrini.",
+      "words": [
+        {
+          "text": "Cinque",
+          "start": 3.522,
+          "end": 3.762
+        },
+        {
+          "text": "scontrini.",
+          "start": 3.782,
+          "end": 4.182
+        }
+      ]
+    },
+    {
+      "start": 5.042,
+      "end": 6.842,
+      "text": "Il quaranta per cento di cinque fa due.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 5.042,
+          "end": 5.142
+        },
+        {
+          "text": "quaranta",
+          "start": 5.182,
+          "end": 5.482
+        },
+        {
+          "text": "per",
+          "start": 5.502,
+          "end": 5.602
+        },
+        {
+          "text": "cento",
+          "start": 5.642,
+          "end": 5.822
+        },
+        {
+          "text": "di",
+          "start": 5.862,
+          "end": 5.922
+        },
+        {
+          "text": "cinque",
+          "start": 5.962,
+          "end": 6.322
+        },
+        {
+          "text": "fa",
+          "start": 6.542,
+          "end": 6.622
+        },
+        {
+          "text": "due.",
+          "start": 6.682,
+          "end": 6.842
+        }
+      ]
+    },
+    {
+      "start": 7.623,
+      "end": 9.663,
+      "text": "Conta i singoli: tutti frequenti.",
+      "words": [
+        {
+          "text": "Conta",
+          "start": 7.623,
+          "end": 7.843
+        },
+        {
+          "text": "i",
+          "start": 7.883,
+          "end": 7.923
+        },
+        {
+          "text": "singoli:",
+          "start": 7.963,
+          "end": 8.343
+        },
+        {
+          "text": "tutti",
+          "start": 9.003,
+          "end": 9.183
+        },
+        {
+          "text": "frequenti.",
+          "start": 9.223,
+          "end": 9.663
+        }
+      ]
+    },
+    {
+      "start": 10.383,
+      "end": 12.183,
+      "text": "Conta le coppie: due cadono.",
+      "words": [
+        {
+          "text": "Conta",
+          "start": 10.383,
+          "end": 10.603
+        },
+        {
+          "text": "le",
+          "start": 10.623,
+          "end": 10.683
+        },
+        {
+          "text": "coppie:",
+          "start": 10.703,
+          "end": 11.043
+        },
+        {
+          "text": "due",
+          "start": 11.643,
+          "end": 11.803
+        },
+        {
+          "text": "cadono.",
+          "start": 11.843,
+          "end": 12.183
+        }
+      ]
+    },
+    {
+      "start": 12.983,
+      "end": 15.143,
+      "text": "Una sola terna ha tutte le coppie frequenti:",
+      "words": [
+        {
+          "text": "Una",
+          "start": 12.983,
+          "end": 13.123
+        },
+        {
+          "text": "sola",
+          "start": 13.203,
+          "end": 13.383
+        },
+        {
+          "text": "terna",
+          "start": 13.423,
+          "end": 13.703
+        },
+        {
+          "text": "ha",
+          "start": 13.843,
+          "end": 13.903
+        },
+        {
+          "text": "tutte",
+          "start": 14.043,
+          "end": 14.303
+        },
+        {
+          "text": "le",
+          "start": 14.343,
+          "end": 14.403
+        },
+        {
+          "text": "coppie",
+          "start": 14.423,
+          "end": 14.663
+        },
+        {
+          "text": "frequenti:",
+          "start": 14.683,
+          "end": 15.143
+        }
+      ]
+    },
+    {
+      "start": 15.803,
+      "end": 17.423,
+      "text": "pane, latte, burro.",
+      "words": [
+        {
+          "text": "pane,",
+          "start": 15.803,
+          "end": 16.063
+        },
+        {
+          "text": "latte,",
+          "start": 16.443,
+          "end": 16.783
+        },
+        {
+          "text": "burro.",
+          "start": 17.183,
+          "end": 17.423
+        }
+      ]
+    },
+    {
+      "start": 18.183,
+      "end": 19.243,
+      "text": "Supporto due, va bene.",
+      "words": [
+        {
+          "text": "Supporto",
+          "start": 18.183,
+          "end": 18.523
+        },
+        {
+          "text": "due,",
+          "start": 18.563,
+          "end": 18.703
+        },
+        {
+          "text": "va",
+          "start": 18.943,
+          "end": 18.983
+        },
+        {
+          "text": "bene.",
+          "start": 19.043,
+          "end": 19.243
+        }
+      ]
+    },
+    {
+      "start": 20.224,
+      "end": 20.764,
+      "text": "Poi le regole.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 20.224,
+          "end": 20.344
+        },
+        {
+          "text": "le",
+          "start": 20.384,
+          "end": 20.444
+        },
+        {
+          "text": "regole.",
+          "start": 20.504,
+          "end": 20.764
+        }
+      ]
+    },
+    {
+      "start": 21.424,
+      "end": 22.504,
+      "text": "Fra pane, latte e burro,",
+      "words": [
+        {
+          "text": "Fra",
+          "start": 21.424,
+          "end": 21.524
+        },
+        {
+          "text": "pane,",
+          "start": 21.604,
+          "end": 21.844
+        },
+        {
+          "text": "latte",
+          "start": 21.904,
+          "end": 22.144
+        },
+        {
+          "text": "e",
+          "start": 22.164,
+          "end": 22.204
+        },
+        {
+          "text": "burro,",
+          "start": 22.204,
+          "end": 22.504
+        }
+      ]
+    },
+    {
+      "start": 23.184,
+      "end": 25.144,
+      "text": "tre su quattro: settantacinque.",
+      "words": [
+        {
+          "text": "tre",
+          "start": 23.184,
+          "end": 23.304
+        },
+        {
+          "text": "su",
+          "start": 23.384,
+          "end": 23.444
+        },
+        {
+          "text": "quattro:",
+          "start": 23.504,
+          "end": 23.904
+        },
+        {
+          "text": "settantacinque.",
+          "start": 24.424,
+          "end": 25.144
+        }
+      ]
+    },
+    {
+      "start": 26.044,
+      "end": 28.244,
+      "text": "Chi compra uova compra sempre latte.",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 26.044,
+          "end": 26.124
+        },
+        {
+          "text": "compra",
+          "start": 26.184,
+          "end": 26.464
+        },
+        {
+          "text": "uova",
+          "start": 26.564,
+          "end": 26.884
+        },
+        {
+          "text": "compra",
+          "start": 27.044,
+          "end": 27.384
+        },
+        {
+          "text": "sempre",
+          "start": 27.524,
+          "end": 27.864
+        },
+        {
+          "text": "latte.",
+          "start": 27.924,
+          "end": 28.244
+        }
+      ]
+    },
+    {
+      "start": 28.864,
+      "end": 29.744,
+      "text": "Ma non il contrario:",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 28.864,
+          "end": 28.924
+        },
+        {
+          "text": "non",
+          "start": 28.984,
+          "end": 29.104
+        },
+        {
+          "text": "il",
+          "start": 29.144,
+          "end": 29.224
+        },
+        {
+          "text": "contrario:",
+          "start": 29.244,
+          "end": 29.744
+        }
+      ]
+    },
+    {
+      "start": 30.324,
+      "end": 30.524,
+      "text": "metà.",
+      "words": [
+        {
+          "text": "metà.",
+          "start": 30.324,
+          "end": 30.524
+        }
+      ]
+    },
+    {
+      "start": 31.484,
+      "end": 32.585,
+      "text": "Con due prodotti a sinistra,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 31.484,
+          "end": 31.605
+        },
+        {
+          "text": "due",
+          "start": 31.625,
+          "end": 31.745
+        },
+        {
+          "text": "prodotti",
+          "start": 31.785,
+          "end": 32.085
+        },
+        {
+          "text": "a",
+          "start": 32.105,
+          "end": 32.145
+        },
+        {
+          "text": "sinistra,",
+          "start": 32.185,
+          "end": 32.585
+        }
+      ]
+    },
+    {
+      "start": 33.185,
+      "end": 34.845,
+      "text": "due su tre: non basta.",
+      "words": [
+        {
+          "text": "due",
+          "start": 33.185,
+          "end": 33.305
+        },
+        {
+          "text": "su",
+          "start": 33.345,
+          "end": 33.425
+        },
+        {
+          "text": "tre:",
+          "start": 33.485,
+          "end": 33.605
+        },
+        {
+          "text": "non",
+          "start": 34.425,
+          "end": 34.545
+        },
+        {
+          "text": "basta.",
+          "start": 34.565,
+          "end": 34.845
+        }
+      ]
+    },
+    {
+      "start": 35.985,
+      "end": 37.465,
+      "text": "E la domanda finale, che è quella furba.",
+      "words": [
+        {
+          "text": "E",
+          "start": 35.985,
+          "end": 36.025
+        },
+        {
+          "text": "la",
+          "start": 36.065,
+          "end": 36.125
+        },
+        {
+          "text": "domanda",
+          "start": 36.165,
+          "end": 36.425
+        },
+        {
+          "text": "finale,",
+          "start": 36.465,
+          "end": 36.785
+        },
+        {
+          "text": "che",
+          "start": 36.805,
+          "end": 36.885
+        },
+        {
+          "text": "è",
+          "start": 36.905,
+          "end": 36.945
+        },
+        {
+          "text": "quella",
+          "start": 36.945,
+          "end": 37.145
+        },
+        {
+          "text": "furba.",
+          "start": 37.165,
+          "end": 37.465
+        }
+      ]
+    },
+    {
+      "start": 38.745,
+      "end": 41.845,
+      "text": "Devo controllare le regole con un prodotto a sinistra e due a destra?",
+      "words": [
+        {
+          "text": "Devo",
+          "start": 38.745,
+          "end": 38.925
+        },
+        {
+          "text": "controllare",
+          "start": 38.965,
+          "end": 39.425
+        },
+        {
+          "text": "le",
+          "start": 39.485,
+          "end": 39.545
+        },
+        {
+          "text": "regole",
+          "start": 39.585,
+          "end": 39.885
+        },
+        {
+          "text": "con",
+          "start": 39.925,
+          "end": 40.045
+        },
+        {
+          "text": "un",
+          "start": 40.065,
+          "end": 40.145
+        },
+        {
+          "text": "prodotto",
+          "start": 40.165,
+          "end": 40.505
+        },
+        {
+          "text": "a",
+          "start": 40.545,
+          "end": 40.585
+        },
+        {
+          "text": "sinistra",
+          "start": 40.625,
+          "end": 41.045
+        },
+        {
+          "text": "e",
+          "start": 41.245,
+          "end": 41.285
+        },
+        {
+          "text": "due",
+          "start": 41.305,
+          "end": 41.425
+        },
+        {
+          "text": "a",
+          "start": 41.465,
+          "end": 41.505
+        },
+        {
+          "text": "destra?",
+          "start": 41.525,
+          "end": 41.845
+        }
+      ]
+    },
+    {
+      "start": 42.625,
+      "end": 42.705,
+      "text": "No.",
+      "words": [
+        {
+          "text": "No.",
+          "start": 42.625,
+          "end": 42.705
+        }
+      ]
+    },
+    {
+      "start": 43.385,
+      "end": 46.386,
+      "text": "Il numeratore è lo stesso, il denominatore può solo crescere.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 43.385,
+          "end": 43.465
+        },
+        {
+          "text": "numeratore",
+          "start": 43.505,
+          "end": 43.926
+        },
+        {
+          "text": "è",
+          "start": 43.946,
+          "end": 43.986
+        },
+        {
+          "text": "lo",
+          "start": 44.006,
+          "end": 44.066
+        },
+        {
+          "text": "stesso,",
+          "start": 44.106,
+          "end": 44.506
+        },
+        {
+          "text": "il",
+          "start": 44.926,
+          "end": 45.006
+        },
+        {
+          "text": "denominatore",
+          "start": 45.046,
+          "end": 45.606
+        },
+        {
+          "text": "può",
+          "start": 45.646,
+          "end": 45.726
+        },
+        {
+          "text": "solo",
+          "start": 45.826,
+          "end": 45.966
+        },
+        {
+          "text": "crescere.",
+          "start": 46.006,
+          "end": 46.386
+        }
+      ]
+    },
+    {
+      "start": 47.046,
+      "end": 49.426,
+      "text": "Scrivi questa frase, e hai dimostrato di aver capito.",
+      "words": [
+        {
+          "text": "Scrivi",
+          "start": 47.046,
+          "end": 47.306
+        },
+        {
+          "text": "questa",
+          "start": 47.346,
+          "end": 47.546
+        },
+        {
+          "text": "frase,",
+          "start": 47.586,
+          "end": 47.906
+        },
+        {
+          "text": "e",
+          "start": 48.306,
+          "end": 48.346
+        },
+        {
+          "text": "hai",
+          "start": 48.366,
+          "end": 48.426
+        },
+        {
+          "text": "dimostrato",
+          "start": 48.466,
+          "end": 48.886
+        },
+        {
+          "text": "di",
+          "start": 48.906,
+          "end": 48.966
+        },
+        {
+          "text": "aver",
+          "start": 48.986,
+          "end": 49.106
+        },
+        {
+          "text": "capito.",
+          "start": 49.146,
+          "end": 49.426
+        }
+      ]
+    }
+  ]
+}

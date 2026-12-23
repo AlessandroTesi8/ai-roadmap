@@ -1,0 +1,425 @@
+{
+  "duration": 27.122,
+  "segments": [
+    {
+      "start": 0.799,
+      "end": 2.439,
+      "text": "Tutte le finestre di lunghezza m.",
+      "words": [
+        {
+          "text": "Tutte",
+          "start": 0.799,
+          "end": 1.019
+        },
+        {
+          "text": "le",
+          "start": 1.059,
+          "end": 1.119
+        },
+        {
+          "text": "finestre",
+          "start": 1.139,
+          "end": 1.559
+        },
+        {
+          "text": "di",
+          "start": 1.679,
+          "end": 1.759
+        },
+        {
+          "text": "lunghezza",
+          "start": 1.799,
+          "end": 2.219
+        },
+        {
+          "text": "m.",
+          "start": 2.399,
+          "end": 2.439
+        }
+      ]
+    },
+    {
+      "start": 2.979,
+      "end": 6.079,
+      "text": "Per ognuna, quanto dista e dove sta il suo sosia.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 2.979,
+          "end": 3.119
+        },
+        {
+          "text": "ognuna,",
+          "start": 3.179,
+          "end": 3.619
+        },
+        {
+          "text": "quanto",
+          "start": 3.919,
+          "end": 4.319
+        },
+        {
+          "text": "dista",
+          "start": 4.359,
+          "end": 4.699
+        },
+        {
+          "text": "e",
+          "start": 4.919,
+          "end": 4.959
+        },
+        {
+          "text": "dove",
+          "start": 5.059,
+          "end": 5.219
+        },
+        {
+          "text": "sta",
+          "start": 5.299,
+          "end": 5.399
+        },
+        {
+          "text": "il",
+          "start": 5.479,
+          "end": 5.539
+        },
+        {
+          "text": "suo",
+          "start": 5.599,
+          "end": 5.699
+        },
+        {
+          "text": "sosia.",
+          "start": 5.759,
+          "end": 6.079
+        }
+      ]
+    },
+    {
+      "start": 6.799,
+      "end": 9.2,
+      "text": "Le valli si ripetono, le montagne sono uniche.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 6.799,
+          "end": 6.86
+        },
+        {
+          "text": "valli",
+          "start": 6.9,
+          "end": 7.12
+        },
+        {
+          "text": "si",
+          "start": 7.16,
+          "end": 7.24
+        },
+        {
+          "text": "ripetono,",
+          "start": 7.28,
+          "end": 7.72
+        },
+        {
+          "text": "le",
+          "start": 8.02,
+          "end": 8.08
+        },
+        {
+          "text": "montagne",
+          "start": 8.12,
+          "end": 8.6
+        },
+        {
+          "text": "sono",
+          "start": 8.66,
+          "end": 8.84
+        },
+        {
+          "text": "uniche.",
+          "start": 8.92,
+          "end": 9.2
+        }
+      ]
+    },
+    {
+      "start": 9.6,
+      "end": 11.28,
+      "text": "Il calcolo è una serie di minimi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 9.6,
+          "end": 9.68
+        },
+        {
+          "text": "calcolo",
+          "start": 9.74,
+          "end": 10.14
+        },
+        {
+          "text": "è",
+          "start": 10.3,
+          "end": 10.34
+        },
+        {
+          "text": "una",
+          "start": 10.4,
+          "end": 10.52
+        },
+        {
+          "text": "serie",
+          "start": 10.6,
+          "end": 10.84
+        },
+        {
+          "text": "di",
+          "start": 10.86,
+          "end": 10.92
+        },
+        {
+          "text": "minimi.",
+          "start": 10.98,
+          "end": 11.28
+        }
+      ]
+    },
+    {
+      "start": 12.0,
+      "end": 15.381,
+      "text": "E c'è un parametro solo da scegliere, la lunghezza della finestra:",
+      "words": [
+        {
+          "text": "E",
+          "start": 12.0,
+          "end": 12.04
+        },
+        {
+          "text": "c'è",
+          "start": 12.14,
+          "end": 12.26
+        },
+        {
+          "text": "un",
+          "start": 12.3,
+          "end": 12.38
+        },
+        {
+          "text": "parametro",
+          "start": 12.42,
+          "end": 12.84
+        },
+        {
+          "text": "solo",
+          "start": 12.92,
+          "end": 13.12
+        },
+        {
+          "text": "da",
+          "start": 13.16,
+          "end": 13.22
+        },
+        {
+          "text": "scegliere,",
+          "start": 13.26,
+          "end": 13.7
+        },
+        {
+          "text": "la",
+          "start": 13.92,
+          "end": 13.98
+        },
+        {
+          "text": "lunghezza",
+          "start": 14.04,
+          "end": 14.6
+        },
+        {
+          "text": "della",
+          "start": 14.68,
+          "end": 14.881
+        },
+        {
+          "text": "finestra:",
+          "start": 14.921,
+          "end": 15.381
+        }
+      ]
+    },
+    {
+      "start": 15.841,
+      "end": 17.261,
+      "text": "una rarità, nel data mining.",
+      "words": [
+        {
+          "text": "una",
+          "start": 15.841,
+          "end": 15.941
+        },
+        {
+          "text": "rarità,",
+          "start": 16.001,
+          "end": 16.281
+        },
+        {
+          "text": "nel",
+          "start": 16.541,
+          "end": 16.661
+        },
+        {
+          "text": "data",
+          "start": 16.701,
+          "end": 16.861
+        },
+        {
+          "text": "mining.",
+          "start": 16.901,
+          "end": 17.261
+        }
+      ]
+    },
+    {
+      "start": 18.381,
+      "end": 19.181,
+      "text": "Salutiamo il tempo.",
+      "words": [
+        {
+          "text": "Salutiamo",
+          "start": 18.381,
+          "end": 18.721
+        },
+        {
+          "text": "il",
+          "start": 18.761,
+          "end": 18.821
+        },
+        {
+          "text": "tempo.",
+          "start": 18.841,
+          "end": 19.181
+        }
+      ]
+    },
+    {
+      "start": 19.661,
+      "end": 22.101,
+      "text": "Nella prossima lezione arriva un altro tipo di dato,",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 19.661,
+          "end": 19.821
+        },
+        {
+          "text": "prossima",
+          "start": 19.821,
+          "end": 20.121
+        },
+        {
+          "text": "lezione",
+          "start": 20.141,
+          "end": 20.501
+        },
+        {
+          "text": "arriva",
+          "start": 20.621,
+          "end": 20.881
+        },
+        {
+          "text": "un",
+          "start": 20.961,
+          "end": 21.041
+        },
+        {
+          "text": "altro",
+          "start": 21.101,
+          "end": 21.401
+        },
+        {
+          "text": "tipo",
+          "start": 21.441,
+          "end": 21.661
+        },
+        {
+          "text": "di",
+          "start": 21.701,
+          "end": 21.761
+        },
+        {
+          "text": "dato,",
+          "start": 21.801,
+          "end": 22.101
+        }
+      ]
+    },
+    {
+      "start": 22.361,
+      "end": 25.502,
+      "text": "dove l'informazione non sta negli oggetti ma nei collegamenti:",
+      "words": [
+        {
+          "text": "dove",
+          "start": 22.361,
+          "end": 22.501
+        },
+        {
+          "text": "l'informazione",
+          "start": 22.521,
+          "end": 23.122
+        },
+        {
+          "text": "non",
+          "start": 23.182,
+          "end": 23.302
+        },
+        {
+          "text": "sta",
+          "start": 23.362,
+          "end": 23.522
+        },
+        {
+          "text": "negli",
+          "start": 23.582,
+          "end": 23.762
+        },
+        {
+          "text": "oggetti",
+          "start": 23.782,
+          "end": 24.222
+        },
+        {
+          "text": "ma",
+          "start": 24.542,
+          "end": 24.602
+        },
+        {
+          "text": "nei",
+          "start": 24.662,
+          "end": 24.782
+        },
+        {
+          "text": "collegamenti:",
+          "start": 24.822,
+          "end": 25.502
+        }
+      ]
+    },
+    {
+      "start": 26.202,
+      "end": 26.622,
+      "text": "le reti.",
+      "words": [
+        {
+          "text": "le",
+          "start": 26.202,
+          "end": 26.302
+        },
+        {
+          "text": "reti.",
+          "start": 26.382,
+          "end": 26.622
+        }
+      ]
+    }
+  ]
+}

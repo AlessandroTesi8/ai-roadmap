@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Classi sbilanciate</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Classi sbilanciate</h1><p>Lezione 38 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Togli e aggiungi punti</h2>
+<p class="lead">Blu: maggioranza. Rosso: minoranza. I punti sbiaditi sono stati tolti, quelli vuoti sono sintetici. Puoi trascinarli.</p>
+<div class="btns"><button id="s1">Esercizio CNN</button><button id="s2">Quaranta contro otto</button></div>
+<div class="btns"><button id="t1">Trova i Tomek link</button><button id="t2">Togli la maggioranza dai link</button><button id="t3">CNN</button><button id="t4">SMOTE: +8 punti</button><button id="t0">Ripristina</button></div>
+<div class="row"><div class="col"><canvas id="scv" width="520" height="400"></canvas></div><div class="col"><div class="calc" id="so"></div></div></div>
+</section>
+</main>
+<script>
+{
+  const EX = [[0, 0, 0], [1, 0, 0], [0, 1, 0], [2, 1, 0], [3, 2, 0], [3, 3, 1], [4, 2, 1]], R = seed(13), BIG = [...Array.from({ length: 40 }, () => [2.2 + gauss(R) * 1, 2.4 + gauss(R) * 0.95, 0]), ...Array.from({ length: 8 }, () => [4 + gauss(R) * 0.65, 3.3 + gauss(R) * 0.65, 1])]; let base = EX, P, L, log, v;
+  const nm = (i) => (base === EX && i < 7 ? "ABCDEFG"[i] : `#${i + 1}`), live = () => P.map((_, i) => i).filter((i) => !P[i].off), near = (i, S) => S.filter((j) => j !== i).reduce((b, j) => (b < 0 || dist(P[i], P[j]) < dist(P[i], P[b]) - 1e-9 ? j : b), -1);
+  const init = (b = base) => { base = b; P = b.map((p) => Object.assign([...p], {})); L = []; log = "Scegli un'operazione."; draw(); };
+  const draw = () => { v = plot($("#scv"), L.map(([a, b]) => ({ pts: [P[a], P[b]], color: "#8a4fd1", w: 5 })), [-0.7, 6, -0.7, 5]); const g = $("#scv").getContext("2d"); P.forEach((p, i) => { g.globalAlpha = p.off ? 0.18 : 1; g.beginPath(); g.arc(v.X(p[0]), v.Y(p[1]), 6.5, 0, 7); g.fillStyle = p.syn ? "#fff" : PAL[p[2]]; g.fill(); g.strokeStyle = PAL[p[2]]; g.lineWidth = 2; g.stroke(); if (base === EX && i < 7) { g.fillStyle = "#1f2328"; g.fillText(nm(i), v.X(p[0]) + 9, v.Y(p[1]) - 8); } g.globalAlpha = 1; }); const A = live(), c = A.filter((i) => P[i][2]).length; $("#so").innerHTML = `maggioranza <b>${A.length - c}</b>, minoranza <b>${c}</b>\n\n${log}`; };
+  const links = () => { const A = live(), n = {}; A.forEach((i) => (n[i] = near(i, A))); L = A.filter((i) => n[n[i]] === i && i < n[i] && P[i][2] !== P[n[i]][2]).map((i) => [i, n[i]]); };
+  click("t1", () => { links(); log = L.length ? `Tomek link: ${L.map(([a, b]) => `(${nm(a)}, ${nm(b)})`).join(" ")}\nvicini reciproci, classi diverse` : "Nessun Tomek link."; draw(); });
+  click("t2", () => { links(); const o = L.map(([a, b]) => (P[a][2] ? b : a)); o.forEach((i) => (P[i].off = 1)); log = o.length ? `Tolti: ${o.map(nm).join(", ")}` : "Niente da togliere."; L = []; draw(); });
+  click("t3", () => { P.forEach((p) => p.off && delete p.off); const A = live(), S = [A.find((i) => !P[i][2]), ...A.filter((i) => P[i][2])], out = [`S iniziale: ${nm(S[0])} + tutta la minoranza`]; for (let ch = true, r = 1; ch && r < 20; r++) { ch = false; A.forEach((i) => { if (S.includes(i)) return; const j = near(i, [...S].sort((a, b) => a - b)), ok = P[j][2] === P[i][2]; if (base === EX) out.push(`giro ${r}: ${nm(i)} ha vicino ${nm(j)} (${f2(dist(P[i], P[j]))}) → ${ok ? "giusto" : "<b>sbagliato, entra</b>"}`); if (!ok) { S.push(i); ch = true; } }); } A.forEach((i) => { if (!S.includes(i)) P[i].off = 1; }); L = []; log = `${out.join("\n")}\nalla fine S ha ${S.length} punti${base === EX ? ": " + S.sort((a, b) => a - b).map(nm).join(", ") : ""}`; draw(); });
+  click("t4", () => { const M = live().filter((i) => P[i][2] && !P[i].syn); if (M.length < 2) return; let e = ""; for (let t = 0; t < 8; t++) { const i = M[Math.floor(Math.random() * M.length)], k = M.filter((j) => j !== i).sort((a, b) => dist(P[i], P[a]) - dist(P[i], P[b])).slice(0, 5), j = k[Math.floor(Math.random() * k.length)], u = Math.random(), n = [P[i][0] + u * (P[j][0] - P[i][0]), P[i][1] + u * (P[j][1] - P[i][1]), 1]; P.push(Object.assign(n, { syn: 1 })); e = `ultimo: ${nm(i)} + ${f2(u)}·(${nm(j)} − ${nm(i)}) = (${f2(n[0])}, ${f2(n[1])})`; } L = []; log = `Otto punti sui segmenti fra vicini rari.\n${e}`; draw(); });
+  click("t0", () => init()); click("s1", () => init(EX)); click("s2", () => init(BIG)); init(); drag($("#scv"), () => ({ v, pts: P }), () => { L = []; draw(); });
+}
+</script>
+</body></html>

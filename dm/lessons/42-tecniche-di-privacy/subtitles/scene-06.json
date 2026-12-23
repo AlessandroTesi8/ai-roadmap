@@ -1,0 +1,404 @@
+{
+  "duration": 27.769,
+  "segments": [
+    {
+      "start": 1.684,
+      "end": 3.984,
+      "text": "Il nemico è quello che c'è fuori dalla tua tabella.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 1.684,
+          "end": 1.745
+        },
+        {
+          "text": "nemico",
+          "start": 1.785,
+          "end": 2.105
+        },
+        {
+          "text": "è",
+          "start": 2.225,
+          "end": 2.265
+        },
+        {
+          "text": "quello",
+          "start": 2.325,
+          "end": 2.505
+        },
+        {
+          "text": "che",
+          "start": 2.525,
+          "end": 2.605
+        },
+        {
+          "text": "c'è",
+          "start": 2.645,
+          "end": 2.745
+        },
+        {
+          "text": "fuori",
+          "start": 2.865,
+          "end": 3.225
+        },
+        {
+          "text": "dalla",
+          "start": 3.285,
+          "end": 3.445
+        },
+        {
+          "text": "tua",
+          "start": 3.484,
+          "end": 3.565
+        },
+        {
+          "text": "tabella.",
+          "start": 3.605,
+          "end": 3.984
+        }
+      ]
+    },
+    {
+      "start": 4.665,
+      "end": 8.626,
+      "text": "Le prime due tecniche lavorano sui gruppi, e ognuna corregge il buco della precedente.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 4.665,
+          "end": 4.725
+        },
+        {
+          "text": "prime",
+          "start": 4.764,
+          "end": 4.945
+        },
+        {
+          "text": "due",
+          "start": 4.984,
+          "end": 5.065
+        },
+        {
+          "text": "tecniche",
+          "start": 5.085,
+          "end": 5.445
+        },
+        {
+          "text": "lavorano",
+          "start": 5.484,
+          "end": 5.826
+        },
+        {
+          "text": "sui",
+          "start": 5.865,
+          "end": 5.986
+        },
+        {
+          "text": "gruppi,",
+          "start": 6.005,
+          "end": 6.306
+        },
+        {
+          "text": "e",
+          "start": 6.826,
+          "end": 6.866
+        },
+        {
+          "text": "ognuna",
+          "start": 6.925,
+          "end": 7.206
+        },
+        {
+          "text": "corregge",
+          "start": 7.246,
+          "end": 7.546
+        },
+        {
+          "text": "il",
+          "start": 7.585,
+          "end": 7.645
+        },
+        {
+          "text": "buco",
+          "start": 7.686,
+          "end": 7.886
+        },
+        {
+          "text": "della",
+          "start": 7.906,
+          "end": 8.066
+        },
+        {
+          "text": "precedente.",
+          "start": 8.085,
+          "end": 8.626
+        }
+      ]
+    },
+    {
+      "start": 9.406,
+      "end": 13.886,
+      "text": "L'ultima cambia gioco: non suppone niente su quello che l'attaccante sa.",
+      "words": [
+        {
+          "text": "L'ultima",
+          "start": 9.406,
+          "end": 9.865
+        },
+        {
+          "text": "cambia",
+          "start": 10.066,
+          "end": 10.406
+        },
+        {
+          "text": "gioco:",
+          "start": 10.466,
+          "end": 10.746
+        },
+        {
+          "text": "non",
+          "start": 11.266,
+          "end": 11.386
+        },
+        {
+          "text": "suppone",
+          "start": 11.425,
+          "end": 11.806
+        },
+        {
+          "text": "niente",
+          "start": 11.987,
+          "end": 12.547
+        },
+        {
+          "text": "su",
+          "start": 12.707,
+          "end": 12.787
+        },
+        {
+          "text": "quello",
+          "start": 12.867,
+          "end": 13.087
+        },
+        {
+          "text": "che",
+          "start": 13.127,
+          "end": 13.187
+        },
+        {
+          "text": "l'attaccante",
+          "start": 13.227,
+          "end": 13.727
+        },
+        {
+          "text": "sa.",
+          "start": 13.787,
+          "end": 13.886
+        }
+      ]
+    },
+    {
+      "start": 15.106,
+      "end": 16.966,
+      "text": "Privacy vuol dire proteggere chi ha dato i dati.",
+      "words": [
+        {
+          "text": "Privacy",
+          "start": 15.106,
+          "end": 15.507
+        },
+        {
+          "text": "vuol",
+          "start": 15.547,
+          "end": 15.666
+        },
+        {
+          "text": "dire",
+          "start": 15.687,
+          "end": 15.826
+        },
+        {
+          "text": "proteggere",
+          "start": 15.867,
+          "end": 16.287
+        },
+        {
+          "text": "chi",
+          "start": 16.306,
+          "end": 16.386
+        },
+        {
+          "text": "ha",
+          "start": 16.386,
+          "end": 16.427
+        },
+        {
+          "text": "dato",
+          "start": 16.447,
+          "end": 16.606
+        },
+        {
+          "text": "i",
+          "start": 16.647,
+          "end": 16.687
+        },
+        {
+          "text": "dati.",
+          "start": 16.687,
+          "end": 16.966
+        }
+      ]
+    },
+    {
+      "start": 17.466,
+      "end": 21.648,
+      "text": "Ma c'è un'altra persona da proteggere: quella a cui il modello dice no.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 17.466,
+          "end": 17.526
+        },
+        {
+          "text": "c'è",
+          "start": 17.587,
+          "end": 17.707
+        },
+        {
+          "text": "un'altra",
+          "start": 17.727,
+          "end": 18.008
+        },
+        {
+          "text": "persona",
+          "start": 18.047,
+          "end": 18.487
+        },
+        {
+          "text": "da",
+          "start": 18.528,
+          "end": 18.588
+        },
+        {
+          "text": "proteggere:",
+          "start": 18.627,
+          "end": 19.168
+        },
+        {
+          "text": "quella",
+          "start": 19.707,
+          "end": 20.008
+        },
+        {
+          "text": "a",
+          "start": 20.028,
+          "end": 20.068
+        },
+        {
+          "text": "cui",
+          "start": 20.127,
+          "end": 20.288
+        },
+        {
+          "text": "il",
+          "start": 20.308,
+          "end": 20.388
+        },
+        {
+          "text": "modello",
+          "start": 20.428,
+          "end": 20.808
+        },
+        {
+          "text": "dice",
+          "start": 20.868,
+          "end": 21.148
+        },
+        {
+          "text": "no.",
+          "start": 21.528,
+          "end": 21.648
+        }
+      ]
+    },
+    {
+      "start": 22.547,
+      "end": 25.109,
+      "text": "No al prestito, no alla libertà su cauzione.",
+      "words": [
+        {
+          "text": "No",
+          "start": 22.547,
+          "end": 22.627
+        },
+        {
+          "text": "al",
+          "start": 22.688,
+          "end": 22.788
+        },
+        {
+          "text": "prestito,",
+          "start": 22.808,
+          "end": 23.308
+        },
+        {
+          "text": "no",
+          "start": 23.688,
+          "end": 23.788
+        },
+        {
+          "text": "alla",
+          "start": 23.868,
+          "end": 24.028
+        },
+        {
+          "text": "libertà",
+          "start": 24.067,
+          "end": 24.389
+        },
+        {
+          "text": "su",
+          "start": 24.448,
+          "end": 24.508
+        },
+        {
+          "text": "cauzione.",
+          "start": 24.588,
+          "end": 25.109
+        }
+      ]
+    },
+    {
+      "start": 25.809,
+      "end": 27.269,
+      "text": "Ha diritto di chiedere: perché?",
+      "words": [
+        {
+          "text": "Ha",
+          "start": 25.809,
+          "end": 25.868
+        },
+        {
+          "text": "diritto",
+          "start": 25.948,
+          "end": 26.249
+        },
+        {
+          "text": "di",
+          "start": 26.288,
+          "end": 26.349
+        },
+        {
+          "text": "chiedere:",
+          "start": 26.389,
+          "end": 26.669
+        },
+        {
+          "text": "perché?",
+          "start": 26.969,
+          "end": 27.269
+        }
+      ]
+    }
+  ]
+}

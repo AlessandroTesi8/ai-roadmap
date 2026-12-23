@@ -1,0 +1,703 @@
+{
+  "duration": 49.623,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 3.06,
+      "text": "Un hashtag sale in cima alle tendenze in dieci minuti.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.06,
+          "end": 0.16
+        },
+        {
+          "text": "hashtag",
+          "start": 0.22,
+          "end": 0.82
+        },
+        {
+          "text": "sale",
+          "start": 1.08,
+          "end": 1.26
+        },
+        {
+          "text": "in",
+          "start": 1.32,
+          "end": 1.38
+        },
+        {
+          "text": "cima",
+          "start": 1.48,
+          "end": 1.72
+        },
+        {
+          "text": "alle",
+          "start": 1.78,
+          "end": 1.92
+        },
+        {
+          "text": "tendenze",
+          "start": 1.96,
+          "end": 2.38
+        },
+        {
+          "text": "in",
+          "start": 2.42,
+          "end": 2.48
+        },
+        {
+          "text": "dieci",
+          "start": 2.5,
+          "end": 2.7
+        },
+        {
+          "text": "minuti.",
+          "start": 2.74,
+          "end": 3.06
+        }
+      ]
+    },
+    {
+      "start": 3.48,
+      "end": 6.64,
+      "text": "È indignazione spontanea, o qualcuno ha premuto un bottone?",
+      "words": [
+        {
+          "text": "È",
+          "start": 3.48,
+          "end": 3.52
+        },
+        {
+          "text": "indignazione",
+          "start": 3.54,
+          "end": 4.18
+        },
+        {
+          "text": "spontanea,",
+          "start": 4.24,
+          "end": 4.96
+        },
+        {
+          "text": "o",
+          "start": 5.3,
+          "end": 5.34
+        },
+        {
+          "text": "qualcuno",
+          "start": 5.44,
+          "end": 5.8
+        },
+        {
+          "text": "ha",
+          "start": 5.8,
+          "end": 5.84
+        },
+        {
+          "text": "premuto",
+          "start": 5.88,
+          "end": 6.16
+        },
+        {
+          "text": "un",
+          "start": 6.18,
+          "end": 6.22
+        },
+        {
+          "text": "bottone?",
+          "start": 6.24,
+          "end": 6.64
+        }
+      ]
+    },
+    {
+      "start": 7.681,
+      "end": 12.181,
+      "text": "La definizione usata a lezione ha tre ingredienti: più attori,",
+      "words": [
+        {
+          "text": "La",
+          "start": 7.681,
+          "end": 7.761
+        },
+        {
+          "text": "definizione",
+          "start": 7.801,
+          "end": 8.441
+        },
+        {
+          "text": "usata",
+          "start": 8.621,
+          "end": 8.881
+        },
+        {
+          "text": "a",
+          "start": 8.941,
+          "end": 8.981
+        },
+        {
+          "text": "lezione",
+          "start": 9.021,
+          "end": 9.621
+        },
+        {
+          "text": "ha",
+          "start": 9.981,
+          "end": 10.021
+        },
+        {
+          "text": "tre",
+          "start": 10.101,
+          "end": 10.201
+        },
+        {
+          "text": "ingredienti:",
+          "start": 10.281,
+          "end": 10.861
+        },
+        {
+          "text": "più",
+          "start": 11.361,
+          "end": 11.541
+        },
+        {
+          "text": "attori,",
+          "start": 11.701,
+          "end": 12.181
+        }
+      ]
+    },
+    {
+      "start": 12.801,
+      "end": 15.121,
+      "text": "azioni sinergiche, un intento comune.",
+      "words": [
+        {
+          "text": "azioni",
+          "start": 12.801,
+          "end": 13.141
+        },
+        {
+          "text": "sinergiche,",
+          "start": 13.201,
+          "end": 13.821
+        },
+        {
+          "text": "un",
+          "start": 14.241,
+          "end": 14.321
+        },
+        {
+          "text": "intento",
+          "start": 14.381,
+          "end": 14.781
+        },
+        {
+          "text": "comune.",
+          "start": 14.821,
+          "end": 15.121
+        }
+      ]
+    },
+    {
+      "start": 15.981,
+      "end": 22.562,
+      "text": "Le piattaforme, dal duemiladiciotto, parlano di comportamento inautentico: gruppi che ingannano su chi sono.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 15.981,
+          "end": 16.041
+        },
+        {
+          "text": "piattaforme,",
+          "start": 16.061,
+          "end": 16.561
+        },
+        {
+          "text": "dal",
+          "start": 16.721,
+          "end": 16.841
+        },
+        {
+          "text": "duemiladiciotto,",
+          "start": 16.881,
+          "end": 17.621
+        },
+        {
+          "text": "parlano",
+          "start": 18.041,
+          "end": 18.381
+        },
+        {
+          "text": "di",
+          "start": 18.441,
+          "end": 18.521
+        },
+        {
+          "text": "comportamento",
+          "start": 18.681,
+          "end": 19.561
+        },
+        {
+          "text": "inautentico:",
+          "start": 19.641,
+          "end": 20.441
+        },
+        {
+          "text": "gruppi",
+          "start": 20.901,
+          "end": 21.261
+        },
+        {
+          "text": "che",
+          "start": 21.402,
+          "end": 21.482
+        },
+        {
+          "text": "ingannano",
+          "start": 21.542,
+          "end": 21.982
+        },
+        {
+          "text": "su",
+          "start": 22.042,
+          "end": 22.102
+        },
+        {
+          "text": "chi",
+          "start": 22.162,
+          "end": 22.242
+        },
+        {
+          "text": "sono.",
+          "start": 22.302,
+          "end": 22.562
+        }
+      ]
+    },
+    {
+      "start": 23.122,
+      "end": 23.862,
+      "text": "Ma è solo una parte.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 23.122,
+          "end": 23.182
+        },
+        {
+          "text": "è",
+          "start": 23.222,
+          "end": 23.262
+        },
+        {
+          "text": "solo",
+          "start": 23.262,
+          "end": 23.422
+        },
+        {
+          "text": "una",
+          "start": 23.442,
+          "end": 23.522
+        },
+        {
+          "text": "parte.",
+          "start": 23.562,
+          "end": 23.862
+        }
+      ]
+    },
+    {
+      "start": 24.462,
+      "end": 28.322,
+      "text": "Anche i tifosi che si mettono d'accordo per sostenere una squadra sono coordinati,",
+      "words": [
+        {
+          "text": "Anche",
+          "start": 24.462,
+          "end": 24.622
+        },
+        {
+          "text": "i",
+          "start": 24.642,
+          "end": 24.682
+        },
+        {
+          "text": "tifosi",
+          "start": 24.682,
+          "end": 25.042
+        },
+        {
+          "text": "che",
+          "start": 25.102,
+          "end": 25.182
+        },
+        {
+          "text": "si",
+          "start": 25.242,
+          "end": 25.302
+        },
+        {
+          "text": "mettono",
+          "start": 25.342,
+          "end": 25.602
+        },
+        {
+          "text": "d'accordo",
+          "start": 25.642,
+          "end": 26.042
+        },
+        {
+          "text": "per",
+          "start": 26.102,
+          "end": 26.222
+        },
+        {
+          "text": "sostenere",
+          "start": 26.282,
+          "end": 26.682
+        },
+        {
+          "text": "una",
+          "start": 26.702,
+          "end": 26.802
+        },
+        {
+          "text": "squadra",
+          "start": 26.842,
+          "end": 27.262
+        },
+        {
+          "text": "sono",
+          "start": 27.402,
+          "end": 27.562
+        },
+        {
+          "text": "coordinati,",
+          "start": 27.642,
+          "end": 28.322
+        }
+      ]
+    },
+    {
+      "start": 28.602,
+      "end": 29.702,
+      "text": "e non ingannano nessuno.",
+      "words": [
+        {
+          "text": "e",
+          "start": 28.602,
+          "end": 28.642
+        },
+        {
+          "text": "non",
+          "start": 28.702,
+          "end": 28.822
+        },
+        {
+          "text": "ingannano",
+          "start": 28.862,
+          "end": 29.282
+        },
+        {
+          "text": "nessuno.",
+          "start": 29.322,
+          "end": 29.702
+        }
+      ]
+    },
+    {
+      "start": 30.222,
+      "end": 31.822,
+      "text": "Il contesto è importante.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 30.222,
+          "end": 30.322
+        },
+        {
+          "text": "contesto",
+          "start": 30.382,
+          "end": 30.962
+        },
+        {
+          "text": "è",
+          "start": 31.142,
+          "end": 31.182
+        },
+        {
+          "text": "importante.",
+          "start": 31.222,
+          "end": 31.822
+        }
+      ]
+    },
+    {
+      "start": 33.002,
+      "end": 35.963,
+      "text": "Gli algoritmi che scelgono che cosa vediamo non sono neutri.",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 33.002,
+          "end": 33.082
+        },
+        {
+          "text": "algoritmi",
+          "start": 33.102,
+          "end": 33.542
+        },
+        {
+          "text": "che",
+          "start": 33.582,
+          "end": 33.662
+        },
+        {
+          "text": "scelgono",
+          "start": 33.702,
+          "end": 34.022
+        },
+        {
+          "text": "che",
+          "start": 34.082,
+          "end": 34.142
+        },
+        {
+          "text": "cosa",
+          "start": 34.182,
+          "end": 34.362
+        },
+        {
+          "text": "vediamo",
+          "start": 34.382,
+          "end": 34.782
+        },
+        {
+          "text": "non",
+          "start": 35.042,
+          "end": 35.202
+        },
+        {
+          "text": "sono",
+          "start": 35.282,
+          "end": 35.523
+        },
+        {
+          "text": "neutri.",
+          "start": 35.583,
+          "end": 35.963
+        }
+      ]
+    },
+    {
+      "start": 36.563,
+      "end": 41.343,
+      "text": "E in Europa il Digital Services Act obbliga le piattaforme a dichiarare che cosa rimuovono",
+      "words": [
+        {
+          "text": "E",
+          "start": 36.563,
+          "end": 36.603
+        },
+        {
+          "text": "in",
+          "start": 36.663,
+          "end": 36.723
+        },
+        {
+          "text": "Europa",
+          "start": 36.763,
+          "end": 37.103
+        },
+        {
+          "text": "il",
+          "start": 37.443,
+          "end": 37.523
+        },
+        {
+          "text": "Digital",
+          "start": 37.543,
+          "end": 37.883
+        },
+        {
+          "text": "Services",
+          "start": 37.943,
+          "end": 38.323
+        },
+        {
+          "text": "Act",
+          "start": 38.403,
+          "end": 38.583
+        },
+        {
+          "text": "obbliga",
+          "start": 38.783,
+          "end": 39.123
+        },
+        {
+          "text": "le",
+          "start": 39.183,
+          "end": 39.223
+        },
+        {
+          "text": "piattaforme",
+          "start": 39.243,
+          "end": 39.743
+        },
+        {
+          "text": "a",
+          "start": 39.783,
+          "end": 39.823
+        },
+        {
+          "text": "dichiarare",
+          "start": 39.923,
+          "end": 40.443
+        },
+        {
+          "text": "che",
+          "start": 40.523,
+          "end": 40.603
+        },
+        {
+          "text": "cosa",
+          "start": 40.703,
+          "end": 40.923
+        },
+        {
+          "text": "rimuovono",
+          "start": 40.963,
+          "end": 41.343
+        }
+      ]
+    },
+    {
+      "start": 41.463,
+      "end": 41.843,
+      "text": "e perché.",
+      "words": [
+        {
+          "text": "e",
+          "start": 41.463,
+          "end": 41.503
+        },
+        {
+          "text": "perché.",
+          "start": 41.563,
+          "end": 41.843
+        }
+      ]
+    },
+    {
+      "start": 42.803,
+      "end": 45.323,
+      "text": "Le slide mostrano che quei dati vanno presi con cautela:",
+      "words": [
+        {
+          "text": "Le",
+          "start": 42.803,
+          "end": 42.863
+        },
+        {
+          "text": "slide",
+          "start": 42.903,
+          "end": 43.223
+        },
+        {
+          "text": "mostrano",
+          "start": 43.343,
+          "end": 43.703
+        },
+        {
+          "text": "che",
+          "start": 43.743,
+          "end": 43.823
+        },
+        {
+          "text": "quei",
+          "start": 43.863,
+          "end": 44.003
+        },
+        {
+          "text": "dati",
+          "start": 44.003,
+          "end": 44.203
+        },
+        {
+          "text": "vanno",
+          "start": 44.263,
+          "end": 44.423
+        },
+        {
+          "text": "presi",
+          "start": 44.443,
+          "end": 44.643
+        },
+        {
+          "text": "con",
+          "start": 44.683,
+          "end": 44.803
+        },
+        {
+          "text": "cautela:",
+          "start": 44.843,
+          "end": 45.323
+        }
+      ]
+    },
+    {
+      "start": 45.743,
+      "end": 49.123,
+      "text": "c'è chi dichiara di moderare all'istante senza usare automatismi.",
+      "words": [
+        {
+          "text": "c'è",
+          "start": 45.743,
+          "end": 45.843
+        },
+        {
+          "text": "chi",
+          "start": 45.863,
+          "end": 45.943
+        },
+        {
+          "text": "dichiara",
+          "start": 45.983,
+          "end": 46.283
+        },
+        {
+          "text": "di",
+          "start": 46.323,
+          "end": 46.383
+        },
+        {
+          "text": "moderare",
+          "start": 46.443,
+          "end": 46.783
+        },
+        {
+          "text": "all'istante",
+          "start": 46.823,
+          "end": 47.643
+        },
+        {
+          "text": "senza",
+          "start": 47.983,
+          "end": 48.243
+        },
+        {
+          "text": "usare",
+          "start": 48.303,
+          "end": 48.523
+        },
+        {
+          "text": "automatismi.",
+          "start": 48.563,
+          "end": 49.123
+        }
+      ]
+    }
+  ]
+}

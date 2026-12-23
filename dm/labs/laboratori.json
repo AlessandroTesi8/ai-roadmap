@@ -1,0 +1,22 @@
+[
+ ["dati", "Guardare i dati", "Istogrammi, box plot, correlazione"],
+ ["preparazione", "Preparare i dati", "Discretizzare, normalizzare, PCA"],
+ ["distanze", "Distanze e informazione", "Minkowski, Jaccard, informazione mutua"],
+ ["kmeans", "K-means", "Passo per passo, gomito, silhouette"],
+ ["gerarchico", "Clustering gerarchico", "Cinque distanze e il dendrogramma"],
+ ["dbscan", "DBSCAN", "Eps, MinPts e il ginocchio"],
+ ["em", "Misture ed EM", "Assegnazioni morbide, passo per passo"],
+ ["associazioni", "Regole di associazione", "Apriori, lift, FP-tree"],
+ ["sequenze", "Pattern sequenziali", "Occorrenze con vincoli, GSP"],
+ ["serie", "Serie temporali", "DTW, SAX, matrix profile, shapelet"],
+ ["reti", "Reti", "Centralità, modularità, Louvain"],
+ ["eterogenei", "Dati eterogenei e testi", "Gower e c-TF-IDF"],
+ ["alberi", "Alberi di decisione", "Split, impurità, costo delle foglie"],
+ ["valutazione", "Valutare un classificatore", "Matrice di confusione, costi, ROC"],
+ ["regole", "Regole e vicini", "RIPPER e kNN"],
+ ["ensemble", "Ensemble e reti neurali", "Voto, AdaBoost, backpropagation"],
+ ["sbilanciati", "Classi sbilanciate", "CNN, Tomek link, SMOTE"],
+ ["anomalie", "Anomalie", "Distanza dai vicini contro LOF"],
+ ["privacy", "Privacy", "k-anonymity e rumore di Laplace"],
+ ["xai", "Spiegare le decisioni", "LIME e valori di Shapley"]
+]

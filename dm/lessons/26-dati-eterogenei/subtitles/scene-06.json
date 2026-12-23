@@ -1,0 +1,423 @@
+{
+  "duration": 30.416,
+  "segments": [
+    {
+      "start": 0.191,
+      "end": 2.191,
+      "text": "Con le categorie, moda e differenze.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 0.191,
+          "end": 0.331
+        },
+        {
+          "text": "le",
+          "start": 0.371,
+          "end": 0.431
+        },
+        {
+          "text": "categorie,",
+          "start": 0.471,
+          "end": 1.011
+        },
+        {
+          "text": "moda",
+          "start": 1.251,
+          "end": 1.511
+        },
+        {
+          "text": "e",
+          "start": 1.551,
+          "end": 1.591
+        },
+        {
+          "text": "differenze.",
+          "start": 1.591,
+          "end": 2.191
+        }
+      ]
+    },
+    {
+      "start": 2.611,
+      "end": 5.012,
+      "text": "Con i misti, K-prototypes o Gower.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 2.611,
+          "end": 2.731
+        },
+        {
+          "text": "i",
+          "start": 2.771,
+          "end": 2.811
+        },
+        {
+          "text": "misti,",
+          "start": 2.831,
+          "end": 3.151
+        },
+        {
+          "text": "K-prototypes",
+          "start": 3.391,
+          "end": 4.252
+        },
+        {
+          "text": "o",
+          "start": 4.492,
+          "end": 4.532
+        },
+        {
+          "text": "Gower.",
+          "start": 4.592,
+          "end": 5.012
+        }
+      ]
+    },
+    {
+      "start": 5.632,
+      "end": 9.172,
+      "text": "Non confondere tipi diversi nella stessa tabella con fonti diverse.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 5.632,
+          "end": 5.772
+        },
+        {
+          "text": "confondere",
+          "start": 5.812,
+          "end": 6.292
+        },
+        {
+          "text": "tipi",
+          "start": 6.352,
+          "end": 6.512
+        },
+        {
+          "text": "diversi",
+          "start": 6.552,
+          "end": 6.932
+        },
+        {
+          "text": "nella",
+          "start": 6.992,
+          "end": 7.172
+        },
+        {
+          "text": "stessa",
+          "start": 7.212,
+          "end": 7.432
+        },
+        {
+          "text": "tabella",
+          "start": 7.472,
+          "end": 7.852
+        },
+        {
+          "text": "con",
+          "start": 7.992,
+          "end": 8.192
+        },
+        {
+          "text": "fonti",
+          "start": 8.292,
+          "end": 8.652
+        },
+        {
+          "text": "diverse.",
+          "start": 8.712,
+          "end": 9.172
+        }
+      ]
+    },
+    {
+      "start": 10.133,
+      "end": 11.293,
+      "text": "Tre momenti per fondere.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 10.133,
+          "end": 10.313
+        },
+        {
+          "text": "momenti",
+          "start": 10.413,
+          "end": 10.753
+        },
+        {
+          "text": "per",
+          "start": 10.793,
+          "end": 10.893
+        },
+        {
+          "text": "fondere.",
+          "start": 10.953,
+          "end": 11.293
+        }
+      ]
+    },
+    {
+      "start": 11.773,
+      "end": 13.573,
+      "text": "E MCLA in cinque passi.",
+      "words": [
+        {
+          "text": "E",
+          "start": 11.773,
+          "end": 11.813
+        },
+        {
+          "text": "MCLA",
+          "start": 12.093,
+          "end": 12.553
+        },
+        {
+          "text": "in",
+          "start": 12.833,
+          "end": 12.913
+        },
+        {
+          "text": "cinque",
+          "start": 12.973,
+          "end": 13.233
+        },
+        {
+          "text": "passi.",
+          "start": 13.253,
+          "end": 13.573
+        }
+      ]
+    },
+    {
+      "start": 14.433,
+      "end": 16.314,
+      "text": "La lezione generale vale per tutto il corso:",
+      "words": [
+        {
+          "text": "La",
+          "start": 14.433,
+          "end": 14.493
+        },
+        {
+          "text": "lezione",
+          "start": 14.533,
+          "end": 14.833
+        },
+        {
+          "text": "generale",
+          "start": 14.873,
+          "end": 15.234
+        },
+        {
+          "text": "vale",
+          "start": 15.274,
+          "end": 15.434
+        },
+        {
+          "text": "per",
+          "start": 15.454,
+          "end": 15.574
+        },
+        {
+          "text": "tutto",
+          "start": 15.634,
+          "end": 15.834
+        },
+        {
+          "text": "il",
+          "start": 15.874,
+          "end": 15.934
+        },
+        {
+          "text": "corso:",
+          "start": 15.974,
+          "end": 16.314
+        }
+      ]
+    },
+    {
+      "start": 17.054,
+      "end": 21.315,
+      "text": "prima ti chiedi che cosa vuol dire somigliarsi, e solo dopo scegli l'algoritmo.",
+      "words": [
+        {
+          "text": "prima",
+          "start": 17.054,
+          "end": 17.254
+        },
+        {
+          "text": "ti",
+          "start": 17.314,
+          "end": 17.374
+        },
+        {
+          "text": "chiedi",
+          "start": 17.434,
+          "end": 17.674
+        },
+        {
+          "text": "che",
+          "start": 17.874,
+          "end": 17.974
+        },
+        {
+          "text": "cosa",
+          "start": 18.114,
+          "end": 18.414
+        },
+        {
+          "text": "vuol",
+          "start": 18.454,
+          "end": 18.634
+        },
+        {
+          "text": "dire",
+          "start": 18.674,
+          "end": 18.854
+        },
+        {
+          "text": "somigliarsi,",
+          "start": 18.894,
+          "end": 19.614
+        },
+        {
+          "text": "e",
+          "start": 19.914,
+          "end": 19.954
+        },
+        {
+          "text": "solo",
+          "start": 20.074,
+          "end": 20.274
+        },
+        {
+          "text": "dopo",
+          "start": 20.314,
+          "end": 20.494
+        },
+        {
+          "text": "scegli",
+          "start": 20.534,
+          "end": 20.754
+        },
+        {
+          "text": "l'algoritmo.",
+          "start": 20.774,
+          "end": 21.315
+        }
+      ]
+    },
+    {
+      "start": 22.455,
+      "end": 24.535,
+      "text": "Il testo è il caso più affascinante.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 22.455,
+          "end": 22.555
+        },
+        {
+          "text": "testo",
+          "start": 22.695,
+          "end": 23.115
+        },
+        {
+          "text": "è",
+          "start": 23.275,
+          "end": 23.315
+        },
+        {
+          "text": "il",
+          "start": 23.355,
+          "end": 23.415
+        },
+        {
+          "text": "caso",
+          "start": 23.455,
+          "end": 23.655
+        },
+        {
+          "text": "più",
+          "start": 23.715,
+          "end": 23.815
+        },
+        {
+          "text": "affascinante.",
+          "start": 23.855,
+          "end": 24.535
+        }
+      ]
+    },
+    {
+      "start": 25.135,
+      "end": 29.916,
+      "text": "Migliaia di documenti, nessuna etichetta, e la domanda: di che cosa parlano?",
+      "words": [
+        {
+          "text": "Migliaia",
+          "start": 25.135,
+          "end": 25.515
+        },
+        {
+          "text": "di",
+          "start": 25.555,
+          "end": 25.615
+        },
+        {
+          "text": "documenti,",
+          "start": 25.655,
+          "end": 26.235
+        },
+        {
+          "text": "nessuna",
+          "start": 26.555,
+          "end": 26.955
+        },
+        {
+          "text": "etichetta,",
+          "start": 26.995,
+          "end": 27.496
+        },
+        {
+          "text": "e",
+          "start": 27.956,
+          "end": 27.996
+        },
+        {
+          "text": "la",
+          "start": 28.056,
+          "end": 28.116
+        },
+        {
+          "text": "domanda:",
+          "start": 28.136,
+          "end": 28.496
+        },
+        {
+          "text": "di",
+          "start": 28.976,
+          "end": 29.056
+        },
+        {
+          "text": "che",
+          "start": 29.116,
+          "end": 29.216
+        },
+        {
+          "text": "cosa",
+          "start": 29.296,
+          "end": 29.496
+        },
+        {
+          "text": "parlano?",
+          "start": 29.536,
+          "end": 29.916
+        }
+      ]
+    }
+  ]
+}

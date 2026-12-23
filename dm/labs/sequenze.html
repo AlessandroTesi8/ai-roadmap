@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pattern sequenziali</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Pattern sequenziali</h1><p>Lezioni 18 e 19 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Cerca le occorrenze</h2>
+<p class="lead">Separa gli elementi con uno spazio: AC vuol dire {A, C} nello stesso momento.</p>
+<input type="text" id="os" value="AC CD FH AB BCD E ABD F" aria-label="Sequenza">
+<div style="height:6px"></div>
+<input type="text" id="op" value="A F" aria-label="Pattern">
+<label class="ctl"><span class="n">min-gap (gap maggiore di)</span><input type="range" id="on" min="0" max="4" value="0" step="1"><output id="ono"></output></label>
+<label class="ctl"><span class="n">max-gap (8 = nessun limite)</span><input type="range" id="ox" min="1" max="8" value="8" step="1"><output id="oxo"></output></label>
+<label class="ctl"><span class="n">max-span (8 = nessun limite)</span><input type="range" id="om" min="1" max="8" value="8" step="1"><output id="omo"></output></label>
+<div class="btns" id="ob"></div>
+<div class="scroll" id="ot"></div>
+<div class="calc" id="oo"></div>
+</section>
+<section class="card">
+<h2>2 · GSP, livello per livello</h2>
+<p class="lead">Una sequenza per riga, elementi separati da spazi.</p>
+<textarea id="gt" aria-label="Sequenze">AB A B
+B A CD
+A B
+A A BD</textarea>
+<label class="ctl"><span class="n">Supporto minimo (%)</span><input type="range" id="gm" min="5" max="100" value="35" step="5"><output id="gmo"></output></label>
+<div id="go"></div>
+</section>
+</main>
+<script>
+const el = (s) => s.toUpperCase().trim().split(/\s+/).filter(Boolean).map((e) => [...new Set(e.replace(/[^A-Z0-9]/g, ""))].sort()).filter((e) => e.length);
+const fmt = (s) => `⟨${s.map((e) => `{${e.join(",")}}`).join(" ")}⟩`;
+{
+  const draw = () => {
+    const S = el($("#os").value), P = el($("#op").value), ng = val("on"), xg = val("ox"), ms = val("om"), all = [], ok = []; if (!P.length) return;
+    const go = (i, t) => { if (i === P.length) { all.push(t); return; } for (let j = t.length ? t.at(-1) + 1 : 0; j < S.length; j++) if (P[i].every((x) => S[j].includes(x))) go(i + 1, [...t, j]); }; go(0, []);
+    const why = (t) => { for (let i = 1; i < t.length; i++) { const g = t[i] - t[i - 1]; if (g <= ng && ng) return `gap ${g} non è maggiore di ${ng}`; if (xg < 8 && g > xg) return `gap ${g} supera ${xg}`; } const s = t.at(-1) - t[0]; return ms < 8 && s > ms ? `durata ${s} supera ${ms}` : ""; };
+    all.forEach((t) => why(t) || ok.push(t)); const f = new Set(ok[0]);
+    table($("#ot"), ["tempo", ...S.map((_, i) => i)], [["elemento", ...S.map((e, i) => (f.has(i) ? `<mark>${e.join(" ")}</mark>` : e.join(" ")))]]);
+    $("#oo").innerHTML = `${fmt(P)}: <b>${ok.length} istanze</b> su ${all.length} senza vincoli\n${all.slice(0, 24).map((t) => `(${t.join(", ")})  ${why(t) ? `no: ${why(t)}` : "sì"}`).join("\n")}`;
+  };
+  $("#ob").innerHTML = ["A F", "A A D", "A AB F"].map((p) => `<button>${p}</button>`).join(""); $$("#ob button").forEach((b) => (b.onclick = () => { $("#op").value = b.textContent; draw(); }));
+  on("os op on ox om", draw);
+}
+{
+  const has = (s, p) => { let i = 0; for (const e of s) if (i < p.length && p[i].every((x) => e.includes(x))) i++; return i === p.length; };
+  const len = (p) => sum(p.map((e) => e.length)), key = (p) => p.map((e) => e.join("")).join(" ");
+  const cutF = (p) => (p[0].length > 1 ? [p[0].slice(1), ...p.slice(1)] : p.slice(1)), cutL = (p) => (p.at(-1).length > 1 ? [...p.slice(0, -1), p.at(-1).slice(0, -1)] : p.slice(0, -1));
+  const subs = (p) => p.flatMap((e, i) => e.map((_, j) => { const q = p.map((x) => [...x]); q[i].splice(j, 1); return q.filter((x) => x.length); }));
+  const draw = () => {
+    const S = $("#gt").value.split("\n").map(el).filter((s) => s.length), m = Math.max(1, Math.ceil((val("gm") / 100) * S.length - 1e-9)); let C = [...new Set(S.flat(2))].sort().map((x) => [[x]]), h = `<p class="hint">Serve comparire in almeno ${m} sequenze su ${S.length}.</p>`, F = [];
+    for (let k = 1; C.length && k < 7; k++) {
+      const prev = new Set(F.map(key)), N = []; h += `<p style="margin:10px 0 2px"><b>k = ${k}</b> <span class="hint">${C.length} candidati</span></p>`;
+      C.forEach((p) => { const miss = k > 2 && subs(p).find((q) => !prev.has(key(q))); if (miss) { h += `<span class="tok" style="opacity:.6" title="manca ${fmt(miss)}"><s>${fmt(p)}</s> manca ${fmt(miss)}</span>`; return; } const s = S.filter((x) => has(x, p)).length; if (s >= m) N.push(p); h += `<span class="tok ${s >= m ? "n" : ""}">${fmt(p)} · ${s}</span>`; });
+      F = N; C = [];
+      if (k === 1) { const a = F.map((p) => p[0][0]); a.forEach((x) => a.forEach((y) => C.push([[x], [y]]))); a.forEach((x, i) => a.slice(i + 1).forEach((y) => C.push([[x, y]]))); }
+      else { const seen = new Set(); F.forEach((p) => F.forEach((q) => { if (key(cutF(p)) !== key(cutL(q))) return; const l = q.at(-1), z = l.at(-1), n = l.length > 1 ? [...p.slice(0, -1), [...p.at(-1), z]] : [...p, [z]]; if (!seen.has(key(n))) { seen.add(key(n)); C.push(n); } })); }
+    }
+    $("#go").innerHTML = h;
+  };
+  on("gt gm", draw);
+}
+</script>
+</body></html>

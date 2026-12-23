@@ -1,0 +1,564 @@
+{
+  "duration": 36.578,
+  "segments": [
+    {
+      "start": 0.995,
+      "end": 3.936,
+      "text": "Le regole ricavate da un albero non hanno questi problemi:",
+      "words": [
+        {
+          "text": "Le",
+          "start": 0.995,
+          "end": 1.055
+        },
+        {
+          "text": "regole",
+          "start": 1.095,
+          "end": 1.395
+        },
+        {
+          "text": "ricavate",
+          "start": 1.555,
+          "end": 1.955
+        },
+        {
+          "text": "da",
+          "start": 1.995,
+          "end": 2.035
+        },
+        {
+          "text": "un",
+          "start": 2.095,
+          "end": 2.175
+        },
+        {
+          "text": "albero",
+          "start": 2.255,
+          "end": 2.636
+        },
+        {
+          "text": "non",
+          "start": 2.816,
+          "end": 2.936
+        },
+        {
+          "text": "hanno",
+          "start": 2.976,
+          "end": 3.176
+        },
+        {
+          "text": "questi",
+          "start": 3.216,
+          "end": 3.456
+        },
+        {
+          "text": "problemi:",
+          "start": 3.496,
+          "end": 3.936
+        }
+      ]
+    },
+    {
+      "start": 4.736,
+      "end": 7.456,
+      "text": "ogni record finisce in una foglia, e una sola.",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 4.736,
+          "end": 4.916
+        },
+        {
+          "text": "record",
+          "start": 5.036,
+          "end": 5.376
+        },
+        {
+          "text": "finisce",
+          "start": 5.476,
+          "end": 5.856
+        },
+        {
+          "text": "in",
+          "start": 5.896,
+          "end": 5.956
+        },
+        {
+          "text": "una",
+          "start": 5.996,
+          "end": 6.096
+        },
+        {
+          "text": "foglia,",
+          "start": 6.156,
+          "end": 6.496
+        },
+        {
+          "text": "e",
+          "start": 6.876,
+          "end": 6.916
+        },
+        {
+          "text": "una",
+          "start": 6.996,
+          "end": 7.136
+        },
+        {
+          "text": "sola.",
+          "start": 7.196,
+          "end": 7.456
+        }
+      ]
+    },
+    {
+      "start": 8.656,
+      "end": 10.836,
+      "text": "Le altre sì, e servono delle convenzioni.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 8.656,
+          "end": 8.736
+        },
+        {
+          "text": "altre",
+          "start": 8.776,
+          "end": 8.976
+        },
+        {
+          "text": "sì,",
+          "start": 9.036,
+          "end": 9.116
+        },
+        {
+          "text": "e",
+          "start": 9.556,
+          "end": 9.596
+        },
+        {
+          "text": "servono",
+          "start": 9.656,
+          "end": 9.976
+        },
+        {
+          "text": "delle",
+          "start": 10.016,
+          "end": 10.196
+        },
+        {
+          "text": "convenzioni.",
+          "start": 10.236,
+          "end": 10.836
+        }
+      ]
+    },
+    {
+      "start": 11.536,
+      "end": 12.996,
+      "text": "Per i buchi, una classe di default.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 11.536,
+          "end": 11.656
+        },
+        {
+          "text": "i",
+          "start": 11.696,
+          "end": 11.736
+        },
+        {
+          "text": "buchi,",
+          "start": 11.756,
+          "end": 11.996
+        },
+        {
+          "text": "una",
+          "start": 12.096,
+          "end": 12.216
+        },
+        {
+          "text": "classe",
+          "start": 12.256,
+          "end": 12.516
+        },
+        {
+          "text": "di",
+          "start": 12.536,
+          "end": 12.596
+        },
+        {
+          "text": "default.",
+          "start": 12.636,
+          "end": 12.996
+        }
+      ]
+    },
+    {
+      "start": 13.476,
+      "end": 15.536,
+      "text": "Per i conflitti, un ordine o un voto.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 13.476,
+          "end": 13.596
+        },
+        {
+          "text": "i",
+          "start": 13.616,
+          "end": 13.656
+        },
+        {
+          "text": "conflitti,",
+          "start": 13.676,
+          "end": 14.176
+        },
+        {
+          "text": "un",
+          "start": 14.356,
+          "end": 14.456
+        },
+        {
+          "text": "ordine",
+          "start": 14.516,
+          "end": 14.876
+        },
+        {
+          "text": "o",
+          "start": 15.036,
+          "end": 15.076
+        },
+        {
+          "text": "un",
+          "start": 15.136,
+          "end": 15.196
+        },
+        {
+          "text": "voto.",
+          "start": 15.276,
+          "end": 15.536
+        }
+      ]
+    },
+    {
+      "start": 16.296,
+      "end": 19.457,
+      "text": "Nell'ordine per regola, vince la prima che si attiva.",
+      "words": [
+        {
+          "text": "Nell'ordine",
+          "start": 16.296,
+          "end": 16.816
+        },
+        {
+          "text": "per",
+          "start": 16.976,
+          "end": 17.136
+        },
+        {
+          "text": "regola,",
+          "start": 17.256,
+          "end": 17.676
+        },
+        {
+          "text": "vince",
+          "start": 18.037,
+          "end": 18.297
+        },
+        {
+          "text": "la",
+          "start": 18.377,
+          "end": 18.437
+        },
+        {
+          "text": "prima",
+          "start": 18.517,
+          "end": 18.817
+        },
+        {
+          "text": "che",
+          "start": 18.877,
+          "end": 18.957
+        },
+        {
+          "text": "si",
+          "start": 18.997,
+          "end": 19.057
+        },
+        {
+          "text": "attiva.",
+          "start": 19.117,
+          "end": 19.457
+        }
+      ]
+    },
+    {
+      "start": 20.277,
+      "end": 24.277,
+      "text": "Attento a leggerla: la quinta regola vale solo se le prime quattro sono fallite,",
+      "words": [
+        {
+          "text": "Attento",
+          "start": 20.277,
+          "end": 20.557
+        },
+        {
+          "text": "a",
+          "start": 20.597,
+          "end": 20.637
+        },
+        {
+          "text": "leggerla:",
+          "start": 20.657,
+          "end": 21.057
+        },
+        {
+          "text": "la",
+          "start": 21.537,
+          "end": 21.597
+        },
+        {
+          "text": "quinta",
+          "start": 21.677,
+          "end": 21.977
+        },
+        {
+          "text": "regola",
+          "start": 22.017,
+          "end": 22.357
+        },
+        {
+          "text": "vale",
+          "start": 22.477,
+          "end": 22.617
+        },
+        {
+          "text": "solo",
+          "start": 22.657,
+          "end": 22.837
+        },
+        {
+          "text": "se",
+          "start": 22.857,
+          "end": 22.937
+        },
+        {
+          "text": "le",
+          "start": 22.997,
+          "end": 23.057
+        },
+        {
+          "text": "prime",
+          "start": 23.077,
+          "end": 23.277
+        },
+        {
+          "text": "quattro",
+          "start": 23.337,
+          "end": 23.637
+        },
+        {
+          "text": "sono",
+          "start": 23.677,
+          "end": 23.837
+        },
+        {
+          "text": "fallite,",
+          "start": 23.857,
+          "end": 24.277
+        }
+      ]
+    },
+    {
+      "start": 24.677,
+      "end": 26.497,
+      "text": "quindi da sola può sembrare assurda.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 24.677,
+          "end": 24.877
+        },
+        {
+          "text": "da",
+          "start": 25.037,
+          "end": 25.117
+        },
+        {
+          "text": "sola",
+          "start": 25.177,
+          "end": 25.457
+        },
+        {
+          "text": "può",
+          "start": 25.537,
+          "end": 25.617
+        },
+        {
+          "text": "sembrare",
+          "start": 25.697,
+          "end": 26.037
+        },
+        {
+          "text": "assurda.",
+          "start": 26.077,
+          "end": 26.497
+        }
+      ]
+    },
+    {
+      "start": 27.497,
+      "end": 31.057,
+      "text": "Nell'ordine per classe metti insieme tutte le regole di una classe,",
+      "words": [
+        {
+          "text": "Nell'ordine",
+          "start": 27.497,
+          "end": 27.997
+        },
+        {
+          "text": "per",
+          "start": 28.057,
+          "end": 28.177
+        },
+        {
+          "text": "classe",
+          "start": 28.277,
+          "end": 28.777
+        },
+        {
+          "text": "metti",
+          "start": 29.077,
+          "end": 29.277
+        },
+        {
+          "text": "insieme",
+          "start": 29.337,
+          "end": 29.637
+        },
+        {
+          "text": "tutte",
+          "start": 29.757,
+          "end": 30.057
+        },
+        {
+          "text": "le",
+          "start": 30.097,
+          "end": 30.157
+        },
+        {
+          "text": "regole",
+          "start": 30.197,
+          "end": 30.457
+        },
+        {
+          "text": "di",
+          "start": 30.477,
+          "end": 30.517
+        },
+        {
+          "text": "una",
+          "start": 30.537,
+          "end": 30.637
+        },
+        {
+          "text": "classe,",
+          "start": 30.677,
+          "end": 31.057
+        }
+      ]
+    },
+    {
+      "start": 31.437,
+      "end": 32.417,
+      "text": "poi quelle di un'altra.",
+      "words": [
+        {
+          "text": "poi",
+          "start": 31.437,
+          "end": 31.637
+        },
+        {
+          "text": "quelle",
+          "start": 31.737,
+          "end": 31.957
+        },
+        {
+          "text": "di",
+          "start": 31.997,
+          "end": 32.037
+        },
+        {
+          "text": "un'altra.",
+          "start": 32.057,
+          "end": 32.417
+        }
+      ]
+    },
+    {
+      "start": 32.937,
+      "end": 34.438,
+      "text": "È la scelta dei sistemi più famosi.",
+      "words": [
+        {
+          "text": "È",
+          "start": 32.937,
+          "end": 32.977
+        },
+        {
+          "text": "la",
+          "start": 33.037,
+          "end": 33.097
+        },
+        {
+          "text": "scelta",
+          "start": 33.137,
+          "end": 33.418
+        },
+        {
+          "text": "dei",
+          "start": 33.458,
+          "end": 33.578
+        },
+        {
+          "text": "sistemi",
+          "start": 33.598,
+          "end": 33.918
+        },
+        {
+          "text": "più",
+          "start": 33.978,
+          "end": 34.058
+        },
+        {
+          "text": "famosi.",
+          "start": 34.098,
+          "end": 34.438
+        }
+      ]
+    },
+    {
+      "start": 35.138,
+      "end": 36.078,
+      "text": "Oppure votano tutte.",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 35.138,
+          "end": 35.438
+        },
+        {
+          "text": "votano",
+          "start": 35.498,
+          "end": 35.758
+        },
+        {
+          "text": "tutte.",
+          "start": 35.798,
+          "end": 36.078
+        }
+      ]
+    }
+  ]
+}

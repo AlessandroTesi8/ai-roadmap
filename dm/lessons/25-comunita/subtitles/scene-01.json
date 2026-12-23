@@ -1,0 +1,697 @@
+{
+  "duration": 46.915,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.34,
+      "text": "Una classe, una squadra, un gruppo di colleghi.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.08,
+          "end": 0.22
+        },
+        {
+          "text": "classe,",
+          "start": 0.28,
+          "end": 0.74
+        },
+        {
+          "text": "una",
+          "start": 1.18,
+          "end": 1.32
+        },
+        {
+          "text": "squadra,",
+          "start": 1.38,
+          "end": 1.84
+        },
+        {
+          "text": "un",
+          "start": 2.32,
+          "end": 2.42
+        },
+        {
+          "text": "gruppo",
+          "start": 2.48,
+          "end": 2.76
+        },
+        {
+          "text": "di",
+          "start": 2.8,
+          "end": 2.86
+        },
+        {
+          "text": "colleghi.",
+          "start": 2.92,
+          "end": 3.34
+        }
+      ]
+    },
+    {
+      "start": 4.16,
+      "end": 5.62,
+      "text": "Nella rete si vedono come grumi:",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 4.16,
+          "end": 4.38
+        },
+        {
+          "text": "rete",
+          "start": 4.44,
+          "end": 4.64
+        },
+        {
+          "text": "si",
+          "start": 4.68,
+          "end": 4.76
+        },
+        {
+          "text": "vedono",
+          "start": 4.8,
+          "end": 5.06
+        },
+        {
+          "text": "come",
+          "start": 5.1,
+          "end": 5.24
+        },
+        {
+          "text": "grumi:",
+          "start": 5.32,
+          "end": 5.62
+        }
+      ]
+    },
+    {
+      "start": 6.22,
+      "end": 8.481,
+      "text": "molti legami dentro, pochi verso fuori.",
+      "words": [
+        {
+          "text": "molti",
+          "start": 6.22,
+          "end": 6.46
+        },
+        {
+          "text": "legami",
+          "start": 6.52,
+          "end": 6.801
+        },
+        {
+          "text": "dentro,",
+          "start": 6.841,
+          "end": 7.261
+        },
+        {
+          "text": "pochi",
+          "start": 7.581,
+          "end": 7.821
+        },
+        {
+          "text": "verso",
+          "start": 7.861,
+          "end": 8.101
+        },
+        {
+          "text": "fuori.",
+          "start": 8.181,
+          "end": 8.481
+        }
+      ]
+    },
+    {
+      "start": 9.221,
+      "end": 10.301,
+      "text": "Fin qui tutti d'accordo.",
+      "words": [
+        {
+          "text": "Fin",
+          "start": 9.221,
+          "end": 9.361
+        },
+        {
+          "text": "qui",
+          "start": 9.401,
+          "end": 9.521
+        },
+        {
+          "text": "tutti",
+          "start": 9.581,
+          "end": 9.781
+        },
+        {
+          "text": "d'accordo.",
+          "start": 9.801,
+          "end": 10.301
+        }
+      ]
+    },
+    {
+      "start": 10.821,
+      "end": 12.041,
+      "text": "Ma quanti sono molti?",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 10.821,
+          "end": 10.881
+        },
+        {
+          "text": "quanti",
+          "start": 10.961,
+          "end": 11.241
+        },
+        {
+          "text": "sono",
+          "start": 11.321,
+          "end": 11.561
+        },
+        {
+          "text": "molti?",
+          "start": 11.641,
+          "end": 12.041
+        }
+      ]
+    },
+    {
+      "start": 13.161,
+      "end": 18.701,
+      "text": "Nessuno ha una definizione condivisa, e in matematica questo si chiama problema mal posto.",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 13.161,
+          "end": 13.581
+        },
+        {
+          "text": "ha",
+          "start": 13.601,
+          "end": 13.661
+        },
+        {
+          "text": "una",
+          "start": 13.701,
+          "end": 13.781
+        },
+        {
+          "text": "definizione",
+          "start": 13.821,
+          "end": 14.401
+        },
+        {
+          "text": "condivisa,",
+          "start": 14.441,
+          "end": 15.001
+        },
+        {
+          "text": "e",
+          "start": 15.521,
+          "end": 15.561
+        },
+        {
+          "text": "in",
+          "start": 15.621,
+          "end": 15.681
+        },
+        {
+          "text": "matematica",
+          "start": 15.721,
+          "end": 16.181
+        },
+        {
+          "text": "questo",
+          "start": 16.221,
+          "end": 16.421
+        },
+        {
+          "text": "si",
+          "start": 16.461,
+          "end": 16.521
+        },
+        {
+          "text": "chiama",
+          "start": 16.561,
+          "end": 16.801
+        },
+        {
+          "text": "problema",
+          "start": 17.121,
+          "end": 17.881
+        },
+        {
+          "text": "mal",
+          "start": 17.961,
+          "end": 18.161
+        },
+        {
+          "text": "posto.",
+          "start": 18.261,
+          "end": 18.701
+        }
+      ]
+    },
+    {
+      "start": 19.681,
+      "end": 23.822,
+      "text": "Ogni algoritmo porta con sé la sua idea, e due algoritmi diversi possono avere ragione",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 19.681,
+          "end": 19.821
+        },
+        {
+          "text": "algoritmo",
+          "start": 19.841,
+          "end": 20.302
+        },
+        {
+          "text": "porta",
+          "start": 20.342,
+          "end": 20.582
+        },
+        {
+          "text": "con",
+          "start": 20.622,
+          "end": 20.742
+        },
+        {
+          "text": "sé",
+          "start": 20.802,
+          "end": 20.882
+        },
+        {
+          "text": "la",
+          "start": 20.962,
+          "end": 21.002
+        },
+        {
+          "text": "sua",
+          "start": 21.042,
+          "end": 21.162
+        },
+        {
+          "text": "idea,",
+          "start": 21.222,
+          "end": 21.502
+        },
+        {
+          "text": "e",
+          "start": 21.882,
+          "end": 21.922
+        },
+        {
+          "text": "due",
+          "start": 22.022,
+          "end": 22.142
+        },
+        {
+          "text": "algoritmi",
+          "start": 22.162,
+          "end": 22.542
+        },
+        {
+          "text": "diversi",
+          "start": 22.602,
+          "end": 22.982
+        },
+        {
+          "text": "possono",
+          "start": 23.022,
+          "end": 23.302
+        },
+        {
+          "text": "avere",
+          "start": 23.322,
+          "end": 23.502
+        },
+        {
+          "text": "ragione",
+          "start": 23.562,
+          "end": 23.822
+        }
+      ]
+    },
+    {
+      "start": 23.862,
+      "end": 24.322,
+      "text": "tutti e due.",
+      "words": [
+        {
+          "text": "tutti",
+          "start": 23.862,
+          "end": 24.042
+        },
+        {
+          "text": "e",
+          "start": 24.082,
+          "end": 24.122
+        },
+        {
+          "text": "due.",
+          "start": 24.142,
+          "end": 24.322
+        }
+      ]
+    },
+    {
+      "start": 25.462,
+      "end": 27.302,
+      "text": "Le slide citano la nave di Teseo.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 25.462,
+          "end": 25.522
+        },
+        {
+          "text": "slide",
+          "start": 25.582,
+          "end": 25.942
+        },
+        {
+          "text": "citano",
+          "start": 26.002,
+          "end": 26.282
+        },
+        {
+          "text": "la",
+          "start": 26.422,
+          "end": 26.482
+        },
+        {
+          "text": "nave",
+          "start": 26.542,
+          "end": 26.722
+        },
+        {
+          "text": "di",
+          "start": 26.762,
+          "end": 26.822
+        },
+        {
+          "text": "Teseo.",
+          "start": 26.882,
+          "end": 27.302
+        }
+      ]
+    },
+    {
+      "start": 28.062,
+      "end": 31.182,
+      "text": "Le assi marciscono, e si sostituiscono una alla volta.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 28.062,
+          "end": 28.122
+        },
+        {
+          "text": "assi",
+          "start": 28.202,
+          "end": 28.402
+        },
+        {
+          "text": "marciscono,",
+          "start": 28.482,
+          "end": 29.162
+        },
+        {
+          "text": "e",
+          "start": 29.462,
+          "end": 29.502
+        },
+        {
+          "text": "si",
+          "start": 29.542,
+          "end": 29.602
+        },
+        {
+          "text": "sostituiscono",
+          "start": 29.662,
+          "end": 30.342
+        },
+        {
+          "text": "una",
+          "start": 30.442,
+          "end": 30.562
+        },
+        {
+          "text": "alla",
+          "start": 30.602,
+          "end": 30.742
+        },
+        {
+          "text": "volta.",
+          "start": 30.782,
+          "end": 31.182
+        }
+      ]
+    },
+    {
+      "start": 31.962,
+      "end": 33.322,
+      "text": "Quando sono tutte nuove,",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 31.962,
+          "end": 32.202
+        },
+        {
+          "text": "sono",
+          "start": 32.242,
+          "end": 32.442
+        },
+        {
+          "text": "tutte",
+          "start": 32.562,
+          "end": 32.882
+        },
+        {
+          "text": "nuove,",
+          "start": 32.942,
+          "end": 33.322
+        }
+      ]
+    },
+    {
+      "start": 34.083,
+      "end": 35.183,
+      "text": "è ancora la stessa nave?",
+      "words": [
+        {
+          "text": "è",
+          "start": 34.083,
+          "end": 34.123
+        },
+        {
+          "text": "ancora",
+          "start": 34.183,
+          "end": 34.563
+        },
+        {
+          "text": "la",
+          "start": 34.623,
+          "end": 34.683
+        },
+        {
+          "text": "stessa",
+          "start": 34.703,
+          "end": 34.943
+        },
+        {
+          "text": "nave?",
+          "start": 34.983,
+          "end": 35.183
+        }
+      ]
+    },
+    {
+      "start": 36.283,
+      "end": 37.523,
+      "text": "Dipende dal criterio che scegli.",
+      "words": [
+        {
+          "text": "Dipende",
+          "start": 36.283,
+          "end": 36.543
+        },
+        {
+          "text": "dal",
+          "start": 36.583,
+          "end": 36.683
+        },
+        {
+          "text": "criterio",
+          "start": 36.703,
+          "end": 37.003
+        },
+        {
+          "text": "che",
+          "start": 37.043,
+          "end": 37.103
+        },
+        {
+          "text": "scegli.",
+          "start": 37.143,
+          "end": 37.523
+        }
+      ]
+    },
+    {
+      "start": 38.083,
+      "end": 42.123,
+      "text": "Per le comunità nel tempo vale lo stesso: se in dieci anni un gruppo cambia",
+      "words": [
+        {
+          "text": "Per",
+          "start": 38.083,
+          "end": 38.203
+        },
+        {
+          "text": "le",
+          "start": 38.223,
+          "end": 38.283
+        },
+        {
+          "text": "comunità",
+          "start": 38.323,
+          "end": 38.663
+        },
+        {
+          "text": "nel",
+          "start": 38.723,
+          "end": 38.823
+        },
+        {
+          "text": "tempo",
+          "start": 38.843,
+          "end": 39.043
+        },
+        {
+          "text": "vale",
+          "start": 39.083,
+          "end": 39.243
+        },
+        {
+          "text": "lo",
+          "start": 39.283,
+          "end": 39.343
+        },
+        {
+          "text": "stesso:",
+          "start": 39.383,
+          "end": 39.743
+        },
+        {
+          "text": "se",
+          "start": 40.243,
+          "end": 40.323
+        },
+        {
+          "text": "in",
+          "start": 40.403,
+          "end": 40.483
+        },
+        {
+          "text": "dieci",
+          "start": 40.563,
+          "end": 40.903
+        },
+        {
+          "text": "anni",
+          "start": 41.023,
+          "end": 41.263
+        },
+        {
+          "text": "un",
+          "start": 41.323,
+          "end": 41.383
+        },
+        {
+          "text": "gruppo",
+          "start": 41.423,
+          "end": 41.703
+        },
+        {
+          "text": "cambia",
+          "start": 41.783,
+          "end": 42.123
+        }
+      ]
+    },
+    {
+      "start": 42.283,
+      "end": 44.903,
+      "text": "tutti i membri ma continua a esistere,",
+      "words": [
+        {
+          "text": "tutti",
+          "start": 42.283,
+          "end": 42.803
+        },
+        {
+          "text": "i",
+          "start": 42.863,
+          "end": 42.903
+        },
+        {
+          "text": "membri",
+          "start": 42.943,
+          "end": 43.443
+        },
+        {
+          "text": "ma",
+          "start": 43.743,
+          "end": 43.803
+        },
+        {
+          "text": "continua",
+          "start": 43.863,
+          "end": 44.263
+        },
+        {
+          "text": "a",
+          "start": 44.283,
+          "end": 44.323
+        },
+        {
+          "text": "esistere,",
+          "start": 44.383,
+          "end": 44.903
+        }
+      ]
+    },
+    {
+      "start": 45.723,
+      "end": 46.383,
+      "text": "è lo stesso gruppo?",
+      "words": [
+        {
+          "text": "è",
+          "start": 45.723,
+          "end": 45.763
+        },
+        {
+          "text": "lo",
+          "start": 45.803,
+          "end": 45.843
+        },
+        {
+          "text": "stesso",
+          "start": 45.863,
+          "end": 46.083
+        },
+        {
+          "text": "gruppo?",
+          "start": 46.123,
+          "end": 46.383
+        }
+      ]
+    }
+  ]
+}

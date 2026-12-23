@@ -1,0 +1,626 @@
+{
+  "duration": 45.047,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.98,
+      "text": "Un nodo con sei persone, tutte della stessa classe,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.04,
+          "end": 0.12
+        },
+        {
+          "text": "nodo",
+          "start": 0.18,
+          "end": 0.4
+        },
+        {
+          "text": "con",
+          "start": 0.46,
+          "end": 0.6
+        },
+        {
+          "text": "sei",
+          "start": 0.72,
+          "end": 0.88
+        },
+        {
+          "text": "persone,",
+          "start": 0.94,
+          "end": 1.52
+        },
+        {
+          "text": "tutte",
+          "start": 1.72,
+          "end": 2.04
+        },
+        {
+          "text": "della",
+          "start": 2.08,
+          "end": 2.26
+        },
+        {
+          "text": "stessa",
+          "start": 2.3,
+          "end": 2.54
+        },
+        {
+          "text": "classe,",
+          "start": 2.58,
+          "end": 2.98
+        }
+      ]
+    },
+    {
+      "start": 3.22,
+      "end": 3.801,
+      "text": "è perfetto.",
+      "words": [
+        {
+          "text": "è",
+          "start": 3.22,
+          "end": 3.2600000000000002
+        },
+        {
+          "text": "perfetto.",
+          "start": 3.301,
+          "end": 3.801
+        }
+      ]
+    },
+    {
+      "start": 4.461,
+      "end": 6.741,
+      "text": "Un nodo con tre e tre non dice niente.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 4.461,
+          "end": 4.541
+        },
+        {
+          "text": "nodo",
+          "start": 4.581,
+          "end": 4.781
+        },
+        {
+          "text": "con",
+          "start": 4.861,
+          "end": 5.021
+        },
+        {
+          "text": "tre",
+          "start": 5.121,
+          "end": 5.301
+        },
+        {
+          "text": "e",
+          "start": 5.501,
+          "end": 5.541
+        },
+        {
+          "text": "tre",
+          "start": 5.601,
+          "end": 5.741
+        },
+        {
+          "text": "non",
+          "start": 6.001,
+          "end": 6.121
+        },
+        {
+          "text": "dice",
+          "start": 6.161,
+          "end": 6.321
+        },
+        {
+          "text": "niente.",
+          "start": 6.381,
+          "end": 6.741
+        }
+      ]
+    },
+    {
+      "start": 7.341,
+      "end": 10.142,
+      "text": "Serve un numero che misuri questo disordine.",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 7.341,
+          "end": 7.621
+        },
+        {
+          "text": "un",
+          "start": 7.781,
+          "end": 7.881
+        },
+        {
+          "text": "numero",
+          "start": 7.941,
+          "end": 8.261
+        },
+        {
+          "text": "che",
+          "start": 8.341,
+          "end": 8.421
+        },
+        {
+          "text": "misuri",
+          "start": 8.481,
+          "end": 8.841
+        },
+        {
+          "text": "questo",
+          "start": 8.901,
+          "end": 9.221
+        },
+        {
+          "text": "disordine.",
+          "start": 9.441,
+          "end": 10.142
+        }
+      ]
+    },
+    {
+      "start": 10.722,
+      "end": 14.722,
+      "text": "Il Gini: uno meno la somma dei quadrati delle frazioni.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 10.722,
+          "end": 10.822
+        },
+        {
+          "text": "Gini:",
+          "start": 10.882,
+          "end": 11.142
+        },
+        {
+          "text": "uno",
+          "start": 11.822,
+          "end": 12.102
+        },
+        {
+          "text": "meno",
+          "start": 12.382,
+          "end": 12.582
+        },
+        {
+          "text": "la",
+          "start": 12.642,
+          "end": 12.702
+        },
+        {
+          "text": "somma",
+          "start": 12.802,
+          "end": 13.122
+        },
+        {
+          "text": "dei",
+          "start": 13.202,
+          "end": 13.322
+        },
+        {
+          "text": "quadrati",
+          "start": 13.362,
+          "end": 13.842
+        },
+        {
+          "text": "delle",
+          "start": 13.902,
+          "end": 14.102
+        },
+        {
+          "text": "frazioni.",
+          "start": 14.142,
+          "end": 14.722
+        }
+      ]
+    },
+    {
+      "start": 15.462,
+      "end": 21.643,
+      "text": "Uno e cinque: uno meno un trentaseiesimo, meno venticinque trentaseiesimi:",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 15.462,
+          "end": 15.582
+        },
+        {
+          "text": "e",
+          "start": 15.602,
+          "end": 15.642
+        },
+        {
+          "text": "cinque:",
+          "start": 15.702,
+          "end": 16.042
+        },
+        {
+          "text": "uno",
+          "start": 16.763,
+          "end": 17.003
+        },
+        {
+          "text": "meno",
+          "start": 17.503,
+          "end": 17.723
+        },
+        {
+          "text": "un",
+          "start": 17.983,
+          "end": 18.083
+        },
+        {
+          "text": "trentaseiesimo,",
+          "start": 18.163,
+          "end": 19.103
+        },
+        {
+          "text": "meno",
+          "start": 19.503,
+          "end": 19.703
+        },
+        {
+          "text": "venticinque",
+          "start": 19.823,
+          "end": 20.643
+        },
+        {
+          "text": "trentaseiesimi:",
+          "start": 20.743,
+          "end": 21.643
+        }
+      ]
+    },
+    {
+      "start": 22.243,
+      "end": 23.264,
+      "text": "zero virgola ventotto.",
+      "words": [
+        {
+          "text": "zero",
+          "start": 22.243,
+          "end": 22.423
+        },
+        {
+          "text": "virgola",
+          "start": 22.463,
+          "end": 22.763
+        },
+        {
+          "text": "ventotto.",
+          "start": 22.783,
+          "end": 23.264
+        }
+      ]
+    },
+    {
+      "start": 23.904,
+      "end": 29.164,
+      "text": "È la probabilità di sbagliare, se assegni la classe a caso secondo le proporzioni.",
+      "words": [
+        {
+          "text": "È",
+          "start": 23.904,
+          "end": 23.944
+        },
+        {
+          "text": "la",
+          "start": 24.084,
+          "end": 24.164
+        },
+        {
+          "text": "probabilità",
+          "start": 24.224,
+          "end": 24.864
+        },
+        {
+          "text": "di",
+          "start": 25.104,
+          "end": 25.184
+        },
+        {
+          "text": "sbagliare,",
+          "start": 25.244,
+          "end": 25.904
+        },
+        {
+          "text": "se",
+          "start": 26.324,
+          "end": 26.364
+        },
+        {
+          "text": "assegni",
+          "start": 26.404,
+          "end": 26.744
+        },
+        {
+          "text": "la",
+          "start": 26.784,
+          "end": 26.844
+        },
+        {
+          "text": "classe",
+          "start": 26.884,
+          "end": 27.164
+        },
+        {
+          "text": "a",
+          "start": 27.224,
+          "end": 27.264
+        },
+        {
+          "text": "caso",
+          "start": 27.384,
+          "end": 27.724
+        },
+        {
+          "text": "secondo",
+          "start": 27.864,
+          "end": 28.284
+        },
+        {
+          "text": "le",
+          "start": 28.344,
+          "end": 28.404
+        },
+        {
+          "text": "proporzioni.",
+          "start": 28.444,
+          "end": 29.164
+        }
+      ]
+    },
+    {
+      "start": 30.385,
+      "end": 32.345,
+      "text": "L'entropia la conosci già dalle distanze.",
+      "words": [
+        {
+          "text": "L'entropia",
+          "start": 30.385,
+          "end": 30.885
+        },
+        {
+          "text": "la",
+          "start": 31.025,
+          "end": 31.085
+        },
+        {
+          "text": "conosci",
+          "start": 31.125,
+          "end": 31.405
+        },
+        {
+          "text": "già",
+          "start": 31.465,
+          "end": 31.545
+        },
+        {
+          "text": "dalle",
+          "start": 31.645,
+          "end": 31.825
+        },
+        {
+          "text": "distanze.",
+          "start": 31.845,
+          "end": 32.345
+        }
+      ]
+    },
+    {
+      "start": 33.105,
+      "end": 37.546,
+      "text": "L'errore di classificazione è il più diretto: rispondi sempre la classe più frequente,",
+      "words": [
+        {
+          "text": "L'errore",
+          "start": 33.105,
+          "end": 33.485
+        },
+        {
+          "text": "di",
+          "start": 33.545,
+          "end": 33.585
+        },
+        {
+          "text": "classificazione",
+          "start": 33.625,
+          "end": 34.445
+        },
+        {
+          "text": "è",
+          "start": 34.505,
+          "end": 34.545
+        },
+        {
+          "text": "il",
+          "start": 34.585,
+          "end": 34.665
+        },
+        {
+          "text": "più",
+          "start": 34.685,
+          "end": 34.785
+        },
+        {
+          "text": "diretto:",
+          "start": 34.825,
+          "end": 35.225
+        },
+        {
+          "text": "rispondi",
+          "start": 35.545,
+          "end": 35.925
+        },
+        {
+          "text": "sempre",
+          "start": 36.045,
+          "end": 36.406
+        },
+        {
+          "text": "la",
+          "start": 36.486,
+          "end": 36.526
+        },
+        {
+          "text": "classe",
+          "start": 36.566,
+          "end": 36.826
+        },
+        {
+          "text": "più",
+          "start": 36.866,
+          "end": 36.946
+        },
+        {
+          "text": "frequente,",
+          "start": 36.986,
+          "end": 37.546
+        }
+      ]
+    },
+    {
+      "start": 37.826,
+      "end": 38.926,
+      "text": "e conta quanti ne sbagli.",
+      "words": [
+        {
+          "text": "e",
+          "start": 37.826,
+          "end": 37.866
+        },
+        {
+          "text": "conta",
+          "start": 37.906,
+          "end": 38.166
+        },
+        {
+          "text": "quanti",
+          "start": 38.206,
+          "end": 38.446
+        },
+        {
+          "text": "ne",
+          "start": 38.466,
+          "end": 38.526
+        },
+        {
+          "text": "sbagli.",
+          "start": 38.566,
+          "end": 38.926
+        }
+      ]
+    },
+    {
+      "start": 39.606,
+      "end": 41.946,
+      "text": "Tutte e tre valgono zero se il nodo è puro,",
+      "words": [
+        {
+          "text": "Tutte",
+          "start": 39.606,
+          "end": 39.826
+        },
+        {
+          "text": "e",
+          "start": 39.846,
+          "end": 39.886
+        },
+        {
+          "text": "tre",
+          "start": 39.906,
+          "end": 40.026
+        },
+        {
+          "text": "valgono",
+          "start": 40.206,
+          "end": 40.506
+        },
+        {
+          "text": "zero",
+          "start": 40.746,
+          "end": 41.086
+        },
+        {
+          "text": "se",
+          "start": 41.166,
+          "end": 41.246
+        },
+        {
+          "text": "il",
+          "start": 41.286,
+          "end": 41.346
+        },
+        {
+          "text": "nodo",
+          "start": 41.386,
+          "end": 41.566
+        },
+        {
+          "text": "è",
+          "start": 41.606,
+          "end": 41.646
+        },
+        {
+          "text": "puro,",
+          "start": 41.686,
+          "end": 41.946
+        }
+      ]
+    },
+    {
+      "start": 42.306,
+      "end": 44.547,
+      "text": "e sono massime quando le classi si equivalgono.",
+      "words": [
+        {
+          "text": "e",
+          "start": 42.306,
+          "end": 42.346
+        },
+        {
+          "text": "sono",
+          "start": 42.406,
+          "end": 42.586
+        },
+        {
+          "text": "massime",
+          "start": 42.626,
+          "end": 43.087
+        },
+        {
+          "text": "quando",
+          "start": 43.187,
+          "end": 43.427
+        },
+        {
+          "text": "le",
+          "start": 43.467,
+          "end": 43.527
+        },
+        {
+          "text": "classi",
+          "start": 43.567,
+          "end": 43.867
+        },
+        {
+          "text": "si",
+          "start": 43.907,
+          "end": 43.967
+        },
+        {
+          "text": "equivalgono.",
+          "start": 44.007,
+          "end": 44.547
+        }
+      ]
+    }
+  ]
+}

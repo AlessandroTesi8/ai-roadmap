@@ -1,0 +1,606 @@
+{
+  "duration": 45.748,
+  "segments": [
+    {
+      "start": 0.801,
+      "end": 2.241,
+      "text": "Il punto debole è quello che pensi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.801,
+          "end": 0.881
+        },
+        {
+          "text": "punto",
+          "start": 0.921,
+          "end": 1.161
+        },
+        {
+          "text": "debole",
+          "start": 1.181,
+          "end": 1.461
+        },
+        {
+          "text": "è",
+          "start": 1.481,
+          "end": 1.5210000000000001
+        },
+        {
+          "text": "quello",
+          "start": 1.521,
+          "end": 1.701
+        },
+        {
+          "text": "che",
+          "start": 1.721,
+          "end": 1.801
+        },
+        {
+          "text": "pensi.",
+          "start": 1.861,
+          "end": 2.241
+        }
+      ]
+    },
+    {
+      "start": 2.861,
+      "end": 6.082,
+      "text": "Fra due persone l'altezza differisce di trenta centimetri al massimo,",
+      "words": [
+        {
+          "text": "Fra",
+          "start": 2.861,
+          "end": 2.941
+        },
+        {
+          "text": "due",
+          "start": 3.001,
+          "end": 3.101
+        },
+        {
+          "text": "persone",
+          "start": 3.121,
+          "end": 3.441
+        },
+        {
+          "text": "l'altezza",
+          "start": 3.461,
+          "end": 3.882
+        },
+        {
+          "text": "differisce",
+          "start": 3.922,
+          "end": 4.362
+        },
+        {
+          "text": "di",
+          "start": 4.402,
+          "end": 4.482
+        },
+        {
+          "text": "trenta",
+          "start": 4.522,
+          "end": 4.822
+        },
+        {
+          "text": "centimetri",
+          "start": 4.882,
+          "end": 5.442
+        },
+        {
+          "text": "al",
+          "start": 5.502,
+          "end": 5.582
+        },
+        {
+          "text": "massimo,",
+          "start": 5.642,
+          "end": 6.082
+        }
+      ]
+    },
+    {
+      "start": 6.522,
+      "end": 9.322,
+      "text": "il reddito di centinaia di migliaia di euro.",
+      "words": [
+        {
+          "text": "il",
+          "start": 6.522,
+          "end": 6.602
+        },
+        {
+          "text": "reddito",
+          "start": 6.642,
+          "end": 6.962
+        },
+        {
+          "text": "di",
+          "start": 7.002,
+          "end": 7.082
+        },
+        {
+          "text": "centinaia",
+          "start": 7.222,
+          "end": 8.142
+        },
+        {
+          "text": "di",
+          "start": 8.342,
+          "end": 8.402
+        },
+        {
+          "text": "migliaia",
+          "start": 8.462,
+          "end": 8.862
+        },
+        {
+          "text": "di",
+          "start": 8.922,
+          "end": 8.982
+        },
+        {
+          "text": "euro.",
+          "start": 9.082,
+          "end": 9.322
+        }
+      ]
+    },
+    {
+      "start": 10.043,
+      "end": 11.623,
+      "text": "Nella somma, l'altezza non esiste.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 10.043,
+          "end": 10.243
+        },
+        {
+          "text": "somma,",
+          "start": 10.303,
+          "end": 10.583
+        },
+        {
+          "text": "l'altezza",
+          "start": 10.623,
+          "end": 11.023
+        },
+        {
+          "text": "non",
+          "start": 11.083,
+          "end": 11.183
+        },
+        {
+          "text": "esiste.",
+          "start": 11.243,
+          "end": 11.623
+        }
+      ]
+    },
+    {
+      "start": 12.243,
+      "end": 16.484,
+      "text": "Quindi normalizza, sempre, come abbiamo imparato all'inizio del corso.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 12.243,
+          "end": 12.503
+        },
+        {
+          "text": "normalizza,",
+          "start": 12.783,
+          "end": 13.483
+        },
+        {
+          "text": "sempre,",
+          "start": 14.003,
+          "end": 14.343
+        },
+        {
+          "text": "come",
+          "start": 14.883,
+          "end": 15.003
+        },
+        {
+          "text": "abbiamo",
+          "start": 15.023,
+          "end": 15.223
+        },
+        {
+          "text": "imparato",
+          "start": 15.243,
+          "end": 15.583
+        },
+        {
+          "text": "all'inizio",
+          "start": 15.623,
+          "end": 16.003
+        },
+        {
+          "text": "del",
+          "start": 16.023,
+          "end": 16.123
+        },
+        {
+          "text": "corso.",
+          "start": 16.183,
+          "end": 16.484
+        }
+      ]
+    },
+    {
+      "start": 17.404,
+      "end": 20.044,
+      "text": "Poi c'è la maledizione della dimensionalità.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 17.404,
+          "end": 17.524
+        },
+        {
+          "text": "c'è",
+          "start": 17.564,
+          "end": 17.684
+        },
+        {
+          "text": "la",
+          "start": 17.744,
+          "end": 17.804
+        },
+        {
+          "text": "maledizione",
+          "start": 17.864,
+          "end": 18.644
+        },
+        {
+          "text": "della",
+          "start": 18.684,
+          "end": 18.944
+        },
+        {
+          "text": "dimensionalità.",
+          "start": 19.064,
+          "end": 20.044
+        }
+      ]
+    },
+    {
+      "start": 20.844,
+      "end": 24.525,
+      "text": "Con troppi attributi tutti i punti sono quasi alla stessa distanza,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 20.844,
+          "end": 20.964
+        },
+        {
+          "text": "troppi",
+          "start": 20.984,
+          "end": 21.204
+        },
+        {
+          "text": "attributi",
+          "start": 21.244,
+          "end": 21.744
+        },
+        {
+          "text": "tutti",
+          "start": 22.284,
+          "end": 22.584
+        },
+        {
+          "text": "i",
+          "start": 22.644,
+          "end": 22.684
+        },
+        {
+          "text": "punti",
+          "start": 22.704,
+          "end": 23.025
+        },
+        {
+          "text": "sono",
+          "start": 23.085,
+          "end": 23.265
+        },
+        {
+          "text": "quasi",
+          "start": 23.325,
+          "end": 23.565
+        },
+        {
+          "text": "alla",
+          "start": 23.605,
+          "end": 23.725
+        },
+        {
+          "text": "stessa",
+          "start": 23.765,
+          "end": 23.985
+        },
+        {
+          "text": "distanza,",
+          "start": 24.045,
+          "end": 24.525
+        }
+      ]
+    },
+    {
+      "start": 25.025,
+      "end": 27.165,
+      "text": "e la parola vicino perde senso.",
+      "words": [
+        {
+          "text": "e",
+          "start": 25.025,
+          "end": 25.065
+        },
+        {
+          "text": "la",
+          "start": 25.105,
+          "end": 25.165
+        },
+        {
+          "text": "parola",
+          "start": 25.185,
+          "end": 25.445
+        },
+        {
+          "text": "vicino",
+          "start": 25.585,
+          "end": 26.125
+        },
+        {
+          "text": "perde",
+          "start": 26.565,
+          "end": 26.805
+        },
+        {
+          "text": "senso.",
+          "start": 26.845,
+          "end": 27.165
+        }
+      ]
+    },
+    {
+      "start": 28.125,
+      "end": 31.506,
+      "text": "Un rimedio citato è portare ogni vettore a lunghezza uno.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 28.125,
+          "end": 28.205
+        },
+        {
+          "text": "rimedio",
+          "start": 28.225,
+          "end": 28.505
+        },
+        {
+          "text": "citato",
+          "start": 28.565,
+          "end": 28.985
+        },
+        {
+          "text": "è",
+          "start": 29.326,
+          "end": 29.366
+        },
+        {
+          "text": "portare",
+          "start": 29.386,
+          "end": 29.726
+        },
+        {
+          "text": "ogni",
+          "start": 29.806,
+          "end": 30.046
+        },
+        {
+          "text": "vettore",
+          "start": 30.086,
+          "end": 30.606
+        },
+        {
+          "text": "a",
+          "start": 30.726,
+          "end": 30.766
+        },
+        {
+          "text": "lunghezza",
+          "start": 30.826,
+          "end": 31.246
+        },
+        {
+          "text": "uno.",
+          "start": 31.346,
+          "end": 31.506
+        }
+      ]
+    },
+    {
+      "start": 32.466,
+      "end": 35.646,
+      "text": "Tre, quattro diventa zero sei, zero otto.",
+      "words": [
+        {
+          "text": "Tre,",
+          "start": 32.466,
+          "end": 32.586
+        },
+        {
+          "text": "quattro",
+          "start": 33.006,
+          "end": 33.366
+        },
+        {
+          "text": "diventa",
+          "start": 33.986,
+          "end": 34.306
+        },
+        {
+          "text": "zero",
+          "start": 34.806,
+          "end": 34.946
+        },
+        {
+          "text": "sei,",
+          "start": 35.006,
+          "end": 35.146
+        },
+        {
+          "text": "zero",
+          "start": 35.206,
+          "end": 35.366
+        },
+        {
+          "text": "otto.",
+          "start": 35.446,
+          "end": 35.646
+        }
+      ]
+    },
+    {
+      "start": 36.707,
+      "end": 39.387,
+      "text": "Nella slide c'è scritto zero novantotto, ma è una svista.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 36.707,
+          "end": 36.887
+        },
+        {
+          "text": "slide",
+          "start": 36.947,
+          "end": 37.267
+        },
+        {
+          "text": "c'è",
+          "start": 37.327,
+          "end": 37.407
+        },
+        {
+          "text": "scritto",
+          "start": 37.447,
+          "end": 37.707
+        },
+        {
+          "text": "zero",
+          "start": 37.847,
+          "end": 38.067
+        },
+        {
+          "text": "novantotto,",
+          "start": 38.107,
+          "end": 38.667
+        },
+        {
+          "text": "ma",
+          "start": 38.707,
+          "end": 38.767
+        },
+        {
+          "text": "è",
+          "start": 38.867,
+          "end": 38.907
+        },
+        {
+          "text": "una",
+          "start": 38.927,
+          "end": 39.027
+        },
+        {
+          "text": "svista.",
+          "start": 39.067,
+          "end": 39.387
+        }
+      ]
+    },
+    {
+      "start": 40.807,
+      "end": 44.068,
+      "text": "Nel kNN non c'è altro: chi sceglie la distanza,",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 40.807,
+          "end": 40.927
+        },
+        {
+          "text": "kNN",
+          "start": 40.987,
+          "end": 41.627
+        },
+        {
+          "text": "non",
+          "start": 41.887,
+          "end": 42.007
+        },
+        {
+          "text": "c'è",
+          "start": 42.047,
+          "end": 42.148
+        },
+        {
+          "text": "altro:",
+          "start": 42.208,
+          "end": 42.448
+        },
+        {
+          "text": "chi",
+          "start": 42.968,
+          "end": 43.068
+        },
+        {
+          "text": "sceglie",
+          "start": 43.128,
+          "end": 43.448
+        },
+        {
+          "text": "la",
+          "start": 43.488,
+          "end": 43.528
+        },
+        {
+          "text": "distanza,",
+          "start": 43.568,
+          "end": 44.068
+        }
+      ]
+    },
+    {
+      "start": 44.488,
+      "end": 45.248,
+      "text": "ha scelto il modello.",
+      "words": [
+        {
+          "text": "ha",
+          "start": 44.488,
+          "end": 44.528
+        },
+        {
+          "text": "scelto",
+          "start": 44.568,
+          "end": 44.828
+        },
+        {
+          "text": "il",
+          "start": 44.868,
+          "end": 44.908
+        },
+        {
+          "text": "modello.",
+          "start": 44.948,
+          "end": 45.248
+        }
+      ]
+    }
+  ]
+}

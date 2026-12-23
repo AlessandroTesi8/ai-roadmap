@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ensemble e reti neurali</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Ensemble e reti neurali</h1><p>Lezioni 35 e 37 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Quanti giudici servono?</h2>
+<p class="lead">Voto di maggioranza fra classificatori indipendenti, tutti con lo stesso errore.</p>
+<label class="ctl"><span class="n">Classificatori</span><input type="range" id="gn" min="1" max="101" value="25" step="2"><output id="gno"></output></label>
+<label class="ctl"><span class="n">Errore di ciascuno</span><input type="range" id="ge" min="0.02" max="0.98" value="0.35" step="0.01"><output id="geo"></output></label>
+<div class="row"><div class="col"><canvas id="gcv" width="440" height="270"></canvas></div><div class="col"><canvas id="gd" width="440" height="270"></canvas></div></div>
+<div class="calc" id="go"></div>
+</section>
+<section class="card">
+<h2>2 · AdaBoost, un giro alla volta</h2>
+<p class="lead">Dieci record su una retta. Il classificatore debole è una soglia. Clic su un punto per cambiarne la classe.</p>
+<div class="btns"><button id="an">Un altro giro</button><button id="a0">Da capo</button></div>
+<canvas id="acv" width="820" height="250"></canvas>
+<div class="calc" id="ao"></div>
+</section>
+<section class="card">
+<h2>3 · Backpropagation, numero per numero</h2>
+<p class="lead">La rete della lezione: x₁ = 0.9, x₂ = 0.6, bias 1, tutti i pesi a 0.5, target 0.</p>
+<label class="ctl"><span class="n">λ (passo)</span><input type="range" id="bl" min="0.1" max="20" value="1" step="0.1"><output id="blo"></output></label>
+<label class="ctl"><span class="n">Target</span><input type="range" id="bt" min="0" max="1" value="0" step="0.1"><output id="bto"></output></label>
+<div class="btns"><button id="b1">Un aggiornamento</button><button id="b10">Dieci aggiornamenti</button><button id="b0">Da capo</button><button id="br">Pesi casuali</button></div>
+<div class="row"><div class="col"><div class="calc" id="bo"></div></div><div class="col"><canvas id="bcv" width="440" height="280"></canvas></div></div>
+</section>
+</main>
+<script>
+{
+  const E = (n, e) => { let s = 0, l = 0; for (let k = 0; k <= n; k++) { if (k) l += Math.log((n - k + 1) / k); if (k > n / 2) s += Math.exp(l + k * Math.log(e) + (n - k) * Math.log(1 - e)); } return s; };
+  on("gn ge", () => { const n = val("gn"), e = val("ge"), v = E(n, e); plot($("#gcv"), [{ pts: Array.from({ length: 51 }, (_, i) => [2 * i + 1, E(2 * i + 1, e)]), color: "#2a6fdb" }], [1, 101, 0, 1], { marks: [[n, v, "#c24f1c"]], xl: "classificatori", yl: "errore del voto" }); plot($("#gd"), [{ pts: [[0, 0], [1, 1]], color: "#c9ccd1" }, { f: (x) => E(n, Math.min(0.999, Math.max(0.001, x))), color: "#2a6fdb" }], [0, 1, 0, 1], { marks: [[e, v, "#c24f1c"]], xl: "errore di uno", yl: "errore del voto" }); $("#go").innerHTML = `Il voto sbaglia se sbagliano almeno ${(n + 1) / 2} su ${n}\nerrore del voto = <b>${f2(v, 4)}</b> contro ${f2(e)} di uno solo\n${e < 0.5 ? "sotto 0.5: aggiungere giudici aiuta" : e > 0.5 ? "sopra 0.5: aggiungere giudici peggiora" : "a 0.5 resta 0.5"}`; });
+}
+{
+  const X = Array.from({ length: 10 }, (_, i) => i + 1); let Y = [1, 1, 1, -1, -1, -1, -1, 1, 1, 1], w, M, log, v;
+  const h = (m, x) => (x < m.t ? m.s : -m.s), F = (x) => sum(M.map((m) => m.a * h(m, x)));
+  const init = () => { w = X.map(() => 0.1); M = []; log = "Pesi iniziali: 1/10 ciascuno."; draw(); };
+  const draw = () => { v = plot($("#acv"), M.slice(-1).map((m) => ({ pts: [[m.t, 0], [m.t, 1]], color: "#1f2328" })), [0.3, 10.7, 0, 1]); const g = $("#acv").getContext("2d"); X.forEach((x, i) => { g.fillStyle = Y[i] > 0 ? "#2a6fdb" : "#c24f1c"; g.beginPath(); g.arc(v.X(x), v.Y(0.55), 5 + Math.sqrt(w[i]) * 42, 0, 7); g.fill(); g.fillStyle = "#1f2328"; g.fillText(f2(w[i], 3), v.X(x) - 14, v.Y(0.12)); if (M.length) { g.fillStyle = F(x) > 0 ? "#2a6fdb" : "#c24f1c"; g.fillRect(v.X(x) - 16, v.Y(0.98), 32, 9); } }); $("#ao").innerHTML = log + (M.length ? `\n\nensemble di ${M.length}: errori <b>${X.filter((x, i) => Math.sign(F(x)) !== Y[i]).length}/10</b>\n${M.map((m, i) => `${i + 1}. x < ${m.t} → ${m.s > 0 ? "blu" : "rosso"}, α = ${f2(m.a, 3)}`).join("\n")}\nLa striscia in alto è il verdetto dell'ensemble.` : ""); };
+  click("an", () => { if (M.length >= 12) return; let b = null; for (let t = 0.5; t <= 10.5; t++) [1, -1].forEach((s) => { const e = sum(X.map((x, i) => (h({ t, s }, x) !== Y[i] ? w[i] : 0))); if (!b || e < b.e - 1e-12) b = { t, s, e }; }); b.a = 0.5 * Math.log((1 - b.e) / Math.max(b.e, 1e-9)); if (b.e >= 0.5 - 1e-9) { log = "Nessuna soglia fa meglio del caso: stop."; draw(); return; } const bad = X.filter((x, i) => h(b, x) !== Y[i]); w = w.map((q, i) => q * Math.exp(-b.a * Y[i] * h(b, X[i]))); const Z = sum(w); w = w.map((q) => q / Z); M.push(b); log = `giro ${M.length}: soglia ${b.t}, sbaglia ${bad.join(", ") || "nessuno"}\nε = ${f2(b.e, 3)}   α = ½ ln((1 − ε)/ε) = ${f2(b.a, 3)}\npesi degli sbagliati × e^α, dei giusti × e^−α, poi diviso Z = ${f2(Z, 3)}`; draw(); });
+  click("a0", () => { Y = [1, 1, 1, -1, -1, -1, -1, 1, 1, 1]; init(); }); $("#acv").onclick = (e) => { const r = e.target.getBoundingClientRect(), x = Math.round(v.inv(((e.clientX - r.left) * 820) / r.width, 100)[0]); if (x >= 1 && x <= 10) { Y[x - 1] *= -1; init(); } }; init();
+}
+{
+  const s = (z) => 1 / (1 + Math.exp(-z)), R = seed(12), X = [0.9, 0.6, 1]; let W, V, H, last;
+  const fwd = () => { const n = [0, 1].map((j) => sum(X.map((x, i) => x * W[i][j]))), z = n.map(s), n7 = z[0] * V[0] + z[1] * V[1] + V[2]; return { n, z, n7, o: s(n7) }; };
+  const err = (o) => 0.5 * (val("bt") - o) ** 2;
+  const step = () => { const l = val("bl"), t = val("bt"), { z, o } = fwd(), d7 = (t - o) * o * (1 - o), d = z.map((q, j) => q * (1 - q) * d7 * V[j]); W = W.map((r, i) => r.map((w, j) => w + l * d[j] * X[i])); V = V.map((q, j) => q + l * d7 * [...z, 1][j]); last = { d7, d }; H.push(err(fwd().o)); };
+  const draw = () => { const { n, z, n7, o } = fwd(), k = H.length - 1; plot($("#bcv"), [{ pts: H.map((e, i) => [i, e]), color: "#c24f1c" }], [0, Math.max(10, k), 0, Math.max(0.05, ...H)], { marks: [[k, H[k], "#c24f1c"]], xl: "aggiornamenti", yl: "errore ½(T − Z)²" }); $("#bo").innerHTML = `dopo ${k} aggiornamenti\nnet₄ = ${f2(n[0], 4)} → Z₄ = ${f2(z[0], 4)}\nnet₅ = ${f2(n[1], 4)} → Z₅ = ${f2(z[1], 4)}\nnet₇ = ${f2(n7, 4)} → Z₇ = <b>${f2(o, 4)}</b>\n${last ? `\nultimi δ: δ₇ = ${f2(last.d7, 4)}, δ₄ = ${f2(last.d[0], 4)}, δ₅ = ${f2(last.d[1], 4)}\n` : ""}\nw₁₄ ${f2(W[0][0], 3)}  w₂₄ ${f2(W[1][0], 3)}  w₃₄ ${f2(W[2][0], 3)}\nw₁₅ ${f2(W[0][1], 3)}  w₂₅ ${f2(W[1][1], 3)}  w₃₅ ${f2(W[2][1], 3)}\nw₄₇ ${f2(V[0], 3)}  w₅₇ ${f2(V[1], 3)}  w₆₇ ${f2(V[2], 3)}${Math.abs(z[0] - z[1]) < 1e-12 ? "\n<b>I neuroni 4 e 5 sono identici.</b>" : ""}`; };
+  const init = (r) => { const q = () => (r ? +(R() * 2 - 1).toFixed(2) : 0.5); W = X.map(() => [q(), q()]); V = [q(), q(), q()]; last = null; H = [err(fwd().o)]; draw(); };
+  click("b1", () => { step(); draw(); }); click("b10", () => { for (let i = 0; i < 10; i++) step(); draw(); }); click("b0", () => init()); click("br", () => init(true)); init(); ["bl", "bt"].forEach((i) => $("#" + i).addEventListener("input", () => { val(i); if (i === "bt") init(); })); val("bl"); val("bt");
+}
+</script>
+</body></html>

@@ -1,0 +1,566 @@
+{
+  "duration": 35.983,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 0.4,
+      "text": "Ci sei.",
+      "words": [
+        {
+          "text": "Ci",
+          "start": 0.02,
+          "end": 0.1
+        },
+        {
+          "text": "sei.",
+          "start": 0.16,
+          "end": 0.4
+        }
+      ]
+    },
+    {
+      "start": 1.12,
+      "end": 4.46,
+      "text": "Quarantaquattro lezioni alle spalle, e ora si tratta di usarle.",
+      "words": [
+        {
+          "text": "Quarantaquattro",
+          "start": 1.12,
+          "end": 1.74
+        },
+        {
+          "text": "lezioni",
+          "start": 1.78,
+          "end": 2.06
+        },
+        {
+          "text": "alle",
+          "start": 2.08,
+          "end": 2.2
+        },
+        {
+          "text": "spalle,",
+          "start": 2.24,
+          "end": 2.74
+        },
+        {
+          "text": "e",
+          "start": 3.14,
+          "end": 3.18
+        },
+        {
+          "text": "ora",
+          "start": 3.26,
+          "end": 3.4
+        },
+        {
+          "text": "si",
+          "start": 3.64,
+          "end": 3.72
+        },
+        {
+          "text": "tratta",
+          "start": 3.74,
+          "end": 3.96
+        },
+        {
+          "text": "di",
+          "start": 4.0,
+          "end": 4.04
+        },
+        {
+          "text": "usarle.",
+          "start": 4.08,
+          "end": 4.46
+        }
+      ]
+    },
+    {
+      "start": 5.44,
+      "end": 6.701,
+      "text": "L'esame ha due strade:",
+      "words": [
+        {
+          "text": "L'esame",
+          "start": 5.44,
+          "end": 5.8
+        },
+        {
+          "text": "ha",
+          "start": 6.12,
+          "end": 6.161
+        },
+        {
+          "text": "due",
+          "start": 6.221,
+          "end": 6.341
+        },
+        {
+          "text": "strade:",
+          "start": 6.381,
+          "end": 6.701
+        }
+      ]
+    },
+    {
+      "start": 7.421,
+      "end": 10.741,
+      "text": "il progetto, che si discute all'orale, oppure lo scritto,",
+      "words": [
+        {
+          "text": "il",
+          "start": 7.421,
+          "end": 7.501
+        },
+        {
+          "text": "progetto,",
+          "start": 7.541,
+          "end": 8.061
+        },
+        {
+          "text": "che",
+          "start": 8.461,
+          "end": 8.541
+        },
+        {
+          "text": "si",
+          "start": 8.601,
+          "end": 8.661
+        },
+        {
+          "text": "discute",
+          "start": 8.701,
+          "end": 8.981
+        },
+        {
+          "text": "all'orale,",
+          "start": 9.021,
+          "end": 9.441
+        },
+        {
+          "text": "oppure",
+          "start": 9.981,
+          "end": 10.201
+        },
+        {
+          "text": "lo",
+          "start": 10.281,
+          "end": 10.321
+        },
+        {
+          "text": "scritto,",
+          "start": 10.361,
+          "end": 10.741
+        }
+      ]
+    },
+    {
+      "start": 11.021,
+      "end": 13.481,
+      "text": "con esercizi e domande di teoria, e poi l'orale.",
+      "words": [
+        {
+          "text": "con",
+          "start": 11.021,
+          "end": 11.141
+        },
+        {
+          "text": "esercizi",
+          "start": 11.181,
+          "end": 11.681
+        },
+        {
+          "text": "e",
+          "start": 11.721,
+          "end": 11.761
+        },
+        {
+          "text": "domande",
+          "start": 11.781,
+          "end": 12.061
+        },
+        {
+          "text": "di",
+          "start": 12.101,
+          "end": 12.161
+        },
+        {
+          "text": "teoria,",
+          "start": 12.201,
+          "end": 12.581
+        },
+        {
+          "text": "e",
+          "start": 12.901,
+          "end": 12.941
+        },
+        {
+          "text": "poi",
+          "start": 12.981,
+          "end": 13.101
+        },
+        {
+          "text": "l'orale.",
+          "start": 13.141,
+          "end": 13.481
+        }
+      ]
+    },
+    {
+      "start": 14.241,
+      "end": 17.121,
+      "text": "Per date e modalità fidati solo della pagina ufficiale,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 14.241,
+          "end": 14.401
+        },
+        {
+          "text": "date",
+          "start": 14.441,
+          "end": 14.661
+        },
+        {
+          "text": "e",
+          "start": 14.681,
+          "end": 14.721
+        },
+        {
+          "text": "modalità",
+          "start": 14.721,
+          "end": 15.081
+        },
+        {
+          "text": "fidati",
+          "start": 15.301,
+          "end": 15.601
+        },
+        {
+          "text": "solo",
+          "start": 15.781,
+          "end": 16.061
+        },
+        {
+          "text": "della",
+          "start": 16.181,
+          "end": 16.361
+        },
+        {
+          "text": "pagina",
+          "start": 16.401,
+          "end": 16.661
+        },
+        {
+          "text": "ufficiale,",
+          "start": 16.661,
+          "end": 17.121
+        }
+      ]
+    },
+    {
+      "start": 17.401,
+      "end": 17.701,
+      "text": "non di me.",
+      "words": [
+        {
+          "text": "non",
+          "start": 17.401,
+          "end": 17.521
+        },
+        {
+          "text": "di",
+          "start": 17.541,
+          "end": 17.601
+        },
+        {
+          "text": "me.",
+          "start": 17.641,
+          "end": 17.701
+        }
+      ]
+    },
+    {
+      "start": 18.742,
+      "end": 20.422,
+      "text": "Gli esercizi a mano sono sempre gli stessi.",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 18.742,
+          "end": 18.842
+        },
+        {
+          "text": "esercizi",
+          "start": 18.862,
+          "end": 19.202
+        },
+        {
+          "text": "a",
+          "start": 19.242,
+          "end": 19.282
+        },
+        {
+          "text": "mano",
+          "start": 19.282,
+          "end": 19.442
+        },
+        {
+          "text": "sono",
+          "start": 19.482,
+          "end": 19.622
+        },
+        {
+          "text": "sempre",
+          "start": 19.682,
+          "end": 19.902
+        },
+        {
+          "text": "gli",
+          "start": 19.922,
+          "end": 20.042
+        },
+        {
+          "text": "stessi.",
+          "start": 20.082,
+          "end": 20.422
+        }
+      ]
+    },
+    {
+      "start": 20.982,
+      "end": 21.682,
+      "text": "Quattro famiglie.",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 20.982,
+          "end": 21.262
+        },
+        {
+          "text": "famiglie.",
+          "start": 21.282,
+          "end": 21.682
+        }
+      ]
+    },
+    {
+      "start": 22.402,
+      "end": 24.842,
+      "text": "Per ognuna devi saper partire da un foglio bianco.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 22.402,
+          "end": 22.522
+        },
+        {
+          "text": "ognuna",
+          "start": 22.582,
+          "end": 22.982
+        },
+        {
+          "text": "devi",
+          "start": 23.142,
+          "end": 23.302
+        },
+        {
+          "text": "saper",
+          "start": 23.342,
+          "end": 23.542
+        },
+        {
+          "text": "partire",
+          "start": 23.602,
+          "end": 23.922
+        },
+        {
+          "text": "da",
+          "start": 23.962,
+          "end": 24.002
+        },
+        {
+          "text": "un",
+          "start": 24.062,
+          "end": 24.122
+        },
+        {
+          "text": "foglio",
+          "start": 24.162,
+          "end": 24.382
+        },
+        {
+          "text": "bianco.",
+          "start": 24.422,
+          "end": 24.842
+        }
+      ]
+    },
+    {
+      "start": 25.702,
+      "end": 29.282,
+      "text": "Se un esercizio ti blocca, vai al capitolo, rifai il laboratorio,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 25.702,
+          "end": 25.762
+        },
+        {
+          "text": "un",
+          "start": 25.802,
+          "end": 25.842
+        },
+        {
+          "text": "esercizio",
+          "start": 25.882,
+          "end": 26.282
+        },
+        {
+          "text": "ti",
+          "start": 26.322,
+          "end": 26.382
+        },
+        {
+          "text": "blocca,",
+          "start": 26.422,
+          "end": 26.822
+        },
+        {
+          "text": "vai",
+          "start": 27.022,
+          "end": 27.182
+        },
+        {
+          "text": "al",
+          "start": 27.202,
+          "end": 27.302
+        },
+        {
+          "text": "capitolo,",
+          "start": 27.342,
+          "end": 27.842
+        },
+        {
+          "text": "rifai",
+          "start": 28.162,
+          "end": 28.522
+        },
+        {
+          "text": "il",
+          "start": 28.562,
+          "end": 28.622
+        },
+        {
+          "text": "laboratorio,",
+          "start": 28.662,
+          "end": 29.282
+        }
+      ]
+    },
+    {
+      "start": 29.722,
+      "end": 31.623,
+      "text": "e poi gli esercizi infiniti con numeri nuovi.",
+      "words": [
+        {
+          "text": "e",
+          "start": 29.722,
+          "end": 29.762
+        },
+        {
+          "text": "poi",
+          "start": 29.802,
+          "end": 29.922
+        },
+        {
+          "text": "gli",
+          "start": 29.922,
+          "end": 30.002
+        },
+        {
+          "text": "esercizi",
+          "start": 30.022,
+          "end": 30.422
+        },
+        {
+          "text": "infiniti",
+          "start": 30.462,
+          "end": 30.863
+        },
+        {
+          "text": "con",
+          "start": 30.903,
+          "end": 31.023
+        },
+        {
+          "text": "numeri",
+          "start": 31.063,
+          "end": 31.283
+        },
+        {
+          "text": "nuovi.",
+          "start": 31.323,
+          "end": 31.623
+        }
+      ]
+    },
+    {
+      "start": 32.503,
+      "end": 35.483,
+      "text": "Adesso ne facciamo quattro insieme, tutti dai fogli del corso.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 32.503,
+          "end": 32.723
+        },
+        {
+          "text": "ne",
+          "start": 32.743,
+          "end": 32.803
+        },
+        {
+          "text": "facciamo",
+          "start": 32.823,
+          "end": 33.103
+        },
+        {
+          "text": "quattro",
+          "start": 33.143,
+          "end": 33.403
+        },
+        {
+          "text": "insieme,",
+          "start": 33.443,
+          "end": 33.863
+        },
+        {
+          "text": "tutti",
+          "start": 34.183,
+          "end": 34.523
+        },
+        {
+          "text": "dai",
+          "start": 34.683,
+          "end": 34.783
+        },
+        {
+          "text": "fogli",
+          "start": 34.823,
+          "end": 35.003
+        },
+        {
+          "text": "del",
+          "start": 35.023,
+          "end": 35.143
+        },
+        {
+          "text": "corso.",
+          "start": 35.183,
+          "end": 35.483
+        }
+      ]
+    }
+  ]
+}

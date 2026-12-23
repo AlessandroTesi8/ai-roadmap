@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Preparare i dati</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Preparare i dati</h1><p>Lezioni 5 e 6 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Tre modi di tagliare</h2>
+<p class="lead">Prezzi, e sotto la classe di ognuno (s o n), usata solo dal taglio con entropia.</p>
+<input type="text" id="tv" value="100 110 110 120 120 125 130 130 135 140 150 160" aria-label="Valori">
+<div style="height:6px"></div>
+<input type="text" id="tc" value="s s s s s n s n n n n n" aria-label="Classi">
+<label class="ctl"><span class="n">Numero di classi</span><input type="range" id="tk" min="2" max="6" value="4" step="1"><output id="tko"></output></label>
+<div class="btns"><button id="t5">Aggiungi un prezzo di 500</button><button id="t0">Ripristina</button></div>
+<canvas id="tcv" width="820" height="230"></canvas>
+<div class="calc" id="to"></div>
+</section>
+<section class="card">
+<h2>2 · Tre normalizzazioni</h2>
+<p class="lead">Scrivi i valori. L'ultimo è comodo per provare un outlier.</p>
+<input type="text" id="nv" value="20 25 30 35 40 60" aria-label="Valori">
+<div class="btns"><button id="n1">Metti un outlier a 1000</button><button id="n0">Ripristina</button></div>
+<div class="scroll" id="nt"></div>
+<canvas id="ncv" width="820" height="190"></canvas>
+<div class="calc" id="no"></div>
+</section>
+<section class="card">
+<h2>3 · Trova la direzione migliore</h2>
+<p class="lead">Ruota la retta. I segmenti sono ciò che perdi, i punti rossi ciò che tieni.</p>
+<label class="ctl"><span class="n">Angolo (gradi)</span><input type="range" id="ca" min="0" max="180" value="0" step="1"><output id="cao"></output></label>
+<label class="ctl"><span class="n">Correlazione</span><input type="range" id="cc" min="0" max="0.98" value="0.7" step="0.02"><output id="cco"></output></label>
+<div class="row"><div class="col"><canvas id="ccv" width="440" height="400"></canvas></div><div class="col"><canvas id="cp" width="440" height="220"></canvas><div class="calc" id="co"></div></div></div>
+</section>
+</main>
+<script>
+{
+  const H = (l) => { const n = l.length; return -sum([...new Set(l)].map((c) => { const p = l.filter((x) => x === c).length / n; return p * Math.log2(p); })); };
+  const V0 = $("#tv").value, C0 = $("#tc").value;
+  const draw = () => {
+    const k = val("tk"), cl = $("#tc").value.trim().split(/\s+/), d = nums($("#tv").value).map((x, i) => [x, cl[i] ?? "n"]).sort((a, b) => a[0] - b[0]), x = d.map((p) => p[0]), n = x.length;
+    if (n < 3) return;
+    const a = x[0], b = x[n - 1], nat = Array.from({ length: k - 1 }, (_, i) => a + ((b - a) * (i + 1)) / k);
+    const fr = [...new Set(Array.from({ length: k - 1 }, (_, i) => { const j = Math.round(((i + 1) * n) / k); return (x[j - 1] + x[Math.min(j, n - 1)]) / 2; }))];
+    const en = []; let first = null;
+    for (let s = 0; s < k - 1; s++) {
+      let best = null; const cut = [-Infinity, ...en, Infinity].sort((p, q) => p - q);
+      for (let j = 1; j < cut.length; j++) { const g = d.filter((p) => p[0] >= cut[j - 1] && p[0] < cut[j]); for (let i = 1; i < g.length; i++) if (g[i][0] > g[i - 1][0]) { const G = (g.length / n) * (H(g.map((p) => p[1])) - (i * H(g.slice(0, i).map((p) => p[1])) + (g.length - i) * H(g.slice(i).map((p) => p[1]))) / g.length); if (G > (best?.G ?? 1e-9)) best = { G, t: (g[i][0] + g[i - 1][0]) / 2 }; } }
+      if (!best) break; en.push(best.t); first ??= best;
+    }
+    const v = plot($("#tcv"), [], [a, b === a ? a + 1 : b, 0, 3]), c = $("#tcv").getContext("2d");
+    [["larghezza uguale", nat], ["frequenza uguale", fr], ["entropia", en]].forEach(([t, q], r) => {
+      const y = v.Y(2.45 - r); c.fillStyle = "#5c6168"; c.fillText(t, 42, y - 22); const seen = {};
+      d.forEach(([z, l]) => { const h = (seen[z] = (seen[z] || 0) + 1) - 1; c.fillStyle = l === d[0][1] ? "#2a6fdb" : "#c24f1c"; c.beginPath(); c.arc(v.X(z), y - h * 10, 5, 0, 7); c.fill(); });
+      c.strokeStyle = PAL[2]; c.lineWidth = 2; q.forEach((t) => { c.beginPath(); c.moveTo(v.X(t), y - 24); c.lineTo(v.X(t), y + 12); c.stroke(); });
+    });
+    const cnt = (q) => { const s = [...q].sort((p, r) => p - r); return Array.from({ length: s.length + 1 }, (_, i) => x.filter((z) => z >= (s[i - 1] ?? -Infinity) && z < (s[i] ?? Infinity)).length).join(", "); };
+    $("#to").innerHTML = `larghezza uguale: δ = (${b} − ${a})/${k} = ${f2((b - a) / k)}   elementi per classe: <b>${cnt(nat)}</b>\nfrequenza uguale: circa ${f2(n / k, 1)} ciascuna   elementi per classe: <b>${cnt(fr)}</b>\nentropia: ${first ? `primo taglio a <b>${first.t}</b>, guadagno ${f2(first.G, 3)} bit` : "nessun taglio utile"}; poi ${en.slice(1).join(", ") || "basta così: gli intervalli sono puri"}`;
+  };
+  click("t5", () => { $("#tv").value += " 500"; $("#tc").value += " n"; draw(); }); click("t0", () => { $("#tv").value = V0; $("#tc").value = C0; draw(); });
+  on("tv tc tk", draw);
+}
+{
+  const draw = () => {
+    const x = nums($("#nv").value); if (x.length < 2) return;
+    const a = Math.min(...x), b = Math.max(...x), m = mean(x), s = sd(x), M = Math.max(...x.map(Math.abs)); let j = 0; while (M / 10 ** j >= 1) j++;
+    const mm = x.map((t) => (t - a) / (b - a || 1)), z = x.map((t) => (t - m) / (s || 1)), de = x.map((t) => t / 10 ** j);
+    table($("#nt"), ["originale", ...x], [["min-max", ...mm.map((t) => f2(t, 3))], ["z-score", ...z.map((t) => f2(t, 3))], ["decimale", ...de.map((t) => +t.toFixed(4))]]);
+    const c = $("#ncv").getContext("2d"); c.fillStyle = "#fff"; c.fillRect(0, 0, 820, 190); c.font = "13px sans-serif";
+    [["min-max", mm, 0, 1], ["z-score", z, Math.min(...z), Math.max(...z)], ["decimale", de, Math.min(0, ...de), 1]].forEach(([t, q, l, h], r) => { const y = 40 + r * 55; c.fillStyle = "#5c6168"; c.fillText(t, 10, y + 4); c.strokeStyle = "#c9ccd1"; c.beginPath(); c.moveTo(90, y); c.lineTo(800, y); c.stroke(); q.forEach((u, i) => { c.fillStyle = PAL[i % 8]; c.beginPath(); c.arc(90 + (710 * (u - l)) / (h - l || 1), y, 7, 0, 7); c.fill(); }); c.fillStyle = "#8a9097"; c.fillText(f2(l), 86, y + 22); c.fillText(f2(h), 775, y + 22); });
+    const near = mm.filter((t) => t < 0.1).length;
+    $("#no").innerHTML = `min ${a}, max ${b}, media ${f2(m)}, dev. std ${f2(s)} (n − 1), j = ${j}\nCon min-max, ${near} valori su ${x.length} stanno sotto 0.1.${near > x.length / 2 ? " <b>L'outlier li ha schiacciati.</b>" : ""}\nLo z-score non ha un massimo fisso, ma anche media e deviazione standard risentono dell'outlier.`;
+  };
+  click("n1", () => { const x = nums($("#nv").value); x[x.length - 1] = 1000; $("#nv").value = x.join(" "); draw(); }); click("n0", () => { $("#nv").value = "20 25 30 35 40 60"; draw(); });
+  on("nv", draw);
+}
+{
+  const R = seed(7), Z = Array.from({ length: 60 }, () => [gauss(R), gauss(R)]);
+  const draw = () => {
+    const t = (val("ca") * Math.PI) / 180, r = val("cc"), Q = Z.map(([a, b]) => [a, r * a + Math.sqrt(1 - r * r) * b]), mx = mean(Q.map((p) => p[0])), my = mean(Q.map((p) => p[1])), P = Q.map(([a, b]) => [a - mx, b - my]), n = P.length - 1;
+    const sx = sum(P.map((p) => p[0] ** 2)) / n, sy = sum(P.map((p) => p[1] ** 2)) / n, sxy = sum(P.map((p) => p[0] * p[1])) / n;
+    const V = (u) => sx * Math.cos(u) ** 2 + sy * Math.sin(u) ** 2 + 2 * sxy * Math.sin(u) * Math.cos(u), d = Math.sqrt(((sx - sy) / 2) ** 2 + sxy ** 2), l1 = (sx + sy) / 2 + d, l2 = (sx + sy) / 2 - d, best = 0.5 * Math.atan2(2 * sxy, sx - sy), u = [Math.cos(t), Math.sin(t)];
+    const pr = P.map((p) => { const k = p[0] * u[0] + p[1] * u[1]; return [k * u[0], k * u[1]]; });
+    const v = plot($("#ccv"), [{ pts: [[-4 * u[0], -4 * u[1]], [4 * u[0], 4 * u[1]]], color: "#1f2328" }, ...P.map((p, i) => ({ pts: [p, pr[i]], color: "#d8dbe0", w: 1 }))], [-3.3, 3.3, -3, 3], { marks: P.map((p) => [...p, "#2a6fdb"]) });
+    const c = $("#ccv").getContext("2d"); c.fillStyle = "#c24f1c"; pr.forEach((p) => { c.beginPath(); c.arc(v.X(p[0]), v.Y(p[1]), 3, 0, 7); c.fill(); });
+    plot($("#cp"), [{ f: (g) => V((g * Math.PI) / 180), color: "#2a6fdb" }], [0, 180, 0, l1 * 1.1], { marks: [[val("ca"), V(t), "#c24f1c"]], xl: "angolo", yl: "varianza proiettata" });
+    $("#co").innerHTML = `V = (${f2(sx)}  ${f2(sxy)} ; ${f2(sxy)}  ${f2(sy)})\nvarianza sulla retta: <b>${f2(V(t), 3)}</b>, cioè il ${f2((100 * V(t)) / (l1 + l2), 1)}%\nmassimo possibile: λ₁ = ${f2(l1, 3)} a ${f2(((best * 180) / Math.PI + 180) % 180, 0)}°  (${f2((100 * l1) / (l1 + l2), 1)}%)\nλ₂ = ${f2(l2, 3)}`;
+  };
+  on("ca cc", draw);
+}
+</script>
+</body></html>

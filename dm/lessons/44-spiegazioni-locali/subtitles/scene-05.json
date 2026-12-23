@@ -1,0 +1,438 @@
+{
+  "duration": 32.282,
+  "segments": [
+    {
+      "start": 1.159,
+      "end": 3.639,
+      "text": "Cinque metodi, cinque tipi di risposta.",
+      "words": [
+        {
+          "text": "Cinque",
+          "start": 1.159,
+          "end": 1.559
+        },
+        {
+          "text": "metodi,",
+          "start": 1.599,
+          "end": 1.999
+        },
+        {
+          "text": "cinque",
+          "start": 2.439,
+          "end": 2.819
+        },
+        {
+          "text": "tipi",
+          "start": 2.839,
+          "end": 3.039
+        },
+        {
+          "text": "di",
+          "start": 3.079,
+          "end": 3.139
+        },
+        {
+          "text": "risposta.",
+          "start": 3.179,
+          "end": 3.639
+        }
+      ]
+    },
+    {
+      "start": 4.419,
+      "end": 7.239,
+      "text": "Se all'orale ti chiedono di confrontarli, parti da questa tabella:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 4.419,
+          "end": 4.499
+        },
+        {
+          "text": "all'orale",
+          "start": 4.539,
+          "end": 4.919
+        },
+        {
+          "text": "ti",
+          "start": 4.959,
+          "end": 5.019
+        },
+        {
+          "text": "chiedono",
+          "start": 5.059,
+          "end": 5.319
+        },
+        {
+          "text": "di",
+          "start": 5.359,
+          "end": 5.419
+        },
+        {
+          "text": "confrontarli,",
+          "start": 5.459,
+          "end": 6.059
+        },
+        {
+          "text": "parti",
+          "start": 6.199,
+          "end": 6.519
+        },
+        {
+          "text": "da",
+          "start": 6.559,
+          "end": 6.619
+        },
+        {
+          "text": "questa",
+          "start": 6.639,
+          "end": 6.839
+        },
+        {
+          "text": "tabella:",
+          "start": 6.879,
+          "end": 7.239
+        }
+      ]
+    },
+    {
+      "start": 7.819,
+      "end": 11.38,
+      "text": "globale o locale, e che cosa ti restituisce.",
+      "words": [
+        {
+          "text": "globale",
+          "start": 7.819,
+          "end": 8.279
+        },
+        {
+          "text": "o",
+          "start": 8.599,
+          "end": 8.639
+        },
+        {
+          "text": "locale,",
+          "start": 8.739,
+          "end": 9.159
+        },
+        {
+          "text": "e",
+          "start": 9.8,
+          "end": 9.84
+        },
+        {
+          "text": "che",
+          "start": 9.96,
+          "end": 10.06
+        },
+        {
+          "text": "cosa",
+          "start": 10.2,
+          "end": 10.54
+        },
+        {
+          "text": "ti",
+          "start": 10.66,
+          "end": 10.74
+        },
+        {
+          "text": "restituisce.",
+          "start": 10.8,
+          "end": 11.38
+        }
+      ]
+    },
+    {
+      "start": 12.56,
+      "end": 15.0,
+      "text": "Restano problemi aperti, e il corso li dichiara.",
+      "words": [
+        {
+          "text": "Restano",
+          "start": 12.56,
+          "end": 12.84
+        },
+        {
+          "text": "problemi",
+          "start": 12.88,
+          "end": 13.18
+        },
+        {
+          "text": "aperti,",
+          "start": 13.2,
+          "end": 13.56
+        },
+        {
+          "text": "e",
+          "start": 14.04,
+          "end": 14.08
+        },
+        {
+          "text": "il",
+          "start": 14.1,
+          "end": 14.16
+        },
+        {
+          "text": "corso",
+          "start": 14.2,
+          "end": 14.44
+        },
+        {
+          "text": "li",
+          "start": 14.5,
+          "end": 14.58
+        },
+        {
+          "text": "dichiara.",
+          "start": 14.6,
+          "end": 15.0
+        }
+      ]
+    },
+    {
+      "start": 15.76,
+      "end": 19.461,
+      "text": "Nessuno ha una definizione condivisa di che cosa sia una spiegazione,",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 15.76,
+          "end": 16.26
+        },
+        {
+          "text": "ha",
+          "start": 16.3,
+          "end": 16.36
+        },
+        {
+          "text": "una",
+          "start": 16.4,
+          "end": 16.52
+        },
+        {
+          "text": "definizione",
+          "start": 16.54,
+          "end": 17.06
+        },
+        {
+          "text": "condivisa",
+          "start": 17.14,
+          "end": 17.78
+        },
+        {
+          "text": "di",
+          "start": 17.84,
+          "end": 17.92
+        },
+        {
+          "text": "che",
+          "start": 18.02,
+          "end": 18.12
+        },
+        {
+          "text": "cosa",
+          "start": 18.24,
+          "end": 18.481
+        },
+        {
+          "text": "sia",
+          "start": 18.541,
+          "end": 18.661
+        },
+        {
+          "text": "una",
+          "start": 18.701,
+          "end": 18.821
+        },
+        {
+          "text": "spiegazione,",
+          "start": 18.841,
+          "end": 19.461
+        }
+      ]
+    },
+    {
+      "start": 19.981,
+      "end": 22.701,
+      "text": "e misurare quanto un umano la capisca è difficilissimo.",
+      "words": [
+        {
+          "text": "e",
+          "start": 19.981,
+          "end": 20.021
+        },
+        {
+          "text": "misurare",
+          "start": 20.081,
+          "end": 20.461
+        },
+        {
+          "text": "quanto",
+          "start": 20.521,
+          "end": 20.821
+        },
+        {
+          "text": "un",
+          "start": 20.861,
+          "end": 20.941
+        },
+        {
+          "text": "umano",
+          "start": 20.981,
+          "end": 21.241
+        },
+        {
+          "text": "la",
+          "start": 21.281,
+          "end": 21.341
+        },
+        {
+          "text": "capisca",
+          "start": 21.381,
+          "end": 21.721
+        },
+        {
+          "text": "è",
+          "start": 21.781,
+          "end": 21.821
+        },
+        {
+          "text": "difficilissimo.",
+          "start": 21.901,
+          "end": 22.701
+        }
+      ]
+    },
+    {
+      "start": 23.761,
+      "end": 25.541,
+      "text": "Con questo il programma è completo.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 23.761,
+          "end": 23.861
+        },
+        {
+          "text": "questo",
+          "start": 23.901,
+          "end": 24.161
+        },
+        {
+          "text": "il",
+          "start": 24.421,
+          "end": 24.501
+        },
+        {
+          "text": "programma",
+          "start": 24.561,
+          "end": 24.961
+        },
+        {
+          "text": "è",
+          "start": 25.021,
+          "end": 25.061
+        },
+        {
+          "text": "completo.",
+          "start": 25.101,
+          "end": 25.541
+        }
+      ]
+    },
+    {
+      "start": 26.201,
+      "end": 30.462,
+      "text": "Nell'ultima lezione rimettiamo tutto in ordine, ci esercitiamo con i testi del corso,",
+      "words": [
+        {
+          "text": "Nell'ultima",
+          "start": 26.201,
+          "end": 26.641
+        },
+        {
+          "text": "lezione",
+          "start": 26.661,
+          "end": 27.021
+        },
+        {
+          "text": "rimettiamo",
+          "start": 27.081,
+          "end": 27.462
+        },
+        {
+          "text": "tutto",
+          "start": 27.582,
+          "end": 27.882
+        },
+        {
+          "text": "in",
+          "start": 27.942,
+          "end": 28.022
+        },
+        {
+          "text": "ordine,",
+          "start": 28.082,
+          "end": 28.402
+        },
+        {
+          "text": "ci",
+          "start": 28.822,
+          "end": 28.902
+        },
+        {
+          "text": "esercitiamo",
+          "start": 28.942,
+          "end": 29.462
+        },
+        {
+          "text": "con",
+          "start": 29.522,
+          "end": 29.642
+        },
+        {
+          "text": "i",
+          "start": 29.682,
+          "end": 29.722
+        },
+        {
+          "text": "testi",
+          "start": 29.722,
+          "end": 29.942
+        },
+        {
+          "text": "del",
+          "start": 29.982,
+          "end": 30.082
+        },
+        {
+          "text": "corso,",
+          "start": 30.122,
+          "end": 30.462
+        }
+      ]
+    },
+    {
+      "start": 30.822,
+      "end": 31.782,
+      "text": "e prepariamo l'esame.",
+      "words": [
+        {
+          "text": "e",
+          "start": 30.822,
+          "end": 30.862
+        },
+        {
+          "text": "prepariamo",
+          "start": 30.942,
+          "end": 31.422
+        },
+        {
+          "text": "l'esame.",
+          "start": 31.442,
+          "end": 31.782
+        }
+      ]
+    }
+  ]
+}

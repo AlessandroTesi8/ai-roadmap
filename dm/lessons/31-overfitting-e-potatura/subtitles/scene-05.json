@@ -1,0 +1,602 @@
+{
+  "duration": 40.798,
+  "segments": [
+    {
+      "start": 0.231,
+      "end": 2.052,
+      "text": "C'è un modo elegante di dire la stessa cosa.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 0.231,
+          "end": 0.331
+        },
+        {
+          "text": "un",
+          "start": 0.371,
+          "end": 0.411
+        },
+        {
+          "text": "modo",
+          "start": 0.451,
+          "end": 0.591
+        },
+        {
+          "text": "elegante",
+          "start": 0.631,
+          "end": 1.051
+        },
+        {
+          "text": "di",
+          "start": 1.091,
+          "end": 1.151
+        },
+        {
+          "text": "dire",
+          "start": 1.191,
+          "end": 1.351
+        },
+        {
+          "text": "la",
+          "start": 1.411,
+          "end": 1.471
+        },
+        {
+          "text": "stessa",
+          "start": 1.491,
+          "end": 1.752
+        },
+        {
+          "text": "cosa.",
+          "start": 1.792,
+          "end": 2.052
+        }
+      ]
+    },
+    {
+      "start": 3.052,
+      "end": 5.672,
+      "text": "Tu hai la tabella dei clienti ma non le etichette,",
+      "words": [
+        {
+          "text": "Tu",
+          "start": 3.052,
+          "end": 3.132
+        },
+        {
+          "text": "hai",
+          "start": 3.152,
+          "end": 3.212
+        },
+        {
+          "text": "la",
+          "start": 3.292,
+          "end": 3.352
+        },
+        {
+          "text": "tabella",
+          "start": 3.372,
+          "end": 3.632
+        },
+        {
+          "text": "dei",
+          "start": 3.652,
+          "end": 3.752
+        },
+        {
+          "text": "clienti",
+          "start": 3.772,
+          "end": 4.232
+        },
+        {
+          "text": "ma",
+          "start": 4.492,
+          "end": 4.572
+        },
+        {
+          "text": "non",
+          "start": 4.752,
+          "end": 4.912
+        },
+        {
+          "text": "le",
+          "start": 4.992,
+          "end": 5.052
+        },
+        {
+          "text": "etichette,",
+          "start": 5.112,
+          "end": 5.672
+        }
+      ]
+    },
+    {
+      "start": 5.952,
+      "end": 8.353,
+      "text": "e io devo spedirtele spendendo meno possibile.",
+      "words": [
+        {
+          "text": "e",
+          "start": 5.952,
+          "end": 5.992
+        },
+        {
+          "text": "io",
+          "start": 6.032,
+          "end": 6.132
+        },
+        {
+          "text": "devo",
+          "start": 6.172,
+          "end": 6.332
+        },
+        {
+          "text": "spedirtele",
+          "start": 6.392,
+          "end": 6.952
+        },
+        {
+          "text": "spendendo",
+          "start": 6.992,
+          "end": 7.413
+        },
+        {
+          "text": "meno",
+          "start": 7.533,
+          "end": 7.753
+        },
+        {
+          "text": "possibile.",
+          "start": 7.813,
+          "end": 8.353
+        }
+      ]
+    },
+    {
+      "start": 9.153,
+      "end": 10.633,
+      "text": "Posso mandarti mille risposte.",
+      "words": [
+        {
+          "text": "Posso",
+          "start": 9.153,
+          "end": 9.373
+        },
+        {
+          "text": "mandarti",
+          "start": 9.393,
+          "end": 9.753
+        },
+        {
+          "text": "mille",
+          "start": 9.853,
+          "end": 10.113
+        },
+        {
+          "text": "risposte.",
+          "start": 10.153,
+          "end": 10.633
+        }
+      ]
+    },
+    {
+      "start": 11.213,
+      "end": 14.454,
+      "text": "Oppure un piccolo albero, e la lista dei casi in cui sbaglia.",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 11.213,
+          "end": 11.513
+        },
+        {
+          "text": "un",
+          "start": 11.573,
+          "end": 11.653
+        },
+        {
+          "text": "piccolo",
+          "start": 11.713,
+          "end": 12.113
+        },
+        {
+          "text": "albero,",
+          "start": 12.213,
+          "end": 12.593
+        },
+        {
+          "text": "e",
+          "start": 12.893,
+          "end": 12.933
+        },
+        {
+          "text": "la",
+          "start": 13.054,
+          "end": 13.114
+        },
+        {
+          "text": "lista",
+          "start": 13.154,
+          "end": 13.394
+        },
+        {
+          "text": "dei",
+          "start": 13.434,
+          "end": 13.554
+        },
+        {
+          "text": "casi",
+          "start": 13.574,
+          "end": 13.794
+        },
+        {
+          "text": "in",
+          "start": 13.834,
+          "end": 13.894
+        },
+        {
+          "text": "cui",
+          "start": 13.914,
+          "end": 14.034
+        },
+        {
+          "text": "sbaglia.",
+          "start": 14.074,
+          "end": 14.454
+        }
+      ]
+    },
+    {
+      "start": 15.574,
+      "end": 18.494,
+      "text": "Il costo totale è il modello, più le correzioni.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 15.574,
+          "end": 15.654
+        },
+        {
+          "text": "costo",
+          "start": 15.714,
+          "end": 15.974
+        },
+        {
+          "text": "totale",
+          "start": 16.034,
+          "end": 16.394
+        },
+        {
+          "text": "è",
+          "start": 16.634,
+          "end": 16.674
+        },
+        {
+          "text": "il",
+          "start": 16.794,
+          "end": 16.894
+        },
+        {
+          "text": "modello,",
+          "start": 16.954,
+          "end": 17.414
+        },
+        {
+          "text": "più",
+          "start": 17.634,
+          "end": 17.754
+        },
+        {
+          "text": "le",
+          "start": 17.834,
+          "end": 17.894
+        },
+        {
+          "text": "correzioni.",
+          "start": 17.934,
+          "end": 18.494
+        }
+      ]
+    },
+    {
+      "start": 19.415,
+      "end": 23.175,
+      "text": "Un albero enorme non sbaglia niente, ma costa tantissimo da scrivere.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 19.415,
+          "end": 19.495
+        },
+        {
+          "text": "albero",
+          "start": 19.535,
+          "end": 19.815
+        },
+        {
+          "text": "enorme",
+          "start": 19.895,
+          "end": 20.415
+        },
+        {
+          "text": "non",
+          "start": 20.715,
+          "end": 20.815
+        },
+        {
+          "text": "sbaglia",
+          "start": 20.835,
+          "end": 21.095
+        },
+        {
+          "text": "niente,",
+          "start": 21.135,
+          "end": 21.435
+        },
+        {
+          "text": "ma",
+          "start": 21.475,
+          "end": 21.515
+        },
+        {
+          "text": "costa",
+          "start": 21.595,
+          "end": 21.875
+        },
+        {
+          "text": "tantissimo",
+          "start": 21.955,
+          "end": 22.635
+        },
+        {
+          "text": "da",
+          "start": 22.675,
+          "end": 22.735
+        },
+        {
+          "text": "scrivere.",
+          "start": 22.775,
+          "end": 23.175
+        }
+      ]
+    },
+    {
+      "start": 23.875,
+      "end": 27.496,
+      "text": "Uno minuscolo costa poco, ma ha una lista infinita di eccezioni.",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 23.875,
+          "end": 23.995
+        },
+        {
+          "text": "minuscolo",
+          "start": 24.035,
+          "end": 24.536
+        },
+        {
+          "text": "costa",
+          "start": 24.596,
+          "end": 24.796
+        },
+        {
+          "text": "poco,",
+          "start": 24.836,
+          "end": 25.096
+        },
+        {
+          "text": "ma",
+          "start": 25.476,
+          "end": 25.536
+        },
+        {
+          "text": "ha",
+          "start": 25.656,
+          "end": 25.696
+        },
+        {
+          "text": "una",
+          "start": 25.776,
+          "end": 25.896
+        },
+        {
+          "text": "lista",
+          "start": 25.936,
+          "end": 26.196
+        },
+        {
+          "text": "infinita",
+          "start": 26.256,
+          "end": 26.796
+        },
+        {
+          "text": "di",
+          "start": 26.836,
+          "end": 26.896
+        },
+        {
+          "text": "eccezioni.",
+          "start": 26.956,
+          "end": 27.496
+        }
+      ]
+    },
+    {
+      "start": 28.396,
+      "end": 32.417,
+      "text": "In mezzo c'è il minimo, ed è il modello che ha capito qualcosa davvero.",
+      "words": [
+        {
+          "text": "In",
+          "start": 28.396,
+          "end": 28.456
+        },
+        {
+          "text": "mezzo",
+          "start": 28.496,
+          "end": 28.776
+        },
+        {
+          "text": "c'è",
+          "start": 29.116,
+          "end": 29.216
+        },
+        {
+          "text": "il",
+          "start": 29.296,
+          "end": 29.396
+        },
+        {
+          "text": "minimo,",
+          "start": 29.456,
+          "end": 29.796
+        },
+        {
+          "text": "ed",
+          "start": 30.177,
+          "end": 30.257
+        },
+        {
+          "text": "è",
+          "start": 30.297,
+          "end": 30.337
+        },
+        {
+          "text": "il",
+          "start": 30.377,
+          "end": 30.457
+        },
+        {
+          "text": "modello",
+          "start": 30.517,
+          "end": 30.937
+        },
+        {
+          "text": "che",
+          "start": 31.057,
+          "end": 31.157
+        },
+        {
+          "text": "ha",
+          "start": 31.157,
+          "end": 31.217
+        },
+        {
+          "text": "capito",
+          "start": 31.277,
+          "end": 31.577
+        },
+        {
+          "text": "qualcosa",
+          "start": 31.597,
+          "end": 32.017
+        },
+        {
+          "text": "davvero.",
+          "start": 32.057,
+          "end": 32.417
+        }
+      ]
+    },
+    {
+      "start": 33.297,
+      "end": 37.578,
+      "text": "Si chiama minimum description length, e lo ritroverai nelle regole:",
+      "words": [
+        {
+          "text": "Si",
+          "start": 33.297,
+          "end": 33.377
+        },
+        {
+          "text": "chiama",
+          "start": 33.417,
+          "end": 33.617
+        },
+        {
+          "text": "minimum",
+          "start": 33.957,
+          "end": 34.377
+        },
+        {
+          "text": "description",
+          "start": 34.597,
+          "end": 35.217
+        },
+        {
+          "text": "length,",
+          "start": 35.437,
+          "end": 35.778
+        },
+        {
+          "text": "e",
+          "start": 36.318,
+          "end": 36.358
+        },
+        {
+          "text": "lo",
+          "start": 36.438,
+          "end": 36.518
+        },
+        {
+          "text": "ritroverai",
+          "start": 36.558,
+          "end": 36.998
+        },
+        {
+          "text": "nelle",
+          "start": 37.038,
+          "end": 37.198
+        },
+        {
+          "text": "regole:",
+          "start": 37.258,
+          "end": 37.578
+        }
+      ]
+    },
+    {
+      "start": 37.998,
+      "end": 40.298,
+      "text": "RIPPER lo usa per decidere quando smettere.",
+      "words": [
+        {
+          "text": "RIPPER",
+          "start": 37.998,
+          "end": 38.358
+        },
+        {
+          "text": "lo",
+          "start": 38.618,
+          "end": 38.698
+        },
+        {
+          "text": "usa",
+          "start": 38.758,
+          "end": 38.918
+        },
+        {
+          "text": "per",
+          "start": 38.958,
+          "end": 39.078
+        },
+        {
+          "text": "decidere",
+          "start": 39.118,
+          "end": 39.498
+        },
+        {
+          "text": "quando",
+          "start": 39.618,
+          "end": 39.898
+        },
+        {
+          "text": "smettere.",
+          "start": 39.918,
+          "end": 40.298
+        }
+      ]
+    }
+  ]
+}

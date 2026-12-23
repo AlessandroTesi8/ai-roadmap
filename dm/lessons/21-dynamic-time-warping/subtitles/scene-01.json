@@ -1,0 +1,622 @@
+{
+  "duration": 45.283,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 4.22,
+      "text": "Due serie con lo stesso picco, ma in una arriva un po' dopo.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 0.08,
+          "end": 0.26
+        },
+        {
+          "text": "serie",
+          "start": 0.38,
+          "end": 0.76
+        },
+        {
+          "text": "con",
+          "start": 0.98,
+          "end": 1.14
+        },
+        {
+          "text": "lo",
+          "start": 1.22,
+          "end": 1.3
+        },
+        {
+          "text": "stesso",
+          "start": 1.36,
+          "end": 1.76
+        },
+        {
+          "text": "picco,",
+          "start": 1.82,
+          "end": 2.2
+        },
+        {
+          "text": "ma",
+          "start": 2.56,
+          "end": 2.64
+        },
+        {
+          "text": "in",
+          "start": 2.78,
+          "end": 2.88
+        },
+        {
+          "text": "una",
+          "start": 2.94,
+          "end": 3.12
+        },
+        {
+          "text": "arriva",
+          "start": 3.26,
+          "end": 3.6
+        },
+        {
+          "text": "un",
+          "start": 3.68,
+          "end": 3.74
+        },
+        {
+          "text": "po'",
+          "start": 3.8,
+          "end": 3.86
+        },
+        {
+          "text": "dopo.",
+          "start": 3.94,
+          "end": 4.22
+        }
+      ]
+    },
+    {
+      "start": 5.22,
+      "end": 10.321,
+      "text": "La distanza euclidea confronta istante con istante, e misura un disastro.",
+      "words": [
+        {
+          "text": "La",
+          "start": 5.22,
+          "end": 5.28
+        },
+        {
+          "text": "distanza",
+          "start": 5.32,
+          "end": 5.7
+        },
+        {
+          "text": "euclidea",
+          "start": 5.74,
+          "end": 6.3
+        },
+        {
+          "text": "confronta",
+          "start": 6.62,
+          "end": 7.08
+        },
+        {
+          "text": "istante",
+          "start": 7.28,
+          "end": 7.901
+        },
+        {
+          "text": "con",
+          "start": 8.081,
+          "end": 8.221
+        },
+        {
+          "text": "istante,",
+          "start": 8.281,
+          "end": 8.861
+        },
+        {
+          "text": "e",
+          "start": 9.261,
+          "end": 9.301
+        },
+        {
+          "text": "misura",
+          "start": 9.341,
+          "end": 9.641
+        },
+        {
+          "text": "un",
+          "start": 9.681,
+          "end": 9.761
+        },
+        {
+          "text": "disastro.",
+          "start": 9.781,
+          "end": 10.321
+        }
+      ]
+    },
+    {
+      "start": 11.401,
+      "end": 14.841,
+      "text": "Il dynamic time warping allunga e accorcia il tempo:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 11.401,
+          "end": 11.501
+        },
+        {
+          "text": "dynamic",
+          "start": 11.561,
+          "end": 12.001
+        },
+        {
+          "text": "time",
+          "start": 12.101,
+          "end": 12.361
+        },
+        {
+          "text": "warping",
+          "start": 12.381,
+          "end": 12.861
+        },
+        {
+          "text": "allunga",
+          "start": 13.141,
+          "end": 13.721
+        },
+        {
+          "text": "e",
+          "start": 13.861,
+          "end": 13.901
+        },
+        {
+          "text": "accorcia",
+          "start": 13.921,
+          "end": 14.321
+        },
+        {
+          "text": "il",
+          "start": 14.381,
+          "end": 14.441
+        },
+        {
+          "text": "tempo:",
+          "start": 14.481,
+          "end": 14.841
+        }
+      ]
+    },
+    {
+      "start": 15.521,
+      "end": 19.101,
+      "text": "collega il picco con il picco, e la parte piatta con la parte piatta.",
+      "words": [
+        {
+          "text": "collega",
+          "start": 15.521,
+          "end": 15.841
+        },
+        {
+          "text": "il",
+          "start": 15.901,
+          "end": 15.961
+        },
+        {
+          "text": "picco",
+          "start": 16.041,
+          "end": 16.301
+        },
+        {
+          "text": "con",
+          "start": 16.341,
+          "end": 16.461
+        },
+        {
+          "text": "il",
+          "start": 16.501,
+          "end": 16.581
+        },
+        {
+          "text": "picco,",
+          "start": 16.641,
+          "end": 16.961
+        },
+        {
+          "text": "e",
+          "start": 17.441,
+          "end": 17.481
+        },
+        {
+          "text": "la",
+          "start": 17.541,
+          "end": 17.601
+        },
+        {
+          "text": "parte",
+          "start": 17.641,
+          "end": 17.861
+        },
+        {
+          "text": "piatta",
+          "start": 17.901,
+          "end": 18.181
+        },
+        {
+          "text": "con",
+          "start": 18.221,
+          "end": 18.341
+        },
+        {
+          "text": "la",
+          "start": 18.381,
+          "end": 18.441
+        },
+        {
+          "text": "parte",
+          "start": 18.481,
+          "end": 18.701
+        },
+        {
+          "text": "piatta.",
+          "start": 18.741,
+          "end": 19.101
+        }
+      ]
+    },
+    {
+      "start": 20.181,
+      "end": 23.902,
+      "text": "Un punto può stare insieme a più punti dell'altra serie.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 20.181,
+          "end": 20.301
+        },
+        {
+          "text": "punto",
+          "start": 20.401,
+          "end": 20.821
+        },
+        {
+          "text": "può",
+          "start": 21.141,
+          "end": 21.261
+        },
+        {
+          "text": "stare",
+          "start": 21.341,
+          "end": 21.561
+        },
+        {
+          "text": "insieme",
+          "start": 21.621,
+          "end": 22.041
+        },
+        {
+          "text": "a",
+          "start": 22.221,
+          "end": 22.261
+        },
+        {
+          "text": "più",
+          "start": 22.421,
+          "end": 22.561
+        },
+        {
+          "text": "punti",
+          "start": 22.681,
+          "end": 23.021
+        },
+        {
+          "text": "dell'altra",
+          "start": 23.061,
+          "end": 23.522
+        },
+        {
+          "text": "serie.",
+          "start": 23.582,
+          "end": 23.902
+        }
+      ]
+    },
+    {
+      "start": 24.982,
+      "end": 25.482,
+      "text": "Vale la pena?",
+      "words": [
+        {
+          "text": "Vale",
+          "start": 24.982,
+          "end": 25.142
+        },
+        {
+          "text": "la",
+          "start": 25.182,
+          "end": 25.242
+        },
+        {
+          "text": "pena?",
+          "start": 25.282,
+          "end": 25.482
+        }
+      ]
+    },
+    {
+      "start": 26.822,
+      "end": 31.002,
+      "text": "Le slide confrontano i due metodi sulla classificazione con il vicino più simile.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 26.822,
+          "end": 26.902
+        },
+        {
+          "text": "slide",
+          "start": 26.962,
+          "end": 27.382
+        },
+        {
+          "text": "confrontano",
+          "start": 27.482,
+          "end": 28.022
+        },
+        {
+          "text": "i",
+          "start": 28.142,
+          "end": 28.182
+        },
+        {
+          "text": "due",
+          "start": 28.222,
+          "end": 28.342
+        },
+        {
+          "text": "metodi",
+          "start": 28.382,
+          "end": 28.702
+        },
+        {
+          "text": "sulla",
+          "start": 28.862,
+          "end": 29.082
+        },
+        {
+          "text": "classificazione",
+          "start": 29.102,
+          "end": 29.822
+        },
+        {
+          "text": "con",
+          "start": 29.882,
+          "end": 29.982
+        },
+        {
+          "text": "il",
+          "start": 30.022,
+          "end": 30.102
+        },
+        {
+          "text": "vicino",
+          "start": 30.122,
+          "end": 30.422
+        },
+        {
+          "text": "più",
+          "start": 30.462,
+          "end": 30.542
+        },
+        {
+          "text": "simile.",
+          "start": 30.642,
+          "end": 31.002
+        }
+      ]
+    },
+    {
+      "start": 31.862,
+      "end": 35.442,
+      "text": "Sulle foglie l'errore passa da trentatré per cento a quattro.",
+      "words": [
+        {
+          "text": "Sulle",
+          "start": 31.862,
+          "end": 32.062
+        },
+        {
+          "text": "foglie",
+          "start": 32.102,
+          "end": 32.462
+        },
+        {
+          "text": "l'errore",
+          "start": 32.682,
+          "end": 33.042
+        },
+        {
+          "text": "passa",
+          "start": 33.082,
+          "end": 33.322
+        },
+        {
+          "text": "da",
+          "start": 33.362,
+          "end": 33.422
+        },
+        {
+          "text": "trentatré",
+          "start": 33.522,
+          "end": 33.982
+        },
+        {
+          "text": "per",
+          "start": 34.082,
+          "end": 34.202
+        },
+        {
+          "text": "cento",
+          "start": 34.282,
+          "end": 34.642
+        },
+        {
+          "text": "a",
+          "start": 34.802,
+          "end": 34.842
+        },
+        {
+          "text": "quattro.",
+          "start": 34.982,
+          "end": 35.442
+        }
+      ]
+    },
+    {
+      "start": 36.082,
+      "end": 38.943,
+      "text": "Sul gesto della pistola, da cinque e mezzo a uno.",
+      "words": [
+        {
+          "text": "Sul",
+          "start": 36.082,
+          "end": 36.222
+        },
+        {
+          "text": "gesto",
+          "start": 36.262,
+          "end": 36.482
+        },
+        {
+          "text": "della",
+          "start": 36.522,
+          "end": 36.682
+        },
+        {
+          "text": "pistola,",
+          "start": 36.722,
+          "end": 37.182
+        },
+        {
+          "text": "da",
+          "start": 37.582,
+          "end": 37.642
+        },
+        {
+          "text": "cinque",
+          "start": 37.742,
+          "end": 38.022
+        },
+        {
+          "text": "e",
+          "start": 38.042,
+          "end": 38.082
+        },
+        {
+          "text": "mezzo",
+          "start": 38.122,
+          "end": 38.442
+        },
+        {
+          "text": "a",
+          "start": 38.602,
+          "end": 38.642
+        },
+        {
+          "text": "uno.",
+          "start": 38.762,
+          "end": 38.943
+        }
+      ]
+    },
+    {
+      "start": 39.683,
+      "end": 41.223,
+      "text": "Su un altro dataset va a zero.",
+      "words": [
+        {
+          "text": "Su",
+          "start": 39.683,
+          "end": 39.743
+        },
+        {
+          "text": "un",
+          "start": 39.763,
+          "end": 39.823
+        },
+        {
+          "text": "altro",
+          "start": 39.863,
+          "end": 40.083
+        },
+        {
+          "text": "dataset",
+          "start": 40.123,
+          "end": 40.543
+        },
+        {
+          "text": "va",
+          "start": 40.663,
+          "end": 40.763
+        },
+        {
+          "text": "a",
+          "start": 40.843,
+          "end": 40.883
+        },
+        {
+          "text": "zero.",
+          "start": 40.963,
+          "end": 41.223
+        }
+      ]
+    },
+    {
+      "start": 42.263,
+      "end": 44.783,
+      "text": "Il prezzo lo vedremo dopo, ed è salato.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 42.263,
+          "end": 42.343
+        },
+        {
+          "text": "prezzo",
+          "start": 42.403,
+          "end": 42.803
+        },
+        {
+          "text": "lo",
+          "start": 43.023,
+          "end": 43.103
+        },
+        {
+          "text": "vedremo",
+          "start": 43.143,
+          "end": 43.483
+        },
+        {
+          "text": "dopo,",
+          "start": 43.523,
+          "end": 43.803
+        },
+        {
+          "text": "ed",
+          "start": 44.243,
+          "end": 44.303
+        },
+        {
+          "text": "è",
+          "start": 44.343,
+          "end": 44.383
+        },
+        {
+          "text": "salato.",
+          "start": 44.463,
+          "end": 44.783
+        }
+      ]
+    }
+  ]
+}

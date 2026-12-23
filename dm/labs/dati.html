@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Guardare i dati</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Guardare i dati</h1><p>Lezioni 3 e 4 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Quanti bin?</h2>
+<p class="lead">Mille valori con due gobbe. Cambia il numero di bin.</p>
+<label class="ctl"><span class="n">Numero di bin</span><input type="range" id="hb" min="2" max="200" value="11" step="1"><output id="hbo"></output></label>
+<div class="btns"><button id="hs">Sturges</button><button id="hc">Scott</button><button id="hn">Altri dati</button></div>
+<canvas id="hcv" width="820" height="290"></canvas>
+<div class="calc" id="ho"></div>
+</section>
+<section class="card">
+<h2>2 · Box plot e outlier</h2>
+<p class="lead">Trascina i punti in orizzontale. Rosso: outlier per la regola IQR. Cerchio viola: outlier per lo z-score.</p>
+<label class="ctl"><span class="n">Soglia dello z-score</span><input type="range" id="bz" min="1.5" max="3" value="2" step="0.1"><output id="bzo"></output></label>
+<canvas id="bcv" width="820" height="230"></canvas>
+<div class="calc" id="bo"></div>
+</section>
+<section class="card">
+<h2>3 · Pearson e Spearman</h2>
+<p class="lead">Trascina i punti. Clic nel vuoto per aggiungerne uno, doppio clic per toglierlo.</p>
+<div class="btns"><button id="p1">Retta</button><button id="p2">Parabola</button><button id="p3">Cubica</button><button id="p4">Nuvola + un outlier</button></div>
+<div class="row"><div class="col"><canvas id="pcv" width="520" height="340"></canvas></div><div class="col"><div id="pb"></div><div class="calc" id="po"></div></div></div>
+</section>
+</main>
+<script>
+{
+  let s = 1, D = [];
+  const gen = () => { const R = seed(s++); D = Array.from({ length: 1000 }, () => (R() < 0.55 ? 35 + 8 * gauss(R) : 65 + 7 * gauss(R))); };
+  gen();
+  const scott = () => { const h = (3.5 * sd(D)) / Math.cbrt(1000); return [h, Math.ceil((Math.max(...D) - Math.min(...D)) / h)]; };
+  const draw = () => {
+    const k = val("hb"), a = Math.min(...D), b = Math.max(...D), c = Array(k).fill(0), w = (b - a) / k;
+    D.forEach((x) => c[Math.min(k - 1, Math.floor((x - a) / w))]++);
+    const m = Math.max(...c), v = plot($("#hcv"), [], [a, b, 0, m]), g = $("#hcv").getContext("2d");
+    g.fillStyle = "#2a6fdb"; c.forEach((n, i) => { const x = v.X(a + i * w); g.fillRect(x, v.Y(n), Math.max(1, v.X(a + (i + 1) * w) - x - (k < 90 ? 1 : 0)), v.Y(0) - v.Y(n)); });
+    const [h, ks] = scott();
+    $("#ho").innerHTML = `larghezza di un bin: <b>${f2(w)}</b>\nSturges: ⌈log₂ 1000 + 1⌉ = 11 bin\nScott: h = 3.5·${f2(sd(D))}/∛1000 = ${f2(h)} → ${ks} bin`;
+  };
+  click("hs", () => { $("#hb").value = 11; draw(); }); click("hc", () => { $("#hb").value = scott()[1]; draw(); }); click("hn", () => { gen(); draw(); });
+  on("hb", draw);
+}
+{
+  const P = [12, 18, 21, 24, 25, 27, 30, 31, 34, 38, 42, 47].map((x) => [x, 0.5]); let v;
+  const q = (a, p) => { const h = (a.length - 1) * p, i = Math.floor(h); return a[i] + (h - i) * ((a[i + 1] ?? a[i]) - a[i]); };
+  const draw = () => {
+    P.forEach((p) => { p[0] = Math.max(0, Math.min(100, p[0])); p[1] = 0.25; });
+    const a = P.map((p) => p[0]).sort((x, y) => x - y), [q1, q2, q3] = [0.25, 0.5, 0.75].map((p) => q(a, p)), r = q3 - q1, lo = q1 - 1.5 * r, hi = q3 + 1.5 * r, m = mean(a), s = sd(a), t = val("bz");
+    const out = (x) => x < lo || x > hi, zo = (x) => Math.abs(x - m) / s > t;
+    v = plot($("#bcv"), [], [0, 100, 0, 1], { marks: P.map((p) => [p[0], 0.25, out(p[0]) ? "#d23c3c" : "#2a6fdb"]) });
+    const g = $("#bcv").getContext("2d"), y = v.Y(0.72), inn = a.filter((x) => !out(x));
+    g.strokeStyle = "#1f2328"; g.lineWidth = 2; g.strokeRect(v.X(q1), y - 24, v.X(q3) - v.X(q1), 48);
+    g.beginPath(); g.moveTo(v.X(q2), y - 24); g.lineTo(v.X(q2), y + 24); g.moveTo(v.X(inn[0]), y); g.lineTo(v.X(q1), y); g.moveTo(v.X(q3), y); g.lineTo(v.X(inn.at(-1)), y); g.stroke();
+    P.forEach((p) => { if (zo(p[0])) { g.strokeStyle = "#8a4fd1"; g.lineWidth = 2.5; g.beginPath(); g.arc(v.X(p[0]), v.Y(0.25), 11, 0, 7); g.stroke(); } });
+    $("#bo").innerHTML = `Q1 = ${f2(q1, 1)}   mediana = ${f2(q2, 1)}   Q3 = ${f2(q3, 1)}   IQR = ${f2(r, 1)}\nregola IQR: normali fra ${f2(lo, 1)} e ${f2(hi, 1)} → <b>${a.filter(out).length} outlier</b>\nz-score: media ${f2(m, 1)}, dev. std ${f2(s, 1)}, normali fra ${f2(m - t * s, 1)} e ${f2(m + t * s, 1)} → <b>${a.filter(zo).length} outlier</b>\nCon 12 valori lo z-score non può mai superare (n−1)/√n = 3.18.`;
+  };
+  on("bz", draw); drag($("#bcv"), () => ({ v, pts: P }), draw);
+}
+{
+  let P = [], v; const R = seed(5);
+  const set = (f, n = 15) => { P = Array.from({ length: n }, (_, i) => { const x = -3 + (6 * i) / (n - 1); return [x, f(x)]; }); };
+  const rank = (a) => a.map((x) => { const l = a.filter((y) => y < x - 1e-9).length, e = a.filter((y) => Math.abs(y - x) <= 1e-9).length; return l + (e + 1) / 2; });
+  const cor = (x, y) => { const a = mean(x), b = mean(y); return sum(x.map((t, i) => (t - a) * (y[i] - b))) / Math.sqrt(sum(x.map((t) => (t - a) ** 2)) * sum(y.map((t) => (t - b) ** 2))); };
+  const draw = () => {
+    v = plot($("#pcv"), [], [-5, 5, -10, 10], { marks: P.map((p) => [...p, "#2a6fdb"]) });
+    const x = P.map((p) => p[0]), y = P.map((p) => p[1]), a = cor(x, y), b = cor(rank(x), rank(y));
+    bars($("#pb"), [["Pearson", Math.abs(a), "#2a6fdb", f2(a, 3)], ["Spearman", Math.abs(b), "#c24f1c", f2(b, 3)]]);
+    $("#po").innerHTML = `${P.length} punti\nPearson usa i valori: misura quanto stanno su una <b>retta</b>.\nSpearman usa i ranghi: misura quanto la relazione è <b>monotona</b>.`;
+  };
+  click("p1", () => { set((x) => 2 * x); draw(); }); click("p2", () => { set((x) => x * x - 4); draw(); }); click("p3", () => { set((x) => x ** 3 / 3); draw(); });
+  click("p4", () => { P = Array.from({ length: 14 }, () => [-2 + gauss(R) * 0.8, -3 + gauss(R) * 1.8]); P.push([4.5, 9]); draw(); });
+  set((x) => 2 * x + gauss(R)); draw();
+  drag($("#pcv"), () => ({ v, pts: P }), draw, { add: (x, y) => P.push([x, y]), del: (i) => P.length > 3 && P.splice(i, 1) });
+}
+</script>
+</body></html>

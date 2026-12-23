@@ -1,0 +1,790 @@
+{
+  "duration": 50.121,
+  "segments": [
+    {
+      "start": 0.517,
+      "end": 1.677,
+      "text": "L'esercizio delle slide.",
+      "words": [
+        {
+          "text": "L'esercizio",
+          "start": 0.517,
+          "end": 1.037
+        },
+        {
+          "text": "delle",
+          "start": 1.077,
+          "end": 1.237
+        },
+        {
+          "text": "slide.",
+          "start": 1.277,
+          "end": 1.677
+        }
+      ]
+    },
+    {
+      "start": 2.217,
+      "end": 5.757,
+      "text": "Quattro sequenze, soglia sessanta per cento: due virgola quattro,",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 2.217,
+          "end": 2.477
+        },
+        {
+          "text": "sequenze,",
+          "start": 2.517,
+          "end": 2.997
+        },
+        {
+          "text": "soglia",
+          "start": 3.257,
+          "end": 3.557
+        },
+        {
+          "text": "sessanta",
+          "start": 3.617,
+          "end": 4.017
+        },
+        {
+          "text": "per",
+          "start": 4.057,
+          "end": 4.157
+        },
+        {
+          "text": "cento:",
+          "start": 4.217,
+          "end": 4.557
+        },
+        {
+          "text": "due",
+          "start": 5.017,
+          "end": 5.137
+        },
+        {
+          "text": "virgola",
+          "start": 5.157,
+          "end": 5.437
+        },
+        {
+          "text": "quattro,",
+          "start": 5.457,
+          "end": 5.757
+        }
+      ]
+    },
+    {
+      "start": 5.797,
+      "end": 6.777,
+      "text": "quindi servono tre.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 5.797,
+          "end": 5.997
+        },
+        {
+          "text": "servono",
+          "start": 6.197,
+          "end": 6.537
+        },
+        {
+          "text": "tre.",
+          "start": 6.637,
+          "end": 6.777
+        }
+      ]
+    },
+    {
+      "start": 7.557,
+      "end": 10.958,
+      "text": "Singoli: la E compare in una sequenza sola, e sparisce.",
+      "words": [
+        {
+          "text": "Singoli:",
+          "start": 7.557,
+          "end": 7.917
+        },
+        {
+          "text": "la",
+          "start": 8.457,
+          "end": 8.557
+        },
+        {
+          "text": "E",
+          "start": 8.637,
+          "end": 8.677
+        },
+        {
+          "text": "compare",
+          "start": 8.777,
+          "end": 9.177
+        },
+        {
+          "text": "in",
+          "start": 9.217,
+          "end": 9.277
+        },
+        {
+          "text": "una",
+          "start": 9.297,
+          "end": 9.417
+        },
+        {
+          "text": "sequenza",
+          "start": 9.477,
+          "end": 9.918
+        },
+        {
+          "text": "sola,",
+          "start": 9.998,
+          "end": 10.278
+        },
+        {
+          "text": "e",
+          "start": 10.498,
+          "end": 10.538
+        },
+        {
+          "text": "sparisce.",
+          "start": 10.578,
+          "end": 10.958
+        }
+      ]
+    },
+    {
+      "start": 11.618,
+      "end": 14.558,
+      "text": "Le coppie sono sedici ordinate e sei contemporanee.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 11.618,
+          "end": 11.698
+        },
+        {
+          "text": "coppie",
+          "start": 11.718,
+          "end": 11.998
+        },
+        {
+          "text": "sono",
+          "start": 12.058,
+          "end": 12.238
+        },
+        {
+          "text": "sedici",
+          "start": 12.318,
+          "end": 12.658
+        },
+        {
+          "text": "ordinate",
+          "start": 12.718,
+          "end": 13.218
+        },
+        {
+          "text": "e",
+          "start": 13.438,
+          "end": 13.478
+        },
+        {
+          "text": "sei",
+          "start": 13.618,
+          "end": 13.778
+        },
+        {
+          "text": "contemporanee.",
+          "start": 13.798,
+          "end": 14.558
+        }
+      ]
+    },
+    {
+      "start": 14.938,
+      "end": 15.658,
+      "text": "Ne restano cinque.",
+      "words": [
+        {
+          "text": "Ne",
+          "start": 14.938,
+          "end": 14.978
+        },
+        {
+          "text": "restano",
+          "start": 15.038,
+          "end": 15.278
+        },
+        {
+          "text": "cinque.",
+          "start": 15.318,
+          "end": 15.658
+        }
+      ]
+    },
+    {
+      "start": 16.198,
+      "end": 17.238,
+      "text": "Per esempio C dopo C:",
+      "words": [
+        {
+          "text": "Per",
+          "start": 16.198,
+          "end": 16.298
+        },
+        {
+          "text": "esempio",
+          "start": 16.318,
+          "end": 16.618
+        },
+        {
+          "text": "C",
+          "start": 16.778,
+          "end": 16.818
+        },
+        {
+          "text": "dopo",
+          "start": 16.958,
+          "end": 17.138
+        },
+        {
+          "text": "C:",
+          "start": 17.198,
+          "end": 17.238
+        }
+      ]
+    },
+    {
+      "start": 17.838,
+      "end": 18.658,
+      "text": "c'è in tutte e quattro.",
+      "words": [
+        {
+          "text": "c'è",
+          "start": 17.838,
+          "end": 17.938
+        },
+        {
+          "text": "in",
+          "start": 17.998,
+          "end": 18.058
+        },
+        {
+          "text": "tutte",
+          "start": 18.078,
+          "end": 18.278
+        },
+        {
+          "text": "e",
+          "start": 18.298,
+          "end": 18.338
+        },
+        {
+          "text": "quattro.",
+          "start": 18.318,
+          "end": 18.658
+        }
+      ]
+    },
+    {
+      "start": 19.258,
+      "end": 21.538,
+      "text": "B e C insieme, invece, solo nella prima.",
+      "words": [
+        {
+          "text": "B",
+          "start": 19.258,
+          "end": 19.298
+        },
+        {
+          "text": "e",
+          "start": 19.418,
+          "end": 19.458
+        },
+        {
+          "text": "C",
+          "start": 19.518,
+          "end": 19.558
+        },
+        {
+          "text": "insieme,",
+          "start": 19.678,
+          "end": 20.078
+        },
+        {
+          "text": "invece,",
+          "start": 20.138,
+          "end": 20.478
+        },
+        {
+          "text": "solo",
+          "start": 20.718,
+          "end": 20.958
+        },
+        {
+          "text": "nella",
+          "start": 21.018,
+          "end": 21.238
+        },
+        {
+          "text": "prima.",
+          "start": 21.278,
+          "end": 21.538
+        }
+      ]
+    },
+    {
+      "start": 22.219,
+      "end": 22.859,
+      "text": "Adesso unisci.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 22.219,
+          "end": 22.499
+        },
+        {
+          "text": "unisci.",
+          "start": 22.539,
+          "end": 22.859
+        }
+      ]
+    },
+    {
+      "start": 23.499,
+      "end": 26.819,
+      "text": "A poi C, con C poi C: dà A,",
+      "words": [
+        {
+          "text": "A",
+          "start": 23.499,
+          "end": 23.539
+        },
+        {
+          "text": "poi",
+          "start": 23.839,
+          "end": 24.039
+        },
+        {
+          "text": "C,",
+          "start": 24.159,
+          "end": 24.199
+        },
+        {
+          "text": "con",
+          "start": 24.779,
+          "end": 24.939
+        },
+        {
+          "text": "C",
+          "start": 25.059,
+          "end": 25.099
+        },
+        {
+          "text": "poi",
+          "start": 25.459,
+          "end": 25.639
+        },
+        {
+          "text": "C:",
+          "start": 25.759,
+          "end": 25.799
+        },
+        {
+          "text": "dà",
+          "start": 26.319,
+          "end": 26.419
+        },
+        {
+          "text": "A,",
+          "start": 26.779,
+          "end": 26.819
+        }
+      ]
+    },
+    {
+      "start": 27.299,
+      "end": 27.839,
+      "text": "C, C.",
+      "words": [
+        {
+          "text": "C,",
+          "start": 27.299,
+          "end": 27.339
+        },
+        {
+          "text": "C.",
+          "start": 27.799,
+          "end": 27.839
+        }
+      ]
+    },
+    {
+      "start": 28.619,
+      "end": 30.979,
+      "text": "Nella prima sequenza c'è, nella seconda sì,",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 28.619,
+          "end": 28.819
+        },
+        {
+          "text": "prima",
+          "start": 28.839,
+          "end": 29.019
+        },
+        {
+          "text": "sequenza",
+          "start": 29.059,
+          "end": 29.419
+        },
+        {
+          "text": "c'è,",
+          "start": 29.499,
+          "end": 29.639
+        },
+        {
+          "text": "nella",
+          "start": 30.159,
+          "end": 30.339
+        },
+        {
+          "text": "seconda",
+          "start": 30.379,
+          "end": 30.719
+        },
+        {
+          "text": "sì,",
+          "start": 30.859,
+          "end": 30.979
+        }
+      ]
+    },
+    {
+      "start": 31.579,
+      "end": 34.16,
+      "text": "nella terza non c'è la A, nella quarta sì.",
+      "words": [
+        {
+          "text": "nella",
+          "start": 31.579,
+          "end": 31.759
+        },
+        {
+          "text": "terza",
+          "start": 31.799,
+          "end": 32.079
+        },
+        {
+          "text": "non",
+          "start": 32.299,
+          "end": 32.439
+        },
+        {
+          "text": "c'è",
+          "start": 32.539,
+          "end": 32.659
+        },
+        {
+          "text": "la",
+          "start": 32.739,
+          "end": 32.819
+        },
+        {
+          "text": "A,",
+          "start": 32.939,
+          "end": 32.979
+        },
+        {
+          "text": "nella",
+          "start": 33.499,
+          "end": 33.679
+        },
+        {
+          "text": "quarta",
+          "start": 33.699,
+          "end": 33.98
+        },
+        {
+          "text": "sì.",
+          "start": 34.08,
+          "end": 34.16
+        }
+      ]
+    },
+    {
+      "start": 34.74,
+      "end": 35.76,
+      "text": "Tre: frequente.",
+      "words": [
+        {
+          "text": "Tre:",
+          "start": 34.74,
+          "end": 34.86
+        },
+        {
+          "text": "frequente.",
+          "start": 35.36,
+          "end": 35.76
+        }
+      ]
+    },
+    {
+      "start": 36.7,
+      "end": 40.46,
+      "text": "A, C, D invece non si conta nemmeno: senza la C resta A poi D,",
+      "words": [
+        {
+          "text": "A,",
+          "start": 36.7,
+          "end": 36.74
+        },
+        {
+          "text": "C,",
+          "start": 36.86,
+          "end": 36.9
+        },
+        {
+          "text": "D",
+          "start": 37.08,
+          "end": 37.12
+        },
+        {
+          "text": "invece",
+          "start": 37.24,
+          "end": 37.54
+        },
+        {
+          "text": "non",
+          "start": 37.58,
+          "end": 37.66
+        },
+        {
+          "text": "si",
+          "start": 37.7,
+          "end": 37.76
+        },
+        {
+          "text": "conta",
+          "start": 37.8,
+          "end": 38.0
+        },
+        {
+          "text": "nemmeno:",
+          "start": 38.04,
+          "end": 38.38
+        },
+        {
+          "text": "senza",
+          "start": 38.78,
+          "end": 39.02
+        },
+        {
+          "text": "la",
+          "start": 39.06,
+          "end": 39.12
+        },
+        {
+          "text": "C",
+          "start": 39.2,
+          "end": 39.24
+        },
+        {
+          "text": "resta",
+          "start": 39.5,
+          "end": 39.74
+        },
+        {
+          "text": "A",
+          "start": 39.92,
+          "end": 39.96
+        },
+        {
+          "text": "poi",
+          "start": 40.12,
+          "end": 40.32
+        },
+        {
+          "text": "D,",
+          "start": 40.42,
+          "end": 40.46
+        }
+      ]
+    },
+    {
+      "start": 40.84,
+      "end": 41.58,
+      "text": "che ha supporto due.",
+      "words": [
+        {
+          "text": "che",
+          "start": 40.84,
+          "end": 40.9
+        },
+        {
+          "text": "ha",
+          "start": 40.92,
+          "end": 40.96
+        },
+        {
+          "text": "supporto",
+          "start": 41.0,
+          "end": 41.38
+        },
+        {
+          "text": "due.",
+          "start": 41.42,
+          "end": 41.58
+        }
+      ]
+    },
+    {
+      "start": 42.26,
+      "end": 46.441,
+      "text": "Consiglio: prepara una tabella con i pattern in colonna e le sequenze in riga,",
+      "words": [
+        {
+          "text": "Consiglio:",
+          "start": 42.26,
+          "end": 42.7
+        },
+        {
+          "text": "prepara",
+          "start": 42.96,
+          "end": 43.3
+        },
+        {
+          "text": "una",
+          "start": 43.36,
+          "end": 43.48
+        },
+        {
+          "text": "tabella",
+          "start": 43.52,
+          "end": 43.86
+        },
+        {
+          "text": "con",
+          "start": 43.9,
+          "end": 44.02
+        },
+        {
+          "text": "i",
+          "start": 44.06,
+          "end": 44.1
+        },
+        {
+          "text": "pattern",
+          "start": 44.16,
+          "end": 44.54
+        },
+        {
+          "text": "in",
+          "start": 44.66,
+          "end": 44.74
+        },
+        {
+          "text": "colonna",
+          "start": 44.8,
+          "end": 45.26
+        },
+        {
+          "text": "e",
+          "start": 45.42,
+          "end": 45.46
+        },
+        {
+          "text": "le",
+          "start": 45.5,
+          "end": 45.58
+        },
+        {
+          "text": "sequenze",
+          "start": 45.62,
+          "end": 46.041
+        },
+        {
+          "text": "in",
+          "start": 46.101,
+          "end": 46.161
+        },
+        {
+          "text": "riga,",
+          "start": 46.221,
+          "end": 46.441
+        }
+      ]
+    },
+    {
+      "start": 46.821,
+      "end": 48.421,
+      "text": "e segna una crocetta per ogni sequenza.",
+      "words": [
+        {
+          "text": "e",
+          "start": 46.821,
+          "end": 46.861
+        },
+        {
+          "text": "segna",
+          "start": 46.901,
+          "end": 47.121
+        },
+        {
+          "text": "una",
+          "start": 47.161,
+          "end": 47.261
+        },
+        {
+          "text": "crocetta",
+          "start": 47.301,
+          "end": 47.661
+        },
+        {
+          "text": "per",
+          "start": 47.681,
+          "end": 47.781
+        },
+        {
+          "text": "ogni",
+          "start": 47.801,
+          "end": 47.941
+        },
+        {
+          "text": "sequenza.",
+          "start": 48.001,
+          "end": 48.421
+        }
+      ]
+    },
+    {
+      "start": 48.801,
+      "end": 49.621,
+      "text": "Mai più di una.",
+      "words": [
+        {
+          "text": "Mai",
+          "start": 48.801,
+          "end": 49.021
+        },
+        {
+          "text": "più",
+          "start": 49.101,
+          "end": 49.221
+        },
+        {
+          "text": "di",
+          "start": 49.301,
+          "end": 49.381
+        },
+        {
+          "text": "una.",
+          "start": 49.461,
+          "end": 49.621
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,717 @@
+{
+  "duration": 53.464,
+  "segments": [
+    {
+      "start": 0.682,
+      "end": 2.622,
+      "text": "Sapere il centro non basta.",
+      "words": [
+        {
+          "text": "Sapere",
+          "start": 0.682,
+          "end": 0.982
+        },
+        {
+          "text": "il",
+          "start": 1.022,
+          "end": 1.082
+        },
+        {
+          "text": "centro",
+          "start": 1.142,
+          "end": 1.582
+        },
+        {
+          "text": "non",
+          "start": 1.942,
+          "end": 2.122
+        },
+        {
+          "text": "basta.",
+          "start": 2.222,
+          "end": 2.622
+        }
+      ]
+    },
+    {
+      "start": 3.362,
+      "end": 6.843,
+      "text": "Due classi con media ventiquattro possono essere una tutta uguale,",
+      "words": [
+        {
+          "text": "Due",
+          "start": 3.362,
+          "end": 3.482
+        },
+        {
+          "text": "classi",
+          "start": 3.522,
+          "end": 3.822
+        },
+        {
+          "text": "con",
+          "start": 3.862,
+          "end": 3.982
+        },
+        {
+          "text": "media",
+          "start": 4.022,
+          "end": 4.223
+        },
+        {
+          "text": "ventiquattro",
+          "start": 4.263,
+          "end": 4.883
+        },
+        {
+          "text": "possono",
+          "start": 5.083,
+          "end": 5.383
+        },
+        {
+          "text": "essere",
+          "start": 5.443,
+          "end": 5.703
+        },
+        {
+          "text": "una",
+          "start": 6.023,
+          "end": 6.183
+        },
+        {
+          "text": "tutta",
+          "start": 6.243,
+          "end": 6.443
+        },
+        {
+          "text": "uguale,",
+          "start": 6.503,
+          "end": 6.843
+        }
+      ]
+    },
+    {
+      "start": 7.223,
+      "end": 9.203,
+      "text": "e l'altra piena di trenta e di diciotto.",
+      "words": [
+        {
+          "text": "e",
+          "start": 7.223,
+          "end": 7.263
+        },
+        {
+          "text": "l'altra",
+          "start": 7.323,
+          "end": 7.623
+        },
+        {
+          "text": "piena",
+          "start": 7.683,
+          "end": 7.903
+        },
+        {
+          "text": "di",
+          "start": 7.943,
+          "end": 8.003
+        },
+        {
+          "text": "trenta",
+          "start": 8.063,
+          "end": 8.443
+        },
+        {
+          "text": "e",
+          "start": 8.603,
+          "end": 8.643
+        },
+        {
+          "text": "di",
+          "start": 8.683,
+          "end": 8.743
+        },
+        {
+          "text": "diciotto.",
+          "start": 8.783,
+          "end": 9.203
+        }
+      ]
+    },
+    {
+      "start": 10.203,
+      "end": 12.883,
+      "text": "La varianza è la media dei quadrati degli scarti.",
+      "words": [
+        {
+          "text": "La",
+          "start": 10.203,
+          "end": 10.263
+        },
+        {
+          "text": "varianza",
+          "start": 10.303,
+          "end": 10.763
+        },
+        {
+          "text": "è",
+          "start": 10.943,
+          "end": 10.983
+        },
+        {
+          "text": "la",
+          "start": 11.063,
+          "end": 11.123
+        },
+        {
+          "text": "media",
+          "start": 11.163,
+          "end": 11.463
+        },
+        {
+          "text": "dei",
+          "start": 11.563,
+          "end": 11.703
+        },
+        {
+          "text": "quadrati",
+          "start": 11.743,
+          "end": 12.183
+        },
+        {
+          "text": "degli",
+          "start": 12.223,
+          "end": 12.423
+        },
+        {
+          "text": "scarti.",
+          "start": 12.463,
+          "end": 12.883
+        }
+      ]
+    },
+    {
+      "start": 13.563,
+      "end": 17.683,
+      "text": "La radice è la deviazione standard, che torna nell'unità di partenza.",
+      "words": [
+        {
+          "text": "La",
+          "start": 13.563,
+          "end": 13.623
+        },
+        {
+          "text": "radice",
+          "start": 13.663,
+          "end": 14.003
+        },
+        {
+          "text": "è",
+          "start": 14.243,
+          "end": 14.283
+        },
+        {
+          "text": "la",
+          "start": 14.323,
+          "end": 14.383
+        },
+        {
+          "text": "deviazione",
+          "start": 14.443,
+          "end": 14.903
+        },
+        {
+          "text": "standard,",
+          "start": 14.963,
+          "end": 15.503
+        },
+        {
+          "text": "che",
+          "start": 15.963,
+          "end": 16.043
+        },
+        {
+          "text": "torna",
+          "start": 16.143,
+          "end": 16.443
+        },
+        {
+          "text": "nell'unità",
+          "start": 16.623,
+          "end": 17.043
+        },
+        {
+          "text": "di",
+          "start": 17.083,
+          "end": 17.143
+        },
+        {
+          "text": "partenza.",
+          "start": 17.183,
+          "end": 17.683
+        }
+      ]
+    },
+    {
+      "start": 18.503,
+      "end": 20.864,
+      "text": "Vale zero solo se tutti i valori sono uguali.",
+      "words": [
+        {
+          "text": "Vale",
+          "start": 18.503,
+          "end": 18.703
+        },
+        {
+          "text": "zero",
+          "start": 18.803,
+          "end": 19.083
+        },
+        {
+          "text": "solo",
+          "start": 19.323,
+          "end": 19.584
+        },
+        {
+          "text": "se",
+          "start": 19.624,
+          "end": 19.704
+        },
+        {
+          "text": "tutti",
+          "start": 19.804,
+          "end": 20.024
+        },
+        {
+          "text": "i",
+          "start": 20.064,
+          "end": 20.104
+        },
+        {
+          "text": "valori",
+          "start": 20.104,
+          "end": 20.364
+        },
+        {
+          "text": "sono",
+          "start": 20.404,
+          "end": 20.544
+        },
+        {
+          "text": "uguali.",
+          "start": 20.584,
+          "end": 20.864
+        }
+      ]
+    },
+    {
+      "start": 21.844,
+      "end": 24.384,
+      "text": "Però il quadrato ingigantisce gli outlier.",
+      "words": [
+        {
+          "text": "Però",
+          "start": 21.844,
+          "end": 22.004
+        },
+        {
+          "text": "il",
+          "start": 22.304,
+          "end": 22.384
+        },
+        {
+          "text": "quadrato",
+          "start": 22.444,
+          "end": 22.864
+        },
+        {
+          "text": "ingigantisce",
+          "start": 23.044,
+          "end": 23.724
+        },
+        {
+          "text": "gli",
+          "start": 23.784,
+          "end": 23.864
+        },
+        {
+          "text": "outlier.",
+          "start": 23.884,
+          "end": 24.384
+        }
+      ]
+    },
+    {
+      "start": 25.184,
+      "end": 27.044,
+      "text": "Per questo esistono versioni più robuste:",
+      "words": [
+        {
+          "text": "Per",
+          "start": 25.184,
+          "end": 25.284
+        },
+        {
+          "text": "questo",
+          "start": 25.324,
+          "end": 25.564
+        },
+        {
+          "text": "esistono",
+          "start": 25.644,
+          "end": 26.004
+        },
+        {
+          "text": "versioni",
+          "start": 26.044,
+          "end": 26.384
+        },
+        {
+          "text": "più",
+          "start": 26.424,
+          "end": 26.524
+        },
+        {
+          "text": "robuste:",
+          "start": 26.624,
+          "end": 27.044
+        }
+      ]
+    },
+    {
+      "start": 27.644,
+      "end": 29.304,
+      "text": "AAD usa il valore assoluto,",
+      "words": [
+        {
+          "text": "AAD",
+          "start": 27.644,
+          "end": 27.884
+        },
+        {
+          "text": "usa",
+          "start": 28.244,
+          "end": 28.384
+        },
+        {
+          "text": "il",
+          "start": 28.444,
+          "end": 28.484
+        },
+        {
+          "text": "valore",
+          "start": 28.544,
+          "end": 28.784
+        },
+        {
+          "text": "assoluto,",
+          "start": 28.844,
+          "end": 29.304
+        }
+      ]
+    },
+    {
+      "start": 30.024,
+      "end": 32.604,
+      "text": "MAD prende addirittura la mediana degli scarti.",
+      "words": [
+        {
+          "text": "MAD",
+          "start": 30.024,
+          "end": 30.324
+        },
+        {
+          "text": "prende",
+          "start": 30.544,
+          "end": 30.824
+        },
+        {
+          "text": "addirittura",
+          "start": 30.864,
+          "end": 31.324
+        },
+        {
+          "text": "la",
+          "start": 31.424,
+          "end": 31.484
+        },
+        {
+          "text": "mediana",
+          "start": 31.524,
+          "end": 31.944
+        },
+        {
+          "text": "degli",
+          "start": 31.984,
+          "end": 32.184
+        },
+        {
+          "text": "scarti.",
+          "start": 32.224,
+          "end": 32.604
+        }
+      ]
+    },
+    {
+      "start": 33.644,
+      "end": 36.865,
+      "text": "Oppure lasci perdere le distanze e usi le posizioni:",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 33.644,
+          "end": 33.944
+        },
+        {
+          "text": "lasci",
+          "start": 34.344,
+          "end": 34.564
+        },
+        {
+          "text": "perdere",
+          "start": 34.604,
+          "end": 34.944
+        },
+        {
+          "text": "le",
+          "start": 35.004,
+          "end": 35.065
+        },
+        {
+          "text": "distanze",
+          "start": 35.105,
+          "end": 35.605
+        },
+        {
+          "text": "e",
+          "start": 35.825,
+          "end": 35.865
+        },
+        {
+          "text": "usi",
+          "start": 35.965,
+          "end": 36.145
+        },
+        {
+          "text": "le",
+          "start": 36.165,
+          "end": 36.225
+        },
+        {
+          "text": "posizioni:",
+          "start": 36.265,
+          "end": 36.865
+        }
+      ]
+    },
+    {
+      "start": 37.385,
+      "end": 38.125,
+      "text": "i quartili.",
+      "words": [
+        {
+          "text": "i",
+          "start": 37.385,
+          "end": 37.425
+        },
+        {
+          "text": "quartili.",
+          "start": 37.565,
+          "end": 38.125
+        }
+      ]
+    },
+    {
+      "start": 38.885,
+      "end": 41.805,
+      "text": "La differenza fra terzo e primo quartile, l'IQR,",
+      "words": [
+        {
+          "text": "La",
+          "start": 38.885,
+          "end": 38.945
+        },
+        {
+          "text": "differenza",
+          "start": 38.985,
+          "end": 39.425
+        },
+        {
+          "text": "fra",
+          "start": 39.485,
+          "end": 39.585
+        },
+        {
+          "text": "terzo",
+          "start": 39.705,
+          "end": 39.985
+        },
+        {
+          "text": "e",
+          "start": 40.025,
+          "end": 40.065
+        },
+        {
+          "text": "primo",
+          "start": 40.105,
+          "end": 40.325
+        },
+        {
+          "text": "quartile,",
+          "start": 40.365,
+          "end": 40.885
+        },
+        {
+          "text": "l'IQR,",
+          "start": 41.285,
+          "end": 41.805
+        }
+      ]
+    },
+    {
+      "start": 42.365,
+      "end": 44.645,
+      "text": "dice quanto è larga la metà centrale dei dati.",
+      "words": [
+        {
+          "text": "dice",
+          "start": 42.365,
+          "end": 42.565
+        },
+        {
+          "text": "quanto",
+          "start": 42.665,
+          "end": 42.965
+        },
+        {
+          "text": "è",
+          "start": 43.005,
+          "end": 43.045
+        },
+        {
+          "text": "larga",
+          "start": 43.105,
+          "end": 43.405
+        },
+        {
+          "text": "la",
+          "start": 43.445,
+          "end": 43.505
+        },
+        {
+          "text": "metà",
+          "start": 43.525,
+          "end": 43.705
+        },
+        {
+          "text": "centrale",
+          "start": 43.765,
+          "end": 44.205
+        },
+        {
+          "text": "dei",
+          "start": 44.245,
+          "end": 44.365
+        },
+        {
+          "text": "dati.",
+          "start": 44.385,
+          "end": 44.645
+        }
+      ]
+    },
+    {
+      "start": 45.585,
+      "end": 50.686,
+      "text": "Minimo, quartili, massimo: cinque numeri che riassumono una distribuzione.",
+      "words": [
+        {
+          "text": "Minimo,",
+          "start": 45.585,
+          "end": 45.945
+        },
+        {
+          "text": "quartili,",
+          "start": 46.265,
+          "end": 46.805
+        },
+        {
+          "text": "massimo:",
+          "start": 47.245,
+          "end": 47.665
+        },
+        {
+          "text": "cinque",
+          "start": 48.265,
+          "end": 48.585
+        },
+        {
+          "text": "numeri",
+          "start": 48.645,
+          "end": 48.905
+        },
+        {
+          "text": "che",
+          "start": 49.005,
+          "end": 49.105
+        },
+        {
+          "text": "riassumono",
+          "start": 49.165,
+          "end": 49.685
+        },
+        {
+          "text": "una",
+          "start": 49.805,
+          "end": 49.925
+        },
+        {
+          "text": "distribuzione.",
+          "start": 49.945,
+          "end": 50.686
+        }
+      ]
+    },
+    {
+      "start": 51.466,
+      "end": 52.906,
+      "text": "Sono quelli che disegna il box plot.",
+      "words": [
+        {
+          "text": "Sono",
+          "start": 51.466,
+          "end": 51.626
+        },
+        {
+          "text": "quelli",
+          "start": 51.666,
+          "end": 51.866
+        },
+        {
+          "text": "che",
+          "start": 51.906,
+          "end": 51.966
+        },
+        {
+          "text": "disegna",
+          "start": 52.026,
+          "end": 52.366
+        },
+        {
+          "text": "il",
+          "start": 52.386,
+          "end": 52.446
+        },
+        {
+          "text": "box",
+          "start": 52.466,
+          "end": 52.586
+        },
+        {
+          "text": "plot.",
+          "start": 52.686,
+          "end": 52.906
+        }
+      ]
+    }
+  ]
+}

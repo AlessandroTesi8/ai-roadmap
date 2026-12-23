@@ -1,0 +1,371 @@
+{
+  "duration": 26.388,
+  "segments": [
+    {
+      "start": 0.746,
+      "end": 3.786,
+      "text": "Prima di buttare un dato strano, pensa all'ozono.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 0.746,
+          "end": 0.966
+        },
+        {
+          "text": "di",
+          "start": 1.026,
+          "end": 1.086
+        },
+        {
+          "text": "buttare",
+          "start": 1.126,
+          "end": 1.446
+        },
+        {
+          "text": "un",
+          "start": 1.486,
+          "end": 1.546
+        },
+        {
+          "text": "dato",
+          "start": 1.606,
+          "end": 1.806
+        },
+        {
+          "text": "strano,",
+          "start": 1.886,
+          "end": 2.286
+        },
+        {
+          "text": "pensa",
+          "start": 2.726,
+          "end": 3.046
+        },
+        {
+          "text": "all'ozono.",
+          "start": 3.226,
+          "end": 3.786
+        }
+      ]
+    },
+    {
+      "start": 4.626,
+      "end": 6.726,
+      "text": "Usa misure che l'anomalia non può corrompere.",
+      "words": [
+        {
+          "text": "Usa",
+          "start": 4.626,
+          "end": 4.786
+        },
+        {
+          "text": "misure",
+          "start": 4.826,
+          "end": 5.146
+        },
+        {
+          "text": "che",
+          "start": 5.226,
+          "end": 5.306
+        },
+        {
+          "text": "l'anomalia",
+          "start": 5.346,
+          "end": 5.766
+        },
+        {
+          "text": "non",
+          "start": 5.826,
+          "end": 5.926
+        },
+        {
+          "text": "può",
+          "start": 5.986,
+          "end": 6.066
+        },
+        {
+          "text": "corrompere.",
+          "start": 6.166,
+          "end": 6.726
+        }
+      ]
+    },
+    {
+      "start": 7.326,
+      "end": 9.307,
+      "text": "La distanza è semplice, ma globale.",
+      "words": [
+        {
+          "text": "La",
+          "start": 7.326,
+          "end": 7.386
+        },
+        {
+          "text": "distanza",
+          "start": 7.426,
+          "end": 7.826
+        },
+        {
+          "text": "è",
+          "start": 7.946,
+          "end": 7.986
+        },
+        {
+          "text": "semplice,",
+          "start": 8.066,
+          "end": 8.526
+        },
+        {
+          "text": "ma",
+          "start": 8.706,
+          "end": 8.786
+        },
+        {
+          "text": "globale.",
+          "start": 8.866,
+          "end": 9.307
+        }
+      ]
+    },
+    {
+      "start": 10.107,
+      "end": 14.807,
+      "text": "LOF è locale, e in una riga dice: quanto sono più densi i miei vicini.",
+      "words": [
+        {
+          "text": "LOF",
+          "start": 10.107,
+          "end": 10.367
+        },
+        {
+          "text": "è",
+          "start": 10.707,
+          "end": 10.747
+        },
+        {
+          "text": "locale,",
+          "start": 10.807,
+          "end": 11.147
+        },
+        {
+          "text": "e",
+          "start": 11.667,
+          "end": 11.707
+        },
+        {
+          "text": "in",
+          "start": 11.767,
+          "end": 11.827
+        },
+        {
+          "text": "una",
+          "start": 11.847,
+          "end": 11.967
+        },
+        {
+          "text": "riga",
+          "start": 12.007,
+          "end": 12.187
+        },
+        {
+          "text": "dice:",
+          "start": 12.227,
+          "end": 12.447
+        },
+        {
+          "text": "quanto",
+          "start": 12.887,
+          "end": 13.267
+        },
+        {
+          "text": "sono",
+          "start": 13.327,
+          "end": 13.507
+        },
+        {
+          "text": "più",
+          "start": 13.527,
+          "end": 13.627
+        },
+        {
+          "text": "densi",
+          "start": 13.707,
+          "end": 14.067
+        },
+        {
+          "text": "i",
+          "start": 14.207,
+          "end": 14.247
+        },
+        {
+          "text": "miei",
+          "start": 14.267,
+          "end": 14.427
+        },
+        {
+          "text": "vicini.",
+          "start": 14.447,
+          "end": 14.807
+        }
+      ]
+    },
+    {
+      "start": 15.747,
+      "end": 19.387,
+      "text": "Il paziente fuori scala, il cliente sospetto, l'utente segnalato:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 15.747,
+          "end": 15.827
+        },
+        {
+          "text": "paziente",
+          "start": 15.867,
+          "end": 16.207
+        },
+        {
+          "text": "fuori",
+          "start": 16.247,
+          "end": 16.407
+        },
+        {
+          "text": "scala,",
+          "start": 16.447,
+          "end": 16.787
+        },
+        {
+          "text": "il",
+          "start": 17.147,
+          "end": 17.227
+        },
+        {
+          "text": "cliente",
+          "start": 17.267,
+          "end": 17.667
+        },
+        {
+          "text": "sospetto,",
+          "start": 17.707,
+          "end": 18.327
+        },
+        {
+          "text": "l'utente",
+          "start": 18.387,
+          "end": 18.787
+        },
+        {
+          "text": "segnalato:",
+          "start": 18.827,
+          "end": 19.387
+        }
+      ]
+    },
+    {
+      "start": 20.067,
+      "end": 21.608,
+      "text": "dietro il punto c'è qualcuno.",
+      "words": [
+        {
+          "text": "dietro",
+          "start": 20.067,
+          "end": 20.308
+        },
+        {
+          "text": "il",
+          "start": 20.348,
+          "end": 20.428
+        },
+        {
+          "text": "punto",
+          "start": 20.468,
+          "end": 20.828
+        },
+        {
+          "text": "c'è",
+          "start": 21.028,
+          "end": 21.128
+        },
+        {
+          "text": "qualcuno.",
+          "start": 21.168,
+          "end": 21.608
+        }
+      ]
+    },
+    {
+      "start": 22.368,
+      "end": 25.148,
+      "text": "Nelle prossime lezioni parliamo di che cosa possiamo farne,",
+      "words": [
+        {
+          "text": "Nelle",
+          "start": 22.368,
+          "end": 22.548
+        },
+        {
+          "text": "prossime",
+          "start": 22.568,
+          "end": 22.848
+        },
+        {
+          "text": "lezioni",
+          "start": 22.888,
+          "end": 23.228
+        },
+        {
+          "text": "parliamo",
+          "start": 23.368,
+          "end": 23.708
+        },
+        {
+          "text": "di",
+          "start": 23.748,
+          "end": 23.828
+        },
+        {
+          "text": "che",
+          "start": 23.908,
+          "end": 23.988
+        },
+        {
+          "text": "cosa",
+          "start": 24.068,
+          "end": 24.308
+        },
+        {
+          "text": "possiamo",
+          "start": 24.348,
+          "end": 24.728
+        },
+        {
+          "text": "farne,",
+          "start": 24.788,
+          "end": 25.148
+        }
+      ]
+    },
+    {
+      "start": 25.408,
+      "end": 25.888,
+      "text": "di quei dati.",
+      "words": [
+        {
+          "text": "di",
+          "start": 25.408,
+          "end": 25.448
+        },
+        {
+          "text": "quei",
+          "start": 25.488,
+          "end": 25.648
+        },
+        {
+          "text": "dati.",
+          "start": 25.668,
+          "end": 25.888
+        }
+      ]
+    }
+  ]
+}

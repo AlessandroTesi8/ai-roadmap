@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Regole di associazione</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Regole di associazione</h1><p>Lezioni 15, 16 e 17 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Apriori passo per passo</h2>
+<p class="lead">Uno scontrino per riga, prodotti separati da virgole.</p>
+<textarea id="at" aria-label="Transazioni">Bread, Milk
+Bread, Diaper, Beer, Eggs
+Milk, Diaper, Beer, Coke
+Bread, Milk, Diaper, Beer
+Bread, Milk, Diaper, Coke</textarea>
+<label class="ctl"><span class="n">Supporto minimo (conteggio)</span><input type="range" id="am" min="1" max="5" value="3" step="1"><output id="amo"></output></label>
+<label class="ctl"><span class="n">Confidenza minima (%)</span><input type="range" id="ac" min="0" max="100" value="70" step="5"><output id="aco"></output></label>
+<div class="btns"><button id="a1">Dati della lezione</button><button id="a2">Esercizio d'esame</button></div>
+<div id="ao"></div>
+</section>
+<section class="card">
+<h2>2 · Tabella di contingenza</h2>
+<p class="lead">Regola X → Y su N scontrini. Cambia le quattro celle.</p>
+<div class="scroll" id="ct"></div>
+<div class="btns"><button id="c1">Tè → caffè</button><button id="c2">Tè → miele</button><button id="c3">Porta all'indipendenza</button></div>
+<div id="cb"></div>
+<div class="calc" id="co"></div>
+</section>
+<section class="card">
+<h2>3 · Costruisci l'FP-tree</h2>
+<p class="lead">Una transazione per riga, una lettera per prodotto.</p>
+<div class="row"><div class="col"><textarea id="ft" aria-label="Transazioni" style="min-height:190px">AB
+BCD
+ACDE
+ADE
+ABC
+ABCD
+BC
+ABC
+ABD
+BCE</textarea>
+<label class="ctl"><span class="n">Ordine nei cammini</span><select id="fo"><option value="alfa">Alfabetico (come nelle slide)</option><option value="freq">Per frequenza</option><option value="inv">Per frequenza, al contrario</option></select></label>
+<label class="ctl"><span class="n">Transazioni inserite</span><input type="range" id="fn" min="0" max="10" value="3" step="1"><output id="fno"></output></label>
+<div class="calc" id="fi"></div></div><div class="col" style="flex:2 1 420px"><canvas id="fcv" width="620" height="380"></canvas></div></div>
+</section>
+</main>
+<script>
+const parse = (s) => s.split("\n").map((l) => [...new Set(l.split(",").map((x) => x.trim()).filter(Boolean))].sort()).filter((l) => l.length);
+{
+  const T1 = $("#at").value, T2 = "Bread, Milk, Butter\nBread, Milk, Eggs\nBread, Butter\nMilk, Butter, Eggs\nBread, Milk, Butter";
+  const draw = () => {
+    const T = parse($("#at").value), m = val("am"), conf = val("ac") / 100, sup = (I) => T.filter((t) => I.every((x) => t.includes(x))).length, K = (I) => I.join(", ");
+    let C = [...new Set(T.flat())].sort().map((x) => [x]), h = "", tot = 0, cut = 0; const S = {}, big = [];
+    for (let k = 1; C.length && k < 8; k++) {
+      const F = [], cells = C.map((I) => { const p = k > 2 && I.some((_, i) => !(K(I.filter((_, j) => j !== i)) in S)); if (p) { cut++; return `<span class="tok" style="text-decoration:line-through;opacity:.55" title="potato">${esc(K(I))}</span>`; } tot++; const s = sup(I); if (s >= m) { F.push(I); S[K(I)] = s; if (k > 1) big.push(I); } return `<span class="tok ${s >= m ? "n" : ""}">${esc(K(I))} · ${s}</span>`; });
+      h += `<p style="margin:10px 0 2px"><b>k = ${k}</b> <span class="hint">${C.length} candidati, ${F.length} frequenti</span></p>${cells.join("")}`;
+      C = []; F.forEach((a, i) => F.slice(i + 1).forEach((b) => { if (a.slice(0, -1).every((x, j) => x === b[j])) C.push([...a, b[k - 1]]); }));
+    }
+    const R = big.flatMap((I) => Array.from({ length: 2 ** I.length - 2 }, (_, q) => { const X = I.filter((_, i) => ((q + 1) >> i) & 1), Y = I.filter((x) => !X.includes(x)); return { X, Y, c: S[K(I)] / S[K(X)], l: ((S[K(I)] / S[K(X)]) * T.length) / S[K(Y)] }; })).filter((r) => r.c >= conf - 1e-9).sort((a, b) => b.c - a.c || b.l - a.l);
+    $("#ao").innerHTML = h + `<div class="calc" style="margin-top:12px">contati ${tot}, potati senza contare ${cut} (barrati)\n<b>${R.length} regole</b> con confidenza ≥ ${f2(100 * conf, 0)}%\n${R.slice(0, 14).map((r) => `${esc(K(r.X))} → ${esc(K(r.Y))}   conf ${f2(r.c)}   lift ${f2(r.l)}`).join("\n")}${R.length > 14 ? "\n…" : ""}</div>`;
+  };
+  click("a1", () => { $("#at").value = T1; $("#am").value = 3; draw(); }); click("a2", () => { $("#at").value = T2; $("#am").value = 2; draw(); }); on("at am ac", draw);
+}
+{
+  let F = [150, 50, 650, 150];
+  const out = () => {
+    const [a, b, c, d] = F, n = a + b + c + d, x = (a + b) / n, y = (a + c) / n, s = a / n, cf = a / (a + b), L = cf / y, phi = (s - x * y) / Math.sqrt(x * (1 - x) * y * (1 - y));
+    bars($("#cb"), [["supporto", s, "#8a9097"], ["confidenza", cf, "#2a6fdb"], ["P(Y)", y, "#1f9d6b"], ["lift", L / 5, "#c24f1c", f2(L, 3)]]);
+    $("#co").innerHTML = `confidenza ${a}/${a + b} = ${f2(cf, 3)}   contro P(Y) = ${f2(y, 3)}\nlift = <b>${f2(L, 3)}</b> → ${Math.abs(L - 1) < 0.005 ? "indipendenti" : L > 1 ? "X rende Y più probabile" : "X rende Y meno probabile"}\nleverage = ${f2(s, 3)} − ${f2(x, 3)}·${f2(y, 3)} = ${f2(s - x * y, 4)}\nφ = ${f2(phi, 3)}\nregola inversa Y → X: confidenza ${f2(a / (a + c), 3)}, lift ${f2(a / (a + c) / x, 3)}`;
+  };
+  const build = () => { const i = (k) => `<input type="number" min="0" value="${+F[k].toFixed(1)}" data-c="${k}">`; table($("#ct"), ["", "Y", "non Y"], [["X", i(0), i(1)], ["non X", i(2), i(3)]]); $$("#ct input").forEach((e) => (e.oninput = () => { F[e.dataset.c] = Math.max(0, +e.value || 0); out(); })); out(); };
+  click("c1", () => { F = [150, 50, 650, 150]; build(); }); click("c2", () => { F = [100, 100, 20, 780]; build(); });
+  click("c3", () => { const [a, b, c, d] = F, n = a + b + c + d; F = [((a + b) * (a + c)) / n, ((a + b) * (b + d)) / n, ((c + d) * (a + c)) / n, ((c + d) * (b + d)) / n]; build(); }); build();
+}
+{
+  const draw = () => {
+    const T = $("#ft").value.toUpperCase().split("\n").map((l) => [...new Set(l.replace(/[^A-Z]/g, ""))]).filter((l) => l.length); $("#fn").max = T.length; const n = Math.min(val("fn"), T.length), o = val("fo"), q = {}; $("#fno").value = n;
+    T.flat().forEach((x) => (q[x] = (q[x] || 0) + 1)); const it = Object.keys(q).sort((a, b) => (o === "alfa" ? 0 : o === "freq" ? q[b] - q[a] : q[a] - q[b]) || (a < b ? -1 : 1));
+    const root = { i: "∅", c: 0, k: [] }; let nodes = 0, ins = 0, reuse = 0, last = new Set(), path = [];
+    T.slice(0, n).forEach((t, z) => { let u = root; path = it.filter((x) => t.includes(x)); if (z === n - 1) last = new Set([root]); let nw = 0; path.forEach((x) => { ins++; let v = u.k.find((w) => w.i === x); if (!v) { v = { i: x, c: 0, k: [] }; u.k.push(v); nodes++; nw++; } v.c++; u = v; if (z === n - 1) last.add(v); }); if (z === n - 1) reuse = path.length - nw; });
+    const g = $("#fcv").getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, 620, 380); let leaf = 0; const lay = (u, d) => { u.k.forEach((v) => lay(v, d + 1)); u.x = u.k.length ? mean(u.k.map((v) => v.x)) : leaf++; u.d = d; }; lay(root, 0);
+    const X = (u) => 40 + (leaf > 1 ? (u.x * 540) / (leaf - 1) : 270), Y = (u) => 30 + u.d * 66; const link = (u) => u.k.forEach((v) => { g.strokeStyle = last.has(v) ? "#c24f1c" : "#c9ccd1"; g.lineWidth = last.has(v) ? 3 : 1.5; g.beginPath(); g.moveTo(X(u), Y(u)); g.lineTo(X(v), Y(v)); g.stroke(); link(v); }); link(root);
+    g.textAlign = "center"; const dot = (u) => { g.fillStyle = u === root ? "#1f2328" : PAL[it.indexOf(u.i) % 9]; g.beginPath(); g.arc(X(u), Y(u), 17, 0, 7); g.fill(); g.fillStyle = "#fff"; g.font = "600 12px sans-serif"; g.fillText(u === root ? "∅" : `${u.i}:${u.c}`, X(u), Y(u) + 4); u.k.forEach(dot); }; dot(root);
+    $("#fi").innerHTML = `ordine: ${it.map((x) => `${x} (${q[x]})`).join(" ")}\n${n ? `ultima transazione: ${path.join(" → ")}\n${reuse} nodi riusati, ${path.length - reuse} nuovi\n` : ""}<b>${nodes} nodi</b> per ${ins} prodotti inseriti`;
+  };
+  on("ft fo fn", draw);
+}
+</script>
+</body></html>

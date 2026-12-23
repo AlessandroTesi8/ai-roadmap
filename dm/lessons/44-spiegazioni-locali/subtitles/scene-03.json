@@ -1,0 +1,874 @@
+{
+  "duration": 60.139,
+  "segments": [
+    {
+      "start": 0.295,
+      "end": 1.795,
+      "text": "Una squadra vince un premio:",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.295,
+          "end": 0.435
+        },
+        {
+          "text": "squadra",
+          "start": 0.475,
+          "end": 0.775
+        },
+        {
+          "text": "vince",
+          "start": 0.875,
+          "end": 1.195
+        },
+        {
+          "text": "un",
+          "start": 1.275,
+          "end": 1.335
+        },
+        {
+          "text": "premio:",
+          "start": 1.395,
+          "end": 1.795
+        }
+      ]
+    },
+    {
+      "start": 2.655,
+      "end": 3.935,
+      "text": "quanto spetta a ciascuno?",
+      "words": [
+        {
+          "text": "quanto",
+          "start": 2.655,
+          "end": 2.935
+        },
+        {
+          "text": "spetta",
+          "start": 3.015,
+          "end": 3.375
+        },
+        {
+          "text": "a",
+          "start": 3.435,
+          "end": 3.475
+        },
+        {
+          "text": "ciascuno?",
+          "start": 3.495,
+          "end": 3.935
+        }
+      ]
+    },
+    {
+      "start": 4.995,
+      "end": 9.116,
+      "text": "È un problema di teoria dei giochi, e la soluzione è di Lloyd Shapley.",
+      "words": [
+        {
+          "text": "È",
+          "start": 4.995,
+          "end": 5.035
+        },
+        {
+          "text": "un",
+          "start": 5.095,
+          "end": 5.155
+        },
+        {
+          "text": "problema",
+          "start": 5.175,
+          "end": 5.515
+        },
+        {
+          "text": "di",
+          "start": 5.555,
+          "end": 5.635
+        },
+        {
+          "text": "teoria",
+          "start": 5.675,
+          "end": 6.015
+        },
+        {
+          "text": "dei",
+          "start": 6.055,
+          "end": 6.195
+        },
+        {
+          "text": "giochi,",
+          "start": 6.235,
+          "end": 6.595
+        },
+        {
+          "text": "e",
+          "start": 6.995,
+          "end": 7.035
+        },
+        {
+          "text": "la",
+          "start": 7.075,
+          "end": 7.135
+        },
+        {
+          "text": "soluzione",
+          "start": 7.155,
+          "end": 7.615
+        },
+        {
+          "text": "è",
+          "start": 7.876,
+          "end": 7.916
+        },
+        {
+          "text": "di",
+          "start": 7.996,
+          "end": 8.076
+        },
+        {
+          "text": "Lloyd",
+          "start": 8.156,
+          "end": 8.556
+        },
+        {
+          "text": "Shapley.",
+          "start": 8.696,
+          "end": 9.116
+        }
+      ]
+    },
+    {
+      "start": 10.116,
+      "end": 13.136,
+      "text": "Qui i giocatori sono le caratteristiche di un appartamento,",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 10.116,
+          "end": 10.196
+        },
+        {
+          "text": "i",
+          "start": 10.256,
+          "end": 10.296
+        },
+        {
+          "text": "giocatori",
+          "start": 10.316,
+          "end": 10.736
+        },
+        {
+          "text": "sono",
+          "start": 10.916,
+          "end": 11.136
+        },
+        {
+          "text": "le",
+          "start": 11.316,
+          "end": 11.396
+        },
+        {
+          "text": "caratteristiche",
+          "start": 11.456,
+          "end": 12.176
+        },
+        {
+          "text": "di",
+          "start": 12.216,
+          "end": 12.256
+        },
+        {
+          "text": "un",
+          "start": 12.296,
+          "end": 12.356
+        },
+        {
+          "text": "appartamento,",
+          "start": 12.376,
+          "end": 13.136
+        }
+      ]
+    },
+    {
+      "start": 13.696,
+      "end": 17.376,
+      "text": "e il premio è la differenza fra il prezzo previsto e quello medio.",
+      "words": [
+        {
+          "text": "e",
+          "start": 13.696,
+          "end": 13.736
+        },
+        {
+          "text": "il",
+          "start": 13.796,
+          "end": 13.876
+        },
+        {
+          "text": "premio",
+          "start": 13.936,
+          "end": 14.396
+        },
+        {
+          "text": "è",
+          "start": 14.536,
+          "end": 14.576
+        },
+        {
+          "text": "la",
+          "start": 14.636,
+          "end": 14.696
+        },
+        {
+          "text": "differenza",
+          "start": 14.736,
+          "end": 15.256
+        },
+        {
+          "text": "fra",
+          "start": 15.296,
+          "end": 15.396
+        },
+        {
+          "text": "il",
+          "start": 15.476,
+          "end": 15.556
+        },
+        {
+          "text": "prezzo",
+          "start": 15.656,
+          "end": 15.956
+        },
+        {
+          "text": "previsto",
+          "start": 15.996,
+          "end": 16.476
+        },
+        {
+          "text": "e",
+          "start": 16.796,
+          "end": 16.836
+        },
+        {
+          "text": "quello",
+          "start": 16.876,
+          "end": 17.076
+        },
+        {
+          "text": "medio.",
+          "start": 17.116,
+          "end": 17.376
+        }
+      ]
+    },
+    {
+      "start": 18.396,
+      "end": 24.137,
+      "text": "L'idea: fai entrare i giocatori uno alla volta, e guarda quanto cambia la previsione quando",
+      "words": [
+        {
+          "text": "L'idea:",
+          "start": 18.396,
+          "end": 18.696
+        },
+        {
+          "text": "fai",
+          "start": 19.376,
+          "end": 19.516
+        },
+        {
+          "text": "entrare",
+          "start": 19.556,
+          "end": 19.856
+        },
+        {
+          "text": "i",
+          "start": 19.896,
+          "end": 19.936
+        },
+        {
+          "text": "giocatori",
+          "start": 19.956,
+          "end": 20.356
+        },
+        {
+          "text": "uno",
+          "start": 20.596,
+          "end": 20.756
+        },
+        {
+          "text": "alla",
+          "start": 20.796,
+          "end": 20.956
+        },
+        {
+          "text": "volta,",
+          "start": 20.996,
+          "end": 21.396
+        },
+        {
+          "text": "e",
+          "start": 21.876,
+          "end": 21.916
+        },
+        {
+          "text": "guarda",
+          "start": 21.976,
+          "end": 22.276
+        },
+        {
+          "text": "quanto",
+          "start": 22.376,
+          "end": 22.737
+        },
+        {
+          "text": "cambia",
+          "start": 22.797,
+          "end": 23.077
+        },
+        {
+          "text": "la",
+          "start": 23.137,
+          "end": 23.177
+        },
+        {
+          "text": "previsione",
+          "start": 23.197,
+          "end": 23.697
+        },
+        {
+          "text": "quando",
+          "start": 23.877,
+          "end": 24.137
+        }
+      ]
+    },
+    {
+      "start": 24.197,
+      "end": 24.777,
+      "text": "entra ognuno.",
+      "words": [
+        {
+          "text": "entra",
+          "start": 24.197,
+          "end": 24.397
+        },
+        {
+          "text": "ognuno.",
+          "start": 24.437,
+          "end": 24.777
+        }
+      ]
+    },
+    {
+      "start": 25.517,
+      "end": 29.437,
+      "text": "Dipende dall'ordine, quindi prendi tutti gli ordini e fai la media.",
+      "words": [
+        {
+          "text": "Dipende",
+          "start": 25.517,
+          "end": 25.777
+        },
+        {
+          "text": "dall'ordine,",
+          "start": 25.837,
+          "end": 26.317
+        },
+        {
+          "text": "quindi",
+          "start": 26.777,
+          "end": 27.017
+        },
+        {
+          "text": "prendi",
+          "start": 27.097,
+          "end": 27.377
+        },
+        {
+          "text": "tutti",
+          "start": 27.497,
+          "end": 27.837
+        },
+        {
+          "text": "gli",
+          "start": 27.857,
+          "end": 27.977
+        },
+        {
+          "text": "ordini",
+          "start": 28.017,
+          "end": 28.357
+        },
+        {
+          "text": "e",
+          "start": 28.817,
+          "end": 28.857
+        },
+        {
+          "text": "fai",
+          "start": 28.917,
+          "end": 29.037
+        },
+        {
+          "text": "la",
+          "start": 29.077,
+          "end": 29.137
+        },
+        {
+          "text": "media.",
+          "start": 29.157,
+          "end": 29.437
+        }
+      ]
+    },
+    {
+      "start": 30.457,
+      "end": 31.697,
+      "text": "Con due giocatori si fa a mano.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 30.457,
+          "end": 30.597
+        },
+        {
+          "text": "due",
+          "start": 30.637,
+          "end": 30.757
+        },
+        {
+          "text": "giocatori",
+          "start": 30.777,
+          "end": 31.157
+        },
+        {
+          "text": "si",
+          "start": 31.217,
+          "end": 31.277
+        },
+        {
+          "text": "fa",
+          "start": 31.317,
+          "end": 31.397
+        },
+        {
+          "text": "a",
+          "start": 31.437,
+          "end": 31.477
+        },
+        {
+          "text": "mano.",
+          "start": 31.497,
+          "end": 31.697
+        }
+      ]
+    },
+    {
+      "start": 32.317,
+      "end": 36.397,
+      "text": "Se A entra per primo aggiunge venti, se entra dopo B aggiunge zero:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 32.317,
+          "end": 32.397
+        },
+        {
+          "text": "A",
+          "start": 32.477,
+          "end": 32.517
+        },
+        {
+          "text": "entra",
+          "start": 32.697,
+          "end": 32.897
+        },
+        {
+          "text": "per",
+          "start": 32.937,
+          "end": 33.057
+        },
+        {
+          "text": "primo",
+          "start": 33.097,
+          "end": 33.397
+        },
+        {
+          "text": "aggiunge",
+          "start": 33.537,
+          "end": 33.897
+        },
+        {
+          "text": "venti,",
+          "start": 33.957,
+          "end": 34.317
+        },
+        {
+          "text": "se",
+          "start": 34.717,
+          "end": 34.777
+        },
+        {
+          "text": "entra",
+          "start": 34.837,
+          "end": 35.017
+        },
+        {
+          "text": "dopo",
+          "start": 35.077,
+          "end": 35.237
+        },
+        {
+          "text": "B",
+          "start": 35.297,
+          "end": 35.337
+        },
+        {
+          "text": "aggiunge",
+          "start": 35.677,
+          "end": 36.037
+        },
+        {
+          "text": "zero:",
+          "start": 36.157,
+          "end": 36.397
+        }
+      ]
+    },
+    {
+      "start": 36.937,
+      "end": 37.578,
+      "text": "in media dieci.",
+      "words": [
+        {
+          "text": "in",
+          "start": 36.937,
+          "end": 36.997
+        },
+        {
+          "text": "media",
+          "start": 37.037,
+          "end": 37.237
+        },
+        {
+          "text": "dieci.",
+          "start": 37.297,
+          "end": 37.578
+        }
+      ]
+    },
+    {
+      "start": 38.438,
+      "end": 40.418,
+      "text": "B, primo, toglie dieci.",
+      "words": [
+        {
+          "text": "B,",
+          "start": 38.438,
+          "end": 38.478
+        },
+        {
+          "text": "primo,",
+          "start": 38.958,
+          "end": 39.318
+        },
+        {
+          "text": "toglie",
+          "start": 39.738,
+          "end": 40.038
+        },
+        {
+          "text": "dieci.",
+          "start": 40.078,
+          "end": 40.418
+        }
+      ]
+    },
+    {
+      "start": 40.978,
+      "end": 43.858,
+      "text": "Dopo A, toglie trenta: in media meno venti.",
+      "words": [
+        {
+          "text": "Dopo",
+          "start": 40.978,
+          "end": 41.198
+        },
+        {
+          "text": "A,",
+          "start": 41.278,
+          "end": 41.318
+        },
+        {
+          "text": "toglie",
+          "start": 41.698,
+          "end": 41.978
+        },
+        {
+          "text": "trenta:",
+          "start": 42.058,
+          "end": 42.498
+        },
+        {
+          "text": "in",
+          "start": 42.958,
+          "end": 43.038
+        },
+        {
+          "text": "media",
+          "start": 43.078,
+          "end": 43.318
+        },
+        {
+          "text": "meno",
+          "start": 43.358,
+          "end": 43.498
+        },
+        {
+          "text": "venti.",
+          "start": 43.538,
+          "end": 43.858
+        }
+      ]
+    },
+    {
+      "start": 44.678,
+      "end": 47.338,
+      "text": "Sommano a meno dieci, esattamente la differenza.",
+      "words": [
+        {
+          "text": "Sommano",
+          "start": 44.678,
+          "end": 45.018
+        },
+        {
+          "text": "a",
+          "start": 45.138,
+          "end": 45.178
+        },
+        {
+          "text": "meno",
+          "start": 45.218,
+          "end": 45.378
+        },
+        {
+          "text": "dieci,",
+          "start": 45.418,
+          "end": 45.698
+        },
+        {
+          "text": "esattamente",
+          "start": 45.958,
+          "end": 46.638
+        },
+        {
+          "text": "la",
+          "start": 46.698,
+          "end": 46.738
+        },
+        {
+          "text": "differenza.",
+          "start": 46.778,
+          "end": 47.338
+        }
+      ]
+    },
+    {
+      "start": 47.958,
+      "end": 50.238,
+      "text": "Questa è la proprietà che lo rende così usato.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 47.958,
+          "end": 48.378
+        },
+        {
+          "text": "è",
+          "start": 48.598,
+          "end": 48.638
+        },
+        {
+          "text": "la",
+          "start": 48.678,
+          "end": 48.738
+        },
+        {
+          "text": "proprietà",
+          "start": 48.778,
+          "end": 49.138
+        },
+        {
+          "text": "che",
+          "start": 49.218,
+          "end": 49.278
+        },
+        {
+          "text": "lo",
+          "start": 49.318,
+          "end": 49.378
+        },
+        {
+          "text": "rende",
+          "start": 49.418,
+          "end": 49.618
+        },
+        {
+          "text": "così",
+          "start": 49.658,
+          "end": 49.838
+        },
+        {
+          "text": "usato.",
+          "start": 49.918,
+          "end": 50.238
+        }
+      ]
+    },
+    {
+      "start": 51.358,
+      "end": 55.859,
+      "text": "Il prezzo: con molti giocatori gli ordini esplodono, e si va per campioni.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 51.358,
+          "end": 51.438
+        },
+        {
+          "text": "prezzo:",
+          "start": 51.478,
+          "end": 51.818
+        },
+        {
+          "text": "con",
+          "start": 52.399,
+          "end": 52.519
+        },
+        {
+          "text": "molti",
+          "start": 52.579,
+          "end": 52.879
+        },
+        {
+          "text": "giocatori",
+          "start": 52.939,
+          "end": 53.399
+        },
+        {
+          "text": "gli",
+          "start": 53.439,
+          "end": 53.539
+        },
+        {
+          "text": "ordini",
+          "start": 53.579,
+          "end": 53.879
+        },
+        {
+          "text": "esplodono,",
+          "start": 53.939,
+          "end": 54.599
+        },
+        {
+          "text": "e",
+          "start": 54.859,
+          "end": 54.899
+        },
+        {
+          "text": "si",
+          "start": 54.939,
+          "end": 54.999
+        },
+        {
+          "text": "va",
+          "start": 55.059,
+          "end": 55.119
+        },
+        {
+          "text": "per",
+          "start": 55.199,
+          "end": 55.319
+        },
+        {
+          "text": "campioni.",
+          "start": 55.359,
+          "end": 55.859
+        }
+      ]
+    },
+    {
+      "start": 56.499,
+      "end": 59.639,
+      "text": "Chi non è entrato si simula con valori presi a caso dai dati.",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 56.499,
+          "end": 56.579
+        },
+        {
+          "text": "non",
+          "start": 56.619,
+          "end": 56.739
+        },
+        {
+          "text": "è",
+          "start": 56.759,
+          "end": 56.799
+        },
+        {
+          "text": "entrato",
+          "start": 56.819,
+          "end": 57.219
+        },
+        {
+          "text": "si",
+          "start": 57.259,
+          "end": 57.339
+        },
+        {
+          "text": "simula",
+          "start": 57.379,
+          "end": 57.699
+        },
+        {
+          "text": "con",
+          "start": 57.779,
+          "end": 57.919
+        },
+        {
+          "text": "valori",
+          "start": 57.979,
+          "end": 58.299
+        },
+        {
+          "text": "presi",
+          "start": 58.359,
+          "end": 58.639
+        },
+        {
+          "text": "a",
+          "start": 58.679,
+          "end": 58.719
+        },
+        {
+          "text": "caso",
+          "start": 58.759,
+          "end": 59.059
+        },
+        {
+          "text": "dai",
+          "start": 59.219,
+          "end": 59.359
+        },
+        {
+          "text": "dati.",
+          "start": 59.379,
+          "end": 59.639
+        }
+      ]
+    }
+  ]
+}

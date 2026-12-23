@@ -1,0 +1,757 @@
+{
+  "duration": 51.376,
+  "segments": [
+    {
+      "start": 0.591,
+      "end": 2.411,
+      "text": "Anche le colonne possono essere troppe.",
+      "words": [
+        {
+          "text": "Anche",
+          "start": 0.591,
+          "end": 0.811
+        },
+        {
+          "text": "le",
+          "start": 0.851,
+          "end": 0.931
+        },
+        {
+          "text": "colonne",
+          "start": 0.951,
+          "end": 1.331
+        },
+        {
+          "text": "possono",
+          "start": 1.431,
+          "end": 1.731
+        },
+        {
+          "text": "essere",
+          "start": 1.771,
+          "end": 2.031
+        },
+        {
+          "text": "troppe.",
+          "start": 2.051,
+          "end": 2.411
+        }
+      ]
+    },
+    {
+      "start": 2.911,
+      "end": 7.152,
+      "text": "Alcune sono irrilevanti: la matricola di uno studente non dice niente del suo voto.",
+      "words": [
+        {
+          "text": "Alcune",
+          "start": 2.911,
+          "end": 3.191
+        },
+        {
+          "text": "sono",
+          "start": 3.251,
+          "end": 3.431
+        },
+        {
+          "text": "irrilevanti:",
+          "start": 3.511,
+          "end": 4.172
+        },
+        {
+          "text": "la",
+          "start": 4.552,
+          "end": 4.612
+        },
+        {
+          "text": "matricola",
+          "start": 4.652,
+          "end": 5.052
+        },
+        {
+          "text": "di",
+          "start": 5.072,
+          "end": 5.112
+        },
+        {
+          "text": "uno",
+          "start": 5.152,
+          "end": 5.232
+        },
+        {
+          "text": "studente",
+          "start": 5.272,
+          "end": 5.692
+        },
+        {
+          "text": "non",
+          "start": 5.772,
+          "end": 5.892
+        },
+        {
+          "text": "dice",
+          "start": 5.932,
+          "end": 6.132
+        },
+        {
+          "text": "niente",
+          "start": 6.192,
+          "end": 6.592
+        },
+        {
+          "text": "del",
+          "start": 6.612,
+          "end": 6.732
+        },
+        {
+          "text": "suo",
+          "start": 6.772,
+          "end": 6.872
+        },
+        {
+          "text": "voto.",
+          "start": 6.912,
+          "end": 7.152
+        }
+      ]
+    },
+    {
+      "start": 7.992,
+      "end": 11.152,
+      "text": "Altre sono ridondanti, come il prezzo e l'IVA pagata.",
+      "words": [
+        {
+          "text": "Altre",
+          "start": 7.992,
+          "end": 8.232
+        },
+        {
+          "text": "sono",
+          "start": 8.392,
+          "end": 8.592
+        },
+        {
+          "text": "ridondanti,",
+          "start": 8.672,
+          "end": 9.392
+        },
+        {
+          "text": "come",
+          "start": 9.592,
+          "end": 9.752
+        },
+        {
+          "text": "il",
+          "start": 9.792,
+          "end": 9.852
+        },
+        {
+          "text": "prezzo",
+          "start": 9.912,
+          "end": 10.312
+        },
+        {
+          "text": "e",
+          "start": 10.472,
+          "end": 10.512
+        },
+        {
+          "text": "l'IVA",
+          "start": 10.552,
+          "end": 10.712
+        },
+        {
+          "text": "pagata.",
+          "start": 10.772,
+          "end": 11.152
+        }
+      ]
+    },
+    {
+      "start": 11.972,
+      "end": 13.412,
+      "text": "Per scegliere ci sono tre famiglie.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 11.972,
+          "end": 12.072
+        },
+        {
+          "text": "scegliere",
+          "start": 12.112,
+          "end": 12.432
+        },
+        {
+          "text": "ci",
+          "start": 12.472,
+          "end": 12.552
+        },
+        {
+          "text": "sono",
+          "start": 12.612,
+          "end": 12.792
+        },
+        {
+          "text": "tre",
+          "start": 12.832,
+          "end": 12.952
+        },
+        {
+          "text": "famiglie.",
+          "start": 13.012,
+          "end": 13.412
+        }
+      ]
+    },
+    {
+      "start": 14.192,
+      "end": 18.093,
+      "text": "I filter guardano solo i dati: correlazioni, significatività.",
+      "words": [
+        {
+          "text": "I",
+          "start": 14.192,
+          "end": 14.232
+        },
+        {
+          "text": "filter",
+          "start": 14.272,
+          "end": 14.673
+        },
+        {
+          "text": "guardano",
+          "start": 14.913,
+          "end": 15.293
+        },
+        {
+          "text": "solo",
+          "start": 15.413,
+          "end": 15.613
+        },
+        {
+          "text": "i",
+          "start": 15.673,
+          "end": 15.713
+        },
+        {
+          "text": "dati:",
+          "start": 15.713,
+          "end": 15.993
+        },
+        {
+          "text": "correlazioni,",
+          "start": 16.313,
+          "end": 17.133
+        },
+        {
+          "text": "significatività.",
+          "start": 17.293,
+          "end": 18.093
+        }
+      ]
+    },
+    {
+      "start": 18.773,
+      "end": 20.793,
+      "text": "Veloci, ma non sanno quale modello userai.",
+      "words": [
+        {
+          "text": "Veloci,",
+          "start": 18.773,
+          "end": 19.133
+        },
+        {
+          "text": "ma",
+          "start": 19.213,
+          "end": 19.273
+        },
+        {
+          "text": "non",
+          "start": 19.393,
+          "end": 19.513
+        },
+        {
+          "text": "sanno",
+          "start": 19.573,
+          "end": 19.813
+        },
+        {
+          "text": "quale",
+          "start": 19.853,
+          "end": 20.033
+        },
+        {
+          "text": "modello",
+          "start": 20.073,
+          "end": 20.373
+        },
+        {
+          "text": "userai.",
+          "start": 20.393,
+          "end": 20.793
+        }
+      ]
+    },
+    {
+      "start": 21.713,
+      "end": 23.953,
+      "text": "I wrapper chiedono direttamente al modello:",
+      "words": [
+        {
+          "text": "I",
+          "start": 21.713,
+          "end": 21.753
+        },
+        {
+          "text": "wrapper",
+          "start": 21.793,
+          "end": 22.233
+        },
+        {
+          "text": "chiedono",
+          "start": 22.413,
+          "end": 22.733
+        },
+        {
+          "text": "direttamente",
+          "start": 22.813,
+          "end": 23.453
+        },
+        {
+          "text": "al",
+          "start": 23.473,
+          "end": 23.533
+        },
+        {
+          "text": "modello:",
+          "start": 23.573,
+          "end": 23.953
+        }
+      ]
+    },
+    {
+      "start": 24.733,
+      "end": 27.534,
+      "text": "provano un gruppo di attributi e guardano quanto funziona.",
+      "words": [
+        {
+          "text": "provano",
+          "start": 24.733,
+          "end": 25.074
+        },
+        {
+          "text": "un",
+          "start": 25.114,
+          "end": 25.174
+        },
+        {
+          "text": "gruppo",
+          "start": 25.214,
+          "end": 25.434
+        },
+        {
+          "text": "di",
+          "start": 25.474,
+          "end": 25.534
+        },
+        {
+          "text": "attributi",
+          "start": 25.574,
+          "end": 26.034
+        },
+        {
+          "text": "e",
+          "start": 26.314,
+          "end": 26.354
+        },
+        {
+          "text": "guardano",
+          "start": 26.414,
+          "end": 26.774
+        },
+        {
+          "text": "quanto",
+          "start": 26.814,
+          "end": 27.054
+        },
+        {
+          "text": "funziona.",
+          "start": 27.094,
+          "end": 27.534
+        }
+      ]
+    },
+    {
+      "start": 28.454,
+      "end": 32.054,
+      "text": "Negli embedded la selezione è dentro l'algoritmo, come in un albero,",
+      "words": [
+        {
+          "text": "Negli",
+          "start": 28.454,
+          "end": 28.654
+        },
+        {
+          "text": "embedded",
+          "start": 28.674,
+          "end": 29.134
+        },
+        {
+          "text": "la",
+          "start": 29.294,
+          "end": 29.354
+        },
+        {
+          "text": "selezione",
+          "start": 29.394,
+          "end": 29.834
+        },
+        {
+          "text": "è",
+          "start": 29.894,
+          "end": 29.934
+        },
+        {
+          "text": "dentro",
+          "start": 30.034,
+          "end": 30.434
+        },
+        {
+          "text": "l'algoritmo,",
+          "start": 30.474,
+          "end": 31.114
+        },
+        {
+          "text": "come",
+          "start": 31.334,
+          "end": 31.494
+        },
+        {
+          "text": "in",
+          "start": 31.534,
+          "end": 31.594
+        },
+        {
+          "text": "un",
+          "start": 31.614,
+          "end": 31.694
+        },
+        {
+          "text": "albero,",
+          "start": 31.734,
+          "end": 32.054
+        }
+      ]
+    },
+    {
+      "start": 32.394,
+      "end": 34.354,
+      "text": "che usa solo gli attributi che gli servono.",
+      "words": [
+        {
+          "text": "che",
+          "start": 32.394,
+          "end": 32.474
+        },
+        {
+          "text": "usa",
+          "start": 32.514,
+          "end": 32.674
+        },
+        {
+          "text": "solo",
+          "start": 32.834,
+          "end": 33.114
+        },
+        {
+          "text": "gli",
+          "start": 33.134,
+          "end": 33.234
+        },
+        {
+          "text": "attributi",
+          "start": 33.254,
+          "end": 33.674
+        },
+        {
+          "text": "che",
+          "start": 33.714,
+          "end": 33.794
+        },
+        {
+          "text": "gli",
+          "start": 33.814,
+          "end": 33.914
+        },
+        {
+          "text": "servono.",
+          "start": 33.974,
+          "end": 34.354
+        }
+      ]
+    },
+    {
+      "start": 35.395,
+      "end": 39.975,
+      "text": "Il wrapper perfetto proverebbe tutti i sottoinsiemi, ma con venti attributi sono già più di",
+      "words": [
+        {
+          "text": "Il",
+          "start": 35.395,
+          "end": 35.475
+        },
+        {
+          "text": "wrapper",
+          "start": 35.475,
+          "end": 35.775
+        },
+        {
+          "text": "perfetto",
+          "start": 35.815,
+          "end": 36.295
+        },
+        {
+          "text": "proverebbe",
+          "start": 36.335,
+          "end": 36.755
+        },
+        {
+          "text": "tutti",
+          "start": 36.835,
+          "end": 37.075
+        },
+        {
+          "text": "i",
+          "start": 37.115,
+          "end": 37.155
+        },
+        {
+          "text": "sottoinsiemi,",
+          "start": 37.175,
+          "end": 37.855
+        },
+        {
+          "text": "ma",
+          "start": 38.355,
+          "end": 38.415
+        },
+        {
+          "text": "con",
+          "start": 38.475,
+          "end": 38.595
+        },
+        {
+          "text": "venti",
+          "start": 38.635,
+          "end": 38.835
+        },
+        {
+          "text": "attributi",
+          "start": 38.875,
+          "end": 39.275
+        },
+        {
+          "text": "sono",
+          "start": 39.335,
+          "end": 39.495
+        },
+        {
+          "text": "già",
+          "start": 39.555,
+          "end": 39.615
+        },
+        {
+          "text": "più",
+          "start": 39.695,
+          "end": 39.815
+        },
+        {
+          "text": "di",
+          "start": 39.895,
+          "end": 39.975
+        }
+      ]
+    },
+    {
+      "start": 40.035,
+      "end": 40.655,
+      "text": "un milione.",
+      "words": [
+        {
+          "text": "un",
+          "start": 40.035,
+          "end": 40.095
+        },
+        {
+          "text": "milione.",
+          "start": 40.135,
+          "end": 40.655
+        }
+      ]
+    },
+    {
+      "start": 41.135,
+      "end": 42.135,
+      "text": "Quindi si va per passi:",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 41.135,
+          "end": 41.355
+        },
+        {
+          "text": "si",
+          "start": 41.415,
+          "end": 41.495
+        },
+        {
+          "text": "va",
+          "start": 41.535,
+          "end": 41.615
+        },
+        {
+          "text": "per",
+          "start": 41.655,
+          "end": 41.755
+        },
+        {
+          "text": "passi:",
+          "start": 41.815,
+          "end": 42.135
+        }
+      ]
+    },
+    {
+      "start": 42.775,
+      "end": 46.216,
+      "text": "in avanti, aggiungendo ogni volta il migliore, o all'indietro,",
+      "words": [
+        {
+          "text": "in",
+          "start": 42.775,
+          "end": 42.855
+        },
+        {
+          "text": "avanti,",
+          "start": 42.875,
+          "end": 43.255
+        },
+        {
+          "text": "aggiungendo",
+          "start": 43.635,
+          "end": 44.135
+        },
+        {
+          "text": "ogni",
+          "start": 44.195,
+          "end": 44.355
+        },
+        {
+          "text": "volta",
+          "start": 44.415,
+          "end": 44.655
+        },
+        {
+          "text": "il",
+          "start": 44.675,
+          "end": 44.735
+        },
+        {
+          "text": "migliore,",
+          "start": 44.775,
+          "end": 45.195
+        },
+        {
+          "text": "o",
+          "start": 45.615,
+          "end": 45.655
+        },
+        {
+          "text": "all'indietro,",
+          "start": 45.675,
+          "end": 46.216
+        }
+      ]
+    },
+    {
+      "start": 46.456,
+      "end": 47.996,
+      "text": "togliendo ogni volta il più inutile.",
+      "words": [
+        {
+          "text": "togliendo",
+          "start": 46.456,
+          "end": 46.796
+        },
+        {
+          "text": "ogni",
+          "start": 46.856,
+          "end": 46.996
+        },
+        {
+          "text": "volta",
+          "start": 47.036,
+          "end": 47.296
+        },
+        {
+          "text": "il",
+          "start": 47.356,
+          "end": 47.416
+        },
+        {
+          "text": "più",
+          "start": 47.436,
+          "end": 47.556
+        },
+        {
+          "text": "inutile.",
+          "start": 47.636,
+          "end": 47.996
+        }
+      ]
+    },
+    {
+      "start": 48.676,
+      "end": 50.876,
+      "text": "Nessuno dei due garantisce il gruppo ottimo.",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 48.676,
+          "end": 49.116
+        },
+        {
+          "text": "dei",
+          "start": 49.196,
+          "end": 49.336
+        },
+        {
+          "text": "due",
+          "start": 49.396,
+          "end": 49.576
+        },
+        {
+          "text": "garantisce",
+          "start": 49.656,
+          "end": 50.136
+        },
+        {
+          "text": "il",
+          "start": 50.176,
+          "end": 50.236
+        },
+        {
+          "text": "gruppo",
+          "start": 50.256,
+          "end": 50.496
+        },
+        {
+          "text": "ottimo.",
+          "start": 50.576,
+          "end": 50.876
+        }
+      ]
+    }
+  ]
+}

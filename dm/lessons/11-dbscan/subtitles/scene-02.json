@@ -1,0 +1,717 @@
+{
+  "duration": 45.319,
+  "segments": [
+    {
+      "start": 0.852,
+      "end": 2.053,
+      "text": "L'algoritmo ha tre mosse.",
+      "words": [
+        {
+          "text": "L'algoritmo",
+          "start": 0.852,
+          "end": 1.352
+        },
+        {
+          "text": "ha",
+          "start": 1.372,
+          "end": 1.432
+        },
+        {
+          "text": "tre",
+          "start": 1.492,
+          "end": 1.612
+        },
+        {
+          "text": "mosse.",
+          "start": 1.712,
+          "end": 2.053
+        }
+      ]
+    },
+    {
+      "start": 2.853,
+      "end": 3.973,
+      "text": "Prima etichetti tutti.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 2.853,
+          "end": 3.093
+        },
+        {
+          "text": "etichetti",
+          "start": 3.293,
+          "end": 3.653
+        },
+        {
+          "text": "tutti.",
+          "start": 3.693,
+          "end": 3.973
+        }
+      ]
+    },
+    {
+      "start": 4.633,
+      "end": 8.093,
+      "text": "Poi colleghi i core che si vedono, cioè quelli a distanza minore di Eps.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 4.633,
+          "end": 4.793
+        },
+        {
+          "text": "colleghi",
+          "start": 4.833,
+          "end": 5.153
+        },
+        {
+          "text": "i",
+          "start": 5.193,
+          "end": 5.233
+        },
+        {
+          "text": "core",
+          "start": 5.253,
+          "end": 5.493
+        },
+        {
+          "text": "che",
+          "start": 5.513,
+          "end": 5.593
+        },
+        {
+          "text": "si",
+          "start": 5.653,
+          "end": 5.713
+        },
+        {
+          "text": "vedono,",
+          "start": 5.773,
+          "end": 6.073
+        },
+        {
+          "text": "cioè",
+          "start": 6.593,
+          "end": 6.673
+        },
+        {
+          "text": "quelli",
+          "start": 6.733,
+          "end": 6.933
+        },
+        {
+          "text": "a",
+          "start": 6.993,
+          "end": 7.033
+        },
+        {
+          "text": "distanza",
+          "start": 7.073,
+          "end": 7.433
+        },
+        {
+          "text": "minore",
+          "start": 7.473,
+          "end": 7.733
+        },
+        {
+          "text": "di",
+          "start": 7.773,
+          "end": 7.833
+        },
+        {
+          "text": "Eps.",
+          "start": 7.893,
+          "end": 8.093
+        }
+      ]
+    },
+    {
+      "start": 8.953,
+      "end": 10.134,
+      "text": "Un core tira l'altro,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 8.953,
+          "end": 9.034
+        },
+        {
+          "text": "core",
+          "start": 9.114,
+          "end": 9.314
+        },
+        {
+          "text": "tira",
+          "start": 9.474,
+          "end": 9.674
+        },
+        {
+          "text": "l'altro,",
+          "start": 9.714,
+          "end": 10.134
+        }
+      ]
+    },
+    {
+      "start": 10.734,
+      "end": 14.014,
+      "text": "e la catena può curvare, allungarsi, girare su sé stessa.",
+      "words": [
+        {
+          "text": "e",
+          "start": 10.734,
+          "end": 10.774
+        },
+        {
+          "text": "la",
+          "start": 10.794,
+          "end": 10.854
+        },
+        {
+          "text": "catena",
+          "start": 10.894,
+          "end": 11.154
+        },
+        {
+          "text": "può",
+          "start": 11.214,
+          "end": 11.314
+        },
+        {
+          "text": "curvare,",
+          "start": 11.374,
+          "end": 11.874
+        },
+        {
+          "text": "allungarsi,",
+          "start": 12.074,
+          "end": 12.794
+        },
+        {
+          "text": "girare",
+          "start": 13.014,
+          "end": 13.334
+        },
+        {
+          "text": "su",
+          "start": 13.374,
+          "end": 13.434
+        },
+        {
+          "text": "sé",
+          "start": 13.494,
+          "end": 13.574
+        },
+        {
+          "text": "stessa.",
+          "start": 13.634,
+          "end": 14.014
+        }
+      ]
+    },
+    {
+      "start": 14.814,
+      "end": 16.975,
+      "text": "Quando si interrompe, il cluster è finito.",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 14.814,
+          "end": 15.034
+        },
+        {
+          "text": "si",
+          "start": 15.074,
+          "end": 15.134
+        },
+        {
+          "text": "interrompe,",
+          "start": 15.174,
+          "end": 15.654
+        },
+        {
+          "text": "il",
+          "start": 15.854,
+          "end": 15.934
+        },
+        {
+          "text": "cluster",
+          "start": 15.994,
+          "end": 16.395
+        },
+        {
+          "text": "è",
+          "start": 16.515,
+          "end": 16.555
+        },
+        {
+          "text": "finito.",
+          "start": 16.635,
+          "end": 16.975
+        }
+      ]
+    },
+    {
+      "start": 17.935,
+      "end": 20.575,
+      "text": "Poi agganci i border ai loro core.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 17.935,
+          "end": 18.115
+        },
+        {
+          "text": "agganci",
+          "start": 18.215,
+          "end": 18.595
+        },
+        {
+          "text": "i",
+          "start": 18.635,
+          "end": 18.675
+        },
+        {
+          "text": "border",
+          "start": 18.675,
+          "end": 19.075
+        },
+        {
+          "text": "ai",
+          "start": 19.195,
+          "end": 19.295
+        },
+        {
+          "text": "loro",
+          "start": 19.335,
+          "end": 19.495
+        },
+        {
+          "text": "core.",
+          "start": 19.555,
+          "end": 20.575
+        }
+      ]
+    },
+    {
+      "start": 20.615,
+      "end": 21.355,
+      "text": "E butti via il rumore.",
+      "words": [
+        {
+          "text": "E",
+          "start": 20.615,
+          "end": 20.655
+        },
+        {
+          "text": "butti",
+          "start": 20.675,
+          "end": 20.875
+        },
+        {
+          "text": "via",
+          "start": 20.915,
+          "end": 20.995
+        },
+        {
+          "text": "il",
+          "start": 20.995,
+          "end": 21.035
+        },
+        {
+          "text": "rumore.",
+          "start": 21.075,
+          "end": 21.355
+        }
+      ]
+    },
+    {
+      "start": 22.195,
+      "end": 24.336,
+      "text": "È il single link, con una regola in più:",
+      "words": [
+        {
+          "text": "È",
+          "start": 22.195,
+          "end": 22.235
+        },
+        {
+          "text": "il",
+          "start": 22.355,
+          "end": 22.435
+        },
+        {
+          "text": "single",
+          "start": 22.495,
+          "end": 22.775
+        },
+        {
+          "text": "link,",
+          "start": 22.835,
+          "end": 23.056
+        },
+        {
+          "text": "con",
+          "start": 23.516,
+          "end": 23.656
+        },
+        {
+          "text": "una",
+          "start": 23.696,
+          "end": 23.796
+        },
+        {
+          "text": "regola",
+          "start": 23.836,
+          "end": 24.076
+        },
+        {
+          "text": "in",
+          "start": 24.116,
+          "end": 24.176
+        },
+        {
+          "text": "più:",
+          "start": 24.216,
+          "end": 24.336
+        }
+      ]
+    },
+    {
+      "start": 25.056,
+      "end": 27.516,
+      "text": "solo i punti in zone dense possono fare da ponte.",
+      "words": [
+        {
+          "text": "solo",
+          "start": 25.056,
+          "end": 25.256
+        },
+        {
+          "text": "i",
+          "start": 25.296,
+          "end": 25.336
+        },
+        {
+          "text": "punti",
+          "start": 25.376,
+          "end": 25.696
+        },
+        {
+          "text": "in",
+          "start": 25.736,
+          "end": 25.796
+        },
+        {
+          "text": "zone",
+          "start": 25.856,
+          "end": 26.056
+        },
+        {
+          "text": "dense",
+          "start": 26.096,
+          "end": 26.476
+        },
+        {
+          "text": "possono",
+          "start": 26.516,
+          "end": 26.816
+        },
+        {
+          "text": "fare",
+          "start": 26.856,
+          "end": 27.036
+        },
+        {
+          "text": "da",
+          "start": 27.076,
+          "end": 27.136
+        },
+        {
+          "text": "ponte.",
+          "start": 27.196,
+          "end": 27.516
+        }
+      ]
+    },
+    {
+      "start": 28.316,
+      "end": 31.177,
+      "text": "Un sentiero di punti isolati non unisce più due gruppi.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 28.316,
+          "end": 28.396
+        },
+        {
+          "text": "sentiero",
+          "start": 28.436,
+          "end": 28.796
+        },
+        {
+          "text": "di",
+          "start": 28.836,
+          "end": 28.896
+        },
+        {
+          "text": "punti",
+          "start": 28.956,
+          "end": 29.216
+        },
+        {
+          "text": "isolati",
+          "start": 29.276,
+          "end": 29.756
+        },
+        {
+          "text": "non",
+          "start": 30.076,
+          "end": 30.197
+        },
+        {
+          "text": "unisce",
+          "start": 30.237,
+          "end": 30.517
+        },
+        {
+          "text": "più",
+          "start": 30.557,
+          "end": 30.657
+        },
+        {
+          "text": "due",
+          "start": 30.737,
+          "end": 30.837
+        },
+        {
+          "text": "gruppi.",
+          "start": 30.877,
+          "end": 31.177
+        }
+      ]
+    },
+    {
+      "start": 32.197,
+      "end": 33.677,
+      "text": "Il numero di cluster non lo decidi tu.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 32.197,
+          "end": 32.277
+        },
+        {
+          "text": "numero",
+          "start": 32.297,
+          "end": 32.517
+        },
+        {
+          "text": "di",
+          "start": 32.537,
+          "end": 32.597
+        },
+        {
+          "text": "cluster",
+          "start": 32.637,
+          "end": 32.997
+        },
+        {
+          "text": "non",
+          "start": 33.037,
+          "end": 33.137
+        },
+        {
+          "text": "lo",
+          "start": 33.157,
+          "end": 33.217
+        },
+        {
+          "text": "decidi",
+          "start": 33.237,
+          "end": 33.577
+        },
+        {
+          "text": "tu.",
+          "start": 33.597,
+          "end": 33.677
+        }
+      ]
+    },
+    {
+      "start": 34.937,
+      "end": 36.077,
+      "text": "Un dettaglio che a volte chiedono:",
+      "words": [
+        {
+          "text": "Un",
+          "start": 34.937,
+          "end": 35.017
+        },
+        {
+          "text": "dettaglio",
+          "start": 35.037,
+          "end": 35.317
+        },
+        {
+          "text": "che",
+          "start": 35.357,
+          "end": 35.417
+        },
+        {
+          "text": "a",
+          "start": 35.437,
+          "end": 35.477
+        },
+        {
+          "text": "volte",
+          "start": 35.477,
+          "end": 35.677
+        },
+        {
+          "text": "chiedono:",
+          "start": 35.737,
+          "end": 36.077
+        }
+      ]
+    },
+    {
+      "start": 36.757,
+      "end": 40.178,
+      "text": "un border raggiungibile da due cluster finisce in uno dei due,",
+      "words": [
+        {
+          "text": "un",
+          "start": 36.757,
+          "end": 36.857
+        },
+        {
+          "text": "border",
+          "start": 36.917,
+          "end": 37.238
+        },
+        {
+          "text": "raggiungibile",
+          "start": 37.298,
+          "end": 37.878
+        },
+        {
+          "text": "da",
+          "start": 37.938,
+          "end": 38.018
+        },
+        {
+          "text": "due",
+          "start": 38.138,
+          "end": 38.318
+        },
+        {
+          "text": "cluster",
+          "start": 38.378,
+          "end": 38.838
+        },
+        {
+          "text": "finisce",
+          "start": 39.098,
+          "end": 39.478
+        },
+        {
+          "text": "in",
+          "start": 39.538,
+          "end": 39.618
+        },
+        {
+          "text": "uno",
+          "start": 39.658,
+          "end": 39.798
+        },
+        {
+          "text": "dei",
+          "start": 39.838,
+          "end": 39.958
+        },
+        {
+          "text": "due,",
+          "start": 39.998,
+          "end": 40.178
+        }
+      ]
+    },
+    {
+      "start": 40.778,
+      "end": 41.938,
+      "text": "e quale dipende dall'ordine.",
+      "words": [
+        {
+          "text": "e",
+          "start": 40.778,
+          "end": 40.818
+        },
+        {
+          "text": "quale",
+          "start": 40.878,
+          "end": 41.098
+        },
+        {
+          "text": "dipende",
+          "start": 41.138,
+          "end": 41.418
+        },
+        {
+          "text": "dall'ordine.",
+          "start": 41.438,
+          "end": 41.938
+        }
+      ]
+    },
+    {
+      "start": 42.718,
+      "end": 44.819,
+      "text": "Core e noise invece sono sempre gli stessi.",
+      "words": [
+        {
+          "text": "Core",
+          "start": 42.718,
+          "end": 42.918
+        },
+        {
+          "text": "e",
+          "start": 42.938,
+          "end": 42.978
+        },
+        {
+          "text": "noise",
+          "start": 43.038,
+          "end": 43.338
+        },
+        {
+          "text": "invece",
+          "start": 43.378,
+          "end": 43.698
+        },
+        {
+          "text": "sono",
+          "start": 43.938,
+          "end": 44.078
+        },
+        {
+          "text": "sempre",
+          "start": 44.118,
+          "end": 44.339
+        },
+        {
+          "text": "gli",
+          "start": 44.359,
+          "end": 44.479
+        },
+        {
+          "text": "stessi.",
+          "start": 44.499,
+          "end": 44.819
+        }
+      ]
+    }
+  ]
+}

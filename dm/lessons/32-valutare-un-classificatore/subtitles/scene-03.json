@@ -1,0 +1,720 @@
+{
+  "duration": 49.677,
+  "segments": [
+    {
+      "start": 1.133,
+      "end": 3.854,
+      "text": "Un numero solo, misurato una volta sola, può essere fortuna.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 1.133,
+          "end": 1.213
+        },
+        {
+          "text": "numero",
+          "start": 1.253,
+          "end": 1.473
+        },
+        {
+          "text": "solo,",
+          "start": 1.533,
+          "end": 1.773
+        },
+        {
+          "text": "misurato",
+          "start": 1.953,
+          "end": 2.354
+        },
+        {
+          "text": "una",
+          "start": 2.394,
+          "end": 2.494
+        },
+        {
+          "text": "volta",
+          "start": 2.514,
+          "end": 2.714
+        },
+        {
+          "text": "sola,",
+          "start": 2.774,
+          "end": 2.994
+        },
+        {
+          "text": "può",
+          "start": 3.074,
+          "end": 3.154
+        },
+        {
+          "text": "essere",
+          "start": 3.214,
+          "end": 3.434
+        },
+        {
+          "text": "fortuna.",
+          "start": 3.474,
+          "end": 3.854
+        }
+      ]
+    },
+    {
+      "start": 5.054,
+      "end": 8.614,
+      "text": "L'holdout è la divisione classica, due terzi e un terzo.",
+      "words": [
+        {
+          "text": "L'holdout",
+          "start": 5.054,
+          "end": 5.534
+        },
+        {
+          "text": "è",
+          "start": 5.834,
+          "end": 5.874
+        },
+        {
+          "text": "la",
+          "start": 5.914,
+          "end": 5.974
+        },
+        {
+          "text": "divisione",
+          "start": 5.994,
+          "end": 6.314
+        },
+        {
+          "text": "classica,",
+          "start": 6.354,
+          "end": 6.774
+        },
+        {
+          "text": "due",
+          "start": 7.194,
+          "end": 7.334
+        },
+        {
+          "text": "terzi",
+          "start": 7.374,
+          "end": 7.774
+        },
+        {
+          "text": "e",
+          "start": 8.034,
+          "end": 8.074
+        },
+        {
+          "text": "un",
+          "start": 8.134,
+          "end": 8.214
+        },
+        {
+          "text": "terzo.",
+          "start": 8.274,
+          "end": 8.614
+        }
+      ]
+    },
+    {
+      "start": 9.454,
+      "end": 11.814,
+      "text": "Se la ripeti più volte e fai la media è più stabile,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 9.454,
+          "end": 9.514
+        },
+        {
+          "text": "la",
+          "start": 9.554,
+          "end": 9.594
+        },
+        {
+          "text": "ripeti",
+          "start": 9.634,
+          "end": 9.914
+        },
+        {
+          "text": "più",
+          "start": 9.974,
+          "end": 10.074
+        },
+        {
+          "text": "volte",
+          "start": 10.154,
+          "end": 10.434
+        },
+        {
+          "text": "e",
+          "start": 10.474,
+          "end": 10.514
+        },
+        {
+          "text": "fai",
+          "start": 10.534,
+          "end": 10.654
+        },
+        {
+          "text": "la",
+          "start": 10.674,
+          "end": 10.734
+        },
+        {
+          "text": "media",
+          "start": 10.774,
+          "end": 11.014
+        },
+        {
+          "text": "è",
+          "start": 11.154,
+          "end": 11.194
+        },
+        {
+          "text": "più",
+          "start": 11.274,
+          "end": 11.374
+        },
+        {
+          "text": "stabile,",
+          "start": 11.434,
+          "end": 11.814
+        }
+      ]
+    },
+    {
+      "start": 12.194,
+      "end": 15.174,
+      "text": "ma alcuni record capitano spesso nel test, altri mai.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 12.194,
+          "end": 12.254
+        },
+        {
+          "text": "alcuni",
+          "start": 12.394,
+          "end": 12.674
+        },
+        {
+          "text": "record",
+          "start": 12.714,
+          "end": 13.054
+        },
+        {
+          "text": "capitano",
+          "start": 13.154,
+          "end": 13.514
+        },
+        {
+          "text": "spesso",
+          "start": 13.554,
+          "end": 13.954
+        },
+        {
+          "text": "nel",
+          "start": 14.014,
+          "end": 14.154
+        },
+        {
+          "text": "test,",
+          "start": 14.214,
+          "end": 14.494
+        },
+        {
+          "text": "altri",
+          "start": 14.734,
+          "end": 14.954
+        },
+        {
+          "text": "mai.",
+          "start": 14.994,
+          "end": 15.174
+        }
+      ]
+    },
+    {
+      "start": 16.295,
+      "end": 21.995,
+      "text": "La cross-validation risolve: dividi in dieci parti, e a turno ognuna fa da esame mentre",
+      "words": [
+        {
+          "text": "La",
+          "start": 16.295,
+          "end": 16.355
+        },
+        {
+          "text": "cross-validation",
+          "start": 16.395,
+          "end": 17.035
+        },
+        {
+          "text": "risolve:",
+          "start": 17.095,
+          "end": 17.495
+        },
+        {
+          "text": "dividi",
+          "start": 18.135,
+          "end": 18.415
+        },
+        {
+          "text": "in",
+          "start": 18.475,
+          "end": 18.535
+        },
+        {
+          "text": "dieci",
+          "start": 18.575,
+          "end": 18.835
+        },
+        {
+          "text": "parti,",
+          "start": 18.875,
+          "end": 19.215
+        },
+        {
+          "text": "e",
+          "start": 19.595,
+          "end": 19.635
+        },
+        {
+          "text": "a",
+          "start": 19.675,
+          "end": 19.715
+        },
+        {
+          "text": "turno",
+          "start": 19.775,
+          "end": 20.075
+        },
+        {
+          "text": "ognuna",
+          "start": 20.275,
+          "end": 20.775
+        },
+        {
+          "text": "fa",
+          "start": 20.835,
+          "end": 20.915
+        },
+        {
+          "text": "da",
+          "start": 20.975,
+          "end": 21.055
+        },
+        {
+          "text": "esame",
+          "start": 21.115,
+          "end": 21.495
+        },
+        {
+          "text": "mentre",
+          "start": 21.695,
+          "end": 21.995
+        }
+      ]
+    },
+    {
+      "start": 22.075,
+      "end": 23.255,
+      "text": "le altre nove insegnano.",
+      "words": [
+        {
+          "text": "le",
+          "start": 22.075,
+          "end": 22.135
+        },
+        {
+          "text": "altre",
+          "start": 22.195,
+          "end": 22.435
+        },
+        {
+          "text": "nove",
+          "start": 22.475,
+          "end": 22.675
+        },
+        {
+          "text": "insegnano.",
+          "start": 22.735,
+          "end": 23.255
+        }
+      ]
+    },
+    {
+      "start": 23.875,
+      "end": 26.375,
+      "text": "Ogni record viene esaminato esattamente una volta.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 23.875,
+          "end": 24.115
+        },
+        {
+          "text": "record",
+          "start": 24.195,
+          "end": 24.535
+        },
+        {
+          "text": "viene",
+          "start": 24.615,
+          "end": 24.815
+        },
+        {
+          "text": "esaminato",
+          "start": 24.855,
+          "end": 25.295
+        },
+        {
+          "text": "esattamente",
+          "start": 25.335,
+          "end": 25.915
+        },
+        {
+          "text": "una",
+          "start": 25.955,
+          "end": 26.055
+        },
+        {
+          "text": "volta.",
+          "start": 26.095,
+          "end": 26.375
+        }
+      ]
+    },
+    {
+      "start": 27.595,
+      "end": 29.556,
+      "text": "All'estremo, una parte per ogni record.",
+      "words": [
+        {
+          "text": "All'estremo,",
+          "start": 27.595,
+          "end": 28.075
+        },
+        {
+          "text": "una",
+          "start": 28.275,
+          "end": 28.415
+        },
+        {
+          "text": "parte",
+          "start": 28.455,
+          "end": 28.735
+        },
+        {
+          "text": "per",
+          "start": 28.875,
+          "end": 28.995
+        },
+        {
+          "text": "ogni",
+          "start": 29.015,
+          "end": 29.176
+        },
+        {
+          "text": "record.",
+          "start": 29.236,
+          "end": 29.556
+        }
+      ]
+    },
+    {
+      "start": 30.816,
+      "end": 32.576,
+      "text": "Il bootstrap pesca con ripetizione.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 30.816,
+          "end": 30.916
+        },
+        {
+          "text": "bootstrap",
+          "start": 30.956,
+          "end": 31.356
+        },
+        {
+          "text": "pesca",
+          "start": 31.516,
+          "end": 31.776
+        },
+        {
+          "text": "con",
+          "start": 31.836,
+          "end": 31.936
+        },
+        {
+          "text": "ripetizione.",
+          "start": 31.976,
+          "end": 32.576
+        }
+      ]
+    },
+    {
+      "start": 33.736,
+      "end": 35.636,
+      "text": "Se una classe è rara, stratifica:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 33.736,
+          "end": 33.816
+        },
+        {
+          "text": "una",
+          "start": 33.856,
+          "end": 33.956
+        },
+        {
+          "text": "classe",
+          "start": 33.996,
+          "end": 34.316
+        },
+        {
+          "text": "è",
+          "start": 34.376,
+          "end": 34.416
+        },
+        {
+          "text": "rara,",
+          "start": 34.476,
+          "end": 34.796
+        },
+        {
+          "text": "stratifica:",
+          "start": 35.076,
+          "end": 35.636
+        }
+      ]
+    },
+    {
+      "start": 36.196,
+      "end": 38.016,
+      "text": "ogni parte deve averne la sua quota.",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 36.196,
+          "end": 36.376
+        },
+        {
+          "text": "parte",
+          "start": 36.436,
+          "end": 36.756
+        },
+        {
+          "text": "deve",
+          "start": 36.916,
+          "end": 37.056
+        },
+        {
+          "text": "averne",
+          "start": 37.096,
+          "end": 37.356
+        },
+        {
+          "text": "la",
+          "start": 37.416,
+          "end": 37.476
+        },
+        {
+          "text": "sua",
+          "start": 37.536,
+          "end": 37.696
+        },
+        {
+          "text": "quota.",
+          "start": 37.736,
+          "end": 38.016
+        }
+      ]
+    },
+    {
+      "start": 38.816,
+      "end": 40.316,
+      "text": "E la regola che vale un esame:",
+      "words": [
+        {
+          "text": "E",
+          "start": 38.816,
+          "end": 38.856
+        },
+        {
+          "text": "la",
+          "start": 39.096,
+          "end": 39.176
+        },
+        {
+          "text": "regola",
+          "start": 39.236,
+          "end": 39.496
+        },
+        {
+          "text": "che",
+          "start": 39.536,
+          "end": 39.596
+        },
+        {
+          "text": "vale",
+          "start": 39.636,
+          "end": 39.796
+        },
+        {
+          "text": "un",
+          "start": 39.876,
+          "end": 39.956
+        },
+        {
+          "text": "esame:",
+          "start": 39.996,
+          "end": 40.316
+        }
+      ]
+    },
+    {
+      "start": 40.876,
+      "end": 43.537,
+      "text": "il test non si usa per nessuna scelta.",
+      "words": [
+        {
+          "text": "il",
+          "start": 40.876,
+          "end": 40.976
+        },
+        {
+          "text": "test",
+          "start": 41.196,
+          "end": 41.516
+        },
+        {
+          "text": "non",
+          "start": 41.816,
+          "end": 41.956
+        },
+        {
+          "text": "si",
+          "start": 42.016,
+          "end": 42.076
+        },
+        {
+          "text": "usa",
+          "start": 42.136,
+          "end": 42.276
+        },
+        {
+          "text": "per",
+          "start": 42.316,
+          "end": 42.436
+        },
+        {
+          "text": "nessuna",
+          "start": 42.556,
+          "end": 43.097
+        },
+        {
+          "text": "scelta.",
+          "start": 43.137,
+          "end": 43.537
+        }
+      ]
+    },
+    {
+      "start": 44.177,
+      "end": 47.097,
+      "text": "Se provi cento parametri e tieni il migliore sul test,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 44.177,
+          "end": 44.237
+        },
+        {
+          "text": "provi",
+          "start": 44.277,
+          "end": 44.497
+        },
+        {
+          "text": "cento",
+          "start": 44.617,
+          "end": 44.957
+        },
+        {
+          "text": "parametri",
+          "start": 44.997,
+          "end": 45.517
+        },
+        {
+          "text": "e",
+          "start": 45.637,
+          "end": 45.677
+        },
+        {
+          "text": "tieni",
+          "start": 45.717,
+          "end": 45.897
+        },
+        {
+          "text": "il",
+          "start": 45.937,
+          "end": 45.997
+        },
+        {
+          "text": "migliore",
+          "start": 46.037,
+          "end": 46.537
+        },
+        {
+          "text": "sul",
+          "start": 46.617,
+          "end": 46.757
+        },
+        {
+          "text": "test,",
+          "start": 46.817,
+          "end": 47.097
+        }
+      ]
+    },
+    {
+      "start": 47.637,
+      "end": 49.177,
+      "text": "quel test è diventato un training.",
+      "words": [
+        {
+          "text": "quel",
+          "start": 47.637,
+          "end": 47.777
+        },
+        {
+          "text": "test",
+          "start": 47.837,
+          "end": 48.057
+        },
+        {
+          "text": "è",
+          "start": 48.297,
+          "end": 48.337
+        },
+        {
+          "text": "diventato",
+          "start": 48.357,
+          "end": 48.677
+        },
+        {
+          "text": "un",
+          "start": 48.697,
+          "end": 48.757
+        },
+        {
+          "text": "training.",
+          "start": 48.797,
+          "end": 49.177
+        }
+      ]
+    }
+  ]
+}

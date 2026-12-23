@@ -1,0 +1,54 @@
+{
+  "slug": "dm-unipi",
+  "title": "Data Mining",
+  "subtitle": "Videolezioni, esperimenti e ripasso",
+  "eyebrow": [
+    "Università di Pisa",
+    "Data Mining",
+    "2026/27"
+  ],
+  "language": "it",
+  "default_theme": "studio",
+  "tutor_avatar": {
+    "enabled": true,
+    "name": "Lia",
+    "spritesheet": "assets/lia-spritesheet.png",
+    "description": ""
+  },
+  "author": {
+    "name": "Alessandro Tesi",
+    "label_prefix": "Appunti di",
+    "github_username": "",
+    "avatar": ""
+  },
+  "professor": {
+    "name": "Anna Monreale e Lorenzo Mannocci",
+    "role": "Docenti del corso",
+    "url": "",
+    "avatar": ""
+  },
+  "github": {
+    "repo": "",
+    "pages_url": "",
+    "show_star_button": false,
+    "enable_issue_reporter": false
+  },
+  "noindex": true,
+  "search": {
+    "suggested_queries": [
+      "K-means",
+      "Apriori",
+      "DTW",
+      "entropia",
+      "SMOTE",
+      "k-anonymity",
+      "LIME"
+    ]
+  },
+  "math_macros": {},
+  "exam": {
+    "note": "Lo scritto del corso contiene domande di teoria ed esercizi, poi c'è l'orale. Qui trovi 8 domande a crocette senza correzione immediata, poi 5 esercizi numerici e 2 domande aperte.",
+    "mc": 8,
+    "num": 5
+  }
+}

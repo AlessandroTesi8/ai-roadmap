@@ -1,0 +1,734 @@
+{
+  "duration": 45.095,
+  "segments": [
+    {
+      "start": 0.428,
+      "end": 3.468,
+      "text": "L'idea geniale: la colpa viaggia all'indietro.",
+      "words": [
+        {
+          "text": "L'idea",
+          "start": 0.428,
+          "end": 0.728
+        },
+        {
+          "text": "geniale:",
+          "start": 0.788,
+          "end": 1.188
+        },
+        {
+          "text": "la",
+          "start": 1.808,
+          "end": 1.868
+        },
+        {
+          "text": "colpa",
+          "start": 1.948,
+          "end": 2.328
+        },
+        {
+          "text": "viaggia",
+          "start": 2.528,
+          "end": 2.848
+        },
+        {
+          "text": "all'indietro.",
+          "start": 2.908,
+          "end": 3.468
+        }
+      ]
+    },
+    {
+      "start": 4.228,
+      "end": 4.989,
+      "text": "In fondo è facile.",
+      "words": [
+        {
+          "text": "In",
+          "start": 4.228,
+          "end": 4.308
+        },
+        {
+          "text": "fondo",
+          "start": 4.328,
+          "end": 4.529
+        },
+        {
+          "text": "è",
+          "start": 4.569,
+          "end": 4.609
+        },
+        {
+          "text": "facile.",
+          "start": 4.629,
+          "end": 4.989
+        }
+      ]
+    },
+    {
+      "start": 5.529,
+      "end": 8.109,
+      "text": "Quanto hai sbagliato, per la derivata della sigmoide.",
+      "words": [
+        {
+          "text": "Quanto",
+          "start": 5.529,
+          "end": 5.749
+        },
+        {
+          "text": "hai",
+          "start": 5.749,
+          "end": 5.809
+        },
+        {
+          "text": "sbagliato,",
+          "start": 5.829,
+          "end": 6.289
+        },
+        {
+          "text": "per",
+          "start": 6.609,
+          "end": 6.769
+        },
+        {
+          "text": "la",
+          "start": 6.829,
+          "end": 6.889
+        },
+        {
+          "text": "derivata",
+          "start": 6.949,
+          "end": 7.349
+        },
+        {
+          "text": "della",
+          "start": 7.389,
+          "end": 7.569
+        },
+        {
+          "text": "sigmoide.",
+          "start": 7.629,
+          "end": 8.109
+        }
+      ]
+    },
+    {
+      "start": 8.669,
+      "end": 9.389,
+      "text": "Si chiama delta.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 8.669,
+          "end": 8.729
+        },
+        {
+          "text": "chiama",
+          "start": 8.769,
+          "end": 8.969
+        },
+        {
+          "text": "delta.",
+          "start": 9.049,
+          "end": 9.389
+        }
+      ]
+    },
+    {
+      "start": 10.469,
+      "end": 12.67,
+      "text": "Per un neurone nascosto non hai la risposta giusta,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 10.469,
+          "end": 10.589
+        },
+        {
+          "text": "un",
+          "start": 10.609,
+          "end": 10.689
+        },
+        {
+          "text": "neurone",
+          "start": 10.709,
+          "end": 11.03
+        },
+        {
+          "text": "nascosto",
+          "start": 11.07,
+          "end": 11.53
+        },
+        {
+          "text": "non",
+          "start": 11.61,
+          "end": 11.73
+        },
+        {
+          "text": "hai",
+          "start": 11.75,
+          "end": 11.85
+        },
+        {
+          "text": "la",
+          "start": 11.89,
+          "end": 11.95
+        },
+        {
+          "text": "risposta",
+          "start": 11.99,
+          "end": 12.33
+        },
+        {
+          "text": "giusta,",
+          "start": 12.39,
+          "end": 12.67
+        }
+      ]
+    },
+    {
+      "start": 13.21,
+      "end": 15.21,
+      "text": "ma sai a chi ha mandato il suo segnale.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 13.21,
+          "end": 13.29
+        },
+        {
+          "text": "sai",
+          "start": 13.45,
+          "end": 13.67
+        },
+        {
+          "text": "a",
+          "start": 13.73,
+          "end": 13.77
+        },
+        {
+          "text": "chi",
+          "start": 13.85,
+          "end": 13.95
+        },
+        {
+          "text": "ha",
+          "start": 13.99,
+          "end": 14.05
+        },
+        {
+          "text": "mandato",
+          "start": 14.13,
+          "end": 14.53
+        },
+        {
+          "text": "il",
+          "start": 14.55,
+          "end": 14.61
+        },
+        {
+          "text": "suo",
+          "start": 14.63,
+          "end": 14.73
+        },
+        {
+          "text": "segnale.",
+          "start": 14.79,
+          "end": 15.21
+        }
+      ]
+    },
+    {
+      "start": 15.95,
+      "end": 18.351,
+      "text": "La sua colpa è la somma delle loro colpe,",
+      "words": [
+        {
+          "text": "La",
+          "start": 15.95,
+          "end": 16.01
+        },
+        {
+          "text": "sua",
+          "start": 16.07,
+          "end": 16.19
+        },
+        {
+          "text": "colpa",
+          "start": 16.25,
+          "end": 16.65
+        },
+        {
+          "text": "è",
+          "start": 17.07,
+          "end": 17.11
+        },
+        {
+          "text": "la",
+          "start": 17.17,
+          "end": 17.21
+        },
+        {
+          "text": "somma",
+          "start": 17.27,
+          "end": 17.491
+        },
+        {
+          "text": "delle",
+          "start": 17.551,
+          "end": 17.731
+        },
+        {
+          "text": "loro",
+          "start": 17.771,
+          "end": 17.931
+        },
+        {
+          "text": "colpe,",
+          "start": 17.971,
+          "end": 18.351
+        }
+      ]
+    },
+    {
+      "start": 18.731,
+      "end": 20.211,
+      "text": "ognuna pesata dal collegamento.",
+      "words": [
+        {
+          "text": "ognuna",
+          "start": 18.731,
+          "end": 19.051
+        },
+        {
+          "text": "pesata",
+          "start": 19.111,
+          "end": 19.431
+        },
+        {
+          "text": "dal",
+          "start": 19.471,
+          "end": 19.591
+        },
+        {
+          "text": "collegamento.",
+          "start": 19.611,
+          "end": 20.211
+        }
+      ]
+    },
+    {
+      "start": 20.831,
+      "end": 22.951,
+      "text": "Se il collegamento era debole, c'entri poco.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 20.831,
+          "end": 20.891
+        },
+        {
+          "text": "il",
+          "start": 20.931,
+          "end": 20.991
+        },
+        {
+          "text": "collegamento",
+          "start": 21.031,
+          "end": 21.511
+        },
+        {
+          "text": "era",
+          "start": 21.551,
+          "end": 21.631
+        },
+        {
+          "text": "debole,",
+          "start": 21.691,
+          "end": 21.991
+        },
+        {
+          "text": "c'entri",
+          "start": 22.391,
+          "end": 22.651
+        },
+        {
+          "text": "poco.",
+          "start": 22.691,
+          "end": 22.951
+        }
+      ]
+    },
+    {
+      "start": 23.992,
+      "end": 25.472,
+      "text": "Poi ogni peso si corregge:",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 23.992,
+          "end": 24.192
+        },
+        {
+          "text": "ogni",
+          "start": 24.412,
+          "end": 24.592
+        },
+        {
+          "text": "peso",
+          "start": 24.632,
+          "end": 24.832
+        },
+        {
+          "text": "si",
+          "start": 24.872,
+          "end": 24.952
+        },
+        {
+          "text": "corregge:",
+          "start": 25.012,
+          "end": 25.472
+        }
+      ]
+    },
+    {
+      "start": 26.132,
+      "end": 30.233,
+      "text": "lambda, per il delta di chi riceve, per l'uscita di chi manda.",
+      "words": [
+        {
+          "text": "lambda,",
+          "start": 26.132,
+          "end": 26.532
+        },
+        {
+          "text": "per",
+          "start": 27.012,
+          "end": 27.152
+        },
+        {
+          "text": "il",
+          "start": 27.192,
+          "end": 27.292
+        },
+        {
+          "text": "delta",
+          "start": 27.412,
+          "end": 27.792
+        },
+        {
+          "text": "di",
+          "start": 27.852,
+          "end": 27.892
+        },
+        {
+          "text": "chi",
+          "start": 27.932,
+          "end": 28.012
+        },
+        {
+          "text": "riceve,",
+          "start": 28.052,
+          "end": 28.512
+        },
+        {
+          "text": "per",
+          "start": 28.812,
+          "end": 28.972
+        },
+        {
+          "text": "l'uscita",
+          "start": 29.052,
+          "end": 29.632
+        },
+        {
+          "text": "di",
+          "start": 29.672,
+          "end": 29.732
+        },
+        {
+          "text": "chi",
+          "start": 29.772,
+          "end": 29.852
+        },
+        {
+          "text": "manda.",
+          "start": 29.892,
+          "end": 30.233
+        }
+      ]
+    },
+    {
+      "start": 31.133,
+      "end": 33.833,
+      "text": "L'errore più comune nei compiti è usare l'uscita sbagliata:",
+      "words": [
+        {
+          "text": "L'errore",
+          "start": 31.133,
+          "end": 31.473
+        },
+        {
+          "text": "più",
+          "start": 31.513,
+          "end": 31.613
+        },
+        {
+          "text": "comune",
+          "start": 31.653,
+          "end": 31.953
+        },
+        {
+          "text": "nei",
+          "start": 31.993,
+          "end": 32.093
+        },
+        {
+          "text": "compiti",
+          "start": 32.113,
+          "end": 32.493
+        },
+        {
+          "text": "è",
+          "start": 32.553,
+          "end": 32.593
+        },
+        {
+          "text": "usare",
+          "start": 32.633,
+          "end": 32.873
+        },
+        {
+          "text": "l'uscita",
+          "start": 32.913,
+          "end": 33.273
+        },
+        {
+          "text": "sbagliata:",
+          "start": 33.313,
+          "end": 33.833
+        }
+      ]
+    },
+    {
+      "start": 34.173,
+      "end": 35.333,
+      "text": "ci va quella di partenza.",
+      "words": [
+        {
+          "text": "ci",
+          "start": 34.173,
+          "end": 34.253
+        },
+        {
+          "text": "va",
+          "start": 34.293,
+          "end": 34.373
+        },
+        {
+          "text": "quella",
+          "start": 34.453,
+          "end": 34.653
+        },
+        {
+          "text": "di",
+          "start": 34.693,
+          "end": 34.753
+        },
+        {
+          "text": "partenza.",
+          "start": 34.773,
+          "end": 35.333
+        }
+      ]
+    },
+    {
+      "start": 36.193,
+      "end": 38.274,
+      "text": "In un paio di slide è scritta con l'indice di arrivo,",
+      "words": [
+        {
+          "text": "In",
+          "start": 36.193,
+          "end": 36.273
+        },
+        {
+          "text": "un",
+          "start": 36.293,
+          "end": 36.353
+        },
+        {
+          "text": "paio",
+          "start": 36.373,
+          "end": 36.553
+        },
+        {
+          "text": "di",
+          "start": 36.574,
+          "end": 36.634
+        },
+        {
+          "text": "slide",
+          "start": 36.674,
+          "end": 36.934
+        },
+        {
+          "text": "è",
+          "start": 36.954,
+          "end": 36.994
+        },
+        {
+          "text": "scritta",
+          "start": 37.014,
+          "end": 37.314
+        },
+        {
+          "text": "con",
+          "start": 37.374,
+          "end": 37.474
+        },
+        {
+          "text": "l'indice",
+          "start": 37.514,
+          "end": 37.854
+        },
+        {
+          "text": "di",
+          "start": 37.894,
+          "end": 37.934
+        },
+        {
+          "text": "arrivo,",
+          "start": 37.974,
+          "end": 38.274
+        }
+      ]
+    },
+    {
+      "start": 38.614,
+      "end": 40.094,
+      "text": "ma i conti sono fatti nel modo giusto.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 38.614,
+          "end": 38.654
+        },
+        {
+          "text": "i",
+          "start": 38.694,
+          "end": 38.734
+        },
+        {
+          "text": "conti",
+          "start": 38.754,
+          "end": 38.994
+        },
+        {
+          "text": "sono",
+          "start": 39.034,
+          "end": 39.174
+        },
+        {
+          "text": "fatti",
+          "start": 39.214,
+          "end": 39.414
+        },
+        {
+          "text": "nel",
+          "start": 39.454,
+          "end": 39.554
+        },
+        {
+          "text": "modo",
+          "start": 39.594,
+          "end": 39.754
+        },
+        {
+          "text": "giusto.",
+          "start": 39.794,
+          "end": 40.094
+        }
+      ]
+    },
+    {
+      "start": 40.954,
+      "end": 43.595,
+      "text": "E tutti i delta si calcolano con i pesi vecchi,",
+      "words": [
+        {
+          "text": "E",
+          "start": 40.954,
+          "end": 40.994
+        },
+        {
+          "text": "tutti",
+          "start": 41.134,
+          "end": 41.454
+        },
+        {
+          "text": "i",
+          "start": 41.514,
+          "end": 41.554
+        },
+        {
+          "text": "delta",
+          "start": 41.574,
+          "end": 41.954
+        },
+        {
+          "text": "si",
+          "start": 42.134,
+          "end": 42.214
+        },
+        {
+          "text": "calcolano",
+          "start": 42.254,
+          "end": 42.714
+        },
+        {
+          "text": "con",
+          "start": 42.754,
+          "end": 42.874
+        },
+        {
+          "text": "i",
+          "start": 42.914,
+          "end": 42.954
+        },
+        {
+          "text": "pesi",
+          "start": 42.995,
+          "end": 43.195
+        },
+        {
+          "text": "vecchi,",
+          "start": 43.235,
+          "end": 43.595
+        }
+      ]
+    },
+    {
+      "start": 43.775,
+      "end": 44.595,
+      "text": "prima di aggiornare.",
+      "words": [
+        {
+          "text": "prima",
+          "start": 43.775,
+          "end": 43.995
+        },
+        {
+          "text": "di",
+          "start": 44.035,
+          "end": 44.095
+        },
+        {
+          "text": "aggiornare.",
+          "start": 44.115,
+          "end": 44.595
+        }
+      ]
+    }
+  ]
+}

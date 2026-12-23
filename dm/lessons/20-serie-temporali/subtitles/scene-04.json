@@ -1,0 +1,569 @@
+{
+  "duration": 44.993,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 5.181,
+      "text": "Due elettrocardiogrammi lunghi un giorno non si possono sovrapporre punto per punto:",
+      "words": [
+        {
+          "text": "Due",
+          "start": 0.06,
+          "end": 0.24
+        },
+        {
+          "text": "elettrocardiogrammi",
+          "start": 0.4,
+          "end": 1.42
+        },
+        {
+          "text": "lunghi",
+          "start": 1.72,
+          "end": 1.981
+        },
+        {
+          "text": "un",
+          "start": 2.041,
+          "end": 2.141
+        },
+        {
+          "text": "giorno",
+          "start": 2.221,
+          "end": 2.681
+        },
+        {
+          "text": "non",
+          "start": 2.961,
+          "end": 3.081
+        },
+        {
+          "text": "si",
+          "start": 3.101,
+          "end": 3.181
+        },
+        {
+          "text": "possono",
+          "start": 3.221,
+          "end": 3.521
+        },
+        {
+          "text": "sovrapporre",
+          "start": 3.561,
+          "end": 4.141
+        },
+        {
+          "text": "punto",
+          "start": 4.241,
+          "end": 4.581
+        },
+        {
+          "text": "per",
+          "start": 4.621,
+          "end": 4.741
+        },
+        {
+          "text": "punto:",
+          "start": 4.821,
+          "end": 5.181
+        }
+      ]
+    },
+    {
+      "start": 5.701,
+      "end": 7.942,
+      "text": "nessun battito cadrà allo stesso istante.",
+      "words": [
+        {
+          "text": "nessun",
+          "start": 5.701,
+          "end": 6.042
+        },
+        {
+          "text": "battito",
+          "start": 6.102,
+          "end": 6.542
+        },
+        {
+          "text": "cadrà",
+          "start": 6.662,
+          "end": 6.902
+        },
+        {
+          "text": "allo",
+          "start": 7.022,
+          "end": 7.182
+        },
+        {
+          "text": "stesso",
+          "start": 7.222,
+          "end": 7.462
+        },
+        {
+          "text": "istante.",
+          "start": 7.502,
+          "end": 7.942
+        }
+      ]
+    },
+    {
+      "start": 9.002,
+      "end": 11.123,
+      "text": "Finché le serie sono corte, confronti la forma.",
+      "words": [
+        {
+          "text": "Finché",
+          "start": 9.002,
+          "end": 9.242
+        },
+        {
+          "text": "le",
+          "start": 9.282,
+          "end": 9.342
+        },
+        {
+          "text": "serie",
+          "start": 9.382,
+          "end": 9.602
+        },
+        {
+          "text": "sono",
+          "start": 9.622,
+          "end": 9.763
+        },
+        {
+          "text": "corte,",
+          "start": 9.803,
+          "end": 10.163
+        },
+        {
+          "text": "confronti",
+          "start": 10.283,
+          "end": 10.683
+        },
+        {
+          "text": "la",
+          "start": 10.743,
+          "end": 10.783
+        },
+        {
+          "text": "forma.",
+          "start": 10.823,
+          "end": 11.123
+        }
+      ]
+    },
+    {
+      "start": 11.663,
+      "end": 13.944,
+      "text": "Quando sono lunghe, confronti la struttura.",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 11.663,
+          "end": 11.883
+        },
+        {
+          "text": "sono",
+          "start": 11.943,
+          "end": 12.103
+        },
+        {
+          "text": "lunghe,",
+          "start": 12.163,
+          "end": 12.483
+        },
+        {
+          "text": "confronti",
+          "start": 12.743,
+          "end": 13.203
+        },
+        {
+          "text": "la",
+          "start": 13.303,
+          "end": 13.343
+        },
+        {
+          "text": "struttura.",
+          "start": 13.403,
+          "end": 13.944
+        }
+      ]
+    },
+    {
+      "start": 14.924,
+      "end": 18.865,
+      "text": "Estrai delle caratteristiche globali, e ogni serie diventa una riga di numeri.",
+      "words": [
+        {
+          "text": "Estrai",
+          "start": 14.924,
+          "end": 15.324
+        },
+        {
+          "text": "delle",
+          "start": 15.364,
+          "end": 15.564
+        },
+        {
+          "text": "caratteristiche",
+          "start": 15.604,
+          "end": 16.204
+        },
+        {
+          "text": "globali,",
+          "start": 16.244,
+          "end": 16.684
+        },
+        {
+          "text": "e",
+          "start": 17.004,
+          "end": 17.044
+        },
+        {
+          "text": "ogni",
+          "start": 17.104,
+          "end": 17.284
+        },
+        {
+          "text": "serie",
+          "start": 17.364,
+          "end": 17.625
+        },
+        {
+          "text": "diventa",
+          "start": 17.665,
+          "end": 18.005
+        },
+        {
+          "text": "una",
+          "start": 18.065,
+          "end": 18.185
+        },
+        {
+          "text": "riga",
+          "start": 18.225,
+          "end": 18.405
+        },
+        {
+          "text": "di",
+          "start": 18.445,
+          "end": 18.505
+        },
+        {
+          "text": "numeri.",
+          "start": 18.565,
+          "end": 18.865
+        }
+      ]
+    },
+    {
+      "start": 19.485,
+      "end": 23.306,
+      "text": "Massimo, media, minimo, autocorrelazione,",
+      "words": [
+        {
+          "text": "Massimo,",
+          "start": 19.485,
+          "end": 19.965
+        },
+        {
+          "text": "media,",
+          "start": 20.345,
+          "end": 20.725
+        },
+        {
+          "text": "minimo,",
+          "start": 21.266,
+          "end": 21.666
+        },
+        {
+          "text": "autocorrelazione,",
+          "start": 22.206,
+          "end": 23.306
+        }
+      ]
+    },
+    {
+      "start": 23.906,
+      "end": 27.347,
+      "text": "e se vuoi anche asimmetria, derivate, parametri di un modello.",
+      "words": [
+        {
+          "text": "e",
+          "start": 23.906,
+          "end": 23.946
+        },
+        {
+          "text": "se",
+          "start": 24.086,
+          "end": 24.166
+        },
+        {
+          "text": "vuoi",
+          "start": 24.186,
+          "end": 24.326
+        },
+        {
+          "text": "anche",
+          "start": 24.386,
+          "end": 24.566
+        },
+        {
+          "text": "asimmetria,",
+          "start": 24.626,
+          "end": 25.187
+        },
+        {
+          "text": "derivate,",
+          "start": 25.467,
+          "end": 25.987
+        },
+        {
+          "text": "parametri",
+          "start": 26.287,
+          "end": 26.787
+        },
+        {
+          "text": "di",
+          "start": 26.807,
+          "end": 26.867
+        },
+        {
+          "text": "un",
+          "start": 26.887,
+          "end": 26.947
+        },
+        {
+          "text": "modello.",
+          "start": 26.967,
+          "end": 27.347
+        }
+      ]
+    },
+    {
+      "start": 28.187,
+      "end": 30.368,
+      "text": "Poi usi una distanza qualunque fra vettori.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 28.187,
+          "end": 28.347
+        },
+        {
+          "text": "usi",
+          "start": 28.507,
+          "end": 28.667
+        },
+        {
+          "text": "una",
+          "start": 28.707,
+          "end": 28.807
+        },
+        {
+          "text": "distanza",
+          "start": 28.847,
+          "end": 29.268
+        },
+        {
+          "text": "qualunque",
+          "start": 29.328,
+          "end": 29.768
+        },
+        {
+          "text": "fra",
+          "start": 29.808,
+          "end": 29.908
+        },
+        {
+          "text": "vettori.",
+          "start": 29.968,
+          "end": 30.368
+        }
+      ]
+    },
+    {
+      "start": 31.528,
+      "end": 32.488,
+      "text": "C'è un'idea più strana.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 31.528,
+          "end": 31.648
+        },
+        {
+          "text": "un'idea",
+          "start": 31.748,
+          "end": 32.008
+        },
+        {
+          "text": "più",
+          "start": 32.048,
+          "end": 32.128
+        },
+        {
+          "text": "strana.",
+          "start": 32.168,
+          "end": 32.488
+        }
+      ]
+    },
+    {
+      "start": 33.269,
+      "end": 34.709,
+      "text": "Se due file sono simili,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 33.269,
+          "end": 33.349
+        },
+        {
+          "text": "due",
+          "start": 33.449,
+          "end": 33.569
+        },
+        {
+          "text": "file",
+          "start": 33.629,
+          "end": 33.949
+        },
+        {
+          "text": "sono",
+          "start": 34.069,
+          "end": 34.249
+        },
+        {
+          "text": "simili,",
+          "start": 34.309,
+          "end": 34.709
+        }
+      ]
+    },
+    {
+      "start": 35.269,
+      "end": 39.61,
+      "text": "comprimerli insieme conviene, perché il secondo ripete cose già viste nel primo.",
+      "words": [
+        {
+          "text": "comprimerli",
+          "start": 35.269,
+          "end": 35.769
+        },
+        {
+          "text": "insieme",
+          "start": 35.809,
+          "end": 36.269
+        },
+        {
+          "text": "conviene,",
+          "start": 36.329,
+          "end": 36.77
+        },
+        {
+          "text": "perché",
+          "start": 37.13,
+          "end": 37.37
+        },
+        {
+          "text": "il",
+          "start": 37.49,
+          "end": 37.57
+        },
+        {
+          "text": "secondo",
+          "start": 37.67,
+          "end": 38.13
+        },
+        {
+          "text": "ripete",
+          "start": 38.17,
+          "end": 38.47
+        },
+        {
+          "text": "cose",
+          "start": 38.51,
+          "end": 38.75
+        },
+        {
+          "text": "già",
+          "start": 38.79,
+          "end": 38.87
+        },
+        {
+          "text": "viste",
+          "start": 38.95,
+          "end": 39.19
+        },
+        {
+          "text": "nel",
+          "start": 39.23,
+          "end": 39.35
+        },
+        {
+          "text": "primo.",
+          "start": 39.37,
+          "end": 39.61
+        }
+      ]
+    },
+    {
+      "start": 40.43,
+      "end": 44.391,
+      "text": "Il guadagno misura la somiglianza, senza dover scegliere nessuna caratteristica.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 40.43,
+          "end": 40.51
+        },
+        {
+          "text": "guadagno",
+          "start": 40.551,
+          "end": 40.931
+        },
+        {
+          "text": "misura",
+          "start": 41.071,
+          "end": 41.351
+        },
+        {
+          "text": "la",
+          "start": 41.411,
+          "end": 41.471
+        },
+        {
+          "text": "somiglianza,",
+          "start": 41.511,
+          "end": 42.131
+        },
+        {
+          "text": "senza",
+          "start": 42.411,
+          "end": 42.651
+        },
+        {
+          "text": "dover",
+          "start": 42.691,
+          "end": 42.871
+        },
+        {
+          "text": "scegliere",
+          "start": 42.891,
+          "end": 43.211
+        },
+        {
+          "text": "nessuna",
+          "start": 43.311,
+          "end": 43.691
+        },
+        {
+          "text": "caratteristica.",
+          "start": 43.711,
+          "end": 44.391
+        }
+      ]
+    }
+  ]
+}

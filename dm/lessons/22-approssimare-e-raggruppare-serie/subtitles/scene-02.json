@@ -1,0 +1,643 @@
+{
+  "duration": 49.349,
+  "segments": [
+    {
+      "start": 0.896,
+      "end": 2.616,
+      "text": "La trasformata di Fourier cambia domanda.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.896,
+          "end": 0.956
+        },
+        {
+          "text": "trasformata",
+          "start": 0.996,
+          "end": 1.496
+        },
+        {
+          "text": "di",
+          "start": 1.536,
+          "end": 1.596
+        },
+        {
+          "text": "Fourier",
+          "start": 1.636,
+          "end": 1.956
+        },
+        {
+          "text": "cambia",
+          "start": 1.996,
+          "end": 2.236
+        },
+        {
+          "text": "domanda.",
+          "start": 2.256,
+          "end": 2.616
+        }
+      ]
+    },
+    {
+      "start": 3.556,
+      "end": 6.557,
+      "text": "Non più quanto vale il segnale in ogni istante,",
+      "words": [
+        {
+          "text": "Non",
+          "start": 3.556,
+          "end": 3.696
+        },
+        {
+          "text": "più",
+          "start": 3.776,
+          "end": 3.916
+        },
+        {
+          "text": "quanto",
+          "start": 4.236,
+          "end": 4.636
+        },
+        {
+          "text": "vale",
+          "start": 4.696,
+          "end": 4.896
+        },
+        {
+          "text": "il",
+          "start": 4.976,
+          "end": 5.036
+        },
+        {
+          "text": "segnale",
+          "start": 5.137,
+          "end": 5.637
+        },
+        {
+          "text": "in",
+          "start": 5.677,
+          "end": 5.757
+        },
+        {
+          "text": "ogni",
+          "start": 5.797,
+          "end": 5.977
+        },
+        {
+          "text": "istante,",
+          "start": 6.037,
+          "end": 6.557
+        }
+      ]
+    },
+    {
+      "start": 6.957,
+      "end": 8.377,
+      "text": "ma quali onde contiene.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 6.957,
+          "end": 7.017
+        },
+        {
+          "text": "quali",
+          "start": 7.197,
+          "end": 7.517
+        },
+        {
+          "text": "onde",
+          "start": 7.597,
+          "end": 7.797
+        },
+        {
+          "text": "contiene.",
+          "start": 7.837,
+          "end": 8.377
+        }
+      ]
+    },
+    {
+      "start": 9.197,
+      "end": 11.797,
+      "text": "Qualsiasi segnale si può scrivere come somma di onde.",
+      "words": [
+        {
+          "text": "Qualsiasi",
+          "start": 9.197,
+          "end": 9.557
+        },
+        {
+          "text": "segnale",
+          "start": 9.617,
+          "end": 9.997
+        },
+        {
+          "text": "si",
+          "start": 10.037,
+          "end": 10.117
+        },
+        {
+          "text": "può",
+          "start": 10.137,
+          "end": 10.217
+        },
+        {
+          "text": "scrivere",
+          "start": 10.277,
+          "end": 10.617
+        },
+        {
+          "text": "come",
+          "start": 10.677,
+          "end": 10.857
+        },
+        {
+          "text": "somma",
+          "start": 10.977,
+          "end": 11.257
+        },
+        {
+          "text": "di",
+          "start": 11.337,
+          "end": 11.397
+        },
+        {
+          "text": "onde.",
+          "start": 11.517,
+          "end": 11.797
+        }
+      ]
+    },
+    {
+      "start": 12.417,
+      "end": 14.837,
+      "text": "Molte hanno ampiezza quasi nulla, e si buttano.",
+      "words": [
+        {
+          "text": "Molte",
+          "start": 12.417,
+          "end": 12.717
+        },
+        {
+          "text": "hanno",
+          "start": 12.797,
+          "end": 12.977
+        },
+        {
+          "text": "ampiezza",
+          "start": 13.017,
+          "end": 13.377
+        },
+        {
+          "text": "quasi",
+          "start": 13.417,
+          "end": 13.617
+        },
+        {
+          "text": "nulla,",
+          "start": 13.657,
+          "end": 13.937
+        },
+        {
+          "text": "e",
+          "start": 14.057,
+          "end": 14.097
+        },
+        {
+          "text": "si",
+          "start": 14.357,
+          "end": 14.417
+        },
+        {
+          "text": "buttano.",
+          "start": 14.477,
+          "end": 14.837
+        }
+      ]
+    },
+    {
+      "start": 15.957,
+      "end": 20.898,
+      "text": "Nell'esempio delle slide, una curva complicata era la somma di tre onde sole:",
+      "words": [
+        {
+          "text": "Nell'esempio",
+          "start": 15.957,
+          "end": 16.437
+        },
+        {
+          "text": "delle",
+          "start": 16.497,
+          "end": 16.677
+        },
+        {
+          "text": "slide,",
+          "start": 16.737,
+          "end": 17.277
+        },
+        {
+          "text": "una",
+          "start": 17.937,
+          "end": 18.057
+        },
+        {
+          "text": "curva",
+          "start": 18.117,
+          "end": 18.338
+        },
+        {
+          "text": "complicata",
+          "start": 18.418,
+          "end": 19.218
+        },
+        {
+          "text": "era",
+          "start": 19.278,
+          "end": 19.398
+        },
+        {
+          "text": "la",
+          "start": 19.458,
+          "end": 19.518
+        },
+        {
+          "text": "somma",
+          "start": 19.558,
+          "end": 19.798
+        },
+        {
+          "text": "di",
+          "start": 19.838,
+          "end": 19.918
+        },
+        {
+          "text": "tre",
+          "start": 20.018,
+          "end": 20.198
+        },
+        {
+          "text": "onde",
+          "start": 20.358,
+          "end": 20.558
+        },
+        {
+          "text": "sole:",
+          "start": 20.618,
+          "end": 20.898
+        }
+      ]
+    },
+    {
+      "start": 21.718,
+      "end": 24.238,
+      "text": "due, cinque e dieci cicli al secondo.",
+      "words": [
+        {
+          "text": "due,",
+          "start": 21.718,
+          "end": 21.938
+        },
+        {
+          "text": "cinque",
+          "start": 22.278,
+          "end": 22.698
+        },
+        {
+          "text": "e",
+          "start": 22.858,
+          "end": 22.898
+        },
+        {
+          "text": "dieci",
+          "start": 22.998,
+          "end": 23.358
+        },
+        {
+          "text": "cicli",
+          "start": 23.418,
+          "end": 23.698
+        },
+        {
+          "text": "al",
+          "start": 23.738,
+          "end": 23.818
+        },
+        {
+          "text": "secondo.",
+          "start": 23.878,
+          "end": 24.238
+        }
+      ]
+    },
+    {
+      "start": 25.438,
+      "end": 28.198,
+      "text": "Lo spettro mostra tre picchi, e basta ricordare quelli.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 25.438,
+          "end": 25.518
+        },
+        {
+          "text": "spettro",
+          "start": 25.558,
+          "end": 25.858
+        },
+        {
+          "text": "mostra",
+          "start": 25.898,
+          "end": 26.158
+        },
+        {
+          "text": "tre",
+          "start": 26.238,
+          "end": 26.358
+        },
+        {
+          "text": "picchi,",
+          "start": 26.438,
+          "end": 26.738
+        },
+        {
+          "text": "e",
+          "start": 27.158,
+          "end": 27.198
+        },
+        {
+          "text": "basta",
+          "start": 27.258,
+          "end": 27.458
+        },
+        {
+          "text": "ricordare",
+          "start": 27.498,
+          "end": 27.898
+        },
+        {
+          "text": "quelli.",
+          "start": 27.918,
+          "end": 28.198
+        }
+      ]
+    },
+    {
+      "start": 29.578,
+      "end": 33.039,
+      "text": "Con la temperatura di un anno vedresti il giorno e la stagione.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 29.578,
+          "end": 29.678
+        },
+        {
+          "text": "la",
+          "start": 29.698,
+          "end": 29.758
+        },
+        {
+          "text": "temperatura",
+          "start": 29.798,
+          "end": 30.238
+        },
+        {
+          "text": "di",
+          "start": 30.298,
+          "end": 30.338
+        },
+        {
+          "text": "un",
+          "start": 30.378,
+          "end": 30.458
+        },
+        {
+          "text": "anno",
+          "start": 30.518,
+          "end": 30.738
+        },
+        {
+          "text": "vedresti",
+          "start": 30.798,
+          "end": 31.238
+        },
+        {
+          "text": "il",
+          "start": 31.599,
+          "end": 31.699
+        },
+        {
+          "text": "giorno",
+          "start": 31.779,
+          "end": 32.199
+        },
+        {
+          "text": "e",
+          "start": 32.379,
+          "end": 32.419
+        },
+        {
+          "text": "la",
+          "start": 32.519,
+          "end": 32.579
+        },
+        {
+          "text": "stagione.",
+          "start": 32.639,
+          "end": 33.039
+        }
+      ]
+    },
+    {
+      "start": 34.699,
+      "end": 37.019,
+      "text": "L'approssimazione lineare a tratti è più diretta:",
+      "words": [
+        {
+          "text": "L'approssimazione",
+          "start": 34.699,
+          "end": 35.459
+        },
+        {
+          "text": "lineare",
+          "start": 35.539,
+          "end": 35.959
+        },
+        {
+          "text": "a",
+          "start": 35.999,
+          "end": 36.039
+        },
+        {
+          "text": "tratti",
+          "start": 36.079,
+          "end": 36.399
+        },
+        {
+          "text": "è",
+          "start": 36.459,
+          "end": 36.499
+        },
+        {
+          "text": "più",
+          "start": 36.499,
+          "end": 36.579
+        },
+        {
+          "text": "diretta:",
+          "start": 36.639,
+          "end": 37.019
+        }
+      ]
+    },
+    {
+      "start": 37.579,
+      "end": 39.159,
+      "text": "unisci i punti con pochi segmenti.",
+      "words": [
+        {
+          "text": "unisci",
+          "start": 37.579,
+          "end": 37.879
+        },
+        {
+          "text": "i",
+          "start": 37.939,
+          "end": 37.979
+        },
+        {
+          "text": "punti",
+          "start": 37.999,
+          "end": 38.259
+        },
+        {
+          "text": "con",
+          "start": 38.299,
+          "end": 38.419
+        },
+        {
+          "text": "pochi",
+          "start": 38.439,
+          "end": 38.639
+        },
+        {
+          "text": "segmenti.",
+          "start": 38.699,
+          "end": 39.159
+        }
+      ]
+    },
+    {
+      "start": 39.779,
+      "end": 42.759,
+      "text": "Pochi segmenti, serie compatta ma grossolana.",
+      "words": [
+        {
+          "text": "Pochi",
+          "start": 39.779,
+          "end": 39.979
+        },
+        {
+          "text": "segmenti,",
+          "start": 40.019,
+          "end": 40.599
+        },
+        {
+          "text": "serie",
+          "start": 41.119,
+          "end": 41.359
+        },
+        {
+          "text": "compatta",
+          "start": 41.419,
+          "end": 42.019
+        },
+        {
+          "text": "ma",
+          "start": 42.059,
+          "end": 42.119
+        },
+        {
+          "text": "grossolana.",
+          "start": 42.179,
+          "end": 42.759
+        }
+      ]
+    },
+    {
+      "start": 43.399,
+      "end": 45.2,
+      "text": "Tanti, precisa ma lunga.",
+      "words": [
+        {
+          "text": "Tanti,",
+          "start": 43.399,
+          "end": 43.819
+        },
+        {
+          "text": "precisa",
+          "start": 44.139,
+          "end": 44.72
+        },
+        {
+          "text": "ma",
+          "start": 44.76,
+          "end": 44.84
+        },
+        {
+          "text": "lunga.",
+          "start": 44.9,
+          "end": 45.2
+        }
+      ]
+    },
+    {
+      "start": 46.24,
+      "end": 48.78,
+      "text": "Quale numero sia giusto resta una domanda aperta.",
+      "words": [
+        {
+          "text": "Quale",
+          "start": 46.24,
+          "end": 46.44
+        },
+        {
+          "text": "numero",
+          "start": 46.48,
+          "end": 46.74
+        },
+        {
+          "text": "sia",
+          "start": 46.78,
+          "end": 46.9
+        },
+        {
+          "text": "giusto",
+          "start": 46.96,
+          "end": 47.42
+        },
+        {
+          "text": "resta",
+          "start": 47.7,
+          "end": 47.96
+        },
+        {
+          "text": "una",
+          "start": 48.0,
+          "end": 48.1
+        },
+        {
+          "text": "domanda",
+          "start": 48.14,
+          "end": 48.4
+        },
+        {
+          "text": "aperta.",
+          "start": 48.44,
+          "end": 48.78
+        }
+      ]
+    }
+  ]
+}

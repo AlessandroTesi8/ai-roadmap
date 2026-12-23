@@ -1,0 +1,760 @@
+{
+  "duration": 57.401,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 3.2,
+      "text": "Mettiamo insieme i cammini in un alberello nuovo, solo per E.",
+      "words": [
+        {
+          "text": "Mettiamo",
+          "start": 0.02,
+          "end": 0.32
+        },
+        {
+          "text": "insieme",
+          "start": 0.36,
+          "end": 0.66
+        },
+        {
+          "text": "i",
+          "start": 0.7,
+          "end": 0.74
+        },
+        {
+          "text": "cammini",
+          "start": 0.78,
+          "end": 1.24
+        },
+        {
+          "text": "in",
+          "start": 1.44,
+          "end": 1.52
+        },
+        {
+          "text": "un",
+          "start": 1.56,
+          "end": 1.62
+        },
+        {
+          "text": "alberello",
+          "start": 1.68,
+          "end": 2.08
+        },
+        {
+          "text": "nuovo,",
+          "start": 2.14,
+          "end": 2.42
+        },
+        {
+          "text": "solo",
+          "start": 2.76,
+          "end": 2.94
+        },
+        {
+          "text": "per",
+          "start": 2.98,
+          "end": 3.12
+        },
+        {
+          "text": "E.",
+          "start": 3.16,
+          "end": 3.2
+        }
+      ]
+    },
+    {
+      "start": 3.92,
+      "end": 5.16,
+      "text": "Conteggi ricalcolati.",
+      "words": [
+        {
+          "text": "Conteggi",
+          "start": 3.92,
+          "end": 4.38
+        },
+        {
+          "text": "ricalcolati.",
+          "start": 4.54,
+          "end": 5.16
+        }
+      ]
+    },
+    {
+      "start": 5.881,
+      "end": 7.901,
+      "text": "Tolgo i nodi E, che sono impliciti.",
+      "words": [
+        {
+          "text": "Tolgo",
+          "start": 5.881,
+          "end": 6.181
+        },
+        {
+          "text": "i",
+          "start": 6.241,
+          "end": 6.281
+        },
+        {
+          "text": "nodi",
+          "start": 6.301,
+          "end": 6.561
+        },
+        {
+          "text": "E,",
+          "start": 6.701,
+          "end": 6.741
+        },
+        {
+          "text": "che",
+          "start": 7.141,
+          "end": 7.201
+        },
+        {
+          "text": "sono",
+          "start": 7.261,
+          "end": 7.401
+        },
+        {
+          "text": "impliciti.",
+          "start": 7.441,
+          "end": 7.901
+        }
+      ]
+    },
+    {
+      "start": 8.641,
+      "end": 12.681,
+      "text": "E poto: B, insieme a E, compare una volta sola.",
+      "words": [
+        {
+          "text": "E",
+          "start": 8.641,
+          "end": 8.681
+        },
+        {
+          "text": "poto:",
+          "start": 8.761,
+          "end": 9.021
+        },
+        {
+          "text": "B,",
+          "start": 9.801,
+          "end": 9.841
+        },
+        {
+          "text": "insieme",
+          "start": 10.301,
+          "end": 10.721
+        },
+        {
+          "text": "a",
+          "start": 10.841,
+          "end": 10.881
+        },
+        {
+          "text": "E,",
+          "start": 11.061,
+          "end": 11.101
+        },
+        {
+          "text": "compare",
+          "start": 11.621,
+          "end": 11.981
+        },
+        {
+          "text": "una",
+          "start": 12.041,
+          "end": 12.141
+        },
+        {
+          "text": "volta",
+          "start": 12.161,
+          "end": 12.381
+        },
+        {
+          "text": "sola.",
+          "start": 12.441,
+          "end": 12.681
+        }
+      ]
+    },
+    {
+      "start": 13.361,
+      "end": 13.961,
+      "text": "Sotto soglia.",
+      "words": [
+        {
+          "text": "Sotto",
+          "start": 13.361,
+          "end": 13.601
+        },
+        {
+          "text": "soglia.",
+          "start": 13.641,
+          "end": 13.961
+        }
+      ]
+    },
+    {
+      "start": 14.881,
+      "end": 18.942,
+      "text": "Quando sparisce B, il suo figlio C si attacca direttamente alla radice.",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 14.881,
+          "end": 15.101
+        },
+        {
+          "text": "sparisce",
+          "start": 15.141,
+          "end": 15.521
+        },
+        {
+          "text": "B,",
+          "start": 15.621,
+          "end": 15.661
+        },
+        {
+          "text": "il",
+          "start": 16.242,
+          "end": 16.302
+        },
+        {
+          "text": "suo",
+          "start": 16.342,
+          "end": 16.442
+        },
+        {
+          "text": "figlio",
+          "start": 16.482,
+          "end": 16.722
+        },
+        {
+          "text": "C",
+          "start": 16.822,
+          "end": 16.862
+        },
+        {
+          "text": "si",
+          "start": 17.202,
+          "end": 17.262
+        },
+        {
+          "text": "attacca",
+          "start": 17.302,
+          "end": 17.662
+        },
+        {
+          "text": "direttamente",
+          "start": 17.802,
+          "end": 18.442
+        },
+        {
+          "text": "alla",
+          "start": 18.462,
+          "end": 18.582
+        },
+        {
+          "text": "radice.",
+          "start": 18.622,
+          "end": 18.942
+        }
+      ]
+    },
+    {
+      "start": 19.802,
+      "end": 22.382,
+      "text": "Eccolo: l'FP-tree condizionale di E.",
+      "words": [
+        {
+          "text": "Eccolo:",
+          "start": 19.802,
+          "end": 20.042
+        },
+        {
+          "text": "l'FP-tree",
+          "start": 20.582,
+          "end": 21.202
+        },
+        {
+          "text": "condizionale",
+          "start": 21.242,
+          "end": 22.002
+        },
+        {
+          "text": "di",
+          "start": 22.162,
+          "end": 22.242
+        },
+        {
+          "text": "E.",
+          "start": 22.342,
+          "end": 22.382
+        }
+      ]
+    },
+    {
+      "start": 23.462,
+      "end": 25.802,
+      "text": "E adesso ripeto la stessa identica procedura.",
+      "words": [
+        {
+          "text": "E",
+          "start": 23.462,
+          "end": 23.502
+        },
+        {
+          "text": "adesso",
+          "start": 23.562,
+          "end": 23.902
+        },
+        {
+          "text": "ripeto",
+          "start": 23.962,
+          "end": 24.242
+        },
+        {
+          "text": "la",
+          "start": 24.302,
+          "end": 24.362
+        },
+        {
+          "text": "stessa",
+          "start": 24.422,
+          "end": 24.822
+        },
+        {
+          "text": "identica",
+          "start": 24.922,
+          "end": 25.322
+        },
+        {
+          "text": "procedura.",
+          "start": 25.362,
+          "end": 25.802
+        }
+      ]
+    },
+    {
+      "start": 27.003,
+      "end": 30.443,
+      "text": "D con E: due nodi da uno, supporto due.",
+      "words": [
+        {
+          "text": "D",
+          "start": 27.003,
+          "end": 27.043
+        },
+        {
+          "text": "con",
+          "start": 27.403,
+          "end": 27.603
+        },
+        {
+          "text": "E:",
+          "start": 27.843,
+          "end": 27.883
+        },
+        {
+          "text": "due",
+          "start": 28.623,
+          "end": 28.803
+        },
+        {
+          "text": "nodi",
+          "start": 28.843,
+          "end": 29.043
+        },
+        {
+          "text": "da",
+          "start": 29.103,
+          "end": 29.163
+        },
+        {
+          "text": "uno,",
+          "start": 29.263,
+          "end": 29.423
+        },
+        {
+          "text": "supporto",
+          "start": 29.763,
+          "end": 30.183
+        },
+        {
+          "text": "due.",
+          "start": 30.243,
+          "end": 30.443
+        }
+      ]
+    },
+    {
+      "start": 30.623,
+      "end": 31.083,
+      "text": "Frequente.",
+      "words": [
+        {
+          "text": "Frequente.",
+          "start": 30.623,
+          "end": 31.083
+        }
+      ]
+    },
+    {
+      "start": 31.863,
+      "end": 34.583,
+      "text": "Sopra ci sono A due volte e C una volta:",
+      "words": [
+        {
+          "text": "Sopra",
+          "start": 31.863,
+          "end": 32.083
+        },
+        {
+          "text": "ci",
+          "start": 32.143,
+          "end": 32.223
+        },
+        {
+          "text": "sono",
+          "start": 32.263,
+          "end": 32.463
+        },
+        {
+          "text": "A",
+          "start": 32.843,
+          "end": 32.883
+        },
+        {
+          "text": "due",
+          "start": 32.983,
+          "end": 33.123
+        },
+        {
+          "text": "volte",
+          "start": 33.163,
+          "end": 33.503
+        },
+        {
+          "text": "e",
+          "start": 33.863,
+          "end": 33.903
+        },
+        {
+          "text": "C",
+          "start": 33.983,
+          "end": 34.023
+        },
+        {
+          "text": "una",
+          "start": 34.163,
+          "end": 34.263
+        },
+        {
+          "text": "volta:",
+          "start": 34.303,
+          "end": 34.583
+        }
+      ]
+    },
+    {
+      "start": 35.223,
+      "end": 37.124,
+      "text": "quindi anche A D E è frequente.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 35.223,
+          "end": 35.423
+        },
+        {
+          "text": "anche",
+          "start": 35.503,
+          "end": 35.723
+        },
+        {
+          "text": "A",
+          "start": 36.003,
+          "end": 36.043
+        },
+        {
+          "text": "D",
+          "start": 36.143,
+          "end": 36.183
+        },
+        {
+          "text": "E",
+          "start": 36.323,
+          "end": 36.363
+        },
+        {
+          "text": "è",
+          "start": 36.604,
+          "end": 36.644
+        },
+        {
+          "text": "frequente.",
+          "start": 36.684,
+          "end": 37.124
+        }
+      ]
+    },
+    {
+      "start": 38.364,
+      "end": 40.404,
+      "text": "C con E: supporto due.",
+      "words": [
+        {
+          "text": "C",
+          "start": 38.364,
+          "end": 38.404
+        },
+        {
+          "text": "con",
+          "start": 38.724,
+          "end": 38.904
+        },
+        {
+          "text": "E:",
+          "start": 39.084,
+          "end": 39.124
+        },
+        {
+          "text": "supporto",
+          "start": 39.664,
+          "end": 40.084
+        },
+        {
+          "text": "due.",
+          "start": 40.184,
+          "end": 40.404
+        }
+      ]
+    },
+    {
+      "start": 41.004,
+      "end": 43.464,
+      "text": "Sopra resta A una volta sola: fine.",
+      "words": [
+        {
+          "text": "Sopra",
+          "start": 41.004,
+          "end": 41.264
+        },
+        {
+          "text": "resta",
+          "start": 41.424,
+          "end": 41.664
+        },
+        {
+          "text": "A",
+          "start": 41.804,
+          "end": 41.844
+        },
+        {
+          "text": "una",
+          "start": 42.024,
+          "end": 42.144
+        },
+        {
+          "text": "volta",
+          "start": 42.184,
+          "end": 42.404
+        },
+        {
+          "text": "sola:",
+          "start": 42.464,
+          "end": 42.684
+        },
+        {
+          "text": "fine.",
+          "start": 43.224,
+          "end": 43.464
+        }
+      ]
+    },
+    {
+      "start": 44.484,
+      "end": 45.864,
+      "text": "A con E: due.",
+      "words": [
+        {
+          "text": "A",
+          "start": 44.484,
+          "end": 44.524
+        },
+        {
+          "text": "con",
+          "start": 44.664,
+          "end": 44.824
+        },
+        {
+          "text": "E:",
+          "start": 45.024,
+          "end": 45.064
+        },
+        {
+          "text": "due.",
+          "start": 45.664,
+          "end": 45.864
+        }
+      ]
+    },
+    {
+      "start": 46.884,
+      "end": 48.205,
+      "text": "Risultato per E: E,",
+      "words": [
+        {
+          "text": "Risultato",
+          "start": 46.884,
+          "end": 47.305
+        },
+        {
+          "text": "per",
+          "start": 47.325,
+          "end": 47.445
+        },
+        {
+          "text": "E:",
+          "start": 47.485,
+          "end": 47.525
+        },
+        {
+          "text": "E,",
+          "start": 48.165,
+          "end": 48.205
+        }
+      ]
+    },
+    {
+      "start": 48.965,
+      "end": 50.405,
+      "text": "D E, C E,",
+      "words": [
+        {
+          "text": "D",
+          "start": 48.965,
+          "end": 49.005
+        },
+        {
+          "text": "E,",
+          "start": 49.205,
+          "end": 49.245
+        },
+        {
+          "text": "C",
+          "start": 50.025,
+          "end": 50.065
+        },
+        {
+          "text": "E,",
+          "start": 50.365,
+          "end": 50.405
+        }
+      ]
+    },
+    {
+      "start": 51.245,
+      "end": 53.065,
+      "text": "A E e A D E.",
+      "words": [
+        {
+          "text": "A",
+          "start": 51.245,
+          "end": 51.285
+        },
+        {
+          "text": "E",
+          "start": 51.465,
+          "end": 51.505
+        },
+        {
+          "text": "e",
+          "start": 52.045,
+          "end": 52.085
+        },
+        {
+          "text": "A",
+          "start": 52.385,
+          "end": 52.425
+        },
+        {
+          "text": "D",
+          "start": 52.705,
+          "end": 52.745
+        },
+        {
+          "text": "E.",
+          "start": 53.025,
+          "end": 53.065
+        }
+      ]
+    },
+    {
+      "start": 54.045,
+      "end": 54.945,
+      "text": "Poi si passa a D,",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 54.045,
+          "end": 54.225
+        },
+        {
+          "text": "si",
+          "start": 54.405,
+          "end": 54.485
+        },
+        {
+          "text": "passa",
+          "start": 54.525,
+          "end": 54.745
+        },
+        {
+          "text": "a",
+          "start": 54.805,
+          "end": 54.845
+        },
+        {
+          "text": "D,",
+          "start": 54.905,
+          "end": 54.945
+        }
+      ]
+    },
+    {
+      "start": 55.525,
+      "end": 56.885,
+      "text": "e si ricomincia dall'albero grande.",
+      "words": [
+        {
+          "text": "e",
+          "start": 55.525,
+          "end": 55.565
+        },
+        {
+          "text": "si",
+          "start": 55.605,
+          "end": 55.665
+        },
+        {
+          "text": "ricomincia",
+          "start": 55.725,
+          "end": 56.085
+        },
+        {
+          "text": "dall'albero",
+          "start": 56.125,
+          "end": 56.545
+        },
+        {
+          "text": "grande.",
+          "start": 56.565,
+          "end": 56.885
+        }
+      ]
+    }
+  ]
+}

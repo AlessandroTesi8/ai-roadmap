@@ -1,0 +1,798 @@
+{
+  "duration": 56.933,
+  "segments": [
+    {
+      "start": 0.649,
+      "end": 3.45,
+      "text": "L'esercizio più classico di tutto il corso.",
+      "words": [
+        {
+          "text": "L'esercizio",
+          "start": 0.649,
+          "end": 1.409
+        },
+        {
+          "text": "più",
+          "start": 1.489,
+          "end": 1.609
+        },
+        {
+          "text": "classico",
+          "start": 1.729,
+          "end": 2.37
+        },
+        {
+          "text": "di",
+          "start": 2.55,
+          "end": 2.63
+        },
+        {
+          "text": "tutto",
+          "start": 2.69,
+          "end": 2.93
+        },
+        {
+          "text": "il",
+          "start": 2.97,
+          "end": 3.03
+        },
+        {
+          "text": "corso.",
+          "start": 3.09,
+          "end": 3.45
+        }
+      ]
+    },
+    {
+      "start": 4.23,
+      "end": 7.83,
+      "text": "A sinistra le differenze in valore assoluto: quattro meno tre,",
+      "words": [
+        {
+          "text": "A",
+          "start": 4.23,
+          "end": 4.2700000000000005
+        },
+        {
+          "text": "sinistra",
+          "start": 4.33,
+          "end": 4.75
+        },
+        {
+          "text": "le",
+          "start": 4.99,
+          "end": 5.07
+        },
+        {
+          "text": "differenze",
+          "start": 5.09,
+          "end": 5.61
+        },
+        {
+          "text": "in",
+          "start": 5.69,
+          "end": 5.75
+        },
+        {
+          "text": "valore",
+          "start": 5.77,
+          "end": 6.05
+        },
+        {
+          "text": "assoluto:",
+          "start": 6.07,
+          "end": 6.55
+        },
+        {
+          "text": "quattro",
+          "start": 7.03,
+          "end": 7.45
+        },
+        {
+          "text": "meno",
+          "start": 7.49,
+          "end": 7.65
+        },
+        {
+          "text": "tre,",
+          "start": 7.71,
+          "end": 7.83
+        }
+      ]
+    },
+    {
+      "start": 8.23,
+      "end": 9.29,
+      "text": "uno, e così via.",
+      "words": [
+        {
+          "text": "uno,",
+          "start": 8.23,
+          "end": 8.41
+        },
+        {
+          "text": "e",
+          "start": 8.71,
+          "end": 8.75
+        },
+        {
+          "text": "così",
+          "start": 8.83,
+          "end": 9.03
+        },
+        {
+          "text": "via.",
+          "start": 9.11,
+          "end": 9.29
+        }
+      ]
+    },
+    {
+      "start": 9.89,
+      "end": 11.21,
+      "text": "Falla per intero, con calma.",
+      "words": [
+        {
+          "text": "Falla",
+          "start": 9.89,
+          "end": 10.09
+        },
+        {
+          "text": "per",
+          "start": 10.13,
+          "end": 10.23
+        },
+        {
+          "text": "intero,",
+          "start": 10.27,
+          "end": 10.63
+        },
+        {
+          "text": "con",
+          "start": 10.69,
+          "end": 10.83
+        },
+        {
+          "text": "calma.",
+          "start": 10.87,
+          "end": 11.21
+        }
+      ]
+    },
+    {
+      "start": 12.15,
+      "end": 13.71,
+      "text": "A destra i costi cumulati.",
+      "words": [
+        {
+          "text": "A",
+          "start": 12.15,
+          "end": 12.19
+        },
+        {
+          "text": "destra",
+          "start": 12.23,
+          "end": 12.55
+        },
+        {
+          "text": "i",
+          "start": 12.77,
+          "end": 12.81
+        },
+        {
+          "text": "costi",
+          "start": 12.87,
+          "end": 13.15
+        },
+        {
+          "text": "cumulati.",
+          "start": 13.21,
+          "end": 13.71
+        }
+      ]
+    },
+    {
+      "start": 14.39,
+      "end": 18.111,
+      "text": "Prima riga: uno, poi uno più due, tre, più tre,",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 14.39,
+          "end": 14.61
+        },
+        {
+          "text": "riga:",
+          "start": 14.65,
+          "end": 14.87
+        },
+        {
+          "text": "uno,",
+          "start": 15.25,
+          "end": 15.43
+        },
+        {
+          "text": "poi",
+          "start": 15.95,
+          "end": 16.13
+        },
+        {
+          "text": "uno",
+          "start": 16.33,
+          "end": 16.49
+        },
+        {
+          "text": "più",
+          "start": 16.53,
+          "end": 16.63
+        },
+        {
+          "text": "due,",
+          "start": 16.73,
+          "end": 16.93
+        },
+        {
+          "text": "tre,",
+          "start": 17.27,
+          "end": 17.41
+        },
+        {
+          "text": "più",
+          "start": 17.831,
+          "end": 17.931
+        },
+        {
+          "text": "tre,",
+          "start": 17.991,
+          "end": 18.111
+        }
+      ]
+    },
+    {
+      "start": 18.491,
+      "end": 18.711,
+      "text": "sei.",
+      "words": [
+        {
+          "text": "sei.",
+          "start": 18.491,
+          "end": 18.711
+        }
+      ]
+    },
+    {
+      "start": 19.591,
+      "end": 22.691,
+      "text": "Seconda riga: zero più il minimo, uno.",
+      "words": [
+        {
+          "text": "Seconda",
+          "start": 19.591,
+          "end": 19.891
+        },
+        {
+          "text": "riga:",
+          "start": 19.931,
+          "end": 20.111
+        },
+        {
+          "text": "zero",
+          "start": 20.731,
+          "end": 21.051
+        },
+        {
+          "text": "più",
+          "start": 21.271,
+          "end": 21.391
+        },
+        {
+          "text": "il",
+          "start": 21.511,
+          "end": 21.611
+        },
+        {
+          "text": "minimo,",
+          "start": 21.691,
+          "end": 22.031
+        },
+        {
+          "text": "uno.",
+          "start": 22.531,
+          "end": 22.691
+        }
+      ]
+    },
+    {
+      "start": 23.591,
+      "end": 26.991,
+      "text": "Poi tre più il minimo fra uno, tre e uno:",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 23.591,
+          "end": 23.751
+        },
+        {
+          "text": "tre",
+          "start": 23.891,
+          "end": 24.051
+        },
+        {
+          "text": "più",
+          "start": 24.491,
+          "end": 24.611
+        },
+        {
+          "text": "il",
+          "start": 24.691,
+          "end": 24.791
+        },
+        {
+          "text": "minimo",
+          "start": 24.851,
+          "end": 25.191
+        },
+        {
+          "text": "fra",
+          "start": 25.331,
+          "end": 25.451
+        },
+        {
+          "text": "uno,",
+          "start": 25.691,
+          "end": 25.891
+        },
+        {
+          "text": "tre",
+          "start": 26.191,
+          "end": 26.331
+        },
+        {
+          "text": "e",
+          "start": 26.671,
+          "end": 26.711
+        },
+        {
+          "text": "uno:",
+          "start": 26.831,
+          "end": 26.991
+        }
+      ]
+    },
+    {
+      "start": 27.611,
+      "end": 27.971,
+      "text": "quattro.",
+      "words": [
+        {
+          "text": "quattro.",
+          "start": 27.611,
+          "end": 27.971
+        }
+      ]
+    },
+    {
+      "start": 29.151,
+      "end": 34.032,
+      "text": "Terza riga: sei con sei costa zero, e la vicina migliore vale uno.",
+      "words": [
+        {
+          "text": "Terza",
+          "start": 29.151,
+          "end": 29.411
+        },
+        {
+          "text": "riga:",
+          "start": 29.451,
+          "end": 29.631
+        },
+        {
+          "text": "sei",
+          "start": 30.291,
+          "end": 30.551
+        },
+        {
+          "text": "con",
+          "start": 30.811,
+          "end": 30.971
+        },
+        {
+          "text": "sei",
+          "start": 31.071,
+          "end": 31.291
+        },
+        {
+          "text": "costa",
+          "start": 31.391,
+          "end": 31.711
+        },
+        {
+          "text": "zero,",
+          "start": 31.831,
+          "end": 32.131
+        },
+        {
+          "text": "e",
+          "start": 32.551,
+          "end": 32.591
+        },
+        {
+          "text": "la",
+          "start": 32.631,
+          "end": 32.691
+        },
+        {
+          "text": "vicina",
+          "start": 32.731,
+          "end": 33.031
+        },
+        {
+          "text": "migliore",
+          "start": 33.071,
+          "end": 33.472
+        },
+        {
+          "text": "vale",
+          "start": 33.632,
+          "end": 33.792
+        },
+        {
+          "text": "uno.",
+          "start": 33.872,
+          "end": 34.032
+        }
+      ]
+    },
+    {
+      "start": 34.492,
+      "end": 35.572,
+      "text": "E così fino in fondo.",
+      "words": [
+        {
+          "text": "E",
+          "start": 34.492,
+          "end": 34.532
+        },
+        {
+          "text": "così",
+          "start": 34.592,
+          "end": 34.792
+        },
+        {
+          "text": "fino",
+          "start": 34.952,
+          "end": 35.132
+        },
+        {
+          "text": "in",
+          "start": 35.172,
+          "end": 35.232
+        },
+        {
+          "text": "fondo.",
+          "start": 35.272,
+          "end": 35.572
+        }
+      ]
+    },
+    {
+      "start": 36.632,
+      "end": 37.972,
+      "text": "L'ultima cella dice quattro.",
+      "words": [
+        {
+          "text": "L'ultima",
+          "start": 36.632,
+          "end": 36.952
+        },
+        {
+          "text": "cella",
+          "start": 37.012,
+          "end": 37.232
+        },
+        {
+          "text": "dice",
+          "start": 37.272,
+          "end": 37.472
+        },
+        {
+          "text": "quattro.",
+          "start": 37.532,
+          "end": 37.972
+        }
+      ]
+    },
+    {
+      "start": 38.432,
+      "end": 41.572,
+      "text": "Poi risali: da ogni cella torna alla vicina più piccola.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 38.432,
+          "end": 38.592
+        },
+        {
+          "text": "risali:",
+          "start": 38.632,
+          "end": 39.032
+        },
+        {
+          "text": "da",
+          "start": 39.352,
+          "end": 39.412
+        },
+        {
+          "text": "ogni",
+          "start": 39.472,
+          "end": 39.612
+        },
+        {
+          "text": "cella",
+          "start": 39.672,
+          "end": 39.932
+        },
+        {
+          "text": "torna",
+          "start": 40.072,
+          "end": 40.432
+        },
+        {
+          "text": "alla",
+          "start": 40.492,
+          "end": 40.632
+        },
+        {
+          "text": "vicina",
+          "start": 40.672,
+          "end": 40.992
+        },
+        {
+          "text": "più",
+          "start": 41.032,
+          "end": 41.132
+        },
+        {
+          "text": "piccola.",
+          "start": 41.192,
+          "end": 41.572
+        }
+      ]
+    },
+    {
+      "start": 42.752,
+      "end": 44.032,
+      "text": "Due domande che seguono sempre.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 42.752,
+          "end": 42.872
+        },
+        {
+          "text": "domande",
+          "start": 42.912,
+          "end": 43.192
+        },
+        {
+          "text": "che",
+          "start": 43.232,
+          "end": 43.312
+        },
+        {
+          "text": "seguono",
+          "start": 43.372,
+          "end": 43.632
+        },
+        {
+          "text": "sempre.",
+          "start": 43.692,
+          "end": 44.032
+        }
+      ]
+    },
+    {
+      "start": 44.692,
+      "end": 47.212,
+      "text": "Con una banda di raggio uno cambia qualcosa?",
+      "words": [
+        {
+          "text": "Con",
+          "start": 44.692,
+          "end": 44.832
+        },
+        {
+          "text": "una",
+          "start": 44.892,
+          "end": 45.012
+        },
+        {
+          "text": "banda",
+          "start": 45.052,
+          "end": 45.292
+        },
+        {
+          "text": "di",
+          "start": 45.352,
+          "end": 45.412
+        },
+        {
+          "text": "raggio",
+          "start": 45.472,
+          "end": 45.812
+        },
+        {
+          "text": "uno",
+          "start": 45.952,
+          "end": 46.152
+        },
+        {
+          "text": "cambia",
+          "start": 46.472,
+          "end": 46.732
+        },
+        {
+          "text": "qualcosa?",
+          "start": 46.772,
+          "end": 47.212
+        }
+      ]
+    },
+    {
+      "start": 47.812,
+      "end": 49.593,
+      "text": "No, il percorso ci sta dentro.",
+      "words": [
+        {
+          "text": "No,",
+          "start": 47.812,
+          "end": 47.892
+        },
+        {
+          "text": "il",
+          "start": 48.372,
+          "end": 48.452
+        },
+        {
+          "text": "percorso",
+          "start": 48.512,
+          "end": 48.913
+        },
+        {
+          "text": "ci",
+          "start": 49.013,
+          "end": 49.113
+        },
+        {
+          "text": "sta",
+          "start": 49.153,
+          "end": 49.273
+        },
+        {
+          "text": "dentro.",
+          "start": 49.313,
+          "end": 49.593
+        }
+      ]
+    },
+    {
+      "start": 50.373,
+      "end": 52.353,
+      "text": "E se giro tutte e due le serie al contrario?",
+      "words": [
+        {
+          "text": "E",
+          "start": 50.373,
+          "end": 50.413
+        },
+        {
+          "text": "se",
+          "start": 50.473,
+          "end": 50.553
+        },
+        {
+          "text": "giro",
+          "start": 50.613,
+          "end": 50.813
+        },
+        {
+          "text": "tutte",
+          "start": 50.893,
+          "end": 51.173
+        },
+        {
+          "text": "e",
+          "start": 51.213,
+          "end": 51.253
+        },
+        {
+          "text": "due",
+          "start": 51.273,
+          "end": 51.413
+        },
+        {
+          "text": "le",
+          "start": 51.453,
+          "end": 51.513
+        },
+        {
+          "text": "serie",
+          "start": 51.573,
+          "end": 51.773
+        },
+        {
+          "text": "al",
+          "start": 51.793,
+          "end": 51.873
+        },
+        {
+          "text": "contrario?",
+          "start": 51.893,
+          "end": 52.353
+        }
+      ]
+    },
+    {
+      "start": 53.033,
+      "end": 56.433,
+      "text": "Nemmeno: ogni percorso si può fare all'indietro, con lo stesso costo.",
+      "words": [
+        {
+          "text": "Nemmeno:",
+          "start": 53.033,
+          "end": 53.373
+        },
+        {
+          "text": "ogni",
+          "start": 53.873,
+          "end": 54.033
+        },
+        {
+          "text": "percorso",
+          "start": 54.053,
+          "end": 54.473
+        },
+        {
+          "text": "si",
+          "start": 54.533,
+          "end": 54.613
+        },
+        {
+          "text": "può",
+          "start": 54.673,
+          "end": 54.753
+        },
+        {
+          "text": "fare",
+          "start": 54.813,
+          "end": 54.993
+        },
+        {
+          "text": "all'indietro,",
+          "start": 55.013,
+          "end": 55.473
+        },
+        {
+          "text": "con",
+          "start": 55.693,
+          "end": 55.793
+        },
+        {
+          "text": "lo",
+          "start": 55.813,
+          "end": 55.873
+        },
+        {
+          "text": "stesso",
+          "start": 55.893,
+          "end": 56.133
+        },
+        {
+          "text": "costo.",
+          "start": 56.173,
+          "end": 56.433
+        }
+      ]
+    }
+  ]
+}

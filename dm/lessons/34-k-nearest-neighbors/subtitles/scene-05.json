@@ -1,0 +1,688 @@
+{
+  "duration": 45.117,
+  "segments": [
+    {
+      "start": 0.493,
+      "end": 1.593,
+      "text": "L'esercizio del corso.",
+      "words": [
+        {
+          "text": "L'esercizio",
+          "start": 0.493,
+          "end": 1.013
+        },
+        {
+          "text": "del",
+          "start": 1.053,
+          "end": 1.173
+        },
+        {
+          "text": "corso.",
+          "start": 1.233,
+          "end": 1.593
+        }
+      ]
+    },
+    {
+      "start": 2.493,
+      "end": 4.193,
+      "text": "Un medico ha sette casi in archivio,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 2.493,
+          "end": 2.553
+        },
+        {
+          "text": "medico",
+          "start": 2.593,
+          "end": 2.873
+        },
+        {
+          "text": "ha",
+          "start": 2.913,
+          "end": 2.953
+        },
+        {
+          "text": "sette",
+          "start": 3.153,
+          "end": 3.413
+        },
+        {
+          "text": "casi",
+          "start": 3.453,
+          "end": 3.653
+        },
+        {
+          "text": "in",
+          "start": 3.693,
+          "end": 3.733
+        },
+        {
+          "text": "archivio,",
+          "start": 3.753,
+          "end": 4.193
+        }
+      ]
+    },
+    {
+      "start": 4.833,
+      "end": 7.253,
+      "text": "e arriva un paziente con febbre alta e nient'altro.",
+      "words": [
+        {
+          "text": "e",
+          "start": 4.833,
+          "end": 4.873
+        },
+        {
+          "text": "arriva",
+          "start": 4.913,
+          "end": 5.173
+        },
+        {
+          "text": "un",
+          "start": 5.213,
+          "end": 5.253
+        },
+        {
+          "text": "paziente",
+          "start": 5.293,
+          "end": 5.653
+        },
+        {
+          "text": "con",
+          "start": 5.693,
+          "end": 5.833
+        },
+        {
+          "text": "febbre",
+          "start": 5.873,
+          "end": 6.153
+        },
+        {
+          "text": "alta",
+          "start": 6.233,
+          "end": 6.493
+        },
+        {
+          "text": "e",
+          "start": 6.713,
+          "end": 6.753
+        },
+        {
+          "text": "nient'altro.",
+          "start": 6.773,
+          "end": 7.253
+        }
+      ]
+    },
+    {
+      "start": 8.053,
+      "end": 10.774,
+      "text": "Un esperto ha dato le tabelle di somiglianza e i pesi:",
+      "words": [
+        {
+          "text": "Un",
+          "start": 8.053,
+          "end": 8.113
+        },
+        {
+          "text": "esperto",
+          "start": 8.154,
+          "end": 8.494
+        },
+        {
+          "text": "ha",
+          "start": 8.634,
+          "end": 8.674
+        },
+        {
+          "text": "dato",
+          "start": 8.734,
+          "end": 8.894
+        },
+        {
+          "text": "le",
+          "start": 8.934,
+          "end": 9.014
+        },
+        {
+          "text": "tabelle",
+          "start": 9.034,
+          "end": 9.334
+        },
+        {
+          "text": "di",
+          "start": 9.374,
+          "end": 9.434
+        },
+        {
+          "text": "somiglianza",
+          "start": 9.494,
+          "end": 10.054
+        },
+        {
+          "text": "e",
+          "start": 10.314,
+          "end": 10.354
+        },
+        {
+          "text": "i",
+          "start": 10.414,
+          "end": 10.454
+        },
+        {
+          "text": "pesi:",
+          "start": 10.474,
+          "end": 10.774
+        }
+      ]
+    },
+    {
+      "start": 11.334,
+      "end": 12.814,
+      "text": "febbre e brividi contano di più.",
+      "words": [
+        {
+          "text": "febbre",
+          "start": 11.334,
+          "end": 11.674
+        },
+        {
+          "text": "e",
+          "start": 11.854,
+          "end": 11.894
+        },
+        {
+          "text": "brividi",
+          "start": 11.934,
+          "end": 12.234
+        },
+        {
+          "text": "contano",
+          "start": 12.274,
+          "end": 12.574
+        },
+        {
+          "text": "di",
+          "start": 12.614,
+          "end": 12.674
+        },
+        {
+          "text": "più.",
+          "start": 12.714,
+          "end": 12.814
+        }
+      ]
+    },
+    {
+      "start": 13.934,
+      "end": 17.274,
+      "text": "Per ogni caso moltiplichi peso per somiglianza, e sommi.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 13.934,
+          "end": 14.034
+        },
+        {
+          "text": "ogni",
+          "start": 14.074,
+          "end": 14.214
+        },
+        {
+          "text": "caso",
+          "start": 14.254,
+          "end": 14.474
+        },
+        {
+          "text": "moltiplichi",
+          "start": 14.514,
+          "end": 15.034
+        },
+        {
+          "text": "peso",
+          "start": 15.314,
+          "end": 15.634
+        },
+        {
+          "text": "per",
+          "start": 15.834,
+          "end": 15.954
+        },
+        {
+          "text": "somiglianza,",
+          "start": 16.014,
+          "end": 16.614
+        },
+        {
+          "text": "e",
+          "start": 16.894,
+          "end": 16.934
+        },
+        {
+          "text": "sommi.",
+          "start": 16.994,
+          "end": 17.274
+        }
+      ]
+    },
+    {
+      "start": 18.154,
+      "end": 21.895,
+      "text": "Attento al verso della tabella: qui la somiglianza non è simmetrica,",
+      "words": [
+        {
+          "text": "Attento",
+          "start": 18.154,
+          "end": 18.474
+        },
+        {
+          "text": "al",
+          "start": 18.614,
+          "end": 18.714
+        },
+        {
+          "text": "verso",
+          "start": 18.774,
+          "end": 19.074
+        },
+        {
+          "text": "della",
+          "start": 19.134,
+          "end": 19.294
+        },
+        {
+          "text": "tabella:",
+          "start": 19.334,
+          "end": 19.775
+        },
+        {
+          "text": "qui",
+          "start": 20.215,
+          "end": 20.315
+        },
+        {
+          "text": "la",
+          "start": 20.355,
+          "end": 20.415
+        },
+        {
+          "text": "somiglianza",
+          "start": 20.435,
+          "end": 20.855
+        },
+        {
+          "text": "non",
+          "start": 20.975,
+          "end": 21.115
+        },
+        {
+          "text": "è",
+          "start": 21.175,
+          "end": 21.215
+        },
+        {
+          "text": "simmetrica,",
+          "start": 21.335,
+          "end": 21.895
+        }
+      ]
+    },
+    {
+      "start": 22.275,
+      "end": 23.735,
+      "text": "e la riga è quella del paziente.",
+      "words": [
+        {
+          "text": "e",
+          "start": 22.275,
+          "end": 22.315
+        },
+        {
+          "text": "la",
+          "start": 22.355,
+          "end": 22.415
+        },
+        {
+          "text": "riga",
+          "start": 22.455,
+          "end": 22.655
+        },
+        {
+          "text": "è",
+          "start": 22.795,
+          "end": 22.835
+        },
+        {
+          "text": "quella",
+          "start": 22.915,
+          "end": 23.115
+        },
+        {
+          "text": "del",
+          "start": 23.135,
+          "end": 23.235
+        },
+        {
+          "text": "paziente.",
+          "start": 23.255,
+          "end": 23.735
+        }
+      ]
+    },
+    {
+      "start": 24.435,
+      "end": 27.335,
+      "text": "In cima ci sono due influenze, poi un sano.",
+      "words": [
+        {
+          "text": "In",
+          "start": 24.435,
+          "end": 24.495
+        },
+        {
+          "text": "cima",
+          "start": 24.515,
+          "end": 24.735
+        },
+        {
+          "text": "ci",
+          "start": 24.875,
+          "end": 24.975
+        },
+        {
+          "text": "sono",
+          "start": 25.015,
+          "end": 25.175
+        },
+        {
+          "text": "due",
+          "start": 25.435,
+          "end": 25.595
+        },
+        {
+          "text": "influenze,",
+          "start": 25.655,
+          "end": 26.175
+        },
+        {
+          "text": "poi",
+          "start": 26.535,
+          "end": 26.695
+        },
+        {
+          "text": "un",
+          "start": 26.855,
+          "end": 26.955
+        },
+        {
+          "text": "sano.",
+          "start": 27.035,
+          "end": 27.335
+        }
+      ]
+    },
+    {
+      "start": 28.055,
+      "end": 31.756,
+      "text": "Con uno, due o tre vicini, la risposta è sempre influenza.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 28.055,
+          "end": 28.235
+        },
+        {
+          "text": "uno,",
+          "start": 28.315,
+          "end": 28.515
+        },
+        {
+          "text": "due",
+          "start": 28.715,
+          "end": 28.935
+        },
+        {
+          "text": "o",
+          "start": 29.235,
+          "end": 29.275
+        },
+        {
+          "text": "tre",
+          "start": 29.315,
+          "end": 29.415
+        },
+        {
+          "text": "vicini,",
+          "start": 29.495,
+          "end": 29.855
+        },
+        {
+          "text": "la",
+          "start": 30.195,
+          "end": 30.255
+        },
+        {
+          "text": "risposta",
+          "start": 30.275,
+          "end": 30.595
+        },
+        {
+          "text": "è",
+          "start": 30.655,
+          "end": 30.695
+        },
+        {
+          "text": "sempre",
+          "start": 30.716,
+          "end": 30.996
+        },
+        {
+          "text": "influenza.",
+          "start": 31.176,
+          "end": 31.756
+        }
+      ]
+    },
+    {
+      "start": 32.716,
+      "end": 36.316,
+      "text": "Nei compiti trovi anche la versione disegnata: punti su una griglia,",
+      "words": [
+        {
+          "text": "Nei",
+          "start": 32.716,
+          "end": 32.836
+        },
+        {
+          "text": "compiti",
+          "start": 32.856,
+          "end": 33.176
+        },
+        {
+          "text": "trovi",
+          "start": 33.256,
+          "end": 33.456
+        },
+        {
+          "text": "anche",
+          "start": 33.516,
+          "end": 33.676
+        },
+        {
+          "text": "la",
+          "start": 33.716,
+          "end": 33.776
+        },
+        {
+          "text": "versione",
+          "start": 33.796,
+          "end": 34.156
+        },
+        {
+          "text": "disegnata:",
+          "start": 34.276,
+          "end": 34.896
+        },
+        {
+          "text": "punti",
+          "start": 35.356,
+          "end": 35.636
+        },
+        {
+          "text": "su",
+          "start": 35.696,
+          "end": 35.756
+        },
+        {
+          "text": "una",
+          "start": 35.796,
+          "end": 35.896
+        },
+        {
+          "text": "griglia,",
+          "start": 35.956,
+          "end": 36.316
+        }
+      ]
+    },
+    {
+      "start": 36.676,
+      "end": 37.356,
+      "text": "k uguale a tre.",
+      "words": [
+        {
+          "text": "k",
+          "start": 36.676,
+          "end": 36.716
+        },
+        {
+          "text": "uguale",
+          "start": 36.936,
+          "end": 37.156
+        },
+        {
+          "text": "a",
+          "start": 37.176,
+          "end": 37.216
+        },
+        {
+          "text": "tre.",
+          "start": 37.236,
+          "end": 37.356
+        }
+      ]
+    },
+    {
+      "start": 38.216,
+      "end": 41.296,
+      "text": "Occhio ai pareggi: se due punti sono alla stessa distanza,",
+      "words": [
+        {
+          "text": "Occhio",
+          "start": 38.216,
+          "end": 38.376
+        },
+        {
+          "text": "ai",
+          "start": 38.396,
+          "end": 38.476
+        },
+        {
+          "text": "pareggi:",
+          "start": 38.516,
+          "end": 38.896
+        },
+        {
+          "text": "se",
+          "start": 39.456,
+          "end": 39.516
+        },
+        {
+          "text": "due",
+          "start": 39.556,
+          "end": 39.656
+        },
+        {
+          "text": "punti",
+          "start": 39.676,
+          "end": 39.876
+        },
+        {
+          "text": "sono",
+          "start": 39.916,
+          "end": 40.096
+        },
+        {
+          "text": "alla",
+          "start": 40.196,
+          "end": 40.356
+        },
+        {
+          "text": "stessa",
+          "start": 40.396,
+          "end": 40.676
+        },
+        {
+          "text": "distanza,",
+          "start": 40.716,
+          "end": 41.296
+        }
+      ]
+    },
+    {
+      "start": 41.636,
+      "end": 44.617,
+      "text": "al terzo posto, si tengono entrambi, e si scrive.",
+      "words": [
+        {
+          "text": "al",
+          "start": 41.636,
+          "end": 41.736
+        },
+        {
+          "text": "terzo",
+          "start": 41.836,
+          "end": 42.137
+        },
+        {
+          "text": "posto,",
+          "start": 42.177,
+          "end": 42.557
+        },
+        {
+          "text": "si",
+          "start": 42.917,
+          "end": 42.977
+        },
+        {
+          "text": "tengono",
+          "start": 43.017,
+          "end": 43.277
+        },
+        {
+          "text": "entrambi,",
+          "start": 43.317,
+          "end": 43.777
+        },
+        {
+          "text": "e",
+          "start": 44.157,
+          "end": 44.197
+        },
+        {
+          "text": "si",
+          "start": 44.237,
+          "end": 44.297
+        },
+        {
+          "text": "scrive.",
+          "start": 44.337,
+          "end": 44.617
+        }
+      ]
+    }
+  ]
+}

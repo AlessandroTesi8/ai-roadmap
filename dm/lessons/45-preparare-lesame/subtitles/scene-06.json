@@ -1,0 +1,561 @@
+{
+  "duration": 40.834,
+  "segments": [
+    {
+      "start": 0.727,
+      "end": 2.088,
+      "text": "Chiudiamo con gli errori più comuni.",
+      "words": [
+        {
+          "text": "Chiudiamo",
+          "start": 0.727,
+          "end": 1.087
+        },
+        {
+          "text": "con",
+          "start": 1.127,
+          "end": 1.207
+        },
+        {
+          "text": "gli",
+          "start": 1.207,
+          "end": 1.307
+        },
+        {
+          "text": "errori",
+          "start": 1.327,
+          "end": 1.567
+        },
+        {
+          "text": "più",
+          "start": 1.607,
+          "end": 1.688
+        },
+        {
+          "text": "comuni.",
+          "start": 1.748,
+          "end": 2.088
+        }
+      ]
+    },
+    {
+      "start": 2.968,
+      "end": 4.308,
+      "text": "I pesi negli split.",
+      "words": [
+        {
+          "text": "I",
+          "start": 2.968,
+          "end": 3.008
+        },
+        {
+          "text": "pesi",
+          "start": 3.108,
+          "end": 3.468
+        },
+        {
+          "text": "negli",
+          "start": 3.588,
+          "end": 3.848
+        },
+        {
+          "text": "split.",
+          "start": 3.928,
+          "end": 4.308
+        }
+      ]
+    },
+    {
+      "start": 5.188,
+      "end": 7.308,
+      "text": "La confidenza divisa per il lato sbagliato.",
+      "words": [
+        {
+          "text": "La",
+          "start": 5.188,
+          "end": 5.248
+        },
+        {
+          "text": "confidenza",
+          "start": 5.308,
+          "end": 5.848
+        },
+        {
+          "text": "divisa",
+          "start": 5.908,
+          "end": 6.188
+        },
+        {
+          "text": "per",
+          "start": 6.248,
+          "end": 6.348
+        },
+        {
+          "text": "il",
+          "start": 6.388,
+          "end": 6.448
+        },
+        {
+          "text": "lato",
+          "start": 6.468,
+          "end": 6.668
+        },
+        {
+          "text": "sbagliato.",
+          "start": 6.728,
+          "end": 7.308
+        }
+      ]
+    },
+    {
+      "start": 8.149,
+      "end": 9.349,
+      "text": "Il due nel grado medio.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 8.149,
+          "end": 8.269
+        },
+        {
+          "text": "due",
+          "start": 8.389,
+          "end": 8.629
+        },
+        {
+          "text": "nel",
+          "start": 8.669,
+          "end": 8.789
+        },
+        {
+          "text": "grado",
+          "start": 8.829,
+          "end": 9.049
+        },
+        {
+          "text": "medio.",
+          "start": 9.089,
+          "end": 9.349
+        }
+      ]
+    },
+    {
+      "start": 10.209,
+      "end": 12.269,
+      "text": "L'uscita sbagliata nella backpropagation.",
+      "words": [
+        {
+          "text": "L'uscita",
+          "start": 10.209,
+          "end": 10.569
+        },
+        {
+          "text": "sbagliata",
+          "start": 10.629,
+          "end": 11.209
+        },
+        {
+          "text": "nella",
+          "start": 11.289,
+          "end": 11.449
+        },
+        {
+          "text": "backpropagation.",
+          "start": 11.509,
+          "end": 12.269
+        }
+      ]
+    },
+    {
+      "start": 13.149,
+      "end": 14.57,
+      "text": "Precision e recall scambiate.",
+      "words": [
+        {
+          "text": "Precision",
+          "start": 13.149,
+          "end": 13.63
+        },
+        {
+          "text": "e",
+          "start": 13.65,
+          "end": 13.69
+        },
+        {
+          "text": "recall",
+          "start": 13.71,
+          "end": 13.97
+        },
+        {
+          "text": "scambiate.",
+          "start": 14.03,
+          "end": 14.57
+        }
+      ]
+    },
+    {
+      "start": 15.45,
+      "end": 19.35,
+      "text": "E i pareggi: succedono sempre, e il professore vuole vedere che regola usi.",
+      "words": [
+        {
+          "text": "E",
+          "start": 15.45,
+          "end": 15.49
+        },
+        {
+          "text": "i",
+          "start": 15.53,
+          "end": 15.57
+        },
+        {
+          "text": "pareggi:",
+          "start": 15.57,
+          "end": 15.93
+        },
+        {
+          "text": "succedono",
+          "start": 16.25,
+          "end": 16.63
+        },
+        {
+          "text": "sempre,",
+          "start": 16.73,
+          "end": 17.17
+        },
+        {
+          "text": "e",
+          "start": 17.27,
+          "end": 17.31
+        },
+        {
+          "text": "il",
+          "start": 17.35,
+          "end": 17.41
+        },
+        {
+          "text": "professore",
+          "start": 17.43,
+          "end": 17.89
+        },
+        {
+          "text": "vuole",
+          "start": 17.95,
+          "end": 18.15
+        },
+        {
+          "text": "vedere",
+          "start": 18.21,
+          "end": 18.57
+        },
+        {
+          "text": "che",
+          "start": 18.63,
+          "end": 18.71
+        },
+        {
+          "text": "regola",
+          "start": 18.79,
+          "end": 19.09
+        },
+        {
+          "text": "usi.",
+          "start": 19.15,
+          "end": 19.35
+        }
+      ]
+    },
+    {
+      "start": 20.511,
+      "end": 22.171,
+      "text": "All'orale funziona uno schema semplice:",
+      "words": [
+        {
+          "text": "All'orale",
+          "start": 20.511,
+          "end": 20.851
+        },
+        {
+          "text": "funziona",
+          "start": 20.991,
+          "end": 21.331
+        },
+        {
+          "text": "uno",
+          "start": 21.391,
+          "end": 21.471
+        },
+        {
+          "text": "schema",
+          "start": 21.491,
+          "end": 21.691
+        },
+        {
+          "text": "semplice:",
+          "start": 21.751,
+          "end": 22.171
+        }
+      ]
+    },
+    {
+      "start": 22.851,
+      "end": 26.712,
+      "text": "definizione, come funziona, un esempio, un limite.",
+      "words": [
+        {
+          "text": "definizione,",
+          "start": 22.851,
+          "end": 23.471
+        },
+        {
+          "text": "come",
+          "start": 23.891,
+          "end": 24.111
+        },
+        {
+          "text": "funziona,",
+          "start": 24.151,
+          "end": 24.671
+        },
+        {
+          "text": "un",
+          "start": 25.251,
+          "end": 25.331
+        },
+        {
+          "text": "esempio,",
+          "start": 25.371,
+          "end": 25.852
+        },
+        {
+          "text": "un",
+          "start": 26.292,
+          "end": 26.372
+        },
+        {
+          "text": "limite.",
+          "start": 26.412,
+          "end": 26.712
+        }
+      ]
+    },
+    {
+      "start": 27.132,
+      "end": 28.912,
+      "text": "In quest'ordine, per qualsiasi argomento.",
+      "words": [
+        {
+          "text": "In",
+          "start": 27.132,
+          "end": 27.212
+        },
+        {
+          "text": "quest'ordine,",
+          "start": 27.272,
+          "end": 27.852
+        },
+        {
+          "text": "per",
+          "start": 27.892,
+          "end": 28.012
+        },
+        {
+          "text": "qualsiasi",
+          "start": 28.072,
+          "end": 28.432
+        },
+        {
+          "text": "argomento.",
+          "start": 28.472,
+          "end": 28.912
+        }
+      ]
+    },
+    {
+      "start": 29.872,
+      "end": 34.253,
+      "text": "Adesso prova la simulazione, guarda dove perdi punti, e torna solo su quei capitoli.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 29.872,
+          "end": 30.112
+        },
+        {
+          "text": "prova",
+          "start": 30.232,
+          "end": 30.452
+        },
+        {
+          "text": "la",
+          "start": 30.492,
+          "end": 30.532
+        },
+        {
+          "text": "simulazione,",
+          "start": 30.572,
+          "end": 31.232
+        },
+        {
+          "text": "guarda",
+          "start": 31.573,
+          "end": 31.813
+        },
+        {
+          "text": "dove",
+          "start": 31.913,
+          "end": 32.073
+        },
+        {
+          "text": "perdi",
+          "start": 32.113,
+          "end": 32.333
+        },
+        {
+          "text": "punti,",
+          "start": 32.393,
+          "end": 32.753
+        },
+        {
+          "text": "e",
+          "start": 32.893,
+          "end": 32.933
+        },
+        {
+          "text": "torna",
+          "start": 32.993,
+          "end": 33.253
+        },
+        {
+          "text": "solo",
+          "start": 33.353,
+          "end": 33.553
+        },
+        {
+          "text": "su",
+          "start": 33.593,
+          "end": 33.653
+        },
+        {
+          "text": "quei",
+          "start": 33.713,
+          "end": 33.853
+        },
+        {
+          "text": "capitoli.",
+          "start": 33.873,
+          "end": 34.253
+        }
+      ]
+    },
+    {
+      "start": 34.973,
+      "end": 39.134,
+      "text": "Hai fatto un viaggio lungo, dalla media di una colonna alle spiegazioni di una rete.",
+      "words": [
+        {
+          "text": "Hai",
+          "start": 34.973,
+          "end": 35.053
+        },
+        {
+          "text": "fatto",
+          "start": 35.073,
+          "end": 35.253
+        },
+        {
+          "text": "un",
+          "start": 35.253,
+          "end": 35.313
+        },
+        {
+          "text": "viaggio",
+          "start": 35.333,
+          "end": 35.573
+        },
+        {
+          "text": "lungo,",
+          "start": 35.653,
+          "end": 35.993
+        },
+        {
+          "text": "dalla",
+          "start": 36.393,
+          "end": 36.553
+        },
+        {
+          "text": "media",
+          "start": 36.593,
+          "end": 36.793
+        },
+        {
+          "text": "di",
+          "start": 36.853,
+          "end": 36.893
+        },
+        {
+          "text": "una",
+          "start": 36.933,
+          "end": 37.033
+        },
+        {
+          "text": "colonna",
+          "start": 37.093,
+          "end": 37.554
+        },
+        {
+          "text": "alle",
+          "start": 37.694,
+          "end": 37.854
+        },
+        {
+          "text": "spiegazioni",
+          "start": 37.894,
+          "end": 38.594
+        },
+        {
+          "text": "di",
+          "start": 38.634,
+          "end": 38.694
+        },
+        {
+          "text": "una",
+          "start": 38.734,
+          "end": 38.834
+        },
+        {
+          "text": "rete.",
+          "start": 38.874,
+          "end": 39.134
+        }
+      ]
+    },
+    {
+      "start": 39.814,
+      "end": 40.334,
+      "text": "In bocca al lupo.",
+      "words": [
+        {
+          "text": "In",
+          "start": 39.814,
+          "end": 39.874
+        },
+        {
+          "text": "bocca",
+          "start": 39.894,
+          "end": 40.074
+        },
+        {
+          "text": "al",
+          "start": 40.094,
+          "end": 40.134
+        },
+        {
+          "text": "lupo.",
+          "start": 40.174,
+          "end": 40.334
+        }
+      ]
+    }
+  ]
+}

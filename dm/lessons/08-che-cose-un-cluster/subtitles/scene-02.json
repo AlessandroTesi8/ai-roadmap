@@ -1,0 +1,732 @@
+{
+  "duration": 48.152,
+  "segments": [
+    {
+      "start": 0.845,
+      "end": 3.565,
+      "text": "Per capire bene una cosa, aiuta sapere che cosa non è.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 0.845,
+          "end": 0.945
+        },
+        {
+          "text": "capire",
+          "start": 0.965,
+          "end": 1.225
+        },
+        {
+          "text": "bene",
+          "start": 1.265,
+          "end": 1.405
+        },
+        {
+          "text": "una",
+          "start": 1.445,
+          "end": 1.545
+        },
+        {
+          "text": "cosa,",
+          "start": 1.585,
+          "end": 1.905
+        },
+        {
+          "text": "aiuta",
+          "start": 2.165,
+          "end": 2.445
+        },
+        {
+          "text": "sapere",
+          "start": 2.465,
+          "end": 2.745
+        },
+        {
+          "text": "che",
+          "start": 2.825,
+          "end": 2.925
+        },
+        {
+          "text": "cosa",
+          "start": 3.025,
+          "end": 3.245
+        },
+        {
+          "text": "non",
+          "start": 3.325,
+          "end": 3.465
+        },
+        {
+          "text": "è.",
+          "start": 3.525,
+          "end": 3.565
+        }
+      ]
+    },
+    {
+      "start": 4.485,
+      "end": 8.966,
+      "text": "Dividere gli studenti in ordine alfabetico crea gruppi, ma la regola l'hai decisa tu:",
+      "words": [
+        {
+          "text": "Dividere",
+          "start": 4.485,
+          "end": 4.846
+        },
+        {
+          "text": "gli",
+          "start": 4.866,
+          "end": 4.986
+        },
+        {
+          "text": "studenti",
+          "start": 5.006,
+          "end": 5.386
+        },
+        {
+          "text": "in",
+          "start": 5.406,
+          "end": 5.466
+        },
+        {
+          "text": "ordine",
+          "start": 5.506,
+          "end": 5.746
+        },
+        {
+          "text": "alfabetico",
+          "start": 5.786,
+          "end": 6.386
+        },
+        {
+          "text": "crea",
+          "start": 6.586,
+          "end": 6.826
+        },
+        {
+          "text": "gruppi,",
+          "start": 6.886,
+          "end": 7.226
+        },
+        {
+          "text": "ma",
+          "start": 7.766,
+          "end": 7.826
+        },
+        {
+          "text": "la",
+          "start": 7.866,
+          "end": 7.926
+        },
+        {
+          "text": "regola",
+          "start": 7.966,
+          "end": 8.246
+        },
+        {
+          "text": "l'hai",
+          "start": 8.406,
+          "end": 8.526
+        },
+        {
+          "text": "decisa",
+          "start": 8.566,
+          "end": 8.846
+        },
+        {
+          "text": "tu:",
+          "start": 8.886,
+          "end": 8.966
+        }
+      ]
+    },
+    {
+      "start": 9.506,
+      "end": 10.446,
+      "text": "i dati non c'entrano.",
+      "words": [
+        {
+          "text": "i",
+          "start": 9.506,
+          "end": 9.546
+        },
+        {
+          "text": "dati",
+          "start": 9.566,
+          "end": 9.766
+        },
+        {
+          "text": "non",
+          "start": 9.846,
+          "end": 9.946
+        },
+        {
+          "text": "c'entrano.",
+          "start": 10.006,
+          "end": 10.446
+        }
+      ]
+    },
+    {
+      "start": 11.226,
+      "end": 13.827,
+      "text": "Una query fa lo stesso: chiedi i clienti di Pisa,",
+      "words": [
+        {
+          "text": "Una",
+          "start": 11.226,
+          "end": 11.346
+        },
+        {
+          "text": "query",
+          "start": 11.386,
+          "end": 11.647
+        },
+        {
+          "text": "fa",
+          "start": 11.787,
+          "end": 11.847
+        },
+        {
+          "text": "lo",
+          "start": 11.907,
+          "end": 11.967
+        },
+        {
+          "text": "stesso:",
+          "start": 12.007,
+          "end": 12.347
+        },
+        {
+          "text": "chiedi",
+          "start": 12.747,
+          "end": 13.007
+        },
+        {
+          "text": "i",
+          "start": 13.027,
+          "end": 13.067
+        },
+        {
+          "text": "clienti",
+          "start": 13.067,
+          "end": 13.387
+        },
+        {
+          "text": "di",
+          "start": 13.427,
+          "end": 13.487
+        },
+        {
+          "text": "Pisa,",
+          "start": 13.527,
+          "end": 13.827
+        }
+      ]
+    },
+    {
+      "start": 14.087,
+      "end": 15.307,
+      "text": "e ottieni i clienti di Pisa.",
+      "words": [
+        {
+          "text": "e",
+          "start": 14.087,
+          "end": 14.127
+        },
+        {
+          "text": "ottieni",
+          "start": 14.227,
+          "end": 14.607
+        },
+        {
+          "text": "i",
+          "start": 14.627,
+          "end": 14.667
+        },
+        {
+          "text": "clienti",
+          "start": 14.647,
+          "end": 14.967
+        },
+        {
+          "text": "di",
+          "start": 14.987,
+          "end": 15.047
+        },
+        {
+          "text": "Pisa.",
+          "start": 15.087,
+          "end": 15.307
+        }
+      ]
+    },
+    {
+      "start": 16.267,
+      "end": 20.128,
+      "text": "Nella classificazione le etichette esistono già, e impari a riprodurle.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 16.267,
+          "end": 16.447
+        },
+        {
+          "text": "classificazione",
+          "start": 16.487,
+          "end": 17.347
+        },
+        {
+          "text": "le",
+          "start": 17.527,
+          "end": 17.587
+        },
+        {
+          "text": "etichette",
+          "start": 17.627,
+          "end": 18.007
+        },
+        {
+          "text": "esistono",
+          "start": 18.067,
+          "end": 18.448
+        },
+        {
+          "text": "già,",
+          "start": 18.548,
+          "end": 18.648
+        },
+        {
+          "text": "e",
+          "start": 19.128,
+          "end": 19.168
+        },
+        {
+          "text": "impari",
+          "start": 19.228,
+          "end": 19.528
+        },
+        {
+          "text": "a",
+          "start": 19.548,
+          "end": 19.588
+        },
+        {
+          "text": "riprodurle.",
+          "start": 19.628,
+          "end": 20.128
+        }
+      ]
+    },
+    {
+      "start": 21.048,
+      "end": 25.289,
+      "text": "Le regole di associazione trovano legami locali: questo prodotto con quello.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 21.048,
+          "end": 21.108
+        },
+        {
+          "text": "regole",
+          "start": 21.148,
+          "end": 21.408
+        },
+        {
+          "text": "di",
+          "start": 21.428,
+          "end": 21.488
+        },
+        {
+          "text": "associazione",
+          "start": 21.528,
+          "end": 22.228
+        },
+        {
+          "text": "trovano",
+          "start": 22.468,
+          "end": 22.768
+        },
+        {
+          "text": "legami",
+          "start": 22.848,
+          "end": 23.128
+        },
+        {
+          "text": "locali:",
+          "start": 23.188,
+          "end": 23.608
+        },
+        {
+          "text": "questo",
+          "start": 24.068,
+          "end": 24.308
+        },
+        {
+          "text": "prodotto",
+          "start": 24.328,
+          "end": 24.668
+        },
+        {
+          "text": "con",
+          "start": 24.728,
+          "end": 24.848
+        },
+        {
+          "text": "quello.",
+          "start": 24.928,
+          "end": 25.289
+        }
+      ]
+    },
+    {
+      "start": 26.029,
+      "end": 27.669,
+      "text": "Non organizzano tutti gli oggetti.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 26.029,
+          "end": 26.149
+        },
+        {
+          "text": "organizzano",
+          "start": 26.189,
+          "end": 26.669
+        },
+        {
+          "text": "tutti",
+          "start": 26.829,
+          "end": 27.109
+        },
+        {
+          "text": "gli",
+          "start": 27.129,
+          "end": 27.229
+        },
+        {
+          "text": "oggetti.",
+          "start": 27.249,
+          "end": 27.669
+        }
+      ]
+    },
+    {
+      "start": 28.649,
+      "end": 31.129,
+      "text": "Però c'è un problema serio anche nel clustering vero.",
+      "words": [
+        {
+          "text": "Però",
+          "start": 28.649,
+          "end": 28.769
+        },
+        {
+          "text": "c'è",
+          "start": 28.829,
+          "end": 28.929
+        },
+        {
+          "text": "un",
+          "start": 28.949,
+          "end": 29.009
+        },
+        {
+          "text": "problema",
+          "start": 29.029,
+          "end": 29.349
+        },
+        {
+          "text": "serio",
+          "start": 29.429,
+          "end": 29.709
+        },
+        {
+          "text": "anche",
+          "start": 29.909,
+          "end": 30.169
+        },
+        {
+          "text": "nel",
+          "start": 30.189,
+          "end": 30.309
+        },
+        {
+          "text": "clustering",
+          "start": 30.369,
+          "end": 30.869
+        },
+        {
+          "text": "vero.",
+          "start": 30.909,
+          "end": 31.129
+        }
+      ]
+    },
+    {
+      "start": 32.09,
+      "end": 33.67,
+      "text": "Quanti gruppi ci sono in questi punti?",
+      "words": [
+        {
+          "text": "Quanti",
+          "start": 32.09,
+          "end": 32.37
+        },
+        {
+          "text": "gruppi",
+          "start": 32.39,
+          "end": 32.63
+        },
+        {
+          "text": "ci",
+          "start": 32.69,
+          "end": 32.77
+        },
+        {
+          "text": "sono",
+          "start": 32.83,
+          "end": 33.03
+        },
+        {
+          "text": "in",
+          "start": 33.05,
+          "end": 33.11
+        },
+        {
+          "text": "questi",
+          "start": 33.13,
+          "end": 33.33
+        },
+        {
+          "text": "punti?",
+          "start": 33.37,
+          "end": 33.67
+        }
+      ]
+    },
+    {
+      "start": 34.29,
+      "end": 36.11,
+      "text": "Uno dice due, un altro quattro,",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 34.29,
+          "end": 34.41
+        },
+        {
+          "text": "dice",
+          "start": 34.43,
+          "end": 34.61
+        },
+        {
+          "text": "due,",
+          "start": 34.67,
+          "end": 34.83
+        },
+        {
+          "text": "un",
+          "start": 35.45,
+          "end": 35.51
+        },
+        {
+          "text": "altro",
+          "start": 35.53,
+          "end": 35.71
+        },
+        {
+          "text": "quattro,",
+          "start": 35.75,
+          "end": 36.11
+        }
+      ]
+    },
+    {
+      "start": 36.69,
+      "end": 38.39,
+      "text": "un altro sei, guardando più da vicino.",
+      "words": [
+        {
+          "text": "un",
+          "start": 36.69,
+          "end": 36.77
+        },
+        {
+          "text": "altro",
+          "start": 36.81,
+          "end": 37.01
+        },
+        {
+          "text": "sei,",
+          "start": 37.05,
+          "end": 37.23
+        },
+        {
+          "text": "guardando",
+          "start": 37.43,
+          "end": 37.79
+        },
+        {
+          "text": "più",
+          "start": 37.83,
+          "end": 37.93
+        },
+        {
+          "text": "da",
+          "start": 37.97,
+          "end": 38.01
+        },
+        {
+          "text": "vicino.",
+          "start": 38.07,
+          "end": 38.39
+        }
+      ]
+    },
+    {
+      "start": 38.991,
+      "end": 40.131,
+      "text": "E hanno tutti ragione,",
+      "words": [
+        {
+          "text": "E",
+          "start": 38.991,
+          "end": 39.031
+        },
+        {
+          "text": "hanno",
+          "start": 39.131,
+          "end": 39.351
+        },
+        {
+          "text": "tutti",
+          "start": 39.471,
+          "end": 39.711
+        },
+        {
+          "text": "ragione,",
+          "start": 39.791,
+          "end": 40.131
+        }
+      ]
+    },
+    {
+      "start": 40.731,
+      "end": 41.531,
+      "text": "dipende dalla scala.",
+      "words": [
+        {
+          "text": "dipende",
+          "start": 40.731,
+          "end": 41.031
+        },
+        {
+          "text": "dalla",
+          "start": 41.071,
+          "end": 41.251
+        },
+        {
+          "text": "scala.",
+          "start": 41.271,
+          "end": 41.531
+        }
+      ]
+    },
+    {
+      "start": 42.231,
+      "end": 44.651,
+      "text": "Non esiste una risposta giusta scritta nei dati.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 42.231,
+          "end": 42.391
+        },
+        {
+          "text": "esiste",
+          "start": 42.431,
+          "end": 42.791
+        },
+        {
+          "text": "una",
+          "start": 42.831,
+          "end": 42.931
+        },
+        {
+          "text": "risposta",
+          "start": 42.971,
+          "end": 43.351
+        },
+        {
+          "text": "giusta",
+          "start": 43.431,
+          "end": 43.771
+        },
+        {
+          "text": "scritta",
+          "start": 43.851,
+          "end": 44.231
+        },
+        {
+          "text": "nei",
+          "start": 44.251,
+          "end": 44.351
+        },
+        {
+          "text": "dati.",
+          "start": 44.371,
+          "end": 44.651
+        }
+      ]
+    },
+    {
+      "start": 45.331,
+      "end": 47.652,
+      "text": "Esiste una risposta utile per il tuo scopo.",
+      "words": [
+        {
+          "text": "Esiste",
+          "start": 45.331,
+          "end": 45.652
+        },
+        {
+          "text": "una",
+          "start": 45.692,
+          "end": 45.792
+        },
+        {
+          "text": "risposta",
+          "start": 45.832,
+          "end": 46.232
+        },
+        {
+          "text": "utile",
+          "start": 46.472,
+          "end": 46.792
+        },
+        {
+          "text": "per",
+          "start": 46.992,
+          "end": 47.112
+        },
+        {
+          "text": "il",
+          "start": 47.152,
+          "end": 47.212
+        },
+        {
+          "text": "tuo",
+          "start": 47.252,
+          "end": 47.352
+        },
+        {
+          "text": "scopo.",
+          "start": 47.372,
+          "end": 47.652
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "duration": 28.53,
+  "segments": [
+    {
+      "start": 0.488,
+      "end": 4.028,
+      "text": "Media e deviazione standard vanno in coppia, e soffrono gli outlier.",
+      "words": [
+        {
+          "text": "Media",
+          "start": 0.488,
+          "end": 0.768
+        },
+        {
+          "text": "e",
+          "start": 0.908,
+          "end": 0.9480000000000001
+        },
+        {
+          "text": "deviazione",
+          "start": 0.968,
+          "end": 1.368
+        },
+        {
+          "text": "standard",
+          "start": 1.408,
+          "end": 1.808
+        },
+        {
+          "text": "vanno",
+          "start": 1.968,
+          "end": 2.148
+        },
+        {
+          "text": "in",
+          "start": 2.168,
+          "end": 2.228
+        },
+        {
+          "text": "coppia,",
+          "start": 2.248,
+          "end": 2.528
+        },
+        {
+          "text": "e",
+          "start": 2.868,
+          "end": 2.908
+        },
+        {
+          "text": "soffrono",
+          "start": 3.008,
+          "end": 3.428
+        },
+        {
+          "text": "gli",
+          "start": 3.468,
+          "end": 3.548
+        },
+        {
+          "text": "outlier.",
+          "start": 3.588,
+          "end": 4.028
+        }
+      ]
+    },
+    {
+      "start": 4.548,
+      "end": 7.108,
+      "text": "Mediana e IQR vanno in coppia, e resistono.",
+      "words": [
+        {
+          "text": "Mediana",
+          "start": 4.548,
+          "end": 4.928
+        },
+        {
+          "text": "e",
+          "start": 5.148,
+          "end": 5.188
+        },
+        {
+          "text": "IQR",
+          "start": 5.228,
+          "end": 5.608
+        },
+        {
+          "text": "vanno",
+          "start": 5.708,
+          "end": 5.908
+        },
+        {
+          "text": "in",
+          "start": 5.928,
+          "end": 5.988
+        },
+        {
+          "text": "coppia,",
+          "start": 6.008,
+          "end": 6.288
+        },
+        {
+          "text": "e",
+          "start": 6.548,
+          "end": 6.588
+        },
+        {
+          "text": "resistono.",
+          "start": 6.668,
+          "end": 7.108
+        }
+      ]
+    },
+    {
+      "start": 7.888,
+      "end": 9.568,
+      "text": "Sturges per iniziare un istogramma.",
+      "words": [
+        {
+          "text": "Sturges",
+          "start": 7.888,
+          "end": 8.368
+        },
+        {
+          "text": "per",
+          "start": 8.528,
+          "end": 8.628
+        },
+        {
+          "text": "iniziare",
+          "start": 8.688,
+          "end": 9.008
+        },
+        {
+          "text": "un",
+          "start": 9.028,
+          "end": 9.088
+        },
+        {
+          "text": "istogramma.",
+          "start": 9.108,
+          "end": 9.568
+        }
+      ]
+    },
+    {
+      "start": 10.129,
+      "end": 12.869,
+      "text": "Una volta e mezza l'IQR per segnalare un outlier.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 10.129,
+          "end": 10.249
+        },
+        {
+          "text": "volta",
+          "start": 10.289,
+          "end": 10.469
+        },
+        {
+          "text": "e",
+          "start": 10.509,
+          "end": 10.549
+        },
+        {
+          "text": "mezza",
+          "start": 10.589,
+          "end": 10.849
+        },
+        {
+          "text": "l'IQR",
+          "start": 10.889,
+          "end": 11.289
+        },
+        {
+          "text": "per",
+          "start": 11.489,
+          "end": 11.609
+        },
+        {
+          "text": "segnalare",
+          "start": 11.669,
+          "end": 12.149
+        },
+        {
+          "text": "un",
+          "start": 12.269,
+          "end": 12.329
+        },
+        {
+          "text": "outlier.",
+          "start": 12.389,
+          "end": 12.869
+        }
+      ]
+    },
+    {
+      "start": 13.529,
+      "end": 16.429,
+      "text": "Il box plot confronta, l'istogramma racconta la forma.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 13.529,
+          "end": 13.589
+        },
+        {
+          "text": "box",
+          "start": 13.629,
+          "end": 13.749
+        },
+        {
+          "text": "plot",
+          "start": 13.829,
+          "end": 14.009
+        },
+        {
+          "text": "confronta,",
+          "start": 14.089,
+          "end": 14.589
+        },
+        {
+          "text": "l'istogramma",
+          "start": 14.869,
+          "end": 15.409
+        },
+        {
+          "text": "racconta",
+          "start": 15.609,
+          "end": 16.009
+        },
+        {
+          "text": "la",
+          "start": 16.049,
+          "end": 16.109
+        },
+        {
+          "text": "forma.",
+          "start": 16.129,
+          "end": 16.429
+        }
+      ]
+    },
+    {
+      "start": 17.129,
+      "end": 19.909,
+      "text": "E per più attributi, scatter e coordinate parallele.",
+      "words": [
+        {
+          "text": "E",
+          "start": 17.129,
+          "end": 17.169
+        },
+        {
+          "text": "per",
+          "start": 17.249,
+          "end": 17.369
+        },
+        {
+          "text": "più",
+          "start": 17.409,
+          "end": 17.489
+        },
+        {
+          "text": "attributi,",
+          "start": 17.549,
+          "end": 17.949
+        },
+        {
+          "text": "scatter",
+          "start": 18.229,
+          "end": 18.629
+        },
+        {
+          "text": "e",
+          "start": 18.849,
+          "end": 18.889
+        },
+        {
+          "text": "coordinate",
+          "start": 18.969,
+          "end": 19.449
+        },
+        {
+          "text": "parallele.",
+          "start": 19.489,
+          "end": 19.909
+        }
+      ]
+    },
+    {
+      "start": 20.929,
+      "end": 24.29,
+      "text": "Nello scatter plot a volte i punti si dispongono lungo una linea.",
+      "words": [
+        {
+          "text": "Nello",
+          "start": 20.929,
+          "end": 21.129
+        },
+        {
+          "text": "scatter",
+          "start": 21.169,
+          "end": 21.509
+        },
+        {
+          "text": "plot",
+          "start": 21.589,
+          "end": 21.849
+        },
+        {
+          "text": "a",
+          "start": 21.909,
+          "end": 21.949
+        },
+        {
+          "text": "volte",
+          "start": 21.989,
+          "end": 22.33
+        },
+        {
+          "text": "i",
+          "start": 22.39,
+          "end": 22.43
+        },
+        {
+          "text": "punti",
+          "start": 22.45,
+          "end": 22.85
+        },
+        {
+          "text": "si",
+          "start": 22.93,
+          "end": 23.01
+        },
+        {
+          "text": "dispongono",
+          "start": 23.03,
+          "end": 23.47
+        },
+        {
+          "text": "lungo",
+          "start": 23.53,
+          "end": 23.75
+        },
+        {
+          "text": "una",
+          "start": 23.81,
+          "end": 23.95
+        },
+        {
+          "text": "linea.",
+          "start": 24.01,
+          "end": 24.29
+        }
+      ]
+    },
+    {
+      "start": 24.95,
+      "end": 25.69,
+      "text": "L'occhio lo vede.",
+      "words": [
+        {
+          "text": "L'occhio",
+          "start": 24.95,
+          "end": 25.21
+        },
+        {
+          "text": "lo",
+          "start": 25.35,
+          "end": 25.43
+        },
+        {
+          "text": "vede.",
+          "start": 25.47,
+          "end": 25.69
+        }
+      ]
+    },
+    {
+      "start": 26.47,
+      "end": 28.03,
+      "text": "Ma noi vogliamo un numero.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 26.47,
+          "end": 26.53
+        },
+        {
+          "text": "noi",
+          "start": 26.59,
+          "end": 26.77
+        },
+        {
+          "text": "vogliamo",
+          "start": 27.05,
+          "end": 27.43
+        },
+        {
+          "text": "un",
+          "start": 27.53,
+          "end": 27.63
+        },
+        {
+          "text": "numero.",
+          "start": 27.71,
+          "end": 28.03
+        }
+      ]
+    }
+  ]
+}

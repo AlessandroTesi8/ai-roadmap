@@ -1,0 +1,346 @@
+{
+  "duration": 24.681,
+  "segments": [
+    {
+      "start": 0.819,
+      "end": 2.839,
+      "text": "Il termine di paragone non è lo zero.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.819,
+          "end": 0.899
+        },
+        {
+          "text": "termine",
+          "start": 0.959,
+          "end": 1.259
+        },
+        {
+          "text": "di",
+          "start": 1.299,
+          "end": 1.339
+        },
+        {
+          "text": "paragone",
+          "start": 1.379,
+          "end": 1.759
+        },
+        {
+          "text": "non",
+          "start": 2.059,
+          "end": 2.219
+        },
+        {
+          "text": "è",
+          "start": 2.279,
+          "end": 2.319
+        },
+        {
+          "text": "lo",
+          "start": 2.379,
+          "end": 2.459
+        },
+        {
+          "text": "zero.",
+          "start": 2.559,
+          "end": 2.839
+        }
+      ]
+    },
+    {
+      "start": 3.639,
+      "end": 5.139,
+      "text": "Due modi intelligenti di togliere.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 3.639,
+          "end": 3.819
+        },
+        {
+          "text": "modi",
+          "start": 3.859,
+          "end": 4.059
+        },
+        {
+          "text": "intelligenti",
+          "start": 4.099,
+          "end": 4.599
+        },
+        {
+          "text": "di",
+          "start": 4.639,
+          "end": 4.699
+        },
+        {
+          "text": "togliere.",
+          "start": 4.739,
+          "end": 5.139
+        }
+      ]
+    },
+    {
+      "start": 5.76,
+      "end": 6.94,
+      "text": "Una formula per aggiungere.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 5.76,
+          "end": 5.9
+        },
+        {
+          "text": "formula",
+          "start": 5.94,
+          "end": 6.24
+        },
+        {
+          "text": "per",
+          "start": 6.28,
+          "end": 6.38
+        },
+        {
+          "text": "aggiungere.",
+          "start": 6.4,
+          "end": 6.94
+        }
+      ]
+    },
+    {
+      "start": 7.64,
+      "end": 9.48,
+      "text": "Oppure cambi i costi, o generi.",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 7.64,
+          "end": 7.9
+        },
+        {
+          "text": "cambi",
+          "start": 7.96,
+          "end": 8.16
+        },
+        {
+          "text": "i",
+          "start": 8.18,
+          "end": 8.22
+        },
+        {
+          "text": "costi,",
+          "start": 8.24,
+          "end": 8.62
+        },
+        {
+          "text": "o",
+          "start": 8.96,
+          "end": 9.0
+        },
+        {
+          "text": "generi.",
+          "start": 9.1,
+          "end": 9.48
+        }
+      ]
+    },
+    {
+      "start": 10.18,
+      "end": 11.64,
+      "text": "E mai toccare il test.",
+      "words": [
+        {
+          "text": "E",
+          "start": 10.18,
+          "end": 10.22
+        },
+        {
+          "text": "mai",
+          "start": 10.54,
+          "end": 10.82
+        },
+        {
+          "text": "toccare",
+          "start": 10.92,
+          "end": 11.24
+        },
+        {
+          "text": "il",
+          "start": 11.28,
+          "end": 11.34
+        },
+        {
+          "text": "test.",
+          "start": 11.38,
+          "end": 11.64
+        }
+      ]
+    },
+    {
+      "start": 12.86,
+      "end": 16.06,
+      "text": "Chiudiamo la parte sulla classificazione tornando alle serie temporali.",
+      "words": [
+        {
+          "text": "Chiudiamo",
+          "start": 12.86,
+          "end": 13.16
+        },
+        {
+          "text": "la",
+          "start": 13.2,
+          "end": 13.24
+        },
+        {
+          "text": "parte",
+          "start": 13.28,
+          "end": 13.48
+        },
+        {
+          "text": "sulla",
+          "start": 13.52,
+          "end": 13.7
+        },
+        {
+          "text": "classificazione",
+          "start": 13.72,
+          "end": 14.52
+        },
+        {
+          "text": "tornando",
+          "start": 14.66,
+          "end": 15.06
+        },
+        {
+          "text": "alle",
+          "start": 15.1,
+          "end": 15.22
+        },
+        {
+          "text": "serie",
+          "start": 15.26,
+          "end": 15.46
+        },
+        {
+          "text": "temporali.",
+          "start": 15.48,
+          "end": 16.06
+        }
+      ]
+    },
+    {
+      "start": 17.0,
+      "end": 22.161,
+      "text": "Un elettrocardiogramma è lungo diecimila punti, ma la malattia si vede in un pezzetto solo.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 17.0,
+          "end": 17.08
+        },
+        {
+          "text": "elettrocardiogramma",
+          "start": 17.12,
+          "end": 18.061
+        },
+        {
+          "text": "è",
+          "start": 18.321,
+          "end": 18.361
+        },
+        {
+          "text": "lungo",
+          "start": 18.421,
+          "end": 18.641
+        },
+        {
+          "text": "diecimila",
+          "start": 18.761,
+          "end": 19.321
+        },
+        {
+          "text": "punti,",
+          "start": 19.361,
+          "end": 19.721
+        },
+        {
+          "text": "ma",
+          "start": 20.241,
+          "end": 20.281
+        },
+        {
+          "text": "la",
+          "start": 20.341,
+          "end": 20.401
+        },
+        {
+          "text": "malattia",
+          "start": 20.421,
+          "end": 20.761
+        },
+        {
+          "text": "si",
+          "start": 20.801,
+          "end": 20.861
+        },
+        {
+          "text": "vede",
+          "start": 20.901,
+          "end": 21.061
+        },
+        {
+          "text": "in",
+          "start": 21.141,
+          "end": 21.201
+        },
+        {
+          "text": "un",
+          "start": 21.241,
+          "end": 21.321
+        },
+        {
+          "text": "pezzetto",
+          "start": 21.381,
+          "end": 21.841
+        },
+        {
+          "text": "solo.",
+          "start": 21.901,
+          "end": 22.161
+        }
+      ]
+    },
+    {
+      "start": 23.001,
+      "end": 24.181,
+      "text": "Come si trova quel pezzetto?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 23.001,
+          "end": 23.221
+        },
+        {
+          "text": "si",
+          "start": 23.261,
+          "end": 23.341
+        },
+        {
+          "text": "trova",
+          "start": 23.381,
+          "end": 23.601
+        },
+        {
+          "text": "quel",
+          "start": 23.641,
+          "end": 23.761
+        },
+        {
+          "text": "pezzetto?",
+          "start": 23.781,
+          "end": 24.181
+        }
+      ]
+    }
+  ]
+}

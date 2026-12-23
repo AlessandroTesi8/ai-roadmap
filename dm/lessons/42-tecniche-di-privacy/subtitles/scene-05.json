@@ -1,0 +1,725 @@
+{
+  "duration": 49.252,
+  "segments": [
+    {
+      "start": 0.384,
+      "end": 1.404,
+      "text": "Quanto rumore aggiungo?",
+      "words": [
+        {
+          "text": "Quanto",
+          "start": 0.384,
+          "end": 0.684
+        },
+        {
+          "text": "rumore",
+          "start": 0.724,
+          "end": 0.964
+        },
+        {
+          "text": "aggiungo?",
+          "start": 0.984,
+          "end": 1.404
+        }
+      ]
+    },
+    {
+      "start": 2.164,
+      "end": 5.965,
+      "text": "Dipende da quanto una singola persona può spostare la risposta.",
+      "words": [
+        {
+          "text": "Dipende",
+          "start": 2.164,
+          "end": 2.484
+        },
+        {
+          "text": "da",
+          "start": 2.584,
+          "end": 2.644
+        },
+        {
+          "text": "quanto",
+          "start": 2.744,
+          "end": 3.184
+        },
+        {
+          "text": "una",
+          "start": 3.244,
+          "end": 3.364
+        },
+        {
+          "text": "singola",
+          "start": 3.444,
+          "end": 3.764
+        },
+        {
+          "text": "persona",
+          "start": 3.784,
+          "end": 4.304
+        },
+        {
+          "text": "può",
+          "start": 4.484,
+          "end": 4.605
+        },
+        {
+          "text": "spostare",
+          "start": 4.685,
+          "end": 5.285
+        },
+        {
+          "text": "la",
+          "start": 5.325,
+          "end": 5.385
+        },
+        {
+          "text": "risposta.",
+          "start": 5.425,
+          "end": 5.965
+        }
+      ]
+    },
+    {
+      "start": 6.505,
+      "end": 7.745,
+      "text": "Si chiama sensibilità.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 6.505,
+          "end": 6.585
+        },
+        {
+          "text": "chiama",
+          "start": 6.625,
+          "end": 6.845
+        },
+        {
+          "text": "sensibilità.",
+          "start": 7.045,
+          "end": 7.745
+        }
+      ]
+    },
+    {
+      "start": 8.445,
+      "end": 12.066,
+      "text": "In un conteggio, una persona in più o in meno cambia al massimo di uno.",
+      "words": [
+        {
+          "text": "In",
+          "start": 8.445,
+          "end": 8.525
+        },
+        {
+          "text": "un",
+          "start": 8.545,
+          "end": 8.625
+        },
+        {
+          "text": "conteggio,",
+          "start": 8.645,
+          "end": 9.125
+        },
+        {
+          "text": "una",
+          "start": 9.285,
+          "end": 9.405
+        },
+        {
+          "text": "persona",
+          "start": 9.425,
+          "end": 9.765
+        },
+        {
+          "text": "in",
+          "start": 9.805,
+          "end": 9.865
+        },
+        {
+          "text": "più",
+          "start": 9.925,
+          "end": 10.065
+        },
+        {
+          "text": "o",
+          "start": 10.265,
+          "end": 10.305
+        },
+        {
+          "text": "in",
+          "start": 10.385,
+          "end": 10.465
+        },
+        {
+          "text": "meno",
+          "start": 10.525,
+          "end": 10.826
+        },
+        {
+          "text": "cambia",
+          "start": 11.046,
+          "end": 11.286
+        },
+        {
+          "text": "al",
+          "start": 11.306,
+          "end": 11.366
+        },
+        {
+          "text": "massimo",
+          "start": 11.386,
+          "end": 11.726
+        },
+        {
+          "text": "di",
+          "start": 11.766,
+          "end": 11.826
+        },
+        {
+          "text": "uno.",
+          "start": 11.906,
+          "end": 12.066
+        }
+      ]
+    },
+    {
+      "start": 12.586,
+      "end": 15.466,
+      "text": "In una somma di valori fino a dieci, può cambiare di dieci.",
+      "words": [
+        {
+          "text": "In",
+          "start": 12.586,
+          "end": 12.666
+        },
+        {
+          "text": "una",
+          "start": 12.686,
+          "end": 12.806
+        },
+        {
+          "text": "somma",
+          "start": 12.846,
+          "end": 13.026
+        },
+        {
+          "text": "di",
+          "start": 13.066,
+          "end": 13.126
+        },
+        {
+          "text": "valori",
+          "start": 13.166,
+          "end": 13.526
+        },
+        {
+          "text": "fino",
+          "start": 13.646,
+          "end": 13.846
+        },
+        {
+          "text": "a",
+          "start": 13.886,
+          "end": 13.926
+        },
+        {
+          "text": "dieci,",
+          "start": 13.986,
+          "end": 14.326
+        },
+        {
+          "text": "può",
+          "start": 14.546,
+          "end": 14.646
+        },
+        {
+          "text": "cambiare",
+          "start": 14.686,
+          "end": 14.986
+        },
+        {
+          "text": "di",
+          "start": 15.046,
+          "end": 15.106
+        },
+        {
+          "text": "dieci.",
+          "start": 15.146,
+          "end": 15.466
+        }
+      ]
+    },
+    {
+      "start": 16.506,
+      "end": 21.667,
+      "text": "Il meccanismo di Laplace estrae un rumore con ampiezza sensibilità diviso epsilon.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 16.506,
+          "end": 16.586
+        },
+        {
+          "text": "meccanismo",
+          "start": 16.606,
+          "end": 17.006
+        },
+        {
+          "text": "di",
+          "start": 17.047,
+          "end": 17.107
+        },
+        {
+          "text": "Laplace",
+          "start": 17.147,
+          "end": 17.667
+        },
+        {
+          "text": "estrae",
+          "start": 18.027,
+          "end": 18.347
+        },
+        {
+          "text": "un",
+          "start": 18.407,
+          "end": 18.487
+        },
+        {
+          "text": "rumore",
+          "start": 18.547,
+          "end": 18.907
+        },
+        {
+          "text": "con",
+          "start": 18.987,
+          "end": 19.107
+        },
+        {
+          "text": "ampiezza",
+          "start": 19.147,
+          "end": 19.607
+        },
+        {
+          "text": "sensibilità",
+          "start": 19.767,
+          "end": 20.487
+        },
+        {
+          "text": "diviso",
+          "start": 20.767,
+          "end": 21.107
+        },
+        {
+          "text": "epsilon.",
+          "start": 21.187,
+          "end": 21.667
+        }
+      ]
+    },
+    {
+      "start": 22.487,
+      "end": 25.468,
+      "text": "Per un conteggio con epsilon un mezzo, ampiezza due:",
+      "words": [
+        {
+          "text": "Per",
+          "start": 22.487,
+          "end": 22.587
+        },
+        {
+          "text": "un",
+          "start": 22.607,
+          "end": 22.667
+        },
+        {
+          "text": "conteggio",
+          "start": 22.707,
+          "end": 23.067
+        },
+        {
+          "text": "con",
+          "start": 23.127,
+          "end": 23.247
+        },
+        {
+          "text": "epsilon",
+          "start": 23.308,
+          "end": 23.748
+        },
+        {
+          "text": "un",
+          "start": 23.928,
+          "end": 23.988
+        },
+        {
+          "text": "mezzo,",
+          "start": 24.048,
+          "end": 24.428
+        },
+        {
+          "text": "ampiezza",
+          "start": 24.888,
+          "end": 25.248
+        },
+        {
+          "text": "due:",
+          "start": 25.308,
+          "end": 25.468
+        }
+      ]
+    },
+    {
+      "start": 26.168,
+      "end": 27.968,
+      "text": "la risposta quattro diventa magari",
+      "words": [
+        {
+          "text": "la",
+          "start": 26.168,
+          "end": 26.228
+        },
+        {
+          "text": "risposta",
+          "start": 26.268,
+          "end": 26.608
+        },
+        {
+          "text": "quattro",
+          "start": 26.668,
+          "end": 27.088
+        },
+        {
+          "text": "diventa",
+          "start": 27.288,
+          "end": 27.588
+        },
+        {
+          "text": "magari",
+          "start": 27.628,
+          "end": 27.968
+        }
+      ]
+    },
+    {
+      "start": 28.548,
+      "end": 29.068,
+      "text": "cinque e tre.",
+      "words": [
+        {
+          "text": "cinque",
+          "start": 28.548,
+          "end": 28.848
+        },
+        {
+          "text": "e",
+          "start": 28.868,
+          "end": 28.908
+        },
+        {
+          "text": "tre.",
+          "start": 28.928,
+          "end": 29.068
+        }
+      ]
+    },
+    {
+      "start": 30.069,
+      "end": 33.489,
+      "text": "In media il rumore è zero, quindi le statistiche restano buone.",
+      "words": [
+        {
+          "text": "In",
+          "start": 30.069,
+          "end": 30.149
+        },
+        {
+          "text": "media",
+          "start": 30.169,
+          "end": 30.409
+        },
+        {
+          "text": "il",
+          "start": 30.429,
+          "end": 30.489
+        },
+        {
+          "text": "rumore",
+          "start": 30.529,
+          "end": 30.849
+        },
+        {
+          "text": "è",
+          "start": 30.969,
+          "end": 31.009
+        },
+        {
+          "text": "zero,",
+          "start": 31.189,
+          "end": 31.509
+        },
+        {
+          "text": "quindi",
+          "start": 31.889,
+          "end": 32.069
+        },
+        {
+          "text": "le",
+          "start": 32.109,
+          "end": 32.169
+        },
+        {
+          "text": "statistiche",
+          "start": 32.209,
+          "end": 32.769
+        },
+        {
+          "text": "restano",
+          "start": 32.829,
+          "end": 33.109
+        },
+        {
+          "text": "buone.",
+          "start": 33.169,
+          "end": 33.489
+        }
+      ]
+    },
+    {
+      "start": 34.089,
+      "end": 36.31,
+      "text": "Con meno rumore di così la promessa cade.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 34.089,
+          "end": 34.229
+        },
+        {
+          "text": "meno",
+          "start": 34.309,
+          "end": 34.509
+        },
+        {
+          "text": "rumore",
+          "start": 34.569,
+          "end": 34.829
+        },
+        {
+          "text": "di",
+          "start": 34.849,
+          "end": 34.909
+        },
+        {
+          "text": "così",
+          "start": 34.969,
+          "end": 35.189
+        },
+        {
+          "text": "la",
+          "start": 35.569,
+          "end": 35.629
+        },
+        {
+          "text": "promessa",
+          "start": 35.649,
+          "end": 36.01
+        },
+        {
+          "text": "cade.",
+          "start": 36.05,
+          "end": 36.31
+        }
+      ]
+    },
+    {
+      "start": 36.95,
+      "end": 38.15,
+      "text": "E nota una cosa bellissima.",
+      "words": [
+        {
+          "text": "E",
+          "start": 36.95,
+          "end": 36.99
+        },
+        {
+          "text": "nota",
+          "start": 37.07,
+          "end": 37.23
+        },
+        {
+          "text": "una",
+          "start": 37.27,
+          "end": 37.35
+        },
+        {
+          "text": "cosa",
+          "start": 37.37,
+          "end": 37.53
+        },
+        {
+          "text": "bellissima.",
+          "start": 37.57,
+          "end": 38.15
+        }
+      ]
+    },
+    {
+      "start": 38.61,
+      "end": 41.09,
+      "text": "Il rumore non dipende da quante persone ci sono.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 38.61,
+          "end": 38.69
+        },
+        {
+          "text": "rumore",
+          "start": 38.73,
+          "end": 39.07
+        },
+        {
+          "text": "non",
+          "start": 39.17,
+          "end": 39.31
+        },
+        {
+          "text": "dipende",
+          "start": 39.39,
+          "end": 39.89
+        },
+        {
+          "text": "da",
+          "start": 39.95,
+          "end": 40.01
+        },
+        {
+          "text": "quante",
+          "start": 40.07,
+          "end": 40.31
+        },
+        {
+          "text": "persone",
+          "start": 40.33,
+          "end": 40.65
+        },
+        {
+          "text": "ci",
+          "start": 40.69,
+          "end": 40.77
+        },
+        {
+          "text": "sono.",
+          "start": 40.83,
+          "end": 41.09
+        }
+      ]
+    },
+    {
+      "start": 41.61,
+      "end": 45.791,
+      "text": "Su dieci pazienti è devastante, su un milione è invisibile.",
+      "words": [
+        {
+          "text": "Su",
+          "start": 41.61,
+          "end": 41.65
+        },
+        {
+          "text": "dieci",
+          "start": 41.71,
+          "end": 41.91
+        },
+        {
+          "text": "pazienti",
+          "start": 41.95,
+          "end": 42.391
+        },
+        {
+          "text": "è",
+          "start": 42.511,
+          "end": 42.551
+        },
+        {
+          "text": "devastante,",
+          "start": 42.571,
+          "end": 43.231
+        },
+        {
+          "text": "su",
+          "start": 43.651,
+          "end": 43.731
+        },
+        {
+          "text": "un",
+          "start": 43.851,
+          "end": 43.931
+        },
+        {
+          "text": "milione",
+          "start": 44.031,
+          "end": 44.691
+        },
+        {
+          "text": "è",
+          "start": 45.051,
+          "end": 45.091
+        },
+        {
+          "text": "invisibile.",
+          "start": 45.151,
+          "end": 45.791
+        }
+      ]
+    },
+    {
+      "start": 46.491,
+      "end": 48.752,
+      "text": "La privacy costa poco, se siamo in tanti.",
+      "words": [
+        {
+          "text": "La",
+          "start": 46.491,
+          "end": 46.571
+        },
+        {
+          "text": "privacy",
+          "start": 46.611,
+          "end": 47.011
+        },
+        {
+          "text": "costa",
+          "start": 47.051,
+          "end": 47.351
+        },
+        {
+          "text": "poco,",
+          "start": 47.391,
+          "end": 47.711
+        },
+        {
+          "text": "se",
+          "start": 48.011,
+          "end": 48.071
+        },
+        {
+          "text": "siamo",
+          "start": 48.111,
+          "end": 48.272
+        },
+        {
+          "text": "in",
+          "start": 48.312,
+          "end": 48.352
+        },
+        {
+          "text": "tanti.",
+          "start": 48.392,
+          "end": 48.752
+        }
+      ]
+    }
+  ]
+}

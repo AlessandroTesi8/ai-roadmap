@@ -1,0 +1,772 @@
+{
+  "duration": 53.15,
+  "segments": [
+    {
+      "start": 0.263,
+      "end": 2.384,
+      "text": "Perché avere tante colonne è un problema?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 0.263,
+          "end": 0.563
+        },
+        {
+          "text": "avere",
+          "start": 0.663,
+          "end": 0.903
+        },
+        {
+          "text": "tante",
+          "start": 0.983,
+          "end": 1.303
+        },
+        {
+          "text": "colonne",
+          "start": 1.363,
+          "end": 1.723
+        },
+        {
+          "text": "è",
+          "start": 1.763,
+          "end": 1.803
+        },
+        {
+          "text": "un",
+          "start": 1.803,
+          "end": 1.863
+        },
+        {
+          "text": "problema?",
+          "start": 1.883,
+          "end": 2.384
+        }
+      ]
+    },
+    {
+      "start": 2.864,
+      "end": 4.644,
+      "text": "Più informazione, dovrebbe essere meglio.",
+      "words": [
+        {
+          "text": "Più",
+          "start": 2.864,
+          "end": 2.964
+        },
+        {
+          "text": "informazione,",
+          "start": 3.004,
+          "end": 3.584
+        },
+        {
+          "text": "dovrebbe",
+          "start": 3.804,
+          "end": 4.084
+        },
+        {
+          "text": "essere",
+          "start": 4.124,
+          "end": 4.344
+        },
+        {
+          "text": "meglio.",
+          "start": 4.384,
+          "end": 4.644
+        }
+      ]
+    },
+    {
+      "start": 5.764,
+      "end": 8.824,
+      "text": "Immagina cento punti su un segmento: sono vicini.",
+      "words": [
+        {
+          "text": "Immagina",
+          "start": 5.764,
+          "end": 6.164
+        },
+        {
+          "text": "cento",
+          "start": 6.504,
+          "end": 6.904
+        },
+        {
+          "text": "punti",
+          "start": 6.984,
+          "end": 7.284
+        },
+        {
+          "text": "su",
+          "start": 7.344,
+          "end": 7.404
+        },
+        {
+          "text": "un",
+          "start": 7.444,
+          "end": 7.504
+        },
+        {
+          "text": "segmento:",
+          "start": 7.544,
+          "end": 8.004
+        },
+        {
+          "text": "sono",
+          "start": 8.344,
+          "end": 8.504
+        },
+        {
+          "text": "vicini.",
+          "start": 8.524,
+          "end": 8.824
+        }
+      ]
+    },
+    {
+      "start": 9.504,
+      "end": 12.285,
+      "text": "Gli stessi cento punti in un cubo sono sparsi.",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 9.504,
+          "end": 9.644
+        },
+        {
+          "text": "stessi",
+          "start": 9.704,
+          "end": 10.084
+        },
+        {
+          "text": "cento",
+          "start": 10.165,
+          "end": 10.485
+        },
+        {
+          "text": "punti",
+          "start": 10.525,
+          "end": 10.865
+        },
+        {
+          "text": "in",
+          "start": 10.905,
+          "end": 10.965
+        },
+        {
+          "text": "un",
+          "start": 10.985,
+          "end": 11.065
+        },
+        {
+          "text": "cubo",
+          "start": 11.125,
+          "end": 11.405
+        },
+        {
+          "text": "sono",
+          "start": 11.705,
+          "end": 11.865
+        },
+        {
+          "text": "sparsi.",
+          "start": 11.885,
+          "end": 12.285
+        }
+      ]
+    },
+    {
+      "start": 12.765,
+      "end": 14.605,
+      "text": "In dieci dimensioni sono soli.",
+      "words": [
+        {
+          "text": "In",
+          "start": 12.765,
+          "end": 12.845
+        },
+        {
+          "text": "dieci",
+          "start": 12.925,
+          "end": 13.305
+        },
+        {
+          "text": "dimensioni",
+          "start": 13.345,
+          "end": 13.985
+        },
+        {
+          "text": "sono",
+          "start": 14.205,
+          "end": 14.345
+        },
+        {
+          "text": "soli.",
+          "start": 14.385,
+          "end": 14.605
+        }
+      ]
+    },
+    {
+      "start": 15.585,
+      "end": 19.026,
+      "text": "Un conto: se i dati riempiono in modo uniforme un quadrato,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 15.585,
+          "end": 15.685
+        },
+        {
+          "text": "conto:",
+          "start": 15.725,
+          "end": 16.025
+        },
+        {
+          "text": "se",
+          "start": 16.625,
+          "end": 16.685
+        },
+        {
+          "text": "i",
+          "start": 16.745,
+          "end": 16.785
+        },
+        {
+          "text": "dati",
+          "start": 16.785,
+          "end": 16.985
+        },
+        {
+          "text": "riempiono",
+          "start": 17.025,
+          "end": 17.425
+        },
+        {
+          "text": "in",
+          "start": 17.565,
+          "end": 17.625
+        },
+        {
+          "text": "modo",
+          "start": 17.665,
+          "end": 17.846
+        },
+        {
+          "text": "uniforme",
+          "start": 17.926,
+          "end": 18.386
+        },
+        {
+          "text": "un",
+          "start": 18.466,
+          "end": 18.526
+        },
+        {
+          "text": "quadrato,",
+          "start": 18.566,
+          "end": 19.026
+        }
+      ]
+    },
+    {
+      "start": 19.466,
+      "end": 22.846,
+      "text": "per prenderne il dieci per cento ti serve un quadratino con il lato di zero",
+      "words": [
+        {
+          "text": "per",
+          "start": 19.466,
+          "end": 19.586
+        },
+        {
+          "text": "prenderne",
+          "start": 19.626,
+          "end": 20.026
+        },
+        {
+          "text": "il",
+          "start": 20.066,
+          "end": 20.126
+        },
+        {
+          "text": "dieci",
+          "start": 20.146,
+          "end": 20.366
+        },
+        {
+          "text": "per",
+          "start": 20.406,
+          "end": 20.506
+        },
+        {
+          "text": "cento",
+          "start": 20.566,
+          "end": 20.866
+        },
+        {
+          "text": "ti",
+          "start": 20.906,
+          "end": 20.966
+        },
+        {
+          "text": "serve",
+          "start": 20.986,
+          "end": 21.206
+        },
+        {
+          "text": "un",
+          "start": 21.226,
+          "end": 21.286
+        },
+        {
+          "text": "quadratino",
+          "start": 21.326,
+          "end": 21.906
+        },
+        {
+          "text": "con",
+          "start": 21.946,
+          "end": 22.066
+        },
+        {
+          "text": "il",
+          "start": 22.106,
+          "end": 22.166
+        },
+        {
+          "text": "lato",
+          "start": 22.206,
+          "end": 22.406
+        },
+        {
+          "text": "di",
+          "start": 22.446,
+          "end": 22.526
+        },
+        {
+          "text": "zero",
+          "start": 22.646,
+          "end": 22.846
+        }
+      ]
+    },
+    {
+      "start": 22.906,
+      "end": 23.806,
+      "text": "virgola trentadue.",
+      "words": [
+        {
+          "text": "virgola",
+          "start": 22.906,
+          "end": 23.226
+        },
+        {
+          "text": "trentadue.",
+          "start": 23.286,
+          "end": 23.806
+        }
+      ]
+    },
+    {
+      "start": 24.486,
+      "end": 28.527,
+      "text": "In dieci dimensioni il lato diventa zero virgola settantanove.",
+      "words": [
+        {
+          "text": "In",
+          "start": 24.486,
+          "end": 24.586
+        },
+        {
+          "text": "dieci",
+          "start": 24.666,
+          "end": 24.986
+        },
+        {
+          "text": "dimensioni",
+          "start": 25.006,
+          "end": 25.566
+        },
+        {
+          "text": "il",
+          "start": 25.727,
+          "end": 25.807
+        },
+        {
+          "text": "lato",
+          "start": 25.847,
+          "end": 26.067
+        },
+        {
+          "text": "diventa",
+          "start": 26.107,
+          "end": 26.487
+        },
+        {
+          "text": "zero",
+          "start": 26.607,
+          "end": 26.807
+        },
+        {
+          "text": "virgola",
+          "start": 26.847,
+          "end": 27.147
+        },
+        {
+          "text": "settantanove.",
+          "start": 27.187,
+          "end": 28.527
+        }
+      ]
+    },
+    {
+      "start": 28.567,
+      "end": 31.427,
+      "text": "Quello non è più un vicinato, è quasi tutto lo spazio.",
+      "words": [
+        {
+          "text": "Quello",
+          "start": 28.567,
+          "end": 28.807
+        },
+        {
+          "text": "non",
+          "start": 28.847,
+          "end": 28.947
+        },
+        {
+          "text": "è",
+          "start": 28.987,
+          "end": 29.027
+        },
+        {
+          "text": "più",
+          "start": 29.047,
+          "end": 29.147
+        },
+        {
+          "text": "un",
+          "start": 29.187,
+          "end": 29.247
+        },
+        {
+          "text": "vicinato,",
+          "start": 29.287,
+          "end": 29.727
+        },
+        {
+          "text": "è",
+          "start": 30.027,
+          "end": 30.067
+        },
+        {
+          "text": "quasi",
+          "start": 30.227,
+          "end": 30.567
+        },
+        {
+          "text": "tutto",
+          "start": 30.667,
+          "end": 30.927
+        },
+        {
+          "text": "lo",
+          "start": 30.967,
+          "end": 31.007
+        },
+        {
+          "text": "spazio.",
+          "start": 31.047,
+          "end": 31.427
+        }
+      ]
+    },
+    {
+      "start": 32.527,
+      "end": 34.808,
+      "text": "Le stime hanno bisogno di molti più esempi.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 32.527,
+          "end": 32.587
+        },
+        {
+          "text": "stime",
+          "start": 32.647,
+          "end": 32.967
+        },
+        {
+          "text": "hanno",
+          "start": 33.107,
+          "end": 33.307
+        },
+        {
+          "text": "bisogno",
+          "start": 33.348,
+          "end": 33.668
+        },
+        {
+          "text": "di",
+          "start": 33.728,
+          "end": 33.808
+        },
+        {
+          "text": "molti",
+          "start": 33.928,
+          "end": 34.248
+        },
+        {
+          "text": "più",
+          "start": 34.288,
+          "end": 34.388
+        },
+        {
+          "text": "esempi.",
+          "start": 34.448,
+          "end": 34.808
+        }
+      ]
+    },
+    {
+      "start": 35.508,
+      "end": 38.848,
+      "text": "E le distanze si concentrano: tutti sono lontani uguale,",
+      "words": [
+        {
+          "text": "E",
+          "start": 35.508,
+          "end": 35.548
+        },
+        {
+          "text": "le",
+          "start": 35.588,
+          "end": 35.668
+        },
+        {
+          "text": "distanze",
+          "start": 35.688,
+          "end": 36.148
+        },
+        {
+          "text": "si",
+          "start": 36.308,
+          "end": 36.388
+        },
+        {
+          "text": "concentrano:",
+          "start": 36.428,
+          "end": 36.968
+        },
+        {
+          "text": "tutti",
+          "start": 37.508,
+          "end": 37.868
+        },
+        {
+          "text": "sono",
+          "start": 37.948,
+          "end": 38.108
+        },
+        {
+          "text": "lontani",
+          "start": 38.168,
+          "end": 38.468
+        },
+        {
+          "text": "uguale,",
+          "start": 38.528,
+          "end": 38.848
+        }
+      ]
+    },
+    {
+      "start": 39.308,
+      "end": 40.948,
+      "text": "e la parola vicino perde senso.",
+      "words": [
+        {
+          "text": "e",
+          "start": 39.308,
+          "end": 39.348
+        },
+        {
+          "text": "la",
+          "start": 39.388,
+          "end": 39.448
+        },
+        {
+          "text": "parola",
+          "start": 39.468,
+          "end": 39.708
+        },
+        {
+          "text": "vicino",
+          "start": 39.748,
+          "end": 40.148
+        },
+        {
+          "text": "perde",
+          "start": 40.348,
+          "end": 40.568
+        },
+        {
+          "text": "senso.",
+          "start": 40.608,
+          "end": 40.948
+        }
+      ]
+    },
+    {
+      "start": 42.189,
+      "end": 44.589,
+      "text": "Ridurre le dimensioni aiuta tutto questo.",
+      "words": [
+        {
+          "text": "Ridurre",
+          "start": 42.189,
+          "end": 42.509
+        },
+        {
+          "text": "le",
+          "start": 42.549,
+          "end": 42.609
+        },
+        {
+          "text": "dimensioni",
+          "start": 42.629,
+          "end": 43.249
+        },
+        {
+          "text": "aiuta",
+          "start": 43.449,
+          "end": 43.789
+        },
+        {
+          "text": "tutto",
+          "start": 43.909,
+          "end": 44.209
+        },
+        {
+          "text": "questo.",
+          "start": 44.249,
+          "end": 44.589
+        }
+      ]
+    },
+    {
+      "start": 45.049,
+      "end": 51.19,
+      "text": "Però con una cautela che il corso sottolinea: una rappresentazione compatta può cancellare proprio il",
+      "words": [
+        {
+          "text": "Però",
+          "start": 45.049,
+          "end": 45.209
+        },
+        {
+          "text": "con",
+          "start": 45.309,
+          "end": 45.429
+        },
+        {
+          "text": "una",
+          "start": 45.449,
+          "end": 45.569
+        },
+        {
+          "text": "cautela",
+          "start": 45.629,
+          "end": 46.069
+        },
+        {
+          "text": "che",
+          "start": 46.109,
+          "end": 46.189
+        },
+        {
+          "text": "il",
+          "start": 46.249,
+          "end": 46.329
+        },
+        {
+          "text": "corso",
+          "start": 46.369,
+          "end": 46.629
+        },
+        {
+          "text": "sottolinea:",
+          "start": 46.689,
+          "end": 47.209
+        },
+        {
+          "text": "una",
+          "start": 47.689,
+          "end": 47.809
+        },
+        {
+          "text": "rappresentazione",
+          "start": 47.869,
+          "end": 48.689
+        },
+        {
+          "text": "compatta",
+          "start": 48.769,
+          "end": 49.43
+        },
+        {
+          "text": "può",
+          "start": 49.69,
+          "end": 49.81
+        },
+        {
+          "text": "cancellare",
+          "start": 49.89,
+          "end": 50.47
+        },
+        {
+          "text": "proprio",
+          "start": 50.61,
+          "end": 51.07
+        },
+        {
+          "text": "il",
+          "start": 51.13,
+          "end": 51.19
+        }
+      ]
+    },
+    {
+      "start": 51.23,
+      "end": 52.65,
+      "text": "gruppo piccolo che ti interessava.",
+      "words": [
+        {
+          "text": "gruppo",
+          "start": 51.23,
+          "end": 51.51
+        },
+        {
+          "text": "piccolo",
+          "start": 51.57,
+          "end": 51.91
+        },
+        {
+          "text": "che",
+          "start": 51.95,
+          "end": 52.03
+        },
+        {
+          "text": "ti",
+          "start": 52.07,
+          "end": 52.13
+        },
+        {
+          "text": "interessava.",
+          "start": 52.17,
+          "end": 52.65
+        }
+      ]
+    }
+  ]
+}

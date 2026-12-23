@@ -1,0 +1,696 @@
+{
+  "duration": 48.527,
+  "segments": [
+    {
+      "start": 0.12,
+      "end": 3.8,
+      "text": "Un clustering è un insieme di cluster, e può avere forme diverse.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.12,
+          "end": 0.2
+        },
+        {
+          "text": "clustering",
+          "start": 0.24,
+          "end": 0.82
+        },
+        {
+          "text": "è",
+          "start": 1.06,
+          "end": 1.1
+        },
+        {
+          "text": "un",
+          "start": 1.16,
+          "end": 1.24
+        },
+        {
+          "text": "insieme",
+          "start": 1.28,
+          "end": 1.64
+        },
+        {
+          "text": "di",
+          "start": 1.66,
+          "end": 1.74
+        },
+        {
+          "text": "cluster,",
+          "start": 1.78,
+          "end": 2.3
+        },
+        {
+          "text": "e",
+          "start": 2.66,
+          "end": 2.7
+        },
+        {
+          "text": "può",
+          "start": 2.74,
+          "end": 2.84
+        },
+        {
+          "text": "avere",
+          "start": 2.88,
+          "end": 3.06
+        },
+        {
+          "text": "forme",
+          "start": 3.14,
+          "end": 3.36
+        },
+        {
+          "text": "diverse.",
+          "start": 3.4,
+          "end": 3.8
+        }
+      ]
+    },
+    {
+      "start": 4.381,
+      "end": 8.501,
+      "text": "Partizionale: ogni oggetto in un gruppo solo, come gli studenti nelle classi.",
+      "words": [
+        {
+          "text": "Partizionale:",
+          "start": 4.381,
+          "end": 5.041
+        },
+        {
+          "text": "ogni",
+          "start": 5.421,
+          "end": 5.581
+        },
+        {
+          "text": "oggetto",
+          "start": 5.621,
+          "end": 6.021
+        },
+        {
+          "text": "in",
+          "start": 6.081,
+          "end": 6.161
+        },
+        {
+          "text": "un",
+          "start": 6.181,
+          "end": 6.241
+        },
+        {
+          "text": "gruppo",
+          "start": 6.261,
+          "end": 6.521
+        },
+        {
+          "text": "solo,",
+          "start": 6.581,
+          "end": 6.821
+        },
+        {
+          "text": "come",
+          "start": 7.161,
+          "end": 7.301
+        },
+        {
+          "text": "gli",
+          "start": 7.341,
+          "end": 7.461
+        },
+        {
+          "text": "studenti",
+          "start": 7.501,
+          "end": 7.861
+        },
+        {
+          "text": "nelle",
+          "start": 7.901,
+          "end": 8.081
+        },
+        {
+          "text": "classi.",
+          "start": 8.101,
+          "end": 8.501
+        }
+      ]
+    },
+    {
+      "start": 9.221,
+      "end": 14.362,
+      "text": "Gerarchico: gruppi dentro gruppi, come specie, generi e famiglie degli animali.",
+      "words": [
+        {
+          "text": "Gerarchico:",
+          "start": 9.221,
+          "end": 9.781
+        },
+        {
+          "text": "gruppi",
+          "start": 10.221,
+          "end": 10.641
+        },
+        {
+          "text": "dentro",
+          "start": 10.801,
+          "end": 11.082
+        },
+        {
+          "text": "gruppi,",
+          "start": 11.142,
+          "end": 11.522
+        },
+        {
+          "text": "come",
+          "start": 11.762,
+          "end": 11.922
+        },
+        {
+          "text": "specie,",
+          "start": 12.082,
+          "end": 12.522
+        },
+        {
+          "text": "generi",
+          "start": 12.782,
+          "end": 13.182
+        },
+        {
+          "text": "e",
+          "start": 13.362,
+          "end": 13.402
+        },
+        {
+          "text": "famiglie",
+          "start": 13.462,
+          "end": 13.782
+        },
+        {
+          "text": "degli",
+          "start": 13.822,
+          "end": 13.962
+        },
+        {
+          "text": "animali.",
+          "start": 13.982,
+          "end": 14.362
+        }
+      ]
+    },
+    {
+      "start": 15.182,
+      "end": 19.483,
+      "text": "Un clustering gerarchico contiene tante partizioni: basta tagliare l'albero a un'altezza.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 15.182,
+          "end": 15.282
+        },
+        {
+          "text": "clustering",
+          "start": 15.302,
+          "end": 15.742
+        },
+        {
+          "text": "gerarchico",
+          "start": 15.762,
+          "end": 16.282
+        },
+        {
+          "text": "contiene",
+          "start": 16.322,
+          "end": 16.702
+        },
+        {
+          "text": "tante",
+          "start": 16.762,
+          "end": 17.002
+        },
+        {
+          "text": "partizioni:",
+          "start": 17.022,
+          "end": 17.602
+        },
+        {
+          "text": "basta",
+          "start": 17.903,
+          "end": 18.143
+        },
+        {
+          "text": "tagliare",
+          "start": 18.203,
+          "end": 18.523
+        },
+        {
+          "text": "l'albero",
+          "start": 18.563,
+          "end": 18.883
+        },
+        {
+          "text": "a",
+          "start": 18.923,
+          "end": 18.963
+        },
+        {
+          "text": "un'altezza.",
+          "start": 18.983,
+          "end": 19.483
+        }
+      ]
+    },
+    {
+      "start": 20.263,
+      "end": 21.703,
+      "text": "Poi ci sono distinzioni più fini.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 20.263,
+          "end": 20.403
+        },
+        {
+          "text": "ci",
+          "start": 20.463,
+          "end": 20.543
+        },
+        {
+          "text": "sono",
+          "start": 20.583,
+          "end": 20.743
+        },
+        {
+          "text": "distinzioni",
+          "start": 20.783,
+          "end": 21.223
+        },
+        {
+          "text": "più",
+          "start": 21.283,
+          "end": 21.363
+        },
+        {
+          "text": "fini.",
+          "start": 21.443,
+          "end": 21.703
+        }
+      ]
+    },
+    {
+      "start": 22.223,
+      "end": 26.424,
+      "text": "Un film può essere commedia e romantico, quindi cluster non esclusivi.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 22.223,
+          "end": 22.303
+        },
+        {
+          "text": "film",
+          "start": 22.343,
+          "end": 22.563
+        },
+        {
+          "text": "può",
+          "start": 22.723,
+          "end": 22.823
+        },
+        {
+          "text": "essere",
+          "start": 22.883,
+          "end": 23.163
+        },
+        {
+          "text": "commedia",
+          "start": 23.243,
+          "end": 23.763
+        },
+        {
+          "text": "e",
+          "start": 23.943,
+          "end": 23.983
+        },
+        {
+          "text": "romantico,",
+          "start": 24.083,
+          "end": 24.684
+        },
+        {
+          "text": "quindi",
+          "start": 25.024,
+          "end": 25.224
+        },
+        {
+          "text": "cluster",
+          "start": 25.284,
+          "end": 25.684
+        },
+        {
+          "text": "non",
+          "start": 25.764,
+          "end": 25.904
+        },
+        {
+          "text": "esclusivi.",
+          "start": 25.944,
+          "end": 26.424
+        }
+      ]
+    },
+    {
+      "start": 27.084,
+      "end": 30.444,
+      "text": "Nel fuzzy ogni punto appartiene a tutti, con un peso:",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 27.084,
+          "end": 27.204
+        },
+        {
+          "text": "fuzzy",
+          "start": 27.264,
+          "end": 27.644
+        },
+        {
+          "text": "ogni",
+          "start": 27.904,
+          "end": 28.164
+        },
+        {
+          "text": "punto",
+          "start": 28.224,
+          "end": 28.544
+        },
+        {
+          "text": "appartiene",
+          "start": 28.604,
+          "end": 29.064
+        },
+        {
+          "text": "a",
+          "start": 29.104,
+          "end": 29.144
+        },
+        {
+          "text": "tutti,",
+          "start": 29.244,
+          "end": 29.624
+        },
+        {
+          "text": "con",
+          "start": 29.844,
+          "end": 29.984
+        },
+        {
+          "text": "un",
+          "start": 30.004,
+          "end": 30.084
+        },
+        {
+          "text": "peso:",
+          "start": 30.144,
+          "end": 30.444
+        }
+      ]
+    },
+    {
+      "start": 30.884,
+      "end": 32.425,
+      "text": "settanta per cento qui, trenta là.",
+      "words": [
+        {
+          "text": "settanta",
+          "start": 30.884,
+          "end": 31.265
+        },
+        {
+          "text": "per",
+          "start": 31.305,
+          "end": 31.405
+        },
+        {
+          "text": "cento",
+          "start": 31.445,
+          "end": 31.685
+        },
+        {
+          "text": "qui,",
+          "start": 31.745,
+          "end": 31.865
+        },
+        {
+          "text": "trenta",
+          "start": 32.045,
+          "end": 32.325
+        },
+        {
+          "text": "là.",
+          "start": 32.365,
+          "end": 32.425
+        }
+      ]
+    },
+    {
+      "start": 33.285,
+      "end": 37.845,
+      "text": "Attento: i pesi sommano a uno, quindi non serve per chi appartiene davvero a più",
+      "words": [
+        {
+          "text": "Attento:",
+          "start": 33.285,
+          "end": 33.665
+        },
+        {
+          "text": "i",
+          "start": 33.905,
+          "end": 33.945
+        },
+        {
+          "text": "pesi",
+          "start": 33.965,
+          "end": 34.165
+        },
+        {
+          "text": "sommano",
+          "start": 34.265,
+          "end": 34.605
+        },
+        {
+          "text": "a",
+          "start": 34.665,
+          "end": 34.705
+        },
+        {
+          "text": "uno,",
+          "start": 34.805,
+          "end": 34.985
+        },
+        {
+          "text": "quindi",
+          "start": 35.205,
+          "end": 35.405
+        },
+        {
+          "text": "non",
+          "start": 35.465,
+          "end": 35.625
+        },
+        {
+          "text": "serve",
+          "start": 35.725,
+          "end": 36.105
+        },
+        {
+          "text": "per",
+          "start": 36.325,
+          "end": 36.445
+        },
+        {
+          "text": "chi",
+          "start": 36.485,
+          "end": 36.545
+        },
+        {
+          "text": "appartiene",
+          "start": 36.585,
+          "end": 36.985
+        },
+        {
+          "text": "davvero",
+          "start": 37.065,
+          "end": 37.545
+        },
+        {
+          "text": "a",
+          "start": 37.665,
+          "end": 37.705
+        },
+        {
+          "text": "più",
+          "start": 37.745,
+          "end": 37.845
+        }
+      ]
+    },
+    {
+      "start": 37.885,
+      "end": 38.226,
+      "text": "gruppi.",
+      "words": [
+        {
+          "text": "gruppi.",
+          "start": 37.885,
+          "end": 38.226
+        }
+      ]
+    },
+    {
+      "start": 39.046,
+      "end": 41.526,
+      "text": "Parziale vuol dire che posso lasciare fuori il rumore.",
+      "words": [
+        {
+          "text": "Parziale",
+          "start": 39.046,
+          "end": 39.626
+        },
+        {
+          "text": "vuol",
+          "start": 39.766,
+          "end": 39.906
+        },
+        {
+          "text": "dire",
+          "start": 39.946,
+          "end": 40.086
+        },
+        {
+          "text": "che",
+          "start": 40.126,
+          "end": 40.206
+        },
+        {
+          "text": "posso",
+          "start": 40.246,
+          "end": 40.486
+        },
+        {
+          "text": "lasciare",
+          "start": 40.526,
+          "end": 40.806
+        },
+        {
+          "text": "fuori",
+          "start": 40.846,
+          "end": 41.066
+        },
+        {
+          "text": "il",
+          "start": 41.086,
+          "end": 41.146
+        },
+        {
+          "text": "rumore.",
+          "start": 41.186,
+          "end": 41.526
+        }
+      ]
+    },
+    {
+      "start": 42.126,
+      "end": 43.046,
+      "text": "Lo farà DBSCAN.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 42.126,
+          "end": 42.186
+        },
+        {
+          "text": "farà",
+          "start": 42.226,
+          "end": 42.386
+        },
+        {
+          "text": "DBSCAN.",
+          "start": 42.506,
+          "end": 43.046
+        }
+      ]
+    },
+    {
+      "start": 43.666,
+      "end": 48.027,
+      "text": "Ed eterogeneo significa cluster molto diversi fra loro, che è il caso difficile.",
+      "words": [
+        {
+          "text": "Ed",
+          "start": 43.666,
+          "end": 43.766
+        },
+        {
+          "text": "eterogeneo",
+          "start": 43.806,
+          "end": 44.426
+        },
+        {
+          "text": "significa",
+          "start": 44.546,
+          "end": 44.987
+        },
+        {
+          "text": "cluster",
+          "start": 45.087,
+          "end": 45.507
+        },
+        {
+          "text": "molto",
+          "start": 45.627,
+          "end": 45.907
+        },
+        {
+          "text": "diversi",
+          "start": 45.947,
+          "end": 46.267
+        },
+        {
+          "text": "fra",
+          "start": 46.307,
+          "end": 46.407
+        },
+        {
+          "text": "loro,",
+          "start": 46.487,
+          "end": 46.687
+        },
+        {
+          "text": "che",
+          "start": 47.067,
+          "end": 47.147
+        },
+        {
+          "text": "è",
+          "start": 47.187,
+          "end": 47.227
+        },
+        {
+          "text": "il",
+          "start": 47.267,
+          "end": 47.327
+        },
+        {
+          "text": "caso",
+          "start": 47.367,
+          "end": 47.547
+        },
+        {
+          "text": "difficile.",
+          "start": 47.587,
+          "end": 48.027
+        }
+      ]
+    }
+  ]
+}

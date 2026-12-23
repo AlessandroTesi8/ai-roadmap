@@ -1,0 +1,468 @@
+{
+  "duration": 34.918,
+  "segments": [
+    {
+      "start": 0.829,
+      "end": 2.469,
+      "text": "Tre modi di creare diversità.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 0.829,
+          "end": 0.989
+        },
+        {
+          "text": "modi",
+          "start": 1.129,
+          "end": 1.389
+        },
+        {
+          "text": "di",
+          "start": 1.509,
+          "end": 1.589
+        },
+        {
+          "text": "creare",
+          "start": 1.629,
+          "end": 1.949
+        },
+        {
+          "text": "diversità.",
+          "start": 2.009,
+          "end": 2.469
+        }
+      ]
+    },
+    {
+      "start": 3.47,
+      "end": 7.371,
+      "text": "Il boosting è l'unico in fila: ogni modello aspetta il precedente.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 3.47,
+          "end": 3.57
+        },
+        {
+          "text": "boosting",
+          "start": 3.63,
+          "end": 4.01
+        },
+        {
+          "text": "è",
+          "start": 4.15,
+          "end": 4.19
+        },
+        {
+          "text": "l'unico",
+          "start": 4.29,
+          "end": 4.61
+        },
+        {
+          "text": "in",
+          "start": 4.69,
+          "end": 4.77
+        },
+        {
+          "text": "fila:",
+          "start": 4.83,
+          "end": 5.11
+        },
+        {
+          "text": "ogni",
+          "start": 5.55,
+          "end": 5.73
+        },
+        {
+          "text": "modello",
+          "start": 5.77,
+          "end": 6.19
+        },
+        {
+          "text": "aspetta",
+          "start": 6.33,
+          "end": 6.671
+        },
+        {
+          "text": "il",
+          "start": 6.711,
+          "end": 6.771
+        },
+        {
+          "text": "precedente.",
+          "start": 6.791,
+          "end": 7.371
+        }
+      ]
+    },
+    {
+      "start": 7.911,
+      "end": 12.752,
+      "text": "Bagging e foreste calmano la varianza, il boosting corregge soprattutto il bias.",
+      "words": [
+        {
+          "text": "Bagging",
+          "start": 7.911,
+          "end": 8.291
+        },
+        {
+          "text": "e",
+          "start": 8.351,
+          "end": 8.391
+        },
+        {
+          "text": "foreste",
+          "start": 8.451,
+          "end": 8.871
+        },
+        {
+          "text": "calmano",
+          "start": 9.011,
+          "end": 9.351
+        },
+        {
+          "text": "la",
+          "start": 9.411,
+          "end": 9.471
+        },
+        {
+          "text": "varianza,",
+          "start": 9.491,
+          "end": 10.031
+        },
+        {
+          "text": "il",
+          "start": 10.472,
+          "end": 10.572
+        },
+        {
+          "text": "boosting",
+          "start": 10.652,
+          "end": 11.092
+        },
+        {
+          "text": "corregge",
+          "start": 11.232,
+          "end": 11.632
+        },
+        {
+          "text": "soprattutto",
+          "start": 11.692,
+          "end": 12.212
+        },
+        {
+          "text": "il",
+          "start": 12.252,
+          "end": 12.312
+        },
+        {
+          "text": "bias.",
+          "start": 12.352,
+          "end": 12.752
+        }
+      ]
+    },
+    {
+      "start": 13.712,
+      "end": 16.393,
+      "text": "E il boosting ha un nemico: il rumore.",
+      "words": [
+        {
+          "text": "E",
+          "start": 13.712,
+          "end": 13.752
+        },
+        {
+          "text": "il",
+          "start": 13.852,
+          "end": 13.933
+        },
+        {
+          "text": "boosting",
+          "start": 13.993,
+          "end": 14.373
+        },
+        {
+          "text": "ha",
+          "start": 14.433,
+          "end": 14.493
+        },
+        {
+          "text": "un",
+          "start": 14.573,
+          "end": 14.673
+        },
+        {
+          "text": "nemico:",
+          "start": 14.733,
+          "end": 15.193
+        },
+        {
+          "text": "il",
+          "start": 15.653,
+          "end": 15.773
+        },
+        {
+          "text": "rumore.",
+          "start": 15.933,
+          "end": 16.393
+        }
+      ]
+    },
+    {
+      "start": 17.213,
+      "end": 20.474,
+      "text": "Un'etichetta sbagliata è un errore che non si riesce a correggere,",
+      "words": [
+        {
+          "text": "Un'etichetta",
+          "start": 17.213,
+          "end": 17.654
+        },
+        {
+          "text": "sbagliata",
+          "start": 17.694,
+          "end": 18.214
+        },
+        {
+          "text": "è",
+          "start": 18.414,
+          "end": 18.454
+        },
+        {
+          "text": "un",
+          "start": 18.554,
+          "end": 18.634
+        },
+        {
+          "text": "errore",
+          "start": 18.654,
+          "end": 18.914
+        },
+        {
+          "text": "che",
+          "start": 18.974,
+          "end": 19.074
+        },
+        {
+          "text": "non",
+          "start": 19.154,
+          "end": 19.294
+        },
+        {
+          "text": "si",
+          "start": 19.354,
+          "end": 19.434
+        },
+        {
+          "text": "riesce",
+          "start": 19.494,
+          "end": 19.814
+        },
+        {
+          "text": "a",
+          "start": 19.854,
+          "end": 19.894
+        },
+        {
+          "text": "correggere,",
+          "start": 19.934,
+          "end": 20.474
+        }
+      ]
+    },
+    {
+      "start": 20.914,
+      "end": 23.295,
+      "text": "e il suo peso cresce, cresce, cresce.",
+      "words": [
+        {
+          "text": "e",
+          "start": 20.914,
+          "end": 20.954
+        },
+        {
+          "text": "il",
+          "start": 20.994,
+          "end": 21.054
+        },
+        {
+          "text": "suo",
+          "start": 21.094,
+          "end": 21.214
+        },
+        {
+          "text": "peso",
+          "start": 21.254,
+          "end": 21.475
+        },
+        {
+          "text": "cresce,",
+          "start": 21.535,
+          "end": 22.155
+        },
+        {
+          "text": "cresce,",
+          "start": 22.275,
+          "end": 22.795
+        },
+        {
+          "text": "cresce.",
+          "start": 22.875,
+          "end": 23.295
+        }
+      ]
+    },
+    {
+      "start": 24.175,
+      "end": 27.916,
+      "text": "Il prezzo di tutti è la chiarezza: cinquecento alberi non si leggono.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 24.175,
+          "end": 24.255
+        },
+        {
+          "text": "prezzo",
+          "start": 24.295,
+          "end": 24.575
+        },
+        {
+          "text": "di",
+          "start": 24.615,
+          "end": 24.695
+        },
+        {
+          "text": "tutti",
+          "start": 24.735,
+          "end": 25.075
+        },
+        {
+          "text": "è",
+          "start": 25.196,
+          "end": 25.236
+        },
+        {
+          "text": "la",
+          "start": 25.296,
+          "end": 25.356
+        },
+        {
+          "text": "chiarezza:",
+          "start": 25.396,
+          "end": 25.856
+        },
+        {
+          "text": "cinquecento",
+          "start": 26.336,
+          "end": 26.876
+        },
+        {
+          "text": "alberi",
+          "start": 26.916,
+          "end": 27.176
+        },
+        {
+          "text": "non",
+          "start": 27.236,
+          "end": 27.356
+        },
+        {
+          "text": "si",
+          "start": 27.416,
+          "end": 27.496
+        },
+        {
+          "text": "leggono.",
+          "start": 27.536,
+          "end": 27.916
+        }
+      ]
+    },
+    {
+      "start": 28.917,
+      "end": 33.018,
+      "text": "Nella prossima lezione arriva il modello meno leggibile, e più famoso:",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 28.917,
+          "end": 29.097
+        },
+        {
+          "text": "prossima",
+          "start": 29.117,
+          "end": 29.437
+        },
+        {
+          "text": "lezione",
+          "start": 29.497,
+          "end": 29.877
+        },
+        {
+          "text": "arriva",
+          "start": 29.997,
+          "end": 30.237
+        },
+        {
+          "text": "il",
+          "start": 30.277,
+          "end": 30.337
+        },
+        {
+          "text": "modello",
+          "start": 30.357,
+          "end": 30.717
+        },
+        {
+          "text": "meno",
+          "start": 30.917,
+          "end": 31.197
+        },
+        {
+          "text": "leggibile,",
+          "start": 31.237,
+          "end": 31.737
+        },
+        {
+          "text": "e",
+          "start": 32.117,
+          "end": 32.157
+        },
+        {
+          "text": "più",
+          "start": 32.317,
+          "end": 32.477
+        },
+        {
+          "text": "famoso:",
+          "start": 32.577,
+          "end": 33.018
+        }
+      ]
+    },
+    {
+      "start": 33.618,
+      "end": 34.418,
+      "text": "le reti neurali.",
+      "words": [
+        {
+          "text": "le",
+          "start": 33.618,
+          "end": 33.678
+        },
+        {
+          "text": "reti",
+          "start": 33.738,
+          "end": 33.938
+        },
+        {
+          "text": "neurali.",
+          "start": 33.998,
+          "end": 34.418
+        }
+      ]
+    }
+  ]
+}

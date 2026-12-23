@@ -1,0 +1,597 @@
+{
+  "duration": 40.261,
+  "segments": [
+    {
+      "start": 0.427,
+      "end": 3.248,
+      "text": "Una buona spiegazione ha più qualità, e non vanno confuse.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.427,
+          "end": 0.547
+        },
+        {
+          "text": "buona",
+          "start": 0.587,
+          "end": 0.787
+        },
+        {
+          "text": "spiegazione",
+          "start": 0.827,
+          "end": 1.368
+        },
+        {
+          "text": "ha",
+          "start": 1.388,
+          "end": 1.428
+        },
+        {
+          "text": "più",
+          "start": 1.508,
+          "end": 1.628
+        },
+        {
+          "text": "qualità,",
+          "start": 1.668,
+          "end": 2.028
+        },
+        {
+          "text": "e",
+          "start": 2.308,
+          "end": 2.348
+        },
+        {
+          "text": "non",
+          "start": 2.388,
+          "end": 2.488
+        },
+        {
+          "text": "vanno",
+          "start": 2.508,
+          "end": 2.748
+        },
+        {
+          "text": "confuse.",
+          "start": 2.788,
+          "end": 3.248
+        }
+      ]
+    },
+    {
+      "start": 3.828,
+      "end": 7.328,
+      "text": "Deve essere comprensibile: una regola con tre condizioni sì,",
+      "words": [
+        {
+          "text": "Deve",
+          "start": 3.828,
+          "end": 3.948
+        },
+        {
+          "text": "essere",
+          "start": 3.988,
+          "end": 4.248
+        },
+        {
+          "text": "comprensibile:",
+          "start": 4.328,
+          "end": 5.248
+        },
+        {
+          "text": "una",
+          "start": 5.708,
+          "end": 5.828
+        },
+        {
+          "text": "regola",
+          "start": 5.868,
+          "end": 6.148
+        },
+        {
+          "text": "con",
+          "start": 6.208,
+          "end": 6.368
+        },
+        {
+          "text": "tre",
+          "start": 6.428,
+          "end": 6.568
+        },
+        {
+          "text": "condizioni",
+          "start": 6.628,
+          "end": 7.168
+        },
+        {
+          "text": "sì,",
+          "start": 7.248,
+          "end": 7.328
+        }
+      ]
+    },
+    {
+      "start": 7.568,
+      "end": 8.468,
+      "text": "una con trecento no.",
+      "words": [
+        {
+          "text": "una",
+          "start": 7.568,
+          "end": 7.688
+        },
+        {
+          "text": "con",
+          "start": 7.748,
+          "end": 7.868
+        },
+        {
+          "text": "trecento",
+          "start": 7.908,
+          "end": 8.368
+        },
+        {
+          "text": "no.",
+          "start": 8.408,
+          "end": 8.468
+        }
+      ]
+    },
+    {
+      "start": 9.408,
+      "end": 12.648,
+      "text": "Deve essere fedele: dire quello che la scatola nera fa davvero.",
+      "words": [
+        {
+          "text": "Deve",
+          "start": 9.408,
+          "end": 9.548
+        },
+        {
+          "text": "essere",
+          "start": 9.588,
+          "end": 9.828
+        },
+        {
+          "text": "fedele:",
+          "start": 9.908,
+          "end": 10.368
+        },
+        {
+          "text": "dire",
+          "start": 10.788,
+          "end": 10.968
+        },
+        {
+          "text": "quello",
+          "start": 11.048,
+          "end": 11.288
+        },
+        {
+          "text": "che",
+          "start": 11.328,
+          "end": 11.388
+        },
+        {
+          "text": "la",
+          "start": 11.428,
+          "end": 11.488
+        },
+        {
+          "text": "scatola",
+          "start": 11.528,
+          "end": 11.868
+        },
+        {
+          "text": "nera",
+          "start": 11.908,
+          "end": 12.068
+        },
+        {
+          "text": "fa",
+          "start": 12.128,
+          "end": 12.208
+        },
+        {
+          "text": "davvero.",
+          "start": 12.268,
+          "end": 12.648
+        }
+      ]
+    },
+    {
+      "start": 13.129,
+      "end": 16.409,
+      "text": "E l'accuratezza è un'altra cosa: quanto il modello indovina il mondo.",
+      "words": [
+        {
+          "text": "E",
+          "start": 13.129,
+          "end": 13.169
+        },
+        {
+          "text": "l'accuratezza",
+          "start": 13.189,
+          "end": 13.629
+        },
+        {
+          "text": "è",
+          "start": 13.669,
+          "end": 13.709
+        },
+        {
+          "text": "un'altra",
+          "start": 13.709,
+          "end": 13.949
+        },
+        {
+          "text": "cosa:",
+          "start": 13.989,
+          "end": 14.269
+        },
+        {
+          "text": "quanto",
+          "start": 14.689,
+          "end": 14.929
+        },
+        {
+          "text": "il",
+          "start": 14.969,
+          "end": 15.029
+        },
+        {
+          "text": "modello",
+          "start": 15.069,
+          "end": 15.429
+        },
+        {
+          "text": "indovina",
+          "start": 15.549,
+          "end": 15.949
+        },
+        {
+          "text": "il",
+          "start": 15.989,
+          "end": 16.069
+        },
+        {
+          "text": "mondo.",
+          "start": 16.109,
+          "end": 16.409
+        }
+      ]
+    },
+    {
+      "start": 17.089,
+      "end": 19.549,
+      "text": "Una spiegazione può essere fedelissima a un modello pessimo.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 17.089,
+          "end": 17.189
+        },
+        {
+          "text": "spiegazione",
+          "start": 17.229,
+          "end": 17.649
+        },
+        {
+          "text": "può",
+          "start": 17.669,
+          "end": 17.749
+        },
+        {
+          "text": "essere",
+          "start": 17.789,
+          "end": 18.009
+        },
+        {
+          "text": "fedelissima",
+          "start": 18.089,
+          "end": 18.629
+        },
+        {
+          "text": "a",
+          "start": 18.749,
+          "end": 18.789
+        },
+        {
+          "text": "un",
+          "start": 18.829,
+          "end": 18.869
+        },
+        {
+          "text": "modello",
+          "start": 18.909,
+          "end": 19.169
+        },
+        {
+          "text": "pessimo.",
+          "start": 19.189,
+          "end": 19.549
+        }
+      ]
+    },
+    {
+      "start": 20.609,
+      "end": 24.009,
+      "text": "Poi non deve rivelare dati privati, né nascondere discriminazioni.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 20.609,
+          "end": 20.769
+        },
+        {
+          "text": "non",
+          "start": 20.829,
+          "end": 20.929
+        },
+        {
+          "text": "deve",
+          "start": 20.949,
+          "end": 21.089
+        },
+        {
+          "text": "rivelare",
+          "start": 21.129,
+          "end": 21.469
+        },
+        {
+          "text": "dati",
+          "start": 21.509,
+          "end": 21.689
+        },
+        {
+          "text": "privati,",
+          "start": 21.729,
+          "end": 22.109
+        },
+        {
+          "text": "né",
+          "start": 22.469,
+          "end": 22.529
+        },
+        {
+          "text": "nascondere",
+          "start": 22.609,
+          "end": 23.109
+        },
+        {
+          "text": "discriminazioni.",
+          "start": 23.169,
+          "end": 24.009
+        }
+      ]
+    },
+    {
+      "start": 24.789,
+      "end": 29.51,
+      "text": "Può essere globale, tutto il modello, oppure locale: perché proprio a me?",
+      "words": [
+        {
+          "text": "Può",
+          "start": 24.789,
+          "end": 24.849
+        },
+        {
+          "text": "essere",
+          "start": 24.909,
+          "end": 25.169
+        },
+        {
+          "text": "globale,",
+          "start": 25.29,
+          "end": 25.83
+        },
+        {
+          "text": "tutto",
+          "start": 26.13,
+          "end": 26.43
+        },
+        {
+          "text": "il",
+          "start": 26.49,
+          "end": 26.57
+        },
+        {
+          "text": "modello,",
+          "start": 26.61,
+          "end": 27.05
+        },
+        {
+          "text": "oppure",
+          "start": 27.53,
+          "end": 27.79
+        },
+        {
+          "text": "locale:",
+          "start": 27.87,
+          "end": 28.37
+        },
+        {
+          "text": "perché",
+          "start": 28.75,
+          "end": 29.01
+        },
+        {
+          "text": "proprio",
+          "start": 29.07,
+          "end": 29.35
+        },
+        {
+          "text": "a",
+          "start": 29.37,
+          "end": 29.41
+        },
+        {
+          "text": "me?",
+          "start": 29.43,
+          "end": 29.51
+        }
+      ]
+    },
+    {
+      "start": 30.51,
+      "end": 32.33,
+      "text": "La complessità si stima contando i pezzi.",
+      "words": [
+        {
+          "text": "La",
+          "start": 30.51,
+          "end": 30.57
+        },
+        {
+          "text": "complessità",
+          "start": 30.61,
+          "end": 31.03
+        },
+        {
+          "text": "si",
+          "start": 31.09,
+          "end": 31.17
+        },
+        {
+          "text": "stima",
+          "start": 31.21,
+          "end": 31.41
+        },
+        {
+          "text": "contando",
+          "start": 31.47,
+          "end": 31.87
+        },
+        {
+          "text": "i",
+          "start": 31.91,
+          "end": 31.95
+        },
+        {
+          "text": "pezzi.",
+          "start": 31.97,
+          "end": 32.33
+        }
+      ]
+    },
+    {
+      "start": 33.01,
+      "end": 35.21,
+      "text": "E non esiste la spiegazione giusta in assoluto:",
+      "words": [
+        {
+          "text": "E",
+          "start": 33.01,
+          "end": 33.05
+        },
+        {
+          "text": "non",
+          "start": 33.19,
+          "end": 33.31
+        },
+        {
+          "text": "esiste",
+          "start": 33.35,
+          "end": 33.63
+        },
+        {
+          "text": "la",
+          "start": 33.67,
+          "end": 33.73
+        },
+        {
+          "text": "spiegazione",
+          "start": 33.75,
+          "end": 34.21
+        },
+        {
+          "text": "giusta",
+          "start": 34.29,
+          "end": 34.57
+        },
+        {
+          "text": "in",
+          "start": 34.61,
+          "end": 34.67
+        },
+        {
+          "text": "assoluto:",
+          "start": 34.69,
+          "end": 35.21
+        }
+      ]
+    },
+    {
+      "start": 35.89,
+      "end": 39.751,
+      "text": "un medico al pronto soccorso ha dieci secondi, un ingegnere ha un pomeriggio.",
+      "words": [
+        {
+          "text": "un",
+          "start": 35.89,
+          "end": 35.97
+        },
+        {
+          "text": "medico",
+          "start": 36.01,
+          "end": 36.31
+        },
+        {
+          "text": "al",
+          "start": 36.33,
+          "end": 36.41
+        },
+        {
+          "text": "pronto",
+          "start": 36.45,
+          "end": 36.69
+        },
+        {
+          "text": "soccorso",
+          "start": 36.73,
+          "end": 37.13
+        },
+        {
+          "text": "ha",
+          "start": 37.15,
+          "end": 37.19
+        },
+        {
+          "text": "dieci",
+          "start": 37.27,
+          "end": 37.571
+        },
+        {
+          "text": "secondi,",
+          "start": 37.631,
+          "end": 38.131
+        },
+        {
+          "text": "un",
+          "start": 38.531,
+          "end": 38.611
+        },
+        {
+          "text": "ingegnere",
+          "start": 38.631,
+          "end": 39.091
+        },
+        {
+          "text": "ha",
+          "start": 39.111,
+          "end": 39.171
+        },
+        {
+          "text": "un",
+          "start": 39.211,
+          "end": 39.271
+        },
+        {
+          "text": "pomeriggio.",
+          "start": 39.311,
+          "end": 39.751
+        }
+      ]
+    }
+  ]
+}

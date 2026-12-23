@@ -1,0 +1,747 @@
+{
+  "duration": 49.835,
+  "segments": [
+    {
+      "start": 0.392,
+      "end": 2.112,
+      "text": "Un modo visivo e molto efficace.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.392,
+          "end": 0.452
+        },
+        {
+          "text": "modo",
+          "start": 0.492,
+          "end": 0.692
+        },
+        {
+          "text": "visivo",
+          "start": 0.772,
+          "end": 1.092
+        },
+        {
+          "text": "e",
+          "start": 1.172,
+          "end": 1.212
+        },
+        {
+          "text": "molto",
+          "start": 1.292,
+          "end": 1.572
+        },
+        {
+          "text": "efficace.",
+          "start": 1.612,
+          "end": 2.112
+        }
+      ]
+    },
+    {
+      "start": 2.772,
+      "end": 8.393,
+      "text": "Calcoli la similarità fra tutte le coppie, e riordini righe e colonne mettendo vicini i",
+      "words": [
+        {
+          "text": "Calcoli",
+          "start": 2.772,
+          "end": 3.152
+        },
+        {
+          "text": "la",
+          "start": 3.332,
+          "end": 3.392
+        },
+        {
+          "text": "similarità",
+          "start": 3.452,
+          "end": 3.952
+        },
+        {
+          "text": "fra",
+          "start": 4.052,
+          "end": 4.152
+        },
+        {
+          "text": "tutte",
+          "start": 4.272,
+          "end": 4.492
+        },
+        {
+          "text": "le",
+          "start": 4.532,
+          "end": 4.592
+        },
+        {
+          "text": "coppie,",
+          "start": 4.612,
+          "end": 4.952
+        },
+        {
+          "text": "e",
+          "start": 5.392,
+          "end": 5.432
+        },
+        {
+          "text": "riordini",
+          "start": 5.512,
+          "end": 5.972
+        },
+        {
+          "text": "righe",
+          "start": 6.092,
+          "end": 6.352
+        },
+        {
+          "text": "e",
+          "start": 6.392,
+          "end": 6.432
+        },
+        {
+          "text": "colonne",
+          "start": 6.472,
+          "end": 6.952
+        },
+        {
+          "text": "mettendo",
+          "start": 7.252,
+          "end": 7.592
+        },
+        {
+          "text": "vicini",
+          "start": 7.672,
+          "end": 8.132
+        },
+        {
+          "text": "i",
+          "start": 8.353,
+          "end": 8.393
+        }
+      ]
+    },
+    {
+      "start": 8.433,
+      "end": 9.613,
+      "text": "punti dello stesso cluster.",
+      "words": [
+        {
+          "text": "punti",
+          "start": 8.433,
+          "end": 8.713
+        },
+        {
+          "text": "dello",
+          "start": 8.753,
+          "end": 8.913
+        },
+        {
+          "text": "stesso",
+          "start": 8.933,
+          "end": 9.173
+        },
+        {
+          "text": "cluster.",
+          "start": 9.213,
+          "end": 9.613
+        }
+      ]
+    },
+    {
+      "start": 10.413,
+      "end": 13.893,
+      "text": "Se i gruppi sono netti, vedi quadrati scuri lungo la diagonale.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 10.413,
+          "end": 10.473
+        },
+        {
+          "text": "i",
+          "start": 10.513,
+          "end": 10.553
+        },
+        {
+          "text": "gruppi",
+          "start": 10.553,
+          "end": 10.793
+        },
+        {
+          "text": "sono",
+          "start": 10.833,
+          "end": 10.993
+        },
+        {
+          "text": "netti,",
+          "start": 11.053,
+          "end": 11.353
+        },
+        {
+          "text": "vedi",
+          "start": 11.673,
+          "end": 11.913
+        },
+        {
+          "text": "quadrati",
+          "start": 12.053,
+          "end": 12.433
+        },
+        {
+          "text": "scuri",
+          "start": 12.513,
+          "end": 12.913
+        },
+        {
+          "text": "lungo",
+          "start": 13.113,
+          "end": 13.313
+        },
+        {
+          "text": "la",
+          "start": 13.353,
+          "end": 13.393
+        },
+        {
+          "text": "diagonale.",
+          "start": 13.433,
+          "end": 13.893
+        }
+      ]
+    },
+    {
+      "start": 14.613,
+      "end": 17.313,
+      "text": "Con dati casuali i quadrati ci sono, ma sbiaditi.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 14.613,
+          "end": 14.733
+        },
+        {
+          "text": "dati",
+          "start": 14.753,
+          "end": 14.933
+        },
+        {
+          "text": "casuali",
+          "start": 14.973,
+          "end": 15.393
+        },
+        {
+          "text": "i",
+          "start": 15.413,
+          "end": 15.453
+        },
+        {
+          "text": "quadrati",
+          "start": 15.433,
+          "end": 15.833
+        },
+        {
+          "text": "ci",
+          "start": 15.893,
+          "end": 15.993
+        },
+        {
+          "text": "sono,",
+          "start": 16.073,
+          "end": 16.393
+        },
+        {
+          "text": "ma",
+          "start": 16.793,
+          "end": 16.853
+        },
+        {
+          "text": "sbiaditi.",
+          "start": 16.913,
+          "end": 17.313
+        }
+      ]
+    },
+    {
+      "start": 18.393,
+      "end": 19.833,
+      "text": "E puoi trasformarlo in un numero.",
+      "words": [
+        {
+          "text": "E",
+          "start": 18.393,
+          "end": 18.433
+        },
+        {
+          "text": "puoi",
+          "start": 18.553,
+          "end": 18.693
+        },
+        {
+          "text": "trasformarlo",
+          "start": 18.713,
+          "end": 19.313
+        },
+        {
+          "text": "in",
+          "start": 19.353,
+          "end": 19.413
+        },
+        {
+          "text": "un",
+          "start": 19.453,
+          "end": 19.513
+        },
+        {
+          "text": "numero.",
+          "start": 19.553,
+          "end": 19.833
+        }
+      ]
+    },
+    {
+      "start": 20.353,
+      "end": 24.614,
+      "text": "Costruisci la matrice ideale, con uno per le coppie dello stesso cluster,",
+      "words": [
+        {
+          "text": "Costruisci",
+          "start": 20.353,
+          "end": 20.833
+        },
+        {
+          "text": "la",
+          "start": 20.893,
+          "end": 20.953
+        },
+        {
+          "text": "matrice",
+          "start": 20.973,
+          "end": 21.333
+        },
+        {
+          "text": "ideale,",
+          "start": 21.413,
+          "end": 21.833
+        },
+        {
+          "text": "con",
+          "start": 22.153,
+          "end": 22.313
+        },
+        {
+          "text": "uno",
+          "start": 22.613,
+          "end": 22.833
+        },
+        {
+          "text": "per",
+          "start": 23.053,
+          "end": 23.194
+        },
+        {
+          "text": "le",
+          "start": 23.234,
+          "end": 23.314
+        },
+        {
+          "text": "coppie",
+          "start": 23.354,
+          "end": 23.634
+        },
+        {
+          "text": "dello",
+          "start": 23.674,
+          "end": 23.854
+        },
+        {
+          "text": "stesso",
+          "start": 23.874,
+          "end": 24.134
+        },
+        {
+          "text": "cluster,",
+          "start": 24.174,
+          "end": 24.614
+        }
+      ]
+    },
+    {
+      "start": 25.034,
+      "end": 26.514,
+      "text": "e la correli con quella vera.",
+      "words": [
+        {
+          "text": "e",
+          "start": 25.034,
+          "end": 25.074
+        },
+        {
+          "text": "la",
+          "start": 25.114,
+          "end": 25.194
+        },
+        {
+          "text": "correli",
+          "start": 25.274,
+          "end": 25.774
+        },
+        {
+          "text": "con",
+          "start": 25.894,
+          "end": 26.034
+        },
+        {
+          "text": "quella",
+          "start": 26.074,
+          "end": 26.274
+        },
+        {
+          "text": "vera.",
+          "start": 26.294,
+          "end": 26.514
+        }
+      ]
+    },
+    {
+      "start": 27.334,
+      "end": 30.174,
+      "text": "Se usi le distanze, la correlazione buona è negativa:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 27.334,
+          "end": 27.394
+        },
+        {
+          "text": "usi",
+          "start": 27.454,
+          "end": 27.614
+        },
+        {
+          "text": "le",
+          "start": 27.654,
+          "end": 27.714
+        },
+        {
+          "text": "distanze,",
+          "start": 27.774,
+          "end": 28.274
+        },
+        {
+          "text": "la",
+          "start": 28.414,
+          "end": 28.474
+        },
+        {
+          "text": "correlazione",
+          "start": 28.534,
+          "end": 29.114
+        },
+        {
+          "text": "buona",
+          "start": 29.194,
+          "end": 29.474
+        },
+        {
+          "text": "è",
+          "start": 29.634,
+          "end": 29.674
+        },
+        {
+          "text": "negativa:",
+          "start": 29.754,
+          "end": 30.174
+        }
+      ]
+    },
+    {
+      "start": 30.674,
+      "end": 32.514,
+      "text": "stesso cluster, distanza piccola.",
+      "words": [
+        {
+          "text": "stesso",
+          "start": 30.674,
+          "end": 30.934
+        },
+        {
+          "text": "cluster,",
+          "start": 30.974,
+          "end": 31.414
+        },
+        {
+          "text": "distanza",
+          "start": 31.754,
+          "end": 32.134
+        },
+        {
+          "text": "piccola.",
+          "start": 32.174,
+          "end": 32.514
+        }
+      ]
+    },
+    {
+      "start": 33.634,
+      "end": 38.735,
+      "text": "Meno zero virgola novantadue per i gruppi netti, meno zero virgola cinquantotto per i punti",
+      "words": [
+        {
+          "text": "Meno",
+          "start": 33.634,
+          "end": 33.814
+        },
+        {
+          "text": "zero",
+          "start": 33.954,
+          "end": 34.114
+        },
+        {
+          "text": "virgola",
+          "start": 34.154,
+          "end": 34.454
+        },
+        {
+          "text": "novantadue",
+          "start": 34.494,
+          "end": 35.014
+        },
+        {
+          "text": "per",
+          "start": 35.094,
+          "end": 35.194
+        },
+        {
+          "text": "i",
+          "start": 35.234,
+          "end": 35.274
+        },
+        {
+          "text": "gruppi",
+          "start": 35.274,
+          "end": 35.514
+        },
+        {
+          "text": "netti,",
+          "start": 35.554,
+          "end": 35.834
+        },
+        {
+          "text": "meno",
+          "start": 36.354,
+          "end": 36.514
+        },
+        {
+          "text": "zero",
+          "start": 36.674,
+          "end": 36.854
+        },
+        {
+          "text": "virgola",
+          "start": 36.914,
+          "end": 37.234
+        },
+        {
+          "text": "cinquantotto",
+          "start": 37.294,
+          "end": 38.135
+        },
+        {
+          "text": "per",
+          "start": 38.315,
+          "end": 38.435
+        },
+        {
+          "text": "i",
+          "start": 38.475,
+          "end": 38.515
+        },
+        {
+          "text": "punti",
+          "start": 38.535,
+          "end": 38.735
+        }
+      ]
+    },
+    {
+      "start": 38.775,
+      "end": 39.115,
+      "text": "a caso.",
+      "words": [
+        {
+          "text": "a",
+          "start": 38.775,
+          "end": 38.815
+        },
+        {
+          "text": "caso.",
+          "start": 38.855,
+          "end": 39.115
+        }
+      ]
+    },
+    {
+      "start": 39.795,
+      "end": 41.815,
+      "text": "Guarda che anche il caso dà un numero non piccolo.",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 39.795,
+          "end": 40.035
+        },
+        {
+          "text": "che",
+          "start": 40.075,
+          "end": 40.155
+        },
+        {
+          "text": "anche",
+          "start": 40.175,
+          "end": 40.315
+        },
+        {
+          "text": "il",
+          "start": 40.355,
+          "end": 40.415
+        },
+        {
+          "text": "caso",
+          "start": 40.435,
+          "end": 40.735
+        },
+        {
+          "text": "dà",
+          "start": 40.875,
+          "end": 40.935
+        },
+        {
+          "text": "un",
+          "start": 40.975,
+          "end": 41.015
+        },
+        {
+          "text": "numero",
+          "start": 41.035,
+          "end": 41.255
+        },
+        {
+          "text": "non",
+          "start": 41.295,
+          "end": 41.415
+        },
+        {
+          "text": "piccolo.",
+          "start": 41.455,
+          "end": 41.815
+        }
+      ]
+    },
+    {
+      "start": 42.755,
+      "end": 44.475,
+      "text": "E non usarla per DBSCAN:",
+      "words": [
+        {
+          "text": "E",
+          "start": 42.755,
+          "end": 42.795
+        },
+        {
+          "text": "non",
+          "start": 43.015,
+          "end": 43.175
+        },
+        {
+          "text": "usarla",
+          "start": 43.235,
+          "end": 43.675
+        },
+        {
+          "text": "per",
+          "start": 43.795,
+          "end": 43.915
+        },
+        {
+          "text": "DBSCAN:",
+          "start": 43.955,
+          "end": 44.475
+        }
+      ]
+    },
+    {
+      "start": 45.135,
+      "end": 48.035,
+      "text": "in una mezzaluna le due punte sono nello stesso cluster,",
+      "words": [
+        {
+          "text": "in",
+          "start": 45.135,
+          "end": 45.215
+        },
+        {
+          "text": "una",
+          "start": 45.255,
+          "end": 45.355
+        },
+        {
+          "text": "mezzaluna",
+          "start": 45.415,
+          "end": 45.975
+        },
+        {
+          "text": "le",
+          "start": 46.395,
+          "end": 46.475
+        },
+        {
+          "text": "due",
+          "start": 46.495,
+          "end": 46.595
+        },
+        {
+          "text": "punte",
+          "start": 46.635,
+          "end": 46.855
+        },
+        {
+          "text": "sono",
+          "start": 46.935,
+          "end": 47.095
+        },
+        {
+          "text": "nello",
+          "start": 47.155,
+          "end": 47.315
+        },
+        {
+          "text": "stesso",
+          "start": 47.355,
+          "end": 47.595
+        },
+        {
+          "text": "cluster,",
+          "start": 47.615,
+          "end": 48.035
+        }
+      ]
+    },
+    {
+      "start": 48.295,
+      "end": 49.335,
+      "text": "ma lontanissime.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 48.295,
+          "end": 48.375
+        },
+        {
+          "text": "lontanissime.",
+          "start": 48.615,
+          "end": 49.335
+        }
+      ]
+    }
+  ]
+}

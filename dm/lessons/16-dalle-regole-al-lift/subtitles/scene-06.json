@@ -1,0 +1,473 @@
+{
+  "duration": 32.822,
+  "segments": [
+    {
+      "start": 0.98,
+      "end": 5.3,
+      "text": "Le regole si generano dividendo l'itemset, e si potano guardando la parte destra.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 0.98,
+          "end": 1.02
+        },
+        {
+          "text": "regole",
+          "start": 1.06,
+          "end": 1.34
+        },
+        {
+          "text": "si",
+          "start": 1.5,
+          "end": 1.56
+        },
+        {
+          "text": "generano",
+          "start": 1.62,
+          "end": 2.04
+        },
+        {
+          "text": "dividendo",
+          "start": 2.12,
+          "end": 2.54
+        },
+        {
+          "text": "l'itemset,",
+          "start": 2.58,
+          "end": 3.2
+        },
+        {
+          "text": "e",
+          "start": 3.58,
+          "end": 3.62
+        },
+        {
+          "text": "si",
+          "start": 3.7,
+          "end": 3.78
+        },
+        {
+          "text": "potano",
+          "start": 3.84,
+          "end": 4.16
+        },
+        {
+          "text": "guardando",
+          "start": 4.28,
+          "end": 4.64
+        },
+        {
+          "text": "la",
+          "start": 4.66,
+          "end": 4.72
+        },
+        {
+          "text": "parte",
+          "start": 4.76,
+          "end": 4.96
+        },
+        {
+          "text": "destra.",
+          "start": 5.0,
+          "end": 5.3
+        }
+      ]
+    },
+    {
+      "start": 6.08,
+      "end": 9.44,
+      "text": "Confronta sempre la confidenza con la popolarità della conseguenza.",
+      "words": [
+        {
+          "text": "Confronta",
+          "start": 6.08,
+          "end": 6.54
+        },
+        {
+          "text": "sempre",
+          "start": 6.66,
+          "end": 6.98
+        },
+        {
+          "text": "la",
+          "start": 7.02,
+          "end": 7.08
+        },
+        {
+          "text": "confidenza",
+          "start": 7.12,
+          "end": 7.7
+        },
+        {
+          "text": "con",
+          "start": 7.76,
+          "end": 7.88
+        },
+        {
+          "text": "la",
+          "start": 7.9,
+          "end": 7.98
+        },
+        {
+          "text": "popolarità",
+          "start": 8.02,
+          "end": 8.54
+        },
+        {
+          "text": "della",
+          "start": 8.6,
+          "end": 8.78
+        },
+        {
+          "text": "conseguenza.",
+          "start": 8.8,
+          "end": 9.44
+        }
+      ]
+    },
+    {
+      "start": 10.1,
+      "end": 11.02,
+      "text": "Il lift lo fa per te.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 10.1,
+          "end": 10.14
+        },
+        {
+          "text": "lift",
+          "start": 10.18,
+          "end": 10.4
+        },
+        {
+          "text": "lo",
+          "start": 10.58,
+          "end": 10.64
+        },
+        {
+          "text": "fa",
+          "start": 10.68,
+          "end": 10.74
+        },
+        {
+          "text": "per",
+          "start": 10.78,
+          "end": 10.88
+        },
+        {
+          "text": "te.",
+          "start": 10.94,
+          "end": 11.02
+        }
+      ]
+    },
+    {
+      "start": 11.86,
+      "end": 13.921,
+      "text": "Ed è simmetrico: non dice chi viene prima.",
+      "words": [
+        {
+          "text": "Ed",
+          "start": 11.86,
+          "end": 11.96
+        },
+        {
+          "text": "è",
+          "start": 11.98,
+          "end": 12.02
+        },
+        {
+          "text": "simmetrico:",
+          "start": 12.08,
+          "end": 12.541
+        },
+        {
+          "text": "non",
+          "start": 12.941,
+          "end": 13.081
+        },
+        {
+          "text": "dice",
+          "start": 13.121,
+          "end": 13.341
+        },
+        {
+          "text": "chi",
+          "start": 13.381,
+          "end": 13.441
+        },
+        {
+          "text": "viene",
+          "start": 13.481,
+          "end": 13.661
+        },
+        {
+          "text": "prima.",
+          "start": 13.681,
+          "end": 13.921
+        }
+      ]
+    },
+    {
+      "start": 14.881,
+      "end": 19.341,
+      "text": "E con discretizzazione e gerarchie, le regole funzionano su qualsiasi tabella.",
+      "words": [
+        {
+          "text": "E",
+          "start": 14.881,
+          "end": 14.921
+        },
+        {
+          "text": "con",
+          "start": 14.961,
+          "end": 15.101
+        },
+        {
+          "text": "discretizzazione",
+          "start": 15.161,
+          "end": 16.221
+        },
+        {
+          "text": "e",
+          "start": 16.281,
+          "end": 16.321
+        },
+        {
+          "text": "gerarchie,",
+          "start": 16.381,
+          "end": 16.981
+        },
+        {
+          "text": "le",
+          "start": 17.321,
+          "end": 17.381
+        },
+        {
+          "text": "regole",
+          "start": 17.421,
+          "end": 17.661
+        },
+        {
+          "text": "funzionano",
+          "start": 17.701,
+          "end": 18.161
+        },
+        {
+          "text": "su",
+          "start": 18.241,
+          "end": 18.321
+        },
+        {
+          "text": "qualsiasi",
+          "start": 18.421,
+          "end": 18.941
+        },
+        {
+          "text": "tabella.",
+          "start": 18.981,
+          "end": 19.341
+        }
+      ]
+    },
+    {
+      "start": 20.421,
+      "end": 24.161,
+      "text": "Resta un fastidio: Apriori rilegge il database a ogni livello,",
+      "words": [
+        {
+          "text": "Resta",
+          "start": 20.421,
+          "end": 20.621
+        },
+        {
+          "text": "un",
+          "start": 20.661,
+          "end": 20.721
+        },
+        {
+          "text": "fastidio:",
+          "start": 20.741,
+          "end": 21.221
+        },
+        {
+          "text": "Apriori",
+          "start": 21.841,
+          "end": 22.321
+        },
+        {
+          "text": "rilegge",
+          "start": 22.461,
+          "end": 22.781
+        },
+        {
+          "text": "il",
+          "start": 22.821,
+          "end": 22.861
+        },
+        {
+          "text": "database",
+          "start": 22.901,
+          "end": 23.341
+        },
+        {
+          "text": "a",
+          "start": 23.441,
+          "end": 23.481
+        },
+        {
+          "text": "ogni",
+          "start": 23.561,
+          "end": 23.741
+        },
+        {
+          "text": "livello,",
+          "start": 23.801,
+          "end": 24.161
+        }
+      ]
+    },
+    {
+      "start": 24.601,
+      "end": 26.182,
+      "text": "e genera candidati che poi butta.",
+      "words": [
+        {
+          "text": "e",
+          "start": 24.601,
+          "end": 24.641
+        },
+        {
+          "text": "genera",
+          "start": 24.681,
+          "end": 25.001
+        },
+        {
+          "text": "candidati",
+          "start": 25.041,
+          "end": 25.481
+        },
+        {
+          "text": "che",
+          "start": 25.561,
+          "end": 25.621
+        },
+        {
+          "text": "poi",
+          "start": 25.682,
+          "end": 25.822
+        },
+        {
+          "text": "butta.",
+          "start": 25.882,
+          "end": 26.182
+        }
+      ]
+    },
+    {
+      "start": 27.022,
+      "end": 30.382,
+      "text": "Nella prossima lezione c'è un algoritmo che legge i dati due volte sole,",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 27.022,
+          "end": 27.182
+        },
+        {
+          "text": "prossima",
+          "start": 27.202,
+          "end": 27.482
+        },
+        {
+          "text": "lezione",
+          "start": 27.522,
+          "end": 27.902
+        },
+        {
+          "text": "c'è",
+          "start": 28.042,
+          "end": 28.142
+        },
+        {
+          "text": "un",
+          "start": 28.182,
+          "end": 28.242
+        },
+        {
+          "text": "algoritmo",
+          "start": 28.282,
+          "end": 28.782
+        },
+        {
+          "text": "che",
+          "start": 28.822,
+          "end": 28.902
+        },
+        {
+          "text": "legge",
+          "start": 28.922,
+          "end": 29.142
+        },
+        {
+          "text": "i",
+          "start": 29.182,
+          "end": 29.222
+        },
+        {
+          "text": "dati",
+          "start": 29.222,
+          "end": 29.442
+        },
+        {
+          "text": "due",
+          "start": 29.582,
+          "end": 29.782
+        },
+        {
+          "text": "volte",
+          "start": 29.822,
+          "end": 30.082
+        },
+        {
+          "text": "sole,",
+          "start": 30.122,
+          "end": 30.382
+        }
+      ]
+    },
+    {
+      "start": 30.702,
+      "end": 32.322,
+      "text": "e non genera nessun candidato.",
+      "words": [
+        {
+          "text": "e",
+          "start": 30.702,
+          "end": 30.742
+        },
+        {
+          "text": "non",
+          "start": 30.822,
+          "end": 30.982
+        },
+        {
+          "text": "genera",
+          "start": 31.062,
+          "end": 31.382
+        },
+        {
+          "text": "nessun",
+          "start": 31.522,
+          "end": 31.842
+        },
+        {
+          "text": "candidato.",
+          "start": 31.862,
+          "end": 32.322
+        }
+      ]
+    }
+  ]
+}

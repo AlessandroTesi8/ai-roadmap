@@ -1,0 +1,453 @@
+{
+  "duration": 28.182,
+  "segments": [
+    {
+      "start": 0.678,
+      "end": 2.899,
+      "text": "Una sola formula, applicata cella per cella.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.678,
+          "end": 0.798
+        },
+        {
+          "text": "sola",
+          "start": 0.838,
+          "end": 0.978
+        },
+        {
+          "text": "formula,",
+          "start": 1.018,
+          "end": 1.378
+        },
+        {
+          "text": "applicata",
+          "start": 1.639,
+          "end": 2.039
+        },
+        {
+          "text": "cella",
+          "start": 2.159,
+          "end": 2.419
+        },
+        {
+          "text": "per",
+          "start": 2.459,
+          "end": 2.559
+        },
+        {
+          "text": "cella.",
+          "start": 2.599,
+          "end": 2.899
+        }
+      ]
+    },
+    {
+      "start": 3.579,
+      "end": 5.359,
+      "text": "Attento ai bordi: lì non hai scelta.",
+      "words": [
+        {
+          "text": "Attento",
+          "start": 3.579,
+          "end": 3.879
+        },
+        {
+          "text": "ai",
+          "start": 3.919,
+          "end": 3.979
+        },
+        {
+          "text": "bordi:",
+          "start": 3.999,
+          "end": 4.319
+        },
+        {
+          "text": "lì",
+          "start": 4.539,
+          "end": 4.619
+        },
+        {
+          "text": "non",
+          "start": 4.679,
+          "end": 4.799
+        },
+        {
+          "text": "hai",
+          "start": 4.819,
+          "end": 4.939
+        },
+        {
+          "text": "scelta.",
+          "start": 4.979,
+          "end": 5.359
+        }
+      ]
+    },
+    {
+      "start": 6.119,
+      "end": 7.899,
+      "text": "La distanza è l'ultima cella.",
+      "words": [
+        {
+          "text": "La",
+          "start": 6.119,
+          "end": 6.199
+        },
+        {
+          "text": "distanza",
+          "start": 6.219,
+          "end": 6.799
+        },
+        {
+          "text": "è",
+          "start": 7.039,
+          "end": 7.079
+        },
+        {
+          "text": "l'ultima",
+          "start": 7.159,
+          "end": 7.519
+        },
+        {
+          "text": "cella.",
+          "start": 7.579,
+          "end": 7.899
+        }
+      ]
+    },
+    {
+      "start": 8.539,
+      "end": 10.92,
+      "text": "I vincoli servono alla velocità e al buon senso.",
+      "words": [
+        {
+          "text": "I",
+          "start": 8.539,
+          "end": 8.579
+        },
+        {
+          "text": "vincoli",
+          "start": 8.639,
+          "end": 8.96
+        },
+        {
+          "text": "servono",
+          "start": 9.0,
+          "end": 9.3
+        },
+        {
+          "text": "alla",
+          "start": 9.32,
+          "end": 9.46
+        },
+        {
+          "text": "velocità",
+          "start": 9.48,
+          "end": 9.86
+        },
+        {
+          "text": "e",
+          "start": 10.04,
+          "end": 10.08
+        },
+        {
+          "text": "al",
+          "start": 10.14,
+          "end": 10.22
+        },
+        {
+          "text": "buon",
+          "start": 10.24,
+          "end": 10.4
+        },
+        {
+          "text": "senso.",
+          "start": 10.5,
+          "end": 10.92
+        }
+      ]
+    },
+    {
+      "start": 11.22,
+      "end": 14.26,
+      "text": "E le proprietà di simmetria sono domande facili, se le hai capite.",
+      "words": [
+        {
+          "text": "E",
+          "start": 11.22,
+          "end": 11.26
+        },
+        {
+          "text": "le",
+          "start": 11.3,
+          "end": 11.38
+        },
+        {
+          "text": "proprietà",
+          "start": 11.42,
+          "end": 11.76
+        },
+        {
+          "text": "di",
+          "start": 11.82,
+          "end": 11.88
+        },
+        {
+          "text": "simmetria",
+          "start": 11.92,
+          "end": 12.38
+        },
+        {
+          "text": "sono",
+          "start": 12.46,
+          "end": 12.62
+        },
+        {
+          "text": "domande",
+          "start": 12.66,
+          "end": 12.94
+        },
+        {
+          "text": "facili,",
+          "start": 13.0,
+          "end": 13.42
+        },
+        {
+          "text": "se",
+          "start": 13.62,
+          "end": 13.7
+        },
+        {
+          "text": "le",
+          "start": 13.74,
+          "end": 13.8
+        },
+        {
+          "text": "hai",
+          "start": 13.82,
+          "end": 13.88
+        },
+        {
+          "text": "capite.",
+          "start": 13.92,
+          "end": 14.26
+        }
+      ]
+    },
+    {
+      "start": 15.28,
+      "end": 16.841,
+      "text": "C'è un altro modo per andare più veloce.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 15.28,
+          "end": 15.38
+        },
+        {
+          "text": "un",
+          "start": 15.4,
+          "end": 15.46
+        },
+        {
+          "text": "altro",
+          "start": 15.48,
+          "end": 15.66
+        },
+        {
+          "text": "modo",
+          "start": 15.7,
+          "end": 15.92
+        },
+        {
+          "text": "per",
+          "start": 15.98,
+          "end": 16.08
+        },
+        {
+          "text": "andare",
+          "start": 16.1,
+          "end": 16.32
+        },
+        {
+          "text": "più",
+          "start": 16.36,
+          "end": 16.44
+        },
+        {
+          "text": "veloce.",
+          "start": 16.501,
+          "end": 16.841
+        }
+      ]
+    },
+    {
+      "start": 17.481,
+      "end": 21.201,
+      "text": "Se una serie ha mille punti ma la forma si vede benissimo con cinquanta,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 17.481,
+          "end": 17.541
+        },
+        {
+          "text": "una",
+          "start": 17.581,
+          "end": 17.681
+        },
+        {
+          "text": "serie",
+          "start": 17.701,
+          "end": 17.941
+        },
+        {
+          "text": "ha",
+          "start": 17.961,
+          "end": 18.021
+        },
+        {
+          "text": "mille",
+          "start": 18.101,
+          "end": 18.381
+        },
+        {
+          "text": "punti",
+          "start": 18.421,
+          "end": 18.801
+        },
+        {
+          "text": "ma",
+          "start": 18.981,
+          "end": 19.041
+        },
+        {
+          "text": "la",
+          "start": 19.081,
+          "end": 19.141
+        },
+        {
+          "text": "forma",
+          "start": 19.161,
+          "end": 19.381
+        },
+        {
+          "text": "si",
+          "start": 19.441,
+          "end": 19.501
+        },
+        {
+          "text": "vede",
+          "start": 19.541,
+          "end": 19.701
+        },
+        {
+          "text": "benissimo",
+          "start": 19.781,
+          "end": 20.281
+        },
+        {
+          "text": "con",
+          "start": 20.341,
+          "end": 20.481
+        },
+        {
+          "text": "cinquanta,",
+          "start": 20.541,
+          "end": 21.201
+        }
+      ]
+    },
+    {
+      "start": 21.581,
+      "end": 22.541,
+      "text": "perché usarli tutti?",
+      "words": [
+        {
+          "text": "perché",
+          "start": 21.581,
+          "end": 21.841
+        },
+        {
+          "text": "usarli",
+          "start": 21.881,
+          "end": 22.221
+        },
+        {
+          "text": "tutti?",
+          "start": 22.261,
+          "end": 22.541
+        }
+      ]
+    },
+    {
+      "start": 23.421,
+      "end": 27.682,
+      "text": "Nella prossima lezione impariamo a riassumere una serie senza perderne il disegno.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 23.421,
+          "end": 23.581
+        },
+        {
+          "text": "prossima",
+          "start": 23.621,
+          "end": 23.921
+        },
+        {
+          "text": "lezione",
+          "start": 23.961,
+          "end": 24.362
+        },
+        {
+          "text": "impariamo",
+          "start": 24.542,
+          "end": 24.942
+        },
+        {
+          "text": "a",
+          "start": 25.002,
+          "end": 25.042
+        },
+        {
+          "text": "riassumere",
+          "start": 25.102,
+          "end": 25.682
+        },
+        {
+          "text": "una",
+          "start": 25.722,
+          "end": 25.822
+        },
+        {
+          "text": "serie",
+          "start": 25.882,
+          "end": 26.202
+        },
+        {
+          "text": "senza",
+          "start": 26.362,
+          "end": 26.682
+        },
+        {
+          "text": "perderne",
+          "start": 26.742,
+          "end": 27.182
+        },
+        {
+          "text": "il",
+          "start": 27.202,
+          "end": 27.262
+        },
+        {
+          "text": "disegno.",
+          "start": 27.282,
+          "end": 27.682
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,715 @@
+{
+  "duration": 51.273,
+  "segments": [
+    {
+      "start": 0.489,
+      "end": 2.689,
+      "text": "Le persone tendono a frequentare chi gli somiglia.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 0.489,
+          "end": 0.549
+        },
+        {
+          "text": "persone",
+          "start": 0.589,
+          "end": 0.929
+        },
+        {
+          "text": "tendono",
+          "start": 1.069,
+          "end": 1.349
+        },
+        {
+          "text": "a",
+          "start": 1.389,
+          "end": 1.429
+        },
+        {
+          "text": "frequentare",
+          "start": 1.429,
+          "end": 1.929
+        },
+        {
+          "text": "chi",
+          "start": 1.969,
+          "end": 2.049
+        },
+        {
+          "text": "gli",
+          "start": 2.089,
+          "end": 2.229
+        },
+        {
+          "text": "somiglia.",
+          "start": 2.289,
+          "end": 2.689
+        }
+      ]
+    },
+    {
+      "start": 3.109,
+      "end": 6.61,
+      "text": "Si chiama omofilia, e l'assortatività la misura.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 3.109,
+          "end": 3.169
+        },
+        {
+          "text": "chiama",
+          "start": 3.209,
+          "end": 3.429
+        },
+        {
+          "text": "omofilia,",
+          "start": 3.649,
+          "end": 4.229
+        },
+        {
+          "text": "e",
+          "start": 4.809,
+          "end": 4.849
+        },
+        {
+          "text": "l'assortatività",
+          "start": 5.009,
+          "end": 5.889
+        },
+        {
+          "text": "la",
+          "start": 6.189,
+          "end": 6.249
+        },
+        {
+          "text": "misura.",
+          "start": 6.289,
+          "end": 6.61
+        }
+      ]
+    },
+    {
+      "start": 7.49,
+      "end": 9.33,
+      "text": "La struttura della formula l'hai già vista:",
+      "words": [
+        {
+          "text": "La",
+          "start": 7.49,
+          "end": 7.57
+        },
+        {
+          "text": "struttura",
+          "start": 7.63,
+          "end": 7.99
+        },
+        {
+          "text": "della",
+          "start": 8.03,
+          "end": 8.17
+        },
+        {
+          "text": "formula",
+          "start": 8.21,
+          "end": 8.65
+        },
+        {
+          "text": "l'hai",
+          "start": 8.77,
+          "end": 8.89
+        },
+        {
+          "text": "già",
+          "start": 8.91,
+          "end": 8.99
+        },
+        {
+          "text": "vista:",
+          "start": 9.03,
+          "end": 9.33
+        }
+      ]
+    },
+    {
+      "start": 9.91,
+      "end": 13.13,
+      "text": "osservato meno atteso, diviso massimo meno atteso.",
+      "words": [
+        {
+          "text": "osservato",
+          "start": 9.91,
+          "end": 10.51
+        },
+        {
+          "text": "meno",
+          "start": 10.57,
+          "end": 10.75
+        },
+        {
+          "text": "atteso,",
+          "start": 10.79,
+          "end": 11.25
+        },
+        {
+          "text": "diviso",
+          "start": 11.55,
+          "end": 11.87
+        },
+        {
+          "text": "massimo",
+          "start": 11.95,
+          "end": 12.43
+        },
+        {
+          "text": "meno",
+          "start": 12.51,
+          "end": 12.69
+        },
+        {
+          "text": "atteso.",
+          "start": 12.73,
+          "end": 13.13
+        }
+      ]
+    },
+    {
+      "start": 13.95,
+      "end": 17.83,
+      "text": "E i, i è la frazione di archi fra nodi dello stesso tipo.",
+      "words": [
+        {
+          "text": "E",
+          "start": 13.95,
+          "end": 13.99
+        },
+        {
+          "text": "i,",
+          "start": 14.25,
+          "end": 14.29
+        },
+        {
+          "text": "i",
+          "start": 15.03,
+          "end": 15.07
+        },
+        {
+          "text": "è",
+          "start": 15.33,
+          "end": 15.37
+        },
+        {
+          "text": "la",
+          "start": 15.45,
+          "end": 15.53
+        },
+        {
+          "text": "frazione",
+          "start": 15.57,
+          "end": 15.95
+        },
+        {
+          "text": "di",
+          "start": 15.99,
+          "end": 16.07
+        },
+        {
+          "text": "archi",
+          "start": 16.17,
+          "end": 16.47
+        },
+        {
+          "text": "fra",
+          "start": 16.61,
+          "end": 16.71
+        },
+        {
+          "text": "nodi",
+          "start": 16.81,
+          "end": 17.03
+        },
+        {
+          "text": "dello",
+          "start": 17.07,
+          "end": 17.25
+        },
+        {
+          "text": "stesso",
+          "start": 17.29,
+          "end": 17.55
+        },
+        {
+          "text": "tipo.",
+          "start": 17.59,
+          "end": 17.83
+        }
+      ]
+    },
+    {
+      "start": 18.47,
+      "end": 21.511,
+      "text": "A e b sono le frazioni di estremi di ogni tipo.",
+      "words": [
+        {
+          "text": "A",
+          "start": 18.47,
+          "end": 18.51
+        },
+        {
+          "text": "e",
+          "start": 18.73,
+          "end": 18.77
+        },
+        {
+          "text": "b",
+          "start": 18.85,
+          "end": 18.89
+        },
+        {
+          "text": "sono",
+          "start": 19.37,
+          "end": 19.57
+        },
+        {
+          "text": "le",
+          "start": 19.63,
+          "end": 19.71
+        },
+        {
+          "text": "frazioni",
+          "start": 19.75,
+          "end": 20.211
+        },
+        {
+          "text": "di",
+          "start": 20.251,
+          "end": 20.311
+        },
+        {
+          "text": "estremi",
+          "start": 20.371,
+          "end": 20.811
+        },
+        {
+          "text": "di",
+          "start": 20.931,
+          "end": 20.991
+        },
+        {
+          "text": "ogni",
+          "start": 21.051,
+          "end": 21.231
+        },
+        {
+          "text": "tipo.",
+          "start": 21.291,
+          "end": 21.511
+        }
+      ]
+    },
+    {
+      "start": 22.391,
+      "end": 27.191,
+      "text": "L'esempio: ventidue archi, otto fra verdi, dodici fra rossi,",
+      "words": [
+        {
+          "text": "L'esempio:",
+          "start": 22.391,
+          "end": 22.811
+        },
+        {
+          "text": "ventidue",
+          "start": 23.511,
+          "end": 24.011
+        },
+        {
+          "text": "archi,",
+          "start": 24.111,
+          "end": 24.391
+        },
+        {
+          "text": "otto",
+          "start": 24.991,
+          "end": 25.291
+        },
+        {
+          "text": "fra",
+          "start": 25.331,
+          "end": 25.451
+        },
+        {
+          "text": "verdi,",
+          "start": 25.491,
+          "end": 25.851
+        },
+        {
+          "text": "dodici",
+          "start": 26.191,
+          "end": 26.571
+        },
+        {
+          "text": "fra",
+          "start": 26.691,
+          "end": 26.811
+        },
+        {
+          "text": "rossi,",
+          "start": 26.871,
+          "end": 27.191
+        }
+      ]
+    },
+    {
+      "start": 27.471,
+      "end": 27.951,
+      "text": "due misti.",
+      "words": [
+        {
+          "text": "due",
+          "start": 27.471,
+          "end": 27.611
+        },
+        {
+          "text": "misti.",
+          "start": 27.651,
+          "end": 27.951
+        }
+      ]
+    },
+    {
+      "start": 28.871,
+      "end": 31.011,
+      "text": "Venti su ventidue sono fra simili.",
+      "words": [
+        {
+          "text": "Venti",
+          "start": 28.871,
+          "end": 29.271
+        },
+        {
+          "text": "su",
+          "start": 29.331,
+          "end": 29.411
+        },
+        {
+          "text": "ventidue",
+          "start": 29.491,
+          "end": 30.051
+        },
+        {
+          "text": "sono",
+          "start": 30.251,
+          "end": 30.431
+        },
+        {
+          "text": "fra",
+          "start": 30.451,
+          "end": 30.551
+        },
+        {
+          "text": "simili.",
+          "start": 30.651,
+          "end": 31.011
+        }
+      ]
+    },
+    {
+      "start": 31.811,
+      "end": 34.332,
+      "text": "A caso, ne avremmo circa il cinquantadue per cento.",
+      "words": [
+        {
+          "text": "A",
+          "start": 31.811,
+          "end": 31.851
+        },
+        {
+          "text": "caso,",
+          "start": 31.931,
+          "end": 32.211
+        },
+        {
+          "text": "ne",
+          "start": 32.411,
+          "end": 32.451
+        },
+        {
+          "text": "avremmo",
+          "start": 32.511,
+          "end": 32.771
+        },
+        {
+          "text": "circa",
+          "start": 32.871,
+          "end": 33.151
+        },
+        {
+          "text": "il",
+          "start": 33.212,
+          "end": 33.272
+        },
+        {
+          "text": "cinquantadue",
+          "start": 33.312,
+          "end": 33.832
+        },
+        {
+          "text": "per",
+          "start": 33.852,
+          "end": 33.972
+        },
+        {
+          "text": "cento.",
+          "start": 34.012,
+          "end": 34.332
+        }
+      ]
+    },
+    {
+      "start": 35.052,
+      "end": 38.372,
+      "text": "Il risultato è zero virgola ottantuno: molto assortativa.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 35.052,
+          "end": 35.132
+        },
+        {
+          "text": "risultato",
+          "start": 35.152,
+          "end": 35.632
+        },
+        {
+          "text": "è",
+          "start": 35.792,
+          "end": 35.832
+        },
+        {
+          "text": "zero",
+          "start": 35.972,
+          "end": 36.172
+        },
+        {
+          "text": "virgola",
+          "start": 36.212,
+          "end": 36.492
+        },
+        {
+          "text": "ottantuno:",
+          "start": 36.532,
+          "end": 36.992
+        },
+        {
+          "text": "molto",
+          "start": 37.412,
+          "end": 37.752
+        },
+        {
+          "text": "assortativa.",
+          "start": 37.792,
+          "end": 38.372
+        }
+      ]
+    },
+    {
+      "start": 39.352,
+      "end": 41.712,
+      "text": "Uno è il massimo, zero è il caso,",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 39.352,
+          "end": 39.532
+        },
+        {
+          "text": "è",
+          "start": 39.692,
+          "end": 39.732
+        },
+        {
+          "text": "il",
+          "start": 39.792,
+          "end": 39.872
+        },
+        {
+          "text": "massimo,",
+          "start": 39.932,
+          "end": 40.392
+        },
+        {
+          "text": "zero",
+          "start": 40.832,
+          "end": 41.072
+        },
+        {
+          "text": "è",
+          "start": 41.132,
+          "end": 41.172
+        },
+        {
+          "text": "il",
+          "start": 41.212,
+          "end": 41.292
+        },
+        {
+          "text": "caso,",
+          "start": 41.332,
+          "end": 41.712
+        }
+      ]
+    },
+    {
+      "start": 42.272,
+      "end": 44.292,
+      "text": "negativo vuol dire che gli opposti si attraggono.",
+      "words": [
+        {
+          "text": "negativo",
+          "start": 42.272,
+          "end": 42.692
+        },
+        {
+          "text": "vuol",
+          "start": 42.812,
+          "end": 42.952
+        },
+        {
+          "text": "dire",
+          "start": 42.972,
+          "end": 43.132
+        },
+        {
+          "text": "che",
+          "start": 43.172,
+          "end": 43.232
+        },
+        {
+          "text": "gli",
+          "start": 43.252,
+          "end": 43.332
+        },
+        {
+          "text": "opposti",
+          "start": 43.372,
+          "end": 43.692
+        },
+        {
+          "text": "si",
+          "start": 43.732,
+          "end": 43.792
+        },
+        {
+          "text": "attraggono.",
+          "start": 43.832,
+          "end": 44.292
+        }
+      ]
+    },
+    {
+      "start": 45.092,
+      "end": 48.833,
+      "text": "E puoi calcolarla anche sul grado: gli hub si collegano fra loro,",
+      "words": [
+        {
+          "text": "E",
+          "start": 45.092,
+          "end": 45.132
+        },
+        {
+          "text": "puoi",
+          "start": 45.232,
+          "end": 45.392
+        },
+        {
+          "text": "calcolarla",
+          "start": 45.432,
+          "end": 45.912
+        },
+        {
+          "text": "anche",
+          "start": 45.952,
+          "end": 46.112
+        },
+        {
+          "text": "sul",
+          "start": 46.152,
+          "end": 46.292
+        },
+        {
+          "text": "grado:",
+          "start": 46.332,
+          "end": 46.613
+        },
+        {
+          "text": "gli",
+          "start": 47.153,
+          "end": 47.293
+        },
+        {
+          "text": "hub",
+          "start": 47.353,
+          "end": 47.593
+        },
+        {
+          "text": "si",
+          "start": 47.873,
+          "end": 47.953
+        },
+        {
+          "text": "collegano",
+          "start": 47.993,
+          "end": 48.353
+        },
+        {
+          "text": "fra",
+          "start": 48.393,
+          "end": 48.513
+        },
+        {
+          "text": "loro,",
+          "start": 48.593,
+          "end": 48.833
+        }
+      ]
+    },
+    {
+      "start": 49.213,
+      "end": 50.773,
+      "text": "oppure stanno al centro di stelle?",
+      "words": [
+        {
+          "text": "oppure",
+          "start": 49.213,
+          "end": 49.473
+        },
+        {
+          "text": "stanno",
+          "start": 49.633,
+          "end": 49.853
+        },
+        {
+          "text": "al",
+          "start": 49.873,
+          "end": 49.933
+        },
+        {
+          "text": "centro",
+          "start": 49.973,
+          "end": 50.233
+        },
+        {
+          "text": "di",
+          "start": 50.273,
+          "end": 50.353
+        },
+        {
+          "text": "stelle?",
+          "start": 50.413,
+          "end": 50.773
+        }
+      ]
+    }
+  ]
+}

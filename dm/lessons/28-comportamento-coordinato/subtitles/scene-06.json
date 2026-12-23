@@ -1,0 +1,519 @@
+{
+  "duration": 36.819,
+  "segments": [
+    {
+      "start": 0.296,
+      "end": 2.176,
+      "text": "Tre ingredienti nella definizione.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 0.296,
+          "end": 0.456
+        },
+        {
+          "text": "ingredienti",
+          "start": 0.676,
+          "end": 1.256
+        },
+        {
+          "text": "nella",
+          "start": 1.296,
+          "end": 1.476
+        },
+        {
+          "text": "definizione.",
+          "start": 1.516,
+          "end": 2.176
+        }
+      ]
+    },
+    {
+      "start": 2.656,
+      "end": 4.216,
+      "text": "Quattro dimensioni per descrivere.",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 2.656,
+          "end": 2.976
+        },
+        {
+          "text": "dimensioni",
+          "start": 3.016,
+          "end": 3.476
+        },
+        {
+          "text": "per",
+          "start": 3.516,
+          "end": 3.636
+        },
+        {
+          "text": "descrivere.",
+          "start": 3.696,
+          "end": 4.216
+        }
+      ]
+    },
+    {
+      "start": 4.756,
+      "end": 6.897,
+      "text": "Un mattone, la co-azione.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 4.756,
+          "end": 4.876
+        },
+        {
+          "text": "mattone,",
+          "start": 4.956,
+          "end": 5.496
+        },
+        {
+          "text": "la",
+          "start": 5.977,
+          "end": 6.057
+        },
+        {
+          "text": "co-azione.",
+          "start": 6.177,
+          "end": 6.897
+        }
+      ]
+    },
+    {
+      "start": 7.397,
+      "end": 9.197,
+      "text": "Quattro passi per arrivare alle comunità.",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 7.397,
+          "end": 7.677
+        },
+        {
+          "text": "passi",
+          "start": 7.737,
+          "end": 8.057
+        },
+        {
+          "text": "per",
+          "start": 8.117,
+          "end": 8.237
+        },
+        {
+          "text": "arrivare",
+          "start": 8.257,
+          "end": 8.597
+        },
+        {
+          "text": "alle",
+          "start": 8.617,
+          "end": 8.757
+        },
+        {
+          "text": "comunità.",
+          "start": 8.797,
+          "end": 9.197
+        }
+      ]
+    },
+    {
+      "start": 9.697,
+      "end": 11.937,
+      "text": "E più canali insieme vedono meglio di uno.",
+      "words": [
+        {
+          "text": "E",
+          "start": 9.697,
+          "end": 9.737
+        },
+        {
+          "text": "più",
+          "start": 9.837,
+          "end": 9.957
+        },
+        {
+          "text": "canali",
+          "start": 10.037,
+          "end": 10.357
+        },
+        {
+          "text": "insieme",
+          "start": 10.397,
+          "end": 10.777
+        },
+        {
+          "text": "vedono",
+          "start": 10.937,
+          "end": 11.217
+        },
+        {
+          "text": "meglio",
+          "start": 11.317,
+          "end": 11.617
+        },
+        {
+          "text": "di",
+          "start": 11.657,
+          "end": 11.717
+        },
+        {
+          "text": "uno.",
+          "start": 11.797,
+          "end": 11.937
+        }
+      ]
+    },
+    {
+      "start": 12.777,
+      "end": 17.717,
+      "text": "Restano problemi aperti: più piattaforme, contenuti generati dall'intelligenza artificiale,",
+      "words": [
+        {
+          "text": "Restano",
+          "start": 12.777,
+          "end": 13.057
+        },
+        {
+          "text": "problemi",
+          "start": 13.077,
+          "end": 13.377
+        },
+        {
+          "text": "aperti:",
+          "start": 13.417,
+          "end": 13.817
+        },
+        {
+          "text": "più",
+          "start": 14.377,
+          "end": 14.477
+        },
+        {
+          "text": "piattaforme,",
+          "start": 14.557,
+          "end": 15.217
+        },
+        {
+          "text": "contenuti",
+          "start": 15.617,
+          "end": 16.037
+        },
+        {
+          "text": "generati",
+          "start": 16.097,
+          "end": 16.477
+        },
+        {
+          "text": "dall'intelligenza",
+          "start": 16.517,
+          "end": 17.097
+        },
+        {
+          "text": "artificiale,",
+          "start": 17.137,
+          "end": 17.717
+        }
+      ]
+    },
+    {
+      "start": 18.278,
+      "end": 21.098,
+      "text": "e la responsabilità di accusare qualcuno sulla base di un grafo.",
+      "words": [
+        {
+          "text": "e",
+          "start": 18.278,
+          "end": 18.318
+        },
+        {
+          "text": "la",
+          "start": 18.358,
+          "end": 18.418
+        },
+        {
+          "text": "responsabilità",
+          "start": 18.478,
+          "end": 19.218
+        },
+        {
+          "text": "di",
+          "start": 19.278,
+          "end": 19.318
+        },
+        {
+          "text": "accusare",
+          "start": 19.358,
+          "end": 19.718
+        },
+        {
+          "text": "qualcuno",
+          "start": 19.758,
+          "end": 20.138
+        },
+        {
+          "text": "sulla",
+          "start": 20.198,
+          "end": 20.378
+        },
+        {
+          "text": "base",
+          "start": 20.418,
+          "end": 20.598
+        },
+        {
+          "text": "di",
+          "start": 20.638,
+          "end": 20.678
+        },
+        {
+          "text": "un",
+          "start": 20.718,
+          "end": 20.778
+        },
+        {
+          "text": "grafo.",
+          "start": 20.798,
+          "end": 21.098
+        }
+      ]
+    },
+    {
+      "start": 22.078,
+      "end": 24.278,
+      "text": "Qui finisce il viaggio fra i dati senza etichette.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 22.078,
+          "end": 22.198
+        },
+        {
+          "text": "finisce",
+          "start": 22.358,
+          "end": 22.658
+        },
+        {
+          "text": "il",
+          "start": 22.698,
+          "end": 22.758
+        },
+        {
+          "text": "viaggio",
+          "start": 22.798,
+          "end": 23.098
+        },
+        {
+          "text": "fra",
+          "start": 23.138,
+          "end": 23.218
+        },
+        {
+          "text": "i",
+          "start": 23.278,
+          "end": 23.318
+        },
+        {
+          "text": "dati",
+          "start": 23.338,
+          "end": 23.518
+        },
+        {
+          "text": "senza",
+          "start": 23.578,
+          "end": 23.798
+        },
+        {
+          "text": "etichette.",
+          "start": 23.838,
+          "end": 24.278
+        }
+      ]
+    },
+    {
+      "start": 24.738,
+      "end": 27.978,
+      "text": "Da adesso ogni esempio ha una risposta giusta scritta accanto,",
+      "words": [
+        {
+          "text": "Da",
+          "start": 24.738,
+          "end": 24.798
+        },
+        {
+          "text": "adesso",
+          "start": 24.858,
+          "end": 25.198
+        },
+        {
+          "text": "ogni",
+          "start": 25.378,
+          "end": 25.638
+        },
+        {
+          "text": "esempio",
+          "start": 25.698,
+          "end": 26.158
+        },
+        {
+          "text": "ha",
+          "start": 26.258,
+          "end": 26.318
+        },
+        {
+          "text": "una",
+          "start": 26.378,
+          "end": 26.478
+        },
+        {
+          "text": "risposta",
+          "start": 26.518,
+          "end": 26.898
+        },
+        {
+          "text": "giusta",
+          "start": 26.938,
+          "end": 27.178
+        },
+        {
+          "text": "scritta",
+          "start": 27.218,
+          "end": 27.518
+        },
+        {
+          "text": "accanto,",
+          "start": 27.558,
+          "end": 27.978
+        }
+      ]
+    },
+    {
+      "start": 28.458,
+      "end": 31.759,
+      "text": "e il compito cambia: imparare a prevederla per gli esempi nuovi.",
+      "words": [
+        {
+          "text": "e",
+          "start": 28.458,
+          "end": 28.498
+        },
+        {
+          "text": "il",
+          "start": 28.538,
+          "end": 28.598
+        },
+        {
+          "text": "compito",
+          "start": 28.638,
+          "end": 28.958
+        },
+        {
+          "text": "cambia:",
+          "start": 28.998,
+          "end": 29.338
+        },
+        {
+          "text": "imparare",
+          "start": 29.798,
+          "end": 30.198
+        },
+        {
+          "text": "a",
+          "start": 30.259,
+          "end": 30.299
+        },
+        {
+          "text": "prevederla",
+          "start": 30.339,
+          "end": 30.899
+        },
+        {
+          "text": "per",
+          "start": 30.959,
+          "end": 31.059
+        },
+        {
+          "text": "gli",
+          "start": 31.079,
+          "end": 31.179
+        },
+        {
+          "text": "esempi",
+          "start": 31.199,
+          "end": 31.459
+        },
+        {
+          "text": "nuovi.",
+          "start": 31.519,
+          "end": 31.759
+        }
+      ]
+    },
+    {
+      "start": 32.439,
+      "end": 34.739,
+      "text": "Cominciamo dal modello più leggibile di tutti:",
+      "words": [
+        {
+          "text": "Cominciamo",
+          "start": 32.439,
+          "end": 32.859
+        },
+        {
+          "text": "dal",
+          "start": 33.059,
+          "end": 33.199
+        },
+        {
+          "text": "modello",
+          "start": 33.239,
+          "end": 33.559
+        },
+        {
+          "text": "più",
+          "start": 33.619,
+          "end": 33.719
+        },
+        {
+          "text": "leggibile",
+          "start": 33.819,
+          "end": 34.299
+        },
+        {
+          "text": "di",
+          "start": 34.339,
+          "end": 34.399
+        },
+        {
+          "text": "tutti:",
+          "start": 34.439,
+          "end": 34.739
+        }
+      ]
+    },
+    {
+      "start": 35.319,
+      "end": 36.319,
+      "text": "l'albero di decisione.",
+      "words": [
+        {
+          "text": "l'albero",
+          "start": 35.319,
+          "end": 35.699
+        },
+        {
+          "text": "di",
+          "start": 35.739,
+          "end": 35.799
+        },
+        {
+          "text": "decisione.",
+          "start": 35.839,
+          "end": 36.319
+        }
+      ]
+    }
+  ]
+}

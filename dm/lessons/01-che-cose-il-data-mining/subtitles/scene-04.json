@@ -1,0 +1,695 @@
+{
+  "duration": 48.11,
+  "segments": [
+    {
+      "start": 0.904,
+      "end": 2.584,
+      "text": "Perché non basta la statistica di sempre?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 0.904,
+          "end": 1.104
+        },
+        {
+          "text": "non",
+          "start": 1.164,
+          "end": 1.264
+        },
+        {
+          "text": "basta",
+          "start": 1.284,
+          "end": 1.504
+        },
+        {
+          "text": "la",
+          "start": 1.584,
+          "end": 1.624
+        },
+        {
+          "text": "statistica",
+          "start": 1.644,
+          "end": 2.124
+        },
+        {
+          "text": "di",
+          "start": 2.164,
+          "end": 2.204
+        },
+        {
+          "text": "sempre?",
+          "start": 2.264,
+          "end": 2.584
+        }
+      ]
+    },
+    {
+      "start": 3.324,
+      "end": 8.905,
+      "text": "Primo, la scala: un algoritmo quadratico su un milione di righe fa mille miliardi di",
+      "words": [
+        {
+          "text": "Primo,",
+          "start": 3.324,
+          "end": 3.584
+        },
+        {
+          "text": "la",
+          "start": 4.124,
+          "end": 4.184
+        },
+        {
+          "text": "scala:",
+          "start": 4.264,
+          "end": 4.604
+        },
+        {
+          "text": "un",
+          "start": 5.084,
+          "end": 5.164
+        },
+        {
+          "text": "algoritmo",
+          "start": 5.204,
+          "end": 5.624
+        },
+        {
+          "text": "quadratico",
+          "start": 5.705,
+          "end": 6.325
+        },
+        {
+          "text": "su",
+          "start": 6.425,
+          "end": 6.505
+        },
+        {
+          "text": "un",
+          "start": 6.565,
+          "end": 6.625
+        },
+        {
+          "text": "milione",
+          "start": 6.685,
+          "end": 7.085
+        },
+        {
+          "text": "di",
+          "start": 7.125,
+          "end": 7.185
+        },
+        {
+          "text": "righe",
+          "start": 7.225,
+          "end": 7.445
+        },
+        {
+          "text": "fa",
+          "start": 7.585,
+          "end": 7.665
+        },
+        {
+          "text": "mille",
+          "start": 7.925,
+          "end": 8.285
+        },
+        {
+          "text": "miliardi",
+          "start": 8.365,
+          "end": 8.805
+        },
+        {
+          "text": "di",
+          "start": 8.845,
+          "end": 8.905
+        }
+      ]
+    },
+    {
+      "start": 8.945,
+      "end": 9.265,
+      "text": "passi.",
+      "words": [
+        {
+          "text": "passi.",
+          "start": 8.945,
+          "end": 9.265
+        }
+      ]
+    },
+    {
+      "start": 10.165,
+      "end": 16.126,
+      "text": "Secondo, la dimensionalità: con migliaia di colonne, le distanze smettono di significare quello che ti",
+      "words": [
+        {
+          "text": "Secondo,",
+          "start": 10.165,
+          "end": 10.545
+        },
+        {
+          "text": "la",
+          "start": 10.985,
+          "end": 11.045
+        },
+        {
+          "text": "dimensionalità:",
+          "start": 11.165,
+          "end": 12.065
+        },
+        {
+          "text": "con",
+          "start": 12.605,
+          "end": 12.745
+        },
+        {
+          "text": "migliaia",
+          "start": 12.825,
+          "end": 13.225
+        },
+        {
+          "text": "di",
+          "start": 13.265,
+          "end": 13.325
+        },
+        {
+          "text": "colonne,",
+          "start": 13.365,
+          "end": 13.726
+        },
+        {
+          "text": "le",
+          "start": 14.046,
+          "end": 14.106
+        },
+        {
+          "text": "distanze",
+          "start": 14.146,
+          "end": 14.506
+        },
+        {
+          "text": "smettono",
+          "start": 14.606,
+          "end": 15.046
+        },
+        {
+          "text": "di",
+          "start": 15.086,
+          "end": 15.146
+        },
+        {
+          "text": "significare",
+          "start": 15.186,
+          "end": 15.686
+        },
+        {
+          "text": "quello",
+          "start": 15.746,
+          "end": 15.946
+        },
+        {
+          "text": "che",
+          "start": 15.966,
+          "end": 16.026
+        },
+        {
+          "text": "ti",
+          "start": 16.066,
+          "end": 16.126
+        }
+      ]
+    },
+    {
+      "start": 16.166,
+      "end": 16.526,
+      "text": "aspetti.",
+      "words": [
+        {
+          "text": "aspetti.",
+          "start": 16.166,
+          "end": 16.526
+        }
+      ]
+    },
+    {
+      "start": 16.986,
+      "end": 17.526,
+      "text": "Ci torneremo.",
+      "words": [
+        {
+          "text": "Ci",
+          "start": 16.986,
+          "end": 17.066
+        },
+        {
+          "text": "torneremo.",
+          "start": 17.106,
+          "end": 17.526
+        }
+      ]
+    },
+    {
+      "start": 18.406,
+      "end": 21.767,
+      "text": "Terzo, i dati non sono solo tabelle: sono testi,",
+      "words": [
+        {
+          "text": "Terzo,",
+          "start": 18.406,
+          "end": 18.746
+        },
+        {
+          "text": "i",
+          "start": 19.226,
+          "end": 19.266
+        },
+        {
+          "text": "dati",
+          "start": 19.306,
+          "end": 19.546
+        },
+        {
+          "text": "non",
+          "start": 19.726,
+          "end": 19.866
+        },
+        {
+          "text": "sono",
+          "start": 19.926,
+          "end": 20.106
+        },
+        {
+          "text": "solo",
+          "start": 20.166,
+          "end": 20.326
+        },
+        {
+          "text": "tabelle:",
+          "start": 20.366,
+          "end": 20.726
+        },
+        {
+          "text": "sono",
+          "start": 21.106,
+          "end": 21.267
+        },
+        {
+          "text": "testi,",
+          "start": 21.367,
+          "end": 21.767
+        }
+      ]
+    },
+    {
+      "start": 22.107,
+      "end": 23.887,
+      "text": "reti sociali, serie temporali.",
+      "words": [
+        {
+          "text": "reti",
+          "start": 22.107,
+          "end": 22.307
+        },
+        {
+          "text": "sociali,",
+          "start": 22.347,
+          "end": 22.787
+        },
+        {
+          "text": "serie",
+          "start": 22.987,
+          "end": 23.247
+        },
+        {
+          "text": "temporali.",
+          "start": 23.287,
+          "end": 23.887
+        }
+      ]
+    },
+    {
+      "start": 24.607,
+      "end": 29.148,
+      "text": "Quarto, i dati spesso non sono tuoi, e non stanno in un posto solo.",
+      "words": [
+        {
+          "text": "Quarto,",
+          "start": 24.607,
+          "end": 25.007
+        },
+        {
+          "text": "i",
+          "start": 25.507,
+          "end": 25.547
+        },
+        {
+          "text": "dati",
+          "start": 25.587,
+          "end": 25.787
+        },
+        {
+          "text": "spesso",
+          "start": 25.847,
+          "end": 26.147
+        },
+        {
+          "text": "non",
+          "start": 26.407,
+          "end": 26.547
+        },
+        {
+          "text": "sono",
+          "start": 26.627,
+          "end": 26.807
+        },
+        {
+          "text": "tuoi,",
+          "start": 26.847,
+          "end": 27.127
+        },
+        {
+          "text": "e",
+          "start": 27.467,
+          "end": 27.507
+        },
+        {
+          "text": "non",
+          "start": 27.627,
+          "end": 27.787
+        },
+        {
+          "text": "stanno",
+          "start": 27.867,
+          "end": 28.267
+        },
+        {
+          "text": "in",
+          "start": 28.367,
+          "end": 28.447
+        },
+        {
+          "text": "un",
+          "start": 28.487,
+          "end": 28.547
+        },
+        {
+          "text": "posto",
+          "start": 28.587,
+          "end": 28.827
+        },
+        {
+          "text": "solo.",
+          "start": 28.887,
+          "end": 29.148
+        }
+      ]
+    },
+    {
+      "start": 29.608,
+      "end": 30.848,
+      "text": "Ed è anche un problema di privacy.",
+      "words": [
+        {
+          "text": "Ed",
+          "start": 29.608,
+          "end": 29.668
+        },
+        {
+          "text": "è",
+          "start": 29.708,
+          "end": 29.748
+        },
+        {
+          "text": "anche",
+          "start": 29.768,
+          "end": 29.948
+        },
+        {
+          "text": "un",
+          "start": 29.968,
+          "end": 30.028
+        },
+        {
+          "text": "problema",
+          "start": 30.048,
+          "end": 30.328
+        },
+        {
+          "text": "di",
+          "start": 30.368,
+          "end": 30.428
+        },
+        {
+          "text": "privacy.",
+          "start": 30.448,
+          "end": 30.848
+        }
+      ]
+    },
+    {
+      "start": 31.728,
+      "end": 33.488,
+      "text": "Quinto, si rovescia il metodo.",
+      "words": [
+        {
+          "text": "Quinto,",
+          "start": 31.728,
+          "end": 32.088
+        },
+        {
+          "text": "si",
+          "start": 32.648,
+          "end": 32.728
+        },
+        {
+          "text": "rovescia",
+          "start": 32.768,
+          "end": 33.048
+        },
+        {
+          "text": "il",
+          "start": 33.088,
+          "end": 33.148
+        },
+        {
+          "text": "metodo.",
+          "start": 33.168,
+          "end": 33.488
+        }
+      ]
+    },
+    {
+      "start": 34.168,
+      "end": 37.309,
+      "text": "Di solito hai un'ipotesi e raccogli i dati per provarla.",
+      "words": [
+        {
+          "text": "Di",
+          "start": 34.168,
+          "end": 34.228
+        },
+        {
+          "text": "solito",
+          "start": 34.268,
+          "end": 34.588
+        },
+        {
+          "text": "hai",
+          "start": 34.728,
+          "end": 34.888
+        },
+        {
+          "text": "un'ipotesi",
+          "start": 34.928,
+          "end": 35.568
+        },
+        {
+          "text": "e",
+          "start": 35.808,
+          "end": 35.848
+        },
+        {
+          "text": "raccogli",
+          "start": 35.928,
+          "end": 36.248
+        },
+        {
+          "text": "i",
+          "start": 36.268,
+          "end": 36.308
+        },
+        {
+          "text": "dati",
+          "start": 36.348,
+          "end": 36.608
+        },
+        {
+          "text": "per",
+          "start": 36.688,
+          "end": 36.809
+        },
+        {
+          "text": "provarla.",
+          "start": 36.869,
+          "end": 37.309
+        }
+      ]
+    },
+    {
+      "start": 37.849,
+      "end": 41.789,
+      "text": "Qui hai già i dati, e generi migliaia di ipotesi da controllare.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 37.849,
+          "end": 38.029
+        },
+        {
+          "text": "hai",
+          "start": 38.169,
+          "end": 38.329
+        },
+        {
+          "text": "già",
+          "start": 38.509,
+          "end": 38.609
+        },
+        {
+          "text": "i",
+          "start": 38.749,
+          "end": 38.789
+        },
+        {
+          "text": "dati,",
+          "start": 38.829,
+          "end": 39.129
+        },
+        {
+          "text": "e",
+          "start": 39.429,
+          "end": 39.469
+        },
+        {
+          "text": "generi",
+          "start": 39.529,
+          "end": 39.829
+        },
+        {
+          "text": "migliaia",
+          "start": 39.949,
+          "end": 40.529
+        },
+        {
+          "text": "di",
+          "start": 40.569,
+          "end": 40.629
+        },
+        {
+          "text": "ipotesi",
+          "start": 40.689,
+          "end": 41.069
+        },
+        {
+          "text": "da",
+          "start": 41.129,
+          "end": 41.189
+        },
+        {
+          "text": "controllare.",
+          "start": 41.229,
+          "end": 41.789
+        }
+      ]
+    },
+    {
+      "start": 42.309,
+      "end": 45.19,
+      "text": "È potente, ma pericoloso: se cerchi abbastanza a lungo,",
+      "words": [
+        {
+          "text": "È",
+          "start": 42.309,
+          "end": 42.349
+        },
+        {
+          "text": "potente,",
+          "start": 42.369,
+          "end": 42.769
+        },
+        {
+          "text": "ma",
+          "start": 42.909,
+          "end": 42.989
+        },
+        {
+          "text": "pericoloso:",
+          "start": 43.049,
+          "end": 43.609
+        },
+        {
+          "text": "se",
+          "start": 44.089,
+          "end": 44.149
+        },
+        {
+          "text": "cerchi",
+          "start": 44.209,
+          "end": 44.409
+        },
+        {
+          "text": "abbastanza",
+          "start": 44.449,
+          "end": 44.83
+        },
+        {
+          "text": "a",
+          "start": 44.85,
+          "end": 44.89
+        },
+        {
+          "text": "lungo,",
+          "start": 44.93,
+          "end": 45.19
+        }
+      ]
+    },
+    {
+      "start": 45.31,
+      "end": 47.61,
+      "text": "qualcosa trovi sempre, anche nel rumore.",
+      "words": [
+        {
+          "text": "qualcosa",
+          "start": 45.31,
+          "end": 45.67
+        },
+        {
+          "text": "trovi",
+          "start": 45.73,
+          "end": 45.93
+        },
+        {
+          "text": "sempre,",
+          "start": 46.01,
+          "end": 46.39
+        },
+        {
+          "text": "anche",
+          "start": 46.73,
+          "end": 47.01
+        },
+        {
+          "text": "nel",
+          "start": 47.07,
+          "end": 47.21
+        },
+        {
+          "text": "rumore.",
+          "start": 47.27,
+          "end": 47.61
+        }
+      ]
+    }
+  ]
+}

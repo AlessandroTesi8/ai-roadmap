@@ -1,0 +1,645 @@
+{
+  "duration": 42.881,
+  "segments": [
+    {
+      "start": 0.897,
+      "end": 2.037,
+      "text": "Un esempio solo non basta.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.897,
+          "end": 0.957
+        },
+        {
+          "text": "esempio",
+          "start": 0.997,
+          "end": 1.257
+        },
+        {
+          "text": "solo",
+          "start": 1.297,
+          "end": 1.497
+        },
+        {
+          "text": "non",
+          "start": 1.537,
+          "end": 1.657
+        },
+        {
+          "text": "basta.",
+          "start": 1.697,
+          "end": 2.037
+        }
+      ]
+    },
+    {
+      "start": 2.637,
+      "end": 5.138,
+      "text": "Un'epoca è un giro completo su tutti i dati.",
+      "words": [
+        {
+          "text": "Un'epoca",
+          "start": 2.637,
+          "end": 3.137
+        },
+        {
+          "text": "è",
+          "start": 3.317,
+          "end": 3.357
+        },
+        {
+          "text": "un",
+          "start": 3.417,
+          "end": 3.497
+        },
+        {
+          "text": "giro",
+          "start": 3.537,
+          "end": 3.737
+        },
+        {
+          "text": "completo",
+          "start": 3.837,
+          "end": 4.358
+        },
+        {
+          "text": "su",
+          "start": 4.398,
+          "end": 4.478
+        },
+        {
+          "text": "tutti",
+          "start": 4.558,
+          "end": 4.778
+        },
+        {
+          "text": "i",
+          "start": 4.818,
+          "end": 4.858
+        },
+        {
+          "text": "dati.",
+          "start": 4.878,
+          "end": 5.138
+        }
+      ]
+    },
+    {
+      "start": 5.958,
+      "end": 9.278,
+      "text": "Puoi correggere i pesi dopo ogni esempio: tante correzioni,",
+      "words": [
+        {
+          "text": "Puoi",
+          "start": 5.958,
+          "end": 6.118
+        },
+        {
+          "text": "correggere",
+          "start": 6.158,
+          "end": 6.558
+        },
+        {
+          "text": "i",
+          "start": 6.578,
+          "end": 6.618
+        },
+        {
+          "text": "pesi",
+          "start": 6.638,
+          "end": 6.858
+        },
+        {
+          "text": "dopo",
+          "start": 6.898,
+          "end": 7.078
+        },
+        {
+          "text": "ogni",
+          "start": 7.158,
+          "end": 7.318
+        },
+        {
+          "text": "esempio:",
+          "start": 7.358,
+          "end": 7.778
+        },
+        {
+          "text": "tante",
+          "start": 8.278,
+          "end": 8.538
+        },
+        {
+          "text": "correzioni,",
+          "start": 8.678,
+          "end": 9.278
+        }
+      ]
+    },
+    {
+      "start": 9.618,
+      "end": 10.378,
+      "text": "un po' nervose.",
+      "words": [
+        {
+          "text": "un",
+          "start": 9.618,
+          "end": 9.678
+        },
+        {
+          "text": "po'",
+          "start": 9.738,
+          "end": 9.818
+        },
+        {
+          "text": "nervose.",
+          "start": 9.918,
+          "end": 10.378
+        }
+      ]
+    },
+    {
+      "start": 11.078,
+      "end": 12.678,
+      "text": "Oppure dopo averli visti tutti:",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 11.078,
+          "end": 11.398
+        },
+        {
+          "text": "dopo",
+          "start": 11.658,
+          "end": 11.798
+        },
+        {
+          "text": "averli",
+          "start": 11.838,
+          "end": 12.078
+        },
+        {
+          "text": "visti",
+          "start": 12.118,
+          "end": 12.338
+        },
+        {
+          "text": "tutti:",
+          "start": 12.398,
+          "end": 12.678
+        }
+      ]
+    },
+    {
+      "start": 13.398,
+      "end": 15.118,
+      "text": "una sola, molto ponderata.",
+      "words": [
+        {
+          "text": "una",
+          "start": 13.398,
+          "end": 13.598
+        },
+        {
+          "text": "sola,",
+          "start": 13.698,
+          "end": 13.978
+        },
+        {
+          "text": "molto",
+          "start": 14.258,
+          "end": 14.538
+        },
+        {
+          "text": "ponderata.",
+          "start": 14.598,
+          "end": 15.118
+        }
+      ]
+    },
+    {
+      "start": 15.959,
+      "end": 18.379,
+      "text": "Di solito si sta in mezzo: gruppi di qualche decina,",
+      "words": [
+        {
+          "text": "Di",
+          "start": 15.959,
+          "end": 16.019
+        },
+        {
+          "text": "solito",
+          "start": 16.059,
+          "end": 16.339
+        },
+        {
+          "text": "si",
+          "start": 16.399,
+          "end": 16.459
+        },
+        {
+          "text": "sta",
+          "start": 16.499,
+          "end": 16.579
+        },
+        {
+          "text": "in",
+          "start": 16.639,
+          "end": 16.679
+        },
+        {
+          "text": "mezzo:",
+          "start": 16.719,
+          "end": 16.979
+        },
+        {
+          "text": "gruppi",
+          "start": 17.319,
+          "end": 17.559
+        },
+        {
+          "text": "di",
+          "start": 17.599,
+          "end": 17.659
+        },
+        {
+          "text": "qualche",
+          "start": 17.699,
+          "end": 17.959
+        },
+        {
+          "text": "decina,",
+          "start": 17.999,
+          "end": 18.379
+        }
+      ]
+    },
+    {
+      "start": 18.739,
+      "end": 20.819,
+      "text": "si fa la media dei gradienti, e si corregge.",
+      "words": [
+        {
+          "text": "si",
+          "start": 18.739,
+          "end": 18.799
+        },
+        {
+          "text": "fa",
+          "start": 18.859,
+          "end": 18.919
+        },
+        {
+          "text": "la",
+          "start": 18.979,
+          "end": 19.039
+        },
+        {
+          "text": "media",
+          "start": 19.099,
+          "end": 19.359
+        },
+        {
+          "text": "dei",
+          "start": 19.399,
+          "end": 19.499
+        },
+        {
+          "text": "gradienti,",
+          "start": 19.539,
+          "end": 20.019
+        },
+        {
+          "text": "e",
+          "start": 20.199,
+          "end": 20.239
+        },
+        {
+          "text": "si",
+          "start": 20.279,
+          "end": 20.339
+        },
+        {
+          "text": "corregge.",
+          "start": 20.379,
+          "end": 20.819
+        }
+      ]
+    },
+    {
+      "start": 21.679,
+      "end": 24.899,
+      "text": "Mille esempi a gruppi di cento: dieci correzioni per epoca.",
+      "words": [
+        {
+          "text": "Mille",
+          "start": 21.679,
+          "end": 21.959
+        },
+        {
+          "text": "esempi",
+          "start": 22.019,
+          "end": 22.339
+        },
+        {
+          "text": "a",
+          "start": 22.379,
+          "end": 22.419
+        },
+        {
+          "text": "gruppi",
+          "start": 22.439,
+          "end": 22.679
+        },
+        {
+          "text": "di",
+          "start": 22.719,
+          "end": 22.779
+        },
+        {
+          "text": "cento:",
+          "start": 22.819,
+          "end": 23.159
+        },
+        {
+          "text": "dieci",
+          "start": 23.639,
+          "end": 23.939
+        },
+        {
+          "text": "correzioni",
+          "start": 23.979,
+          "end": 24.439
+        },
+        {
+          "text": "per",
+          "start": 24.479,
+          "end": 24.579
+        },
+        {
+          "text": "epoca.",
+          "start": 24.639,
+          "end": 24.899
+        }
+      ]
+    },
+    {
+      "start": 25.919,
+      "end": 27.299,
+      "text": "Poi ci sono le scelte di progetto:",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 25.919,
+          "end": 26.039
+        },
+        {
+          "text": "ci",
+          "start": 26.059,
+          "end": 26.139
+        },
+        {
+          "text": "sono",
+          "start": 26.179,
+          "end": 26.319
+        },
+        {
+          "text": "le",
+          "start": 26.359,
+          "end": 26.419
+        },
+        {
+          "text": "scelte",
+          "start": 26.439,
+          "end": 26.699
+        },
+        {
+          "text": "di",
+          "start": 26.739,
+          "end": 26.799
+        },
+        {
+          "text": "progetto:",
+          "start": 26.819,
+          "end": 27.299
+        }
+      ]
+    },
+    {
+      "start": 27.94,
+      "end": 31.44,
+      "text": "quanti ingressi, quante uscite, quanti neuroni in mezzo.",
+      "words": [
+        {
+          "text": "quanti",
+          "start": 27.94,
+          "end": 28.18
+        },
+        {
+          "text": "ingressi,",
+          "start": 28.22,
+          "end": 28.72
+        },
+        {
+          "text": "quante",
+          "start": 28.86,
+          "end": 29.1
+        },
+        {
+          "text": "uscite,",
+          "start": 29.14,
+          "end": 29.56
+        },
+        {
+          "text": "quanti",
+          "start": 29.9,
+          "end": 30.26
+        },
+        {
+          "text": "neuroni",
+          "start": 30.34,
+          "end": 30.82
+        },
+        {
+          "text": "in",
+          "start": 30.9,
+          "end": 30.96
+        },
+        {
+          "text": "mezzo.",
+          "start": 31.06,
+          "end": 31.44
+        }
+      ]
+    },
+    {
+      "start": 32.12,
+      "end": 33.62,
+      "text": "Per quest'ultima non c'è formula:",
+      "words": [
+        {
+          "text": "Per",
+          "start": 32.12,
+          "end": 32.22
+        },
+        {
+          "text": "quest'ultima",
+          "start": 32.26,
+          "end": 32.7
+        },
+        {
+          "text": "non",
+          "start": 32.88,
+          "end": 33.0
+        },
+        {
+          "text": "c'è",
+          "start": 33.04,
+          "end": 33.14
+        },
+        {
+          "text": "formula:",
+          "start": 33.22,
+          "end": 33.62
+        }
+      ]
+    },
+    {
+      "start": 34.18,
+      "end": 35.9,
+      "text": "si prova, guardando il validation.",
+      "words": [
+        {
+          "text": "si",
+          "start": 34.18,
+          "end": 34.26
+        },
+        {
+          "text": "prova,",
+          "start": 34.32,
+          "end": 34.62
+        },
+        {
+          "text": "guardando",
+          "start": 34.94,
+          "end": 35.28
+        },
+        {
+          "text": "il",
+          "start": 35.3,
+          "end": 35.36
+        },
+        {
+          "text": "validation.",
+          "start": 35.38,
+          "end": 35.9
+        }
+      ]
+    },
+    {
+      "start": 36.44,
+      "end": 39.801,
+      "text": "E quando l'errore sul validation ricomincia a salire, ci si ferma:",
+      "words": [
+        {
+          "text": "E",
+          "start": 36.44,
+          "end": 36.48
+        },
+        {
+          "text": "quando",
+          "start": 36.5,
+          "end": 36.72
+        },
+        {
+          "text": "l'errore",
+          "start": 36.76,
+          "end": 37.1
+        },
+        {
+          "text": "sul",
+          "start": 37.14,
+          "end": 37.26
+        },
+        {
+          "text": "validation",
+          "start": 37.3,
+          "end": 37.82
+        },
+        {
+          "text": "ricomincia",
+          "start": 37.92,
+          "end": 38.42
+        },
+        {
+          "text": "a",
+          "start": 38.5,
+          "end": 38.54
+        },
+        {
+          "text": "salire,",
+          "start": 38.58,
+          "end": 39.02
+        },
+        {
+          "text": "ci",
+          "start": 39.26,
+          "end": 39.36
+        },
+        {
+          "text": "si",
+          "start": 39.4,
+          "end": 39.48
+        },
+        {
+          "text": "ferma:",
+          "start": 39.52,
+          "end": 39.801
+        }
+      ]
+    },
+    {
+      "start": 40.421,
+      "end": 42.381,
+      "text": "è la stessa curva dell'albero troppo cresciuto.",
+      "words": [
+        {
+          "text": "è",
+          "start": 40.421,
+          "end": 40.461
+        },
+        {
+          "text": "la",
+          "start": 40.521,
+          "end": 40.581
+        },
+        {
+          "text": "stessa",
+          "start": 40.601,
+          "end": 40.821
+        },
+        {
+          "text": "curva",
+          "start": 40.881,
+          "end": 41.121
+        },
+        {
+          "text": "dell'albero",
+          "start": 41.161,
+          "end": 41.601
+        },
+        {
+          "text": "troppo",
+          "start": 41.661,
+          "end": 41.921
+        },
+        {
+          "text": "cresciuto.",
+          "start": 41.941,
+          "end": 42.381
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,721 @@
+{
+  "duration": 51.081,
+  "segments": [
+    {
+      "start": 0.837,
+      "end": 3.257,
+      "text": "Di solito numeri e categorie arrivano insieme.",
+      "words": [
+        {
+          "text": "Di",
+          "start": 0.837,
+          "end": 0.897
+        },
+        {
+          "text": "solito",
+          "start": 0.957,
+          "end": 1.357
+        },
+        {
+          "text": "numeri",
+          "start": 1.557,
+          "end": 1.817
+        },
+        {
+          "text": "e",
+          "start": 1.857,
+          "end": 1.897
+        },
+        {
+          "text": "categorie",
+          "start": 1.897,
+          "end": 2.397
+        },
+        {
+          "text": "arrivano",
+          "start": 2.517,
+          "end": 2.857
+        },
+        {
+          "text": "insieme.",
+          "start": 2.877,
+          "end": 3.257
+        }
+      ]
+    },
+    {
+      "start": 3.877,
+      "end": 8.138,
+      "text": "K-prototypes somma i due mondi: distanza euclidea al quadrato per i numeri,",
+      "words": [
+        {
+          "text": "K-prototypes",
+          "start": 3.877,
+          "end": 4.618
+        },
+        {
+          "text": "somma",
+          "start": 4.838,
+          "end": 5.158
+        },
+        {
+          "text": "i",
+          "start": 5.298,
+          "end": 5.338
+        },
+        {
+          "text": "due",
+          "start": 5.378,
+          "end": 5.498
+        },
+        {
+          "text": "mondi:",
+          "start": 5.538,
+          "end": 5.818
+        },
+        {
+          "text": "distanza",
+          "start": 6.338,
+          "end": 6.738
+        },
+        {
+          "text": "euclidea",
+          "start": 6.798,
+          "end": 7.178
+        },
+        {
+          "text": "al",
+          "start": 7.218,
+          "end": 7.278
+        },
+        {
+          "text": "quadrato",
+          "start": 7.298,
+          "end": 7.658
+        },
+        {
+          "text": "per",
+          "start": 7.698,
+          "end": 7.798
+        },
+        {
+          "text": "i",
+          "start": 7.818,
+          "end": 7.858
+        },
+        {
+          "text": "numeri,",
+          "start": 7.878,
+          "end": 8.138
+        }
+      ]
+    },
+    {
+      "start": 8.618,
+      "end": 10.158,
+      "text": "differenze per le categorie.",
+      "words": [
+        {
+          "text": "differenze",
+          "start": 8.618,
+          "end": 9.238
+        },
+        {
+          "text": "per",
+          "start": 9.378,
+          "end": 9.518
+        },
+        {
+          "text": "le",
+          "start": 9.558,
+          "end": 9.638
+        },
+        {
+          "text": "categorie.",
+          "start": 9.658,
+          "end": 10.158
+        }
+      ]
+    },
+    {
+      "start": 10.918,
+      "end": 14.758,
+      "text": "Gamma decide quanto pesano le categorie, e va scelto con attenzione:",
+      "words": [
+        {
+          "text": "Gamma",
+          "start": 10.918,
+          "end": 11.218
+        },
+        {
+          "text": "decide",
+          "start": 11.458,
+          "end": 11.798
+        },
+        {
+          "text": "quanto",
+          "start": 11.858,
+          "end": 12.098
+        },
+        {
+          "text": "pesano",
+          "start": 12.138,
+          "end": 12.418
+        },
+        {
+          "text": "le",
+          "start": 12.478,
+          "end": 12.538
+        },
+        {
+          "text": "categorie,",
+          "start": 12.558,
+          "end": 13.038
+        },
+        {
+          "text": "e",
+          "start": 13.458,
+          "end": 13.498
+        },
+        {
+          "text": "va",
+          "start": 13.618,
+          "end": 13.678
+        },
+        {
+          "text": "scelto",
+          "start": 13.718,
+          "end": 14.038
+        },
+        {
+          "text": "con",
+          "start": 14.098,
+          "end": 14.218
+        },
+        {
+          "text": "attenzione:",
+          "start": 14.238,
+          "end": 14.758
+        }
+      ]
+    },
+    {
+      "start": 15.098,
+      "end": 18.078,
+      "text": "se il reddito è in euro, le sue differenze sono milioni.",
+      "words": [
+        {
+          "text": "se",
+          "start": 15.098,
+          "end": 15.158
+        },
+        {
+          "text": "il",
+          "start": 15.198,
+          "end": 15.258
+        },
+        {
+          "text": "reddito",
+          "start": 15.318,
+          "end": 15.638
+        },
+        {
+          "text": "è",
+          "start": 15.818,
+          "end": 15.858
+        },
+        {
+          "text": "in",
+          "start": 15.978,
+          "end": 16.058
+        },
+        {
+          "text": "euro,",
+          "start": 16.158,
+          "end": 16.438
+        },
+        {
+          "text": "le",
+          "start": 16.898,
+          "end": 16.958
+        },
+        {
+          "text": "sue",
+          "start": 16.998,
+          "end": 17.098
+        },
+        {
+          "text": "differenze",
+          "start": 17.118,
+          "end": 17.518
+        },
+        {
+          "text": "sono",
+          "start": 17.558,
+          "end": 17.698
+        },
+        {
+          "text": "milioni.",
+          "start": 17.738,
+          "end": 18.078
+        }
+      ]
+    },
+    {
+      "start": 19.219,
+      "end": 20.579,
+      "text": "Gower è più elegante.",
+      "words": [
+        {
+          "text": "Gower",
+          "start": 19.219,
+          "end": 19.619
+        },
+        {
+          "text": "è",
+          "start": 19.859,
+          "end": 19.899
+        },
+        {
+          "text": "più",
+          "start": 19.959,
+          "end": 20.059
+        },
+        {
+          "text": "elegante.",
+          "start": 20.119,
+          "end": 20.579
+        }
+      ]
+    },
+    {
+      "start": 21.299,
+      "end": 23.979,
+      "text": "Ogni attributo dà un contributo fra zero e uno.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 21.299,
+          "end": 21.439
+        },
+        {
+          "text": "attributo",
+          "start": 21.479,
+          "end": 21.919
+        },
+        {
+          "text": "dà",
+          "start": 22.119,
+          "end": 22.199
+        },
+        {
+          "text": "un",
+          "start": 22.279,
+          "end": 22.359
+        },
+        {
+          "text": "contributo",
+          "start": 22.419,
+          "end": 22.979
+        },
+        {
+          "text": "fra",
+          "start": 23.039,
+          "end": 23.119
+        },
+        {
+          "text": "zero",
+          "start": 23.259,
+          "end": 23.519
+        },
+        {
+          "text": "e",
+          "start": 23.699,
+          "end": 23.739
+        },
+        {
+          "text": "uno.",
+          "start": 23.819,
+          "end": 23.979
+        }
+      ]
+    },
+    {
+      "start": 24.619,
+      "end": 27.019,
+      "text": "Per i numeri, la differenza divisa per l'intervallo.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 24.619,
+          "end": 24.739
+        },
+        {
+          "text": "i",
+          "start": 24.759,
+          "end": 24.799
+        },
+        {
+          "text": "numeri,",
+          "start": 24.839,
+          "end": 25.099
+        },
+        {
+          "text": "la",
+          "start": 25.279,
+          "end": 25.339
+        },
+        {
+          "text": "differenza",
+          "start": 25.379,
+          "end": 25.859
+        },
+        {
+          "text": "divisa",
+          "start": 25.899,
+          "end": 26.219
+        },
+        {
+          "text": "per",
+          "start": 26.279,
+          "end": 26.399
+        },
+        {
+          "text": "l'intervallo.",
+          "start": 26.439,
+          "end": 27.019
+        }
+      ]
+    },
+    {
+      "start": 27.499,
+      "end": 29.379,
+      "text": "Per le categorie, zero o uno.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 27.499,
+          "end": 27.619
+        },
+        {
+          "text": "le",
+          "start": 27.659,
+          "end": 27.719
+        },
+        {
+          "text": "categorie,",
+          "start": 27.759,
+          "end": 28.239
+        },
+        {
+          "text": "zero",
+          "start": 28.659,
+          "end": 28.899
+        },
+        {
+          "text": "o",
+          "start": 29.079,
+          "end": 29.119
+        },
+        {
+          "text": "uno.",
+          "start": 29.199,
+          "end": 29.379
+        }
+      ]
+    },
+    {
+      "start": 29.959,
+      "end": 30.699,
+      "text": "Poi fai la media.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 29.959,
+          "end": 30.139
+        },
+        {
+          "text": "fai",
+          "start": 30.179,
+          "end": 30.319
+        },
+        {
+          "text": "la",
+          "start": 30.359,
+          "end": 30.399
+        },
+        {
+          "text": "media.",
+          "start": 30.439,
+          "end": 30.699
+        }
+      ]
+    },
+    {
+      "start": 31.519,
+      "end": 34.6,
+      "text": "Trentacinque e trentasette anni, su un intervallo di quaranta:",
+      "words": [
+        {
+          "text": "Trentacinque",
+          "start": 31.519,
+          "end": 32.139
+        },
+        {
+          "text": "e",
+          "start": 32.299,
+          "end": 32.339
+        },
+        {
+          "text": "trentasette",
+          "start": 32.399,
+          "end": 32.919
+        },
+        {
+          "text": "anni,",
+          "start": 32.999,
+          "end": 33.219
+        },
+        {
+          "text": "su",
+          "start": 33.439,
+          "end": 33.499
+        },
+        {
+          "text": "un",
+          "start": 33.559,
+          "end": 33.619
+        },
+        {
+          "text": "intervallo",
+          "start": 33.639,
+          "end": 34.059
+        },
+        {
+          "text": "di",
+          "start": 34.079,
+          "end": 34.139
+        },
+        {
+          "text": "quaranta:",
+          "start": 34.179,
+          "end": 34.6
+        }
+      ]
+    },
+    {
+      "start": 35.26,
+      "end": 36.22,
+      "text": "zero zero cinque.",
+      "words": [
+        {
+          "text": "zero",
+          "start": 35.26,
+          "end": 35.52
+        },
+        {
+          "text": "zero",
+          "start": 35.72,
+          "end": 35.88
+        },
+        {
+          "text": "cinque.",
+          "start": 35.94,
+          "end": 36.22
+        }
+      ]
+    },
+    {
+      "start": 36.8,
+      "end": 38.04,
+      "text": "Paesi diversi: uno.",
+      "words": [
+        {
+          "text": "Paesi",
+          "start": 36.8,
+          "end": 37.06
+        },
+        {
+          "text": "diversi:",
+          "start": 37.08,
+          "end": 37.52
+        },
+        {
+          "text": "uno.",
+          "start": 37.84,
+          "end": 38.04
+        }
+      ]
+    },
+    {
+      "start": 38.68,
+      "end": 39.82,
+      "text": "Stesso lavoro: zero.",
+      "words": [
+        {
+          "text": "Stesso",
+          "start": 38.68,
+          "end": 38.96
+        },
+        {
+          "text": "lavoro:",
+          "start": 39.0,
+          "end": 39.28
+        },
+        {
+          "text": "zero.",
+          "start": 39.6,
+          "end": 39.82
+        }
+      ]
+    },
+    {
+      "start": 40.54,
+      "end": 42.1,
+      "text": "In tutto zero trentacinque.",
+      "words": [
+        {
+          "text": "In",
+          "start": 40.54,
+          "end": 40.6
+        },
+        {
+          "text": "tutto",
+          "start": 40.66,
+          "end": 40.94
+        },
+        {
+          "text": "zero",
+          "start": 41.26,
+          "end": 41.46
+        },
+        {
+          "text": "trentacinque.",
+          "start": 41.52,
+          "end": 42.1
+        }
+      ]
+    },
+    {
+      "start": 42.9,
+      "end": 44.56,
+      "text": "La differenza è importante:",
+      "words": [
+        {
+          "text": "La",
+          "start": 42.9,
+          "end": 42.96
+        },
+        {
+          "text": "differenza",
+          "start": 43.0,
+          "end": 43.6
+        },
+        {
+          "text": "è",
+          "start": 43.82,
+          "end": 43.86
+        },
+        {
+          "text": "importante:",
+          "start": 43.94,
+          "end": 44.56
+        }
+      ]
+    },
+    {
+      "start": 45.18,
+      "end": 48.82,
+      "text": "Gower è solo una distanza, quindi la puoi dare al gerarchico,",
+      "words": [
+        {
+          "text": "Gower",
+          "start": 45.18,
+          "end": 45.54
+        },
+        {
+          "text": "è",
+          "start": 45.8,
+          "end": 45.84
+        },
+        {
+          "text": "solo",
+          "start": 46.02,
+          "end": 46.26
+        },
+        {
+          "text": "una",
+          "start": 46.28,
+          "end": 46.38
+        },
+        {
+          "text": "distanza,",
+          "start": 46.42,
+          "end": 46.9
+        },
+        {
+          "text": "quindi",
+          "start": 47.26,
+          "end": 47.5
+        },
+        {
+          "text": "la",
+          "start": 47.54,
+          "end": 47.6
+        },
+        {
+          "text": "puoi",
+          "start": 47.62,
+          "end": 47.78
+        },
+        {
+          "text": "dare",
+          "start": 47.82,
+          "end": 48.02
+        },
+        {
+          "text": "al",
+          "start": 48.1,
+          "end": 48.2
+        },
+        {
+          "text": "gerarchico,",
+          "start": 48.24,
+          "end": 48.82
+        }
+      ]
+    },
+    {
+      "start": 49.18,
+      "end": 50.581,
+      "text": "a DBSCAN, a chi vuoi.",
+      "words": [
+        {
+          "text": "a",
+          "start": 49.18,
+          "end": 49.22
+        },
+        {
+          "text": "DBSCAN,",
+          "start": 49.321,
+          "end": 49.821
+        },
+        {
+          "text": "a",
+          "start": 50.121,
+          "end": 50.161
+        },
+        {
+          "text": "chi",
+          "start": 50.221,
+          "end": 50.301
+        },
+        {
+          "text": "vuoi.",
+          "start": 50.341,
+          "end": 50.581
+        }
+      ]
+    }
+  ]
+}

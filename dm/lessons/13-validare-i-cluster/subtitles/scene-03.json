@@ -1,0 +1,707 @@
+{
+  "duration": 55.738,
+  "segments": [
+    {
+      "start": 0.494,
+      "end": 4.475,
+      "text": "Due parole: coesione, quanto sono compatti i cluster,",
+      "words": [
+        {
+          "text": "Due",
+          "start": 0.494,
+          "end": 0.634
+        },
+        {
+          "text": "parole:",
+          "start": 0.694,
+          "end": 1.034
+        },
+        {
+          "text": "coesione,",
+          "start": 1.654,
+          "end": 2.334
+        },
+        {
+          "text": "quanto",
+          "start": 2.854,
+          "end": 3.194
+        },
+        {
+          "text": "sono",
+          "start": 3.274,
+          "end": 3.455
+        },
+        {
+          "text": "compatti",
+          "start": 3.495,
+          "end": 3.915
+        },
+        {
+          "text": "i",
+          "start": 3.955,
+          "end": 3.995
+        },
+        {
+          "text": "cluster,",
+          "start": 3.995,
+          "end": 4.475
+        }
+      ]
+    },
+    {
+      "start": 5.115,
+      "end": 7.775,
+      "text": "e separazione, quanto sono lontani fra loro.",
+      "words": [
+        {
+          "text": "e",
+          "start": 5.115,
+          "end": 5.155
+        },
+        {
+          "text": "separazione,",
+          "start": 5.435,
+          "end": 6.175
+        },
+        {
+          "text": "quanto",
+          "start": 6.515,
+          "end": 6.775
+        },
+        {
+          "text": "sono",
+          "start": 6.815,
+          "end": 6.995
+        },
+        {
+          "text": "lontani",
+          "start": 7.055,
+          "end": 7.375
+        },
+        {
+          "text": "fra",
+          "start": 7.415,
+          "end": 7.495
+        },
+        {
+          "text": "loro.",
+          "start": 7.595,
+          "end": 7.775
+        }
+      ]
+    },
+    {
+      "start": 9.115,
+      "end": 12.315,
+      "text": "La coesione è la SSE che già conosci, qui chiamata",
+      "words": [
+        {
+          "text": "La",
+          "start": 9.115,
+          "end": 9.175
+        },
+        {
+          "text": "coesione",
+          "start": 9.235,
+          "end": 9.655
+        },
+        {
+          "text": "è",
+          "start": 9.855,
+          "end": 9.895
+        },
+        {
+          "text": "la",
+          "start": 9.995,
+          "end": 10.075
+        },
+        {
+          "text": "SSE",
+          "start": 10.295,
+          "end": 10.655
+        },
+        {
+          "text": "che",
+          "start": 10.775,
+          "end": 10.855
+        },
+        {
+          "text": "già",
+          "start": 10.915,
+          "end": 10.995
+        },
+        {
+          "text": "conosci,",
+          "start": 11.055,
+          "end": 11.455
+        },
+        {
+          "text": "qui",
+          "start": 11.795,
+          "end": 11.915
+        },
+        {
+          "text": "chiamata",
+          "start": 11.975,
+          "end": 12.315
+        }
+      ]
+    },
+    {
+      "start": 12.995,
+      "end": 15.155,
+      "text": "WSS: within, dentro.",
+      "words": [
+        {
+          "text": "WSS:",
+          "start": 12.995,
+          "end": 13.655
+        },
+        {
+          "text": "within,",
+          "start": 14.135,
+          "end": 14.455
+        },
+        {
+          "text": "dentro.",
+          "start": 14.835,
+          "end": 15.155
+        }
+      ]
+    },
+    {
+      "start": 16.095,
+      "end": 19.576,
+      "text": "La separazione è la BSS, between, fra:",
+      "words": [
+        {
+          "text": "La",
+          "start": 16.095,
+          "end": 16.155
+        },
+        {
+          "text": "separazione",
+          "start": 16.215,
+          "end": 16.855
+        },
+        {
+          "text": "è",
+          "start": 17.035,
+          "end": 17.075
+        },
+        {
+          "text": "la",
+          "start": 17.155,
+          "end": 17.215
+        },
+        {
+          "text": "BSS,",
+          "start": 17.335,
+          "end": 18.055
+        },
+        {
+          "text": "between,",
+          "start": 18.556,
+          "end": 18.976
+        },
+        {
+          "text": "fra:",
+          "start": 19.436,
+          "end": 19.576
+        }
+      ]
+    },
+    {
+      "start": 20.316,
+      "end": 23.136,
+      "text": "quanto i centri dei cluster distano dal centro generale,",
+      "words": [
+        {
+          "text": "quanto",
+          "start": 20.316,
+          "end": 20.616
+        },
+        {
+          "text": "i",
+          "start": 20.696,
+          "end": 20.736
+        },
+        {
+          "text": "centri",
+          "start": 20.756,
+          "end": 21.076
+        },
+        {
+          "text": "dei",
+          "start": 21.116,
+          "end": 21.216
+        },
+        {
+          "text": "cluster",
+          "start": 21.236,
+          "end": 21.656
+        },
+        {
+          "text": "distano",
+          "start": 21.736,
+          "end": 22.116
+        },
+        {
+          "text": "dal",
+          "start": 22.156,
+          "end": 22.296
+        },
+        {
+          "text": "centro",
+          "start": 22.356,
+          "end": 22.656
+        },
+        {
+          "text": "generale,",
+          "start": 22.696,
+          "end": 23.136
+        }
+      ]
+    },
+    {
+      "start": 23.496,
+      "end": 24.916,
+      "text": "pesati per il numero di punti.",
+      "words": [
+        {
+          "text": "pesati",
+          "start": 23.496,
+          "end": 23.956
+        },
+        {
+          "text": "per",
+          "start": 24.016,
+          "end": 24.136
+        },
+        {
+          "text": "il",
+          "start": 24.156,
+          "end": 24.216
+        },
+        {
+          "text": "numero",
+          "start": 24.256,
+          "end": 24.476
+        },
+        {
+          "text": "di",
+          "start": 24.516,
+          "end": 24.576
+        },
+        {
+          "text": "punti.",
+          "start": 24.616,
+          "end": 24.916
+        }
+      ]
+    },
+    {
+      "start": 26.116,
+      "end": 28.556,
+      "text": "Quattro punti: uno, due,",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 26.116,
+          "end": 26.396
+        },
+        {
+          "text": "punti:",
+          "start": 26.436,
+          "end": 26.716
+        },
+        {
+          "text": "uno,",
+          "start": 27.516,
+          "end": 27.736
+        },
+        {
+          "text": "due,",
+          "start": 28.316,
+          "end": 28.556
+        }
+      ]
+    },
+    {
+      "start": 29.156,
+      "end": 30.336,
+      "text": "quattro, cinque.",
+      "words": [
+        {
+          "text": "quattro,",
+          "start": 29.156,
+          "end": 29.596
+        },
+        {
+          "text": "cinque.",
+          "start": 29.976,
+          "end": 30.336
+        }
+      ]
+    },
+    {
+      "start": 31.356,
+      "end": 34.657,
+      "text": "Con un cluster solo, tutto l'errore è interno: dieci.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 31.356,
+          "end": 31.496
+        },
+        {
+          "text": "un",
+          "start": 31.536,
+          "end": 31.596
+        },
+        {
+          "text": "cluster",
+          "start": 31.636,
+          "end": 31.936
+        },
+        {
+          "text": "solo,",
+          "start": 32.016,
+          "end": 32.236
+        },
+        {
+          "text": "tutto",
+          "start": 32.436,
+          "end": 32.676
+        },
+        {
+          "text": "l'errore",
+          "start": 32.716,
+          "end": 33.056
+        },
+        {
+          "text": "è",
+          "start": 33.257,
+          "end": 33.297
+        },
+        {
+          "text": "interno:",
+          "start": 33.397,
+          "end": 33.897
+        },
+        {
+          "text": "dieci.",
+          "start": 34.337,
+          "end": 34.657
+        }
+      ]
+    },
+    {
+      "start": 35.477,
+      "end": 39.577,
+      "text": "Con due cluster, l'errore interno scende a uno, e la separazione sale a nove.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 35.477,
+          "end": 35.617
+        },
+        {
+          "text": "due",
+          "start": 35.657,
+          "end": 35.777
+        },
+        {
+          "text": "cluster,",
+          "start": 35.817,
+          "end": 36.237
+        },
+        {
+          "text": "l'errore",
+          "start": 36.397,
+          "end": 36.697
+        },
+        {
+          "text": "interno",
+          "start": 36.737,
+          "end": 37.077
+        },
+        {
+          "text": "scende",
+          "start": 37.117,
+          "end": 37.397
+        },
+        {
+          "text": "a",
+          "start": 37.437,
+          "end": 37.477
+        },
+        {
+          "text": "uno,",
+          "start": 37.537,
+          "end": 37.677
+        },
+        {
+          "text": "e",
+          "start": 38.157,
+          "end": 38.197
+        },
+        {
+          "text": "la",
+          "start": 38.257,
+          "end": 38.317
+        },
+        {
+          "text": "separazione",
+          "start": 38.357,
+          "end": 38.877
+        },
+        {
+          "text": "sale",
+          "start": 38.957,
+          "end": 39.177
+        },
+        {
+          "text": "a",
+          "start": 39.217,
+          "end": 39.257
+        },
+        {
+          "text": "nove.",
+          "start": 39.337,
+          "end": 39.577
+        }
+      ]
+    },
+    {
+      "start": 40.157,
+      "end": 41.477,
+      "text": "La somma è sempre dieci.",
+      "words": [
+        {
+          "text": "La",
+          "start": 40.157,
+          "end": 40.217
+        },
+        {
+          "text": "somma",
+          "start": 40.257,
+          "end": 40.517
+        },
+        {
+          "text": "è",
+          "start": 40.757,
+          "end": 40.797
+        },
+        {
+          "text": "sempre",
+          "start": 40.897,
+          "end": 41.157
+        },
+        {
+          "text": "dieci.",
+          "start": 41.217,
+          "end": 41.477
+        }
+      ]
+    },
+    {
+      "start": 42.437,
+      "end": 44.217,
+      "text": "Non è un caso, è un teorema:",
+      "words": [
+        {
+          "text": "Non",
+          "start": 42.437,
+          "end": 42.577
+        },
+        {
+          "text": "è",
+          "start": 42.617,
+          "end": 42.657
+        },
+        {
+          "text": "un",
+          "start": 42.697,
+          "end": 42.777
+        },
+        {
+          "text": "caso,",
+          "start": 42.817,
+          "end": 43.077
+        },
+        {
+          "text": "è",
+          "start": 43.477,
+          "end": 43.517
+        },
+        {
+          "text": "un",
+          "start": 43.617,
+          "end": 43.717
+        },
+        {
+          "text": "teorema:",
+          "start": 43.777,
+          "end": 44.217
+        }
+      ]
+    },
+    {
+      "start": 44.797,
+      "end": 48.438,
+      "text": "la varianza totale non cambia, la sposti soltanto da dentro a fuori.",
+      "words": [
+        {
+          "text": "la",
+          "start": 44.797,
+          "end": 44.857
+        },
+        {
+          "text": "varianza",
+          "start": 44.897,
+          "end": 45.217
+        },
+        {
+          "text": "totale",
+          "start": 45.257,
+          "end": 45.577
+        },
+        {
+          "text": "non",
+          "start": 45.657,
+          "end": 45.797
+        },
+        {
+          "text": "cambia,",
+          "start": 45.857,
+          "end": 46.217
+        },
+        {
+          "text": "la",
+          "start": 46.557,
+          "end": 46.617
+        },
+        {
+          "text": "sposti",
+          "start": 46.657,
+          "end": 46.957
+        },
+        {
+          "text": "soltanto",
+          "start": 47.037,
+          "end": 47.537
+        },
+        {
+          "text": "da",
+          "start": 47.597,
+          "end": 47.677
+        },
+        {
+          "text": "dentro",
+          "start": 47.717,
+          "end": 47.997
+        },
+        {
+          "text": "a",
+          "start": 48.037,
+          "end": 48.077
+        },
+        {
+          "text": "fuori.",
+          "start": 48.138,
+          "end": 48.438
+        }
+      ]
+    },
+    {
+      "start": 49.198,
+      "end": 54.218,
+      "text": "Quindi K-means, che minimizza la WSS, sta anche massimizzando la separazione,",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 49.198,
+          "end": 49.418
+        },
+        {
+          "text": "K-means,",
+          "start": 49.698,
+          "end": 50.138
+        },
+        {
+          "text": "che",
+          "start": 50.338,
+          "end": 50.438
+        },
+        {
+          "text": "minimizza",
+          "start": 50.538,
+          "end": 50.978
+        },
+        {
+          "text": "la",
+          "start": 51.058,
+          "end": 51.118
+        },
+        {
+          "text": "WSS,",
+          "start": 51.498,
+          "end": 51.938
+        },
+        {
+          "text": "sta",
+          "start": 52.378,
+          "end": 52.458
+        },
+        {
+          "text": "anche",
+          "start": 52.538,
+          "end": 52.698
+        },
+        {
+          "text": "massimizzando",
+          "start": 52.798,
+          "end": 53.498
+        },
+        {
+          "text": "la",
+          "start": 53.538,
+          "end": 53.598
+        },
+        {
+          "text": "separazione,",
+          "start": 53.638,
+          "end": 54.218
+        }
+      ]
+    },
+    {
+      "start": 54.718,
+      "end": 55.238,
+      "text": "a parità di K.",
+      "words": [
+        {
+          "text": "a",
+          "start": 54.718,
+          "end": 54.758
+        },
+        {
+          "text": "parità",
+          "start": 54.798,
+          "end": 55.078
+        },
+        {
+          "text": "di",
+          "start": 55.118,
+          "end": 55.178
+        },
+        {
+          "text": "K.",
+          "start": 55.198,
+          "end": 55.238
+        }
+      ]
+    }
+  ]
+}

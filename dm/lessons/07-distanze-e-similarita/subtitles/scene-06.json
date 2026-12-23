@@ -1,0 +1,513 @@
+{
+  "duration": 39.497,
+  "segments": [
+    {
+      "start": 0.214,
+      "end": 2.595,
+      "text": "Tutto il clustering dipende da questa scelta.",
+      "words": [
+        {
+          "text": "Tutto",
+          "start": 0.214,
+          "end": 0.514
+        },
+        {
+          "text": "il",
+          "start": 0.554,
+          "end": 0.635
+        },
+        {
+          "text": "clustering",
+          "start": 0.675,
+          "end": 1.295
+        },
+        {
+          "text": "dipende",
+          "start": 1.455,
+          "end": 1.835
+        },
+        {
+          "text": "da",
+          "start": 1.875,
+          "end": 1.935
+        },
+        {
+          "text": "questa",
+          "start": 1.995,
+          "end": 2.195
+        },
+        {
+          "text": "scelta.",
+          "start": 2.235,
+          "end": 2.595
+        }
+      ]
+    },
+    {
+      "start": 3.435,
+      "end": 3.975,
+      "text": "Riassumiamo.",
+      "words": [
+        {
+          "text": "Riassumiamo.",
+          "start": 3.435,
+          "end": 3.975
+        }
+      ]
+    },
+    {
+      "start": 4.815,
+      "end": 8.555,
+      "text": "Dati numerici densi: euclidea, dopo aver normalizzato.",
+      "words": [
+        {
+          "text": "Dati",
+          "start": 4.815,
+          "end": 5.035
+        },
+        {
+          "text": "numerici",
+          "start": 5.095,
+          "end": 5.515
+        },
+        {
+          "text": "densi:",
+          "start": 5.595,
+          "end": 6.015
+        },
+        {
+          "text": "euclidea,",
+          "start": 6.615,
+          "end": 7.195
+        },
+        {
+          "text": "dopo",
+          "start": 7.415,
+          "end": 7.595
+        },
+        {
+          "text": "aver",
+          "start": 7.635,
+          "end": 7.795
+        },
+        {
+          "text": "normalizzato.",
+          "start": 7.875,
+          "end": 8.555
+        }
+      ]
+    },
+    {
+      "start": 9.335,
+      "end": 11.435,
+      "text": "Binari simmetrici, simple matching.",
+      "words": [
+        {
+          "text": "Binari",
+          "start": 9.335,
+          "end": 9.675
+        },
+        {
+          "text": "simmetrici,",
+          "start": 9.735,
+          "end": 10.295
+        },
+        {
+          "text": "simple",
+          "start": 10.635,
+          "end": 10.975
+        },
+        {
+          "text": "matching.",
+          "start": 11.015,
+          "end": 11.435
+        }
+      ]
+    },
+    {
+      "start": 12.195,
+      "end": 13.635,
+      "text": "Asimmetrici, Jaccard.",
+      "words": [
+        {
+          "text": "Asimmetrici,",
+          "start": 12.195,
+          "end": 12.895
+        },
+        {
+          "text": "Jaccard.",
+          "start": 13.195,
+          "end": 13.635
+        }
+      ]
+    },
+    {
+      "start": 14.495,
+      "end": 15.675,
+      "text": "Documenti, coseno.",
+      "words": [
+        {
+          "text": "Documenti,",
+          "start": 14.495,
+          "end": 15.015
+        },
+        {
+          "text": "coseno.",
+          "start": 15.315,
+          "end": 15.675
+        }
+      ]
+    },
+    {
+      "start": 16.436,
+      "end": 18.276,
+      "text": "Se ti interessa la forma e non il livello,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 16.436,
+          "end": 16.496
+        },
+        {
+          "text": "ti",
+          "start": 16.536,
+          "end": 16.596
+        },
+        {
+          "text": "interessa",
+          "start": 16.636,
+          "end": 16.996
+        },
+        {
+          "text": "la",
+          "start": 17.036,
+          "end": 17.096
+        },
+        {
+          "text": "forma",
+          "start": 17.136,
+          "end": 17.456
+        },
+        {
+          "text": "e",
+          "start": 17.496,
+          "end": 17.536
+        },
+        {
+          "text": "non",
+          "start": 17.596,
+          "end": 17.756
+        },
+        {
+          "text": "il",
+          "start": 17.796,
+          "end": 17.856
+        },
+        {
+          "text": "livello,",
+          "start": 17.896,
+          "end": 18.276
+        }
+      ]
+    },
+    {
+      "start": 18.716,
+      "end": 22.476,
+      "text": "correlazione: due azioni che salgono e scendono insieme sono simili,",
+      "words": [
+        {
+          "text": "correlazione:",
+          "start": 18.716,
+          "end": 19.516
+        },
+        {
+          "text": "due",
+          "start": 20.076,
+          "end": 20.216
+        },
+        {
+          "text": "azioni",
+          "start": 20.256,
+          "end": 20.536
+        },
+        {
+          "text": "che",
+          "start": 20.576,
+          "end": 20.656
+        },
+        {
+          "text": "salgono",
+          "start": 20.736,
+          "end": 21.176
+        },
+        {
+          "text": "e",
+          "start": 21.216,
+          "end": 21.256
+        },
+        {
+          "text": "scendono",
+          "start": 21.256,
+          "end": 21.556
+        },
+        {
+          "text": "insieme",
+          "start": 21.596,
+          "end": 21.876
+        },
+        {
+          "text": "sono",
+          "start": 21.936,
+          "end": 22.096
+        },
+        {
+          "text": "simili,",
+          "start": 22.136,
+          "end": 22.476
+        }
+      ]
+    },
+    {
+      "start": 22.796,
+      "end": 24.736,
+      "text": "anche se una costa dieci e l'altra mille.",
+      "words": [
+        {
+          "text": "anche",
+          "start": 22.796,
+          "end": 22.976
+        },
+        {
+          "text": "se",
+          "start": 23.056,
+          "end": 23.116
+        },
+        {
+          "text": "una",
+          "start": 23.176,
+          "end": 23.296
+        },
+        {
+          "text": "costa",
+          "start": 23.336,
+          "end": 23.536
+        },
+        {
+          "text": "dieci",
+          "start": 23.596,
+          "end": 23.956
+        },
+        {
+          "text": "e",
+          "start": 24.076,
+          "end": 24.116
+        },
+        {
+          "text": "l'altra",
+          "start": 24.156,
+          "end": 24.416
+        },
+        {
+          "text": "mille.",
+          "start": 24.476,
+          "end": 24.736
+        }
+      ]
+    },
+    {
+      "start": 25.596,
+      "end": 27.216,
+      "text": "Tipi misti, media pesata.",
+      "words": [
+        {
+          "text": "Tipi",
+          "start": 25.596,
+          "end": 25.796
+        },
+        {
+          "text": "misti,",
+          "start": 25.836,
+          "end": 26.136
+        },
+        {
+          "text": "media",
+          "start": 26.536,
+          "end": 26.796
+        },
+        {
+          "text": "pesata.",
+          "start": 26.836,
+          "end": 27.216
+        }
+      ]
+    },
+    {
+      "start": 28.196,
+      "end": 30.216,
+      "text": "Una distanza sbagliata non dà errori.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 28.196,
+          "end": 28.316
+        },
+        {
+          "text": "distanza",
+          "start": 28.356,
+          "end": 28.696
+        },
+        {
+          "text": "sbagliata",
+          "start": 28.736,
+          "end": 29.236
+        },
+        {
+          "text": "non",
+          "start": 29.536,
+          "end": 29.676
+        },
+        {
+          "text": "dà",
+          "start": 29.716,
+          "end": 29.776
+        },
+        {
+          "text": "errori.",
+          "start": 29.856,
+          "end": 30.216
+        }
+      ]
+    },
+    {
+      "start": 30.836,
+      "end": 33.437,
+      "text": "Dà cluster assurdi, con l'aria di essere giusti.",
+      "words": [
+        {
+          "text": "Dà",
+          "start": 30.836,
+          "end": 30.916
+        },
+        {
+          "text": "cluster",
+          "start": 31.016,
+          "end": 31.397
+        },
+        {
+          "text": "assurdi,",
+          "start": 31.537,
+          "end": 32.117
+        },
+        {
+          "text": "con",
+          "start": 32.317,
+          "end": 32.437
+        },
+        {
+          "text": "l'aria",
+          "start": 32.477,
+          "end": 32.697
+        },
+        {
+          "text": "di",
+          "start": 32.737,
+          "end": 32.797
+        },
+        {
+          "text": "essere",
+          "start": 32.837,
+          "end": 33.097
+        },
+        {
+          "text": "giusti.",
+          "start": 33.137,
+          "end": 33.437
+        }
+      ]
+    },
+    {
+      "start": 34.377,
+      "end": 37.017,
+      "text": "Con questi strumenti in mano, passiamo alla seconda parte:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 34.377,
+          "end": 34.497
+        },
+        {
+          "text": "questi",
+          "start": 34.537,
+          "end": 34.737
+        },
+        {
+          "text": "strumenti",
+          "start": 34.797,
+          "end": 35.197
+        },
+        {
+          "text": "in",
+          "start": 35.217,
+          "end": 35.257
+        },
+        {
+          "text": "mano,",
+          "start": 35.297,
+          "end": 35.517
+        },
+        {
+          "text": "passiamo",
+          "start": 35.737,
+          "end": 36.117
+        },
+        {
+          "text": "alla",
+          "start": 36.157,
+          "end": 36.297
+        },
+        {
+          "text": "seconda",
+          "start": 36.337,
+          "end": 36.657
+        },
+        {
+          "text": "parte:",
+          "start": 36.697,
+          "end": 37.017
+        }
+      ]
+    },
+    {
+      "start": 37.457,
+      "end": 38.997,
+      "text": "mettere insieme chi si somiglia.",
+      "words": [
+        {
+          "text": "mettere",
+          "start": 37.457,
+          "end": 37.797
+        },
+        {
+          "text": "insieme",
+          "start": 37.857,
+          "end": 38.297
+        },
+        {
+          "text": "chi",
+          "start": 38.377,
+          "end": 38.457
+        },
+        {
+          "text": "si",
+          "start": 38.517,
+          "end": 38.577
+        },
+        {
+          "text": "somiglia.",
+          "start": 38.637,
+          "end": 38.997
+        }
+      ]
+    }
+  ]
+}

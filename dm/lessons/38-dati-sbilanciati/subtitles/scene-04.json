@@ -1,0 +1,609 @@
+{
+  "duration": 42.543,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 4.18,
+      "text": "Terza via: non toccare i dati, ma cambiare le regole del gioco.",
+      "words": [
+        {
+          "text": "Terza",
+          "start": 0.02,
+          "end": 0.3
+        },
+        {
+          "text": "via:",
+          "start": 0.34,
+          "end": 0.54
+        },
+        {
+          "text": "non",
+          "start": 1.1,
+          "end": 1.26
+        },
+        {
+          "text": "toccare",
+          "start": 1.32,
+          "end": 1.7
+        },
+        {
+          "text": "i",
+          "start": 1.74,
+          "end": 1.78
+        },
+        {
+          "text": "dati,",
+          "start": 1.8,
+          "end": 2.14
+        },
+        {
+          "text": "ma",
+          "start": 2.38,
+          "end": 2.46
+        },
+        {
+          "text": "cambiare",
+          "start": 2.6,
+          "end": 3.18
+        },
+        {
+          "text": "le",
+          "start": 3.24,
+          "end": 3.3
+        },
+        {
+          "text": "regole",
+          "start": 3.34,
+          "end": 3.64
+        },
+        {
+          "text": "del",
+          "start": 3.68,
+          "end": 3.8
+        },
+        {
+          "text": "gioco.",
+          "start": 3.86,
+          "end": 4.18
+        }
+      ]
+    },
+    {
+      "start": 5.0,
+      "end": 7.021,
+      "text": "Dai un peso a ogni tipo di errore.",
+      "words": [
+        {
+          "text": "Dai",
+          "start": 5.0,
+          "end": 5.14
+        },
+        {
+          "text": "un",
+          "start": 5.2,
+          "end": 5.26
+        },
+        {
+          "text": "peso",
+          "start": 5.28,
+          "end": 5.54
+        },
+        {
+          "text": "a",
+          "start": 5.78,
+          "end": 5.82
+        },
+        {
+          "text": "ogni",
+          "start": 5.92,
+          "end": 6.12
+        },
+        {
+          "text": "tipo",
+          "start": 6.2,
+          "end": 6.441
+        },
+        {
+          "text": "di",
+          "start": 6.481,
+          "end": 6.541
+        },
+        {
+          "text": "errore.",
+          "start": 6.621,
+          "end": 7.021
+        }
+      ]
+    },
+    {
+      "start": 7.641,
+      "end": 11.701,
+      "text": "Mancare un caso raro costa novantacinque, un falso allarme cinque.",
+      "words": [
+        {
+          "text": "Mancare",
+          "start": 7.641,
+          "end": 8.021
+        },
+        {
+          "text": "un",
+          "start": 8.041,
+          "end": 8.101
+        },
+        {
+          "text": "caso",
+          "start": 8.121,
+          "end": 8.321
+        },
+        {
+          "text": "raro",
+          "start": 8.361,
+          "end": 8.601
+        },
+        {
+          "text": "costa",
+          "start": 8.661,
+          "end": 8.921
+        },
+        {
+          "text": "novantacinque,",
+          "start": 9.001,
+          "end": 9.701
+        },
+        {
+          "text": "un",
+          "start": 10.181,
+          "end": 10.281
+        },
+        {
+          "text": "falso",
+          "start": 10.361,
+          "end": 10.661
+        },
+        {
+          "text": "allarme",
+          "start": 10.701,
+          "end": 11.061
+        },
+        {
+          "text": "cinque.",
+          "start": 11.261,
+          "end": 11.701
+        }
+      ]
+    },
+    {
+      "start": 12.761,
+      "end": 15.701,
+      "text": "Il modello non minimizza più il numero di errori,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 12.761,
+          "end": 12.841
+        },
+        {
+          "text": "modello",
+          "start": 12.861,
+          "end": 13.181
+        },
+        {
+          "text": "non",
+          "start": 13.401,
+          "end": 13.541
+        },
+        {
+          "text": "minimizza",
+          "start": 13.581,
+          "end": 14.101
+        },
+        {
+          "text": "più",
+          "start": 14.201,
+          "end": 14.361
+        },
+        {
+          "text": "il",
+          "start": 14.561,
+          "end": 14.661
+        },
+        {
+          "text": "numero",
+          "start": 14.801,
+          "end": 15.181
+        },
+        {
+          "text": "di",
+          "start": 15.221,
+          "end": 15.281
+        },
+        {
+          "text": "errori,",
+          "start": 15.341,
+          "end": 15.701
+        }
+      ]
+    },
+    {
+      "start": 16.181,
+      "end": 17.461,
+      "text": "ma il costo totale.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 16.181,
+          "end": 16.261
+        },
+        {
+          "text": "il",
+          "start": 16.481,
+          "end": 16.561
+        },
+        {
+          "text": "costo",
+          "start": 16.701,
+          "end": 17.041
+        },
+        {
+          "text": "totale.",
+          "start": 17.081,
+          "end": 17.461
+        }
+      ]
+    },
+    {
+      "start": 18.281,
+      "end": 22.202,
+      "text": "Tre per cento per cinque, più sette per cento per novantacinque:",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 18.281,
+          "end": 18.421
+        },
+        {
+          "text": "per",
+          "start": 18.481,
+          "end": 18.601
+        },
+        {
+          "text": "cento",
+          "start": 18.661,
+          "end": 18.962
+        },
+        {
+          "text": "per",
+          "start": 19.002,
+          "end": 19.122
+        },
+        {
+          "text": "cinque,",
+          "start": 19.182,
+          "end": 19.582
+        },
+        {
+          "text": "più",
+          "start": 19.962,
+          "end": 20.082
+        },
+        {
+          "text": "sette",
+          "start": 20.402,
+          "end": 20.702
+        },
+        {
+          "text": "per",
+          "start": 20.762,
+          "end": 20.882
+        },
+        {
+          "text": "cento",
+          "start": 20.922,
+          "end": 21.242
+        },
+        {
+          "text": "per",
+          "start": 21.322,
+          "end": 21.442
+        },
+        {
+          "text": "novantacinque:",
+          "start": 21.522,
+          "end": 22.202
+        }
+      ]
+    },
+    {
+      "start": 22.922,
+      "end": 23.762,
+      "text": "sei e otto.",
+      "words": [
+        {
+          "text": "sei",
+          "start": 22.922,
+          "end": 23.142
+        },
+        {
+          "text": "e",
+          "start": 23.342,
+          "end": 23.382
+        },
+        {
+          "text": "otto.",
+          "start": 23.462,
+          "end": 23.762
+        }
+      ]
+    },
+    {
+      "start": 24.602,
+      "end": 28.442,
+      "text": "Quasi tutto viene dai casi mancati, ed è lì che il modello si concentrerà.",
+      "words": [
+        {
+          "text": "Quasi",
+          "start": 24.602,
+          "end": 24.822
+        },
+        {
+          "text": "tutto",
+          "start": 24.862,
+          "end": 25.122
+        },
+        {
+          "text": "viene",
+          "start": 25.222,
+          "end": 25.402
+        },
+        {
+          "text": "dai",
+          "start": 25.442,
+          "end": 25.562
+        },
+        {
+          "text": "casi",
+          "start": 25.602,
+          "end": 25.782
+        },
+        {
+          "text": "mancati,",
+          "start": 25.822,
+          "end": 26.202
+        },
+        {
+          "text": "ed",
+          "start": 26.522,
+          "end": 26.662
+        },
+        {
+          "text": "è",
+          "start": 26.702,
+          "end": 26.742
+        },
+        {
+          "text": "lì",
+          "start": 26.862,
+          "end": 26.942
+        },
+        {
+          "text": "che",
+          "start": 27.142,
+          "end": 27.222
+        },
+        {
+          "text": "il",
+          "start": 27.282,
+          "end": 27.342
+        },
+        {
+          "text": "modello",
+          "start": 27.382,
+          "end": 27.702
+        },
+        {
+          "text": "si",
+          "start": 27.742,
+          "end": 27.822
+        },
+        {
+          "text": "concentrerà.",
+          "start": 27.862,
+          "end": 28.442
+        }
+      ]
+    },
+    {
+      "start": 29.602,
+      "end": 32.783,
+      "text": "La versione ancora più semplice è spostare la soglia.",
+      "words": [
+        {
+          "text": "La",
+          "start": 29.602,
+          "end": 29.662
+        },
+        {
+          "text": "versione",
+          "start": 29.702,
+          "end": 30.022
+        },
+        {
+          "text": "ancora",
+          "start": 30.222,
+          "end": 30.722
+        },
+        {
+          "text": "più",
+          "start": 30.762,
+          "end": 30.862
+        },
+        {
+          "text": "semplice",
+          "start": 30.922,
+          "end": 31.423
+        },
+        {
+          "text": "è",
+          "start": 31.783,
+          "end": 31.823
+        },
+        {
+          "text": "spostare",
+          "start": 31.863,
+          "end": 32.263
+        },
+        {
+          "text": "la",
+          "start": 32.303,
+          "end": 32.363
+        },
+        {
+          "text": "soglia.",
+          "start": 32.403,
+          "end": 32.783
+        }
+      ]
+    },
+    {
+      "start": 33.823,
+      "end": 35.823,
+      "text": "Molti classificatori danno una probabilità:",
+      "words": [
+        {
+          "text": "Molti",
+          "start": 33.823,
+          "end": 34.043
+        },
+        {
+          "text": "classificatori",
+          "start": 34.083,
+          "end": 34.763
+        },
+        {
+          "text": "danno",
+          "start": 34.843,
+          "end": 35.063
+        },
+        {
+          "text": "una",
+          "start": 35.123,
+          "end": 35.223
+        },
+        {
+          "text": "probabilità:",
+          "start": 35.263,
+          "end": 35.823
+        }
+      ]
+    },
+    {
+      "start": 36.423,
+      "end": 38.683,
+      "text": "nessuno ti obbliga a usare il cinquanta per cento.",
+      "words": [
+        {
+          "text": "nessuno",
+          "start": 36.423,
+          "end": 36.883
+        },
+        {
+          "text": "ti",
+          "start": 36.963,
+          "end": 37.043
+        },
+        {
+          "text": "obbliga",
+          "start": 37.123,
+          "end": 37.443
+        },
+        {
+          "text": "a",
+          "start": 37.463,
+          "end": 37.503
+        },
+        {
+          "text": "usare",
+          "start": 37.503,
+          "end": 37.723
+        },
+        {
+          "text": "il",
+          "start": 37.743,
+          "end": 37.803
+        },
+        {
+          "text": "cinquanta",
+          "start": 37.823,
+          "end": 38.183
+        },
+        {
+          "text": "per",
+          "start": 38.203,
+          "end": 38.323
+        },
+        {
+          "text": "cento.",
+          "start": 38.383,
+          "end": 38.683
+        }
+      ]
+    },
+    {
+      "start": 39.203,
+      "end": 42.043,
+      "text": "È lo stesso modello, che cammina sulla sua curva ROC.",
+      "words": [
+        {
+          "text": "È",
+          "start": 39.203,
+          "end": 39.243
+        },
+        {
+          "text": "lo",
+          "start": 39.323,
+          "end": 39.403
+        },
+        {
+          "text": "stesso",
+          "start": 39.483,
+          "end": 39.863
+        },
+        {
+          "text": "modello,",
+          "start": 39.903,
+          "end": 40.343
+        },
+        {
+          "text": "che",
+          "start": 40.503,
+          "end": 40.583
+        },
+        {
+          "text": "cammina",
+          "start": 40.663,
+          "end": 41.023
+        },
+        {
+          "text": "sulla",
+          "start": 41.123,
+          "end": 41.323
+        },
+        {
+          "text": "sua",
+          "start": 41.363,
+          "end": 41.483
+        },
+        {
+          "text": "curva",
+          "start": 41.523,
+          "end": 41.783
+        },
+        {
+          "text": "ROC.",
+          "start": 41.823,
+          "end": 42.043
+        }
+      ]
+    }
+  ]
+}

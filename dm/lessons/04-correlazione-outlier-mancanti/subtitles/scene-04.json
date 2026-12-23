@@ -1,0 +1,718 @@
+{
+  "duration": 47.027,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 3.06,
+      "text": "Studio e voti hanno correlazione zero virgola novantotto.",
+      "words": [
+        {
+          "text": "Studio",
+          "start": 0.06,
+          "end": 0.38
+        },
+        {
+          "text": "e",
+          "start": 0.44,
+          "end": 0.48
+        },
+        {
+          "text": "voti",
+          "start": 0.5,
+          "end": 0.8
+        },
+        {
+          "text": "hanno",
+          "start": 0.92,
+          "end": 1.12
+        },
+        {
+          "text": "correlazione",
+          "start": 1.22,
+          "end": 1.84
+        },
+        {
+          "text": "zero",
+          "start": 1.92,
+          "end": 2.1
+        },
+        {
+          "text": "virgola",
+          "start": 2.14,
+          "end": 2.44
+        },
+        {
+          "text": "novantotto.",
+          "start": 2.5,
+          "end": 3.06
+        }
+      ]
+    },
+    {
+      "start": 3.681,
+      "end": 7.801,
+      "text": "Posso concludere che due ore di studio in più causano un certo aumento del voto?",
+      "words": [
+        {
+          "text": "Posso",
+          "start": 3.681,
+          "end": 3.941
+        },
+        {
+          "text": "concludere",
+          "start": 3.981,
+          "end": 4.441
+        },
+        {
+          "text": "che",
+          "start": 4.521,
+          "end": 4.621
+        },
+        {
+          "text": "due",
+          "start": 4.741,
+          "end": 4.921
+        },
+        {
+          "text": "ore",
+          "start": 5.021,
+          "end": 5.161
+        },
+        {
+          "text": "di",
+          "start": 5.221,
+          "end": 5.281
+        },
+        {
+          "text": "studio",
+          "start": 5.321,
+          "end": 5.581
+        },
+        {
+          "text": "in",
+          "start": 5.621,
+          "end": 5.6610000000000005
+        },
+        {
+          "text": "più",
+          "start": 5.681,
+          "end": 5.801
+        },
+        {
+          "text": "causano",
+          "start": 5.941,
+          "end": 6.541
+        },
+        {
+          "text": "un",
+          "start": 6.761,
+          "end": 6.841
+        },
+        {
+          "text": "certo",
+          "start": 6.881,
+          "end": 7.101
+        },
+        {
+          "text": "aumento",
+          "start": 7.141,
+          "end": 7.381
+        },
+        {
+          "text": "del",
+          "start": 7.441,
+          "end": 7.541
+        },
+        {
+          "text": "voto?",
+          "start": 7.581,
+          "end": 7.801
+        }
+      ]
+    },
+    {
+      "start": 8.461,
+      "end": 8.541,
+      "text": "No.",
+      "words": [
+        {
+          "text": "No.",
+          "start": 8.461,
+          "end": 8.541
+        }
+      ]
+    },
+    {
+      "start": 9.521,
+      "end": 13.722,
+      "text": "L'esempio classico: quando si vende più gelato, ci sono più annegamenti.",
+      "words": [
+        {
+          "text": "L'esempio",
+          "start": 9.521,
+          "end": 9.861
+        },
+        {
+          "text": "classico:",
+          "start": 9.901,
+          "end": 10.402
+        },
+        {
+          "text": "quando",
+          "start": 10.902,
+          "end": 11.222
+        },
+        {
+          "text": "si",
+          "start": 11.282,
+          "end": 11.362
+        },
+        {
+          "text": "vende",
+          "start": 11.402,
+          "end": 11.642
+        },
+        {
+          "text": "più",
+          "start": 11.702,
+          "end": 11.802
+        },
+        {
+          "text": "gelato,",
+          "start": 11.862,
+          "end": 12.262
+        },
+        {
+          "text": "ci",
+          "start": 12.602,
+          "end": 12.682
+        },
+        {
+          "text": "sono",
+          "start": 12.722,
+          "end": 12.862
+        },
+        {
+          "text": "più",
+          "start": 12.922,
+          "end": 13.022
+        },
+        {
+          "text": "annegamenti.",
+          "start": 13.082,
+          "end": 13.722
+        }
+      ]
+    },
+    {
+      "start": 14.362,
+      "end": 16.082,
+      "text": "Nessuno pensa che il gelato faccia annegare.",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 14.362,
+          "end": 14.662
+        },
+        {
+          "text": "pensa",
+          "start": 14.702,
+          "end": 14.902
+        },
+        {
+          "text": "che",
+          "start": 14.942,
+          "end": 15.022
+        },
+        {
+          "text": "il",
+          "start": 15.042,
+          "end": 15.082
+        },
+        {
+          "text": "gelato",
+          "start": 15.102,
+          "end": 15.382
+        },
+        {
+          "text": "faccia",
+          "start": 15.442,
+          "end": 15.642
+        },
+        {
+          "text": "annegare.",
+          "start": 15.662,
+          "end": 16.082
+        }
+      ]
+    },
+    {
+      "start": 16.642,
+      "end": 21.243,
+      "text": "C'è una terza variabile, il caldo, che riempie sia le gelaterie sia le spiagge.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 16.642,
+          "end": 16.743
+        },
+        {
+          "text": "una",
+          "start": 16.763,
+          "end": 16.863
+        },
+        {
+          "text": "terza",
+          "start": 16.923,
+          "end": 17.183
+        },
+        {
+          "text": "variabile,",
+          "start": 17.243,
+          "end": 17.743
+        },
+        {
+          "text": "il",
+          "start": 18.123,
+          "end": 18.203
+        },
+        {
+          "text": "caldo,",
+          "start": 18.283,
+          "end": 18.663
+        },
+        {
+          "text": "che",
+          "start": 19.123,
+          "end": 19.203
+        },
+        {
+          "text": "riempie",
+          "start": 19.243,
+          "end": 19.603
+        },
+        {
+          "text": "sia",
+          "start": 19.723,
+          "end": 19.863
+        },
+        {
+          "text": "le",
+          "start": 19.923,
+          "end": 19.963
+        },
+        {
+          "text": "gelaterie",
+          "start": 20.003,
+          "end": 20.463
+        },
+        {
+          "text": "sia",
+          "start": 20.643,
+          "end": 20.743
+        },
+        {
+          "text": "le",
+          "start": 20.783,
+          "end": 20.843
+        },
+        {
+          "text": "spiagge.",
+          "start": 20.863,
+          "end": 21.243
+        }
+      ]
+    },
+    {
+      "start": 21.643,
+      "end": 22.603,
+      "text": "Si chiama confounding.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 21.643,
+          "end": 21.703
+        },
+        {
+          "text": "chiama",
+          "start": 21.743,
+          "end": 21.923
+        },
+        {
+          "text": "confounding.",
+          "start": 22.003,
+          "end": 22.603
+        }
+      ]
+    },
+    {
+      "start": 23.884,
+      "end": 26.764,
+      "text": "La correlazione dice che due cose cambiano insieme.",
+      "words": [
+        {
+          "text": "La",
+          "start": 23.884,
+          "end": 23.944
+        },
+        {
+          "text": "correlazione",
+          "start": 23.984,
+          "end": 24.704
+        },
+        {
+          "text": "dice",
+          "start": 25.004,
+          "end": 25.184
+        },
+        {
+          "text": "che",
+          "start": 25.244,
+          "end": 25.324
+        },
+        {
+          "text": "due",
+          "start": 25.664,
+          "end": 25.784
+        },
+        {
+          "text": "cose",
+          "start": 25.824,
+          "end": 26.004
+        },
+        {
+          "text": "cambiano",
+          "start": 26.044,
+          "end": 26.344
+        },
+        {
+          "text": "insieme.",
+          "start": 26.384,
+          "end": 26.764
+        }
+      ]
+    },
+    {
+      "start": 27.444,
+      "end": 30.185,
+      "text": "Non dice chi spinge chi, e nemmeno se c'è una spinta.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 27.444,
+          "end": 27.544
+        },
+        {
+          "text": "dice",
+          "start": 27.584,
+          "end": 27.764
+        },
+        {
+          "text": "chi",
+          "start": 27.864,
+          "end": 27.984
+        },
+        {
+          "text": "spinge",
+          "start": 28.064,
+          "end": 28.444
+        },
+        {
+          "text": "chi,",
+          "start": 28.484,
+          "end": 28.584
+        },
+        {
+          "text": "e",
+          "start": 29.084,
+          "end": 29.124
+        },
+        {
+          "text": "nemmeno",
+          "start": 29.144,
+          "end": 29.364
+        },
+        {
+          "text": "se",
+          "start": 29.404,
+          "end": 29.484
+        },
+        {
+          "text": "c'è",
+          "start": 29.544,
+          "end": 29.644
+        },
+        {
+          "text": "una",
+          "start": 29.664,
+          "end": 29.764
+        },
+        {
+          "text": "spinta.",
+          "start": 29.804,
+          "end": 30.185
+        }
+      ]
+    },
+    {
+      "start": 31.505,
+      "end": 34.445,
+      "text": "A cosa serve allora la correlazione nella preparazione dei dati?",
+      "words": [
+        {
+          "text": "A",
+          "start": 31.505,
+          "end": 31.545
+        },
+        {
+          "text": "cosa",
+          "start": 31.565,
+          "end": 31.725
+        },
+        {
+          "text": "serve",
+          "start": 31.785,
+          "end": 31.985
+        },
+        {
+          "text": "allora",
+          "start": 32.025,
+          "end": 32.225
+        },
+        {
+          "text": "la",
+          "start": 32.285,
+          "end": 32.345
+        },
+        {
+          "text": "correlazione",
+          "start": 32.405,
+          "end": 33.165
+        },
+        {
+          "text": "nella",
+          "start": 33.245,
+          "end": 33.465
+        },
+        {
+          "text": "preparazione",
+          "start": 33.505,
+          "end": 34.045
+        },
+        {
+          "text": "dei",
+          "start": 34.065,
+          "end": 34.165
+        },
+        {
+          "text": "dati?",
+          "start": 34.185,
+          "end": 34.445
+        }
+      ]
+    },
+    {
+      "start": 35.185,
+      "end": 35.945,
+      "text": "A trovare i doppioni.",
+      "words": [
+        {
+          "text": "A",
+          "start": 35.185,
+          "end": 35.225
+        },
+        {
+          "text": "trovare",
+          "start": 35.265,
+          "end": 35.505
+        },
+        {
+          "text": "i",
+          "start": 35.505,
+          "end": 35.545
+        },
+        {
+          "text": "doppioni.",
+          "start": 35.565,
+          "end": 35.945
+        }
+      ]
+    },
+    {
+      "start": 36.685,
+      "end": 39.446,
+      "text": "Se una casa è descritta in metri quadri e in piedi quadri,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 36.685,
+          "end": 36.725
+        },
+        {
+          "text": "una",
+          "start": 36.765,
+          "end": 36.866
+        },
+        {
+          "text": "casa",
+          "start": 36.906,
+          "end": 37.066
+        },
+        {
+          "text": "è",
+          "start": 37.066,
+          "end": 37.106
+        },
+        {
+          "text": "descritta",
+          "start": 37.106,
+          "end": 37.486
+        },
+        {
+          "text": "in",
+          "start": 37.526,
+          "end": 37.586
+        },
+        {
+          "text": "metri",
+          "start": 37.606,
+          "end": 37.846
+        },
+        {
+          "text": "quadri",
+          "start": 37.886,
+          "end": 38.266
+        },
+        {
+          "text": "e",
+          "start": 38.406,
+          "end": 38.446
+        },
+        {
+          "text": "in",
+          "start": 38.526,
+          "end": 38.626
+        },
+        {
+          "text": "piedi",
+          "start": 38.686,
+          "end": 38.986
+        },
+        {
+          "text": "quadri,",
+          "start": 39.046,
+          "end": 39.446
+        }
+      ]
+    },
+    {
+      "start": 39.766,
+      "end": 40.826,
+      "text": "una colonna è di troppo.",
+      "words": [
+        {
+          "text": "una",
+          "start": 39.766,
+          "end": 39.866
+        },
+        {
+          "text": "colonna",
+          "start": 39.906,
+          "end": 40.246
+        },
+        {
+          "text": "è",
+          "start": 40.366,
+          "end": 40.406
+        },
+        {
+          "text": "di",
+          "start": 40.426,
+          "end": 40.486
+        },
+        {
+          "text": "troppo.",
+          "start": 40.526,
+          "end": 40.826
+        }
+      ]
+    },
+    {
+      "start": 41.726,
+      "end": 46.527,
+      "text": "In una regressione crea multicollinearità: il modello non riesce a distinguere i due contributi.",
+      "words": [
+        {
+          "text": "In",
+          "start": 41.726,
+          "end": 41.786
+        },
+        {
+          "text": "una",
+          "start": 41.826,
+          "end": 41.926
+        },
+        {
+          "text": "regressione",
+          "start": 41.966,
+          "end": 42.426
+        },
+        {
+          "text": "crea",
+          "start": 42.466,
+          "end": 42.686
+        },
+        {
+          "text": "multicollinearità:",
+          "start": 42.886,
+          "end": 43.807
+        },
+        {
+          "text": "il",
+          "start": 44.247,
+          "end": 44.327
+        },
+        {
+          "text": "modello",
+          "start": 44.347,
+          "end": 44.647
+        },
+        {
+          "text": "non",
+          "start": 44.767,
+          "end": 44.887
+        },
+        {
+          "text": "riesce",
+          "start": 44.927,
+          "end": 45.207
+        },
+        {
+          "text": "a",
+          "start": 45.227,
+          "end": 45.267
+        },
+        {
+          "text": "distinguere",
+          "start": 45.327,
+          "end": 45.807
+        },
+        {
+          "text": "i",
+          "start": 45.827,
+          "end": 45.867
+        },
+        {
+          "text": "due",
+          "start": 45.867,
+          "end": 45.987
+        },
+        {
+          "text": "contributi.",
+          "start": 46.007,
+          "end": 46.527
+        }
+      ]
+    }
+  ]
+}

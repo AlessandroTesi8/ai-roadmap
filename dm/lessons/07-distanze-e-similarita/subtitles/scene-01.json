@@ -1,0 +1,584 @@
+{
+  "duration": 39.523,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 2.74,
+      "text": "Partiamo dal caso più piccolo: un attributo solo.",
+      "words": [
+        {
+          "text": "Partiamo",
+          "start": 0.08,
+          "end": 0.46
+        },
+        {
+          "text": "dal",
+          "start": 0.52,
+          "end": 0.64
+        },
+        {
+          "text": "caso",
+          "start": 0.68,
+          "end": 0.88
+        },
+        {
+          "text": "più",
+          "start": 0.92,
+          "end": 1.0
+        },
+        {
+          "text": "piccolo:",
+          "start": 1.08,
+          "end": 1.46
+        },
+        {
+          "text": "un",
+          "start": 1.86,
+          "end": 1.96
+        },
+        {
+          "text": "attributo",
+          "start": 2.02,
+          "end": 2.46
+        },
+        {
+          "text": "solo.",
+          "start": 2.52,
+          "end": 2.74
+        }
+      ]
+    },
+    {
+      "start": 3.46,
+      "end": 6.3,
+      "text": "Se è nominale, o sono uguali o sono diversi.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 3.46,
+          "end": 3.54
+        },
+        {
+          "text": "è",
+          "start": 3.62,
+          "end": 3.66
+        },
+        {
+          "text": "nominale,",
+          "start": 3.74,
+          "end": 4.32
+        },
+        {
+          "text": "o",
+          "start": 4.64,
+          "end": 4.68
+        },
+        {
+          "text": "sono",
+          "start": 4.76,
+          "end": 4.94
+        },
+        {
+          "text": "uguali",
+          "start": 4.98,
+          "end": 5.36
+        },
+        {
+          "text": "o",
+          "start": 5.6,
+          "end": 5.64
+        },
+        {
+          "text": "sono",
+          "start": 5.7,
+          "end": 5.86
+        },
+        {
+          "text": "diversi.",
+          "start": 5.9,
+          "end": 6.3
+        }
+      ]
+    },
+    {
+      "start": 6.7,
+      "end": 6.9,
+      "text": "Fine.",
+      "words": [
+        {
+          "text": "Fine.",
+          "start": 6.7,
+          "end": 6.9
+        }
+      ]
+    },
+    {
+      "start": 7.561,
+      "end": 11.601,
+      "text": "Se è ordinale, metti i valori in fila e li numeri da zero.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 7.561,
+          "end": 7.641
+        },
+        {
+          "text": "è",
+          "start": 7.701,
+          "end": 7.741
+        },
+        {
+          "text": "ordinale,",
+          "start": 7.941,
+          "end": 8.681
+        },
+        {
+          "text": "metti",
+          "start": 9.181,
+          "end": 9.401
+        },
+        {
+          "text": "i",
+          "start": 9.441,
+          "end": 9.481
+        },
+        {
+          "text": "valori",
+          "start": 9.501,
+          "end": 9.761
+        },
+        {
+          "text": "in",
+          "start": 9.821,
+          "end": 9.881
+        },
+        {
+          "text": "fila",
+          "start": 10.001,
+          "end": 10.301
+        },
+        {
+          "text": "e",
+          "start": 10.521,
+          "end": 10.561
+        },
+        {
+          "text": "li",
+          "start": 10.621,
+          "end": 10.701
+        },
+        {
+          "text": "numeri",
+          "start": 10.741,
+          "end": 11.021
+        },
+        {
+          "text": "da",
+          "start": 11.101,
+          "end": 11.161
+        },
+        {
+          "text": "zero.",
+          "start": 11.301,
+          "end": 11.601
+        }
+      ]
+    },
+    {
+      "start": 12.201,
+      "end": 16.241,
+      "text": "Fra fair e wonderful ci sono tre passi, su quattro possibili:",
+      "words": [
+        {
+          "text": "Fra",
+          "start": 12.201,
+          "end": 12.341
+        },
+        {
+          "text": "fair",
+          "start": 12.561,
+          "end": 12.881
+        },
+        {
+          "text": "e",
+          "start": 13.221,
+          "end": 13.261
+        },
+        {
+          "text": "wonderful",
+          "start": 13.401,
+          "end": 14.021
+        },
+        {
+          "text": "ci",
+          "start": 14.321,
+          "end": 14.401
+        },
+        {
+          "text": "sono",
+          "start": 14.441,
+          "end": 14.621
+        },
+        {
+          "text": "tre",
+          "start": 14.721,
+          "end": 14.841
+        },
+        {
+          "text": "passi,",
+          "start": 14.941,
+          "end": 15.281
+        },
+        {
+          "text": "su",
+          "start": 15.381,
+          "end": 15.461
+        },
+        {
+          "text": "quattro",
+          "start": 15.521,
+          "end": 15.761
+        },
+        {
+          "text": "possibili:",
+          "start": 15.801,
+          "end": 16.241
+        }
+      ]
+    },
+    {
+      "start": 16.641,
+      "end": 17.801,
+      "text": "zero virgola settantacinque.",
+      "words": [
+        {
+          "text": "zero",
+          "start": 16.641,
+          "end": 16.821
+        },
+        {
+          "text": "virgola",
+          "start": 16.861,
+          "end": 17.141
+        },
+        {
+          "text": "settantacinque.",
+          "start": 17.181,
+          "end": 17.801
+        }
+      ]
+    },
+    {
+      "start": 18.721,
+      "end": 22.402,
+      "text": "È una convenzione, perché finge che i gradini siano tutti uguali.",
+      "words": [
+        {
+          "text": "È",
+          "start": 18.721,
+          "end": 18.761
+        },
+        {
+          "text": "una",
+          "start": 18.861,
+          "end": 19.001
+        },
+        {
+          "text": "convenzione,",
+          "start": 19.081,
+          "end": 19.941
+        },
+        {
+          "text": "perché",
+          "start": 20.221,
+          "end": 20.461
+        },
+        {
+          "text": "finge",
+          "start": 20.581,
+          "end": 20.901
+        },
+        {
+          "text": "che",
+          "start": 20.961,
+          "end": 21.061
+        },
+        {
+          "text": "i",
+          "start": 21.121,
+          "end": 21.161
+        },
+        {
+          "text": "gradini",
+          "start": 21.181,
+          "end": 21.542
+        },
+        {
+          "text": "siano",
+          "start": 21.582,
+          "end": 21.762
+        },
+        {
+          "text": "tutti",
+          "start": 21.802,
+          "end": 21.982
+        },
+        {
+          "text": "uguali.",
+          "start": 22.042,
+          "end": 22.402
+        }
+      ]
+    },
+    {
+      "start": 23.122,
+      "end": 25.542,
+      "text": "Se è numerico, la differenza in valore assoluto.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 23.122,
+          "end": 23.182
+        },
+        {
+          "text": "è",
+          "start": 23.242,
+          "end": 23.282
+        },
+        {
+          "text": "numerico,",
+          "start": 23.342,
+          "end": 23.822
+        },
+        {
+          "text": "la",
+          "start": 24.202,
+          "end": 24.282
+        },
+        {
+          "text": "differenza",
+          "start": 24.322,
+          "end": 24.742
+        },
+        {
+          "text": "in",
+          "start": 24.782,
+          "end": 24.842
+        },
+        {
+          "text": "valore",
+          "start": 24.862,
+          "end": 25.102
+        },
+        {
+          "text": "assoluto.",
+          "start": 25.122,
+          "end": 25.542
+        }
+      ]
+    },
+    {
+      "start": 26.402,
+      "end": 30.382,
+      "text": "La dissimilarità parte da zero e può crescere senza limite.",
+      "words": [
+        {
+          "text": "La",
+          "start": 26.402,
+          "end": 26.482
+        },
+        {
+          "text": "dissimilarità",
+          "start": 26.582,
+          "end": 27.382
+        },
+        {
+          "text": "parte",
+          "start": 27.762,
+          "end": 28.022
+        },
+        {
+          "text": "da",
+          "start": 28.142,
+          "end": 28.202
+        },
+        {
+          "text": "zero",
+          "start": 28.402,
+          "end": 28.742
+        },
+        {
+          "text": "e",
+          "start": 28.902,
+          "end": 28.942
+        },
+        {
+          "text": "può",
+          "start": 29.002,
+          "end": 29.082
+        },
+        {
+          "text": "crescere",
+          "start": 29.142,
+          "end": 29.522
+        },
+        {
+          "text": "senza",
+          "start": 29.662,
+          "end": 30.002
+        },
+        {
+          "text": "limite.",
+          "start": 30.042,
+          "end": 30.382
+        }
+      ]
+    },
+    {
+      "start": 30.822,
+      "end": 33.502,
+      "text": "La similarità di solito sta fra zero e uno.",
+      "words": [
+        {
+          "text": "La",
+          "start": 30.822,
+          "end": 30.882
+        },
+        {
+          "text": "similarità",
+          "start": 31.042,
+          "end": 31.742
+        },
+        {
+          "text": "di",
+          "start": 32.122,
+          "end": 32.202
+        },
+        {
+          "text": "solito",
+          "start": 32.242,
+          "end": 32.542
+        },
+        {
+          "text": "sta",
+          "start": 32.582,
+          "end": 32.682
+        },
+        {
+          "text": "fra",
+          "start": 32.742,
+          "end": 32.862
+        },
+        {
+          "text": "zero",
+          "start": 32.962,
+          "end": 33.162
+        },
+        {
+          "text": "e",
+          "start": 33.222,
+          "end": 33.262
+        },
+        {
+          "text": "uno.",
+          "start": 33.342,
+          "end": 33.502
+        }
+      ]
+    },
+    {
+      "start": 34.162,
+      "end": 38.843,
+      "text": "Si passa dall'una all'altra in molti modi, e la parola prossimità le comprende tutte e",
+      "words": [
+        {
+          "text": "Si",
+          "start": 34.162,
+          "end": 34.242
+        },
+        {
+          "text": "passa",
+          "start": 34.282,
+          "end": 34.502
+        },
+        {
+          "text": "dall'una",
+          "start": 34.562,
+          "end": 34.862
+        },
+        {
+          "text": "all'altra",
+          "start": 34.902,
+          "end": 35.222
+        },
+        {
+          "text": "in",
+          "start": 35.262,
+          "end": 35.322
+        },
+        {
+          "text": "molti",
+          "start": 35.342,
+          "end": 35.583
+        },
+        {
+          "text": "modi,",
+          "start": 35.643,
+          "end": 35.883
+        },
+        {
+          "text": "e",
+          "start": 36.243,
+          "end": 36.283
+        },
+        {
+          "text": "la",
+          "start": 36.323,
+          "end": 36.383
+        },
+        {
+          "text": "parola",
+          "start": 36.423,
+          "end": 36.703
+        },
+        {
+          "text": "prossimità",
+          "start": 36.823,
+          "end": 37.603
+        },
+        {
+          "text": "le",
+          "start": 38.023,
+          "end": 38.103
+        },
+        {
+          "text": "comprende",
+          "start": 38.143,
+          "end": 38.543
+        },
+        {
+          "text": "tutte",
+          "start": 38.583,
+          "end": 38.783
+        },
+        {
+          "text": "e",
+          "start": 38.803,
+          "end": 38.843
+        }
+      ]
+    },
+    {
+      "start": 38.843,
+      "end": 39.023,
+      "text": "due.",
+      "words": [
+        {
+          "text": "due.",
+          "start": 38.843,
+          "end": 39.023
+        }
+      ]
+    }
+  ]
+}

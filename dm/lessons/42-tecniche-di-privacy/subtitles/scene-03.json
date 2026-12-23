@@ -1,0 +1,741 @@
+{
+  "duration": 46.1,
+  "segments": [
+    {
+      "start": 0.613,
+      "end": 1.953,
+      "text": "Questa tabella è tre-anonima.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 0.613,
+          "end": 0.833
+        },
+        {
+          "text": "tabella",
+          "start": 0.853,
+          "end": 1.133
+        },
+        {
+          "text": "è",
+          "start": 1.213,
+          "end": 1.2530000000000001
+        },
+        {
+          "text": "tre-anonima.",
+          "start": 1.313,
+          "end": 1.953
+        }
+      ]
+    },
+    {
+      "start": 2.714,
+      "end": 5.014,
+      "text": "Bob ha ventisette anni e abita in quella zona:",
+      "words": [
+        {
+          "text": "Bob",
+          "start": 2.714,
+          "end": 2.894
+        },
+        {
+          "text": "ha",
+          "start": 2.914,
+          "end": 2.954
+        },
+        {
+          "text": "ventisette",
+          "start": 2.994,
+          "end": 3.474
+        },
+        {
+          "text": "anni",
+          "start": 3.594,
+          "end": 3.834
+        },
+        {
+          "text": "e",
+          "start": 4.074,
+          "end": 4.114
+        },
+        {
+          "text": "abita",
+          "start": 4.154,
+          "end": 4.354
+        },
+        {
+          "text": "in",
+          "start": 4.394,
+          "end": 4.454
+        },
+        {
+          "text": "quella",
+          "start": 4.474,
+          "end": 4.674
+        },
+        {
+          "text": "zona:",
+          "start": 4.754,
+          "end": 5.014
+        }
+      ]
+    },
+    {
+      "start": 5.454,
+      "end": 6.314,
+      "text": "sta nel primo gruppo.",
+      "words": [
+        {
+          "text": "sta",
+          "start": 5.454,
+          "end": 5.554
+        },
+        {
+          "text": "nel",
+          "start": 5.634,
+          "end": 5.754
+        },
+        {
+          "text": "primo",
+          "start": 5.774,
+          "end": 5.954
+        },
+        {
+          "text": "gruppo.",
+          "start": 6.014,
+          "end": 6.314
+        }
+      ]
+    },
+    {
+      "start": 7.034,
+      "end": 8.474,
+      "text": "Chi sia fra i tre non si sa.",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 7.034,
+          "end": 7.114
+        },
+        {
+          "text": "sia",
+          "start": 7.154,
+          "end": 7.294
+        },
+        {
+          "text": "fra",
+          "start": 7.334,
+          "end": 7.454
+        },
+        {
+          "text": "i",
+          "start": 7.474,
+          "end": 7.514
+        },
+        {
+          "text": "tre",
+          "start": 7.514,
+          "end": 7.634
+        },
+        {
+          "text": "non",
+          "start": 8.054,
+          "end": 8.194
+        },
+        {
+          "text": "si",
+          "start": 8.254,
+          "end": 8.334
+        },
+        {
+          "text": "sa.",
+          "start": 8.394,
+          "end": 8.474
+        }
+      ]
+    },
+    {
+      "start": 9.215,
+      "end": 10.715,
+      "text": "Ma tutti e tre hanno problemi di cuore.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 9.215,
+          "end": 9.275
+        },
+        {
+          "text": "tutti",
+          "start": 9.375,
+          "end": 9.575
+        },
+        {
+          "text": "e",
+          "start": 9.595,
+          "end": 9.635
+        },
+        {
+          "text": "tre",
+          "start": 9.655,
+          "end": 9.755
+        },
+        {
+          "text": "hanno",
+          "start": 9.795,
+          "end": 9.955
+        },
+        {
+          "text": "problemi",
+          "start": 9.995,
+          "end": 10.275
+        },
+        {
+          "text": "di",
+          "start": 10.315,
+          "end": 10.375
+        },
+        {
+          "text": "cuore.",
+          "start": 10.415,
+          "end": 10.715
+        }
+      ]
+    },
+    {
+      "start": 11.315,
+      "end": 12.515,
+      "text": "Quindi anche Bob.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 11.315,
+          "end": 11.695
+        },
+        {
+          "text": "anche",
+          "start": 12.115,
+          "end": 12.295
+        },
+        {
+          "text": "Bob.",
+          "start": 12.335,
+          "end": 12.515
+        }
+      ]
+    },
+    {
+      "start": 13.215,
+      "end": 14.435,
+      "text": "Non serviva sapere la riga!",
+      "words": [
+        {
+          "text": "Non",
+          "start": 13.215,
+          "end": 13.335
+        },
+        {
+          "text": "serviva",
+          "start": 13.395,
+          "end": 13.775
+        },
+        {
+          "text": "sapere",
+          "start": 13.815,
+          "end": 14.075
+        },
+        {
+          "text": "la",
+          "start": 14.115,
+          "end": 14.175
+        },
+        {
+          "text": "riga!",
+          "start": 14.215,
+          "end": 14.435
+        }
+      ]
+    },
+    {
+      "start": 15.756,
+      "end": 17.396,
+      "text": "Nel terzo gruppo ci sono due malattie,",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 15.756,
+          "end": 15.876
+        },
+        {
+          "text": "terzo",
+          "start": 15.896,
+          "end": 16.136
+        },
+        {
+          "text": "gruppo",
+          "start": 16.156,
+          "end": 16.396
+        },
+        {
+          "text": "ci",
+          "start": 16.436,
+          "end": 16.496
+        },
+        {
+          "text": "sono",
+          "start": 16.536,
+          "end": 16.696
+        },
+        {
+          "text": "due",
+          "start": 16.756,
+          "end": 16.896
+        },
+        {
+          "text": "malattie,",
+          "start": 16.916,
+          "end": 17.396
+        }
+      ]
+    },
+    {
+      "start": 18.256,
+      "end": 21.376,
+      "text": "ma se so qualcosa in più, per esempio che Carl ha il cuore sano,",
+      "words": [
+        {
+          "text": "ma",
+          "start": 18.256,
+          "end": 18.316
+        },
+        {
+          "text": "se",
+          "start": 18.436,
+          "end": 18.516
+        },
+        {
+          "text": "so",
+          "start": 18.556,
+          "end": 18.636
+        },
+        {
+          "text": "qualcosa",
+          "start": 18.696,
+          "end": 18.996
+        },
+        {
+          "text": "in",
+          "start": 19.036,
+          "end": 19.076
+        },
+        {
+          "text": "più,",
+          "start": 19.116,
+          "end": 19.256
+        },
+        {
+          "text": "per",
+          "start": 19.556,
+          "end": 19.656
+        },
+        {
+          "text": "esempio",
+          "start": 19.676,
+          "end": 19.976
+        },
+        {
+          "text": "che",
+          "start": 20.036,
+          "end": 20.116
+        },
+        {
+          "text": "Carl",
+          "start": 20.196,
+          "end": 20.476
+        },
+        {
+          "text": "ha",
+          "start": 20.616,
+          "end": 20.676
+        },
+        {
+          "text": "il",
+          "start": 20.736,
+          "end": 20.816
+        },
+        {
+          "text": "cuore",
+          "start": 20.836,
+          "end": 21.036
+        },
+        {
+          "text": "sano,",
+          "start": 21.076,
+          "end": 21.376
+        }
+      ]
+    },
+    {
+      "start": 21.936,
+      "end": 22.737,
+      "text": "ne resta una sola.",
+      "words": [
+        {
+          "text": "ne",
+          "start": 21.936,
+          "end": 21.996
+        },
+        {
+          "text": "resta",
+          "start": 22.036,
+          "end": 22.257
+        },
+        {
+          "text": "una",
+          "start": 22.317,
+          "end": 22.437
+        },
+        {
+          "text": "sola.",
+          "start": 22.497,
+          "end": 22.737
+        }
+      ]
+    },
+    {
+      "start": 23.717,
+      "end": 28.857,
+      "text": "La l-diversity chiede che in ogni gruppo ci siano almeno l valori sensibili diversi.",
+      "words": [
+        {
+          "text": "La",
+          "start": 23.717,
+          "end": 23.817
+        },
+        {
+          "text": "l-diversity",
+          "start": 24.137,
+          "end": 24.897
+        },
+        {
+          "text": "chiede",
+          "start": 25.237,
+          "end": 25.457
+        },
+        {
+          "text": "che",
+          "start": 25.517,
+          "end": 25.597
+        },
+        {
+          "text": "in",
+          "start": 25.677,
+          "end": 25.777
+        },
+        {
+          "text": "ogni",
+          "start": 25.857,
+          "end": 26.077
+        },
+        {
+          "text": "gruppo",
+          "start": 26.137,
+          "end": 26.457
+        },
+        {
+          "text": "ci",
+          "start": 26.517,
+          "end": 26.597
+        },
+        {
+          "text": "siano",
+          "start": 26.637,
+          "end": 26.817
+        },
+        {
+          "text": "almeno",
+          "start": 26.857,
+          "end": 27.117
+        },
+        {
+          "text": "l",
+          "start": 27.517,
+          "end": 27.557
+        },
+        {
+          "text": "valori",
+          "start": 27.657,
+          "end": 27.917
+        },
+        {
+          "text": "sensibili",
+          "start": 27.957,
+          "end": 28.377
+        },
+        {
+          "text": "diversi.",
+          "start": 28.437,
+          "end": 28.857
+        }
+      ]
+    },
+    {
+      "start": 29.878,
+      "end": 30.858,
+      "text": "Il secondo gruppo va bene.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 29.878,
+          "end": 29.938
+        },
+        {
+          "text": "secondo",
+          "start": 29.978,
+          "end": 30.238
+        },
+        {
+          "text": "gruppo",
+          "start": 30.258,
+          "end": 30.478
+        },
+        {
+          "text": "va",
+          "start": 30.518,
+          "end": 30.578
+        },
+        {
+          "text": "bene.",
+          "start": 30.618,
+          "end": 30.858
+        }
+      ]
+    },
+    {
+      "start": 31.878,
+      "end": 33.258,
+      "text": "Ma nemmeno questo chiude la partita.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 31.878,
+          "end": 31.938
+        },
+        {
+          "text": "nemmeno",
+          "start": 32.018,
+          "end": 32.258
+        },
+        {
+          "text": "questo",
+          "start": 32.298,
+          "end": 32.538
+        },
+        {
+          "text": "chiude",
+          "start": 32.578,
+          "end": 32.738
+        },
+        {
+          "text": "la",
+          "start": 32.758,
+          "end": 32.838
+        },
+        {
+          "text": "partita.",
+          "start": 32.878,
+          "end": 33.258
+        }
+      ]
+    },
+    {
+      "start": 33.858,
+      "end": 36.239,
+      "text": "Se otto su dieci hanno la stessa malattia,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 33.858,
+          "end": 33.918
+        },
+        {
+          "text": "otto",
+          "start": 34.098,
+          "end": 34.398
+        },
+        {
+          "text": "su",
+          "start": 34.478,
+          "end": 34.558
+        },
+        {
+          "text": "dieci",
+          "start": 34.618,
+          "end": 34.978
+        },
+        {
+          "text": "hanno",
+          "start": 35.138,
+          "end": 35.338
+        },
+        {
+          "text": "la",
+          "start": 35.398,
+          "end": 35.458
+        },
+        {
+          "text": "stessa",
+          "start": 35.498,
+          "end": 35.759
+        },
+        {
+          "text": "malattia,",
+          "start": 35.799,
+          "end": 36.239
+        }
+      ]
+    },
+    {
+      "start": 36.919,
+      "end": 38.179,
+      "text": "l'attaccante scommette bene.",
+      "words": [
+        {
+          "text": "l'attaccante",
+          "start": 36.919,
+          "end": 37.459
+        },
+        {
+          "text": "scommette",
+          "start": 37.499,
+          "end": 37.899
+        },
+        {
+          "text": "bene.",
+          "start": 37.939,
+          "end": 38.179
+        }
+      ]
+    },
+    {
+      "start": 38.979,
+      "end": 41.019,
+      "text": "E se le malattie sono tutte dello stomaco,",
+      "words": [
+        {
+          "text": "E",
+          "start": 38.979,
+          "end": 39.019
+        },
+        {
+          "text": "se",
+          "start": 39.139,
+          "end": 39.219
+        },
+        {
+          "text": "le",
+          "start": 39.259,
+          "end": 39.319
+        },
+        {
+          "text": "malattie",
+          "start": 39.339,
+          "end": 39.639
+        },
+        {
+          "text": "sono",
+          "start": 39.679,
+          "end": 39.859
+        },
+        {
+          "text": "tutte",
+          "start": 39.959,
+          "end": 40.299
+        },
+        {
+          "text": "dello",
+          "start": 40.339,
+          "end": 40.519
+        },
+        {
+          "text": "stomaco,",
+          "start": 40.579,
+          "end": 41.019
+        }
+      ]
+    },
+    {
+      "start": 41.799,
+      "end": 43.7,
+      "text": "sai comunque che Bob sta male di stomaco.",
+      "words": [
+        {
+          "text": "sai",
+          "start": 41.799,
+          "end": 41.959
+        },
+        {
+          "text": "comunque",
+          "start": 42.019,
+          "end": 42.44
+        },
+        {
+          "text": "che",
+          "start": 42.48,
+          "end": 42.56
+        },
+        {
+          "text": "Bob",
+          "start": 42.64,
+          "end": 42.8
+        },
+        {
+          "text": "sta",
+          "start": 42.88,
+          "end": 42.98
+        },
+        {
+          "text": "male",
+          "start": 43.02,
+          "end": 43.18
+        },
+        {
+          "text": "di",
+          "start": 43.22,
+          "end": 43.28
+        },
+        {
+          "text": "stomaco.",
+          "start": 43.32,
+          "end": 43.7
+        }
+      ]
+    },
+    {
+      "start": 44.42,
+      "end": 45.6,
+      "text": "È l'attacco per similarità.",
+      "words": [
+        {
+          "text": "È",
+          "start": 44.42,
+          "end": 44.46
+        },
+        {
+          "text": "l'attacco",
+          "start": 44.52,
+          "end": 44.9
+        },
+        {
+          "text": "per",
+          "start": 44.96,
+          "end": 45.06
+        },
+        {
+          "text": "similarità.",
+          "start": 45.12,
+          "end": 45.6
+        }
+      ]
+    }
+  ]
+}

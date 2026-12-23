@@ -1,0 +1,473 @@
+{
+  "duration": 36.347,
+  "segments": [
+    {
+      "start": 0.483,
+      "end": 5.604,
+      "text": "L'obiettivo: simili dentro, diversi fuori, senza che nessuno ti dia la risposta.",
+      "words": [
+        {
+          "text": "L'obiettivo:",
+          "start": 0.483,
+          "end": 1.003
+        },
+        {
+          "text": "simili",
+          "start": 1.463,
+          "end": 1.843
+        },
+        {
+          "text": "dentro,",
+          "start": 1.903,
+          "end": 2.303
+        },
+        {
+          "text": "diversi",
+          "start": 2.563,
+          "end": 2.923
+        },
+        {
+          "text": "fuori,",
+          "start": 2.983,
+          "end": 3.283
+        },
+        {
+          "text": "senza",
+          "start": 3.683,
+          "end": 3.903
+        },
+        {
+          "text": "che",
+          "start": 3.963,
+          "end": 4.063
+        },
+        {
+          "text": "nessuno",
+          "start": 4.163,
+          "end": 4.683
+        },
+        {
+          "text": "ti",
+          "start": 4.743,
+          "end": 4.803
+        },
+        {
+          "text": "dia",
+          "start": 4.843,
+          "end": 4.984
+        },
+        {
+          "text": "la",
+          "start": 5.024,
+          "end": 5.084
+        },
+        {
+          "text": "risposta.",
+          "start": 5.124,
+          "end": 5.604
+        }
+      ]
+    },
+    {
+      "start": 6.224,
+      "end": 8.064,
+      "text": "Una partizione oppure un albero.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 6.224,
+          "end": 6.344
+        },
+        {
+          "text": "partizione",
+          "start": 6.384,
+          "end": 7.024
+        },
+        {
+          "text": "oppure",
+          "start": 7.204,
+          "end": 7.544
+        },
+        {
+          "text": "un",
+          "start": 7.604,
+          "end": 7.684
+        },
+        {
+          "text": "albero.",
+          "start": 7.744,
+          "end": 8.064
+        }
+      ]
+    },
+    {
+      "start": 8.504,
+      "end": 11.324,
+      "text": "E almeno tre idee diverse di che cosa sia un gruppo.",
+      "words": [
+        {
+          "text": "E",
+          "start": 8.504,
+          "end": 8.544
+        },
+        {
+          "text": "almeno",
+          "start": 8.604,
+          "end": 8.924
+        },
+        {
+          "text": "tre",
+          "start": 9.104,
+          "end": 9.284
+        },
+        {
+          "text": "idee",
+          "start": 9.424,
+          "end": 9.664
+        },
+        {
+          "text": "diverse",
+          "start": 9.704,
+          "end": 10.164
+        },
+        {
+          "text": "di",
+          "start": 10.304,
+          "end": 10.364
+        },
+        {
+          "text": "che",
+          "start": 10.404,
+          "end": 10.504
+        },
+        {
+          "text": "cosa",
+          "start": 10.544,
+          "end": 10.744
+        },
+        {
+          "text": "sia",
+          "start": 10.784,
+          "end": 10.904
+        },
+        {
+          "text": "un",
+          "start": 10.944,
+          "end": 11.004
+        },
+        {
+          "text": "gruppo.",
+          "start": 11.024,
+          "end": 11.324
+        }
+      ]
+    },
+    {
+      "start": 12.224,
+      "end": 14.725,
+      "text": "Il risultato dipende dai dati quanto dall'algoritmo:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 12.224,
+          "end": 12.304
+        },
+        {
+          "text": "risultato",
+          "start": 12.324,
+          "end": 12.764
+        },
+        {
+          "text": "dipende",
+          "start": 12.804,
+          "end": 13.104
+        },
+        {
+          "text": "dai",
+          "start": 13.164,
+          "end": 13.304
+        },
+        {
+          "text": "dati",
+          "start": 13.344,
+          "end": 13.604
+        },
+        {
+          "text": "quanto",
+          "start": 13.724,
+          "end": 13.985
+        },
+        {
+          "text": "dall'algoritmo:",
+          "start": 14.025,
+          "end": 14.725
+        }
+      ]
+    },
+    {
+      "start": 15.305,
+      "end": 18.445,
+      "text": "la distanza scelta, quante dimensioni, quanto rumore.",
+      "words": [
+        {
+          "text": "la",
+          "start": 15.305,
+          "end": 15.365
+        },
+        {
+          "text": "distanza",
+          "start": 15.425,
+          "end": 15.785
+        },
+        {
+          "text": "scelta,",
+          "start": 15.825,
+          "end": 16.265
+        },
+        {
+          "text": "quante",
+          "start": 16.585,
+          "end": 16.825
+        },
+        {
+          "text": "dimensioni,",
+          "start": 16.885,
+          "end": 17.525
+        },
+        {
+          "text": "quanto",
+          "start": 17.825,
+          "end": 18.065
+        },
+        {
+          "text": "rumore.",
+          "start": 18.125,
+          "end": 18.445
+        }
+      ]
+    },
+    {
+      "start": 19.265,
+      "end": 24.306,
+      "text": "Vedremo tre algoritmi principali, ognuno figlio di un'idea: K-means per il centro,",
+      "words": [
+        {
+          "text": "Vedremo",
+          "start": 19.265,
+          "end": 19.585
+        },
+        {
+          "text": "tre",
+          "start": 19.645,
+          "end": 19.765
+        },
+        {
+          "text": "algoritmi",
+          "start": 19.845,
+          "end": 20.305
+        },
+        {
+          "text": "principali,",
+          "start": 20.365,
+          "end": 20.965
+        },
+        {
+          "text": "ognuno",
+          "start": 21.145,
+          "end": 21.645
+        },
+        {
+          "text": "figlio",
+          "start": 21.785,
+          "end": 22.065
+        },
+        {
+          "text": "di",
+          "start": 22.105,
+          "end": 22.165
+        },
+        {
+          "text": "un'idea:",
+          "start": 22.185,
+          "end": 22.565
+        },
+        {
+          "text": "K-means",
+          "start": 23.106,
+          "end": 23.586
+        },
+        {
+          "text": "per",
+          "start": 23.686,
+          "end": 23.806
+        },
+        {
+          "text": "il",
+          "start": 23.846,
+          "end": 23.906
+        },
+        {
+          "text": "centro,",
+          "start": 23.966,
+          "end": 24.306
+        }
+      ]
+    },
+    {
+      "start": 24.886,
+      "end": 28.026,
+      "text": "il gerarchico per l'albero, DBSCAN per la densità.",
+      "words": [
+        {
+          "text": "il",
+          "start": 24.886,
+          "end": 24.966
+        },
+        {
+          "text": "gerarchico",
+          "start": 25.026,
+          "end": 25.626
+        },
+        {
+          "text": "per",
+          "start": 25.666,
+          "end": 25.786
+        },
+        {
+          "text": "l'albero,",
+          "start": 25.826,
+          "end": 26.246
+        },
+        {
+          "text": "DBSCAN",
+          "start": 26.726,
+          "end": 27.226
+        },
+        {
+          "text": "per",
+          "start": 27.386,
+          "end": 27.506
+        },
+        {
+          "text": "la",
+          "start": 27.546,
+          "end": 27.606
+        },
+        {
+          "text": "densità.",
+          "start": 27.666,
+          "end": 28.026
+        }
+      ]
+    },
+    {
+      "start": 28.786,
+      "end": 32.607,
+      "text": "Poi le varianti probabilistiche, e infine la domanda più scomoda:",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 28.786,
+          "end": 28.986
+        },
+        {
+          "text": "le",
+          "start": 29.166,
+          "end": 29.246
+        },
+        {
+          "text": "varianti",
+          "start": 29.286,
+          "end": 29.646
+        },
+        {
+          "text": "probabilistiche,",
+          "start": 29.686,
+          "end": 30.466
+        },
+        {
+          "text": "e",
+          "start": 30.886,
+          "end": 30.926
+        },
+        {
+          "text": "infine",
+          "start": 30.986,
+          "end": 31.346
+        },
+        {
+          "text": "la",
+          "start": 31.547,
+          "end": 31.627
+        },
+        {
+          "text": "domanda",
+          "start": 31.667,
+          "end": 31.967
+        },
+        {
+          "text": "più",
+          "start": 32.007,
+          "end": 32.107
+        },
+        {
+          "text": "scomoda:",
+          "start": 32.167,
+          "end": 32.607
+        }
+      ]
+    },
+    {
+      "start": 33.267,
+      "end": 35.847,
+      "text": "come faccio a sapere se il risultato vale qualcosa?",
+      "words": [
+        {
+          "text": "come",
+          "start": 33.267,
+          "end": 33.427
+        },
+        {
+          "text": "faccio",
+          "start": 33.487,
+          "end": 33.767
+        },
+        {
+          "text": "a",
+          "start": 33.827,
+          "end": 33.867
+        },
+        {
+          "text": "sapere",
+          "start": 33.947,
+          "end": 34.327
+        },
+        {
+          "text": "se",
+          "start": 34.407,
+          "end": 34.487
+        },
+        {
+          "text": "il",
+          "start": 34.547,
+          "end": 34.607
+        },
+        {
+          "text": "risultato",
+          "start": 34.647,
+          "end": 35.147
+        },
+        {
+          "text": "vale",
+          "start": 35.187,
+          "end": 35.347
+        },
+        {
+          "text": "qualcosa?",
+          "start": 35.387,
+          "end": 35.847
+        }
+      ]
+    }
+  ]
+}

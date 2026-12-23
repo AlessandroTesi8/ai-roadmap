@@ -1,0 +1,714 @@
+{
+  "duration": 46.948,
+  "segments": [
+    {
+      "start": 0.445,
+      "end": 1.865,
+      "text": "Una regola ha due voti.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.445,
+          "end": 0.605
+        },
+        {
+          "text": "regola",
+          "start": 0.645,
+          "end": 0.965
+        },
+        {
+          "text": "ha",
+          "start": 1.145,
+          "end": 1.205
+        },
+        {
+          "text": "due",
+          "start": 1.345,
+          "end": 1.525
+        },
+        {
+          "text": "voti.",
+          "start": 1.585,
+          "end": 1.865
+        }
+      ]
+    },
+    {
+      "start": 2.445,
+      "end": 5.426,
+      "text": "Il supporto: quanto spesso compare tutto insieme.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 2.445,
+          "end": 2.545
+        },
+        {
+          "text": "supporto:",
+          "start": 2.605,
+          "end": 3.125
+        },
+        {
+          "text": "quanto",
+          "start": 3.625,
+          "end": 3.866
+        },
+        {
+          "text": "spesso",
+          "start": 3.906,
+          "end": 4.186
+        },
+        {
+          "text": "compare",
+          "start": 4.246,
+          "end": 4.606
+        },
+        {
+          "text": "tutto",
+          "start": 4.706,
+          "end": 4.946
+        },
+        {
+          "text": "insieme.",
+          "start": 4.986,
+          "end": 5.426
+        }
+      ]
+    },
+    {
+      "start": 5.986,
+      "end": 9.086,
+      "text": "E la confidenza: fra chi ha comprato la parte sinistra,",
+      "words": [
+        {
+          "text": "E",
+          "start": 5.986,
+          "end": 6.026
+        },
+        {
+          "text": "la",
+          "start": 6.066,
+          "end": 6.126
+        },
+        {
+          "text": "confidenza:",
+          "start": 6.166,
+          "end": 6.726
+        },
+        {
+          "text": "fra",
+          "start": 7.406,
+          "end": 7.506
+        },
+        {
+          "text": "chi",
+          "start": 7.586,
+          "end": 7.666
+        },
+        {
+          "text": "ha",
+          "start": 7.686,
+          "end": 7.746
+        },
+        {
+          "text": "comprato",
+          "start": 7.806,
+          "end": 8.206
+        },
+        {
+          "text": "la",
+          "start": 8.246,
+          "end": 8.306
+        },
+        {
+          "text": "parte",
+          "start": 8.346,
+          "end": 8.566
+        },
+        {
+          "text": "sinistra,",
+          "start": 8.626,
+          "end": 9.086
+        }
+      ]
+    },
+    {
+      "start": 9.506,
+      "end": 11.086,
+      "text": "quanti hanno anche la destra?",
+      "words": [
+        {
+          "text": "quanti",
+          "start": 9.506,
+          "end": 9.986
+        },
+        {
+          "text": "hanno",
+          "start": 10.186,
+          "end": 10.406
+        },
+        {
+          "text": "anche",
+          "start": 10.446,
+          "end": 10.626
+        },
+        {
+          "text": "la",
+          "start": 10.666,
+          "end": 10.706
+        },
+        {
+          "text": "destra?",
+          "start": 10.746,
+          "end": 11.086
+        }
+      ]
+    },
+    {
+      "start": 11.546,
+      "end": 13.186,
+      "text": "È una probabilità condizionata.",
+      "words": [
+        {
+          "text": "È",
+          "start": 11.546,
+          "end": 11.586
+        },
+        {
+          "text": "una",
+          "start": 11.646,
+          "end": 11.786
+        },
+        {
+          "text": "probabilità",
+          "start": 11.946,
+          "end": 12.466
+        },
+        {
+          "text": "condizionata.",
+          "start": 12.546,
+          "end": 13.186
+        }
+      ]
+    },
+    {
+      "start": 14.166,
+      "end": 16.106,
+      "text": "Latte e pannolini insieme: tre scontrini.",
+      "words": [
+        {
+          "text": "Latte",
+          "start": 14.166,
+          "end": 14.386
+        },
+        {
+          "text": "e",
+          "start": 14.406,
+          "end": 14.446
+        },
+        {
+          "text": "pannolini",
+          "start": 14.466,
+          "end": 14.846
+        },
+        {
+          "text": "insieme:",
+          "start": 14.886,
+          "end": 15.286
+        },
+        {
+          "text": "tre",
+          "start": 15.466,
+          "end": 15.566
+        },
+        {
+          "text": "scontrini.",
+          "start": 15.606,
+          "end": 16.106
+        }
+      ]
+    },
+    {
+      "start": 16.486,
+      "end": 17.947,
+      "text": "Due di questi hanno anche la birra.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 16.486,
+          "end": 16.606
+        },
+        {
+          "text": "di",
+          "start": 16.646,
+          "end": 16.686
+        },
+        {
+          "text": "questi",
+          "start": 16.726,
+          "end": 17.046
+        },
+        {
+          "text": "hanno",
+          "start": 17.146,
+          "end": 17.306
+        },
+        {
+          "text": "anche",
+          "start": 17.366,
+          "end": 17.526
+        },
+        {
+          "text": "la",
+          "start": 17.566,
+          "end": 17.626
+        },
+        {
+          "text": "birra.",
+          "start": 17.666,
+          "end": 17.947
+        }
+      ]
+    },
+    {
+      "start": 18.467,
+      "end": 18.927,
+      "text": "Due terzi.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 18.467,
+          "end": 18.567
+        },
+        {
+          "text": "terzi.",
+          "start": 18.587,
+          "end": 18.927
+        }
+      ]
+    },
+    {
+      "start": 19.747,
+      "end": 22.867,
+      "text": "Gira la regola: latte e birra compaiono due volte,",
+      "words": [
+        {
+          "text": "Gira",
+          "start": 19.747,
+          "end": 19.987
+        },
+        {
+          "text": "la",
+          "start": 20.027,
+          "end": 20.087
+        },
+        {
+          "text": "regola:",
+          "start": 20.147,
+          "end": 20.447
+        },
+        {
+          "text": "latte",
+          "start": 20.987,
+          "end": 21.247
+        },
+        {
+          "text": "e",
+          "start": 21.267,
+          "end": 21.307
+        },
+        {
+          "text": "birra",
+          "start": 21.327,
+          "end": 21.587
+        },
+        {
+          "text": "compaiono",
+          "start": 21.707,
+          "end": 22.167
+        },
+        {
+          "text": "due",
+          "start": 22.307,
+          "end": 22.447
+        },
+        {
+          "text": "volte,",
+          "start": 22.487,
+          "end": 22.867
+        }
+      ]
+    },
+    {
+      "start": 23.247,
+      "end": 24.667,
+      "text": "e tutte e due con i pannolini.",
+      "words": [
+        {
+          "text": "e",
+          "start": 23.247,
+          "end": 23.287
+        },
+        {
+          "text": "tutte",
+          "start": 23.427,
+          "end": 23.727
+        },
+        {
+          "text": "e",
+          "start": 23.747,
+          "end": 23.787
+        },
+        {
+          "text": "due",
+          "start": 23.807,
+          "end": 23.947
+        },
+        {
+          "text": "con",
+          "start": 24.007,
+          "end": 24.107
+        },
+        {
+          "text": "i",
+          "start": 24.147,
+          "end": 24.187
+        },
+        {
+          "text": "pannolini.",
+          "start": 24.207,
+          "end": 24.667
+        }
+      ]
+    },
+    {
+      "start": 25.067,
+      "end": 26.027,
+      "text": "Confidenza uno.",
+      "words": [
+        {
+          "text": "Confidenza",
+          "start": 25.067,
+          "end": 25.667
+        },
+        {
+          "text": "uno.",
+          "start": 25.847,
+          "end": 26.027
+        }
+      ]
+    },
+    {
+      "start": 26.807,
+      "end": 29.887,
+      "text": "E da solo latte a pannolini e birra: due su quattro.",
+      "words": [
+        {
+          "text": "E",
+          "start": 26.807,
+          "end": 26.847
+        },
+        {
+          "text": "da",
+          "start": 26.907,
+          "end": 26.967
+        },
+        {
+          "text": "solo",
+          "start": 27.087,
+          "end": 27.307
+        },
+        {
+          "text": "latte",
+          "start": 27.367,
+          "end": 27.727
+        },
+        {
+          "text": "a",
+          "start": 27.867,
+          "end": 27.907
+        },
+        {
+          "text": "pannolini",
+          "start": 27.987,
+          "end": 28.387
+        },
+        {
+          "text": "e",
+          "start": 28.407,
+          "end": 28.447
+        },
+        {
+          "text": "birra:",
+          "start": 28.447,
+          "end": 28.727
+        },
+        {
+          "text": "due",
+          "start": 29.247,
+          "end": 29.367
+        },
+        {
+          "text": "su",
+          "start": 29.407,
+          "end": 29.467
+        },
+        {
+          "text": "quattro.",
+          "start": 29.547,
+          "end": 29.887
+        }
+      ]
+    },
+    {
+      "start": 30.707,
+      "end": 33.448,
+      "text": "Guarda la colonna del supporto: è sempre uguale.",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 30.707,
+          "end": 30.967
+        },
+        {
+          "text": "la",
+          "start": 31.087,
+          "end": 31.147
+        },
+        {
+          "text": "colonna",
+          "start": 31.207,
+          "end": 31.487
+        },
+        {
+          "text": "del",
+          "start": 31.527,
+          "end": 31.627
+        },
+        {
+          "text": "supporto:",
+          "start": 31.687,
+          "end": 32.268
+        },
+        {
+          "text": "è",
+          "start": 32.568,
+          "end": 32.608
+        },
+        {
+          "text": "sempre",
+          "start": 32.748,
+          "end": 33.048
+        },
+        {
+          "text": "uguale.",
+          "start": 33.088,
+          "end": 33.448
+        }
+      ]
+    },
+    {
+      "start": 33.988,
+      "end": 37.668,
+      "text": "Le tre regole vengono dallo stesso itemset, diviso in modi diversi.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 33.988,
+          "end": 34.048
+        },
+        {
+          "text": "tre",
+          "start": 34.088,
+          "end": 34.208
+        },
+        {
+          "text": "regole",
+          "start": 34.288,
+          "end": 34.548
+        },
+        {
+          "text": "vengono",
+          "start": 34.628,
+          "end": 34.888
+        },
+        {
+          "text": "dallo",
+          "start": 34.928,
+          "end": 35.128
+        },
+        {
+          "text": "stesso",
+          "start": 35.168,
+          "end": 35.488
+        },
+        {
+          "text": "itemset,",
+          "start": 35.648,
+          "end": 36.128
+        },
+        {
+          "text": "diviso",
+          "start": 36.428,
+          "end": 36.728
+        },
+        {
+          "text": "in",
+          "start": 36.828,
+          "end": 36.908
+        },
+        {
+          "text": "modi",
+          "start": 36.968,
+          "end": 37.188
+        },
+        {
+          "text": "diversi.",
+          "start": 37.228,
+          "end": 37.668
+        }
+      ]
+    },
+    {
+      "start": 38.228,
+      "end": 40.608,
+      "text": "Questa osservazione è la chiave di tutto l'algoritmo.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 38.228,
+          "end": 38.428
+        },
+        {
+          "text": "osservazione",
+          "start": 38.448,
+          "end": 38.988
+        },
+        {
+          "text": "è",
+          "start": 39.068,
+          "end": 39.108
+        },
+        {
+          "text": "la",
+          "start": 39.128,
+          "end": 39.188
+        },
+        {
+          "text": "chiave",
+          "start": 39.228,
+          "end": 39.468
+        },
+        {
+          "text": "di",
+          "start": 39.528,
+          "end": 39.608
+        },
+        {
+          "text": "tutto",
+          "start": 39.708,
+          "end": 40.008
+        },
+        {
+          "text": "l'algoritmo.",
+          "start": 40.048,
+          "end": 40.608
+        }
+      ]
+    },
+    {
+      "start": 41.188,
+      "end": 44.388,
+      "text": "Prima trovi gli itemset frequenti, che è la parte costosa.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 41.188,
+          "end": 41.468
+        },
+        {
+          "text": "trovi",
+          "start": 41.628,
+          "end": 41.848
+        },
+        {
+          "text": "gli",
+          "start": 41.888,
+          "end": 42.008
+        },
+        {
+          "text": "itemset",
+          "start": 42.148,
+          "end": 42.548
+        },
+        {
+          "text": "frequenti,",
+          "start": 42.608,
+          "end": 43.168
+        },
+        {
+          "text": "che",
+          "start": 43.508,
+          "end": 43.568
+        },
+        {
+          "text": "è",
+          "start": 43.588,
+          "end": 43.628
+        },
+        {
+          "text": "la",
+          "start": 43.628,
+          "end": 43.688
+        },
+        {
+          "text": "parte",
+          "start": 43.708,
+          "end": 43.908
+        },
+        {
+          "text": "costosa.",
+          "start": 43.948,
+          "end": 44.388
+        }
+      ]
+    },
+    {
+      "start": 44.868,
+      "end": 46.448,
+      "text": "Poi, da ognuno, ricavi le regole.",
+      "words": [
+        {
+          "text": "Poi,",
+          "start": 44.868,
+          "end": 45.028
+        },
+        {
+          "text": "da",
+          "start": 45.048,
+          "end": 45.128
+        },
+        {
+          "text": "ognuno,",
+          "start": 45.188,
+          "end": 45.528
+        },
+        {
+          "text": "ricavi",
+          "start": 45.728,
+          "end": 46.008
+        },
+        {
+          "text": "le",
+          "start": 46.048,
+          "end": 46.108
+        },
+        {
+          "text": "regole.",
+          "start": 46.148,
+          "end": 46.448
+        }
+      ]
+    }
+  ]
+}

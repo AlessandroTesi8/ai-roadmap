@@ -1,0 +1,772 @@
+{
+  "duration": 49.966,
+  "segments": [
+    {
+      "start": 1.018,
+      "end": 2.298,
+      "text": "C'è anche la strada inversa.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 1.018,
+          "end": 1.138
+        },
+        {
+          "text": "anche",
+          "start": 1.178,
+          "end": 1.338
+        },
+        {
+          "text": "la",
+          "start": 1.378,
+          "end": 1.418
+        },
+        {
+          "text": "strada",
+          "start": 1.458,
+          "end": 1.698
+        },
+        {
+          "text": "inversa.",
+          "start": 1.758,
+          "end": 2.298
+        }
+      ]
+    },
+    {
+      "start": 2.919,
+      "end": 7.519,
+      "text": "Costruisci un albero che collega tutti i punti con la minor lunghezza totale:",
+      "words": [
+        {
+          "text": "Costruisci",
+          "start": 2.919,
+          "end": 3.499
+        },
+        {
+          "text": "un",
+          "start": 3.599,
+          "end": 3.679
+        },
+        {
+          "text": "albero",
+          "start": 3.759,
+          "end": 4.139
+        },
+        {
+          "text": "che",
+          "start": 4.179,
+          "end": 4.259
+        },
+        {
+          "text": "collega",
+          "start": 4.299,
+          "end": 4.659
+        },
+        {
+          "text": "tutti",
+          "start": 4.779,
+          "end": 5.139
+        },
+        {
+          "text": "i",
+          "start": 5.199,
+          "end": 5.239
+        },
+        {
+          "text": "punti",
+          "start": 5.279,
+          "end": 5.699
+        },
+        {
+          "text": "con",
+          "start": 5.799,
+          "end": 5.939
+        },
+        {
+          "text": "la",
+          "start": 5.959,
+          "end": 6.039
+        },
+        {
+          "text": "minor",
+          "start": 6.099,
+          "end": 6.419
+        },
+        {
+          "text": "lunghezza",
+          "start": 6.519,
+          "end": 7.019
+        },
+        {
+          "text": "totale:",
+          "start": 7.079,
+          "end": 7.519
+        }
+      ]
+    },
+    {
+      "start": 7.979,
+      "end": 9.6,
+      "text": "il minimum spanning tree.",
+      "words": [
+        {
+          "text": "il",
+          "start": 7.979,
+          "end": 8.079
+        },
+        {
+          "text": "minimum",
+          "start": 8.219,
+          "end": 8.679
+        },
+        {
+          "text": "spanning",
+          "start": 8.839,
+          "end": 9.32
+        },
+        {
+          "text": "tree.",
+          "start": 9.42,
+          "end": 9.6
+        }
+      ]
+    },
+    {
+      "start": 10.46,
+      "end": 13.12,
+      "text": "Poi tagli l'arco più lungo, e hai due cluster.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 10.46,
+          "end": 10.64
+        },
+        {
+          "text": "tagli",
+          "start": 10.84,
+          "end": 11.1
+        },
+        {
+          "text": "l'arco",
+          "start": 11.16,
+          "end": 11.42
+        },
+        {
+          "text": "più",
+          "start": 11.48,
+          "end": 11.56
+        },
+        {
+          "text": "lungo,",
+          "start": 11.64,
+          "end": 11.9
+        },
+        {
+          "text": "e",
+          "start": 12.28,
+          "end": 12.32
+        },
+        {
+          "text": "hai",
+          "start": 12.34,
+          "end": 12.46
+        },
+        {
+          "text": "due",
+          "start": 12.52,
+          "end": 12.64
+        },
+        {
+          "text": "cluster.",
+          "start": 12.68,
+          "end": 13.12
+        }
+      ]
+    },
+    {
+      "start": 13.68,
+      "end": 15.08,
+      "text": "Tagli il secondo, e ne hai tre.",
+      "words": [
+        {
+          "text": "Tagli",
+          "start": 13.68,
+          "end": 13.88
+        },
+        {
+          "text": "il",
+          "start": 13.92,
+          "end": 13.98
+        },
+        {
+          "text": "secondo,",
+          "start": 14.04,
+          "end": 14.46
+        },
+        {
+          "text": "e",
+          "start": 14.68,
+          "end": 14.72
+        },
+        {
+          "text": "ne",
+          "start": 14.76,
+          "end": 14.8
+        },
+        {
+          "text": "hai",
+          "start": 14.82,
+          "end": 14.92
+        },
+        {
+          "text": "tre.",
+          "start": 14.96,
+          "end": 15.08
+        }
+      ]
+    },
+    {
+      "start": 16.101,
+      "end": 18.101,
+      "text": "I gruppi sono gli stessi del single link.",
+      "words": [
+        {
+          "text": "I",
+          "start": 16.101,
+          "end": 16.141
+        },
+        {
+          "text": "gruppi",
+          "start": 16.161,
+          "end": 16.421
+        },
+        {
+          "text": "sono",
+          "start": 16.541,
+          "end": 16.701
+        },
+        {
+          "text": "gli",
+          "start": 16.721,
+          "end": 16.861
+        },
+        {
+          "text": "stessi",
+          "start": 16.921,
+          "end": 17.261
+        },
+        {
+          "text": "del",
+          "start": 17.301,
+          "end": 17.421
+        },
+        {
+          "text": "single",
+          "start": 17.501,
+          "end": 17.801
+        },
+        {
+          "text": "link.",
+          "start": 17.861,
+          "end": 18.101
+        }
+      ]
+    },
+    {
+      "start": 19.021,
+      "end": 20.561,
+      "text": "I costi sono il vero problema.",
+      "words": [
+        {
+          "text": "I",
+          "start": 19.021,
+          "end": 19.061
+        },
+        {
+          "text": "costi",
+          "start": 19.141,
+          "end": 19.561
+        },
+        {
+          "text": "sono",
+          "start": 19.721,
+          "end": 19.861
+        },
+        {
+          "text": "il",
+          "start": 19.901,
+          "end": 19.941
+        },
+        {
+          "text": "vero",
+          "start": 19.961,
+          "end": 20.121
+        },
+        {
+          "text": "problema.",
+          "start": 20.141,
+          "end": 20.561
+        }
+      ]
+    },
+    {
+      "start": 21.221,
+      "end": 23.182,
+      "text": "Serve la matrice di tutte le distanze:",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 21.221,
+          "end": 21.441
+        },
+        {
+          "text": "la",
+          "start": 21.481,
+          "end": 21.541
+        },
+        {
+          "text": "matrice",
+          "start": 21.561,
+          "end": 21.921
+        },
+        {
+          "text": "di",
+          "start": 21.982,
+          "end": 22.042
+        },
+        {
+          "text": "tutte",
+          "start": 22.122,
+          "end": 22.402
+        },
+        {
+          "text": "le",
+          "start": 22.442,
+          "end": 22.522
+        },
+        {
+          "text": "distanze:",
+          "start": 22.562,
+          "end": 23.182
+        }
+      ]
+    },
+    {
+      "start": 23.762,
+      "end": 24.542,
+      "text": "N al quadrato.",
+      "words": [
+        {
+          "text": "N",
+          "start": 23.762,
+          "end": 23.802
+        },
+        {
+          "text": "al",
+          "start": 23.902,
+          "end": 24.002
+        },
+        {
+          "text": "quadrato.",
+          "start": 24.062,
+          "end": 24.542
+        }
+      ]
+    },
+    {
+      "start": 25.222,
+      "end": 29.403,
+      "text": "Con centomila punti sono dieci miliardi di numeri, che non stanno in memoria.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 25.222,
+          "end": 25.342
+        },
+        {
+          "text": "centomila",
+          "start": 25.382,
+          "end": 25.842
+        },
+        {
+          "text": "punti",
+          "start": 25.882,
+          "end": 26.262
+        },
+        {
+          "text": "sono",
+          "start": 26.382,
+          "end": 26.562
+        },
+        {
+          "text": "dieci",
+          "start": 26.722,
+          "end": 27.162
+        },
+        {
+          "text": "miliardi",
+          "start": 27.222,
+          "end": 27.702
+        },
+        {
+          "text": "di",
+          "start": 27.742,
+          "end": 27.802
+        },
+        {
+          "text": "numeri,",
+          "start": 27.862,
+          "end": 28.182
+        },
+        {
+          "text": "che",
+          "start": 28.463,
+          "end": 28.543
+        },
+        {
+          "text": "non",
+          "start": 28.603,
+          "end": 28.703
+        },
+        {
+          "text": "stanno",
+          "start": 28.723,
+          "end": 28.943
+        },
+        {
+          "text": "in",
+          "start": 28.963,
+          "end": 29.003
+        },
+        {
+          "text": "memoria.",
+          "start": 29.023,
+          "end": 29.403
+        }
+      ]
+    },
+    {
+      "start": 29.983,
+      "end": 31.343,
+      "text": "E il tempo può arrivare al cubo.",
+      "words": [
+        {
+          "text": "E",
+          "start": 29.983,
+          "end": 30.023
+        },
+        {
+          "text": "il",
+          "start": 30.023,
+          "end": 30.103
+        },
+        {
+          "text": "tempo",
+          "start": 30.143,
+          "end": 30.383
+        },
+        {
+          "text": "può",
+          "start": 30.423,
+          "end": 30.523
+        },
+        {
+          "text": "arrivare",
+          "start": 30.543,
+          "end": 30.883
+        },
+        {
+          "text": "al",
+          "start": 30.903,
+          "end": 31.003
+        },
+        {
+          "text": "cubo.",
+          "start": 31.063,
+          "end": 31.343
+        }
+      ]
+    },
+    {
+      "start": 32.403,
+      "end": 35.704,
+      "text": "Poi c'è un difetto di principio: le decisioni sono definitive.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 32.403,
+          "end": 32.563
+        },
+        {
+          "text": "c'è",
+          "start": 32.603,
+          "end": 32.723
+        },
+        {
+          "text": "un",
+          "start": 32.763,
+          "end": 32.823
+        },
+        {
+          "text": "difetto",
+          "start": 32.843,
+          "end": 33.103
+        },
+        {
+          "text": "di",
+          "start": 33.123,
+          "end": 33.183
+        },
+        {
+          "text": "principio:",
+          "start": 33.203,
+          "end": 33.683
+        },
+        {
+          "text": "le",
+          "start": 34.223,
+          "end": 34.283
+        },
+        {
+          "text": "decisioni",
+          "start": 34.323,
+          "end": 34.703
+        },
+        {
+          "text": "sono",
+          "start": 34.803,
+          "end": 34.984
+        },
+        {
+          "text": "definitive.",
+          "start": 35.084,
+          "end": 35.704
+        }
+      ]
+    },
+    {
+      "start": 36.284,
+      "end": 39.984,
+      "text": "Se unisci due punti per sbaglio all'inizio, l'errore resta fino in cima.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 36.284,
+          "end": 36.344
+        },
+        {
+          "text": "unisci",
+          "start": 36.384,
+          "end": 36.664
+        },
+        {
+          "text": "due",
+          "start": 36.744,
+          "end": 36.864
+        },
+        {
+          "text": "punti",
+          "start": 36.904,
+          "end": 37.204
+        },
+        {
+          "text": "per",
+          "start": 37.244,
+          "end": 37.344
+        },
+        {
+          "text": "sbaglio",
+          "start": 37.384,
+          "end": 37.704
+        },
+        {
+          "text": "all'inizio,",
+          "start": 37.744,
+          "end": 38.284
+        },
+        {
+          "text": "l'errore",
+          "start": 38.524,
+          "end": 38.824
+        },
+        {
+          "text": "resta",
+          "start": 38.884,
+          "end": 39.104
+        },
+        {
+          "text": "fino",
+          "start": 39.204,
+          "end": 39.464
+        },
+        {
+          "text": "in",
+          "start": 39.524,
+          "end": 39.584
+        },
+        {
+          "text": "cima.",
+          "start": 39.684,
+          "end": 39.984
+        }
+      ]
+    },
+    {
+      "start": 40.564,
+      "end": 44.405,
+      "text": "Nessuno garantisce che il risultato sia il migliore in un senso preciso.",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 40.564,
+          "end": 40.844
+        },
+        {
+          "text": "garantisce",
+          "start": 40.904,
+          "end": 41.525
+        },
+        {
+          "text": "che",
+          "start": 41.565,
+          "end": 41.645
+        },
+        {
+          "text": "il",
+          "start": 41.665,
+          "end": 41.725
+        },
+        {
+          "text": "risultato",
+          "start": 41.745,
+          "end": 42.225
+        },
+        {
+          "text": "sia",
+          "start": 42.385,
+          "end": 42.525
+        },
+        {
+          "text": "il",
+          "start": 42.605,
+          "end": 42.685
+        },
+        {
+          "text": "migliore",
+          "start": 42.765,
+          "end": 43.305
+        },
+        {
+          "text": "in",
+          "start": 43.365,
+          "end": 43.425
+        },
+        {
+          "text": "un",
+          "start": 43.465,
+          "end": 43.525
+        },
+        {
+          "text": "senso",
+          "start": 43.605,
+          "end": 43.905
+        },
+        {
+          "text": "preciso.",
+          "start": 43.945,
+          "end": 44.405
+        }
+      ]
+    },
+    {
+      "start": 44.965,
+      "end": 46.705,
+      "text": "E ogni linkage ha la sua debolezza.",
+      "words": [
+        {
+          "text": "E",
+          "start": 44.965,
+          "end": 45.005
+        },
+        {
+          "text": "ogni",
+          "start": 45.065,
+          "end": 45.225
+        },
+        {
+          "text": "linkage",
+          "start": 45.285,
+          "end": 45.765
+        },
+        {
+          "text": "ha",
+          "start": 45.905,
+          "end": 45.945
+        },
+        {
+          "text": "la",
+          "start": 46.025,
+          "end": 46.065
+        },
+        {
+          "text": "sua",
+          "start": 46.085,
+          "end": 46.205
+        },
+        {
+          "text": "debolezza.",
+          "start": 46.225,
+          "end": 46.705
+        }
+      ]
+    },
+    {
+      "start": 47.285,
+      "end": 49.466,
+      "text": "Per questo si provano tutti e si confrontano.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 47.285,
+          "end": 47.385
+        },
+        {
+          "text": "questo",
+          "start": 47.405,
+          "end": 47.625
+        },
+        {
+          "text": "si",
+          "start": 47.685,
+          "end": 47.745
+        },
+        {
+          "text": "provano",
+          "start": 47.786,
+          "end": 48.046
+        },
+        {
+          "text": "tutti",
+          "start": 48.106,
+          "end": 48.406
+        },
+        {
+          "text": "e",
+          "start": 48.606,
+          "end": 48.646
+        },
+        {
+          "text": "si",
+          "start": 48.706,
+          "end": 48.786
+        },
+        {
+          "text": "confrontano.",
+          "start": 48.846,
+          "end": 49.466
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "duration": 53.155,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.76,
+      "text": "Chi è il nodo più importante?",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 0.02,
+          "end": 0.12
+        },
+        {
+          "text": "è",
+          "start": 0.22,
+          "end": 0.26
+        },
+        {
+          "text": "il",
+          "start": 0.54,
+          "end": 0.64
+        },
+        {
+          "text": "nodo",
+          "start": 0.72,
+          "end": 0.96
+        },
+        {
+          "text": "più",
+          "start": 1.02,
+          "end": 1.12
+        },
+        {
+          "text": "importante?",
+          "start": 1.2,
+          "end": 1.76
+        }
+      ]
+    },
+    {
+      "start": 2.6,
+      "end": 4.02,
+      "text": "Dipende da che cosa intendi.",
+      "words": [
+        {
+          "text": "Dipende",
+          "start": 2.6,
+          "end": 2.98
+        },
+        {
+          "text": "da",
+          "start": 3.08,
+          "end": 3.16
+        },
+        {
+          "text": "che",
+          "start": 3.2,
+          "end": 3.28
+        },
+        {
+          "text": "cosa",
+          "start": 3.36,
+          "end": 3.54
+        },
+        {
+          "text": "intendi.",
+          "start": 3.58,
+          "end": 4.02
+        }
+      ]
+    },
+    {
+      "start": 4.96,
+      "end": 6.48,
+      "text": "Il grado conta gli amici.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 4.96,
+          "end": 5.08
+        },
+        {
+          "text": "grado",
+          "start": 5.22,
+          "end": 5.58
+        },
+        {
+          "text": "conta",
+          "start": 5.8,
+          "end": 6.04
+        },
+        {
+          "text": "gli",
+          "start": 6.06,
+          "end": 6.14
+        },
+        {
+          "text": "amici.",
+          "start": 6.16,
+          "end": 6.48
+        }
+      ]
+    },
+    {
+      "start": 7.021,
+      "end": 8.361,
+      "text": "Semplice, spesso basta.",
+      "words": [
+        {
+          "text": "Semplice,",
+          "start": 7.021,
+          "end": 7.461
+        },
+        {
+          "text": "spesso",
+          "start": 7.741,
+          "end": 8.021
+        },
+        {
+          "text": "basta.",
+          "start": 8.061,
+          "end": 8.361
+        }
+      ]
+    },
+    {
+      "start": 8.941,
+      "end": 11.461,
+      "text": "Ma su Twitter chi ha più contatti spesso è spam.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 8.941,
+          "end": 9.001
+        },
+        {
+          "text": "su",
+          "start": 9.161,
+          "end": 9.241
+        },
+        {
+          "text": "Twitter",
+          "start": 9.301,
+          "end": 9.681
+        },
+        {
+          "text": "chi",
+          "start": 9.761,
+          "end": 9.841
+        },
+        {
+          "text": "ha",
+          "start": 9.861,
+          "end": 9.901
+        },
+        {
+          "text": "più",
+          "start": 9.941,
+          "end": 10.041
+        },
+        {
+          "text": "contatti",
+          "start": 10.101,
+          "end": 10.641
+        },
+        {
+          "text": "spesso",
+          "start": 10.801,
+          "end": 11.041
+        },
+        {
+          "text": "è",
+          "start": 11.081,
+          "end": 11.121
+        },
+        {
+          "text": "spam.",
+          "start": 11.141,
+          "end": 11.461
+        }
+      ]
+    },
+    {
+      "start": 12.441,
+      "end": 15.301,
+      "text": "L'eigenvector e il PageRank pesano gli amici:",
+      "words": [
+        {
+          "text": "L'eigenvector",
+          "start": 12.441,
+          "end": 13.181
+        },
+        {
+          "text": "e",
+          "start": 13.401,
+          "end": 13.441
+        },
+        {
+          "text": "il",
+          "start": 13.481,
+          "end": 13.561
+        },
+        {
+          "text": "PageRank",
+          "start": 13.621,
+          "end": 14.181
+        },
+        {
+          "text": "pesano",
+          "start": 14.401,
+          "end": 14.801
+        },
+        {
+          "text": "gli",
+          "start": 14.841,
+          "end": 14.941
+        },
+        {
+          "text": "amici:",
+          "start": 14.961,
+          "end": 15.301
+        }
+      ]
+    },
+    {
+      "start": 15.861,
+      "end": 17.341,
+      "text": "meglio pochi, ma importanti.",
+      "words": [
+        {
+          "text": "meglio",
+          "start": 15.861,
+          "end": 16.101
+        },
+        {
+          "text": "pochi,",
+          "start": 16.161,
+          "end": 16.501
+        },
+        {
+          "text": "ma",
+          "start": 16.621,
+          "end": 16.681
+        },
+        {
+          "text": "importanti.",
+          "start": 16.721,
+          "end": 17.341
+        }
+      ]
+    },
+    {
+      "start": 18.321,
+      "end": 23.562,
+      "text": "La closeness misura la distanza media da tutti: chi raggiunge gli altri in pochi passi.",
+      "words": [
+        {
+          "text": "La",
+          "start": 18.321,
+          "end": 18.401
+        },
+        {
+          "text": "closeness",
+          "start": 18.481,
+          "end": 18.961
+        },
+        {
+          "text": "misura",
+          "start": 19.141,
+          "end": 19.441
+        },
+        {
+          "text": "la",
+          "start": 19.501,
+          "end": 19.561
+        },
+        {
+          "text": "distanza",
+          "start": 19.601,
+          "end": 20.062
+        },
+        {
+          "text": "media",
+          "start": 20.142,
+          "end": 20.462
+        },
+        {
+          "text": "da",
+          "start": 20.562,
+          "end": 20.622
+        },
+        {
+          "text": "tutti:",
+          "start": 20.742,
+          "end": 21.062
+        },
+        {
+          "text": "chi",
+          "start": 21.502,
+          "end": 21.602
+        },
+        {
+          "text": "raggiunge",
+          "start": 21.682,
+          "end": 22.082
+        },
+        {
+          "text": "gli",
+          "start": 22.102,
+          "end": 22.222
+        },
+        {
+          "text": "altri",
+          "start": 22.262,
+          "end": 22.542
+        },
+        {
+          "text": "in",
+          "start": 22.702,
+          "end": 22.782
+        },
+        {
+          "text": "pochi",
+          "start": 22.902,
+          "end": 23.142
+        },
+        {
+          "text": "passi.",
+          "start": 23.202,
+          "end": 23.562
+        }
+      ]
+    },
+    {
+      "start": 24.462,
+      "end": 28.022,
+      "text": "E la betweenness conta quanti cammini minimi passano da te.",
+      "words": [
+        {
+          "text": "E",
+          "start": 24.462,
+          "end": 24.502
+        },
+        {
+          "text": "la",
+          "start": 24.562,
+          "end": 24.642
+        },
+        {
+          "text": "betweenness",
+          "start": 24.702,
+          "end": 25.362
+        },
+        {
+          "text": "conta",
+          "start": 25.642,
+          "end": 25.942
+        },
+        {
+          "text": "quanti",
+          "start": 26.062,
+          "end": 26.422
+        },
+        {
+          "text": "cammini",
+          "start": 26.482,
+          "end": 26.862
+        },
+        {
+          "text": "minimi",
+          "start": 26.902,
+          "end": 27.242
+        },
+        {
+          "text": "passano",
+          "start": 27.402,
+          "end": 27.802
+        },
+        {
+          "text": "da",
+          "start": 27.842,
+          "end": 27.902
+        },
+        {
+          "text": "te.",
+          "start": 27.942,
+          "end": 28.022
+        }
+      ]
+    },
+    {
+      "start": 29.362,
+      "end": 30.242,
+      "text": "Guarda il nodo b.",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 29.362,
+          "end": 29.622
+        },
+        {
+          "text": "il",
+          "start": 29.662,
+          "end": 29.722
+        },
+        {
+          "text": "nodo",
+          "start": 29.782,
+          "end": 30.002
+        },
+        {
+          "text": "b.",
+          "start": 30.202,
+          "end": 30.242
+        }
+      ]
+    },
+    {
+      "start": 30.962,
+      "end": 33.623,
+      "text": "Ha due collegamenti soli, ma tiene insieme la rete:",
+      "words": [
+        {
+          "text": "Ha",
+          "start": 30.962,
+          "end": 31.022
+        },
+        {
+          "text": "due",
+          "start": 31.142,
+          "end": 31.282
+        },
+        {
+          "text": "collegamenti",
+          "start": 31.342,
+          "end": 31.842
+        },
+        {
+          "text": "soli,",
+          "start": 31.902,
+          "end": 32.142
+        },
+        {
+          "text": "ma",
+          "start": 32.502,
+          "end": 32.562
+        },
+        {
+          "text": "tiene",
+          "start": 32.702,
+          "end": 32.882
+        },
+        {
+          "text": "insieme",
+          "start": 32.942,
+          "end": 33.243
+        },
+        {
+          "text": "la",
+          "start": 33.323,
+          "end": 33.363
+        },
+        {
+          "text": "rete:",
+          "start": 33.403,
+          "end": 33.623
+        }
+      ]
+    },
+    {
+      "start": 34.463,
+      "end": 38.083,
+      "text": "ogni strada fra i sei di sinistra e i quattro di destra passa da lui.",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 34.463,
+          "end": 34.643
+        },
+        {
+          "text": "strada",
+          "start": 34.703,
+          "end": 35.063
+        },
+        {
+          "text": "fra",
+          "start": 35.203,
+          "end": 35.303
+        },
+        {
+          "text": "i",
+          "start": 35.363,
+          "end": 35.403
+        },
+        {
+          "text": "sei",
+          "start": 35.463,
+          "end": 35.603
+        },
+        {
+          "text": "di",
+          "start": 35.643,
+          "end": 35.703
+        },
+        {
+          "text": "sinistra",
+          "start": 35.743,
+          "end": 36.203
+        },
+        {
+          "text": "e",
+          "start": 36.363,
+          "end": 36.403
+        },
+        {
+          "text": "i",
+          "start": 36.423,
+          "end": 36.463
+        },
+        {
+          "text": "quattro",
+          "start": 36.523,
+          "end": 36.863
+        },
+        {
+          "text": "di",
+          "start": 36.903,
+          "end": 36.963
+        },
+        {
+          "text": "destra",
+          "start": 37.003,
+          "end": 37.363
+        },
+        {
+          "text": "passa",
+          "start": 37.543,
+          "end": 37.763
+        },
+        {
+          "text": "da",
+          "start": 37.823,
+          "end": 37.883
+        },
+        {
+          "text": "lui.",
+          "start": 37.923,
+          "end": 38.083
+        }
+      ]
+    },
+    {
+      "start": 38.523,
+      "end": 39.963,
+      "text": "Sei per quattro, ventiquattro.",
+      "words": [
+        {
+          "text": "Sei",
+          "start": 38.523,
+          "end": 38.643
+        },
+        {
+          "text": "per",
+          "start": 38.663,
+          "end": 38.763
+        },
+        {
+          "text": "quattro,",
+          "start": 38.803,
+          "end": 39.103
+        },
+        {
+          "text": "ventiquattro.",
+          "start": 39.403,
+          "end": 39.963
+        }
+      ]
+    },
+    {
+      "start": 40.663,
+      "end": 42.223,
+      "text": "Se sparisce, la rete si spezza.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 40.663,
+          "end": 40.723
+        },
+        {
+          "text": "sparisce,",
+          "start": 40.783,
+          "end": 41.223
+        },
+        {
+          "text": "la",
+          "start": 41.403,
+          "end": 41.443
+        },
+        {
+          "text": "rete",
+          "start": 41.483,
+          "end": 41.663
+        },
+        {
+          "text": "si",
+          "start": 41.723,
+          "end": 41.783
+        },
+        {
+          "text": "spezza.",
+          "start": 41.843,
+          "end": 42.223
+        }
+      ]
+    },
+    {
+      "start": 43.223,
+      "end": 46.884,
+      "text": "La regola d'oro: ogni centralità presuppone un processo.",
+      "words": [
+        {
+          "text": "La",
+          "start": 43.223,
+          "end": 43.283
+        },
+        {
+          "text": "regola",
+          "start": 43.323,
+          "end": 43.603
+        },
+        {
+          "text": "d'oro:",
+          "start": 43.643,
+          "end": 43.823
+        },
+        {
+          "text": "ogni",
+          "start": 44.663,
+          "end": 44.883
+        },
+        {
+          "text": "centralità",
+          "start": 44.983,
+          "end": 45.603
+        },
+        {
+          "text": "presuppone",
+          "start": 45.863,
+          "end": 46.303
+        },
+        {
+          "text": "un",
+          "start": 46.343,
+          "end": 46.403
+        },
+        {
+          "text": "processo.",
+          "start": 46.423,
+          "end": 46.884
+        }
+      ]
+    },
+    {
+      "start": 47.584,
+      "end": 50.284,
+      "text": "Se nella tua rete le cose non viaggiano per cammini minimi,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 47.584,
+          "end": 47.644
+        },
+        {
+          "text": "nella",
+          "start": 47.704,
+          "end": 47.884
+        },
+        {
+          "text": "tua",
+          "start": 47.924,
+          "end": 48.064
+        },
+        {
+          "text": "rete",
+          "start": 48.104,
+          "end": 48.304
+        },
+        {
+          "text": "le",
+          "start": 48.404,
+          "end": 48.464
+        },
+        {
+          "text": "cose",
+          "start": 48.504,
+          "end": 48.704
+        },
+        {
+          "text": "non",
+          "start": 48.784,
+          "end": 48.924
+        },
+        {
+          "text": "viaggiano",
+          "start": 48.984,
+          "end": 49.404
+        },
+        {
+          "text": "per",
+          "start": 49.444,
+          "end": 49.544
+        },
+        {
+          "text": "cammini",
+          "start": 49.584,
+          "end": 49.904
+        },
+        {
+          "text": "minimi,",
+          "start": 49.964,
+          "end": 50.284
+        }
+      ]
+    },
+    {
+      "start": 50.564,
+      "end": 52.304,
+      "text": "la betweenness non significa niente.",
+      "words": [
+        {
+          "text": "la",
+          "start": 50.564,
+          "end": 50.684
+        },
+        {
+          "text": "betweenness",
+          "start": 50.684,
+          "end": 51.164
+        },
+        {
+          "text": "non",
+          "start": 51.264,
+          "end": 51.384
+        },
+        {
+          "text": "significa",
+          "start": 51.444,
+          "end": 51.904
+        },
+        {
+          "text": "niente.",
+          "start": 51.964,
+          "end": 52.304
+        }
+      ]
+    }
+  ]
+}

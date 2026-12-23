@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Distanze e informazione</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Distanze e informazione</h1><p>Lezione 7 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Le palle di Minkowski</h2>
+<p class="lead">La curva unisce i punti a distanza 1 dall'origine. Trascina i due punti per confrontare le distanze.</p>
+<label class="ctl"><span class="n">r</span><input type="range" id="mr" min="1" max="10" value="2" step="0.25"><output id="mro"></output></label>
+<div class="row"><div class="col"><canvas id="mcv" width="420" height="400"></canvas></div><div class="col"><div id="mb"></div><div class="calc" id="mo"></div></div></div>
+</section>
+<section class="card">
+<h2>2 · Bit per bit</h2>
+<p class="lead">Clic su un bit per cambiarlo.</p>
+<div id="bp"></div><div id="bq"></div>
+<div class="btns"><button id="bz">Aggiungi venti 0-0</button><button id="b0">Togli gli zeri aggiunti</button></div>
+<div id="bb"></div>
+<div class="calc" id="bo"></div>
+</section>
+<section class="card">
+<h2>3 · Entropia e informazione mutua</h2>
+<p class="lead">Cambia i conteggi della tabella.</p>
+<div class="scroll" id="et"></div>
+<div class="btns"><button id="e0">Esempio della lezione</button><button id="e1">Righe proporzionali</button><button id="e2">Massima informazione</button></div>
+<div id="eb"></div>
+<div class="calc" id="eo"></div>
+</section>
+</main>
+<script>
+{
+  const P = [[-0.6, 0.9], [0.8, -0.3]]; let v;
+  const draw = () => {
+    const r = val("mr"), dx = Math.abs(P[0][0] - P[1][0]), dy = Math.abs(P[0][1] - P[1][1]), L = (q) => (q === Infinity ? Math.max(dx, dy) : (dx ** q + dy ** q) ** (1 / q));
+    const b = Array.from({ length: 361 }, (_, i) => { const t = (i * Math.PI) / 180, k = (Math.abs(Math.cos(t)) ** r + Math.abs(Math.sin(t)) ** r) ** (1 / r); return [Math.cos(t) / k, Math.sin(t) / k]; });
+    v = plot($("#mcv"), [{ pts: b, color: "#2a6fdb", w: 3 }, { pts: P, color: "#c9ccd1" }], [-1.6, 1.6, -1.5, 1.5], { marks: [[...P[0], "#c24f1c", "p"], [...P[1], "#1f9d6b", "q"]] });
+    bars($("#mb"), [["L₁ Manhattan", L(1), "#c24f1c"], ["L₂ euclidea", L(2), "#2a6fdb"], [`r = ${r}`, L(r), "#8a4fd1"], ["L_max", L(Infinity), "#1f9d6b"]], Math.max(L(1), 0.01));
+    $("#mo").innerHTML = `Δx = ${f2(dx)}, Δy = ${f2(dy)}\nL₁ ≥ L₂ ≥ L_max, sempre.${Math.min(dx, dy) < 0.02 ? "\n<b>Una coordinata è uguale: tutte le distanze coincidono.</b>" : ""}`;
+  };
+  on("mr", draw); drag($("#mcv"), () => ({ v, pts: P }), draw);
+}
+{
+  const p = [1, 0, 0, 0, 0, 0, 0, 0, 0, 0], q = [0, 0, 0, 0, 0, 0, 1, 0, 0, 1]; let z = 0;
+  const draw = () => {
+    [["#bp", p, "p"], ["#bq", q, "q"]].forEach(([s, a, n]) => { $(s).innerHTML = `<b>${n}</b> ` + a.map((b, i) => `<button data-i="${i}" class="${b ? "on" : ""}" style="margin:2px">${b}</button>`).join("") + (z ? ` + ${z} zeri` : ""); $$("button", $(s)).forEach((e) => (e.onclick = () => { a[e.dataset.i] ^= 1; draw(); })); });
+    const m = (a, b) => p.filter((x, i) => x === a && q[i] === b).length, a = m(1, 1), b = m(1, 0), c = m(0, 1), d = m(0, 0) + z, n = a + b + c + d, S = (a + d) / n, J = a + b + c ? a / (a + b + c) : NaN, C = a / Math.sqrt((a + b) * (a + c));
+    bars($("#bb"), [["Simple matching", S, "#2a6fdb"], ["Jaccard", J || 0, "#c24f1c", f2(J, 3)], ["Coseno", C || 0, "#1f9d6b", f2(C, 3)]]);
+    $("#bo").innerHTML = `M₁₁ = ${a}  M₁₀ = ${b}  M₀₁ = ${c}  M₀₀ = ${d}\nSMC = (${a} + ${d})/${n} = ${f2(S, 3)}\nJaccard = ${a}/(${a} + ${b} + ${c}) = ${f2(J, 3)}   gli 0-0 non ci sono`;
+  };
+  click("bz", () => { z += 20; draw(); }); click("b0", () => { z = 0; draw(); }); draw();
+}
+{
+  let T = [[5, 30, 10], [30, 20, 5]];
+  const ent = (a) => { const n = sum(a); return -sum(a.map((x) => (x > 0 ? (x / n) * Math.log2(x / n) : 0))); };
+  const out = () => {
+    const r = T.map(sum), c = T[0].map((_, j) => T[0][j] + T[1][j]), hx = ent(r), hy = ent(c), h = ent(T.flat()), I = hx + hy - h;
+    bars($("#eb"), [["H(status)", hx, "#2a6fdb"], ["H(voto)", hy, "#1f9d6b"], ["H congiunta", h, "#8a4fd1"], ["I", I, "#c24f1c"]], 2.6);
+    $("#eo").innerHTML = `I = ${f2(hx, 4)} + ${f2(hy, 4)} − ${f2(h, 4)} = <b>${f2(Math.abs(I) < 1e-9 ? 0 : I, 4)} bit</b>\nmassimo: log₂ min(2, 3) = 1 bit`;
+  };
+  const build = () => { table($("#et"), ["", "A", "B", "C"], ["Undergrad", "Grad"].map((n, i) => [n, ...T[i].map((v, j) => `<input type="number" min="0" value="${v}" data-c="${i}${j}">`)])); $$("#et input").forEach((e) => (e.oninput = () => { T[e.dataset.c[0]][e.dataset.c[1]] = Math.max(0, +e.value || 0); out(); })); out(); };
+  click("e0", () => { T = [[5, 30, 10], [30, 20, 5]]; build(); }); click("e1", () => { T = [[10, 20, 5], [20, 40, 10]]; build(); }); click("e2", () => { T = [[50, 0, 0], [0, 30, 20]]; build(); }); build();
+}
+</script>
+</body></html>

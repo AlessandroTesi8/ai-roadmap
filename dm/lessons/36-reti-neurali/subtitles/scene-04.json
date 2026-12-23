@@ -1,0 +1,681 @@
+{
+  "duration": 47.999,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 4.361,
+      "text": "Una rete ha uno strato d'ingresso, uno o più strati nascosti,",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.08,
+          "end": 0.22
+        },
+        {
+          "text": "rete",
+          "start": 0.26,
+          "end": 0.54
+        },
+        {
+          "text": "ha",
+          "start": 0.92,
+          "end": 1.0
+        },
+        {
+          "text": "uno",
+          "start": 1.12,
+          "end": 1.28
+        },
+        {
+          "text": "strato",
+          "start": 1.34,
+          "end": 1.68
+        },
+        {
+          "text": "d'ingresso,",
+          "start": 1.72,
+          "end": 2.42
+        },
+        {
+          "text": "uno",
+          "start": 2.92,
+          "end": 3.2
+        },
+        {
+          "text": "o",
+          "start": 3.22,
+          "end": 3.2600000000000002
+        },
+        {
+          "text": "più",
+          "start": 3.3,
+          "end": 3.42
+        },
+        {
+          "text": "strati",
+          "start": 3.48,
+          "end": 3.76
+        },
+        {
+          "text": "nascosti,",
+          "start": 3.82,
+          "end": 4.361
+        }
+      ]
+    },
+    {
+      "start": 4.781,
+      "end": 5.461,
+      "text": "e uno d'uscita.",
+      "words": [
+        {
+          "text": "e",
+          "start": 4.781,
+          "end": 4.821
+        },
+        {
+          "text": "uno",
+          "start": 4.921,
+          "end": 5.021
+        },
+        {
+          "text": "d'uscita.",
+          "start": 5.061,
+          "end": 5.461
+        }
+      ]
+    },
+    {
+      "start": 6.201,
+      "end": 8.961,
+      "text": "Se i segnali vanno solo in avanti è feed-forward.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 6.201,
+          "end": 6.281
+        },
+        {
+          "text": "i",
+          "start": 6.321,
+          "end": 6.361
+        },
+        {
+          "text": "segnali",
+          "start": 6.381,
+          "end": 6.701
+        },
+        {
+          "text": "vanno",
+          "start": 6.741,
+          "end": 6.941
+        },
+        {
+          "text": "solo",
+          "start": 7.041,
+          "end": 7.201
+        },
+        {
+          "text": "in",
+          "start": 7.241,
+          "end": 7.301
+        },
+        {
+          "text": "avanti",
+          "start": 7.341,
+          "end": 7.761
+        },
+        {
+          "text": "è",
+          "start": 7.961,
+          "end": 8.001
+        },
+        {
+          "text": "feed-forward.",
+          "start": 8.241,
+          "end": 8.961
+        }
+      ]
+    },
+    {
+      "start": 9.901,
+      "end": 14.182,
+      "text": "Dentro ogni neurone c'è la solita somma, e poi una funzione di attivazione.",
+      "words": [
+        {
+          "text": "Dentro",
+          "start": 9.901,
+          "end": 10.161
+        },
+        {
+          "text": "ogni",
+          "start": 10.201,
+          "end": 10.361
+        },
+        {
+          "text": "neurone",
+          "start": 10.401,
+          "end": 10.841
+        },
+        {
+          "text": "c'è",
+          "start": 11.081,
+          "end": 11.181
+        },
+        {
+          "text": "la",
+          "start": 11.221,
+          "end": 11.281
+        },
+        {
+          "text": "solita",
+          "start": 11.321,
+          "end": 11.601
+        },
+        {
+          "text": "somma,",
+          "start": 11.641,
+          "end": 11.942
+        },
+        {
+          "text": "e",
+          "start": 12.362,
+          "end": 12.402
+        },
+        {
+          "text": "poi",
+          "start": 12.462,
+          "end": 12.642
+        },
+        {
+          "text": "una",
+          "start": 12.862,
+          "end": 13.022
+        },
+        {
+          "text": "funzione",
+          "start": 13.082,
+          "end": 13.462
+        },
+        {
+          "text": "di",
+          "start": 13.502,
+          "end": 13.542
+        },
+        {
+          "text": "attivazione.",
+          "start": 13.582,
+          "end": 14.182
+        }
+      ]
+    },
+    {
+      "start": 14.982,
+      "end": 19.503,
+      "text": "Il gradino del perceptron non va più bene, perché è piatto e non dice in",
+      "words": [
+        {
+          "text": "Il",
+          "start": 14.982,
+          "end": 15.062
+        },
+        {
+          "text": "gradino",
+          "start": 15.122,
+          "end": 15.422
+        },
+        {
+          "text": "del",
+          "start": 15.462,
+          "end": 15.562
+        },
+        {
+          "text": "perceptron",
+          "start": 15.602,
+          "end": 16.142
+        },
+        {
+          "text": "non",
+          "start": 16.402,
+          "end": 16.562
+        },
+        {
+          "text": "va",
+          "start": 16.622,
+          "end": 16.682
+        },
+        {
+          "text": "più",
+          "start": 16.742,
+          "end": 16.822
+        },
+        {
+          "text": "bene,",
+          "start": 16.882,
+          "end": 17.122
+        },
+        {
+          "text": "perché",
+          "start": 17.462,
+          "end": 17.682
+        },
+        {
+          "text": "è",
+          "start": 17.722,
+          "end": 17.762
+        },
+        {
+          "text": "piatto",
+          "start": 17.822,
+          "end": 18.222
+        },
+        {
+          "text": "e",
+          "start": 18.622,
+          "end": 18.662
+        },
+        {
+          "text": "non",
+          "start": 18.762,
+          "end": 18.922
+        },
+        {
+          "text": "dice",
+          "start": 19.002,
+          "end": 19.262
+        },
+        {
+          "text": "in",
+          "start": 19.422,
+          "end": 19.503
+        }
+      ]
+    },
+    {
+      "start": 19.543,
+      "end": 20.663,
+      "text": "che direzione correggere.",
+      "words": [
+        {
+          "text": "che",
+          "start": 19.543,
+          "end": 19.623
+        },
+        {
+          "text": "direzione",
+          "start": 19.683,
+          "end": 20.103
+        },
+        {
+          "text": "correggere.",
+          "start": 20.163,
+          "end": 20.663
+        }
+      ]
+    },
+    {
+      "start": 21.483,
+      "end": 23.583,
+      "text": "La sigmoide è un gradino ammorbidito.",
+      "words": [
+        {
+          "text": "La",
+          "start": 21.483,
+          "end": 21.543
+        },
+        {
+          "text": "sigmoide",
+          "start": 21.583,
+          "end": 22.043
+        },
+        {
+          "text": "è",
+          "start": 22.343,
+          "end": 22.383
+        },
+        {
+          "text": "un",
+          "start": 22.463,
+          "end": 22.543
+        },
+        {
+          "text": "gradino",
+          "start": 22.603,
+          "end": 22.923
+        },
+        {
+          "text": "ammorbidito.",
+          "start": 22.963,
+          "end": 23.583
+        }
+      ]
+    },
+    {
+      "start": 24.363,
+      "end": 27.424,
+      "text": "La tangente iperbolica è simile, ma centrata nello zero.",
+      "words": [
+        {
+          "text": "La",
+          "start": 24.363,
+          "end": 24.423
+        },
+        {
+          "text": "tangente",
+          "start": 24.483,
+          "end": 24.863
+        },
+        {
+          "text": "iperbolica",
+          "start": 24.903,
+          "end": 25.403
+        },
+        {
+          "text": "è",
+          "start": 25.463,
+          "end": 25.503
+        },
+        {
+          "text": "simile,",
+          "start": 25.583,
+          "end": 26.003
+        },
+        {
+          "text": "ma",
+          "start": 26.203,
+          "end": 26.263
+        },
+        {
+          "text": "centrata",
+          "start": 26.423,
+          "end": 26.863
+        },
+        {
+          "text": "nello",
+          "start": 26.903,
+          "end": 27.103
+        },
+        {
+          "text": "zero.",
+          "start": 27.163,
+          "end": 27.424
+        }
+      ]
+    },
+    {
+      "start": 28.124,
+      "end": 31.064,
+      "text": "La ReLU lascia passare i positivi e blocca i negativi:",
+      "words": [
+        {
+          "text": "La",
+          "start": 28.124,
+          "end": 28.184
+        },
+        {
+          "text": "ReLU",
+          "start": 28.244,
+          "end": 28.444
+        },
+        {
+          "text": "lascia",
+          "start": 28.664,
+          "end": 28.904
+        },
+        {
+          "text": "passare",
+          "start": 28.964,
+          "end": 29.284
+        },
+        {
+          "text": "i",
+          "start": 29.324,
+          "end": 29.364
+        },
+        {
+          "text": "positivi",
+          "start": 29.384,
+          "end": 29.944
+        },
+        {
+          "text": "e",
+          "start": 30.144,
+          "end": 30.184
+        },
+        {
+          "text": "blocca",
+          "start": 30.244,
+          "end": 30.524
+        },
+        {
+          "text": "i",
+          "start": 30.564,
+          "end": 30.604
+        },
+        {
+          "text": "negativi:",
+          "start": 30.624,
+          "end": 31.064
+        }
+      ]
+    },
+    {
+      "start": 31.524,
+      "end": 34.044,
+      "text": "semplicissima, e nelle reti profonde impara più in fretta.",
+      "words": [
+        {
+          "text": "semplicissima,",
+          "start": 31.524,
+          "end": 32.224
+        },
+        {
+          "text": "e",
+          "start": 32.384,
+          "end": 32.424
+        },
+        {
+          "text": "nelle",
+          "start": 32.484,
+          "end": 32.664
+        },
+        {
+          "text": "reti",
+          "start": 32.704,
+          "end": 32.864
+        },
+        {
+          "text": "profonde",
+          "start": 32.904,
+          "end": 33.264
+        },
+        {
+          "text": "impara",
+          "start": 33.304,
+          "end": 33.524
+        },
+        {
+          "text": "più",
+          "start": 33.564,
+          "end": 33.624
+        },
+        {
+          "text": "in",
+          "start": 33.664,
+          "end": 33.704
+        },
+        {
+          "text": "fretta.",
+          "start": 33.724,
+          "end": 34.044
+        }
+      ]
+    },
+    {
+      "start": 34.944,
+      "end": 38.785,
+      "text": "La softmax sta alla fine, e trasforma i punteggi in probabilità.",
+      "words": [
+        {
+          "text": "La",
+          "start": 34.944,
+          "end": 35.004
+        },
+        {
+          "text": "softmax",
+          "start": 35.044,
+          "end": 35.485
+        },
+        {
+          "text": "sta",
+          "start": 35.725,
+          "end": 35.845
+        },
+        {
+          "text": "alla",
+          "start": 35.925,
+          "end": 36.065
+        },
+        {
+          "text": "fine,",
+          "start": 36.125,
+          "end": 36.365
+        },
+        {
+          "text": "e",
+          "start": 36.785,
+          "end": 36.825
+        },
+        {
+          "text": "trasforma",
+          "start": 36.885,
+          "end": 37.325
+        },
+        {
+          "text": "i",
+          "start": 37.385,
+          "end": 37.425
+        },
+        {
+          "text": "punteggi",
+          "start": 37.445,
+          "end": 37.985
+        },
+        {
+          "text": "in",
+          "start": 38.145,
+          "end": 38.205
+        },
+        {
+          "text": "probabilità.",
+          "start": 38.265,
+          "end": 38.785
+        }
+      ]
+    },
+    {
+      "start": 40.005,
+      "end": 44.246,
+      "text": "Senza funzioni non lineari, cento strati equivalgono a uno solo.",
+      "words": [
+        {
+          "text": "Senza",
+          "start": 40.005,
+          "end": 40.225
+        },
+        {
+          "text": "funzioni",
+          "start": 40.285,
+          "end": 40.685
+        },
+        {
+          "text": "non",
+          "start": 40.825,
+          "end": 40.965
+        },
+        {
+          "text": "lineari,",
+          "start": 41.005,
+          "end": 41.505
+        },
+        {
+          "text": "cento",
+          "start": 41.865,
+          "end": 42.305
+        },
+        {
+          "text": "strati",
+          "start": 42.405,
+          "end": 42.905
+        },
+        {
+          "text": "equivalgono",
+          "start": 43.206,
+          "end": 43.686
+        },
+        {
+          "text": "a",
+          "start": 43.726,
+          "end": 43.766
+        },
+        {
+          "text": "uno",
+          "start": 43.786,
+          "end": 43.906
+        },
+        {
+          "text": "solo.",
+          "start": 43.986,
+          "end": 44.246
+        }
+      ]
+    },
+    {
+      "start": 44.726,
+      "end": 47.306,
+      "text": "Con loro, la rete può approssimare qualunque forma.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 44.726,
+          "end": 44.866
+        },
+        {
+          "text": "loro,",
+          "start": 44.926,
+          "end": 45.146
+        },
+        {
+          "text": "la",
+          "start": 45.386,
+          "end": 45.446
+        },
+        {
+          "text": "rete",
+          "start": 45.486,
+          "end": 45.666
+        },
+        {
+          "text": "può",
+          "start": 45.706,
+          "end": 45.806
+        },
+        {
+          "text": "approssimare",
+          "start": 45.846,
+          "end": 46.426
+        },
+        {
+          "text": "qualunque",
+          "start": 46.566,
+          "end": 46.986
+        },
+        {
+          "text": "forma.",
+          "start": 47.026,
+          "end": 47.306
+        }
+      ]
+    }
+  ]
+}

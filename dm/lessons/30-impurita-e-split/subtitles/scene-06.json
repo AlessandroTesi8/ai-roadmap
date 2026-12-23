@@ -1,0 +1,356 @@
+{
+  "duration": 25.168,
+  "segments": [
+    {
+      "start": 0.286,
+      "end": 2.586,
+      "text": "Tre formule, da sapere senza pensarci.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 0.286,
+          "end": 0.406
+        },
+        {
+          "text": "formule,",
+          "start": 0.486,
+          "end": 0.926
+        },
+        {
+          "text": "da",
+          "start": 1.186,
+          "end": 1.246
+        },
+        {
+          "text": "sapere",
+          "start": 1.306,
+          "end": 1.566
+        },
+        {
+          "text": "senza",
+          "start": 1.686,
+          "end": 1.986
+        },
+        {
+          "text": "pensarci.",
+          "start": 2.026,
+          "end": 2.586
+        }
+      ]
+    },
+    {
+      "start": 3.166,
+      "end": 6.166,
+      "text": "Non dimenticare i pesi: è l'errore più comune nei compiti.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 3.166,
+          "end": 3.286
+        },
+        {
+          "text": "dimenticare",
+          "start": 3.326,
+          "end": 3.766
+        },
+        {
+          "text": "i",
+          "start": 3.806,
+          "end": 3.846
+        },
+        {
+          "text": "pesi:",
+          "start": 3.846,
+          "end": 4.126
+        },
+        {
+          "text": "è",
+          "start": 4.446,
+          "end": 4.486
+        },
+        {
+          "text": "l'errore",
+          "start": 4.546,
+          "end": 4.866
+        },
+        {
+          "text": "più",
+          "start": 4.966,
+          "end": 5.086
+        },
+        {
+          "text": "comune",
+          "start": 5.226,
+          "end": 5.586
+        },
+        {
+          "text": "nei",
+          "start": 5.626,
+          "end": 5.726
+        },
+        {
+          "text": "compiti.",
+          "start": 5.766,
+          "end": 6.166
+        }
+      ]
+    },
+    {
+      "start": 7.107,
+      "end": 8.787,
+      "text": "Attento agli attributi con tanti valori.",
+      "words": [
+        {
+          "text": "Attento",
+          "start": 7.107,
+          "end": 7.427
+        },
+        {
+          "text": "agli",
+          "start": 7.447,
+          "end": 7.547
+        },
+        {
+          "text": "attributi",
+          "start": 7.567,
+          "end": 7.947
+        },
+        {
+          "text": "con",
+          "start": 7.987,
+          "end": 8.107
+        },
+        {
+          "text": "tanti",
+          "start": 8.167,
+          "end": 8.407
+        },
+        {
+          "text": "valori.",
+          "start": 8.447,
+          "end": 8.787
+        }
+      ]
+    },
+    {
+      "start": 9.587,
+      "end": 12.187,
+      "text": "E ricorda perché si preferiscono Gini ed entropia.",
+      "words": [
+        {
+          "text": "E",
+          "start": 9.587,
+          "end": 9.627
+        },
+        {
+          "text": "ricorda",
+          "start": 9.647,
+          "end": 10.067
+        },
+        {
+          "text": "perché",
+          "start": 10.187,
+          "end": 10.447
+        },
+        {
+          "text": "si",
+          "start": 10.487,
+          "end": 10.547
+        },
+        {
+          "text": "preferiscono",
+          "start": 10.587,
+          "end": 11.147
+        },
+        {
+          "text": "Gini",
+          "start": 11.247,
+          "end": 11.507
+        },
+        {
+          "text": "ed",
+          "start": 11.647,
+          "end": 11.727
+        },
+        {
+          "text": "entropia.",
+          "start": 11.787,
+          "end": 12.187
+        }
+      ]
+    },
+    {
+      "start": 13.407,
+      "end": 16.567,
+      "text": "Con abbastanza domande, ogni cliente finisce in una foglia tutta sua.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 13.407,
+          "end": 13.527
+        },
+        {
+          "text": "abbastanza",
+          "start": 13.567,
+          "end": 13.967
+        },
+        {
+          "text": "domande,",
+          "start": 14.007,
+          "end": 14.367
+        },
+        {
+          "text": "ogni",
+          "start": 14.527,
+          "end": 14.687
+        },
+        {
+          "text": "cliente",
+          "start": 14.747,
+          "end": 15.127
+        },
+        {
+          "text": "finisce",
+          "start": 15.187,
+          "end": 15.467
+        },
+        {
+          "text": "in",
+          "start": 15.507,
+          "end": 15.547
+        },
+        {
+          "text": "una",
+          "start": 15.567,
+          "end": 15.687
+        },
+        {
+          "text": "foglia",
+          "start": 15.707,
+          "end": 15.967
+        },
+        {
+          "text": "tutta",
+          "start": 16.047,
+          "end": 16.287
+        },
+        {
+          "text": "sua.",
+          "start": 16.347,
+          "end": 16.567
+        }
+      ]
+    },
+    {
+      "start": 17.387,
+      "end": 18.047,
+      "text": "Zero errori.",
+      "words": [
+        {
+          "text": "Zero",
+          "start": 17.387,
+          "end": 17.647
+        },
+        {
+          "text": "errori.",
+          "start": 17.707,
+          "end": 18.047
+        }
+      ]
+    },
+    {
+      "start": 18.908,
+      "end": 22.848,
+      "text": "Sembra un trionfo, invece è il guaio più famoso dell'apprendimento automatico.",
+      "words": [
+        {
+          "text": "Sembra",
+          "start": 18.908,
+          "end": 19.108
+        },
+        {
+          "text": "un",
+          "start": 19.148,
+          "end": 19.208
+        },
+        {
+          "text": "trionfo,",
+          "start": 19.208,
+          "end": 19.648
+        },
+        {
+          "text": "invece",
+          "start": 20.208,
+          "end": 20.468
+        },
+        {
+          "text": "è",
+          "start": 20.508,
+          "end": 20.548
+        },
+        {
+          "text": "il",
+          "start": 20.568,
+          "end": 20.628
+        },
+        {
+          "text": "guaio",
+          "start": 20.668,
+          "end": 20.928
+        },
+        {
+          "text": "più",
+          "start": 21.028,
+          "end": 21.128
+        },
+        {
+          "text": "famoso",
+          "start": 21.228,
+          "end": 21.588
+        },
+        {
+          "text": "dell'apprendimento",
+          "start": 21.628,
+          "end": 22.308
+        },
+        {
+          "text": "automatico.",
+          "start": 22.348,
+          "end": 22.848
+        }
+      ]
+    },
+    {
+      "start": 23.388,
+      "end": 24.668,
+      "text": "Ne parliamo nella prossima lezione.",
+      "words": [
+        {
+          "text": "Ne",
+          "start": 23.388,
+          "end": 23.448
+        },
+        {
+          "text": "parliamo",
+          "start": 23.488,
+          "end": 23.788
+        },
+        {
+          "text": "nella",
+          "start": 23.828,
+          "end": 23.988
+        },
+        {
+          "text": "prossima",
+          "start": 24.008,
+          "end": 24.308
+        },
+        {
+          "text": "lezione.",
+          "start": 24.328,
+          "end": 24.668
+        }
+      ]
+    }
+  ]
+}

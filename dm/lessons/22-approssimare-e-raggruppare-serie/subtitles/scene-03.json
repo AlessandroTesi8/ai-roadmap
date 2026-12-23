@@ -1,0 +1,628 @@
+{
+  "duration": 41.414,
+  "segments": [
+    {
+      "start": 1.011,
+      "end": 2.311,
+      "text": "La più semplice di tutte.",
+      "words": [
+        {
+          "text": "La",
+          "start": 1.011,
+          "end": 1.091
+        },
+        {
+          "text": "più",
+          "start": 1.151,
+          "end": 1.251
+        },
+        {
+          "text": "semplice",
+          "start": 1.411,
+          "end": 1.871
+        },
+        {
+          "text": "di",
+          "start": 1.911,
+          "end": 1.971
+        },
+        {
+          "text": "tutte.",
+          "start": 2.011,
+          "end": 2.311
+        }
+      ]
+    },
+    {
+      "start": 3.091,
+      "end": 4.771,
+      "text": "Dividi la serie in blocchi uguali,",
+      "words": [
+        {
+          "text": "Dividi",
+          "start": 3.091,
+          "end": 3.391
+        },
+        {
+          "text": "la",
+          "start": 3.451,
+          "end": 3.511
+        },
+        {
+          "text": "serie",
+          "start": 3.571,
+          "end": 3.811
+        },
+        {
+          "text": "in",
+          "start": 3.851,
+          "end": 3.891
+        },
+        {
+          "text": "blocchi",
+          "start": 3.931,
+          "end": 4.251
+        },
+        {
+          "text": "uguali,",
+          "start": 4.311,
+          "end": 4.771
+        }
+      ]
+    },
+    {
+      "start": 5.351,
+      "end": 6.751,
+      "text": "e di ogni blocco tieni la media.",
+      "words": [
+        {
+          "text": "e",
+          "start": 5.351,
+          "end": 5.391
+        },
+        {
+          "text": "di",
+          "start": 5.451,
+          "end": 5.511
+        },
+        {
+          "text": "ogni",
+          "start": 5.571,
+          "end": 5.731
+        },
+        {
+          "text": "blocco",
+          "start": 5.771,
+          "end": 6.091
+        },
+        {
+          "text": "tieni",
+          "start": 6.151,
+          "end": 6.351
+        },
+        {
+          "text": "la",
+          "start": 6.411,
+          "end": 6.471
+        },
+        {
+          "text": "media.",
+          "start": 6.511,
+          "end": 6.751
+        }
+      ]
+    },
+    {
+      "start": 7.491,
+      "end": 8.852,
+      "text": "La curva diventa una scala.",
+      "words": [
+        {
+          "text": "La",
+          "start": 7.491,
+          "end": 7.551
+        },
+        {
+          "text": "curva",
+          "start": 7.591,
+          "end": 7.851
+        },
+        {
+          "text": "diventa",
+          "start": 7.891,
+          "end": 8.212
+        },
+        {
+          "text": "una",
+          "start": 8.252,
+          "end": 8.372
+        },
+        {
+          "text": "scala.",
+          "start": 8.472,
+          "end": 8.852
+        }
+      ]
+    },
+    {
+      "start": 9.552,
+      "end": 11.032,
+      "text": "Otto numeri, quattro blocchi:",
+      "words": [
+        {
+          "text": "Otto",
+          "start": 9.552,
+          "end": 9.792
+        },
+        {
+          "text": "numeri,",
+          "start": 9.832,
+          "end": 10.132
+        },
+        {
+          "text": "quattro",
+          "start": 10.392,
+          "end": 10.672
+        },
+        {
+          "text": "blocchi:",
+          "start": 10.692,
+          "end": 11.032
+        }
+      ]
+    },
+    {
+      "start": 11.772,
+      "end": 15.152,
+      "text": "due virgola cinque, tre virgola cinque, sei virgola cinque,",
+      "words": [
+        {
+          "text": "due",
+          "start": 11.772,
+          "end": 11.912
+        },
+        {
+          "text": "virgola",
+          "start": 11.932,
+          "end": 12.232
+        },
+        {
+          "text": "cinque,",
+          "start": 12.292,
+          "end": 12.652
+        },
+        {
+          "text": "tre",
+          "start": 12.892,
+          "end": 12.992
+        },
+        {
+          "text": "virgola",
+          "start": 13.032,
+          "end": 13.352
+        },
+        {
+          "text": "cinque,",
+          "start": 13.412,
+          "end": 13.772
+        },
+        {
+          "text": "sei",
+          "start": 14.232,
+          "end": 14.412
+        },
+        {
+          "text": "virgola",
+          "start": 14.452,
+          "end": 14.772
+        },
+        {
+          "text": "cinque,",
+          "start": 14.832,
+          "end": 15.152
+        }
+      ]
+    },
+    {
+      "start": 15.352,
+      "end": 16.232,
+      "text": "otto virgola cinque.",
+      "words": [
+        {
+          "text": "otto",
+          "start": 15.352,
+          "end": 15.552
+        },
+        {
+          "text": "virgola",
+          "start": 15.592,
+          "end": 15.872
+        },
+        {
+          "text": "cinque.",
+          "start": 15.932,
+          "end": 16.232
+        }
+      ]
+    },
+    {
+      "start": 17.012,
+      "end": 18.012,
+      "text": "La salita si vede ancora.",
+      "words": [
+        {
+          "text": "La",
+          "start": 17.012,
+          "end": 17.072
+        },
+        {
+          "text": "salita",
+          "start": 17.112,
+          "end": 17.412
+        },
+        {
+          "text": "si",
+          "start": 17.452,
+          "end": 17.512
+        },
+        {
+          "text": "vede",
+          "start": 17.552,
+          "end": 17.672
+        },
+        {
+          "text": "ancora.",
+          "start": 17.712,
+          "end": 18.012
+        }
+      ]
+    },
+    {
+      "start": 19.152,
+      "end": 22.053,
+      "text": "Si calcola in un attimo, e funziona con la DTW.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 19.152,
+          "end": 19.212
+        },
+        {
+          "text": "calcola",
+          "start": 19.252,
+          "end": 19.612
+        },
+        {
+          "text": "in",
+          "start": 19.732,
+          "end": 19.792
+        },
+        {
+          "text": "un",
+          "start": 19.832,
+          "end": 19.892
+        },
+        {
+          "text": "attimo,",
+          "start": 19.932,
+          "end": 20.232
+        },
+        {
+          "text": "e",
+          "start": 20.592,
+          "end": 20.632
+        },
+        {
+          "text": "funziona",
+          "start": 20.712,
+          "end": 21.172
+        },
+        {
+          "text": "con",
+          "start": 21.212,
+          "end": 21.353
+        },
+        {
+          "text": "la",
+          "start": 21.393,
+          "end": 21.473
+        },
+        {
+          "text": "DTW.",
+          "start": 21.513,
+          "end": 22.053
+        }
+      ]
+    },
+    {
+      "start": 23.113,
+      "end": 25.353,
+      "text": "Però spende la stessa attenzione ovunque.",
+      "words": [
+        {
+          "text": "Però",
+          "start": 23.113,
+          "end": 23.333
+        },
+        {
+          "text": "spende",
+          "start": 23.533,
+          "end": 23.853
+        },
+        {
+          "text": "la",
+          "start": 24.053,
+          "end": 24.113
+        },
+        {
+          "text": "stessa",
+          "start": 24.153,
+          "end": 24.373
+        },
+        {
+          "text": "attenzione",
+          "start": 24.413,
+          "end": 24.853
+        },
+        {
+          "text": "ovunque.",
+          "start": 24.893,
+          "end": 25.353
+        }
+      ]
+    },
+    {
+      "start": 25.893,
+      "end": 29.133,
+      "text": "Se per un'ora non succede niente e poi c'è un picco di tre minuti,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 25.893,
+          "end": 25.953
+        },
+        {
+          "text": "per",
+          "start": 26.013,
+          "end": 26.113
+        },
+        {
+          "text": "un'ora",
+          "start": 26.153,
+          "end": 26.413
+        },
+        {
+          "text": "non",
+          "start": 26.453,
+          "end": 26.553
+        },
+        {
+          "text": "succede",
+          "start": 26.573,
+          "end": 26.873
+        },
+        {
+          "text": "niente",
+          "start": 26.933,
+          "end": 27.413
+        },
+        {
+          "text": "e",
+          "start": 27.553,
+          "end": 27.593
+        },
+        {
+          "text": "poi",
+          "start": 27.633,
+          "end": 27.733
+        },
+        {
+          "text": "c'è",
+          "start": 27.753,
+          "end": 27.853
+        },
+        {
+          "text": "un",
+          "start": 27.953,
+          "end": 28.033
+        },
+        {
+          "text": "picco",
+          "start": 28.113,
+          "end": 28.373
+        },
+        {
+          "text": "di",
+          "start": 28.393,
+          "end": 28.473
+        },
+        {
+          "text": "tre",
+          "start": 28.513,
+          "end": 28.653
+        },
+        {
+          "text": "minuti,",
+          "start": 28.713,
+          "end": 29.133
+        }
+      ]
+    },
+    {
+      "start": 29.693,
+      "end": 33.033,
+      "text": "vorresti un blocco lungo per la calma e tanti piccoli per il picco.",
+      "words": [
+        {
+          "text": "vorresti",
+          "start": 29.693,
+          "end": 30.013
+        },
+        {
+          "text": "un",
+          "start": 30.073,
+          "end": 30.153
+        },
+        {
+          "text": "blocco",
+          "start": 30.193,
+          "end": 30.533
+        },
+        {
+          "text": "lungo",
+          "start": 30.573,
+          "end": 30.873
+        },
+        {
+          "text": "per",
+          "start": 30.913,
+          "end": 31.013
+        },
+        {
+          "text": "la",
+          "start": 31.053,
+          "end": 31.113
+        },
+        {
+          "text": "calma",
+          "start": 31.173,
+          "end": 31.553
+        },
+        {
+          "text": "e",
+          "start": 31.713,
+          "end": 31.753
+        },
+        {
+          "text": "tanti",
+          "start": 31.893,
+          "end": 32.153
+        },
+        {
+          "text": "piccoli",
+          "start": 32.193,
+          "end": 32.533
+        },
+        {
+          "text": "per",
+          "start": 32.553,
+          "end": 32.673
+        },
+        {
+          "text": "il",
+          "start": 32.693,
+          "end": 32.753
+        },
+        {
+          "text": "picco.",
+          "start": 32.793,
+          "end": 33.033
+        }
+      ]
+    },
+    {
+      "start": 34.454,
+      "end": 37.414,
+      "text": "APCA fa questo: i blocchi si adattano.",
+      "words": [
+        {
+          "text": "APCA",
+          "start": 34.454,
+          "end": 35.114
+        },
+        {
+          "text": "fa",
+          "start": 35.454,
+          "end": 35.534
+        },
+        {
+          "text": "questo:",
+          "start": 35.594,
+          "end": 35.894
+        },
+        {
+          "text": "i",
+          "start": 36.454,
+          "end": 36.494
+        },
+        {
+          "text": "blocchi",
+          "start": 36.534,
+          "end": 36.794
+        },
+        {
+          "text": "si",
+          "start": 36.854,
+          "end": 36.914
+        },
+        {
+          "text": "adattano.",
+          "start": 36.954,
+          "end": 37.414
+        }
+      ]
+    },
+    {
+      "start": 38.074,
+      "end": 40.914,
+      "text": "In cambio, per ognuno devi ricordare due numeri invece di uno.",
+      "words": [
+        {
+          "text": "In",
+          "start": 38.074,
+          "end": 38.154
+        },
+        {
+          "text": "cambio,",
+          "start": 38.194,
+          "end": 38.494
+        },
+        {
+          "text": "per",
+          "start": 38.534,
+          "end": 38.634
+        },
+        {
+          "text": "ognuno",
+          "start": 38.654,
+          "end": 38.914
+        },
+        {
+          "text": "devi",
+          "start": 38.954,
+          "end": 39.134
+        },
+        {
+          "text": "ricordare",
+          "start": 39.214,
+          "end": 39.674
+        },
+        {
+          "text": "due",
+          "start": 39.774,
+          "end": 39.954
+        },
+        {
+          "text": "numeri",
+          "start": 40.014,
+          "end": 40.294
+        },
+        {
+          "text": "invece",
+          "start": 40.374,
+          "end": 40.614
+        },
+        {
+          "text": "di",
+          "start": 40.654,
+          "end": 40.694
+        },
+        {
+          "text": "uno.",
+          "start": 40.774,
+          "end": 40.914
+        }
+      ]
+    }
+  ]
+}

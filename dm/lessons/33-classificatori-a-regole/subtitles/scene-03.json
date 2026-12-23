@@ -1,0 +1,637 @@
+{
+  "duration": 42.348,
+  "segments": [
+    {
+      "start": 0.446,
+      "end": 3.286,
+      "text": "Come si imparano le regole direttamente dai dati?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 0.446,
+          "end": 0.626
+        },
+        {
+          "text": "si",
+          "start": 0.686,
+          "end": 0.766
+        },
+        {
+          "text": "imparano",
+          "start": 0.846,
+          "end": 1.366
+        },
+        {
+          "text": "le",
+          "start": 1.446,
+          "end": 1.506
+        },
+        {
+          "text": "regole",
+          "start": 1.566,
+          "end": 1.926
+        },
+        {
+          "text": "direttamente",
+          "start": 2.046,
+          "end": 2.746
+        },
+        {
+          "text": "dai",
+          "start": 2.806,
+          "end": 2.946
+        },
+        {
+          "text": "dati?",
+          "start": 2.986,
+          "end": 3.286
+        }
+      ]
+    },
+    {
+      "start": 3.846,
+      "end": 5.246,
+      "text": "Con il sequential covering.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 3.846,
+          "end": 3.986
+        },
+        {
+          "text": "il",
+          "start": 4.026,
+          "end": 4.126
+        },
+        {
+          "text": "sequential",
+          "start": 4.226,
+          "end": 4.766
+        },
+        {
+          "text": "covering.",
+          "start": 4.826,
+          "end": 5.246
+        }
+      ]
+    },
+    {
+      "start": 6.166,
+      "end": 6.886,
+      "text": "Prendi una classe.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 6.166,
+          "end": 6.386
+        },
+        {
+          "text": "una",
+          "start": 6.406,
+          "end": 6.506
+        },
+        {
+          "text": "classe.",
+          "start": 6.526,
+          "end": 6.886
+        }
+      ]
+    },
+    {
+      "start": 7.386,
+      "end": 8.406,
+      "text": "Trova una buona regola.",
+      "words": [
+        {
+          "text": "Trova",
+          "start": 7.386,
+          "end": 7.646
+        },
+        {
+          "text": "una",
+          "start": 7.706,
+          "end": 7.826
+        },
+        {
+          "text": "buona",
+          "start": 7.866,
+          "end": 8.066
+        },
+        {
+          "text": "regola.",
+          "start": 8.126,
+          "end": 8.406
+        }
+      ]
+    },
+    {
+      "start": 8.926,
+      "end": 10.346,
+      "text": "Togli i record che ha già spiegato.",
+      "words": [
+        {
+          "text": "Togli",
+          "start": 8.926,
+          "end": 9.146
+        },
+        {
+          "text": "i",
+          "start": 9.166,
+          "end": 9.206
+        },
+        {
+          "text": "record",
+          "start": 9.246,
+          "end": 9.546
+        },
+        {
+          "text": "che",
+          "start": 9.626,
+          "end": 9.706
+        },
+        {
+          "text": "ha",
+          "start": 9.706,
+          "end": 9.766
+        },
+        {
+          "text": "già",
+          "start": 9.786,
+          "end": 9.886
+        },
+        {
+          "text": "spiegato.",
+          "start": 9.906,
+          "end": 10.346
+        }
+      ]
+    },
+    {
+      "start": 10.806,
+      "end": 12.126,
+      "text": "E ricomincia con quelli rimasti.",
+      "words": [
+        {
+          "text": "E",
+          "start": 10.806,
+          "end": 10.846
+        },
+        {
+          "text": "ricomincia",
+          "start": 10.906,
+          "end": 11.346
+        },
+        {
+          "text": "con",
+          "start": 11.386,
+          "end": 11.486
+        },
+        {
+          "text": "quelli",
+          "start": 11.526,
+          "end": 11.726
+        },
+        {
+          "text": "rimasti.",
+          "start": 11.746,
+          "end": 12.126
+        }
+      ]
+    },
+    {
+      "start": 12.947,
+      "end": 16.587,
+      "text": "Per costruire la singola regola, di solito parti dalla condizione vuota,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 12.947,
+          "end": 13.047
+        },
+        {
+          "text": "costruire",
+          "start": 13.087,
+          "end": 13.507
+        },
+        {
+          "text": "la",
+          "start": 13.587,
+          "end": 13.647
+        },
+        {
+          "text": "singola",
+          "start": 13.727,
+          "end": 14.127
+        },
+        {
+          "text": "regola,",
+          "start": 14.187,
+          "end": 14.567
+        },
+        {
+          "text": "di",
+          "start": 14.767,
+          "end": 14.847
+        },
+        {
+          "text": "solito",
+          "start": 14.907,
+          "end": 15.167
+        },
+        {
+          "text": "parti",
+          "start": 15.207,
+          "end": 15.467
+        },
+        {
+          "text": "dalla",
+          "start": 15.507,
+          "end": 15.687
+        },
+        {
+          "text": "condizione",
+          "start": 15.727,
+          "end": 16.227
+        },
+        {
+          "text": "vuota,",
+          "start": 16.267,
+          "end": 16.587
+        }
+      ]
+    },
+    {
+      "start": 16.887,
+      "end": 19.427,
+      "text": "che copre tutti, e aggiungi un pezzo per volta.",
+      "words": [
+        {
+          "text": "che",
+          "start": 16.887,
+          "end": 16.967
+        },
+        {
+          "text": "copre",
+          "start": 17.007,
+          "end": 17.227
+        },
+        {
+          "text": "tutti,",
+          "start": 17.287,
+          "end": 17.587
+        },
+        {
+          "text": "e",
+          "start": 18.007,
+          "end": 18.047
+        },
+        {
+          "text": "aggiungi",
+          "start": 18.087,
+          "end": 18.467
+        },
+        {
+          "text": "un",
+          "start": 18.527,
+          "end": 18.587
+        },
+        {
+          "text": "pezzo",
+          "start": 18.627,
+          "end": 18.907
+        },
+        {
+          "text": "per",
+          "start": 18.947,
+          "end": 19.067
+        },
+        {
+          "text": "volta.",
+          "start": 19.127,
+          "end": 19.427
+        }
+      ]
+    },
+    {
+      "start": 20.007,
+      "end": 23.247,
+      "text": "Oppure al contrario: parti da un esempio e lo semplifichi.",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 20.007,
+          "end": 20.287
+        },
+        {
+          "text": "al",
+          "start": 20.367,
+          "end": 20.467
+        },
+        {
+          "text": "contrario:",
+          "start": 20.507,
+          "end": 21.007
+        },
+        {
+          "text": "parti",
+          "start": 21.387,
+          "end": 21.627
+        },
+        {
+          "text": "da",
+          "start": 21.667,
+          "end": 21.727
+        },
+        {
+          "text": "un",
+          "start": 21.767,
+          "end": 21.847
+        },
+        {
+          "text": "esempio",
+          "start": 21.867,
+          "end": 22.287
+        },
+        {
+          "text": "e",
+          "start": 22.507,
+          "end": 22.547
+        },
+        {
+          "text": "lo",
+          "start": 22.587,
+          "end": 22.647
+        },
+        {
+          "text": "semplifichi.",
+          "start": 22.687,
+          "end": 23.247
+        }
+      ]
+    },
+    {
+      "start": 24.067,
+      "end": 24.907,
+      "text": "Ma con che criterio?",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 24.067,
+          "end": 24.127
+        },
+        {
+          "text": "con",
+          "start": 24.187,
+          "end": 24.307
+        },
+        {
+          "text": "che",
+          "start": 24.327,
+          "end": 24.407
+        },
+        {
+          "text": "criterio?",
+          "start": 24.467,
+          "end": 24.907
+        }
+      ]
+    },
+    {
+      "start": 25.927,
+      "end": 27.107,
+      "text": "L'accuratezza inganna.",
+      "words": [
+        {
+          "text": "L'accuratezza",
+          "start": 25.927,
+          "end": 26.527
+        },
+        {
+          "text": "inganna.",
+          "start": 26.587,
+          "end": 27.107
+        }
+      ]
+    },
+    {
+      "start": 27.687,
+      "end": 30.368,
+      "text": "Una regola che copre due record, giusti tutti e due,",
+      "words": [
+        {
+          "text": "Una",
+          "start": 27.687,
+          "end": 27.807
+        },
+        {
+          "text": "regola",
+          "start": 27.847,
+          "end": 28.088
+        },
+        {
+          "text": "che",
+          "start": 28.128,
+          "end": 28.188
+        },
+        {
+          "text": "copre",
+          "start": 28.228,
+          "end": 28.448
+        },
+        {
+          "text": "due",
+          "start": 28.508,
+          "end": 28.688
+        },
+        {
+          "text": "record,",
+          "start": 28.748,
+          "end": 29.188
+        },
+        {
+          "text": "giusti",
+          "start": 29.488,
+          "end": 29.768
+        },
+        {
+          "text": "tutti",
+          "start": 29.808,
+          "end": 30.008
+        },
+        {
+          "text": "e",
+          "start": 30.048,
+          "end": 30.088
+        },
+        {
+          "text": "due,",
+          "start": 30.128,
+          "end": 30.368
+        }
+      ]
+    },
+    {
+      "start": 30.668,
+      "end": 31.668,
+      "text": "ha cento per cento.",
+      "words": [
+        {
+          "text": "ha",
+          "start": 30.668,
+          "end": 30.708
+        },
+        {
+          "text": "cento",
+          "start": 30.828,
+          "end": 31.108
+        },
+        {
+          "text": "per",
+          "start": 31.148,
+          "end": 31.268
+        },
+        {
+          "text": "cento.",
+          "start": 31.328,
+          "end": 31.668
+        }
+      ]
+    },
+    {
+      "start": 32.388,
+      "end": 35.168,
+      "text": "L'altra ne copre cinquantacinque e ne sbaglia cinque.",
+      "words": [
+        {
+          "text": "L'altra",
+          "start": 32.388,
+          "end": 32.668
+        },
+        {
+          "text": "ne",
+          "start": 32.708,
+          "end": 32.768
+        },
+        {
+          "text": "copre",
+          "start": 32.808,
+          "end": 33.028
+        },
+        {
+          "text": "cinquantacinque",
+          "start": 33.108,
+          "end": 34.128
+        },
+        {
+          "text": "e",
+          "start": 34.328,
+          "end": 34.368
+        },
+        {
+          "text": "ne",
+          "start": 34.408,
+          "end": 34.488
+        },
+        {
+          "text": "sbaglia",
+          "start": 34.508,
+          "end": 34.788
+        },
+        {
+          "text": "cinque.",
+          "start": 34.848,
+          "end": 35.168
+        }
+      ]
+    },
+    {
+      "start": 35.868,
+      "end": 37.608,
+      "text": "La seconda è infinitamente più utile.",
+      "words": [
+        {
+          "text": "La",
+          "start": 35.868,
+          "end": 35.928
+        },
+        {
+          "text": "seconda",
+          "start": 35.968,
+          "end": 36.308
+        },
+        {
+          "text": "è",
+          "start": 36.388,
+          "end": 36.428
+        },
+        {
+          "text": "infinitamente",
+          "start": 36.468,
+          "end": 37.148
+        },
+        {
+          "text": "più",
+          "start": 37.188,
+          "end": 37.288
+        },
+        {
+          "text": "utile.",
+          "start": 37.348,
+          "end": 37.608
+        }
+      ]
+    },
+    {
+      "start": 38.568,
+      "end": 41.848,
+      "text": "Serve una misura che guardi anche quanti record copri.",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 38.568,
+          "end": 38.768
+        },
+        {
+          "text": "una",
+          "start": 38.848,
+          "end": 38.968
+        },
+        {
+          "text": "misura",
+          "start": 39.008,
+          "end": 39.308
+        },
+        {
+          "text": "che",
+          "start": 39.368,
+          "end": 39.448
+        },
+        {
+          "text": "guardi",
+          "start": 39.528,
+          "end": 39.848
+        },
+        {
+          "text": "anche",
+          "start": 40.088,
+          "end": 40.408
+        },
+        {
+          "text": "quanti",
+          "start": 40.588,
+          "end": 41.028
+        },
+        {
+          "text": "record",
+          "start": 41.108,
+          "end": 41.448
+        },
+        {
+          "text": "copri.",
+          "start": 41.548,
+          "end": 41.848
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,542 @@
+{
+  "duration": 40.827,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 4.761,
+      "text": "Terzo, dai fogli di novembre: due modi di dividere la stessa rete.",
+      "words": [
+        {
+          "text": "Terzo,",
+          "start": 0.04,
+          "end": 0.42
+        },
+        {
+          "text": "dai",
+          "start": 0.88,
+          "end": 1.02
+        },
+        {
+          "text": "fogli",
+          "start": 1.08,
+          "end": 1.36
+        },
+        {
+          "text": "di",
+          "start": 1.4,
+          "end": 1.46
+        },
+        {
+          "text": "novembre:",
+          "start": 1.52,
+          "end": 1.92
+        },
+        {
+          "text": "due",
+          "start": 2.46,
+          "end": 2.7
+        },
+        {
+          "text": "modi",
+          "start": 2.76,
+          "end": 3.061
+        },
+        {
+          "text": "di",
+          "start": 3.121,
+          "end": 3.181
+        },
+        {
+          "text": "dividere",
+          "start": 3.221,
+          "end": 3.621
+        },
+        {
+          "text": "la",
+          "start": 3.681,
+          "end": 3.741
+        },
+        {
+          "text": "stessa",
+          "start": 3.841,
+          "end": 4.381
+        },
+        {
+          "text": "rete.",
+          "start": 4.461,
+          "end": 4.761
+        }
+      ]
+    },
+    {
+      "start": 5.661,
+      "end": 10.922,
+      "text": "Nella prima, ogni comunità ha cinque archi interni, e i gradi sommano a dodici.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 5.661,
+          "end": 5.901
+        },
+        {
+          "text": "prima,",
+          "start": 5.941,
+          "end": 6.241
+        },
+        {
+          "text": "ogni",
+          "start": 6.581,
+          "end": 6.821
+        },
+        {
+          "text": "comunità",
+          "start": 6.881,
+          "end": 7.301
+        },
+        {
+          "text": "ha",
+          "start": 7.481,
+          "end": 7.541
+        },
+        {
+          "text": "cinque",
+          "start": 7.701,
+          "end": 8.061
+        },
+        {
+          "text": "archi",
+          "start": 8.121,
+          "end": 8.301
+        },
+        {
+          "text": "interni,",
+          "start": 8.361,
+          "end": 8.821
+        },
+        {
+          "text": "e",
+          "start": 9.262,
+          "end": 9.302
+        },
+        {
+          "text": "i",
+          "start": 9.342,
+          "end": 9.382
+        },
+        {
+          "text": "gradi",
+          "start": 9.382,
+          "end": 9.642
+        },
+        {
+          "text": "sommano",
+          "start": 9.822,
+          "end": 10.162
+        },
+        {
+          "text": "a",
+          "start": 10.302,
+          "end": 10.342
+        },
+        {
+          "text": "dodici.",
+          "start": 10.482,
+          "end": 10.922
+        }
+      ]
+    },
+    {
+      "start": 11.482,
+      "end": 12.002,
+      "text": "Un terzo.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 11.482,
+          "end": 11.562
+        },
+        {
+          "text": "terzo.",
+          "start": 11.642,
+          "end": 12.002
+        }
+      ]
+    },
+    {
+      "start": 12.762,
+      "end": 17.463,
+      "text": "Nella seconda, tre e sei archi interni, gradi nove e quindici.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 12.762,
+          "end": 12.922
+        },
+        {
+          "text": "seconda,",
+          "start": 12.982,
+          "end": 13.342
+        },
+        {
+          "text": "tre",
+          "start": 13.662,
+          "end": 13.842
+        },
+        {
+          "text": "e",
+          "start": 14.262,
+          "end": 14.302
+        },
+        {
+          "text": "sei",
+          "start": 14.442,
+          "end": 14.642
+        },
+        {
+          "text": "archi",
+          "start": 14.722,
+          "end": 14.903
+        },
+        {
+          "text": "interni,",
+          "start": 14.963,
+          "end": 15.423
+        },
+        {
+          "text": "gradi",
+          "start": 15.803,
+          "end": 16.083
+        },
+        {
+          "text": "nove",
+          "start": 16.343,
+          "end": 16.643
+        },
+        {
+          "text": "e",
+          "start": 16.863,
+          "end": 16.903
+        },
+        {
+          "text": "quindici.",
+          "start": 16.963,
+          "end": 17.463
+        }
+      ]
+    },
+    {
+      "start": 18.243,
+      "end": 18.823,
+      "text": "Zero ventidue.",
+      "words": [
+        {
+          "text": "Zero",
+          "start": 18.243,
+          "end": 18.423
+        },
+        {
+          "text": "ventidue.",
+          "start": 18.463,
+          "end": 18.823
+        }
+      ]
+    },
+    {
+      "start": 19.303,
+      "end": 19.883,
+      "text": "Vince la prima.",
+      "words": [
+        {
+          "text": "Vince",
+          "start": 19.303,
+          "end": 19.543
+        },
+        {
+          "text": "la",
+          "start": 19.583,
+          "end": 19.623
+        },
+        {
+          "text": "prima.",
+          "start": 19.663,
+          "end": 19.883
+        }
+      ]
+    },
+    {
+      "start": 20.783,
+      "end": 24.584,
+      "text": "Ma la domanda aggiuntiva chiede perché non basta contare gli archi interni.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 20.783,
+          "end": 20.843
+        },
+        {
+          "text": "la",
+          "start": 21.104,
+          "end": 21.184
+        },
+        {
+          "text": "domanda",
+          "start": 21.244,
+          "end": 21.524
+        },
+        {
+          "text": "aggiuntiva",
+          "start": 21.544,
+          "end": 21.964
+        },
+        {
+          "text": "chiede",
+          "start": 22.024,
+          "end": 22.224
+        },
+        {
+          "text": "perché",
+          "start": 22.364,
+          "end": 22.824
+        },
+        {
+          "text": "non",
+          "start": 22.964,
+          "end": 23.104
+        },
+        {
+          "text": "basta",
+          "start": 23.164,
+          "end": 23.444
+        },
+        {
+          "text": "contare",
+          "start": 23.484,
+          "end": 23.804
+        },
+        {
+          "text": "gli",
+          "start": 23.824,
+          "end": 23.924
+        },
+        {
+          "text": "archi",
+          "start": 23.944,
+          "end": 24.104
+        },
+        {
+          "text": "interni.",
+          "start": 24.144,
+          "end": 24.584
+        }
+      ]
+    },
+    {
+      "start": 25.244,
+      "end": 30.845,
+      "text": "Risposta: perché mettendo tutti insieme sarebbero tutti interni, e la modularità varrebbe zero.",
+      "words": [
+        {
+          "text": "Risposta:",
+          "start": 25.244,
+          "end": 25.684
+        },
+        {
+          "text": "perché",
+          "start": 26.104,
+          "end": 26.304
+        },
+        {
+          "text": "mettendo",
+          "start": 26.424,
+          "end": 26.825
+        },
+        {
+          "text": "tutti",
+          "start": 26.925,
+          "end": 27.145
+        },
+        {
+          "text": "insieme",
+          "start": 27.205,
+          "end": 27.605
+        },
+        {
+          "text": "sarebbero",
+          "start": 27.685,
+          "end": 28.065
+        },
+        {
+          "text": "tutti",
+          "start": 28.165,
+          "end": 28.385
+        },
+        {
+          "text": "interni,",
+          "start": 28.445,
+          "end": 28.825
+        },
+        {
+          "text": "e",
+          "start": 29.285,
+          "end": 29.325
+        },
+        {
+          "text": "la",
+          "start": 29.425,
+          "end": 29.485
+        },
+        {
+          "text": "modularità",
+          "start": 29.525,
+          "end": 30.005
+        },
+        {
+          "text": "varrebbe",
+          "start": 30.205,
+          "end": 30.505
+        },
+        {
+          "text": "zero.",
+          "start": 30.605,
+          "end": 30.845
+        }
+      ]
+    },
+    {
+      "start": 32.065,
+      "end": 33.706,
+      "text": "Un controllo che salva l'esercizio:",
+      "words": [
+        {
+          "text": "Un",
+          "start": 32.065,
+          "end": 32.145
+        },
+        {
+          "text": "controllo",
+          "start": 32.245,
+          "end": 32.765
+        },
+        {
+          "text": "che",
+          "start": 32.786,
+          "end": 32.866
+        },
+        {
+          "text": "salva",
+          "start": 32.906,
+          "end": 33.086
+        },
+        {
+          "text": "l'esercizio:",
+          "start": 33.126,
+          "end": 33.706
+        }
+      ]
+    },
+    {
+      "start": 34.426,
+      "end": 38.686,
+      "text": "i gradi di tutte le comunità devono sommare al doppio degli archi.",
+      "words": [
+        {
+          "text": "i",
+          "start": 34.426,
+          "end": 34.466
+        },
+        {
+          "text": "gradi",
+          "start": 34.526,
+          "end": 34.866
+        },
+        {
+          "text": "di",
+          "start": 34.926,
+          "end": 35.006
+        },
+        {
+          "text": "tutte",
+          "start": 35.146,
+          "end": 35.446
+        },
+        {
+          "text": "le",
+          "start": 35.486,
+          "end": 35.566
+        },
+        {
+          "text": "comunità",
+          "start": 35.606,
+          "end": 36.046
+        },
+        {
+          "text": "devono",
+          "start": 36.406,
+          "end": 36.726
+        },
+        {
+          "text": "sommare",
+          "start": 36.826,
+          "end": 37.326
+        },
+        {
+          "text": "al",
+          "start": 37.466,
+          "end": 37.586
+        },
+        {
+          "text": "doppio",
+          "start": 37.746,
+          "end": 38.086
+        },
+        {
+          "text": "degli",
+          "start": 38.126,
+          "end": 38.326
+        },
+        {
+          "text": "archi.",
+          "start": 38.406,
+          "end": 38.686
+        }
+      ]
+    },
+    {
+      "start": 39.147,
+      "end": 40.327,
+      "text": "Se non torna, hai contato male.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 39.147,
+          "end": 39.207
+        },
+        {
+          "text": "non",
+          "start": 39.247,
+          "end": 39.347
+        },
+        {
+          "text": "torna,",
+          "start": 39.367,
+          "end": 39.587
+        },
+        {
+          "text": "hai",
+          "start": 39.667,
+          "end": 39.767
+        },
+        {
+          "text": "contato",
+          "start": 39.787,
+          "end": 40.067
+        },
+        {
+          "text": "male.",
+          "start": 40.107,
+          "end": 40.327
+        }
+      ]
+    }
+  ]
+}

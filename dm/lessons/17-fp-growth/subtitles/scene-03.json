@@ -1,0 +1,743 @@
+{
+  "duration": 44.779,
+  "segments": [
+    {
+      "start": 0.196,
+      "end": 1.416,
+      "text": "Come si estraggono gli itemset?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 0.196,
+          "end": 0.336
+        },
+        {
+          "text": "si",
+          "start": 0.356,
+          "end": 0.416
+        },
+        {
+          "text": "estraggono",
+          "start": 0.436,
+          "end": 0.796
+        },
+        {
+          "text": "gli",
+          "start": 0.796,
+          "end": 0.896
+        },
+        {
+          "text": "itemset?",
+          "start": 0.996,
+          "end": 1.416
+        }
+      ]
+    },
+    {
+      "start": 2.276,
+      "end": 4.236,
+      "text": "Dividendo il problema per l'ultimo item.",
+      "words": [
+        {
+          "text": "Dividendo",
+          "start": 2.276,
+          "end": 2.696
+        },
+        {
+          "text": "il",
+          "start": 2.716,
+          "end": 2.796
+        },
+        {
+          "text": "problema",
+          "start": 2.856,
+          "end": 3.256
+        },
+        {
+          "text": "per",
+          "start": 3.396,
+          "end": 3.516
+        },
+        {
+          "text": "l'ultimo",
+          "start": 3.556,
+          "end": 3.876
+        },
+        {
+          "text": "item.",
+          "start": 4.016,
+          "end": 4.236
+        }
+      ]
+    },
+    {
+      "start": 5.056,
+      "end": 6.596,
+      "text": "Prima tutti quelli che finiscono per E.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 5.056,
+          "end": 5.316
+        },
+        {
+          "text": "tutti",
+          "start": 5.436,
+          "end": 5.616
+        },
+        {
+          "text": "quelli",
+          "start": 5.656,
+          "end": 5.836
+        },
+        {
+          "text": "che",
+          "start": 5.856,
+          "end": 5.936
+        },
+        {
+          "text": "finiscono",
+          "start": 5.976,
+          "end": 6.356
+        },
+        {
+          "text": "per",
+          "start": 6.396,
+          "end": 6.516
+        },
+        {
+          "text": "E.",
+          "start": 6.556,
+          "end": 6.596
+        }
+      ]
+    },
+    {
+      "start": 7.296,
+      "end": 9.316,
+      "text": "Poi quelli che finiscono per D, senza E.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 7.296,
+          "end": 7.476
+        },
+        {
+          "text": "quelli",
+          "start": 7.536,
+          "end": 7.716
+        },
+        {
+          "text": "che",
+          "start": 7.716,
+          "end": 7.796
+        },
+        {
+          "text": "finiscono",
+          "start": 7.816,
+          "end": 8.176
+        },
+        {
+          "text": "per",
+          "start": 8.236,
+          "end": 8.336
+        },
+        {
+          "text": "D,",
+          "start": 8.396,
+          "end": 8.436
+        },
+        {
+          "text": "senza",
+          "start": 8.916,
+          "end": 9.196
+        },
+        {
+          "text": "E.",
+          "start": 9.276,
+          "end": 9.316
+        }
+      ]
+    },
+    {
+      "start": 9.996,
+      "end": 13.477,
+      "text": "E così via: ogni itemset viene trovato una volta sola.",
+      "words": [
+        {
+          "text": "E",
+          "start": 9.996,
+          "end": 10.036
+        },
+        {
+          "text": "così",
+          "start": 10.096,
+          "end": 10.276
+        },
+        {
+          "text": "via:",
+          "start": 10.316,
+          "end": 10.496
+        },
+        {
+          "text": "ogni",
+          "start": 11.416,
+          "end": 11.576
+        },
+        {
+          "text": "itemset",
+          "start": 11.736,
+          "end": 12.156
+        },
+        {
+          "text": "viene",
+          "start": 12.256,
+          "end": 12.436
+        },
+        {
+          "text": "trovato",
+          "start": 12.476,
+          "end": 12.737
+        },
+        {
+          "text": "una",
+          "start": 12.797,
+          "end": 12.917
+        },
+        {
+          "text": "volta",
+          "start": 12.957,
+          "end": 13.177
+        },
+        {
+          "text": "sola.",
+          "start": 13.237,
+          "end": 13.477
+        }
+      ]
+    },
+    {
+      "start": 14.617,
+      "end": 16.357,
+      "text": "Per E, seguo i puntatori.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 14.617,
+          "end": 14.737
+        },
+        {
+          "text": "E,",
+          "start": 14.777,
+          "end": 14.817
+        },
+        {
+          "text": "seguo",
+          "start": 15.657,
+          "end": 15.837
+        },
+        {
+          "text": "i",
+          "start": 15.837,
+          "end": 15.877
+        },
+        {
+          "text": "puntatori.",
+          "start": 15.897,
+          "end": 16.357
+        }
+      ]
+    },
+    {
+      "start": 17.137,
+      "end": 19.857,
+      "text": "I nodi E sono tre, e da ognuno risalgo alla radice.",
+      "words": [
+        {
+          "text": "I",
+          "start": 17.137,
+          "end": 17.177
+        },
+        {
+          "text": "nodi",
+          "start": 17.197,
+          "end": 17.397
+        },
+        {
+          "text": "E",
+          "start": 17.477,
+          "end": 17.517
+        },
+        {
+          "text": "sono",
+          "start": 17.677,
+          "end": 17.857
+        },
+        {
+          "text": "tre,",
+          "start": 17.897,
+          "end": 18.017
+        },
+        {
+          "text": "e",
+          "start": 18.457,
+          "end": 18.497
+        },
+        {
+          "text": "da",
+          "start": 18.557,
+          "end": 18.617
+        },
+        {
+          "text": "ognuno",
+          "start": 18.657,
+          "end": 18.937
+        },
+        {
+          "text": "risalgo",
+          "start": 18.977,
+          "end": 19.337
+        },
+        {
+          "text": "alla",
+          "start": 19.377,
+          "end": 19.497
+        },
+        {
+          "text": "radice.",
+          "start": 19.537,
+          "end": 19.857
+        }
+      ]
+    },
+    {
+      "start": 20.517,
+      "end": 20.877,
+      "text": "A C D.",
+      "words": [
+        {
+          "text": "A",
+          "start": 20.517,
+          "end": 20.557
+        },
+        {
+          "text": "C",
+          "start": 20.657,
+          "end": 20.697
+        },
+        {
+          "text": "D.",
+          "start": 20.837,
+          "end": 20.877
+        }
+      ]
+    },
+    {
+      "start": 21.617,
+      "end": 21.777,
+      "text": "A D.",
+      "words": [
+        {
+          "text": "A",
+          "start": 21.617,
+          "end": 21.657
+        },
+        {
+          "text": "D.",
+          "start": 21.737,
+          "end": 21.777
+        }
+      ]
+    },
+    {
+      "start": 22.497,
+      "end": 22.677,
+      "text": "B C.",
+      "words": [
+        {
+          "text": "B",
+          "start": 22.497,
+          "end": 22.537
+        },
+        {
+          "text": "C.",
+          "start": 22.637,
+          "end": 22.677
+        }
+      ]
+    },
+    {
+      "start": 23.697,
+      "end": 24.837,
+      "text": "Questi sono i cammini prefisso.",
+      "words": [
+        {
+          "text": "Questi",
+          "start": 23.697,
+          "end": 23.897
+        },
+        {
+          "text": "sono",
+          "start": 23.937,
+          "end": 24.057
+        },
+        {
+          "text": "i",
+          "start": 24.097,
+          "end": 24.137
+        },
+        {
+          "text": "cammini",
+          "start": 24.137,
+          "end": 24.397
+        },
+        {
+          "text": "prefisso.",
+          "start": 24.437,
+          "end": 24.837
+        }
+      ]
+    },
+    {
+      "start": 25.838,
+      "end": 27.678,
+      "text": "Il supporto di E è la somma dei tre nodi:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 25.838,
+          "end": 25.918
+        },
+        {
+          "text": "supporto",
+          "start": 25.958,
+          "end": 26.318
+        },
+        {
+          "text": "di",
+          "start": 26.358,
+          "end": 26.438
+        },
+        {
+          "text": "E",
+          "start": 26.518,
+          "end": 26.558
+        },
+        {
+          "text": "è",
+          "start": 26.738,
+          "end": 26.778
+        },
+        {
+          "text": "la",
+          "start": 26.818,
+          "end": 26.858
+        },
+        {
+          "text": "somma",
+          "start": 26.898,
+          "end": 27.098
+        },
+        {
+          "text": "dei",
+          "start": 27.138,
+          "end": 27.218
+        },
+        {
+          "text": "tre",
+          "start": 27.258,
+          "end": 27.358
+        },
+        {
+          "text": "nodi:",
+          "start": 27.458,
+          "end": 27.678
+        }
+      ]
+    },
+    {
+      "start": 28.138,
+      "end": 28.278,
+      "text": "tre.",
+      "words": [
+        {
+          "text": "tre.",
+          "start": 28.138,
+          "end": 28.278
+        }
+      ]
+    },
+    {
+      "start": 29.058,
+      "end": 31.218,
+      "text": "Con soglia due è frequente, quindi vado avanti.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 29.058,
+          "end": 29.178
+        },
+        {
+          "text": "soglia",
+          "start": 29.218,
+          "end": 29.418
+        },
+        {
+          "text": "due",
+          "start": 29.458,
+          "end": 29.598
+        },
+        {
+          "text": "è",
+          "start": 29.738,
+          "end": 29.778
+        },
+        {
+          "text": "frequente,",
+          "start": 29.838,
+          "end": 30.318
+        },
+        {
+          "text": "quindi",
+          "start": 30.518,
+          "end": 30.698
+        },
+        {
+          "text": "vado",
+          "start": 30.738,
+          "end": 30.858
+        },
+        {
+          "text": "avanti.",
+          "start": 30.898,
+          "end": 31.218
+        }
+      ]
+    },
+    {
+      "start": 32.198,
+      "end": 33.658,
+      "text": "Adesso però bisogna aggiustare i conti.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 32.198,
+          "end": 32.458
+        },
+        {
+          "text": "però",
+          "start": 32.498,
+          "end": 32.618
+        },
+        {
+          "text": "bisogna",
+          "start": 32.678,
+          "end": 32.918
+        },
+        {
+          "text": "aggiustare",
+          "start": 32.938,
+          "end": 33.278
+        },
+        {
+          "text": "i",
+          "start": 33.298,
+          "end": 33.338
+        },
+        {
+          "text": "conti.",
+          "start": 33.338,
+          "end": 33.658
+        }
+      ]
+    },
+    {
+      "start": 34.438,
+      "end": 35.618,
+      "text": "Il nodo A diceva sette,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 34.438,
+          "end": 34.498
+        },
+        {
+          "text": "nodo",
+          "start": 34.538,
+          "end": 34.718
+        },
+        {
+          "text": "A",
+          "start": 34.778,
+          "end": 34.818
+        },
+        {
+          "text": "diceva",
+          "start": 34.878,
+          "end": 35.178
+        },
+        {
+          "text": "sette,",
+          "start": 35.258,
+          "end": 35.618
+        }
+      ]
+    },
+    {
+      "start": 36.278,
+      "end": 38.259,
+      "text": "ma sette sono tutte le transazioni con A.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 36.278,
+          "end": 36.338
+        },
+        {
+          "text": "sette",
+          "start": 36.478,
+          "end": 36.678
+        },
+        {
+          "text": "sono",
+          "start": 36.718,
+          "end": 36.878
+        },
+        {
+          "text": "tutte",
+          "start": 36.998,
+          "end": 37.278
+        },
+        {
+          "text": "le",
+          "start": 37.318,
+          "end": 37.378
+        },
+        {
+          "text": "transazioni",
+          "start": 37.398,
+          "end": 37.998
+        },
+        {
+          "text": "con",
+          "start": 38.039,
+          "end": 38.179
+        },
+        {
+          "text": "A.",
+          "start": 38.219,
+          "end": 38.259
+        }
+      ]
+    },
+    {
+      "start": 38.779,
+      "end": 40.339,
+      "text": "Quelle che hanno anche E sono solo due.",
+      "words": [
+        {
+          "text": "Quelle",
+          "start": 38.779,
+          "end": 38.959
+        },
+        {
+          "text": "che",
+          "start": 38.979,
+          "end": 39.059
+        },
+        {
+          "text": "hanno",
+          "start": 39.079,
+          "end": 39.219
+        },
+        {
+          "text": "anche",
+          "start": 39.279,
+          "end": 39.499
+        },
+        {
+          "text": "E",
+          "start": 39.579,
+          "end": 39.619
+        },
+        {
+          "text": "sono",
+          "start": 39.779,
+          "end": 39.939
+        },
+        {
+          "text": "solo",
+          "start": 39.979,
+          "end": 40.139
+        },
+        {
+          "text": "due.",
+          "start": 40.179,
+          "end": 40.339
+        }
+      ]
+    },
+    {
+      "start": 41.459,
+      "end": 44.279,
+      "text": "Ogni nodo deve contare soltanto gli scontrini che arrivano a E.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 41.459,
+          "end": 41.599
+        },
+        {
+          "text": "nodo",
+          "start": 41.639,
+          "end": 41.819
+        },
+        {
+          "text": "deve",
+          "start": 41.859,
+          "end": 42.019
+        },
+        {
+          "text": "contare",
+          "start": 42.059,
+          "end": 42.359
+        },
+        {
+          "text": "soltanto",
+          "start": 42.419,
+          "end": 42.899
+        },
+        {
+          "text": "gli",
+          "start": 42.919,
+          "end": 43.039
+        },
+        {
+          "text": "scontrini",
+          "start": 43.079,
+          "end": 43.579
+        },
+        {
+          "text": "che",
+          "start": 43.639,
+          "end": 43.719
+        },
+        {
+          "text": "arrivano",
+          "start": 43.739,
+          "end": 44.099
+        },
+        {
+          "text": "a",
+          "start": 44.139,
+          "end": 44.179
+        },
+        {
+          "text": "E.",
+          "start": 44.239,
+          "end": 44.279
+        }
+      ]
+    }
+  ]
+}

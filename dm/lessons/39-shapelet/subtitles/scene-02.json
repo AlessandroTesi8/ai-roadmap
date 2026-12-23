@@ -1,0 +1,574 @@
+{
+  "duration": 36.336,
+  "segments": [
+    {
+      "start": 1.073,
+      "end": 4.154,
+      "text": "Come si misura la distanza fra una serie lunga e un pezzetto?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 1.073,
+          "end": 1.233
+        },
+        {
+          "text": "si",
+          "start": 1.273,
+          "end": 1.333
+        },
+        {
+          "text": "misura",
+          "start": 1.373,
+          "end": 1.633
+        },
+        {
+          "text": "la",
+          "start": 1.793,
+          "end": 1.873
+        },
+        {
+          "text": "distanza",
+          "start": 1.913,
+          "end": 2.433
+        },
+        {
+          "text": "fra",
+          "start": 2.493,
+          "end": 2.573
+        },
+        {
+          "text": "una",
+          "start": 2.633,
+          "end": 2.733
+        },
+        {
+          "text": "serie",
+          "start": 2.793,
+          "end": 2.973
+        },
+        {
+          "text": "lunga",
+          "start": 3.013,
+          "end": 3.313
+        },
+        {
+          "text": "e",
+          "start": 3.473,
+          "end": 3.513
+        },
+        {
+          "text": "un",
+          "start": 3.573,
+          "end": 3.633
+        },
+        {
+          "text": "pezzetto?",
+          "start": 3.673,
+          "end": 4.154
+        }
+      ]
+    },
+    {
+      "start": 5.114,
+      "end": 6.894,
+      "text": "Fai scorrere il pezzetto lungo la serie,",
+      "words": [
+        {
+          "text": "Fai",
+          "start": 5.114,
+          "end": 5.234
+        },
+        {
+          "text": "scorrere",
+          "start": 5.294,
+          "end": 5.654
+        },
+        {
+          "text": "il",
+          "start": 5.714,
+          "end": 5.774
+        },
+        {
+          "text": "pezzetto",
+          "start": 5.794,
+          "end": 6.214
+        },
+        {
+          "text": "lungo",
+          "start": 6.254,
+          "end": 6.454
+        },
+        {
+          "text": "la",
+          "start": 6.494,
+          "end": 6.534
+        },
+        {
+          "text": "serie,",
+          "start": 6.574,
+          "end": 6.894
+        }
+      ]
+    },
+    {
+      "start": 7.714,
+      "end": 9.714,
+      "text": "e tieni la posizione in cui combacia meglio.",
+      "words": [
+        {
+          "text": "e",
+          "start": 7.714,
+          "end": 7.7540000000000004
+        },
+        {
+          "text": "tieni",
+          "start": 7.814,
+          "end": 8.014
+        },
+        {
+          "text": "la",
+          "start": 8.074,
+          "end": 8.134
+        },
+        {
+          "text": "posizione",
+          "start": 8.174,
+          "end": 8.674
+        },
+        {
+          "text": "in",
+          "start": 8.714,
+          "end": 8.774
+        },
+        {
+          "text": "cui",
+          "start": 8.794,
+          "end": 8.914
+        },
+        {
+          "text": "combacia",
+          "start": 8.974,
+          "end": 9.394
+        },
+        {
+          "text": "meglio.",
+          "start": 9.434,
+          "end": 9.714
+        }
+      ]
+    },
+    {
+      "start": 10.714,
+      "end": 13.194,
+      "text": "Quattro posizioni possibili, quattro distanze.",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 10.714,
+          "end": 11.054
+        },
+        {
+          "text": "posizioni",
+          "start": 11.114,
+          "end": 11.494
+        },
+        {
+          "text": "possibili,",
+          "start": 11.554,
+          "end": 12.014
+        },
+        {
+          "text": "quattro",
+          "start": 12.374,
+          "end": 12.654
+        },
+        {
+          "text": "distanze.",
+          "start": 12.694,
+          "end": 13.194
+        }
+      ]
+    },
+    {
+      "start": 13.874,
+      "end": 15.535,
+      "text": "La migliore è la terza: distanza uno.",
+      "words": [
+        {
+          "text": "La",
+          "start": 13.874,
+          "end": 13.934
+        },
+        {
+          "text": "migliore",
+          "start": 13.974,
+          "end": 14.234
+        },
+        {
+          "text": "è",
+          "start": 14.254,
+          "end": 14.294
+        },
+        {
+          "text": "la",
+          "start": 14.334,
+          "end": 14.374
+        },
+        {
+          "text": "terza:",
+          "start": 14.394,
+          "end": 14.694
+        },
+        {
+          "text": "distanza",
+          "start": 14.874,
+          "end": 15.274
+        },
+        {
+          "text": "uno.",
+          "start": 15.374,
+          "end": 15.535
+        }
+      ]
+    },
+    {
+      "start": 16.595,
+      "end": 18.515,
+      "text": "E ora il passaggio che rende tutto comodo.",
+      "words": [
+        {
+          "text": "E",
+          "start": 16.595,
+          "end": 16.635
+        },
+        {
+          "text": "ora",
+          "start": 16.715,
+          "end": 16.835
+        },
+        {
+          "text": "il",
+          "start": 17.055,
+          "end": 17.135
+        },
+        {
+          "text": "passaggio",
+          "start": 17.175,
+          "end": 17.515
+        },
+        {
+          "text": "che",
+          "start": 17.555,
+          "end": 17.615
+        },
+        {
+          "text": "rende",
+          "start": 17.655,
+          "end": 17.855
+        },
+        {
+          "text": "tutto",
+          "start": 17.895,
+          "end": 18.135
+        },
+        {
+          "text": "comodo.",
+          "start": 18.175,
+          "end": 18.515
+        }
+      ]
+    },
+    {
+      "start": 19.395,
+      "end": 22.495,
+      "text": "Se hai tre shapelet, ogni serie diventa tre numeri:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 19.395,
+          "end": 19.455
+        },
+        {
+          "text": "hai",
+          "start": 19.475,
+          "end": 19.595
+        },
+        {
+          "text": "tre",
+          "start": 19.715,
+          "end": 19.855
+        },
+        {
+          "text": "shapelet,",
+          "start": 19.995,
+          "end": 20.455
+        },
+        {
+          "text": "ogni",
+          "start": 20.895,
+          "end": 21.075
+        },
+        {
+          "text": "serie",
+          "start": 21.175,
+          "end": 21.395
+        },
+        {
+          "text": "diventa",
+          "start": 21.435,
+          "end": 21.795
+        },
+        {
+          "text": "tre",
+          "start": 21.935,
+          "end": 22.075
+        },
+        {
+          "text": "numeri:",
+          "start": 22.175,
+          "end": 22.495
+        }
+      ]
+    },
+    {
+      "start": 23.195,
+      "end": 24.475,
+      "text": "quanto è lontana da ciascuno.",
+      "words": [
+        {
+          "text": "quanto",
+          "start": 23.195,
+          "end": 23.475
+        },
+        {
+          "text": "è",
+          "start": 23.515,
+          "end": 23.555
+        },
+        {
+          "text": "lontana",
+          "start": 23.575,
+          "end": 23.935
+        },
+        {
+          "text": "da",
+          "start": 23.975,
+          "end": 24.015
+        },
+        {
+          "text": "ciascuno.",
+          "start": 24.055,
+          "end": 24.475
+        }
+      ]
+    },
+    {
+      "start": 25.355,
+      "end": 28.136,
+      "text": "È di nuovo una tabella normale, e puoi darla a un albero,",
+      "words": [
+        {
+          "text": "È",
+          "start": 25.355,
+          "end": 25.395
+        },
+        {
+          "text": "di",
+          "start": 25.475,
+          "end": 25.535
+        },
+        {
+          "text": "nuovo",
+          "start": 25.575,
+          "end": 25.755
+        },
+        {
+          "text": "una",
+          "start": 25.795,
+          "end": 25.875
+        },
+        {
+          "text": "tabella",
+          "start": 25.915,
+          "end": 26.195
+        },
+        {
+          "text": "normale,",
+          "start": 26.235,
+          "end": 26.635
+        },
+        {
+          "text": "e",
+          "start": 26.915,
+          "end": 26.955
+        },
+        {
+          "text": "puoi",
+          "start": 27.116,
+          "end": 27.256
+        },
+        {
+          "text": "darla",
+          "start": 27.296,
+          "end": 27.536
+        },
+        {
+          "text": "a",
+          "start": 27.596,
+          "end": 27.636
+        },
+        {
+          "text": "un",
+          "start": 27.656,
+          "end": 27.736
+        },
+        {
+          "text": "albero,",
+          "start": 27.816,
+          "end": 28.136
+        }
+      ]
+    },
+    {
+      "start": 28.376,
+      "end": 29.696,
+      "text": "a una foresta, a chi vuoi.",
+      "words": [
+        {
+          "text": "a",
+          "start": 28.376,
+          "end": 28.416
+        },
+        {
+          "text": "una",
+          "start": 28.436,
+          "end": 28.556
+        },
+        {
+          "text": "foresta,",
+          "start": 28.596,
+          "end": 29.016
+        },
+        {
+          "text": "a",
+          "start": 29.296,
+          "end": 29.336
+        },
+        {
+          "text": "chi",
+          "start": 29.376,
+          "end": 29.456
+        },
+        {
+          "text": "vuoi.",
+          "start": 29.516,
+          "end": 29.696
+        }
+      ]
+    },
+    {
+      "start": 30.596,
+      "end": 34.876,
+      "text": "Se usi un albero, le sue domande sono: contiene qualcosa di simile a questo pezzo,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 30.596,
+          "end": 30.676
+        },
+        {
+          "text": "usi",
+          "start": 30.836,
+          "end": 30.996
+        },
+        {
+          "text": "un",
+          "start": 31.076,
+          "end": 31.156
+        },
+        {
+          "text": "albero,",
+          "start": 31.276,
+          "end": 31.596
+        },
+        {
+          "text": "le",
+          "start": 31.656,
+          "end": 31.716
+        },
+        {
+          "text": "sue",
+          "start": 31.736,
+          "end": 31.836
+        },
+        {
+          "text": "domande",
+          "start": 31.856,
+          "end": 32.136
+        },
+        {
+          "text": "sono:",
+          "start": 32.196,
+          "end": 32.396
+        },
+        {
+          "text": "contiene",
+          "start": 32.836,
+          "end": 33.236
+        },
+        {
+          "text": "qualcosa",
+          "start": 33.296,
+          "end": 33.696
+        },
+        {
+          "text": "di",
+          "start": 33.736,
+          "end": 33.816
+        },
+        {
+          "text": "simile",
+          "start": 33.876,
+          "end": 34.156
+        },
+        {
+          "text": "a",
+          "start": 34.196,
+          "end": 34.236
+        },
+        {
+          "text": "questo",
+          "start": 34.276,
+          "end": 34.516
+        },
+        {
+          "text": "pezzo,",
+          "start": 34.556,
+          "end": 34.876
+        }
+      ]
+    },
+    {
+      "start": 35.356,
+      "end": 35.836,
+      "text": "sì o no?",
+      "words": [
+        {
+          "text": "sì",
+          "start": 35.356,
+          "end": 35.436
+        },
+        {
+          "text": "o",
+          "start": 35.676,
+          "end": 35.716
+        },
+        {
+          "text": "no?",
+          "start": 35.776,
+          "end": 35.836
+        }
+      ]
+    }
+  ]
+}

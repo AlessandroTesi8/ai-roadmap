@@ -1,0 +1,378 @@
+{
+  "duration": 25.45,
+  "segments": [
+    {
+      "start": 0.868,
+      "end": 2.288,
+      "text": "Due insiemi separati, sempre.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 0.868,
+          "end": 1.028
+        },
+        {
+          "text": "insiemi",
+          "start": 1.068,
+          "end": 1.308
+        },
+        {
+          "text": "separati,",
+          "start": 1.368,
+          "end": 1.768
+        },
+        {
+          "text": "sempre.",
+          "start": 1.968,
+          "end": 2.288
+        }
+      ]
+    },
+    {
+      "start": 3.008,
+      "end": 4.648,
+      "text": "Una ricetta ricorsiva di tre righe.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 3.008,
+          "end": 3.128
+        },
+        {
+          "text": "ricetta",
+          "start": 3.168,
+          "end": 3.468
+        },
+        {
+          "text": "ricorsiva",
+          "start": 3.508,
+          "end": 3.948
+        },
+        {
+          "text": "di",
+          "start": 4.008,
+          "end": 4.068
+        },
+        {
+          "text": "tre",
+          "start": 4.128,
+          "end": 4.248
+        },
+        {
+          "text": "righe.",
+          "start": 4.388,
+          "end": 4.648
+        }
+      ]
+    },
+    {
+      "start": 5.308,
+      "end": 7.549,
+      "text": "Avida, quindi veloce e non ottima.",
+      "words": [
+        {
+          "text": "Avida,",
+          "start": 5.308,
+          "end": 5.708
+        },
+        {
+          "text": "quindi",
+          "start": 5.848,
+          "end": 6.048
+        },
+        {
+          "text": "veloce",
+          "start": 6.188,
+          "end": 6.608
+        },
+        {
+          "text": "e",
+          "start": 6.768,
+          "end": 6.808
+        },
+        {
+          "text": "non",
+          "start": 6.908,
+          "end": 7.108
+        },
+        {
+          "text": "ottima.",
+          "start": 7.168,
+          "end": 7.549
+        }
+      ]
+    },
+    {
+      "start": 7.969,
+      "end": 8.789,
+      "text": "E con tagli dritti.",
+      "words": [
+        {
+          "text": "E",
+          "start": 7.969,
+          "end": 8.009
+        },
+        {
+          "text": "con",
+          "start": 8.049,
+          "end": 8.149
+        },
+        {
+          "text": "tagli",
+          "start": 8.189,
+          "end": 8.389
+        },
+        {
+          "text": "dritti.",
+          "start": 8.429,
+          "end": 8.789
+        }
+      ]
+    },
+    {
+      "start": 9.809,
+      "end": 11.789,
+      "text": "Ma quando ho detto scegli un test,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 9.809,
+          "end": 9.869
+        },
+        {
+          "text": "quando",
+          "start": 10.049,
+          "end": 10.249
+        },
+        {
+          "text": "ho",
+          "start": 10.269,
+          "end": 10.329
+        },
+        {
+          "text": "detto",
+          "start": 10.389,
+          "end": 10.629
+        },
+        {
+          "text": "scegli",
+          "start": 10.849,
+          "end": 11.209
+        },
+        {
+          "text": "un",
+          "start": 11.249,
+          "end": 11.349
+        },
+        {
+          "text": "test,",
+          "start": 11.429,
+          "end": 11.789
+        }
+      ]
+    },
+    {
+      "start": 12.449,
+      "end": 13.909,
+      "text": "ho nascosto la parte più importante.",
+      "words": [
+        {
+          "text": "ho",
+          "start": 12.449,
+          "end": 12.529
+        },
+        {
+          "text": "nascosto",
+          "start": 12.549,
+          "end": 12.889
+        },
+        {
+          "text": "la",
+          "start": 12.929,
+          "end": 12.989
+        },
+        {
+          "text": "parte",
+          "start": 13.009,
+          "end": 13.209
+        },
+        {
+          "text": "più",
+          "start": 13.229,
+          "end": 13.309
+        },
+        {
+          "text": "importante.",
+          "start": 13.329,
+          "end": 13.909
+        }
+      ]
+    },
+    {
+      "start": 14.709,
+      "end": 18.149,
+      "text": "Casa, stato civile o reddito: chi mettere per primo?",
+      "words": [
+        {
+          "text": "Casa,",
+          "start": 14.709,
+          "end": 15.109
+        },
+        {
+          "text": "stato",
+          "start": 15.309,
+          "end": 15.549
+        },
+        {
+          "text": "civile",
+          "start": 15.609,
+          "end": 16.049
+        },
+        {
+          "text": "o",
+          "start": 16.309,
+          "end": 16.349
+        },
+        {
+          "text": "reddito:",
+          "start": 16.469,
+          "end": 16.889
+        },
+        {
+          "text": "chi",
+          "start": 17.389,
+          "end": 17.469
+        },
+        {
+          "text": "mettere",
+          "start": 17.509,
+          "end": 17.749
+        },
+        {
+          "text": "per",
+          "start": 17.789,
+          "end": 17.889
+        },
+        {
+          "text": "primo?",
+          "start": 17.929,
+          "end": 18.149
+        }
+      ]
+    },
+    {
+      "start": 18.889,
+      "end": 21.03,
+      "text": "Serve una misura di quanto un gruppo è mescolato.",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 18.889,
+          "end": 19.109
+        },
+        {
+          "text": "una",
+          "start": 19.17,
+          "end": 19.27
+        },
+        {
+          "text": "misura",
+          "start": 19.31,
+          "end": 19.69
+        },
+        {
+          "text": "di",
+          "start": 19.75,
+          "end": 19.81
+        },
+        {
+          "text": "quanto",
+          "start": 19.85,
+          "end": 20.13
+        },
+        {
+          "text": "un",
+          "start": 20.15,
+          "end": 20.21
+        },
+        {
+          "text": "gruppo",
+          "start": 20.23,
+          "end": 20.45
+        },
+        {
+          "text": "è",
+          "start": 20.49,
+          "end": 20.53
+        },
+        {
+          "text": "mescolato.",
+          "start": 20.55,
+          "end": 21.03
+        }
+      ]
+    },
+    {
+      "start": 21.91,
+      "end": 24.95,
+      "text": "La prossima lezione è tutta conti, e sono i conti dell'esame.",
+      "words": [
+        {
+          "text": "La",
+          "start": 21.91,
+          "end": 21.97
+        },
+        {
+          "text": "prossima",
+          "start": 21.99,
+          "end": 22.31
+        },
+        {
+          "text": "lezione",
+          "start": 22.33,
+          "end": 22.61
+        },
+        {
+          "text": "è",
+          "start": 22.65,
+          "end": 22.69
+        },
+        {
+          "text": "tutta",
+          "start": 22.75,
+          "end": 23.01
+        },
+        {
+          "text": "conti,",
+          "start": 23.07,
+          "end": 23.43
+        },
+        {
+          "text": "e",
+          "start": 23.75,
+          "end": 23.79
+        },
+        {
+          "text": "sono",
+          "start": 23.85,
+          "end": 24.01
+        },
+        {
+          "text": "i",
+          "start": 24.07,
+          "end": 24.11
+        },
+        {
+          "text": "conti",
+          "start": 24.15,
+          "end": 24.47
+        },
+        {
+          "text": "dell'esame.",
+          "start": 24.51,
+          "end": 24.95
+        }
+      ]
+    }
+  ]
+}

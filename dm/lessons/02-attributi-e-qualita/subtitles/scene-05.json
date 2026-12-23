@@ -1,0 +1,445 @@
+{
+  "duration": 35.501,
+  "segments": [
+    {
+      "start": 0.214,
+      "end": 1.694,
+      "text": "I quattro tipi sono una scala:",
+      "words": [
+        {
+          "text": "I",
+          "start": 0.214,
+          "end": 0.254
+        },
+        {
+          "text": "quattro",
+          "start": 0.294,
+          "end": 0.554
+        },
+        {
+          "text": "tipi",
+          "start": 0.594,
+          "end": 0.794
+        },
+        {
+          "text": "sono",
+          "start": 0.934,
+          "end": 1.114
+        },
+        {
+          "text": "una",
+          "start": 1.174,
+          "end": 1.294
+        },
+        {
+          "text": "scala:",
+          "start": 1.334,
+          "end": 1.694
+        }
+      ]
+    },
+    {
+      "start": 2.555,
+      "end": 6.795,
+      "text": "ogni gradino aggiunge un'operazione, e con lei nuove statistiche permesse.",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 2.555,
+          "end": 2.695
+        },
+        {
+          "text": "gradino",
+          "start": 2.735,
+          "end": 3.075
+        },
+        {
+          "text": "aggiunge",
+          "start": 3.195,
+          "end": 3.535
+        },
+        {
+          "text": "un'operazione,",
+          "start": 3.595,
+          "end": 4.335
+        },
+        {
+          "text": "e",
+          "start": 4.775,
+          "end": 4.815
+        },
+        {
+          "text": "con",
+          "start": 4.875,
+          "end": 4.995
+        },
+        {
+          "text": "lei",
+          "start": 5.035,
+          "end": 5.195
+        },
+        {
+          "text": "nuove",
+          "start": 5.375,
+          "end": 5.675
+        },
+        {
+          "text": "statistiche",
+          "start": 5.715,
+          "end": 6.255
+        },
+        {
+          "text": "permesse.",
+          "start": 6.295,
+          "end": 6.795
+        }
+      ]
+    },
+    {
+      "start": 7.676,
+      "end": 11.696,
+      "text": "L'esempio da citare sempre è la temperatura: Celsius intervallo,",
+      "words": [
+        {
+          "text": "L'esempio",
+          "start": 7.676,
+          "end": 8.096
+        },
+        {
+          "text": "da",
+          "start": 8.136,
+          "end": 8.196
+        },
+        {
+          "text": "citare",
+          "start": 8.236,
+          "end": 8.516
+        },
+        {
+          "text": "sempre",
+          "start": 8.556,
+          "end": 8.876
+        },
+        {
+          "text": "è",
+          "start": 8.996,
+          "end": 9.036
+        },
+        {
+          "text": "la",
+          "start": 9.096,
+          "end": 9.156
+        },
+        {
+          "text": "temperatura:",
+          "start": 9.196,
+          "end": 9.796
+        },
+        {
+          "text": "Celsius",
+          "start": 10.256,
+          "end": 10.756
+        },
+        {
+          "text": "intervallo,",
+          "start": 11.136,
+          "end": 11.696
+        }
+      ]
+    },
+    {
+      "start": 12.257,
+      "end": 13.537,
+      "text": "kelvin rapporto.",
+      "words": [
+        {
+          "text": "kelvin",
+          "start": 12.257,
+          "end": 12.677
+        },
+        {
+          "text": "rapporto.",
+          "start": 13.077,
+          "end": 13.537
+        }
+      ]
+    },
+    {
+      "start": 14.517,
+      "end": 17.898,
+      "text": "Nei binari asimmetrici ignori gli zeri in comune.",
+      "words": [
+        {
+          "text": "Nei",
+          "start": 14.517,
+          "end": 14.657
+        },
+        {
+          "text": "binari",
+          "start": 14.777,
+          "end": 15.117
+        },
+        {
+          "text": "asimmetrici",
+          "start": 15.197,
+          "end": 16.097
+        },
+        {
+          "text": "ignori",
+          "start": 16.477,
+          "end": 16.777
+        },
+        {
+          "text": "gli",
+          "start": 16.837,
+          "end": 16.977
+        },
+        {
+          "text": "zeri",
+          "start": 17.097,
+          "end": 17.358
+        },
+        {
+          "text": "in",
+          "start": 17.418,
+          "end": 17.478
+        },
+        {
+          "text": "comune.",
+          "start": 17.518,
+          "end": 17.898
+        }
+      ]
+    },
+    {
+      "start": 18.878,
+      "end": 21.618,
+      "text": "Sulla qualità, distingui bene sintattico e semantico.",
+      "words": [
+        {
+          "text": "Sulla",
+          "start": 18.878,
+          "end": 19.078
+        },
+        {
+          "text": "qualità,",
+          "start": 19.098,
+          "end": 19.398
+        },
+        {
+          "text": "distingui",
+          "start": 19.698,
+          "end": 20.058
+        },
+        {
+          "text": "bene",
+          "start": 20.098,
+          "end": 20.278
+        },
+        {
+          "text": "sintattico",
+          "start": 20.378,
+          "end": 20.938
+        },
+        {
+          "text": "e",
+          "start": 20.998,
+          "end": 21.038
+        },
+        {
+          "text": "semantico.",
+          "start": 21.078,
+          "end": 21.618
+        }
+      ]
+    },
+    {
+      "start": 22.359,
+      "end": 26.339,
+      "text": "E ricorda che i problemi peggiori sono quelli che non fanno scattare nessun errore:",
+      "words": [
+        {
+          "text": "E",
+          "start": 22.359,
+          "end": 22.399
+        },
+        {
+          "text": "ricorda",
+          "start": 22.419,
+          "end": 22.719
+        },
+        {
+          "text": "che",
+          "start": 22.759,
+          "end": 22.839
+        },
+        {
+          "text": "i",
+          "start": 22.879,
+          "end": 22.919
+        },
+        {
+          "text": "problemi",
+          "start": 22.939,
+          "end": 23.279
+        },
+        {
+          "text": "peggiori",
+          "start": 23.339,
+          "end": 23.839
+        },
+        {
+          "text": "sono",
+          "start": 24.079,
+          "end": 24.219
+        },
+        {
+          "text": "quelli",
+          "start": 24.239,
+          "end": 24.459
+        },
+        {
+          "text": "che",
+          "start": 24.499,
+          "end": 24.579
+        },
+        {
+          "text": "non",
+          "start": 24.639,
+          "end": 24.759
+        },
+        {
+          "text": "fanno",
+          "start": 24.799,
+          "end": 25.019
+        },
+        {
+          "text": "scattare",
+          "start": 25.059,
+          "end": 25.459
+        },
+        {
+          "text": "nessun",
+          "start": 25.559,
+          "end": 25.919
+        },
+        {
+          "text": "errore:",
+          "start": 25.979,
+          "end": 26.339
+        }
+      ]
+    },
+    {
+      "start": 27.019,
+      "end": 30.02,
+      "text": "dati mancanti in modo sistematico, e classi sbilanciate.",
+      "words": [
+        {
+          "text": "dati",
+          "start": 27.019,
+          "end": 27.219
+        },
+        {
+          "text": "mancanti",
+          "start": 27.259,
+          "end": 27.78
+        },
+        {
+          "text": "in",
+          "start": 27.82,
+          "end": 27.86
+        },
+        {
+          "text": "modo",
+          "start": 27.88,
+          "end": 28.04
+        },
+        {
+          "text": "sistematico,",
+          "start": 28.1,
+          "end": 28.74
+        },
+        {
+          "text": "e",
+          "start": 29.0,
+          "end": 29.04
+        },
+        {
+          "text": "classi",
+          "start": 29.1,
+          "end": 29.4
+        },
+        {
+          "text": "sbilanciate.",
+          "start": 29.44,
+          "end": 30.02
+        }
+      ]
+    },
+    {
+      "start": 31.14,
+      "end": 32.42,
+      "text": "Sappiamo cosa sono le colonne.",
+      "words": [
+        {
+          "text": "Sappiamo",
+          "start": 31.14,
+          "end": 31.44
+        },
+        {
+          "text": "cosa",
+          "start": 31.5,
+          "end": 31.66
+        },
+        {
+          "text": "sono",
+          "start": 31.7,
+          "end": 31.86
+        },
+        {
+          "text": "le",
+          "start": 31.92,
+          "end": 31.98
+        },
+        {
+          "text": "colonne.",
+          "start": 32.02,
+          "end": 32.42
+        }
+      ]
+    },
+    {
+      "start": 33.101,
+      "end": 35.001,
+      "text": "Ora guardiamo che valori contengono.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 33.101,
+          "end": 33.241
+        },
+        {
+          "text": "guardiamo",
+          "start": 33.441,
+          "end": 33.841
+        },
+        {
+          "text": "che",
+          "start": 33.921,
+          "end": 34.001
+        },
+        {
+          "text": "valori",
+          "start": 34.101,
+          "end": 34.361
+        },
+        {
+          "text": "contengono.",
+          "start": 34.421,
+          "end": 35.001
+        }
+      ]
+    }
+  ]
+}

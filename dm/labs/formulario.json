@@ -1,0 +1,267 @@
+[
+ [
+  "Varianza campionaria",
+  "\\(s^2=\\frac1{n-1}\\sum_i(x_i-\\bar x)^2\\)",
+  "la deviazione standard è la radice"
+ ],
+ [
+  "Bin di Sturges e Scott",
+  "\\(k=\\lceil\\log_2n+1\\rceil,\\quad h=\\frac{3.5\\,s}{\\sqrt[3]n}\\)",
+  "numero di bin, larghezza del bin"
+ ],
+ [
+  "Outlier del box plot",
+  "\\([\\,Q_1-1.5\\,IQR,\\;Q_3+1.5\\,IQR\\,]\\)",
+  "IQR = Q3 − Q1"
+ ],
+ [
+  "Pearson",
+  "\\(r=\\frac{\\sum_i(x_i-\\bar x)(y_i-\\bar y)}{(n-1)s_xs_y}\\)",
+  "solo relazioni lineari; Spearman: Pearson sui ranghi"
+ ],
+ [
+  "Min-max",
+  "\\(v'=\\frac{v-min}{max-min}(max'-min')+min'\\)",
+  "schiacciata dagli outlier"
+ ],
+ [
+  "Z-score",
+  "\\(v'=\\frac{v-\\bar x}s\\)",
+  "media 0, deviazione standard 1"
+ ],
+ [
+  "PCA",
+  "\\(V\\mathbf e=\\lambda\\mathbf e,\\quad\\text{quota}=\\frac{\\lambda_k}{\\sum_j\\lambda_j}\\)",
+  "V covarianza dei dati standardizzati"
+ ],
+ [
+  "Minkowski",
+  "\\(d=\\Big(\\sum_k|x_k-y_k|^r\\Big)^{1/r}\\)",
+  "r = 1 Manhattan, 2 euclidea, ∞ massimo"
+ ],
+ [
+  "SMC e Jaccard",
+  "\\(\\frac{M_{11}+M_{00}}{M},\\quad\\frac{M_{11}}{M_{01}+M_{10}+M_{11}}\\)",
+  "Jaccard ignora gli 0-0"
+ ],
+ [
+  "Coseno",
+  "\\(\\cos(\\mathbf x,\\mathbf y)=\\frac{\\mathbf x\\cdot\\mathbf y}{\\|\\mathbf x\\|\\|\\mathbf y\\|}\\)",
+  "ignora la lunghezza"
+ ],
+ [
+  "Entropia e informazione mutua",
+  "\\(H=-\\sum p\\log_2p,\\quad I=H(X)+H(Y)-H(X,Y)\\)",
+  "I ≤ log₂ min(n_X, n_Y)"
+ ],
+ [
+  "SSE",
+  "\\(\\sum_j\\sum_{x\\in C_j}d(x,m_j)^2\\)",
+  "K-means la abbassa a ogni passo; costo O(nKId)"
+ ],
+ [
+  "Silhouette",
+  "\\(s_i=\\frac{b_i-a_i}{\\max(a_i,b_i)}\\)",
+  "a: distanza media dal proprio cluster, b: dal più vicino"
+ ],
+ [
+  "Ward",
+  "\\(\\Delta SSE=\\frac{n_in_j}{n_i+n_j}\\|m_i-m_j\\|^2\\)",
+  "aumento di SSE se unisco i due cluster"
+ ],
+ [
+  "DBSCAN",
+  "\\(|N_{Eps}(p)|\\ge MinPts\\Rightarrow\\text{core}\\)",
+  "border: vicino a un core; altrimenti noise"
+ ],
+ [
+  "BIC di X-means",
+  "\\(\\hat l_j(D)-\\frac{p_j}2\\log R\\)",
+  "log-verosimiglianza meno la penalità"
+ ],
+ [
+  "EM, passo E",
+  "\\(P(G\\mid x)=\\frac{P(x\\mid G)\\pi_G}{\\sum_kP(x\\mid k)\\pi_k}\\)",
+  "poi M ristima π, μ, σ con questi pesi"
+ ],
+ [
+  "Coesione e separazione",
+  "\\(WSS+BSS=\\text{costante}\\)",
+  "BSS: somma di |C| (m − m_C)²"
+ ],
+ [
+  "Supporto e confidenza",
+  "\\(s=\\frac{\\sigma(X\\cup Y)}N,\\quad c=\\frac{\\sigma(X\\cup Y)}{\\sigma(X)}\\)",
+  "il denominatore è il lato sinistro"
+ ],
+ [
+  "Numero di regole",
+  "\\(3^d-2^{d+1}+1\\)",
+  "da un itemset di k: 2^k − 2"
+ ],
+ [
+  "Lift",
+  "\\(\\frac{c(X\\to Y)}{s(Y)}=\\frac{P(X,Y)}{P(X)P(Y)}\\)",
+  "1: indipendenti; simmetrico"
+ ],
+ [
+  "Sottosequenze",
+  "\\(\\binom nk\\)",
+  "k eventi scelti su n, in ordine"
+ ],
+ [
+  "Vincoli temporali",
+  "\\(n_g<\\text{gap}\\le x_g,\\quad\\text{span}\\le m_s\\)",
+  "con max-gap contano solo le sottosequenze contigue"
+ ],
+ [
+  "DTW",
+  "\\(\\gamma(i,j)=d(q_i,c_j)+\\min\\{\\gamma(i{-}1,j{-}1),\\gamma(i{-}1,j),\\gamma(i,j{-}1)\\}\\)",
+  "O(nm); la banda la riduce"
+ ],
+ [
+  "PAA",
+  "\\(\\bar x_i=\\frac Mn\\sum_{j\\in\\text{blocco }i}x_j\\)",
+  "SAX: soglie gaussiane, 3 lettere: ±0.43"
+ ],
+ [
+  "Matrix profile",
+  "\\(P_i=\\min_jd(T_i,T_j)\\)",
+  "minimi: motif; massimi: discord"
+ ],
+ [
+  "Grado medio e densità",
+  "\\(\\langle k\\rangle=\\frac{2L}N,\\quad\\frac{2L}{N(N-1)}\\)",
+  "rete non orientata"
+ ],
+ [
+  "Coefficiente di clustering",
+  "\\(C_i=\\frac{2e_i}{k_i(k_i-1)}\\)",
+  "archi fra i vicini su archi possibili"
+ ],
+ [
+  "Closeness e betweenness",
+  "\\(\\frac{N-1}{\\sum_jd_{ij}},\\quad\\sum_{s,t}\\frac{\\sigma_{st}(i)}{\\sigma_{st}}\\)",
+  "vicino a tutti; ponte"
+ ],
+ [
+  "Modularità",
+  "\\(Q=\\sum_c\\left[\\frac{L_c}L-\\left(\\frac{K_c}{2L}\\right)^2\\right]\\)",
+  "le K_c sommano a 2L"
+ ],
+ [
+  "Gower",
+  "\\(d(i,j)=\\frac{\\sum_kw_kd_{ijk}}{\\sum_kw_k}\\)",
+  "numerici: |Δ| / range; categorici: 0 o 1"
+ ],
+ [
+  "K-prototypes",
+  "\\(\\sum_{num}(x_j-q_j)^2+\\gamma\\sum_{cat}\\delta(x_j,q_j)\\)",
+  "medie per i numeri, mode per le categorie"
+ ],
+ [
+  "c-TF-IDF",
+  "\\(\\frac{n_{t,c}}{N_c}\\ln\\Big(1+\\frac A{f_t}\\Big)\\)",
+  "A: lunghezza media dei cluster"
+ ],
+ [
+  "Impurità",
+  "\\(G=1-\\sum p_i^2,\\quad H=-\\sum p_i\\log_2p_i,\\quad E=1-\\max p_i\\)",
+  "massimo con classi pari: 0.5, 1, 0.5"
+ ],
+ [
+  "Guadagno",
+  "\\(I(padre)-\\sum_i\\frac{n_i}nI(figlio_i)\\)",
+  "gain ratio: diviso −Σ (nᵢ/n) log₂ (nᵢ/n)"
+ ],
+ [
+  "Errore pessimistico",
+  "\\(err(T)+\\Omega\\frac k{N}\\)",
+  "k foglie; Ω = 0.5 o 1"
+ ],
+ [
+  "Precision, recall, F1",
+  "\\(\\frac{TP}{TP+FP},\\;\\frac{TP}{TP+FN},\\;\\frac{2TP}{2TP+FP+FN}\\)",
+  "attento a non scambiarle"
+ ],
+ [
+  "ROC",
+  "\\(TPR=\\frac{TP}{TP+FN},\\quad FPR=\\frac{FP}{FP+TN}\\)",
+  "AUC: 1 perfetto, 0.5 a caso"
+ ],
+ [
+  "Guadagno di FOIL",
+  "\\(p_1\\left(\\log_2\\frac{p_1}{p_1+n_1}-\\log_2\\frac{p_0}{p_0+n_0}\\right)\\)",
+  "per far crescere una regola"
+ ],
+ [
+  "Potatura di RIPPER",
+  "\\(v=\\frac{p-n}{p+n}\\)",
+  "sul prune set; togli condizioni finali se v sale"
+ ],
+ [
+  "kNN pesato",
+  "\\(w=\\frac1{d^2}\\)",
+  "prima normalizza gli attributi"
+ ],
+ [
+  "Voto di maggioranza",
+  "\\(\\sum_{k>n/2}\\binom nke^k(1-e)^{n-k}\\)",
+  "solo se indipendenti; aiuta se e &lt; 0.5"
+ ],
+ [
+  "AdaBoost",
+  "\\(\\alpha=\\frac12\\ln\\frac{1-\\varepsilon}\\varepsilon,\\quad w\\leftarrow\\frac wZe^{\\pm\\alpha}\\)",
+  "+ per gli sbagliati, − per i giusti"
+ ],
+ [
+  "Percettrone",
+  "\\(w\\leftarrow w+\\lambda(y-\\hat y)x\\)",
+  "converge solo se le classi sono separabili"
+ ],
+ [
+  "Backpropagation",
+  "\\(\\delta_{out}=(T-Z)Z(1-Z),\\quad\\delta_j=Z_j(1-Z_j)\\sum_k\\delta_kw_{jk}\\)",
+  "Δw_ij = λ δ_j Z_i"
+ ],
+ [
+  "SMOTE",
+  "\\(x+u\\,(x_{vicino}-x),\\quad u\\in[0,1]\\)",
+  "fra due punti della minoranza"
+ ],
+ [
+  "Shapelet",
+  "\\(d(T,S)=\\min_{S'\\in T_{|S|}}dist(S,S')\\)",
+  "poi la soglia con più information gain"
+ ],
+ [
+  "LOF",
+  "\\(\\frac1k\\sum_{o\\in kNN(p)}\\frac{lrd(o)}{lrd(p)}\\)",
+  "lrd: inverso della media di max{kdist(o), d(p,o)}"
+ ],
+ [
+  "k-anonymity",
+  "\\(P(\\text{collegamento})\\le\\frac1k\\)",
+  "l-diversity: almeno l valori sensibili per gruppo"
+ ],
+ [
+  "Differential privacy",
+  "\\(\\frac{P[M(D)=r]}{P[M(D')=r]}\\le e^\\varepsilon\\)",
+  "ε piccolo: più privacy"
+ ],
+ [
+  "Meccanismo di Laplace",
+  "\\(q(D)+Lap\\Big(\\frac{\\Delta q}\\varepsilon\\Big)\\)",
+  "conteggio: Δq = 1; varianza 2b²"
+ ],
+ [
+  "Fedeltà",
+  "\\(\\frac{\\#\\{x:\\,c(x)=b(x)\\}}{\\#\\{x\\}}\\)",
+  "accordo con la black box, non con la realtà"
+ ],
+ [
+  "Valore di Shapley",
+  "\\(\\varphi_i=\\sum_{S\\not\\ni i}\\frac{|S|!(n-|S|-1)!}{n!}\\,[v(S\\cup i)-v(S)]\\)",
+  "sommano a previsione − media"
+ ]
+]

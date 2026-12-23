@@ -1,0 +1,764 @@
+{
+  "duration": 55.644,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.88,
+      "text": "Si potrebbero cercare tutti i pattern e filtrare dopo,",
+      "words": [
+        {
+          "text": "Si",
+          "start": 0.04,
+          "end": 0.12
+        },
+        {
+          "text": "potrebbero",
+          "start": 0.18,
+          "end": 0.62
+        },
+        {
+          "text": "cercare",
+          "start": 0.66,
+          "end": 1.06
+        },
+        {
+          "text": "tutti",
+          "start": 1.14,
+          "end": 1.4
+        },
+        {
+          "text": "i",
+          "start": 1.44,
+          "end": 1.48
+        },
+        {
+          "text": "pattern",
+          "start": 1.52,
+          "end": 2.0
+        },
+        {
+          "text": "e",
+          "start": 2.06,
+          "end": 2.1
+        },
+        {
+          "text": "filtrare",
+          "start": 2.12,
+          "end": 2.6
+        },
+        {
+          "text": "dopo,",
+          "start": 2.64,
+          "end": 2.88
+        }
+      ]
+    },
+    {
+      "start": 3.18,
+      "end": 4.62,
+      "text": "ma i pattern sono miliardi.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 3.18,
+          "end": 3.24
+        },
+        {
+          "text": "i",
+          "start": 3.32,
+          "end": 3.36
+        },
+        {
+          "text": "pattern",
+          "start": 3.4,
+          "end": 3.76
+        },
+        {
+          "text": "sono",
+          "start": 3.86,
+          "end": 4.02
+        },
+        {
+          "text": "miliardi.",
+          "start": 4.08,
+          "end": 4.62
+        }
+      ]
+    },
+    {
+      "start": 5.14,
+      "end": 6.98,
+      "text": "Meglio filtrare durante GSP.",
+      "words": [
+        {
+          "text": "Meglio",
+          "start": 5.14,
+          "end": 5.48
+        },
+        {
+          "text": "filtrare",
+          "start": 5.54,
+          "end": 6.02
+        },
+        {
+          "text": "durante",
+          "start": 6.08,
+          "end": 6.42
+        },
+        {
+          "text": "GSP.",
+          "start": 6.52,
+          "end": 6.98
+        }
+      ]
+    },
+    {
+      "start": 7.741,
+      "end": 10.921,
+      "text": "La domanda è: la potatura Apriori vale ancora?",
+      "words": [
+        {
+          "text": "La",
+          "start": 7.741,
+          "end": 7.801
+        },
+        {
+          "text": "domanda",
+          "start": 7.841,
+          "end": 8.121
+        },
+        {
+          "text": "è:",
+          "start": 8.201,
+          "end": 8.241
+        },
+        {
+          "text": "la",
+          "start": 8.601,
+          "end": 8.661
+        },
+        {
+          "text": "potatura",
+          "start": 8.701,
+          "end": 9.101
+        },
+        {
+          "text": "Apriori",
+          "start": 9.341,
+          "end": 9.941
+        },
+        {
+          "text": "vale",
+          "start": 10.341,
+          "end": 10.541
+        },
+        {
+          "text": "ancora?",
+          "start": 10.581,
+          "end": 10.921
+        }
+      ]
+    },
+    {
+      "start": 11.521,
+      "end": 15.121,
+      "text": "Cioè, se il pattern lungo è valido, lo sono anche i suoi pezzi?",
+      "words": [
+        {
+          "text": "Cioè,",
+          "start": 11.521,
+          "end": 11.701
+        },
+        {
+          "text": "se",
+          "start": 12.121,
+          "end": 12.201
+        },
+        {
+          "text": "il",
+          "start": 12.261,
+          "end": 12.321
+        },
+        {
+          "text": "pattern",
+          "start": 12.381,
+          "end": 12.741
+        },
+        {
+          "text": "lungo",
+          "start": 12.821,
+          "end": 13.121
+        },
+        {
+          "text": "è",
+          "start": 13.201,
+          "end": 13.241
+        },
+        {
+          "text": "valido,",
+          "start": 13.301,
+          "end": 13.721
+        },
+        {
+          "text": "lo",
+          "start": 14.141,
+          "end": 14.201
+        },
+        {
+          "text": "sono",
+          "start": 14.261,
+          "end": 14.421
+        },
+        {
+          "text": "anche",
+          "start": 14.481,
+          "end": 14.641
+        },
+        {
+          "text": "i",
+          "start": 14.661,
+          "end": 14.701
+        },
+        {
+          "text": "suoi",
+          "start": 14.681,
+          "end": 14.801
+        },
+        {
+          "text": "pezzi?",
+          "start": 14.821,
+          "end": 15.121
+        }
+      ]
+    },
+    {
+      "start": 16.121,
+      "end": 20.721,
+      "text": "Max-span: se tolgo un elemento, la storia dura uguale o meno.",
+      "words": [
+        {
+          "text": "Max-span:",
+          "start": 16.121,
+          "end": 16.601
+        },
+        {
+          "text": "se",
+          "start": 17.281,
+          "end": 17.361
+        },
+        {
+          "text": "tolgo",
+          "start": 17.421,
+          "end": 17.741
+        },
+        {
+          "text": "un",
+          "start": 17.921,
+          "end": 18.021
+        },
+        {
+          "text": "elemento,",
+          "start": 18.081,
+          "end": 18.601
+        },
+        {
+          "text": "la",
+          "start": 19.061,
+          "end": 19.121
+        },
+        {
+          "text": "storia",
+          "start": 19.181,
+          "end": 19.461
+        },
+        {
+          "text": "dura",
+          "start": 19.521,
+          "end": 19.681
+        },
+        {
+          "text": "uguale",
+          "start": 19.741,
+          "end": 20.161
+        },
+        {
+          "text": "o",
+          "start": 20.341,
+          "end": 20.381
+        },
+        {
+          "text": "meno.",
+          "start": 20.461,
+          "end": 20.721
+        }
+      ]
+    },
+    {
+      "start": 21.321,
+      "end": 21.541,
+      "text": "Vale.",
+      "words": [
+        {
+          "text": "Vale.",
+          "start": 21.321,
+          "end": 21.541
+        }
+      ]
+    },
+    {
+      "start": 22.581,
+      "end": 27.322,
+      "text": "Min-gap: se tolgo un elemento in mezzo, gli altri due diventano più distanti.",
+      "words": [
+        {
+          "text": "Min-gap:",
+          "start": 22.581,
+          "end": 23.062
+        },
+        {
+          "text": "se",
+          "start": 23.702,
+          "end": 23.782
+        },
+        {
+          "text": "tolgo",
+          "start": 23.862,
+          "end": 24.122
+        },
+        {
+          "text": "un",
+          "start": 24.182,
+          "end": 24.242
+        },
+        {
+          "text": "elemento",
+          "start": 24.282,
+          "end": 24.642
+        },
+        {
+          "text": "in",
+          "start": 24.682,
+          "end": 24.742
+        },
+        {
+          "text": "mezzo,",
+          "start": 24.822,
+          "end": 25.182
+        },
+        {
+          "text": "gli",
+          "start": 25.542,
+          "end": 25.642
+        },
+        {
+          "text": "altri",
+          "start": 25.682,
+          "end": 25.902
+        },
+        {
+          "text": "due",
+          "start": 25.982,
+          "end": 26.122
+        },
+        {
+          "text": "diventano",
+          "start": 26.162,
+          "end": 26.582
+        },
+        {
+          "text": "più",
+          "start": 26.642,
+          "end": 26.742
+        },
+        {
+          "text": "distanti.",
+          "start": 26.822,
+          "end": 27.322
+        }
+      ]
+    },
+    {
+      "start": 27.762,
+      "end": 28.322,
+      "text": "Meglio ancora.",
+      "words": [
+        {
+          "text": "Meglio",
+          "start": 27.762,
+          "end": 27.982
+        },
+        {
+          "text": "ancora.",
+          "start": 28.002,
+          "end": 28.322
+        }
+      ]
+    },
+    {
+      "start": 28.802,
+      "end": 29.022,
+      "text": "Vale.",
+      "words": [
+        {
+          "text": "Vale.",
+          "start": 28.802,
+          "end": 29.022
+        }
+      ]
+    },
+    {
+      "start": 30.002,
+      "end": 34.162,
+      "text": "Max-gap: quella stessa distanza che cresce adesso è un problema.",
+      "words": [
+        {
+          "text": "Max-gap:",
+          "start": 30.002,
+          "end": 30.642
+        },
+        {
+          "text": "quella",
+          "start": 31.162,
+          "end": 31.382
+        },
+        {
+          "text": "stessa",
+          "start": 31.442,
+          "end": 31.782
+        },
+        {
+          "text": "distanza",
+          "start": 31.822,
+          "end": 32.222
+        },
+        {
+          "text": "che",
+          "start": 32.282,
+          "end": 32.362
+        },
+        {
+          "text": "cresce",
+          "start": 32.442,
+          "end": 32.882
+        },
+        {
+          "text": "adesso",
+          "start": 33.282,
+          "end": 33.562
+        },
+        {
+          "text": "è",
+          "start": 33.622,
+          "end": 33.662
+        },
+        {
+          "text": "un",
+          "start": 33.682,
+          "end": 33.742
+        },
+        {
+          "text": "problema.",
+          "start": 33.762,
+          "end": 34.162
+        }
+      ]
+    },
+    {
+      "start": 35.182,
+      "end": 40.283,
+      "text": "Guarda l'esempio: A, poi B C, poi D, con gap uno e tre.",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 35.182,
+          "end": 35.402
+        },
+        {
+          "text": "l'esempio:",
+          "start": 35.442,
+          "end": 35.782
+        },
+        {
+          "text": "A,",
+          "start": 36.222,
+          "end": 36.262
+        },
+        {
+          "text": "poi",
+          "start": 36.602,
+          "end": 36.822
+        },
+        {
+          "text": "B",
+          "start": 37.102,
+          "end": 37.142
+        },
+        {
+          "text": "C,",
+          "start": 37.322,
+          "end": 37.362
+        },
+        {
+          "text": "poi",
+          "start": 37.782,
+          "end": 37.982
+        },
+        {
+          "text": "D,",
+          "start": 38.163,
+          "end": 38.203
+        },
+        {
+          "text": "con",
+          "start": 38.623,
+          "end": 38.843
+        },
+        {
+          "text": "gap",
+          "start": 39.083,
+          "end": 39.283
+        },
+        {
+          "text": "uno",
+          "start": 39.563,
+          "end": 39.783
+        },
+        {
+          "text": "e",
+          "start": 40.003,
+          "end": 40.043
+        },
+        {
+          "text": "tre.",
+          "start": 40.143,
+          "end": 40.283
+        }
+      ]
+    },
+    {
+      "start": 40.843,
+      "end": 41.983,
+      "text": "Va bene, il massimo è tre.",
+      "words": [
+        {
+          "text": "Va",
+          "start": 40.843,
+          "end": 40.903
+        },
+        {
+          "text": "bene,",
+          "start": 40.963,
+          "end": 41.183
+        },
+        {
+          "text": "il",
+          "start": 41.403,
+          "end": 41.483
+        },
+        {
+          "text": "massimo",
+          "start": 41.523,
+          "end": 41.783
+        },
+        {
+          "text": "è",
+          "start": 41.823,
+          "end": 41.863
+        },
+        {
+          "text": "tre.",
+          "start": 41.883,
+          "end": 41.983
+        }
+      ]
+    },
+    {
+      "start": 42.603,
+      "end": 46.703,
+      "text": "Togli l'elemento centrale, e fra A e D ci sono quattro unità.",
+      "words": [
+        {
+          "text": "Togli",
+          "start": 42.603,
+          "end": 42.863
+        },
+        {
+          "text": "l'elemento",
+          "start": 42.903,
+          "end": 43.303
+        },
+        {
+          "text": "centrale,",
+          "start": 43.343,
+          "end": 43.883
+        },
+        {
+          "text": "e",
+          "start": 44.243,
+          "end": 44.283
+        },
+        {
+          "text": "fra",
+          "start": 44.403,
+          "end": 44.523
+        },
+        {
+          "text": "A",
+          "start": 44.683,
+          "end": 44.723
+        },
+        {
+          "text": "e",
+          "start": 44.843,
+          "end": 44.883
+        },
+        {
+          "text": "D",
+          "start": 44.983,
+          "end": 45.023
+        },
+        {
+          "text": "ci",
+          "start": 45.403,
+          "end": 45.483
+        },
+        {
+          "text": "sono",
+          "start": 45.543,
+          "end": 45.723
+        },
+        {
+          "text": "quattro",
+          "start": 45.823,
+          "end": 46.303
+        },
+        {
+          "text": "unità.",
+          "start": 46.383,
+          "end": 46.703
+        }
+      ]
+    },
+    {
+      "start": 47.343,
+      "end": 49.543,
+      "text": "Il pattern lungo è valido, il corto no.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 47.343,
+          "end": 47.423
+        },
+        {
+          "text": "pattern",
+          "start": 47.483,
+          "end": 47.783
+        },
+        {
+          "text": "lungo",
+          "start": 47.843,
+          "end": 48.063
+        },
+        {
+          "text": "è",
+          "start": 48.103,
+          "end": 48.143
+        },
+        {
+          "text": "valido,",
+          "start": 48.223,
+          "end": 48.603
+        },
+        {
+          "text": "il",
+          "start": 48.843,
+          "end": 48.923
+        },
+        {
+          "text": "corto",
+          "start": 49.023,
+          "end": 49.383
+        },
+        {
+          "text": "no.",
+          "start": 49.463,
+          "end": 49.543
+        }
+      ]
+    },
+    {
+      "start": 50.203,
+      "end": 51.743,
+      "text": "L'antimonotonia è rotta.",
+      "words": [
+        {
+          "text": "L'antimonotonia",
+          "start": 50.203,
+          "end": 51.043
+        },
+        {
+          "text": "è",
+          "start": 51.223,
+          "end": 51.263
+        },
+        {
+          "text": "rotta.",
+          "start": 51.423,
+          "end": 51.743
+        }
+      ]
+    },
+    {
+      "start": 52.203,
+      "end": 55.144,
+      "text": "Questa è la domanda d'esame per eccellenza sulle sequenze.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 52.203,
+          "end": 52.563
+        },
+        {
+          "text": "è",
+          "start": 52.763,
+          "end": 52.803
+        },
+        {
+          "text": "la",
+          "start": 52.843,
+          "end": 52.903
+        },
+        {
+          "text": "domanda",
+          "start": 52.923,
+          "end": 53.203
+        },
+        {
+          "text": "d'esame",
+          "start": 53.243,
+          "end": 53.544
+        },
+        {
+          "text": "per",
+          "start": 53.604,
+          "end": 53.744
+        },
+        {
+          "text": "eccellenza",
+          "start": 53.784,
+          "end": 54.384
+        },
+        {
+          "text": "sulle",
+          "start": 54.444,
+          "end": 54.624
+        },
+        {
+          "text": "sequenze.",
+          "start": 54.664,
+          "end": 55.144
+        }
+      ]
+    }
+  ]
+}

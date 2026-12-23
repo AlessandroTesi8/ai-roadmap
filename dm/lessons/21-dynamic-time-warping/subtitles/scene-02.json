@@ -1,0 +1,722 @@
+{
+  "duration": 54.12,
+  "segments": [
+    {
+      "start": 0.977,
+      "end": 3.597,
+      "text": "Metti una serie sulle righe e l'altra sulle colonne.",
+      "words": [
+        {
+          "text": "Metti",
+          "start": 0.977,
+          "end": 1.217
+        },
+        {
+          "text": "una",
+          "start": 1.277,
+          "end": 1.377
+        },
+        {
+          "text": "serie",
+          "start": 1.437,
+          "end": 1.677
+        },
+        {
+          "text": "sulle",
+          "start": 1.737,
+          "end": 1.937
+        },
+        {
+          "text": "righe",
+          "start": 1.997,
+          "end": 2.197
+        },
+        {
+          "text": "e",
+          "start": 2.517,
+          "end": 2.557
+        },
+        {
+          "text": "l'altra",
+          "start": 2.637,
+          "end": 2.917
+        },
+        {
+          "text": "sulle",
+          "start": 2.977,
+          "end": 3.177
+        },
+        {
+          "text": "colonne.",
+          "start": 3.217,
+          "end": 3.597
+        }
+      ]
+    },
+    {
+      "start": 4.417,
+      "end": 6.757,
+      "text": "Ogni cella accoppia un punto con un punto.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 4.417,
+          "end": 4.637
+        },
+        {
+          "text": "cella",
+          "start": 4.717,
+          "end": 5.117
+        },
+        {
+          "text": "accoppia",
+          "start": 5.337,
+          "end": 5.677
+        },
+        {
+          "text": "un",
+          "start": 5.797,
+          "end": 5.877
+        },
+        {
+          "text": "punto",
+          "start": 5.917,
+          "end": 6.177
+        },
+        {
+          "text": "con",
+          "start": 6.217,
+          "end": 6.317
+        },
+        {
+          "text": "un",
+          "start": 6.357,
+          "end": 6.417
+        },
+        {
+          "text": "punto.",
+          "start": 6.457,
+          "end": 6.757
+        }
+      ]
+    },
+    {
+      "start": 7.777,
+      "end": 12.918,
+      "text": "Un allineamento è un percorso, dall'inizio di entrambe alla fine di entrambe,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 7.777,
+          "end": 7.877
+        },
+        {
+          "text": "allineamento",
+          "start": 7.917,
+          "end": 8.577
+        },
+        {
+          "text": "è",
+          "start": 8.777,
+          "end": 8.817
+        },
+        {
+          "text": "un",
+          "start": 8.857,
+          "end": 8.937
+        },
+        {
+          "text": "percorso,",
+          "start": 8.977,
+          "end": 9.658
+        },
+        {
+          "text": "dall'inizio",
+          "start": 10.158,
+          "end": 10.698
+        },
+        {
+          "text": "di",
+          "start": 10.778,
+          "end": 10.838
+        },
+        {
+          "text": "entrambe",
+          "start": 10.898,
+          "end": 11.438
+        },
+        {
+          "text": "alla",
+          "start": 11.638,
+          "end": 11.878
+        },
+        {
+          "text": "fine",
+          "start": 11.958,
+          "end": 12.218
+        },
+        {
+          "text": "di",
+          "start": 12.278,
+          "end": 12.338
+        },
+        {
+          "text": "entrambe,",
+          "start": 12.418,
+          "end": 12.918
+        }
+      ]
+    },
+    {
+      "start": 13.578,
+      "end": 16.538,
+      "text": "e a ogni passo avanza la prima, la seconda,",
+      "words": [
+        {
+          "text": "e",
+          "start": 13.578,
+          "end": 13.618
+        },
+        {
+          "text": "a",
+          "start": 13.658,
+          "end": 13.698
+        },
+        {
+          "text": "ogni",
+          "start": 13.718,
+          "end": 13.898
+        },
+        {
+          "text": "passo",
+          "start": 13.978,
+          "end": 14.358
+        },
+        {
+          "text": "avanza",
+          "start": 14.618,
+          "end": 14.978
+        },
+        {
+          "text": "la",
+          "start": 15.098,
+          "end": 15.158
+        },
+        {
+          "text": "prima,",
+          "start": 15.178,
+          "end": 15.478
+        },
+        {
+          "text": "la",
+          "start": 15.958,
+          "end": 16.018
+        },
+        {
+          "text": "seconda,",
+          "start": 16.098,
+          "end": 16.538
+        }
+      ]
+    },
+    {
+      "start": 17.098,
+      "end": 17.658,
+      "text": "o tutte e due.",
+      "words": [
+        {
+          "text": "o",
+          "start": 17.098,
+          "end": 17.138
+        },
+        {
+          "text": "tutte",
+          "start": 17.198,
+          "end": 17.418
+        },
+        {
+          "text": "e",
+          "start": 17.438,
+          "end": 17.478
+        },
+        {
+          "text": "due.",
+          "start": 17.478,
+          "end": 17.658
+        }
+      ]
+    },
+    {
+      "start": 18.698,
+      "end": 22.378,
+      "text": "Fra i tantissimi percorsi, vogliamo il più economico.",
+      "words": [
+        {
+          "text": "Fra",
+          "start": 18.698,
+          "end": 18.818
+        },
+        {
+          "text": "i",
+          "start": 18.918,
+          "end": 18.958
+        },
+        {
+          "text": "tantissimi",
+          "start": 19.018,
+          "end": 19.778
+        },
+        {
+          "text": "percorsi,",
+          "start": 19.838,
+          "end": 20.518
+        },
+        {
+          "text": "vogliamo",
+          "start": 20.978,
+          "end": 21.338
+        },
+        {
+          "text": "il",
+          "start": 21.418,
+          "end": 21.498
+        },
+        {
+          "text": "più",
+          "start": 21.598,
+          "end": 21.738
+        },
+        {
+          "text": "economico.",
+          "start": 21.838,
+          "end": 22.378
+        }
+      ]
+    },
+    {
+      "start": 23.338,
+      "end": 25.579,
+      "text": "E qui arriva la programmazione dinamica.",
+      "words": [
+        {
+          "text": "E",
+          "start": 23.338,
+          "end": 23.378
+        },
+        {
+          "text": "qui",
+          "start": 23.518,
+          "end": 23.678
+        },
+        {
+          "text": "arriva",
+          "start": 24.018,
+          "end": 24.318
+        },
+        {
+          "text": "la",
+          "start": 24.378,
+          "end": 24.438
+        },
+        {
+          "text": "programmazione",
+          "start": 24.458,
+          "end": 25.079
+        },
+        {
+          "text": "dinamica.",
+          "start": 25.119,
+          "end": 25.579
+        }
+      ]
+    },
+    {
+      "start": 26.619,
+      "end": 27.719,
+      "text": "Per arrivare in una cella,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 26.619,
+          "end": 26.739
+        },
+        {
+          "text": "arrivare",
+          "start": 26.759,
+          "end": 27.059
+        },
+        {
+          "text": "in",
+          "start": 27.099,
+          "end": 27.139
+        },
+        {
+          "text": "una",
+          "start": 27.179,
+          "end": 27.299
+        },
+        {
+          "text": "cella,",
+          "start": 27.359,
+          "end": 27.719
+        }
+      ]
+    },
+    {
+      "start": 28.279,
+      "end": 30.959,
+      "text": "dovevi per forza passare da una delle tre vicine:",
+      "words": [
+        {
+          "text": "dovevi",
+          "start": 28.279,
+          "end": 28.539
+        },
+        {
+          "text": "per",
+          "start": 28.639,
+          "end": 28.779
+        },
+        {
+          "text": "forza",
+          "start": 28.859,
+          "end": 29.199
+        },
+        {
+          "text": "passare",
+          "start": 29.259,
+          "end": 29.639
+        },
+        {
+          "text": "da",
+          "start": 29.719,
+          "end": 29.779
+        },
+        {
+          "text": "una",
+          "start": 29.919,
+          "end": 30.099
+        },
+        {
+          "text": "delle",
+          "start": 30.139,
+          "end": 30.339
+        },
+        {
+          "text": "tre",
+          "start": 30.379,
+          "end": 30.479
+        },
+        {
+          "text": "vicine:",
+          "start": 30.539,
+          "end": 30.959
+        }
+      ]
+    },
+    {
+      "start": 31.479,
+      "end": 33.679,
+      "text": "diagonale, sopra, a sinistra.",
+      "words": [
+        {
+          "text": "diagonale,",
+          "start": 31.479,
+          "end": 31.939
+        },
+        {
+          "text": "sopra,",
+          "start": 32.479,
+          "end": 32.719
+        },
+        {
+          "text": "a",
+          "start": 33.179,
+          "end": 33.219
+        },
+        {
+          "text": "sinistra.",
+          "start": 33.279,
+          "end": 33.679
+        }
+      ]
+    },
+    {
+      "start": 34.499,
+      "end": 37.179,
+      "text": "Prendi la più economica, e aggiungi il costo della cella.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 34.499,
+          "end": 34.779
+        },
+        {
+          "text": "la",
+          "start": 34.839,
+          "end": 34.899
+        },
+        {
+          "text": "più",
+          "start": 34.939,
+          "end": 35.019
+        },
+        {
+          "text": "economica,",
+          "start": 35.079,
+          "end": 35.539
+        },
+        {
+          "text": "e",
+          "start": 35.799,
+          "end": 35.839
+        },
+        {
+          "text": "aggiungi",
+          "start": 35.879,
+          "end": 36.279
+        },
+        {
+          "text": "il",
+          "start": 36.319,
+          "end": 36.379
+        },
+        {
+          "text": "costo",
+          "start": 36.399,
+          "end": 36.639
+        },
+        {
+          "text": "della",
+          "start": 36.679,
+          "end": 36.859
+        },
+        {
+          "text": "cella.",
+          "start": 36.899,
+          "end": 37.179
+        }
+      ]
+    },
+    {
+      "start": 38.519,
+      "end": 42.14,
+      "text": "Quindi: prima le distanze fra tutte le coppie di punti.",
+      "words": [
+        {
+          "text": "Quindi:",
+          "start": 38.519,
+          "end": 38.819
+        },
+        {
+          "text": "prima",
+          "start": 39.579,
+          "end": 39.859
+        },
+        {
+          "text": "le",
+          "start": 40.119,
+          "end": 40.199
+        },
+        {
+          "text": "distanze",
+          "start": 40.239,
+          "end": 40.66
+        },
+        {
+          "text": "fra",
+          "start": 40.76,
+          "end": 40.88
+        },
+        {
+          "text": "tutte",
+          "start": 41.02,
+          "end": 41.32
+        },
+        {
+          "text": "le",
+          "start": 41.36,
+          "end": 41.42
+        },
+        {
+          "text": "coppie",
+          "start": 41.46,
+          "end": 41.68
+        },
+        {
+          "text": "di",
+          "start": 41.72,
+          "end": 41.78
+        },
+        {
+          "text": "punti.",
+          "start": 41.82,
+          "end": 42.14
+        }
+      ]
+    },
+    {
+      "start": 43.04,
+      "end": 45.66,
+      "text": "Poi i costi cumulati, una cella alla volta.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 43.04,
+          "end": 43.26
+        },
+        {
+          "text": "i",
+          "start": 43.52,
+          "end": 43.56
+        },
+        {
+          "text": "costi",
+          "start": 43.62,
+          "end": 43.94
+        },
+        {
+          "text": "cumulati,",
+          "start": 44.04,
+          "end": 44.62
+        },
+        {
+          "text": "una",
+          "start": 44.84,
+          "end": 44.96
+        },
+        {
+          "text": "cella",
+          "start": 45.0,
+          "end": 45.2
+        },
+        {
+          "text": "alla",
+          "start": 45.22,
+          "end": 45.34
+        },
+        {
+          "text": "volta.",
+          "start": 45.36,
+          "end": 45.66
+        }
+      ]
+    },
+    {
+      "start": 46.68,
+      "end": 49.8,
+      "text": "Prima riga e prima colonna hanno una sola strada possibile:",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 46.68,
+          "end": 46.96
+        },
+        {
+          "text": "riga",
+          "start": 47.02,
+          "end": 47.28
+        },
+        {
+          "text": "e",
+          "start": 47.46,
+          "end": 47.5
+        },
+        {
+          "text": "prima",
+          "start": 47.54,
+          "end": 47.74
+        },
+        {
+          "text": "colonna",
+          "start": 47.78,
+          "end": 48.16
+        },
+        {
+          "text": "hanno",
+          "start": 48.4,
+          "end": 48.6
+        },
+        {
+          "text": "una",
+          "start": 48.66,
+          "end": 48.76
+        },
+        {
+          "text": "sola",
+          "start": 48.82,
+          "end": 49.0
+        },
+        {
+          "text": "strada",
+          "start": 49.04,
+          "end": 49.3
+        },
+        {
+          "text": "possibile:",
+          "start": 49.32,
+          "end": 49.8
+        }
+      ]
+    },
+    {
+      "start": 50.12,
+      "end": 50.94,
+      "text": "si sommano e basta.",
+      "words": [
+        {
+          "text": "si",
+          "start": 50.12,
+          "end": 50.18
+        },
+        {
+          "text": "sommano",
+          "start": 50.24,
+          "end": 50.52
+        },
+        {
+          "text": "e",
+          "start": 50.56,
+          "end": 50.6
+        },
+        {
+          "text": "basta.",
+          "start": 50.62,
+          "end": 50.94
+        }
+      ]
+    },
+    {
+      "start": 51.78,
+      "end": 53.62,
+      "text": "L'ultima cella è la distanza.",
+      "words": [
+        {
+          "text": "L'ultima",
+          "start": 51.78,
+          "end": 52.14
+        },
+        {
+          "text": "cella",
+          "start": 52.2,
+          "end": 52.48
+        },
+        {
+          "text": "è",
+          "start": 53.04,
+          "end": 53.08
+        },
+        {
+          "text": "la",
+          "start": 53.12,
+          "end": 53.16
+        },
+        {
+          "text": "distanza.",
+          "start": 53.2,
+          "end": 53.62
+        }
+      ]
+    }
+  ]
+}

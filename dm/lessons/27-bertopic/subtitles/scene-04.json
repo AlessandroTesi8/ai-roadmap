@@ -1,0 +1,695 @@
+{
+  "duration": 44.908,
+  "segments": [
+    {
+      "start": 0.242,
+      "end": 3.782,
+      "text": "Come si decide se tenere il gruppo grande o i due piccoli in cui si",
+      "words": [
+        {
+          "text": "Come",
+          "start": 0.242,
+          "end": 0.402
+        },
+        {
+          "text": "si",
+          "start": 0.442,
+          "end": 0.522
+        },
+        {
+          "text": "decide",
+          "start": 0.562,
+          "end": 0.942
+        },
+        {
+          "text": "se",
+          "start": 1.102,
+          "end": 1.182
+        },
+        {
+          "text": "tenere",
+          "start": 1.222,
+          "end": 1.482
+        },
+        {
+          "text": "il",
+          "start": 1.522,
+          "end": 1.582
+        },
+        {
+          "text": "gruppo",
+          "start": 1.642,
+          "end": 1.962
+        },
+        {
+          "text": "grande",
+          "start": 2.022,
+          "end": 2.502
+        },
+        {
+          "text": "o",
+          "start": 2.742,
+          "end": 2.782
+        },
+        {
+          "text": "i",
+          "start": 2.862,
+          "end": 2.902
+        },
+        {
+          "text": "due",
+          "start": 2.922,
+          "end": 3.062
+        },
+        {
+          "text": "piccoli",
+          "start": 3.102,
+          "end": 3.422
+        },
+        {
+          "text": "in",
+          "start": 3.482,
+          "end": 3.5220000000000002
+        },
+        {
+          "text": "cui",
+          "start": 3.562,
+          "end": 3.682
+        },
+        {
+          "text": "si",
+          "start": 3.702,
+          "end": 3.782
+        }
+      ]
+    },
+    {
+      "start": 3.822,
+      "end": 4.122,
+      "text": "divide?",
+      "words": [
+        {
+          "text": "divide?",
+          "start": 3.822,
+          "end": 4.122
+        }
+      ]
+    },
+    {
+      "start": 5.222,
+      "end": 9.523,
+      "text": "Con la stabilità: per ogni punto, quanto a lungo è rimasto nel ramo,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 5.222,
+          "end": 5.362
+        },
+        {
+          "text": "la",
+          "start": 5.402,
+          "end": 5.462
+        },
+        {
+          "text": "stabilità:",
+          "start": 5.522,
+          "end": 6.023
+        },
+        {
+          "text": "per",
+          "start": 6.923,
+          "end": 7.043
+        },
+        {
+          "text": "ogni",
+          "start": 7.063,
+          "end": 7.223
+        },
+        {
+          "text": "punto,",
+          "start": 7.263,
+          "end": 7.563
+        },
+        {
+          "text": "quanto",
+          "start": 7.763,
+          "end": 8.123
+        },
+        {
+          "text": "a",
+          "start": 8.163,
+          "end": 8.203
+        },
+        {
+          "text": "lungo",
+          "start": 8.283,
+          "end": 8.543
+        },
+        {
+          "text": "è",
+          "start": 8.583,
+          "end": 8.623
+        },
+        {
+          "text": "rimasto",
+          "start": 8.683,
+          "end": 9.043
+        },
+        {
+          "text": "nel",
+          "start": 9.103,
+          "end": 9.223
+        },
+        {
+          "text": "ramo,",
+          "start": 9.283,
+          "end": 9.523
+        }
+      ]
+    },
+    {
+      "start": 10.043,
+      "end": 10.483,
+      "text": "e si somma.",
+      "words": [
+        {
+          "text": "e",
+          "start": 10.043,
+          "end": 10.083
+        },
+        {
+          "text": "si",
+          "start": 10.103,
+          "end": 10.163
+        },
+        {
+          "text": "somma.",
+          "start": 10.223,
+          "end": 10.483
+        }
+      ]
+    },
+    {
+      "start": 11.243,
+      "end": 14.724,
+      "text": "Lambda è l'inverso del raggio: cresce mentre si stringe.",
+      "words": [
+        {
+          "text": "Lambda",
+          "start": 11.243,
+          "end": 11.543
+        },
+        {
+          "text": "è",
+          "start": 11.723,
+          "end": 11.763
+        },
+        {
+          "text": "l'inverso",
+          "start": 11.883,
+          "end": 12.363
+        },
+        {
+          "text": "del",
+          "start": 12.403,
+          "end": 12.523
+        },
+        {
+          "text": "raggio:",
+          "start": 12.563,
+          "end": 12.903
+        },
+        {
+          "text": "cresce",
+          "start": 13.264,
+          "end": 13.704
+        },
+        {
+          "text": "mentre",
+          "start": 13.884,
+          "end": 14.164
+        },
+        {
+          "text": "si",
+          "start": 14.204,
+          "end": 14.284
+        },
+        {
+          "text": "stringe.",
+          "start": 14.344,
+          "end": 14.724
+        }
+      ]
+    },
+    {
+      "start": 15.664,
+      "end": 16.544,
+      "text": "L'esempio delle slide.",
+      "words": [
+        {
+          "text": "L'esempio",
+          "start": 15.664,
+          "end": 15.984
+        },
+        {
+          "text": "delle",
+          "start": 16.004,
+          "end": 16.164
+        },
+        {
+          "text": "slide.",
+          "start": 16.204,
+          "end": 16.544
+        }
+      ]
+    },
+    {
+      "start": 17.284,
+      "end": 20.184,
+      "text": "Il ramo C nasce a lambda due, con sei punti.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 17.284,
+          "end": 17.364
+        },
+        {
+          "text": "ramo",
+          "start": 17.404,
+          "end": 17.564
+        },
+        {
+          "text": "C",
+          "start": 17.644,
+          "end": 17.684
+        },
+        {
+          "text": "nasce",
+          "start": 18.004,
+          "end": 18.304
+        },
+        {
+          "text": "a",
+          "start": 18.344,
+          "end": 18.384
+        },
+        {
+          "text": "lambda",
+          "start": 18.424,
+          "end": 18.684
+        },
+        {
+          "text": "due,",
+          "start": 18.764,
+          "end": 18.984
+        },
+        {
+          "text": "con",
+          "start": 19.284,
+          "end": 19.444
+        },
+        {
+          "text": "sei",
+          "start": 19.584,
+          "end": 19.744
+        },
+        {
+          "text": "punti.",
+          "start": 19.824,
+          "end": 20.184
+        }
+      ]
+    },
+    {
+      "start": 20.685,
+      "end": 23.625,
+      "text": "Due se ne vanno a tre, gli altri quattro restano fino a cinque.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 20.685,
+          "end": 20.845
+        },
+        {
+          "text": "se",
+          "start": 20.885,
+          "end": 20.945
+        },
+        {
+          "text": "ne",
+          "start": 20.985,
+          "end": 21.045
+        },
+        {
+          "text": "vanno",
+          "start": 21.085,
+          "end": 21.265
+        },
+        {
+          "text": "a",
+          "start": 21.305,
+          "end": 21.345
+        },
+        {
+          "text": "tre,",
+          "start": 21.385,
+          "end": 21.505
+        },
+        {
+          "text": "gli",
+          "start": 21.945,
+          "end": 22.045
+        },
+        {
+          "text": "altri",
+          "start": 22.065,
+          "end": 22.245
+        },
+        {
+          "text": "quattro",
+          "start": 22.305,
+          "end": 22.565
+        },
+        {
+          "text": "restano",
+          "start": 22.625,
+          "end": 22.945
+        },
+        {
+          "text": "fino",
+          "start": 22.985,
+          "end": 23.145
+        },
+        {
+          "text": "a",
+          "start": 23.185,
+          "end": 23.225
+        },
+        {
+          "text": "cinque.",
+          "start": 23.285,
+          "end": 23.625
+        }
+      ]
+    },
+    {
+      "start": 24.285,
+      "end": 25.705,
+      "text": "Due più dodici, quattordici.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 24.285,
+          "end": 24.425
+        },
+        {
+          "text": "più",
+          "start": 24.445,
+          "end": 24.545
+        },
+        {
+          "text": "dodici,",
+          "start": 24.605,
+          "end": 24.925
+        },
+        {
+          "text": "quattordici.",
+          "start": 25.145,
+          "end": 25.705
+        }
+      ]
+    },
+    {
+      "start": 26.785,
+      "end": 29.586,
+      "text": "A cinque si divide in due coppie, che durano molto:",
+      "words": [
+        {
+          "text": "A",
+          "start": 26.785,
+          "end": 26.825
+        },
+        {
+          "text": "cinque",
+          "start": 26.865,
+          "end": 27.165
+        },
+        {
+          "text": "si",
+          "start": 27.325,
+          "end": 27.405
+        },
+        {
+          "text": "divide",
+          "start": 27.445,
+          "end": 27.705
+        },
+        {
+          "text": "in",
+          "start": 27.745,
+          "end": 27.805
+        },
+        {
+          "text": "due",
+          "start": 27.845,
+          "end": 27.986
+        },
+        {
+          "text": "coppie,",
+          "start": 28.026,
+          "end": 28.406
+        },
+        {
+          "text": "che",
+          "start": 28.726,
+          "end": 28.806
+        },
+        {
+          "text": "durano",
+          "start": 28.866,
+          "end": 29.146
+        },
+        {
+          "text": "molto:",
+          "start": 29.206,
+          "end": 29.586
+        }
+      ]
+    },
+    {
+      "start": 30.106,
+      "end": 31.026,
+      "text": "nove e otto.",
+      "words": [
+        {
+          "text": "nove",
+          "start": 30.106,
+          "end": 30.366
+        },
+        {
+          "text": "e",
+          "start": 30.606,
+          "end": 30.646
+        },
+        {
+          "text": "otto.",
+          "start": 30.726,
+          "end": 31.026
+        }
+      ]
+    },
+    {
+      "start": 31.626,
+      "end": 34.226,
+      "text": "Insieme fanno diciassette, più di quattordici.",
+      "words": [
+        {
+          "text": "Insieme",
+          "start": 31.626,
+          "end": 31.926
+        },
+        {
+          "text": "fanno",
+          "start": 31.986,
+          "end": 32.206
+        },
+        {
+          "text": "diciassette,",
+          "start": 32.286,
+          "end": 33.046
+        },
+        {
+          "text": "più",
+          "start": 33.226,
+          "end": 33.366
+        },
+        {
+          "text": "di",
+          "start": 33.426,
+          "end": 33.506
+        },
+        {
+          "text": "quattordici.",
+          "start": 33.566,
+          "end": 34.226
+        }
+      ]
+    },
+    {
+      "start": 34.686,
+      "end": 35.347,
+      "text": "Vincono i figli.",
+      "words": [
+        {
+          "text": "Vincono",
+          "start": 34.686,
+          "end": 34.986
+        },
+        {
+          "text": "i",
+          "start": 35.026,
+          "end": 35.066
+        },
+        {
+          "text": "figli.",
+          "start": 35.066,
+          "end": 35.347
+        }
+      ]
+    },
+    {
+      "start": 36.387,
+      "end": 40.827,
+      "text": "Genitore e figli non si possono scegliere insieme, perché i cluster non si sovrappongono.",
+      "words": [
+        {
+          "text": "Genitore",
+          "start": 36.387,
+          "end": 36.747
+        },
+        {
+          "text": "e",
+          "start": 36.767,
+          "end": 36.807
+        },
+        {
+          "text": "figli",
+          "start": 36.867,
+          "end": 37.167
+        },
+        {
+          "text": "non",
+          "start": 37.387,
+          "end": 37.527
+        },
+        {
+          "text": "si",
+          "start": 37.567,
+          "end": 37.647
+        },
+        {
+          "text": "possono",
+          "start": 37.687,
+          "end": 38.027
+        },
+        {
+          "text": "scegliere",
+          "start": 38.067,
+          "end": 38.387
+        },
+        {
+          "text": "insieme,",
+          "start": 38.427,
+          "end": 38.827
+        },
+        {
+          "text": "perché",
+          "start": 39.147,
+          "end": 39.347
+        },
+        {
+          "text": "i",
+          "start": 39.387,
+          "end": 39.427
+        },
+        {
+          "text": "cluster",
+          "start": 39.447,
+          "end": 39.827
+        },
+        {
+          "text": "non",
+          "start": 39.907,
+          "end": 40.027
+        },
+        {
+          "text": "si",
+          "start": 40.067,
+          "end": 40.147
+        },
+        {
+          "text": "sovrappongono.",
+          "start": 40.187,
+          "end": 40.827
+        }
+      ]
+    },
+    {
+      "start": 41.587,
+      "end": 44.408,
+      "text": "E i due punti usciti prima della divisione diventano rumore.",
+      "words": [
+        {
+          "text": "E",
+          "start": 41.587,
+          "end": 41.627
+        },
+        {
+          "text": "i",
+          "start": 41.607,
+          "end": 41.647
+        },
+        {
+          "text": "due",
+          "start": 41.687,
+          "end": 41.807
+        },
+        {
+          "text": "punti",
+          "start": 41.827,
+          "end": 42.047
+        },
+        {
+          "text": "usciti",
+          "start": 42.087,
+          "end": 42.367
+        },
+        {
+          "text": "prima",
+          "start": 42.407,
+          "end": 42.627
+        },
+        {
+          "text": "della",
+          "start": 42.668,
+          "end": 42.828
+        },
+        {
+          "text": "divisione",
+          "start": 42.848,
+          "end": 43.288
+        },
+        {
+          "text": "diventano",
+          "start": 43.608,
+          "end": 44.048
+        },
+        {
+          "text": "rumore.",
+          "start": 44.108,
+          "end": 44.408
+        }
+      ]
+    }
+  ]
+}

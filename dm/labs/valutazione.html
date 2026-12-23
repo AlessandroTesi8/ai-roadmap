@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Valutare un classificatore</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Valutare un classificatore</h1><p>Lezione 32 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Matrice di confusione e costi</h2>
+<p class="lead">Mille record. Il modello dà un punteggio: sopra la soglia risponde sì.</p>
+<label class="ctl"><span class="n">Soglia</span><input type="range" id="vt" min="0" max="1" value="0.5" step="0.02"><output id="vto"></output></label>
+<label class="ctl"><span class="n">Positivi reali (%)</span><input type="range" id="vp" min="1" max="50" value="30" step="1"><output id="vpo"></output></label>
+<label class="ctl"><span class="n">Quanto separa le classi</span><input type="range" id="vs" min="0" max="3" value="1.6" step="0.1"><output id="vso"></output></label>
+<div class="row"><div class="col"><canvas id="vcv" width="440" height="230"></canvas><label class="ctl"><span class="n">Costo di un FN</span><input type="number" id="vn" value="10" step="1"></label><label class="ctl"><span class="n">Costo di un FP</span><input type="number" id="vf" value="1" step="1"></label></div><div class="col"><div id="vm"></div><div id="vb" style="margin-top:8px"></div><div class="calc" id="vo"></div></div></div>
+</section>
+<section class="card">
+<h2>2 · Costruisci la curva ROC</h2>
+<p class="lead">Dieci record in ordine di punteggio. Clic sulla classe per cambiarla.</p>
+<label class="ctl"><span class="n">Record sopra la soglia</span><input type="range" id="rs" min="0" max="10" value="0" step="1"><output id="rso"></output></label>
+<div class="btns"><button id="r0">Esempio della lezione</button><button id="r1">Positivi tutti in cima</button><button id="r2">Alternati</button></div>
+<div class="scroll" id="rt"></div>
+<div class="row"><div class="col"><canvas id="rcv" width="400" height="360"></canvas></div><div class="col"><div class="calc" id="ro"></div></div></div>
+</section>
+</main>
+<script>
+{
+  const R = seed(2), U = Array.from({ length: 1000 }, () => gauss(R));
+  const draw = () => {
+    const t = val("vt"), n1 = Math.round(10 * val("vp")), s = val("vs"), z = U.map((u, i) => { const x = u + (i < n1 ? s / 2 : -s / 2); return [1 / (1 + Math.exp(-1.3 * x)), i < n1]; }), c = (y, p) => z.filter(([q, k]) => k === y && q >= t === p).length, TP = c(true, true), FN = c(true, false), FP = c(false, true), TN = c(false, false), P = TP / (TP + FP), r = TP / (TP + FN), F = (2 * TP) / (2 * TP + FP + FN);
+    const h = (y) => { const b = Array(25).fill(0); z.forEach(([q, k]) => k === y && b[Math.min(24, Math.floor(q * 25))]++); return b.flatMap((v, i) => [[i / 25, v], [(i + 1) / 25, v]]); }, a = h(true), b = h(false);
+    plot($("#vcv"), [{ pts: b, color: "#2a6fdb" }, { pts: a, color: "#c24f1c" }, { pts: [[t, 0], [t, 999]], color: "#1f2328" }], [0, 1, 0, Math.max(...a.map((q) => q[1]), ...b.map((q) => q[1]))], { xl: "punteggio", yl: "blu: negativi, rosso: positivi" });
+    table($("#vm"), ["", "predetto sì", "predetto no"], [["reale sì", `TP ${TP}`, `FN ${FN}`], ["reale no", `FP ${FP}`, `TN ${TN}`]]);
+    bars($("#vb"), [["accuratezza", (TP + TN) / 1000, "#8a9097"], ["precision", P || 0, "#2a6fdb", f2(P, 3)], ["recall", r, "#c24f1c"], ["F1", F, "#8a4fd1"]]);
+    $("#vo").innerHTML = `costo = ${val("vn")}·${FN} + ${val("vf")}·${FP} = <b>${val("vn") * FN + val("vf") * FP}</b>\nRispondere sempre no: accuratezza ${f2(1 - n1 / 1000, 3)}, recall 0, costo ${val("vn") * n1}`;
+  };
+  on("vt vp vs vn vf", draw);
+}
+{
+  const S = [0.95, 0.93, 0.87, 0.85, 0.85, 0.85, 0.76, 0.53, 0.43, 0.25], Y0 = [1, 1, 0, 0, 0, 1, 0, 1, 0, 1]; let Y = [...Y0];
+  const draw = () => {
+    let k = val("rs"); while (k && k < 10 && S[k] === S[k - 1]) k++; const p = sum(Y), n = 10 - p, at = (i) => { const t = sum(Y.slice(0, i)); return [n ? (i - t) / n : 0, p ? t / p : 0]; }, ks = [0, ...S.map((_, i) => i + 1).filter((i) => i === 10 || S[i] !== S[i - 1])], pts = ks.map(at), auc = sum(pts.slice(1).map((q, i) => ((q[0] - pts[i][0]) * (q[1] + pts[i][1])) / 2)), c = at(k);
+    table($("#rt"), ["punteggio", ...S.map((s, i) => (i < k ? `<mark>${s}</mark>` : s))], [["classe", ...Y.map((y, i) => `<button data-i="${i}" style="padding:0 9px;color:${y ? "#c24f1c" : "#2a6fdb"}">${y ? "+" : "−"}</button>`)]]); $$("#rt button").forEach((b) => (b.onclick = () => { Y[b.dataset.i] ^= 1; draw(); }));
+    plot($("#rcv"), [{ pts: [[0, 0], [1, 1]], color: "#d8dbe0" }, { pts, color: "#c9ccd1" }, { pts: pts.slice(0, ks.indexOf(k) + 1), color: "#c24f1c", w: 3 }], [0, 1, 0, 1], { marks: [[...c, "#c24f1c"]], xl: "FPR", yl: "TPR" }); const T = Math.round(c[1] * p), F = Math.round(c[0] * n);
+    $("#ro").innerHTML = `${k ? `soglia ≥ ${S[k - 1]}` : "soglia altissima: sempre no"}\nTP ${T}, FN ${p - T}, FP ${F}, TN ${n - F}\nTPR = ${T}/${p} = ${f2(c[1])}   FPR = ${F}/${n} = ${f2(c[0])}\nAUC = <b>${f2(auc, 3)}</b>\nI tre record a 0.85 entrano insieme: a pari punteggio non si possono separare.`;
+  };
+  const set = (y) => { Y = [...y]; draw(); }; click("r0", () => set(Y0)); click("r1", () => set([1, 1, 1, 1, 1, 1, 0, 0, 0, 0])); click("r2", () => set([1, 0, 1, 0, 1, 0, 1, 0, 1, 0])); on("rs", draw);
+}
+</script>
+</body></html>

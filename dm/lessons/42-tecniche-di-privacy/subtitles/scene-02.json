@@ -1,0 +1,697 @@
+{
+  "duration": 47.075,
+  "segments": [
+    {
+      "start": 0.768,
+      "end": 2.709,
+      "text": "La prima difesa è mescolarsi nella folla.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.768,
+          "end": 0.828
+        },
+        {
+          "text": "prima",
+          "start": 0.868,
+          "end": 1.088
+        },
+        {
+          "text": "difesa",
+          "start": 1.128,
+          "end": 1.488
+        },
+        {
+          "text": "è",
+          "start": 1.648,
+          "end": 1.688
+        },
+        {
+          "text": "mescolarsi",
+          "start": 1.728,
+          "end": 2.189
+        },
+        {
+          "text": "nella",
+          "start": 2.229,
+          "end": 2.389
+        },
+        {
+          "text": "folla.",
+          "start": 2.429,
+          "end": 2.709
+        }
+      ]
+    },
+    {
+      "start": 3.469,
+      "end": 8.729,
+      "text": "Una tabella è k-anonima se per ogni combinazione di quasi identificatori ci sono almeno k",
+      "words": [
+        {
+          "text": "Una",
+          "start": 3.469,
+          "end": 3.609
+        },
+        {
+          "text": "tabella",
+          "start": 3.649,
+          "end": 3.969
+        },
+        {
+          "text": "è",
+          "start": 4.069,
+          "end": 4.109
+        },
+        {
+          "text": "k-anonima",
+          "start": 4.209,
+          "end": 5.089
+        },
+        {
+          "text": "se",
+          "start": 5.529,
+          "end": 5.609
+        },
+        {
+          "text": "per",
+          "start": 5.669,
+          "end": 5.769
+        },
+        {
+          "text": "ogni",
+          "start": 5.829,
+          "end": 5.969
+        },
+        {
+          "text": "combinazione",
+          "start": 6.009,
+          "end": 6.609
+        },
+        {
+          "text": "di",
+          "start": 6.649,
+          "end": 6.709
+        },
+        {
+          "text": "quasi",
+          "start": 6.789,
+          "end": 7.109
+        },
+        {
+          "text": "identificatori",
+          "start": 7.149,
+          "end": 7.909
+        },
+        {
+          "text": "ci",
+          "start": 8.029,
+          "end": 8.109
+        },
+        {
+          "text": "sono",
+          "start": 8.149,
+          "end": 8.289
+        },
+        {
+          "text": "almeno",
+          "start": 8.329,
+          "end": 8.589
+        },
+        {
+          "text": "k",
+          "start": 8.689,
+          "end": 8.729
+        }
+      ]
+    },
+    {
+      "start": 9.15,
+      "end": 9.77,
+      "text": "righe uguali.",
+      "words": [
+        {
+          "text": "righe",
+          "start": 9.15,
+          "end": 9.37
+        },
+        {
+          "text": "uguali.",
+          "start": 9.43,
+          "end": 9.77
+        }
+      ]
+    },
+    {
+      "start": 10.53,
+      "end": 12.69,
+      "text": "Chi ti cerca trova sempre k candidati.",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 10.53,
+          "end": 10.61
+        },
+        {
+          "text": "ti",
+          "start": 10.65,
+          "end": 10.73
+        },
+        {
+          "text": "cerca",
+          "start": 10.77,
+          "end": 11.05
+        },
+        {
+          "text": "trova",
+          "start": 11.21,
+          "end": 11.41
+        },
+        {
+          "text": "sempre",
+          "start": 11.51,
+          "end": 11.85
+        },
+        {
+          "text": "k",
+          "start": 11.91,
+          "end": 11.95
+        },
+        {
+          "text": "candidati.",
+          "start": 12.17,
+          "end": 12.69
+        }
+      ]
+    },
+    {
+      "start": 13.47,
+      "end": 14.13,
+      "text": "Come ci si arriva?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 13.47,
+          "end": 13.63
+        },
+        {
+          "text": "ci",
+          "start": 13.69,
+          "end": 13.77
+        },
+        {
+          "text": "si",
+          "start": 13.79,
+          "end": 13.87
+        },
+        {
+          "text": "arriva?",
+          "start": 13.89,
+          "end": 14.13
+        }
+      ]
+    },
+    {
+      "start": 14.83,
+      "end": 16.191,
+      "text": "Rendendo i valori più vaghi.",
+      "words": [
+        {
+          "text": "Rendendo",
+          "start": 14.83,
+          "end": 15.27
+        },
+        {
+          "text": "i",
+          "start": 15.31,
+          "end": 15.35
+        },
+        {
+          "text": "valori",
+          "start": 15.37,
+          "end": 15.671
+        },
+        {
+          "text": "più",
+          "start": 15.751,
+          "end": 15.851
+        },
+        {
+          "text": "vaghi.",
+          "start": 15.911,
+          "end": 16.191
+        }
+      ]
+    },
+    {
+      "start": 17.011,
+      "end": 19.151,
+      "text": "Le prime due righe diventano indistinguibili:",
+      "words": [
+        {
+          "text": "Le",
+          "start": 17.011,
+          "end": 17.071
+        },
+        {
+          "text": "prime",
+          "start": 17.111,
+          "end": 17.291
+        },
+        {
+          "text": "due",
+          "start": 17.331,
+          "end": 17.431
+        },
+        {
+          "text": "righe",
+          "start": 17.451,
+          "end": 17.651
+        },
+        {
+          "text": "diventano",
+          "start": 17.711,
+          "end": 18.131
+        },
+        {
+          "text": "indistinguibili:",
+          "start": 18.291,
+          "end": 19.151
+        }
+      ]
+    },
+    {
+      "start": 19.751,
+      "end": 20.931,
+      "text": "stesso mese e anno,",
+      "words": [
+        {
+          "text": "stesso",
+          "start": 19.751,
+          "end": 20.131
+        },
+        {
+          "text": "mese",
+          "start": 20.191,
+          "end": 20.491
+        },
+        {
+          "text": "e",
+          "start": 20.511,
+          "end": 20.551
+        },
+        {
+          "text": "anno,",
+          "start": 20.631,
+          "end": 20.931
+        }
+      ]
+    },
+    {
+      "start": 21.531,
+      "end": 24.312,
+      "text": "sesso nascosto, solo la prima cifra del CAP.",
+      "words": [
+        {
+          "text": "sesso",
+          "start": 21.531,
+          "end": 21.791
+        },
+        {
+          "text": "nascosto,",
+          "start": 21.831,
+          "end": 22.412
+        },
+        {
+          "text": "solo",
+          "start": 23.032,
+          "end": 23.312
+        },
+        {
+          "text": "la",
+          "start": 23.372,
+          "end": 23.432
+        },
+        {
+          "text": "prima",
+          "start": 23.452,
+          "end": 23.652
+        },
+        {
+          "text": "cifra",
+          "start": 23.692,
+          "end": 23.912
+        },
+        {
+          "text": "del",
+          "start": 23.952,
+          "end": 24.072
+        },
+        {
+          "text": "CAP.",
+          "start": 24.112,
+          "end": 24.312
+        }
+      ]
+    },
+    {
+      "start": 25.192,
+      "end": 27.292,
+      "text": "La terza non somiglia a nessuno, e si toglie.",
+      "words": [
+        {
+          "text": "La",
+          "start": 25.192,
+          "end": 25.252
+        },
+        {
+          "text": "terza",
+          "start": 25.272,
+          "end": 25.532
+        },
+        {
+          "text": "non",
+          "start": 25.792,
+          "end": 25.912
+        },
+        {
+          "text": "somiglia",
+          "start": 25.952,
+          "end": 26.232
+        },
+        {
+          "text": "a",
+          "start": 26.252,
+          "end": 26.292
+        },
+        {
+          "text": "nessuno,",
+          "start": 26.292,
+          "end": 26.672
+        },
+        {
+          "text": "e",
+          "start": 26.812,
+          "end": 26.852
+        },
+        {
+          "text": "si",
+          "start": 26.872,
+          "end": 26.952
+        },
+        {
+          "text": "toglie.",
+          "start": 26.992,
+          "end": 27.292
+        }
+      ]
+    },
+    {
+      "start": 27.992,
+      "end": 31.133,
+      "text": "Sono le due mosse: generalizzare e sopprimere.",
+      "words": [
+        {
+          "text": "Sono",
+          "start": 27.992,
+          "end": 28.152
+        },
+        {
+          "text": "le",
+          "start": 28.212,
+          "end": 28.272
+        },
+        {
+          "text": "due",
+          "start": 28.312,
+          "end": 28.412
+        },
+        {
+          "text": "mosse:",
+          "start": 28.452,
+          "end": 28.792
+        },
+        {
+          "text": "generalizzare",
+          "start": 29.313,
+          "end": 30.113
+        },
+        {
+          "text": "e",
+          "start": 30.513,
+          "end": 30.553
+        },
+        {
+          "text": "sopprimere.",
+          "start": 30.613,
+          "end": 31.133
+        }
+      ]
+    },
+    {
+      "start": 31.853,
+      "end": 32.893,
+      "text": "Il prezzo è l'utilità.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 31.853,
+          "end": 31.933
+        },
+        {
+          "text": "prezzo",
+          "start": 31.973,
+          "end": 32.293
+        },
+        {
+          "text": "è",
+          "start": 32.413,
+          "end": 32.453
+        },
+        {
+          "text": "l'utilità.",
+          "start": 32.493,
+          "end": 32.893
+        }
+      ]
+    },
+    {
+      "start": 33.553,
+      "end": 37.294,
+      "text": "Se generalizzi tutto, la tabella è sicurissima e non dice più niente.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 33.553,
+          "end": 33.633
+        },
+        {
+          "text": "generalizzi",
+          "start": 33.693,
+          "end": 34.213
+        },
+        {
+          "text": "tutto,",
+          "start": 34.273,
+          "end": 34.613
+        },
+        {
+          "text": "la",
+          "start": 34.873,
+          "end": 34.953
+        },
+        {
+          "text": "tabella",
+          "start": 34.993,
+          "end": 35.253
+        },
+        {
+          "text": "è",
+          "start": 35.293,
+          "end": 35.333
+        },
+        {
+          "text": "sicurissima",
+          "start": 35.433,
+          "end": 36.074
+        },
+        {
+          "text": "e",
+          "start": 36.474,
+          "end": 36.514
+        },
+        {
+          "text": "non",
+          "start": 36.554,
+          "end": 36.654
+        },
+        {
+          "text": "dice",
+          "start": 36.654,
+          "end": 36.834
+        },
+        {
+          "text": "più",
+          "start": 36.874,
+          "end": 36.954
+        },
+        {
+          "text": "niente.",
+          "start": 36.994,
+          "end": 37.294
+        }
+      ]
+    },
+    {
+      "start": 38.354,
+      "end": 40.794,
+      "text": "E la k si calcola rispetto a un insieme di colonne:",
+      "words": [
+        {
+          "text": "E",
+          "start": 38.354,
+          "end": 38.394
+        },
+        {
+          "text": "la",
+          "start": 38.454,
+          "end": 38.534
+        },
+        {
+          "text": "k",
+          "start": 38.554,
+          "end": 38.594
+        },
+        {
+          "text": "si",
+          "start": 38.814,
+          "end": 38.874
+        },
+        {
+          "text": "calcola",
+          "start": 38.934,
+          "end": 39.274
+        },
+        {
+          "text": "rispetto",
+          "start": 39.314,
+          "end": 39.674
+        },
+        {
+          "text": "a",
+          "start": 39.694,
+          "end": 39.734
+        },
+        {
+          "text": "un",
+          "start": 39.754,
+          "end": 39.814
+        },
+        {
+          "text": "insieme",
+          "start": 39.854,
+          "end": 40.234
+        },
+        {
+          "text": "di",
+          "start": 40.274,
+          "end": 40.334
+        },
+        {
+          "text": "colonne:",
+          "start": 40.374,
+          "end": 40.794
+        }
+      ]
+    },
+    {
+      "start": 41.574,
+      "end": 44.295,
+      "text": "la stessa tabella può essere due-anonima su tre colonne,",
+      "words": [
+        {
+          "text": "la",
+          "start": 41.574,
+          "end": 41.634
+        },
+        {
+          "text": "stessa",
+          "start": 41.674,
+          "end": 41.894
+        },
+        {
+          "text": "tabella",
+          "start": 41.934,
+          "end": 42.214
+        },
+        {
+          "text": "può",
+          "start": 42.254,
+          "end": 42.335
+        },
+        {
+          "text": "essere",
+          "start": 42.415,
+          "end": 42.695
+        },
+        {
+          "text": "due-anonima",
+          "start": 42.855,
+          "end": 43.535
+        },
+        {
+          "text": "su",
+          "start": 43.575,
+          "end": 43.635
+        },
+        {
+          "text": "tre",
+          "start": 43.715,
+          "end": 43.815
+        },
+        {
+          "text": "colonne,",
+          "start": 43.895,
+          "end": 44.295
+        }
+      ]
+    },
+    {
+      "start": 44.755,
+      "end": 46.575,
+      "text": "e uno-anonima se ne aggiungi una.",
+      "words": [
+        {
+          "text": "e",
+          "start": 44.755,
+          "end": 44.795
+        },
+        {
+          "text": "uno-anonima",
+          "start": 45.035,
+          "end": 45.695
+        },
+        {
+          "text": "se",
+          "start": 45.875,
+          "end": 45.935
+        },
+        {
+          "text": "ne",
+          "start": 45.975,
+          "end": 46.015
+        },
+        {
+          "text": "aggiungi",
+          "start": 46.035,
+          "end": 46.315
+        },
+        {
+          "text": "una.",
+          "start": 46.415,
+          "end": 46.575
+        }
+      ]
+    }
+  ]
+}

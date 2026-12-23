@@ -1,0 +1,652 @@
+{
+  "duration": 47.025,
+  "segments": [
+    {
+      "start": 1.522,
+      "end": 2.942,
+      "text": "Che cosa sa fare un perceptron?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 1.522,
+          "end": 1.602
+        },
+        {
+          "text": "cosa",
+          "start": 1.662,
+          "end": 1.842
+        },
+        {
+          "text": "sa",
+          "start": 1.882,
+          "end": 1.962
+        },
+        {
+          "text": "fare",
+          "start": 2.022,
+          "end": 2.222
+        },
+        {
+          "text": "un",
+          "start": 2.242,
+          "end": 2.302
+        },
+        {
+          "text": "perceptron?",
+          "start": 2.342,
+          "end": 2.942
+        }
+      ]
+    },
+    {
+      "start": 3.942,
+      "end": 7.482,
+      "text": "La somma pesata uguale alla soglia è l'equazione di una retta.",
+      "words": [
+        {
+          "text": "La",
+          "start": 3.942,
+          "end": 4.002
+        },
+        {
+          "text": "somma",
+          "start": 4.042,
+          "end": 4.302
+        },
+        {
+          "text": "pesata",
+          "start": 4.382,
+          "end": 4.862
+        },
+        {
+          "text": "uguale",
+          "start": 4.922,
+          "end": 5.202
+        },
+        {
+          "text": "alla",
+          "start": 5.222,
+          "end": 5.382
+        },
+        {
+          "text": "soglia",
+          "start": 5.422,
+          "end": 5.822
+        },
+        {
+          "text": "è",
+          "start": 6.302,
+          "end": 6.342
+        },
+        {
+          "text": "l'equazione",
+          "start": 6.402,
+          "end": 6.902
+        },
+        {
+          "text": "di",
+          "start": 6.942,
+          "end": 7.002
+        },
+        {
+          "text": "una",
+          "start": 7.022,
+          "end": 7.142
+        },
+        {
+          "text": "retta.",
+          "start": 7.182,
+          "end": 7.482
+        }
+      ]
+    },
+    {
+      "start": 8.422,
+      "end": 10.422,
+      "text": "Da una parte uno, dall'altra zero.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 8.422,
+          "end": 8.482
+        },
+        {
+          "text": "una",
+          "start": 8.522,
+          "end": 8.622
+        },
+        {
+          "text": "parte",
+          "start": 8.662,
+          "end": 8.902
+        },
+        {
+          "text": "uno,",
+          "start": 9.062,
+          "end": 9.262
+        },
+        {
+          "text": "dall'altra",
+          "start": 9.742,
+          "end": 10.102
+        },
+        {
+          "text": "zero.",
+          "start": 10.182,
+          "end": 10.422
+        }
+      ]
+    },
+    {
+      "start": 11.402,
+      "end": 12.803,
+      "text": "L'AND si separa con una riga.",
+      "words": [
+        {
+          "text": "L'AND",
+          "start": 11.402,
+          "end": 11.642
+        },
+        {
+          "text": "si",
+          "start": 11.842,
+          "end": 11.902
+        },
+        {
+          "text": "separa",
+          "start": 11.962,
+          "end": 12.222
+        },
+        {
+          "text": "con",
+          "start": 12.282,
+          "end": 12.402
+        },
+        {
+          "text": "una",
+          "start": 12.442,
+          "end": 12.543
+        },
+        {
+          "text": "riga.",
+          "start": 12.603,
+          "end": 12.803
+        }
+      ]
+    },
+    {
+      "start": 14.143,
+      "end": 18.083,
+      "text": "Ma prova con lo XOR, che dice sì quando i due ingressi sono diversi.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 14.143,
+          "end": 14.223
+        },
+        {
+          "text": "prova",
+          "start": 14.283,
+          "end": 14.503
+        },
+        {
+          "text": "con",
+          "start": 14.563,
+          "end": 14.683
+        },
+        {
+          "text": "lo",
+          "start": 14.743,
+          "end": 14.803
+        },
+        {
+          "text": "XOR,",
+          "start": 14.863,
+          "end": 15.223
+        },
+        {
+          "text": "che",
+          "start": 15.763,
+          "end": 15.843
+        },
+        {
+          "text": "dice",
+          "start": 15.883,
+          "end": 16.063
+        },
+        {
+          "text": "sì",
+          "start": 16.223,
+          "end": 16.323
+        },
+        {
+          "text": "quando",
+          "start": 16.563,
+          "end": 16.823
+        },
+        {
+          "text": "i",
+          "start": 16.863,
+          "end": 16.903
+        },
+        {
+          "text": "due",
+          "start": 16.923,
+          "end": 17.023
+        },
+        {
+          "text": "ingressi",
+          "start": 17.043,
+          "end": 17.403
+        },
+        {
+          "text": "sono",
+          "start": 17.443,
+          "end": 17.603
+        },
+        {
+          "text": "diversi.",
+          "start": 17.623,
+          "end": 18.083
+        }
+      ]
+    },
+    {
+      "start": 19.183,
+      "end": 21.083,
+      "text": "I sì stanno agli angoli opposti.",
+      "words": [
+        {
+          "text": "I",
+          "start": 19.183,
+          "end": 19.223
+        },
+        {
+          "text": "sì",
+          "start": 19.343,
+          "end": 19.463
+        },
+        {
+          "text": "stanno",
+          "start": 19.903,
+          "end": 20.143
+        },
+        {
+          "text": "agli",
+          "start": 20.163,
+          "end": 20.303
+        },
+        {
+          "text": "angoli",
+          "start": 20.323,
+          "end": 20.563
+        },
+        {
+          "text": "opposti.",
+          "start": 20.603,
+          "end": 21.083
+        }
+      ]
+    },
+    {
+      "start": 21.823,
+      "end": 23.143,
+      "text": "Nessuna riga può separarli,",
+      "words": [
+        {
+          "text": "Nessuna",
+          "start": 21.823,
+          "end": 22.143
+        },
+        {
+          "text": "riga",
+          "start": 22.183,
+          "end": 22.363
+        },
+        {
+          "text": "può",
+          "start": 22.403,
+          "end": 22.483
+        },
+        {
+          "text": "separarli,",
+          "start": 22.583,
+          "end": 23.143
+        }
+      ]
+    },
+    {
+      "start": 23.863,
+      "end": 26.304,
+      "text": "e il perceptron continuerebbe a correggersi per sempre.",
+      "words": [
+        {
+          "text": "e",
+          "start": 23.863,
+          "end": 23.903
+        },
+        {
+          "text": "il",
+          "start": 23.943,
+          "end": 24.003
+        },
+        {
+          "text": "perceptron",
+          "start": 24.043,
+          "end": 24.523
+        },
+        {
+          "text": "continuerebbe",
+          "start": 24.583,
+          "end": 25.103
+        },
+        {
+          "text": "a",
+          "start": 25.123,
+          "end": 25.163
+        },
+        {
+          "text": "correggersi",
+          "start": 25.203,
+          "end": 25.703
+        },
+        {
+          "text": "per",
+          "start": 25.743,
+          "end": 25.863
+        },
+        {
+          "text": "sempre.",
+          "start": 25.943,
+          "end": 26.304
+        }
+      ]
+    },
+    {
+      "start": 27.644,
+      "end": 29.864,
+      "text": "La soluzione è semplice da dire:",
+      "words": [
+        {
+          "text": "La",
+          "start": 27.644,
+          "end": 27.724
+        },
+        {
+          "text": "soluzione",
+          "start": 27.764,
+          "end": 28.204
+        },
+        {
+          "text": "è",
+          "start": 28.924,
+          "end": 28.984
+        },
+        {
+          "text": "semplice",
+          "start": 29.104,
+          "end": 29.524
+        },
+        {
+          "text": "da",
+          "start": 29.564,
+          "end": 29.624
+        },
+        {
+          "text": "dire:",
+          "start": 29.664,
+          "end": 29.864
+        }
+      ]
+    },
+    {
+      "start": 30.624,
+      "end": 31.584,
+      "text": "usa due righe.",
+      "words": [
+        {
+          "text": "usa",
+          "start": 30.624,
+          "end": 30.844
+        },
+        {
+          "text": "due",
+          "start": 31.104,
+          "end": 31.284
+        },
+        {
+          "text": "righe.",
+          "start": 31.344,
+          "end": 31.584
+        }
+      ]
+    },
+    {
+      "start": 32.504,
+      "end": 33.644,
+      "text": "Un neurone traccia la prima,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 32.504,
+          "end": 32.604
+        },
+        {
+          "text": "neurone",
+          "start": 32.644,
+          "end": 32.984
+        },
+        {
+          "text": "traccia",
+          "start": 33.024,
+          "end": 33.264
+        },
+        {
+          "text": "la",
+          "start": 33.304,
+          "end": 33.364
+        },
+        {
+          "text": "prima,",
+          "start": 33.384,
+          "end": 33.644
+        }
+      ]
+    },
+    {
+      "start": 34.304,
+      "end": 35.344,
+      "text": "un altro la seconda,",
+      "words": [
+        {
+          "text": "un",
+          "start": 34.304,
+          "end": 34.384
+        },
+        {
+          "text": "altro",
+          "start": 34.444,
+          "end": 34.684
+        },
+        {
+          "text": "la",
+          "start": 34.744,
+          "end": 34.804
+        },
+        {
+          "text": "seconda,",
+          "start": 34.844,
+          "end": 35.344
+        }
+      ]
+    },
+    {
+      "start": 35.984,
+      "end": 37.864,
+      "text": "e un terzo mette insieme le risposte.",
+      "words": [
+        {
+          "text": "e",
+          "start": 35.984,
+          "end": 36.024
+        },
+        {
+          "text": "un",
+          "start": 36.084,
+          "end": 36.144
+        },
+        {
+          "text": "terzo",
+          "start": 36.204,
+          "end": 36.544
+        },
+        {
+          "text": "mette",
+          "start": 36.704,
+          "end": 36.924
+        },
+        {
+          "text": "insieme",
+          "start": 36.984,
+          "end": 37.264
+        },
+        {
+          "text": "le",
+          "start": 37.324,
+          "end": 37.384
+        },
+        {
+          "text": "risposte.",
+          "start": 37.424,
+          "end": 37.864
+        }
+      ]
+    },
+    {
+      "start": 38.824,
+      "end": 42.285,
+      "text": "Quei due neuroni in mezzo non si vedono né dall'ingresso né dall'uscita:",
+      "words": [
+        {
+          "text": "Quei",
+          "start": 38.824,
+          "end": 39.004
+        },
+        {
+          "text": "due",
+          "start": 39.044,
+          "end": 39.184
+        },
+        {
+          "text": "neuroni",
+          "start": 39.224,
+          "end": 39.564
+        },
+        {
+          "text": "in",
+          "start": 39.604,
+          "end": 39.664
+        },
+        {
+          "text": "mezzo",
+          "start": 39.724,
+          "end": 40.005
+        },
+        {
+          "text": "non",
+          "start": 40.045,
+          "end": 40.145
+        },
+        {
+          "text": "si",
+          "start": 40.185,
+          "end": 40.245
+        },
+        {
+          "text": "vedono",
+          "start": 40.285,
+          "end": 40.565
+        },
+        {
+          "text": "né",
+          "start": 40.645,
+          "end": 40.705
+        },
+        {
+          "text": "dall'ingresso",
+          "start": 40.765,
+          "end": 41.445
+        },
+        {
+          "text": "né",
+          "start": 41.585,
+          "end": 41.645
+        },
+        {
+          "text": "dall'uscita:",
+          "start": 41.685,
+          "end": 42.285
+        }
+      ]
+    },
+    {
+      "start": 42.765,
+      "end": 44.085,
+      "text": "sono lo strato nascosto.",
+      "words": [
+        {
+          "text": "sono",
+          "start": 42.765,
+          "end": 42.925
+        },
+        {
+          "text": "lo",
+          "start": 42.965,
+          "end": 43.045
+        },
+        {
+          "text": "strato",
+          "start": 43.125,
+          "end": 43.485
+        },
+        {
+          "text": "nascosto.",
+          "start": 43.525,
+          "end": 44.085
+        }
+      ]
+    },
+    {
+      "start": 44.885,
+      "end": 46.525,
+      "text": "È nata la rete multistrato.",
+      "words": [
+        {
+          "text": "È",
+          "start": 44.885,
+          "end": 44.925
+        },
+        {
+          "text": "nata",
+          "start": 45.045,
+          "end": 45.305
+        },
+        {
+          "text": "la",
+          "start": 45.545,
+          "end": 45.605
+        },
+        {
+          "text": "rete",
+          "start": 45.685,
+          "end": 45.885
+        },
+        {
+          "text": "multistrato.",
+          "start": 45.925,
+          "end": 46.525
+        }
+      ]
+    }
+  ]
+}

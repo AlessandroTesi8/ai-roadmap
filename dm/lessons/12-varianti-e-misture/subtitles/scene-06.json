@@ -1,0 +1,569 @@
+{
+  "duration": 42.137,
+  "segments": [
+    {
+      "start": 0.351,
+      "end": 2.652,
+      "text": "Bisecting è K-means a piccoli passi.",
+      "words": [
+        {
+          "text": "Bisecting",
+          "start": 0.351,
+          "end": 0.991
+        },
+        {
+          "text": "è",
+          "start": 1.111,
+          "end": 1.151
+        },
+        {
+          "text": "K-means",
+          "start": 1.271,
+          "end": 1.771
+        },
+        {
+          "text": "a",
+          "start": 1.831,
+          "end": 1.871
+        },
+        {
+          "text": "piccoli",
+          "start": 1.911,
+          "end": 2.231
+        },
+        {
+          "text": "passi.",
+          "start": 2.251,
+          "end": 2.652
+        }
+      ]
+    },
+    {
+      "start": 3.392,
+      "end": 5.592,
+      "text": "Il BIC premia chi spiega bene con poco.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 3.392,
+          "end": 3.492
+        },
+        {
+          "text": "BIC",
+          "start": 3.552,
+          "end": 3.752
+        },
+        {
+          "text": "premia",
+          "start": 3.952,
+          "end": 4.372
+        },
+        {
+          "text": "chi",
+          "start": 4.452,
+          "end": 4.532
+        },
+        {
+          "text": "spiega",
+          "start": 4.592,
+          "end": 4.872
+        },
+        {
+          "text": "bene",
+          "start": 4.912,
+          "end": 5.072
+        },
+        {
+          "text": "con",
+          "start": 5.112,
+          "end": 5.232
+        },
+        {
+          "text": "poco.",
+          "start": 5.292,
+          "end": 5.592
+        }
+      ]
+    },
+    {
+      "start": 6.592,
+      "end": 9.172,
+      "text": "X-Means lo usa per trovare K da solo.",
+      "words": [
+        {
+          "text": "X-Means",
+          "start": 6.592,
+          "end": 7.052
+        },
+        {
+          "text": "lo",
+          "start": 7.332,
+          "end": 7.412
+        },
+        {
+          "text": "usa",
+          "start": 7.472,
+          "end": 7.652
+        },
+        {
+          "text": "per",
+          "start": 7.692,
+          "end": 7.812
+        },
+        {
+          "text": "trovare",
+          "start": 7.852,
+          "end": 8.152
+        },
+        {
+          "text": "K",
+          "start": 8.252,
+          "end": 8.292
+        },
+        {
+          "text": "da",
+          "start": 8.792,
+          "end": 8.852
+        },
+        {
+          "text": "solo.",
+          "start": 8.912,
+          "end": 9.172
+        }
+      ]
+    },
+    {
+      "start": 10.273,
+      "end": 12.893,
+      "text": "Le misture raccontano come sono nati i dati.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 10.273,
+          "end": 10.333
+        },
+        {
+          "text": "misture",
+          "start": 10.373,
+          "end": 10.753
+        },
+        {
+          "text": "raccontano",
+          "start": 10.933,
+          "end": 11.473
+        },
+        {
+          "text": "come",
+          "start": 11.633,
+          "end": 11.953
+        },
+        {
+          "text": "sono",
+          "start": 12.033,
+          "end": 12.233
+        },
+        {
+          "text": "nati",
+          "start": 12.293,
+          "end": 12.513
+        },
+        {
+          "text": "i",
+          "start": 12.533,
+          "end": 12.573
+        },
+        {
+          "text": "dati.",
+          "start": 12.573,
+          "end": 12.893
+        }
+      ]
+    },
+    {
+      "start": 13.453,
+      "end": 17.794,
+      "text": "Ed EM ricostruisce la storia, alternando probabilità e parametri.",
+      "words": [
+        {
+          "text": "Ed",
+          "start": 13.453,
+          "end": 13.553
+        },
+        {
+          "text": "EM",
+          "start": 13.593,
+          "end": 13.933
+        },
+        {
+          "text": "ricostruisce",
+          "start": 14.213,
+          "end": 14.753
+        },
+        {
+          "text": "la",
+          "start": 14.793,
+          "end": 14.853
+        },
+        {
+          "text": "storia,",
+          "start": 14.893,
+          "end": 15.273
+        },
+        {
+          "text": "alternando",
+          "start": 15.573,
+          "end": 16.093
+        },
+        {
+          "text": "probabilità",
+          "start": 16.213,
+          "end": 16.874
+        },
+        {
+          "text": "e",
+          "start": 17.194,
+          "end": 17.234
+        },
+        {
+          "text": "parametri.",
+          "start": 17.294,
+          "end": 17.794
+        }
+      ]
+    },
+    {
+      "start": 18.834,
+      "end": 22.674,
+      "text": "Se prendi EM, metti gaussiane tutte tonde e della stessa larghezza,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 18.834,
+          "end": 18.894
+        },
+        {
+          "text": "prendi",
+          "start": 18.954,
+          "end": 19.194
+        },
+        {
+          "text": "EM,",
+          "start": 19.254,
+          "end": 19.574
+        },
+        {
+          "text": "metti",
+          "start": 19.974,
+          "end": 20.214
+        },
+        {
+          "text": "gaussiane",
+          "start": 20.234,
+          "end": 20.674
+        },
+        {
+          "text": "tutte",
+          "start": 20.754,
+          "end": 21.054
+        },
+        {
+          "text": "tonde",
+          "start": 21.114,
+          "end": 21.514
+        },
+        {
+          "text": "e",
+          "start": 21.534,
+          "end": 21.574
+        },
+        {
+          "text": "della",
+          "start": 21.594,
+          "end": 21.774
+        },
+        {
+          "text": "stessa",
+          "start": 21.814,
+          "end": 22.074
+        },
+        {
+          "text": "larghezza,",
+          "start": 22.114,
+          "end": 22.674
+        }
+      ]
+    },
+    {
+      "start": 22.994,
+      "end": 25.895,
+      "text": "e obblighi ogni punto a scegliere, ritrovi K-means.",
+      "words": [
+        {
+          "text": "e",
+          "start": 22.994,
+          "end": 23.034
+        },
+        {
+          "text": "obblighi",
+          "start": 23.194,
+          "end": 23.594
+        },
+        {
+          "text": "ogni",
+          "start": 23.634,
+          "end": 23.794
+        },
+        {
+          "text": "punto",
+          "start": 23.854,
+          "end": 24.075
+        },
+        {
+          "text": "a",
+          "start": 24.095,
+          "end": 24.135
+        },
+        {
+          "text": "scegliere,",
+          "start": 24.175,
+          "end": 24.655
+        },
+        {
+          "text": "ritrovi",
+          "start": 25.055,
+          "end": 25.395
+        },
+        {
+          "text": "K-means.",
+          "start": 25.435,
+          "end": 25.895
+        }
+      ]
+    },
+    {
+      "start": 26.695,
+      "end": 30.615,
+      "text": "Vederlo così spiega anche i suoi limiti: K-means crede che il mondo sia fatto di",
+      "words": [
+        {
+          "text": "Vederlo",
+          "start": 26.695,
+          "end": 27.015
+        },
+        {
+          "text": "così",
+          "start": 27.055,
+          "end": 27.215
+        },
+        {
+          "text": "spiega",
+          "start": 27.275,
+          "end": 27.515
+        },
+        {
+          "text": "anche",
+          "start": 27.575,
+          "end": 27.715
+        },
+        {
+          "text": "i",
+          "start": 27.755,
+          "end": 27.795
+        },
+        {
+          "text": "suoi",
+          "start": 27.795,
+          "end": 27.935
+        },
+        {
+          "text": "limiti:",
+          "start": 27.975,
+          "end": 28.315
+        },
+        {
+          "text": "K-means",
+          "start": 28.695,
+          "end": 29.115
+        },
+        {
+          "text": "crede",
+          "start": 29.275,
+          "end": 29.595
+        },
+        {
+          "text": "che",
+          "start": 29.635,
+          "end": 29.735
+        },
+        {
+          "text": "il",
+          "start": 29.775,
+          "end": 29.855
+        },
+        {
+          "text": "mondo",
+          "start": 29.895,
+          "end": 30.115
+        },
+        {
+          "text": "sia",
+          "start": 30.175,
+          "end": 30.275
+        },
+        {
+          "text": "fatto",
+          "start": 30.315,
+          "end": 30.515
+        },
+        {
+          "text": "di",
+          "start": 30.555,
+          "end": 30.615
+        }
+      ]
+    },
+    {
+      "start": 30.715,
+      "end": 31.516,
+      "text": "palle uguali.",
+      "words": [
+        {
+          "text": "palle",
+          "start": 30.715,
+          "end": 31.035
+        },
+        {
+          "text": "uguali.",
+          "start": 31.096,
+          "end": 31.516
+        }
+      ]
+    },
+    {
+      "start": 32.656,
+      "end": 36.616,
+      "text": "Abbiamo una collezione di algoritmi, e tutti restituiscono qualcosa.",
+      "words": [
+        {
+          "text": "Abbiamo",
+          "start": 32.656,
+          "end": 32.916
+        },
+        {
+          "text": "una",
+          "start": 32.956,
+          "end": 33.056
+        },
+        {
+          "text": "collezione",
+          "start": 33.116,
+          "end": 33.556
+        },
+        {
+          "text": "di",
+          "start": 33.596,
+          "end": 33.636
+        },
+        {
+          "text": "algoritmi,",
+          "start": 33.676,
+          "end": 34.196
+        },
+        {
+          "text": "e",
+          "start": 34.736,
+          "end": 34.776
+        },
+        {
+          "text": "tutti",
+          "start": 34.876,
+          "end": 35.276
+        },
+        {
+          "text": "restituiscono",
+          "start": 35.496,
+          "end": 36.116
+        },
+        {
+          "text": "qualcosa.",
+          "start": 36.156,
+          "end": 36.616
+        }
+      ]
+    },
+    {
+      "start": 37.396,
+      "end": 39.777,
+      "text": "Anche se nei dati non c'è nessun gruppo.",
+      "words": [
+        {
+          "text": "Anche",
+          "start": 37.396,
+          "end": 37.636
+        },
+        {
+          "text": "se",
+          "start": 37.716,
+          "end": 37.796
+        },
+        {
+          "text": "nei",
+          "start": 37.956,
+          "end": 38.096
+        },
+        {
+          "text": "dati",
+          "start": 38.156,
+          "end": 38.417
+        },
+        {
+          "text": "non",
+          "start": 38.557,
+          "end": 38.697
+        },
+        {
+          "text": "c'è",
+          "start": 38.797,
+          "end": 38.937
+        },
+        {
+          "text": "nessun",
+          "start": 39.057,
+          "end": 39.377
+        },
+        {
+          "text": "gruppo.",
+          "start": 39.417,
+          "end": 39.777
+        }
+      ]
+    },
+    {
+      "start": 40.697,
+      "end": 41.637,
+      "text": "Come ce ne accorgiamo?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 40.697,
+          "end": 40.857
+        },
+        {
+          "text": "ce",
+          "start": 40.917,
+          "end": 40.997
+        },
+        {
+          "text": "ne",
+          "start": 41.017,
+          "end": 41.077
+        },
+        {
+          "text": "accorgiamo?",
+          "start": 41.097,
+          "end": 41.637
+        }
+      ]
+    }
+  ]
+}

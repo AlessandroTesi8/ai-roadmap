@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>DBSCAN</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>DBSCAN</h1><p>Lezione 11 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Eps e MinPts dal vivo</h2>
+<p class="lead">Punto grande: core. Medio: border. Croce grigia: rumore. Passa sopra un punto per vedere il suo cerchio.</p>
+<div class="btns" id="dd"></div>
+<label class="ctl"><span class="n">Eps</span><input type="range" id="de" min="0.1" max="3" value="0.6" step="0.05"><output id="deo"></output></label>
+<label class="ctl"><span class="n">MinPts (il punto conta)</span><input type="range" id="dm" min="2" max="12" value="4" step="1"><output id="dmo"></output></label>
+<canvas id="dcv" width="680" height="430"></canvas>
+<div class="calc" id="do"></div>
+</section>
+<section class="card">
+<h2>2 · Trova il ginocchio</h2>
+<p class="lead">Le distanze dal k-esimo vicino, in ordine. Muovi Eps e guarda quanti cluster ottieni con MinPts = k.</p>
+<div class="btns" id="kd"></div>
+<label class="ctl"><span class="n">k</span><input type="range" id="kk" min="2" max="10" value="4" step="1"><output id="kko"></output></label>
+<label class="ctl"><span class="n">Eps</span><input type="range" id="ke" min="0.1" max="3" value="0.6" step="0.05"><output id="keo"></output></label>
+<div class="row"><div class="col"><canvas id="kcv" width="440" height="330"></canvas></div><div class="col"><canvas id="kp" width="440" height="330"></canvas></div></div>
+<div class="calc" id="ko"></div>
+</section>
+</main>
+<script>
+const SETS = (() => {
+  const R = seed(21), G = (x, y, n, s) => Array.from({ length: n }, () => [x + gauss(R) * s, y + gauss(R) * s]), N = (n) => Array.from({ length: n }, () => [R() * 10, R() * 7]);
+  const arc = (cx, cy, s) => Array.from({ length: 60 }, () => { const t = R() * Math.PI; return [cx + s * 2.6 * Math.cos(t) + gauss(R) * 0.13, cy + s * 2.3 * Math.sin(t) + gauss(R) * 0.13]; });
+  return { Mezzelune: [...arc(4, 3, 1), ...arc(6, 4, -1), ...N(10)], "Tre gruppi": [...G(2.3, 2, 40, 0.4), ...G(7, 2, 40, 0.45), ...G(5, 5.3, 40, 0.4), ...N(12)], "Due densità": [...G(2, 2, 50, 0.22), ...G(3.6, 2.6, 50, 0.22), ...G(7.2, 4.4, 45, 0.95)] };
+})();
+const dbscan = (P, e, m) => {
+  const nb = P.map((p) => P.map((q, j) => (dist(p, q) <= e ? j : -1)).filter((j) => j >= 0)), core = nb.map((n) => n.length >= m), A = P.map(() => -1); let k = 0;
+  P.forEach((_, i) => { if (!core[i] || A[i] >= 0) return; const S = [i]; A[i] = k; while (S.length) { const x = S.pop(); if (core[x]) nb[x].forEach((j) => { if (A[j] < 0) { A[j] = k; S.push(j); } }); } k++; });
+  return { A, core, k, nb };
+};
+const show = (cv, P, r, e, hov) => {
+  const v = plot(cv, [], [0, 10, 0, 7]), g = cv.getContext("2d");
+  P.forEach((p, i) => { const x = v.X(p[0]), y = v.Y(p[1]); if (r.A[i] < 0) { g.strokeStyle = "#8a9097"; g.lineWidth = 1.5; g.beginPath(); g.moveTo(x - 4, y - 4); g.lineTo(x + 4, y + 4); g.moveTo(x + 4, y - 4); g.lineTo(x - 4, y + 4); g.stroke(); return; } g.fillStyle = PAL[r.A[i] % 9]; g.globalAlpha = r.core[i] ? 1 : 0.55; g.beginPath(); g.arc(x, y, r.core[i] ? 5.5 : 3.8, 0, 7); g.fill(); g.globalAlpha = 1; });
+  if (hov != null) { g.strokeStyle = "#1f2328"; g.lineWidth = 1.5; g.beginPath(); g.ellipse(v.X(P[hov][0]), v.Y(P[hov][1]), v.X(e) - v.X(0), v.Y(0) - v.Y(e), 0, 0, 7); g.stroke(); }
+  return v;
+};
+const choose = (id, cb) => { $(id).innerHTML = Object.keys(SETS).map((k) => `<button>${k}</button>`).join(""); const b = $$("button", $(id)); b.forEach((x) => (x.onclick = () => { b.forEach((y) => y.classList.toggle("on", y === x)); cb(SETS[x.textContent]); })); b[0].classList.add("on"); };
+{
+  let P = SETS.Mezzelune, h = null, v;
+  const draw = () => { const e = val("de"), m = val("dm"), r = dbscan(P, e, m), c = r.core.filter(Boolean).length, z = r.A.filter((a) => a < 0).length; v = show($("#dcv"), P, r, e, h); $("#do").innerHTML = `<b>${r.k} cluster</b>   core ${c}, border ${P.length - c - z}, rumore ${z}` + (h != null ? `\nil punto indicato ha ${r.nb[h].length} punti entro Eps (lui compreso): ${r.core[h] ? "core" : r.A[h] >= 0 ? "border" : "rumore"}` : ""); };
+  choose("#dd", (s) => { P = s; h = null; draw(); }); on("de dm", draw);
+  $("#dcv").onpointermove = (e) => { const r = e.target.getBoundingClientRect(), q = v.inv(((e.clientX - r.left) * 680) / r.width, ((e.clientY - r.top) * 430) / r.height); let b = 0; P.forEach((p, i) => { if (dist(p, q) < dist(P[b], q)) b = i; }); const n = dist(P[b], q) < 0.3 ? b : null; if (n !== h) { h = n; draw(); } };
+}
+{
+  let P = SETS.Mezzelune;
+  const draw = () => { const k = val("kk"), e = val("ke"), d = P.map((p) => P.map((q) => dist(p, q)).sort((a, b) => a - b)[k - 1]).sort((a, b) => a - b), r = dbscan(P, e, k), M = Math.max(...d); plot($("#kcv"), [{ pts: d.map((y, i) => [i, y]), color: "#2a6fdb" }, { pts: [[0, e], [P.length, e]], color: "#c24f1c" }], [0, P.length, 0, Math.max(1, M)], { xl: "punti in ordine", yl: "distanza" }); show($("#kp"), P, r, e); const u = d.filter((x) => x <= e).length; $("#ko").innerHTML = `Con Eps = ${e}: ${u} punti sotto la linea sono core, ${P.length - u} no\n<b>${r.k} cluster</b>, rumore ${r.A.filter((a) => a < 0).length}\nLa distanza conta il punto stesso come primo, come fa MinPts.`; };
+  choose("#kd", (s) => { P = s; draw(); }); on("kk ke", draw);
+}
+</script>
+</body></html>

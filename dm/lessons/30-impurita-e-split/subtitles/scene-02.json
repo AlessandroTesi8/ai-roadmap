@@ -1,0 +1,591 @@
+{
+  "duration": 43.578,
+  "segments": [
+    {
+      "start": 0.512,
+      "end": 3.812,
+      "text": "Per giudicare una domanda, confronta il disordine prima e dopo.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 0.512,
+          "end": 0.632
+        },
+        {
+          "text": "giudicare",
+          "start": 0.672,
+          "end": 1.072
+        },
+        {
+          "text": "una",
+          "start": 1.092,
+          "end": 1.192
+        },
+        {
+          "text": "domanda,",
+          "start": 1.232,
+          "end": 1.592
+        },
+        {
+          "text": "confronta",
+          "start": 1.772,
+          "end": 2.192
+        },
+        {
+          "text": "il",
+          "start": 2.252,
+          "end": 2.292
+        },
+        {
+          "text": "disordine",
+          "start": 2.332,
+          "end": 2.812
+        },
+        {
+          "text": "prima",
+          "start": 2.892,
+          "end": 3.192
+        },
+        {
+          "text": "e",
+          "start": 3.452,
+          "end": 3.492
+        },
+        {
+          "text": "dopo.",
+          "start": 3.552,
+          "end": 3.812
+        }
+      ]
+    },
+    {
+      "start": 4.613,
+      "end": 6.653,
+      "text": "Prima: l'impurità del padre.",
+      "words": [
+        {
+          "text": "Prima:",
+          "start": 4.613,
+          "end": 4.853
+        },
+        {
+          "text": "l'impurità",
+          "start": 5.473,
+          "end": 6.013
+        },
+        {
+          "text": "del",
+          "start": 6.173,
+          "end": 6.293
+        },
+        {
+          "text": "padre.",
+          "start": 6.353,
+          "end": 6.653
+        }
+      ]
+    },
+    {
+      "start": 7.393,
+      "end": 11.854,
+      "text": "Dopo: quella dei figli, ognuno pesato per quanti record contiene.",
+      "words": [
+        {
+          "text": "Dopo:",
+          "start": 7.393,
+          "end": 7.653
+        },
+        {
+          "text": "quella",
+          "start": 8.193,
+          "end": 8.413
+        },
+        {
+          "text": "dei",
+          "start": 8.433,
+          "end": 8.533
+        },
+        {
+          "text": "figli,",
+          "start": 8.573,
+          "end": 8.853
+        },
+        {
+          "text": "ognuno",
+          "start": 9.273,
+          "end": 9.673
+        },
+        {
+          "text": "pesato",
+          "start": 9.753,
+          "end": 10.213
+        },
+        {
+          "text": "per",
+          "start": 10.273,
+          "end": 10.413
+        },
+        {
+          "text": "quanti",
+          "start": 10.513,
+          "end": 10.953
+        },
+        {
+          "text": "record",
+          "start": 11.014,
+          "end": 11.334
+        },
+        {
+          "text": "contiene.",
+          "start": 11.414,
+          "end": 11.854
+        }
+      ]
+    },
+    {
+      "start": 12.614,
+      "end": 14.314,
+      "text": "La differenza è il guadagno.",
+      "words": [
+        {
+          "text": "La",
+          "start": 12.614,
+          "end": 12.674
+        },
+        {
+          "text": "differenza",
+          "start": 12.714,
+          "end": 13.214
+        },
+        {
+          "text": "è",
+          "start": 13.454,
+          "end": 13.494
+        },
+        {
+          "text": "il",
+          "start": 13.594,
+          "end": 13.694
+        },
+        {
+          "text": "guadagno.",
+          "start": 13.754,
+          "end": 14.314
+        }
+      ]
+    },
+    {
+      "start": 15.174,
+      "end": 16.534,
+      "text": "Padre con sette e cinque.",
+      "words": [
+        {
+          "text": "Padre",
+          "start": 15.174,
+          "end": 15.454
+        },
+        {
+          "text": "con",
+          "start": 15.534,
+          "end": 15.674
+        },
+        {
+          "text": "sette",
+          "start": 15.774,
+          "end": 16.034
+        },
+        {
+          "text": "e",
+          "start": 16.074,
+          "end": 16.114
+        },
+        {
+          "text": "cinque.",
+          "start": 16.174,
+          "end": 16.534
+        }
+      ]
+    },
+    {
+      "start": 17.014,
+      "end": 19.915,
+      "text": "I figli hanno cinque e uno, due e quattro.",
+      "words": [
+        {
+          "text": "I",
+          "start": 17.014,
+          "end": 17.054
+        },
+        {
+          "text": "figli",
+          "start": 17.094,
+          "end": 17.394
+        },
+        {
+          "text": "hanno",
+          "start": 17.494,
+          "end": 17.695
+        },
+        {
+          "text": "cinque",
+          "start": 17.795,
+          "end": 18.115
+        },
+        {
+          "text": "e",
+          "start": 18.155,
+          "end": 18.195
+        },
+        {
+          "text": "uno,",
+          "start": 18.275,
+          "end": 18.515
+        },
+        {
+          "text": "due",
+          "start": 18.935,
+          "end": 19.175
+        },
+        {
+          "text": "e",
+          "start": 19.395,
+          "end": 19.435
+        },
+        {
+          "text": "quattro.",
+          "start": 19.495,
+          "end": 19.915
+        }
+      ]
+    },
+    {
+      "start": 20.655,
+      "end": 24.436,
+      "text": "Metà per zero ventotto, più metà per zero quarantaquattro.",
+      "words": [
+        {
+          "text": "Metà",
+          "start": 20.655,
+          "end": 20.855
+        },
+        {
+          "text": "per",
+          "start": 20.935,
+          "end": 21.055
+        },
+        {
+          "text": "zero",
+          "start": 21.135,
+          "end": 21.295
+        },
+        {
+          "text": "ventotto,",
+          "start": 21.335,
+          "end": 21.895
+        },
+        {
+          "text": "più",
+          "start": 22.395,
+          "end": 22.595
+        },
+        {
+          "text": "metà",
+          "start": 22.715,
+          "end": 22.995
+        },
+        {
+          "text": "per",
+          "start": 23.255,
+          "end": 23.395
+        },
+        {
+          "text": "zero",
+          "start": 23.515,
+          "end": 23.695
+        },
+        {
+          "text": "quarantaquattro.",
+          "start": 23.735,
+          "end": 24.436
+        }
+      ]
+    },
+    {
+      "start": 25.076,
+      "end": 26.736,
+      "text": "Il guadagno è zero centoventicinque.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 25.076,
+          "end": 25.136
+        },
+        {
+          "text": "guadagno",
+          "start": 25.176,
+          "end": 25.516
+        },
+        {
+          "text": "è",
+          "start": 25.576,
+          "end": 25.616
+        },
+        {
+          "text": "zero",
+          "start": 25.696,
+          "end": 25.876
+        },
+        {
+          "text": "centoventicinque.",
+          "start": 25.936,
+          "end": 26.736
+        }
+      ]
+    },
+    {
+      "start": 27.416,
+      "end": 30.797,
+      "text": "Con l'entropia si chiama information gain, ma il calcolo è identico.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 27.416,
+          "end": 27.516
+        },
+        {
+          "text": "l'entropia",
+          "start": 27.536,
+          "end": 27.936
+        },
+        {
+          "text": "si",
+          "start": 27.996,
+          "end": 28.056
+        },
+        {
+          "text": "chiama",
+          "start": 28.096,
+          "end": 28.296
+        },
+        {
+          "text": "information",
+          "start": 28.476,
+          "end": 29.136
+        },
+        {
+          "text": "gain,",
+          "start": 29.216,
+          "end": 29.516
+        },
+        {
+          "text": "ma",
+          "start": 29.796,
+          "end": 29.856
+        },
+        {
+          "text": "il",
+          "start": 29.896,
+          "end": 29.956
+        },
+        {
+          "text": "calcolo",
+          "start": 29.976,
+          "end": 30.276
+        },
+        {
+          "text": "è",
+          "start": 30.316,
+          "end": 30.356
+        },
+        {
+          "text": "identico.",
+          "start": 30.356,
+          "end": 30.797
+        }
+      ]
+    },
+    {
+      "start": 31.797,
+      "end": 34.637,
+      "text": "Per il reddito provi tutte le soglie, e tieni la migliore:",
+      "words": [
+        {
+          "text": "Per",
+          "start": 31.797,
+          "end": 31.917
+        },
+        {
+          "text": "il",
+          "start": 31.937,
+          "end": 32.017
+        },
+        {
+          "text": "reddito",
+          "start": 32.057,
+          "end": 32.337
+        },
+        {
+          "text": "provi",
+          "start": 32.397,
+          "end": 32.617
+        },
+        {
+          "text": "tutte",
+          "start": 32.737,
+          "end": 33.077
+        },
+        {
+          "text": "le",
+          "start": 33.117,
+          "end": 33.177
+        },
+        {
+          "text": "soglie,",
+          "start": 33.237,
+          "end": 33.597
+        },
+        {
+          "text": "e",
+          "start": 33.837,
+          "end": 33.877
+        },
+        {
+          "text": "tieni",
+          "start": 33.917,
+          "end": 34.117
+        },
+        {
+          "text": "la",
+          "start": 34.177,
+          "end": 34.217
+        },
+        {
+          "text": "migliore:",
+          "start": 34.257,
+          "end": 34.637
+        }
+      ]
+    },
+    {
+      "start": 35.377,
+      "end": 36.337,
+      "text": "qui novantasette.",
+      "words": [
+        {
+          "text": "qui",
+          "start": 35.377,
+          "end": 35.477
+        },
+        {
+          "text": "novantasette.",
+          "start": 35.677,
+          "end": 36.337
+        }
+      ]
+    },
+    {
+      "start": 37.197,
+      "end": 40.238,
+      "text": "E una scorciatoia: il padre è uguale per tutti i candidati,",
+      "words": [
+        {
+          "text": "E",
+          "start": 37.197,
+          "end": 37.237
+        },
+        {
+          "text": "una",
+          "start": 37.278,
+          "end": 37.378
+        },
+        {
+          "text": "scorciatoia:",
+          "start": 37.398,
+          "end": 37.958
+        },
+        {
+          "text": "il",
+          "start": 38.458,
+          "end": 38.538
+        },
+        {
+          "text": "padre",
+          "start": 38.578,
+          "end": 38.798
+        },
+        {
+          "text": "è",
+          "start": 38.918,
+          "end": 38.958
+        },
+        {
+          "text": "uguale",
+          "start": 39.038,
+          "end": 39.338
+        },
+        {
+          "text": "per",
+          "start": 39.378,
+          "end": 39.478
+        },
+        {
+          "text": "tutti",
+          "start": 39.518,
+          "end": 39.698
+        },
+        {
+          "text": "i",
+          "start": 39.738,
+          "end": 39.778
+        },
+        {
+          "text": "candidati,",
+          "start": 39.758,
+          "end": 40.238
+        }
+      ]
+    },
+    {
+      "start": 40.538,
+      "end": 43.078,
+      "text": "quindi basta cercare i figli meno disordinati.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 40.538,
+          "end": 40.778
+        },
+        {
+          "text": "basta",
+          "start": 40.898,
+          "end": 41.138
+        },
+        {
+          "text": "cercare",
+          "start": 41.198,
+          "end": 41.518
+        },
+        {
+          "text": "i",
+          "start": 41.578,
+          "end": 41.618
+        },
+        {
+          "text": "figli",
+          "start": 41.658,
+          "end": 42.038
+        },
+        {
+          "text": "meno",
+          "start": 42.118,
+          "end": 42.338
+        },
+        {
+          "text": "disordinati.",
+          "start": 42.378,
+          "end": 43.078
+        }
+      ]
+    }
+  ]
+}

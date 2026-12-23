@@ -1,0 +1,584 @@
+{
+  "duration": 40.548,
+  "segments": [
+    {
+      "start": 0.485,
+      "end": 5.426,
+      "text": "Il guadagno di FOIL confronta la regola prima e dopo l'aggiunta di una condizione.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.485,
+          "end": 0.565
+        },
+        {
+          "text": "guadagno",
+          "start": 0.605,
+          "end": 1.005
+        },
+        {
+          "text": "di",
+          "start": 1.065,
+          "end": 1.125
+        },
+        {
+          "text": "FOIL",
+          "start": 1.205,
+          "end": 1.606
+        },
+        {
+          "text": "confronta",
+          "start": 2.126,
+          "end": 2.526
+        },
+        {
+          "text": "la",
+          "start": 2.586,
+          "end": 2.626
+        },
+        {
+          "text": "regola",
+          "start": 2.646,
+          "end": 2.906
+        },
+        {
+          "text": "prima",
+          "start": 3.026,
+          "end": 3.346
+        },
+        {
+          "text": "e",
+          "start": 3.566,
+          "end": 3.606
+        },
+        {
+          "text": "dopo",
+          "start": 3.726,
+          "end": 3.986
+        },
+        {
+          "text": "l'aggiunta",
+          "start": 4.026,
+          "end": 4.506
+        },
+        {
+          "text": "di",
+          "start": 4.546,
+          "end": 4.586
+        },
+        {
+          "text": "una",
+          "start": 4.626,
+          "end": 4.726
+        },
+        {
+          "text": "condizione.",
+          "start": 4.766,
+          "end": 5.426
+        }
+      ]
+    },
+    {
+      "start": 6.266,
+      "end": 9.086,
+      "text": "Dentro la parentesi c'è quanto è migliorata la precisione,",
+      "words": [
+        {
+          "text": "Dentro",
+          "start": 6.266,
+          "end": 6.486
+        },
+        {
+          "text": "la",
+          "start": 6.566,
+          "end": 6.626
+        },
+        {
+          "text": "parentesi",
+          "start": 6.646,
+          "end": 7.046
+        },
+        {
+          "text": "c'è",
+          "start": 7.206,
+          "end": 7.326
+        },
+        {
+          "text": "quanto",
+          "start": 7.446,
+          "end": 7.746
+        },
+        {
+          "text": "è",
+          "start": 7.806,
+          "end": 7.846
+        },
+        {
+          "text": "migliorata",
+          "start": 7.926,
+          "end": 8.406
+        },
+        {
+          "text": "la",
+          "start": 8.446,
+          "end": 8.506
+        },
+        {
+          "text": "precisione,",
+          "start": 8.526,
+          "end": 9.086
+        }
+      ]
+    },
+    {
+      "start": 9.406,
+      "end": 10.066,
+      "text": "in logaritmi.",
+      "words": [
+        {
+          "text": "in",
+          "start": 9.406,
+          "end": 9.506
+        },
+        {
+          "text": "logaritmi.",
+          "start": 9.546,
+          "end": 10.066
+        }
+      ]
+    },
+    {
+      "start": 10.706,
+      "end": 13.046,
+      "text": "Fuori c'è il numero di positivi che copri ancora.",
+      "words": [
+        {
+          "text": "Fuori",
+          "start": 10.706,
+          "end": 10.986
+        },
+        {
+          "text": "c'è",
+          "start": 11.146,
+          "end": 11.246
+        },
+        {
+          "text": "il",
+          "start": 11.286,
+          "end": 11.366
+        },
+        {
+          "text": "numero",
+          "start": 11.386,
+          "end": 11.626
+        },
+        {
+          "text": "di",
+          "start": 11.666,
+          "end": 11.726
+        },
+        {
+          "text": "positivi",
+          "start": 11.786,
+          "end": 12.186
+        },
+        {
+          "text": "che",
+          "start": 12.246,
+          "end": 12.326
+        },
+        {
+          "text": "copri",
+          "start": 12.406,
+          "end": 12.646
+        },
+        {
+          "text": "ancora.",
+          "start": 12.706,
+          "end": 13.046
+        }
+      ]
+    },
+    {
+      "start": 13.546,
+      "end": 15.966,
+      "text": "Per avere un guadagno alto servono entrambi.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 13.546,
+          "end": 13.646
+        },
+        {
+          "text": "avere",
+          "start": 13.686,
+          "end": 13.846
+        },
+        {
+          "text": "un",
+          "start": 13.886,
+          "end": 13.926
+        },
+        {
+          "text": "guadagno",
+          "start": 13.966,
+          "end": 14.306
+        },
+        {
+          "text": "alto",
+          "start": 14.386,
+          "end": 14.646
+        },
+        {
+          "text": "servono",
+          "start": 14.726,
+          "end": 15.146
+        },
+        {
+          "text": "entrambi.",
+          "start": 15.346,
+          "end": 15.966
+        }
+      ]
+    },
+    {
+      "start": 16.766,
+      "end": 19.487,
+      "text": "Si parte con cinque positivi e cinque negativi.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 16.766,
+          "end": 16.826
+        },
+        {
+          "text": "parte",
+          "start": 16.867,
+          "end": 17.107
+        },
+        {
+          "text": "con",
+          "start": 17.167,
+          "end": 17.347
+        },
+        {
+          "text": "cinque",
+          "start": 17.447,
+          "end": 17.807
+        },
+        {
+          "text": "positivi",
+          "start": 17.847,
+          "end": 18.327
+        },
+        {
+          "text": "e",
+          "start": 18.507,
+          "end": 18.547
+        },
+        {
+          "text": "cinque",
+          "start": 18.707,
+          "end": 19.007
+        },
+        {
+          "text": "negativi.",
+          "start": 19.047,
+          "end": 19.487
+        }
+      ]
+    },
+    {
+      "start": 20.007,
+      "end": 23.467,
+      "text": "Dopo la condizione, quattro e uno: due virgola sette.",
+      "words": [
+        {
+          "text": "Dopo",
+          "start": 20.007,
+          "end": 20.187
+        },
+        {
+          "text": "la",
+          "start": 20.227,
+          "end": 20.287
+        },
+        {
+          "text": "condizione,",
+          "start": 20.307,
+          "end": 20.907
+        },
+        {
+          "text": "quattro",
+          "start": 21.147,
+          "end": 21.567
+        },
+        {
+          "text": "e",
+          "start": 21.827,
+          "end": 21.867
+        },
+        {
+          "text": "uno:",
+          "start": 21.967,
+          "end": 22.107
+        },
+        {
+          "text": "due",
+          "start": 22.567,
+          "end": 22.767
+        },
+        {
+          "text": "virgola",
+          "start": 22.807,
+          "end": 23.127
+        },
+        {
+          "text": "sette.",
+          "start": 23.167,
+          "end": 23.467
+        }
+      ]
+    },
+    {
+      "start": 24.607,
+      "end": 26.867,
+      "text": "L'altra misura è il rapporto di verosimiglianza.",
+      "words": [
+        {
+          "text": "L'altra",
+          "start": 24.607,
+          "end": 24.827
+        },
+        {
+          "text": "misura",
+          "start": 24.867,
+          "end": 25.127
+        },
+        {
+          "text": "è",
+          "start": 25.287,
+          "end": 25.327
+        },
+        {
+          "text": "il",
+          "start": 25.367,
+          "end": 25.447
+        },
+        {
+          "text": "rapporto",
+          "start": 25.467,
+          "end": 25.847
+        },
+        {
+          "text": "di",
+          "start": 25.887,
+          "end": 25.967
+        },
+        {
+          "text": "verosimiglianza.",
+          "start": 26.047,
+          "end": 26.867
+        }
+      ]
+    },
+    {
+      "start": 27.347,
+      "end": 30.827,
+      "text": "Confronta i conteggi osservati con quelli che avresti rispondendo a caso.",
+      "words": [
+        {
+          "text": "Confronta",
+          "start": 27.347,
+          "end": 27.787
+        },
+        {
+          "text": "i",
+          "start": 27.807,
+          "end": 27.847
+        },
+        {
+          "text": "conteggi",
+          "start": 27.867,
+          "end": 28.267
+        },
+        {
+          "text": "osservati",
+          "start": 28.327,
+          "end": 28.927
+        },
+        {
+          "text": "con",
+          "start": 29.067,
+          "end": 29.187
+        },
+        {
+          "text": "quelli",
+          "start": 29.227,
+          "end": 29.427
+        },
+        {
+          "text": "che",
+          "start": 29.447,
+          "end": 29.527
+        },
+        {
+          "text": "avresti",
+          "start": 29.547,
+          "end": 29.807
+        },
+        {
+          "text": "rispondendo",
+          "start": 29.847,
+          "end": 30.387
+        },
+        {
+          "text": "a",
+          "start": 30.427,
+          "end": 30.467
+        },
+        {
+          "text": "caso.",
+          "start": 30.527,
+          "end": 30.827
+        }
+      ]
+    },
+    {
+      "start": 31.547,
+      "end": 34.648,
+      "text": "Nell'esempio di prima, la regola grande vale novantanove virgola nove,",
+      "words": [
+        {
+          "text": "Nell'esempio",
+          "start": 31.547,
+          "end": 31.987
+        },
+        {
+          "text": "di",
+          "start": 32.027,
+          "end": 32.087
+        },
+        {
+          "text": "prima,",
+          "start": 32.127,
+          "end": 32.368
+        },
+        {
+          "text": "la",
+          "start": 32.508,
+          "end": 32.568
+        },
+        {
+          "text": "regola",
+          "start": 32.608,
+          "end": 32.848
+        },
+        {
+          "text": "grande",
+          "start": 32.888,
+          "end": 33.168
+        },
+        {
+          "text": "vale",
+          "start": 33.208,
+          "end": 33.388
+        },
+        {
+          "text": "novantanove",
+          "start": 33.448,
+          "end": 34.028
+        },
+        {
+          "text": "virgola",
+          "start": 34.068,
+          "end": 34.348
+        },
+        {
+          "text": "nove,",
+          "start": 34.388,
+          "end": 34.648
+        }
+      ]
+    },
+    {
+      "start": 34.988,
+      "end": 36.728,
+      "text": "quella piccola cinque e sei.",
+      "words": [
+        {
+          "text": "quella",
+          "start": 34.988,
+          "end": 35.188
+        },
+        {
+          "text": "piccola",
+          "start": 35.228,
+          "end": 35.568
+        },
+        {
+          "text": "cinque",
+          "start": 35.788,
+          "end": 36.228
+        },
+        {
+          "text": "e",
+          "start": 36.368,
+          "end": 36.408
+        },
+        {
+          "text": "sei.",
+          "start": 36.508,
+          "end": 36.728
+        }
+      ]
+    },
+    {
+      "start": 37.508,
+      "end": 40.048,
+      "text": "Finalmente i numeri danno ragione al buon senso.",
+      "words": [
+        {
+          "text": "Finalmente",
+          "start": 37.508,
+          "end": 38.148
+        },
+        {
+          "text": "i",
+          "start": 38.408,
+          "end": 38.448
+        },
+        {
+          "text": "numeri",
+          "start": 38.508,
+          "end": 38.788
+        },
+        {
+          "text": "danno",
+          "start": 38.828,
+          "end": 39.028
+        },
+        {
+          "text": "ragione",
+          "start": 39.068,
+          "end": 39.348
+        },
+        {
+          "text": "al",
+          "start": 39.368,
+          "end": 39.448
+        },
+        {
+          "text": "buon",
+          "start": 39.488,
+          "end": 39.628
+        },
+        {
+          "text": "senso.",
+          "start": 39.708,
+          "end": 40.048
+        }
+      ]
+    }
+  ]
+}

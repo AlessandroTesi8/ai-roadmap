@@ -1,0 +1,725 @@
+{
+  "duration": 45.61,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.121,
+      "text": "Due parametri, e il risultato ci dipende moltissimo.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 0.08,
+          "end": 0.24
+        },
+        {
+          "text": "parametri,",
+          "start": 0.28,
+          "end": 0.76
+        },
+        {
+          "text": "e",
+          "start": 1.26,
+          "end": 1.3
+        },
+        {
+          "text": "il",
+          "start": 1.38,
+          "end": 1.46
+        },
+        {
+          "text": "risultato",
+          "start": 1.54,
+          "end": 2.08
+        },
+        {
+          "text": "ci",
+          "start": 2.12,
+          "end": 2.201
+        },
+        {
+          "text": "dipende",
+          "start": 2.241,
+          "end": 2.521
+        },
+        {
+          "text": "moltissimo.",
+          "start": 2.561,
+          "end": 3.121
+        }
+      ]
+    },
+    {
+      "start": 3.781,
+      "end": 5.801,
+      "text": "Raggio troppo grande, e tutto si fonde.",
+      "words": [
+        {
+          "text": "Raggio",
+          "start": 3.781,
+          "end": 4.021
+        },
+        {
+          "text": "troppo",
+          "start": 4.081,
+          "end": 4.321
+        },
+        {
+          "text": "grande,",
+          "start": 4.361,
+          "end": 4.721
+        },
+        {
+          "text": "e",
+          "start": 5.021,
+          "end": 5.061
+        },
+        {
+          "text": "tutto",
+          "start": 5.141,
+          "end": 5.341
+        },
+        {
+          "text": "si",
+          "start": 5.381,
+          "end": 5.461
+        },
+        {
+          "text": "fonde.",
+          "start": 5.501,
+          "end": 5.801
+        }
+      ]
+    },
+    {
+      "start": 6.221,
+      "end": 8.362,
+      "text": "Troppo piccolo, e tutto è rumore.",
+      "words": [
+        {
+          "text": "Troppo",
+          "start": 6.221,
+          "end": 6.481
+        },
+        {
+          "text": "piccolo,",
+          "start": 6.541,
+          "end": 6.962
+        },
+        {
+          "text": "e",
+          "start": 7.222,
+          "end": 7.2620000000000005
+        },
+        {
+          "text": "tutto",
+          "start": 7.442,
+          "end": 7.782
+        },
+        {
+          "text": "è",
+          "start": 7.882,
+          "end": 7.922
+        },
+        {
+          "text": "rumore.",
+          "start": 8.022,
+          "end": 8.362
+        }
+      ]
+    },
+    {
+      "start": 9.002,
+      "end": 9.622,
+      "text": "Come si sceglie?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 9.002,
+          "end": 9.162
+        },
+        {
+          "text": "si",
+          "start": 9.202,
+          "end": 9.282
+        },
+        {
+          "text": "sceglie?",
+          "start": 9.322,
+          "end": 9.622
+        }
+      ]
+    },
+    {
+      "start": 10.682,
+      "end": 13.483,
+      "text": "Fissi il numero minimo di punti, per esempio quattro.",
+      "words": [
+        {
+          "text": "Fissi",
+          "start": 10.682,
+          "end": 11.023
+        },
+        {
+          "text": "il",
+          "start": 11.043,
+          "end": 11.103
+        },
+        {
+          "text": "numero",
+          "start": 11.163,
+          "end": 11.443
+        },
+        {
+          "text": "minimo",
+          "start": 11.523,
+          "end": 11.823
+        },
+        {
+          "text": "di",
+          "start": 11.863,
+          "end": 11.943
+        },
+        {
+          "text": "punti,",
+          "start": 11.983,
+          "end": 12.343
+        },
+        {
+          "text": "per",
+          "start": 12.723,
+          "end": 12.823
+        },
+        {
+          "text": "esempio",
+          "start": 12.843,
+          "end": 13.103
+        },
+        {
+          "text": "quattro.",
+          "start": 13.143,
+          "end": 13.483
+        }
+      ]
+    },
+    {
+      "start": 14.063,
+      "end": 17.284,
+      "text": "Per ogni punto misuri quanto è lontano il suo quarto vicino.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 14.063,
+          "end": 14.163
+        },
+        {
+          "text": "ogni",
+          "start": 14.203,
+          "end": 14.343
+        },
+        {
+          "text": "punto",
+          "start": 14.383,
+          "end": 14.643
+        },
+        {
+          "text": "misuri",
+          "start": 14.683,
+          "end": 14.983
+        },
+        {
+          "text": "quanto",
+          "start": 15.083,
+          "end": 15.404
+        },
+        {
+          "text": "è",
+          "start": 15.424,
+          "end": 15.464
+        },
+        {
+          "text": "lontano",
+          "start": 15.524,
+          "end": 15.884
+        },
+        {
+          "text": "il",
+          "start": 15.924,
+          "end": 15.984
+        },
+        {
+          "text": "suo",
+          "start": 16.064,
+          "end": 16.204
+        },
+        {
+          "text": "quarto",
+          "start": 16.404,
+          "end": 16.844
+        },
+        {
+          "text": "vicino.",
+          "start": 16.884,
+          "end": 17.284
+        }
+      ]
+    },
+    {
+      "start": 18.044,
+      "end": 19.725,
+      "text": "Metti questi numeri in ordine crescente.",
+      "words": [
+        {
+          "text": "Metti",
+          "start": 18.044,
+          "end": 18.264
+        },
+        {
+          "text": "questi",
+          "start": 18.304,
+          "end": 18.524
+        },
+        {
+          "text": "numeri",
+          "start": 18.584,
+          "end": 18.804
+        },
+        {
+          "text": "in",
+          "start": 18.844,
+          "end": 18.884
+        },
+        {
+          "text": "ordine",
+          "start": 18.924,
+          "end": 19.164
+        },
+        {
+          "text": "crescente.",
+          "start": 19.204,
+          "end": 19.725
+        }
+      ]
+    },
+    {
+      "start": 20.565,
+      "end": 23.745,
+      "text": "Chi sta dentro un cluster ha il quarto vicino a portata di mano:",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 20.565,
+          "end": 20.645
+        },
+        {
+          "text": "sta",
+          "start": 20.685,
+          "end": 20.765
+        },
+        {
+          "text": "dentro",
+          "start": 20.845,
+          "end": 21.085
+        },
+        {
+          "text": "un",
+          "start": 21.145,
+          "end": 21.205
+        },
+        {
+          "text": "cluster",
+          "start": 21.265,
+          "end": 21.805
+        },
+        {
+          "text": "ha",
+          "start": 22.185,
+          "end": 22.225
+        },
+        {
+          "text": "il",
+          "start": 22.305,
+          "end": 22.365
+        },
+        {
+          "text": "quarto",
+          "start": 22.405,
+          "end": 22.665
+        },
+        {
+          "text": "vicino",
+          "start": 22.705,
+          "end": 22.965
+        },
+        {
+          "text": "a",
+          "start": 23.005,
+          "end": 23.045
+        },
+        {
+          "text": "portata",
+          "start": 23.085,
+          "end": 23.405
+        },
+        {
+          "text": "di",
+          "start": 23.425,
+          "end": 23.485
+        },
+        {
+          "text": "mano:",
+          "start": 23.545,
+          "end": 23.745
+        }
+      ]
+    },
+    {
+      "start": 24.226,
+      "end": 25.446,
+      "text": "la curva è bassa e piatta.",
+      "words": [
+        {
+          "text": "la",
+          "start": 24.226,
+          "end": 24.286
+        },
+        {
+          "text": "curva",
+          "start": 24.326,
+          "end": 24.586
+        },
+        {
+          "text": "è",
+          "start": 24.626,
+          "end": 24.666
+        },
+        {
+          "text": "bassa",
+          "start": 24.686,
+          "end": 24.966
+        },
+        {
+          "text": "e",
+          "start": 25.026,
+          "end": 25.066
+        },
+        {
+          "text": "piatta.",
+          "start": 25.086,
+          "end": 25.446
+        }
+      ]
+    },
+    {
+      "start": 25.986,
+      "end": 28.427,
+      "text": "Il rumore ce l'ha lontano: la curva si impenna.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 25.986,
+          "end": 26.066
+        },
+        {
+          "text": "rumore",
+          "start": 26.086,
+          "end": 26.386
+        },
+        {
+          "text": "ce",
+          "start": 26.446,
+          "end": 26.526
+        },
+        {
+          "text": "l'ha",
+          "start": 26.546,
+          "end": 26.626
+        },
+        {
+          "text": "lontano:",
+          "start": 26.686,
+          "end": 27.066
+        },
+        {
+          "text": "la",
+          "start": 27.466,
+          "end": 27.526
+        },
+        {
+          "text": "curva",
+          "start": 27.566,
+          "end": 27.806
+        },
+        {
+          "text": "si",
+          "start": 27.866,
+          "end": 27.926
+        },
+        {
+          "text": "impenna.",
+          "start": 27.986,
+          "end": 28.427
+        }
+      ]
+    },
+    {
+      "start": 29.147,
+      "end": 32.647,
+      "text": "Il ginocchio, dove cambia pendenza, separa i due mondi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 29.147,
+          "end": 29.247
+        },
+        {
+          "text": "ginocchio,",
+          "start": 29.307,
+          "end": 29.807
+        },
+        {
+          "text": "dove",
+          "start": 30.167,
+          "end": 30.307
+        },
+        {
+          "text": "cambia",
+          "start": 30.367,
+          "end": 30.587
+        },
+        {
+          "text": "pendenza,",
+          "start": 30.607,
+          "end": 31.187
+        },
+        {
+          "text": "separa",
+          "start": 31.687,
+          "end": 32.047
+        },
+        {
+          "text": "i",
+          "start": 32.107,
+          "end": 32.147
+        },
+        {
+          "text": "due",
+          "start": 32.167,
+          "end": 32.287
+        },
+        {
+          "text": "mondi.",
+          "start": 32.327,
+          "end": 32.647
+        }
+      ]
+    },
+    {
+      "start": 33.308,
+      "end": 35.488,
+      "text": "Leggi l'altezza, e quello è il tuo Eps.",
+      "words": [
+        {
+          "text": "Leggi",
+          "start": 33.308,
+          "end": 33.508
+        },
+        {
+          "text": "l'altezza,",
+          "start": 33.548,
+          "end": 34.068
+        },
+        {
+          "text": "e",
+          "start": 34.468,
+          "end": 34.508
+        },
+        {
+          "text": "quello",
+          "start": 34.568,
+          "end": 34.808
+        },
+        {
+          "text": "è",
+          "start": 34.848,
+          "end": 34.888
+        },
+        {
+          "text": "il",
+          "start": 34.908,
+          "end": 34.968
+        },
+        {
+          "text": "tuo",
+          "start": 35.008,
+          "end": 35.128
+        },
+        {
+          "text": "Eps.",
+          "start": 35.248,
+          "end": 35.488
+        }
+      ]
+    },
+    {
+      "start": 36.648,
+      "end": 39.069,
+      "text": "Se il ginocchio non si vede, o se ne vedi due,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 36.648,
+          "end": 36.708
+        },
+        {
+          "text": "il",
+          "start": 36.768,
+          "end": 36.828
+        },
+        {
+          "text": "ginocchio",
+          "start": 36.848,
+          "end": 37.189
+        },
+        {
+          "text": "non",
+          "start": 37.209,
+          "end": 37.329
+        },
+        {
+          "text": "si",
+          "start": 37.389,
+          "end": 37.469
+        },
+        {
+          "text": "vede,",
+          "start": 37.529,
+          "end": 37.809
+        },
+        {
+          "text": "o",
+          "start": 38.229,
+          "end": 38.269
+        },
+        {
+          "text": "se",
+          "start": 38.389,
+          "end": 38.449
+        },
+        {
+          "text": "ne",
+          "start": 38.489,
+          "end": 38.549
+        },
+        {
+          "text": "vedi",
+          "start": 38.569,
+          "end": 38.749
+        },
+        {
+          "text": "due,",
+          "start": 38.789,
+          "end": 39.069
+        }
+      ]
+    },
+    {
+      "start": 39.669,
+      "end": 44.67,
+      "text": "è un segnale: probabilmente ci sono densità diverse, e un raggio solo non andrà bene",
+      "words": [
+        {
+          "text": "è",
+          "start": 39.669,
+          "end": 39.709
+        },
+        {
+          "text": "un",
+          "start": 39.789,
+          "end": 39.849
+        },
+        {
+          "text": "segnale:",
+          "start": 39.889,
+          "end": 40.329
+        },
+        {
+          "text": "probabilmente",
+          "start": 41.029,
+          "end": 41.63
+        },
+        {
+          "text": "ci",
+          "start": 41.67,
+          "end": 41.75
+        },
+        {
+          "text": "sono",
+          "start": 41.81,
+          "end": 41.99
+        },
+        {
+          "text": "densità",
+          "start": 42.07,
+          "end": 42.41
+        },
+        {
+          "text": "diverse,",
+          "start": 42.47,
+          "end": 42.93
+        },
+        {
+          "text": "e",
+          "start": 43.27,
+          "end": 43.31
+        },
+        {
+          "text": "un",
+          "start": 43.37,
+          "end": 43.43
+        },
+        {
+          "text": "raggio",
+          "start": 43.45,
+          "end": 43.67
+        },
+        {
+          "text": "solo",
+          "start": 43.73,
+          "end": 43.97
+        },
+        {
+          "text": "non",
+          "start": 44.15,
+          "end": 44.27
+        },
+        {
+          "text": "andrà",
+          "start": 44.31,
+          "end": 44.47
+        },
+        {
+          "text": "bene",
+          "start": 44.53,
+          "end": 44.67
+        }
+      ]
+    },
+    {
+      "start": 44.71,
+      "end": 45.11,
+      "text": "per tutti.",
+      "words": [
+        {
+          "text": "per",
+          "start": 44.71,
+          "end": 44.81
+        },
+        {
+          "text": "tutti.",
+          "start": 44.85,
+          "end": 45.11
+        }
+      ]
+    }
+  ]
+}

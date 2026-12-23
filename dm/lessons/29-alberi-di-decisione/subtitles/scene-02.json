@@ -1,0 +1,644 @@
+{
+  "duration": 40.731,
+  "segments": [
+    {
+      "start": 0.645,
+      "end": 2.745,
+      "text": "Una banca deve decidere a chi prestare soldi.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.645,
+          "end": 0.785
+        },
+        {
+          "text": "banca",
+          "start": 0.805,
+          "end": 1.045
+        },
+        {
+          "text": "deve",
+          "start": 1.165,
+          "end": 1.325
+        },
+        {
+          "text": "decidere",
+          "start": 1.385,
+          "end": 1.745
+        },
+        {
+          "text": "a",
+          "start": 1.785,
+          "end": 1.825
+        },
+        {
+          "text": "chi",
+          "start": 1.885,
+          "end": 1.965
+        },
+        {
+          "text": "prestare",
+          "start": 2.045,
+          "end": 2.405
+        },
+        {
+          "text": "soldi.",
+          "start": 2.445,
+          "end": 2.745
+        }
+      ]
+    },
+    {
+      "start": 3.445,
+      "end": 5.985,
+      "text": "Un albero di decisione è come il gioco delle venti domande.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 3.445,
+          "end": 3.525
+        },
+        {
+          "text": "albero",
+          "start": 3.585,
+          "end": 3.845
+        },
+        {
+          "text": "di",
+          "start": 3.885,
+          "end": 3.945
+        },
+        {
+          "text": "decisione",
+          "start": 3.985,
+          "end": 4.445
+        },
+        {
+          "text": "è",
+          "start": 4.545,
+          "end": 4.585
+        },
+        {
+          "text": "come",
+          "start": 4.645,
+          "end": 4.805
+        },
+        {
+          "text": "il",
+          "start": 4.825,
+          "end": 4.885
+        },
+        {
+          "text": "gioco",
+          "start": 4.925,
+          "end": 5.125
+        },
+        {
+          "text": "delle",
+          "start": 5.165,
+          "end": 5.325
+        },
+        {
+          "text": "venti",
+          "start": 5.365,
+          "end": 5.565
+        },
+        {
+          "text": "domande.",
+          "start": 5.605,
+          "end": 5.985
+        }
+      ]
+    },
+    {
+      "start": 6.486,
+      "end": 9.646,
+      "text": "In ogni nodo c'è una domanda, su ogni ramo una risposta,",
+      "words": [
+        {
+          "text": "In",
+          "start": 6.486,
+          "end": 6.566
+        },
+        {
+          "text": "ogni",
+          "start": 6.606,
+          "end": 6.746
+        },
+        {
+          "text": "nodo",
+          "start": 6.806,
+          "end": 7.006
+        },
+        {
+          "text": "c'è",
+          "start": 7.086,
+          "end": 7.206
+        },
+        {
+          "text": "una",
+          "start": 7.266,
+          "end": 7.386
+        },
+        {
+          "text": "domanda,",
+          "start": 7.426,
+          "end": 7.786
+        },
+        {
+          "text": "su",
+          "start": 8.146,
+          "end": 8.226
+        },
+        {
+          "text": "ogni",
+          "start": 8.306,
+          "end": 8.466
+        },
+        {
+          "text": "ramo",
+          "start": 8.526,
+          "end": 8.766
+        },
+        {
+          "text": "una",
+          "start": 8.986,
+          "end": 9.106
+        },
+        {
+          "text": "risposta,",
+          "start": 9.146,
+          "end": 9.646
+        }
+      ]
+    },
+    {
+      "start": 10.006,
+      "end": 11.086,
+      "text": "in fondo la decisione.",
+      "words": [
+        {
+          "text": "in",
+          "start": 10.006,
+          "end": 10.086
+        },
+        {
+          "text": "fondo",
+          "start": 10.126,
+          "end": 10.366
+        },
+        {
+          "text": "la",
+          "start": 10.506,
+          "end": 10.566
+        },
+        {
+          "text": "decisione.",
+          "start": 10.606,
+          "end": 11.086
+        }
+      ]
+    },
+    {
+      "start": 11.946,
+      "end": 15.727,
+      "text": "Arriva una persona senza casa di proprietà, sposata, con ottantamila euro.",
+      "words": [
+        {
+          "text": "Arriva",
+          "start": 11.946,
+          "end": 12.186
+        },
+        {
+          "text": "una",
+          "start": 12.287,
+          "end": 12.407
+        },
+        {
+          "text": "persona",
+          "start": 12.427,
+          "end": 12.727
+        },
+        {
+          "text": "senza",
+          "start": 12.807,
+          "end": 13.047
+        },
+        {
+          "text": "casa",
+          "start": 13.107,
+          "end": 13.287
+        },
+        {
+          "text": "di",
+          "start": 13.307,
+          "end": 13.367
+        },
+        {
+          "text": "proprietà,",
+          "start": 13.407,
+          "end": 13.767
+        },
+        {
+          "text": "sposata,",
+          "start": 14.087,
+          "end": 14.587
+        },
+        {
+          "text": "con",
+          "start": 14.787,
+          "end": 14.907
+        },
+        {
+          "text": "ottantamila",
+          "start": 14.947,
+          "end": 15.447
+        },
+        {
+          "text": "euro.",
+          "start": 15.527,
+          "end": 15.727
+        }
+      ]
+    },
+    {
+      "start": 16.727,
+      "end": 17.507,
+      "text": "Parti dalla radice.",
+      "words": [
+        {
+          "text": "Parti",
+          "start": 16.727,
+          "end": 16.947
+        },
+        {
+          "text": "dalla",
+          "start": 16.987,
+          "end": 17.147
+        },
+        {
+          "text": "radice.",
+          "start": 17.187,
+          "end": 17.507
+        }
+      ]
+    },
+    {
+      "start": 17.967,
+      "end": 18.528,
+      "text": "Casa propria?",
+      "words": [
+        {
+          "text": "Casa",
+          "start": 17.967,
+          "end": 18.168
+        },
+        {
+          "text": "propria?",
+          "start": 18.208,
+          "end": 18.528
+        }
+      ]
+    },
+    {
+      "start": 19.068,
+      "end": 19.148,
+      "text": "No.",
+      "words": [
+        {
+          "text": "No.",
+          "start": 19.068,
+          "end": 19.148
+        }
+      ]
+    },
+    {
+      "start": 19.728,
+      "end": 20.348,
+      "text": "Stato civile?",
+      "words": [
+        {
+          "text": "Stato",
+          "start": 19.728,
+          "end": 19.968
+        },
+        {
+          "text": "civile?",
+          "start": 20.008,
+          "end": 20.348
+        }
+      ]
+    },
+    {
+      "start": 20.748,
+      "end": 21.168,
+      "text": "Sposata.",
+      "words": [
+        {
+          "text": "Sposata.",
+          "start": 20.748,
+          "end": 21.168
+        }
+      ]
+    },
+    {
+      "start": 21.668,
+      "end": 23.868,
+      "text": "Foglia: no, non sarà insolvente.",
+      "words": [
+        {
+          "text": "Foglia:",
+          "start": 21.668,
+          "end": 21.968
+        },
+        {
+          "text": "no,",
+          "start": 22.508,
+          "end": 22.588
+        },
+        {
+          "text": "non",
+          "start": 22.948,
+          "end": 23.088
+        },
+        {
+          "text": "sarà",
+          "start": 23.128,
+          "end": 23.288
+        },
+        {
+          "text": "insolvente.",
+          "start": 23.328,
+          "end": 23.868
+        }
+      ]
+    },
+    {
+      "start": 24.629,
+      "end": 25.769,
+      "text": "Due domande e hai finito.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 24.629,
+          "end": 24.769
+        },
+        {
+          "text": "domande",
+          "start": 24.789,
+          "end": 25.129
+        },
+        {
+          "text": "e",
+          "start": 25.269,
+          "end": 25.309
+        },
+        {
+          "text": "hai",
+          "start": 25.329,
+          "end": 25.429
+        },
+        {
+          "text": "finito.",
+          "start": 25.449,
+          "end": 25.769
+        }
+      ]
+    },
+    {
+      "start": 26.349,
+      "end": 27.449,
+      "text": "Il reddito non è servito.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 26.349,
+          "end": 26.449
+        },
+        {
+          "text": "reddito",
+          "start": 26.489,
+          "end": 26.769
+        },
+        {
+          "text": "non",
+          "start": 26.869,
+          "end": 26.989
+        },
+        {
+          "text": "è",
+          "start": 27.009,
+          "end": 27.049
+        },
+        {
+          "text": "servito.",
+          "start": 27.109,
+          "end": 27.449
+        }
+      ]
+    },
+    {
+      "start": 28.009,
+      "end": 31.11,
+      "text": "È il suo grande fascino: puoi spiegare la decisione al cliente,",
+      "words": [
+        {
+          "text": "È",
+          "start": 28.009,
+          "end": 28.049
+        },
+        {
+          "text": "il",
+          "start": 28.109,
+          "end": 28.169
+        },
+        {
+          "text": "suo",
+          "start": 28.209,
+          "end": 28.309
+        },
+        {
+          "text": "grande",
+          "start": 28.369,
+          "end": 28.609
+        },
+        {
+          "text": "fascino:",
+          "start": 28.649,
+          "end": 29.069
+        },
+        {
+          "text": "puoi",
+          "start": 29.349,
+          "end": 29.489
+        },
+        {
+          "text": "spiegare",
+          "start": 29.529,
+          "end": 29.91
+        },
+        {
+          "text": "la",
+          "start": 29.95,
+          "end": 30.01
+        },
+        {
+          "text": "decisione",
+          "start": 30.05,
+          "end": 30.47
+        },
+        {
+          "text": "al",
+          "start": 30.51,
+          "end": 30.59
+        },
+        {
+          "text": "cliente,",
+          "start": 30.63,
+          "end": 31.11
+        }
+      ]
+    },
+    {
+      "start": 31.25,
+      "end": 32.21,
+      "text": "frase per frase.",
+      "words": [
+        {
+          "text": "frase",
+          "start": 31.25,
+          "end": 31.61
+        },
+        {
+          "text": "per",
+          "start": 31.73,
+          "end": 31.85
+        },
+        {
+          "text": "frase.",
+          "start": 31.89,
+          "end": 32.21
+        }
+      ]
+    },
+    {
+      "start": 32.83,
+      "end": 37.791,
+      "text": "Ma attento: per gli stessi dieci esempi esistono tanti alberi che danno le stesse risposte.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 32.83,
+          "end": 32.89
+        },
+        {
+          "text": "attento:",
+          "start": 32.93,
+          "end": 33.29
+        },
+        {
+          "text": "per",
+          "start": 33.81,
+          "end": 33.91
+        },
+        {
+          "text": "gli",
+          "start": 33.93,
+          "end": 34.07
+        },
+        {
+          "text": "stessi",
+          "start": 34.11,
+          "end": 34.41
+        },
+        {
+          "text": "dieci",
+          "start": 34.49,
+          "end": 34.75
+        },
+        {
+          "text": "esempi",
+          "start": 34.81,
+          "end": 35.17
+        },
+        {
+          "text": "esistono",
+          "start": 35.37,
+          "end": 35.771
+        },
+        {
+          "text": "tanti",
+          "start": 35.831,
+          "end": 36.151
+        },
+        {
+          "text": "alberi",
+          "start": 36.251,
+          "end": 36.571
+        },
+        {
+          "text": "che",
+          "start": 36.611,
+          "end": 36.691
+        },
+        {
+          "text": "danno",
+          "start": 36.751,
+          "end": 36.951
+        },
+        {
+          "text": "le",
+          "start": 36.991,
+          "end": 37.051
+        },
+        {
+          "text": "stesse",
+          "start": 37.091,
+          "end": 37.331
+        },
+        {
+          "text": "risposte.",
+          "start": 37.371,
+          "end": 37.791
+        }
+      ]
+    },
+    {
+      "start": 38.431,
+      "end": 40.231,
+      "text": "Quale costruire, è la vera domanda.",
+      "words": [
+        {
+          "text": "Quale",
+          "start": 38.431,
+          "end": 38.711
+        },
+        {
+          "text": "costruire,",
+          "start": 38.771,
+          "end": 39.351
+        },
+        {
+          "text": "è",
+          "start": 39.571,
+          "end": 39.611
+        },
+        {
+          "text": "la",
+          "start": 39.671,
+          "end": 39.731
+        },
+        {
+          "text": "vera",
+          "start": 39.751,
+          "end": 39.911
+        },
+        {
+          "text": "domanda.",
+          "start": 39.931,
+          "end": 40.231
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "duration": 29.123,
+  "segments": [
+    {
+      "start": 0.701,
+      "end": 2.821,
+      "text": "I gradi medi, con il due al posto giusto.",
+      "words": [
+        {
+          "text": "I",
+          "start": 0.701,
+          "end": 0.741
+        },
+        {
+          "text": "gradi",
+          "start": 0.821,
+          "end": 1.121
+        },
+        {
+          "text": "medi,",
+          "start": 1.181,
+          "end": 1.401
+        },
+        {
+          "text": "con",
+          "start": 1.561,
+          "end": 1.701
+        },
+        {
+          "text": "il",
+          "start": 1.761,
+          "end": 1.861
+        },
+        {
+          "text": "due",
+          "start": 1.921,
+          "end": 2.121
+        },
+        {
+          "text": "al",
+          "start": 2.181,
+          "end": 2.241
+        },
+        {
+          "text": "posto",
+          "start": 2.281,
+          "end": 2.501
+        },
+        {
+          "text": "giusto.",
+          "start": 2.541,
+          "end": 2.821
+        }
+      ]
+    },
+    {
+      "start": 3.581,
+      "end": 5.201,
+      "text": "Reti grandi e quasi vuote.",
+      "words": [
+        {
+          "text": "Reti",
+          "start": 3.581,
+          "end": 3.801
+        },
+        {
+          "text": "grandi",
+          "start": 3.881,
+          "end": 4.281
+        },
+        {
+          "text": "e",
+          "start": 4.421,
+          "end": 4.461
+        },
+        {
+          "text": "quasi",
+          "start": 4.561,
+          "end": 4.821
+        },
+        {
+          "text": "vuote.",
+          "start": 4.881,
+          "end": 5.201
+        }
+      ]
+    },
+    {
+      "start": 5.821,
+      "end": 6.981,
+      "text": "Ma con tanti triangoli.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 5.821,
+          "end": 5.881
+        },
+        {
+          "text": "con",
+          "start": 6.061,
+          "end": 6.201
+        },
+        {
+          "text": "tanti",
+          "start": 6.261,
+          "end": 6.481
+        },
+        {
+          "text": "triangoli.",
+          "start": 6.521,
+          "end": 6.981
+        }
+      ]
+    },
+    {
+      "start": 7.881,
+      "end": 11.602,
+      "text": "Prima di usare una centralità, chiediti che cosa viaggia sulla rete.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 7.881,
+          "end": 8.101
+        },
+        {
+          "text": "di",
+          "start": 8.221,
+          "end": 8.261
+        },
+        {
+          "text": "usare",
+          "start": 8.301,
+          "end": 8.501
+        },
+        {
+          "text": "una",
+          "start": 8.521,
+          "end": 8.621
+        },
+        {
+          "text": "centralità,",
+          "start": 8.661,
+          "end": 9.162
+        },
+        {
+          "text": "chiediti",
+          "start": 9.662,
+          "end": 10.022
+        },
+        {
+          "text": "che",
+          "start": 10.122,
+          "end": 10.222
+        },
+        {
+          "text": "cosa",
+          "start": 10.362,
+          "end": 10.662
+        },
+        {
+          "text": "viaggia",
+          "start": 10.742,
+          "end": 11.082
+        },
+        {
+          "text": "sulla",
+          "start": 11.142,
+          "end": 11.342
+        },
+        {
+          "text": "rete.",
+          "start": 11.382,
+          "end": 11.602
+        }
+      ]
+    },
+    {
+      "start": 12.442,
+      "end": 16.222,
+      "text": "E ricorda lo schema osservato contro atteso, perché torna subito.",
+      "words": [
+        {
+          "text": "E",
+          "start": 12.442,
+          "end": 12.482
+        },
+        {
+          "text": "ricorda",
+          "start": 12.562,
+          "end": 12.882
+        },
+        {
+          "text": "lo",
+          "start": 12.922,
+          "end": 12.982
+        },
+        {
+          "text": "schema",
+          "start": 13.002,
+          "end": 13.262
+        },
+        {
+          "text": "osservato",
+          "start": 13.462,
+          "end": 14.162
+        },
+        {
+          "text": "contro",
+          "start": 14.282,
+          "end": 14.562
+        },
+        {
+          "text": "atteso,",
+          "start": 14.602,
+          "end": 15.002
+        },
+        {
+          "text": "perché",
+          "start": 15.382,
+          "end": 15.602
+        },
+        {
+          "text": "torna",
+          "start": 15.642,
+          "end": 15.862
+        },
+        {
+          "text": "subito.",
+          "start": 15.902,
+          "end": 16.222
+        }
+      ]
+    },
+    {
+      "start": 17.682,
+      "end": 20.922,
+      "text": "Se gli amici degli amici sono amici, e i simili si cercano,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 17.682,
+          "end": 17.742
+        },
+        {
+          "text": "gli",
+          "start": 17.822,
+          "end": 17.902
+        },
+        {
+          "text": "amici",
+          "start": 17.942,
+          "end": 18.202
+        },
+        {
+          "text": "degli",
+          "start": 18.262,
+          "end": 18.442
+        },
+        {
+          "text": "amici",
+          "start": 18.462,
+          "end": 18.742
+        },
+        {
+          "text": "sono",
+          "start": 18.842,
+          "end": 19.022
+        },
+        {
+          "text": "amici,",
+          "start": 19.062,
+          "end": 19.382
+        },
+        {
+          "text": "e",
+          "start": 19.802,
+          "end": 19.842
+        },
+        {
+          "text": "i",
+          "start": 19.902,
+          "end": 19.942
+        },
+        {
+          "text": "simili",
+          "start": 20.002,
+          "end": 20.322
+        },
+        {
+          "text": "si",
+          "start": 20.362,
+          "end": 20.442
+        },
+        {
+          "text": "cercano,",
+          "start": 20.502,
+          "end": 20.922
+        }
+      ]
+    },
+    {
+      "start": 21.202,
+      "end": 22.123,
+      "text": "la rete si raggruma.",
+      "words": [
+        {
+          "text": "la",
+          "start": 21.202,
+          "end": 21.242
+        },
+        {
+          "text": "rete",
+          "start": 21.282,
+          "end": 21.462
+        },
+        {
+          "text": "si",
+          "start": 21.522,
+          "end": 21.582
+        },
+        {
+          "text": "raggruma.",
+          "start": 21.642,
+          "end": 22.123
+        }
+      ]
+    },
+    {
+      "start": 22.703,
+      "end": 26.483,
+      "text": "È clustering, ma senza coordinate: ci sono solo i collegamenti.",
+      "words": [
+        {
+          "text": "È",
+          "start": 22.703,
+          "end": 22.743
+        },
+        {
+          "text": "clustering,",
+          "start": 22.843,
+          "end": 23.443
+        },
+        {
+          "text": "ma",
+          "start": 23.823,
+          "end": 23.883
+        },
+        {
+          "text": "senza",
+          "start": 24.003,
+          "end": 24.243
+        },
+        {
+          "text": "coordinate:",
+          "start": 24.303,
+          "end": 24.843
+        },
+        {
+          "text": "ci",
+          "start": 25.223,
+          "end": 25.303
+        },
+        {
+          "text": "sono",
+          "start": 25.343,
+          "end": 25.503
+        },
+        {
+          "text": "solo",
+          "start": 25.603,
+          "end": 25.803
+        },
+        {
+          "text": "i",
+          "start": 25.843,
+          "end": 25.883
+        },
+        {
+          "text": "collegamenti.",
+          "start": 25.903,
+          "end": 26.483
+        }
+      ]
+    },
+    {
+      "start": 27.143,
+      "end": 28.623,
+      "text": "Si chiama community discovery.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 27.143,
+          "end": 27.203
+        },
+        {
+          "text": "chiama",
+          "start": 27.243,
+          "end": 27.463
+        },
+        {
+          "text": "community",
+          "start": 27.683,
+          "end": 28.163
+        },
+        {
+          "text": "discovery.",
+          "start": 28.203,
+          "end": 28.623
+        }
+      ]
+    }
+  ]
+}

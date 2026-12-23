@@ -1,0 +1,422 @@
+{
+  "duration": 29.921,
+  "segments": [
+    {
+      "start": 0.152,
+      "end": 1.353,
+      "text": "Il pezzo che distingue.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.152,
+          "end": 0.252
+        },
+        {
+          "text": "pezzo",
+          "start": 0.352,
+          "end": 0.652
+        },
+        {
+          "text": "che",
+          "start": 0.712,
+          "end": 0.793
+        },
+        {
+          "text": "distingue.",
+          "start": 0.833,
+          "end": 1.353
+        }
+      ]
+    },
+    {
+      "start": 1.933,
+      "end": 3.433,
+      "text": "Appoggiato dove combacia meglio.",
+      "words": [
+        {
+          "text": "Appoggiato",
+          "start": 1.933,
+          "end": 2.453
+        },
+        {
+          "text": "dove",
+          "start": 2.513,
+          "end": 2.673
+        },
+        {
+          "text": "combacia",
+          "start": 2.713,
+          "end": 3.073
+        },
+        {
+          "text": "meglio.",
+          "start": 3.113,
+          "end": 3.433
+        }
+      ]
+    },
+    {
+      "start": 3.893,
+      "end": 5.714,
+      "text": "Valutato come un nodo di un albero.",
+      "words": [
+        {
+          "text": "Valutato",
+          "start": 3.893,
+          "end": 4.334
+        },
+        {
+          "text": "come",
+          "start": 4.414,
+          "end": 4.574
+        },
+        {
+          "text": "un",
+          "start": 4.654,
+          "end": 4.734
+        },
+        {
+          "text": "nodo",
+          "start": 4.814,
+          "end": 5.094
+        },
+        {
+          "text": "di",
+          "start": 5.154,
+          "end": 5.194
+        },
+        {
+          "text": "un",
+          "start": 5.234,
+          "end": 5.314
+        },
+        {
+          "text": "albero.",
+          "start": 5.374,
+          "end": 5.714
+        }
+      ]
+    },
+    {
+      "start": 6.094,
+      "end": 7.394,
+      "text": "E cercato senza sprechi.",
+      "words": [
+        {
+          "text": "E",
+          "start": 6.094,
+          "end": 6.134
+        },
+        {
+          "text": "cercato",
+          "start": 6.234,
+          "end": 6.674
+        },
+        {
+          "text": "senza",
+          "start": 6.754,
+          "end": 6.994
+        },
+        {
+          "text": "sprechi.",
+          "start": 7.054,
+          "end": 7.394
+        }
+      ]
+    },
+    {
+      "start": 8.175,
+      "end": 9.975,
+      "text": "Con questo si chiude la classificazione.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 8.175,
+          "end": 8.295
+        },
+        {
+          "text": "questo",
+          "start": 8.335,
+          "end": 8.615
+        },
+        {
+          "text": "si",
+          "start": 8.675,
+          "end": 8.755
+        },
+        {
+          "text": "chiude",
+          "start": 8.795,
+          "end": 9.015
+        },
+        {
+          "text": "la",
+          "start": 9.055,
+          "end": 9.115
+        },
+        {
+          "text": "classificazione.",
+          "start": 9.155,
+          "end": 9.975
+        }
+      ]
+    },
+    {
+      "start": 10.335,
+      "end": 15.037,
+      "text": "Hai alberi, regole, vicini, foreste, reti, e sai giudicarli.",
+      "words": [
+        {
+          "text": "Hai",
+          "start": 10.335,
+          "end": 10.515
+        },
+        {
+          "text": "alberi,",
+          "start": 10.715,
+          "end": 11.096
+        },
+        {
+          "text": "regole,",
+          "start": 11.476,
+          "end": 11.836
+        },
+        {
+          "text": "vicini,",
+          "start": 12.096,
+          "end": 12.516
+        },
+        {
+          "text": "foreste,",
+          "start": 12.756,
+          "end": 13.196
+        },
+        {
+          "text": "reti,",
+          "start": 13.516,
+          "end": 13.816
+        },
+        {
+          "text": "e",
+          "start": 14.136,
+          "end": 14.176
+        },
+        {
+          "text": "sai",
+          "start": 14.276,
+          "end": 14.437
+        },
+        {
+          "text": "giudicarli.",
+          "start": 14.477,
+          "end": 15.037
+        }
+      ]
+    },
+    {
+      "start": 16.477,
+      "end": 18.318,
+      "text": "L'ultima parte del corso cambia tono.",
+      "words": [
+        {
+          "text": "L'ultima",
+          "start": 16.477,
+          "end": 16.817
+        },
+        {
+          "text": "parte",
+          "start": 16.857,
+          "end": 17.097
+        },
+        {
+          "text": "del",
+          "start": 17.137,
+          "end": 17.257
+        },
+        {
+          "text": "corso",
+          "start": 17.297,
+          "end": 17.597
+        },
+        {
+          "text": "cambia",
+          "start": 17.677,
+          "end": 17.958
+        },
+        {
+          "text": "tono.",
+          "start": 18.018,
+          "end": 18.318
+        }
+      ]
+    },
+    {
+      "start": 19.158,
+      "end": 20.798,
+      "text": "Che cosa facciamo dei casi strani?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 19.158,
+          "end": 19.238
+        },
+        {
+          "text": "cosa",
+          "start": 19.278,
+          "end": 19.458
+        },
+        {
+          "text": "facciamo",
+          "start": 19.498,
+          "end": 19.838
+        },
+        {
+          "text": "dei",
+          "start": 19.898,
+          "end": 20.018
+        },
+        {
+          "text": "casi",
+          "start": 20.058,
+          "end": 20.278
+        },
+        {
+          "text": "strani?",
+          "start": 20.358,
+          "end": 20.798
+        }
+      ]
+    },
+    {
+      "start": 21.559,
+      "end": 22.539,
+      "text": "I dati di chi sono?",
+      "words": [
+        {
+          "text": "I",
+          "start": 21.559,
+          "end": 21.599
+        },
+        {
+          "text": "dati",
+          "start": 21.619,
+          "end": 21.819
+        },
+        {
+          "text": "di",
+          "start": 21.859,
+          "end": 21.939
+        },
+        {
+          "text": "chi",
+          "start": 21.979,
+          "end": 22.079
+        },
+        {
+          "text": "sono?",
+          "start": 22.219,
+          "end": 22.539
+        }
+      ]
+    },
+    {
+      "start": 23.159,
+      "end": 26.4,
+      "text": "E se un modello decide della mia vita, può spiegarmi il perché?",
+      "words": [
+        {
+          "text": "E",
+          "start": 23.159,
+          "end": 23.199
+        },
+        {
+          "text": "se",
+          "start": 23.239,
+          "end": 23.299
+        },
+        {
+          "text": "un",
+          "start": 23.339,
+          "end": 23.379
+        },
+        {
+          "text": "modello",
+          "start": 23.419,
+          "end": 23.699
+        },
+        {
+          "text": "decide",
+          "start": 23.959,
+          "end": 24.339
+        },
+        {
+          "text": "della",
+          "start": 24.379,
+          "end": 24.56
+        },
+        {
+          "text": "mia",
+          "start": 24.58,
+          "end": 24.7
+        },
+        {
+          "text": "vita,",
+          "start": 24.74,
+          "end": 24.98
+        },
+        {
+          "text": "può",
+          "start": 25.4,
+          "end": 25.5
+        },
+        {
+          "text": "spiegarmi",
+          "start": 25.54,
+          "end": 26.02
+        },
+        {
+          "text": "il",
+          "start": 26.04,
+          "end": 26.1
+        },
+        {
+          "text": "perché?",
+          "start": 26.14,
+          "end": 26.4
+        }
+      ]
+    },
+    {
+      "start": 27.16,
+      "end": 29.421,
+      "text": "Cominciamo dagli strani: le anomalie.",
+      "words": [
+        {
+          "text": "Cominciamo",
+          "start": 27.16,
+          "end": 27.54
+        },
+        {
+          "text": "dagli",
+          "start": 27.58,
+          "end": 27.8
+        },
+        {
+          "text": "strani:",
+          "start": 27.84,
+          "end": 28.181
+        },
+        {
+          "text": "le",
+          "start": 28.741,
+          "end": 28.821
+        },
+        {
+          "text": "anomalie.",
+          "start": 28.901,
+          "end": 29.421
+        }
+      ]
+    }
+  ]
+}

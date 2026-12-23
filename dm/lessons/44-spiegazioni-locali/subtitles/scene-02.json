@@ -1,0 +1,687 @@
+{
+  "duration": 46.123,
+  "segments": [
+    {
+      "start": 0.24,
+      "end": 2.8,
+      "text": "A una persona rifiutata non interessano i pesi.",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.24,
+          "end": 0.28
+        },
+        {
+          "text": "una",
+          "start": 0.36,
+          "end": 0.48
+        },
+        {
+          "text": "persona",
+          "start": 0.54,
+          "end": 0.88
+        },
+        {
+          "text": "rifiutata",
+          "start": 0.941,
+          "end": 1.5
+        },
+        {
+          "text": "non",
+          "start": 1.721,
+          "end": 1.86
+        },
+        {
+          "text": "interessano",
+          "start": 1.901,
+          "end": 2.441
+        },
+        {
+          "text": "i",
+          "start": 2.48,
+          "end": 2.52
+        },
+        {
+          "text": "pesi.",
+          "start": 2.54,
+          "end": 2.8
+        }
+      ]
+    },
+    {
+      "start": 3.261,
+      "end": 5.78,
+      "text": "Interessa: perché, e che cosa posso fare?",
+      "words": [
+        {
+          "text": "Interessa:",
+          "start": 3.261,
+          "end": 3.66
+        },
+        {
+          "text": "perché,",
+          "start": 3.96,
+          "end": 4.42
+        },
+        {
+          "text": "e",
+          "start": 4.8,
+          "end": 4.84
+        },
+        {
+          "text": "che",
+          "start": 4.92,
+          "end": 5.0
+        },
+        {
+          "text": "cosa",
+          "start": 5.081,
+          "end": 5.261
+        },
+        {
+          "text": "posso",
+          "start": 5.3,
+          "end": 5.5
+        },
+        {
+          "text": "fare?",
+          "start": 5.54,
+          "end": 5.78
+        }
+      ]
+    },
+    {
+      "start": 6.62,
+      "end": 7.721,
+      "text": "LORE risponde a entrambe.",
+      "words": [
+        {
+          "text": "LORE",
+          "start": 6.62,
+          "end": 6.84
+        },
+        {
+          "text": "risponde",
+          "start": 6.98,
+          "end": 7.28
+        },
+        {
+          "text": "a",
+          "start": 7.3,
+          "end": 7.34
+        },
+        {
+          "text": "entrambe.",
+          "start": 7.34,
+          "end": 7.721
+        }
+      ]
+    },
+    {
+      "start": 8.32,
+      "end": 11.361,
+      "text": "Costruisce il vicinato con più cura, facendo evolvere i casi:",
+      "words": [
+        {
+          "text": "Costruisce",
+          "start": 8.32,
+          "end": 8.761
+        },
+        {
+          "text": "il",
+          "start": 8.82,
+          "end": 8.88
+        },
+        {
+          "text": "vicinato",
+          "start": 8.92,
+          "end": 9.361
+        },
+        {
+          "text": "con",
+          "start": 9.401,
+          "end": 9.541
+        },
+        {
+          "text": "più",
+          "start": 9.581,
+          "end": 9.681
+        },
+        {
+          "text": "cura,",
+          "start": 9.741,
+          "end": 10.021
+        },
+        {
+          "text": "facendo",
+          "start": 10.282,
+          "end": 10.601
+        },
+        {
+          "text": "evolvere",
+          "start": 10.661,
+          "end": 11.021
+        },
+        {
+          "text": "i",
+          "start": 11.061,
+          "end": 11.101
+        },
+        {
+          "text": "casi:",
+          "start": 11.101,
+          "end": 11.361
+        }
+      ]
+    },
+    {
+      "start": 11.881,
+      "end": 15.142,
+      "text": "metà ricevono la tua stessa risposta, metà quella opposta.",
+      "words": [
+        {
+          "text": "metà",
+          "start": 11.881,
+          "end": 12.101
+        },
+        {
+          "text": "ricevono",
+          "start": 12.361,
+          "end": 12.822
+        },
+        {
+          "text": "la",
+          "start": 12.881,
+          "end": 12.941
+        },
+        {
+          "text": "tua",
+          "start": 12.981,
+          "end": 13.101
+        },
+        {
+          "text": "stessa",
+          "start": 13.121,
+          "end": 13.361
+        },
+        {
+          "text": "risposta,",
+          "start": 13.421,
+          "end": 13.861
+        },
+        {
+          "text": "metà",
+          "start": 14.282,
+          "end": 14.462
+        },
+        {
+          "text": "quella",
+          "start": 14.581,
+          "end": 14.782
+        },
+        {
+          "text": "opposta.",
+          "start": 14.801,
+          "end": 15.142
+        }
+      ]
+    },
+    {
+      "start": 15.621,
+      "end": 16.981,
+      "text": "Così il confine è ben coperto.",
+      "words": [
+        {
+          "text": "Così",
+          "start": 15.621,
+          "end": 15.801
+        },
+        {
+          "text": "il",
+          "start": 15.962,
+          "end": 16.041
+        },
+        {
+          "text": "confine",
+          "start": 16.061,
+          "end": 16.361
+        },
+        {
+          "text": "è",
+          "start": 16.401,
+          "end": 16.441
+        },
+        {
+          "text": "ben",
+          "start": 16.441,
+          "end": 16.561
+        },
+        {
+          "text": "coperto.",
+          "start": 16.581,
+          "end": 16.981
+        }
+      ]
+    },
+    {
+      "start": 17.741,
+      "end": 19.481,
+      "text": "Poi ci impara sopra un piccolo albero.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 17.741,
+          "end": 17.921
+        },
+        {
+          "text": "ci",
+          "start": 18.081,
+          "end": 18.161
+        },
+        {
+          "text": "impara",
+          "start": 18.181,
+          "end": 18.401
+        },
+        {
+          "text": "sopra",
+          "start": 18.462,
+          "end": 18.642
+        },
+        {
+          "text": "un",
+          "start": 18.681,
+          "end": 18.761
+        },
+        {
+          "text": "piccolo",
+          "start": 18.801,
+          "end": 19.142
+        },
+        {
+          "text": "albero.",
+          "start": 19.201,
+          "end": 19.481
+        }
+      ]
+    },
+    {
+      "start": 20.101,
+      "end": 22.421,
+      "text": "La strada che percorri nell'albero è la regola:",
+      "words": [
+        {
+          "text": "La",
+          "start": 20.101,
+          "end": 20.181
+        },
+        {
+          "text": "strada",
+          "start": 20.241,
+          "end": 20.502
+        },
+        {
+          "text": "che",
+          "start": 20.561,
+          "end": 20.642
+        },
+        {
+          "text": "percorri",
+          "start": 20.701,
+          "end": 21.161
+        },
+        {
+          "text": "nell'albero",
+          "start": 21.221,
+          "end": 21.781
+        },
+        {
+          "text": "è",
+          "start": 21.941,
+          "end": 21.981
+        },
+        {
+          "text": "la",
+          "start": 22.001,
+          "end": 22.061
+        },
+        {
+          "text": "regola:",
+          "start": 22.121,
+          "end": 22.421
+        }
+      ]
+    },
+    {
+      "start": 23.081,
+      "end": 25.263,
+      "text": "giovane, impiegato, reddito basso,",
+      "words": [
+        {
+          "text": "giovane,",
+          "start": 23.081,
+          "end": 23.401
+        },
+        {
+          "text": "impiegato,",
+          "start": 23.822,
+          "end": 24.322
+        },
+        {
+          "text": "reddito",
+          "start": 24.662,
+          "end": 24.942
+        },
+        {
+          "text": "basso,",
+          "start": 24.983,
+          "end": 25.263
+        }
+      ]
+    },
+    {
+      "start": 25.843,
+      "end": 26.742,
+      "text": "quindi rifiutato.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 25.843,
+          "end": 26.102
+        },
+        {
+          "text": "rifiutato.",
+          "start": 26.282,
+          "end": 26.742
+        }
+      ]
+    },
+    {
+      "start": 27.422,
+      "end": 31.703,
+      "text": "E i rami accanto sono i controfattuali: con un reddito sopra novecento,",
+      "words": [
+        {
+          "text": "E",
+          "start": 27.422,
+          "end": 27.463
+        },
+        {
+          "text": "i",
+          "start": 27.582,
+          "end": 27.623
+        },
+        {
+          "text": "rami",
+          "start": 27.683,
+          "end": 27.882
+        },
+        {
+          "text": "accanto",
+          "start": 27.962,
+          "end": 28.462
+        },
+        {
+          "text": "sono",
+          "start": 28.642,
+          "end": 28.822
+        },
+        {
+          "text": "i",
+          "start": 28.882,
+          "end": 28.922
+        },
+        {
+          "text": "controfattuali:",
+          "start": 28.942,
+          "end": 29.722
+        },
+        {
+          "text": "con",
+          "start": 30.222,
+          "end": 30.343
+        },
+        {
+          "text": "un",
+          "start": 30.382,
+          "end": 30.462
+        },
+        {
+          "text": "reddito",
+          "start": 30.502,
+          "end": 30.822
+        },
+        {
+          "text": "sopra",
+          "start": 30.903,
+          "end": 31.123
+        },
+        {
+          "text": "novecento,",
+          "start": 31.183,
+          "end": 31.703
+        }
+      ]
+    },
+    {
+      "start": 31.983,
+      "end": 32.502,
+      "text": "concesso.",
+      "words": [
+        {
+          "text": "concesso.",
+          "start": 31.983,
+          "end": 32.502
+        }
+      ]
+    },
+    {
+      "start": 33.403,
+      "end": 35.382,
+      "text": "Per immagini e serie temporali si fa lo stesso,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 33.403,
+          "end": 33.522
+        },
+        {
+          "text": "immagini",
+          "start": 33.543,
+          "end": 33.903
+        },
+        {
+          "text": "e",
+          "start": 33.942,
+          "end": 33.983
+        },
+        {
+          "text": "serie",
+          "start": 34.022,
+          "end": 34.222
+        },
+        {
+          "text": "temporali",
+          "start": 34.263,
+          "end": 34.683
+        },
+        {
+          "text": "si",
+          "start": 34.722,
+          "end": 34.802
+        },
+        {
+          "text": "fa",
+          "start": 34.822,
+          "end": 34.882
+        },
+        {
+          "text": "lo",
+          "start": 34.962,
+          "end": 35.022
+        },
+        {
+          "text": "stesso,",
+          "start": 35.043,
+          "end": 35.382
+        }
+      ]
+    },
+    {
+      "start": 35.662,
+      "end": 38.183,
+      "text": "ma lavorando nella versione compressa di un autoencoder.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 35.662,
+          "end": 35.722
+        },
+        {
+          "text": "lavorando",
+          "start": 35.843,
+          "end": 36.222
+        },
+        {
+          "text": "nella",
+          "start": 36.263,
+          "end": 36.442
+        },
+        {
+          "text": "versione",
+          "start": 36.483,
+          "end": 36.822
+        },
+        {
+          "text": "compressa",
+          "start": 36.862,
+          "end": 37.362
+        },
+        {
+          "text": "di",
+          "start": 37.403,
+          "end": 37.462
+        },
+        {
+          "text": "un",
+          "start": 37.483,
+          "end": 37.562
+        },
+        {
+          "text": "autoencoder.",
+          "start": 37.602,
+          "end": 38.183
+        }
+      ]
+    },
+    {
+      "start": 38.862,
+      "end": 44.303,
+      "text": "Invece delle regole sui pixel, che nessuno capirebbe, ti mostra esempi che restano uguali ed",
+      "words": [
+        {
+          "text": "Invece",
+          "start": 38.862,
+          "end": 39.163
+        },
+        {
+          "text": "delle",
+          "start": 39.224,
+          "end": 39.403
+        },
+        {
+          "text": "regole",
+          "start": 39.444,
+          "end": 39.724
+        },
+        {
+          "text": "sui",
+          "start": 39.784,
+          "end": 39.924
+        },
+        {
+          "text": "pixel,",
+          "start": 39.963,
+          "end": 40.444
+        },
+        {
+          "text": "che",
+          "start": 40.683,
+          "end": 40.763
+        },
+        {
+          "text": "nessuno",
+          "start": 40.823,
+          "end": 41.123
+        },
+        {
+          "text": "capirebbe,",
+          "start": 41.144,
+          "end": 41.603
+        },
+        {
+          "text": "ti",
+          "start": 42.103,
+          "end": 42.163
+        },
+        {
+          "text": "mostra",
+          "start": 42.203,
+          "end": 42.463
+        },
+        {
+          "text": "esempi",
+          "start": 42.543,
+          "end": 42.903
+        },
+        {
+          "text": "che",
+          "start": 42.963,
+          "end": 43.064
+        },
+        {
+          "text": "restano",
+          "start": 43.163,
+          "end": 43.504
+        },
+        {
+          "text": "uguali",
+          "start": 43.564,
+          "end": 43.944
+        },
+        {
+          "text": "ed",
+          "start": 44.203,
+          "end": 44.303
+        }
+      ]
+    },
+    {
+      "start": 44.343,
+      "end": 45.623,
+      "text": "esempi che cambiano risposta.",
+      "words": [
+        {
+          "text": "esempi",
+          "start": 44.343,
+          "end": 44.623
+        },
+        {
+          "text": "che",
+          "start": 44.663,
+          "end": 44.743
+        },
+        {
+          "text": "cambiano",
+          "start": 44.803,
+          "end": 45.163
+        },
+        {
+          "text": "risposta.",
+          "start": 45.203,
+          "end": 45.623
+        }
+      ]
+    }
+  ]
+}

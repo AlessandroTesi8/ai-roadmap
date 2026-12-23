@@ -1,0 +1,634 @@
+{
+  "duration": 40.462,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 3.141,
+      "text": "Terzo modo, ed è uno dei metodi più usati in assoluto.",
+      "words": [
+        {
+          "text": "Terzo",
+          "start": 0.04,
+          "end": 0.3
+        },
+        {
+          "text": "modo,",
+          "start": 0.34,
+          "end": 0.6
+        },
+        {
+          "text": "ed",
+          "start": 1.08,
+          "end": 1.18
+        },
+        {
+          "text": "è",
+          "start": 1.22,
+          "end": 1.26
+        },
+        {
+          "text": "uno",
+          "start": 1.34,
+          "end": 1.48
+        },
+        {
+          "text": "dei",
+          "start": 1.52,
+          "end": 1.64
+        },
+        {
+          "text": "metodi",
+          "start": 1.66,
+          "end": 1.981
+        },
+        {
+          "text": "più",
+          "start": 2.061,
+          "end": 2.161
+        },
+        {
+          "text": "usati",
+          "start": 2.281,
+          "end": 2.561
+        },
+        {
+          "text": "in",
+          "start": 2.601,
+          "end": 2.661
+        },
+        {
+          "text": "assoluto.",
+          "start": 2.681,
+          "end": 3.141
+        }
+      ]
+    },
+    {
+      "start": 3.861,
+      "end": 6.422,
+      "text": "Con il bagging gli alberi sono ancora troppo simili:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 3.861,
+          "end": 3.981
+        },
+        {
+          "text": "il",
+          "start": 4.021,
+          "end": 4.101
+        },
+        {
+          "text": "bagging",
+          "start": 4.161,
+          "end": 4.561
+        },
+        {
+          "text": "gli",
+          "start": 4.661,
+          "end": 4.761
+        },
+        {
+          "text": "alberi",
+          "start": 4.801,
+          "end": 5.061
+        },
+        {
+          "text": "sono",
+          "start": 5.121,
+          "end": 5.301
+        },
+        {
+          "text": "ancora",
+          "start": 5.361,
+          "end": 5.662
+        },
+        {
+          "text": "troppo",
+          "start": 5.722,
+          "end": 5.982
+        },
+        {
+          "text": "simili:",
+          "start": 6.062,
+          "end": 6.422
+        }
+      ]
+    },
+    {
+      "start": 6.962,
+      "end": 10.363,
+      "text": "se il reddito è l'attributo migliore, sarà la radice di quasi tutti.",
+      "words": [
+        {
+          "text": "se",
+          "start": 6.962,
+          "end": 7.022
+        },
+        {
+          "text": "il",
+          "start": 7.082,
+          "end": 7.142
+        },
+        {
+          "text": "reddito",
+          "start": 7.182,
+          "end": 7.502
+        },
+        {
+          "text": "è",
+          "start": 7.562,
+          "end": 7.602
+        },
+        {
+          "text": "l'attributo",
+          "start": 7.622,
+          "end": 8.142
+        },
+        {
+          "text": "migliore,",
+          "start": 8.182,
+          "end": 8.742
+        },
+        {
+          "text": "sarà",
+          "start": 9.022,
+          "end": 9.182
+        },
+        {
+          "text": "la",
+          "start": 9.262,
+          "end": 9.322
+        },
+        {
+          "text": "radice",
+          "start": 9.362,
+          "end": 9.683
+        },
+        {
+          "text": "di",
+          "start": 9.723,
+          "end": 9.763
+        },
+        {
+          "text": "quasi",
+          "start": 9.803,
+          "end": 10.003
+        },
+        {
+          "text": "tutti.",
+          "start": 10.063,
+          "end": 10.363
+        }
+      ]
+    },
+    {
+      "start": 10.983,
+      "end": 11.943,
+      "text": "Fanno gli stessi errori.",
+      "words": [
+        {
+          "text": "Fanno",
+          "start": 10.983,
+          "end": 11.183
+        },
+        {
+          "text": "gli",
+          "start": 11.183,
+          "end": 11.323
+        },
+        {
+          "text": "stessi",
+          "start": 11.363,
+          "end": 11.603
+        },
+        {
+          "text": "errori.",
+          "start": 11.643,
+          "end": 11.943
+        }
+      ]
+    },
+    {
+      "start": 12.903,
+      "end": 14.944,
+      "text": "La foresta casuale tiene il bootstrap.",
+      "words": [
+        {
+          "text": "La",
+          "start": 12.903,
+          "end": 12.963
+        },
+        {
+          "text": "foresta",
+          "start": 13.003,
+          "end": 13.324
+        },
+        {
+          "text": "casuale",
+          "start": 13.364,
+          "end": 13.844
+        },
+        {
+          "text": "tiene",
+          "start": 14.044,
+          "end": 14.264
+        },
+        {
+          "text": "il",
+          "start": 14.304,
+          "end": 14.364
+        },
+        {
+          "text": "bootstrap.",
+          "start": 14.424,
+          "end": 14.944
+        }
+      ]
+    },
+    {
+      "start": 15.504,
+      "end": 16.464,
+      "text": "Ma aggiunge un vincolo:",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 15.504,
+          "end": 15.584
+        },
+        {
+          "text": "aggiunge",
+          "start": 15.644,
+          "end": 15.944
+        },
+        {
+          "text": "un",
+          "start": 16.004,
+          "end": 16.044
+        },
+        {
+          "text": "vincolo:",
+          "start": 16.084,
+          "end": 16.464
+        }
+      ]
+    },
+    {
+      "start": 17.185,
+      "end": 21.226,
+      "text": "a ogni nodo, l'albero può scegliere solo fra pochi attributi estratti a caso.",
+      "words": [
+        {
+          "text": "a",
+          "start": 17.185,
+          "end": 17.225
+        },
+        {
+          "text": "ogni",
+          "start": 17.305,
+          "end": 17.485
+        },
+        {
+          "text": "nodo,",
+          "start": 17.585,
+          "end": 17.925
+        },
+        {
+          "text": "l'albero",
+          "start": 18.085,
+          "end": 18.485
+        },
+        {
+          "text": "può",
+          "start": 18.525,
+          "end": 18.605
+        },
+        {
+          "text": "scegliere",
+          "start": 18.645,
+          "end": 19.025
+        },
+        {
+          "text": "solo",
+          "start": 19.185,
+          "end": 19.465
+        },
+        {
+          "text": "fra",
+          "start": 19.525,
+          "end": 19.645
+        },
+        {
+          "text": "pochi",
+          "start": 19.765,
+          "end": 19.985
+        },
+        {
+          "text": "attributi",
+          "start": 20.025,
+          "end": 20.465
+        },
+        {
+          "text": "estratti",
+          "start": 20.525,
+          "end": 20.846
+        },
+        {
+          "text": "a",
+          "start": 20.886,
+          "end": 20.926
+        },
+        {
+          "text": "caso.",
+          "start": 20.966,
+          "end": 21.226
+        }
+      ]
+    },
+    {
+      "start": 22.026,
+      "end": 25.047,
+      "text": "Così a volte il reddito non c'è, e deve cavarsela con altro.",
+      "words": [
+        {
+          "text": "Così",
+          "start": 22.026,
+          "end": 22.206
+        },
+        {
+          "text": "a",
+          "start": 22.286,
+          "end": 22.326
+        },
+        {
+          "text": "volte",
+          "start": 22.366,
+          "end": 22.566
+        },
+        {
+          "text": "il",
+          "start": 22.606,
+          "end": 22.666
+        },
+        {
+          "text": "reddito",
+          "start": 22.706,
+          "end": 23.006
+        },
+        {
+          "text": "non",
+          "start": 23.046,
+          "end": 23.146
+        },
+        {
+          "text": "c'è,",
+          "start": 23.186,
+          "end": 23.286
+        },
+        {
+          "text": "e",
+          "start": 23.686,
+          "end": 23.726
+        },
+        {
+          "text": "deve",
+          "start": 23.786,
+          "end": 23.946
+        },
+        {
+          "text": "cavarsela",
+          "start": 24.006,
+          "end": 24.507
+        },
+        {
+          "text": "con",
+          "start": 24.607,
+          "end": 24.747
+        },
+        {
+          "text": "altro.",
+          "start": 24.787,
+          "end": 25.047
+        }
+      ]
+    },
+    {
+      "start": 25.927,
+      "end": 29.188,
+      "text": "Ogni albero è un po' peggiore, ma la foresta è migliore.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 25.927,
+          "end": 26.107
+        },
+        {
+          "text": "albero",
+          "start": 26.187,
+          "end": 26.487
+        },
+        {
+          "text": "è",
+          "start": 26.547,
+          "end": 26.587
+        },
+        {
+          "text": "un",
+          "start": 26.647,
+          "end": 26.727
+        },
+        {
+          "text": "po'",
+          "start": 26.807,
+          "end": 26.887
+        },
+        {
+          "text": "peggiore,",
+          "start": 27.007,
+          "end": 27.527
+        },
+        {
+          "text": "ma",
+          "start": 27.807,
+          "end": 27.867
+        },
+        {
+          "text": "la",
+          "start": 27.947,
+          "end": 27.987
+        },
+        {
+          "text": "foresta",
+          "start": 28.027,
+          "end": 28.408
+        },
+        {
+          "text": "è",
+          "start": 28.568,
+          "end": 28.608
+        },
+        {
+          "text": "migliore.",
+          "start": 28.708,
+          "end": 29.188
+        }
+      ]
+    },
+    {
+      "start": 30.008,
+      "end": 31.969,
+      "text": "Con cento attributi se ne guardano dieci.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 30.008,
+          "end": 30.148
+        },
+        {
+          "text": "cento",
+          "start": 30.188,
+          "end": 30.388
+        },
+        {
+          "text": "attributi",
+          "start": 30.428,
+          "end": 30.848
+        },
+        {
+          "text": "se",
+          "start": 31.008,
+          "end": 31.088
+        },
+        {
+          "text": "ne",
+          "start": 31.108,
+          "end": 31.168
+        },
+        {
+          "text": "guardano",
+          "start": 31.208,
+          "end": 31.548
+        },
+        {
+          "text": "dieci.",
+          "start": 31.608,
+          "end": 31.969
+        }
+      ]
+    },
+    {
+      "start": 32.829,
+      "end": 35.95,
+      "text": "Se però gli attributi utili sono cinque su diecimila,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 32.829,
+          "end": 32.889
+        },
+        {
+          "text": "però",
+          "start": 32.949,
+          "end": 33.089
+        },
+        {
+          "text": "gli",
+          "start": 33.129,
+          "end": 33.229
+        },
+        {
+          "text": "attributi",
+          "start": 33.249,
+          "end": 33.649
+        },
+        {
+          "text": "utili",
+          "start": 33.709,
+          "end": 33.969
+        },
+        {
+          "text": "sono",
+          "start": 34.049,
+          "end": 34.249
+        },
+        {
+          "text": "cinque",
+          "start": 34.369,
+          "end": 34.949
+        },
+        {
+          "text": "su",
+          "start": 35.089,
+          "end": 35.169
+        },
+        {
+          "text": "diecimila,",
+          "start": 35.269,
+          "end": 35.95
+        }
+      ]
+    },
+    {
+      "start": 36.55,
+      "end": 39.831,
+      "text": "quasi ogni nodo sceglierà fra cose inutili, e la foresta soffre.",
+      "words": [
+        {
+          "text": "quasi",
+          "start": 36.55,
+          "end": 36.75
+        },
+        {
+          "text": "ogni",
+          "start": 36.79,
+          "end": 36.95
+        },
+        {
+          "text": "nodo",
+          "start": 37.01,
+          "end": 37.29
+        },
+        {
+          "text": "sceglierà",
+          "start": 37.35,
+          "end": 37.71
+        },
+        {
+          "text": "fra",
+          "start": 37.79,
+          "end": 37.89
+        },
+        {
+          "text": "cose",
+          "start": 37.95,
+          "end": 38.17
+        },
+        {
+          "text": "inutili,",
+          "start": 38.21,
+          "end": 38.61
+        },
+        {
+          "text": "e",
+          "start": 38.95,
+          "end": 38.99
+        },
+        {
+          "text": "la",
+          "start": 39.07,
+          "end": 39.11
+        },
+        {
+          "text": "foresta",
+          "start": 39.13,
+          "end": 39.471
+        },
+        {
+          "text": "soffre.",
+          "start": 39.511,
+          "end": 39.831
+        }
+      ]
+    }
+  ]
+}

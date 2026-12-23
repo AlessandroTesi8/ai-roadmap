@@ -1,0 +1,770 @@
+{
+  "duration": 53.074,
+  "segments": [
+    {
+      "start": 0.77,
+      "end": 5.731,
+      "text": "Prima di calcolare qualunque cosa, chiediti: che operazioni hanno senso su questa colonna?",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 0.77,
+          "end": 1.01
+        },
+        {
+          "text": "di",
+          "start": 1.07,
+          "end": 1.11
+        },
+        {
+          "text": "calcolare",
+          "start": 1.15,
+          "end": 1.59
+        },
+        {
+          "text": "qualunque",
+          "start": 1.67,
+          "end": 2.17
+        },
+        {
+          "text": "cosa,",
+          "start": 2.23,
+          "end": 2.51
+        },
+        {
+          "text": "chiediti:",
+          "start": 2.77,
+          "end": 3.15
+        },
+        {
+          "text": "che",
+          "start": 3.65,
+          "end": 3.75
+        },
+        {
+          "text": "operazioni",
+          "start": 3.81,
+          "end": 4.31
+        },
+        {
+          "text": "hanno",
+          "start": 4.33,
+          "end": 4.53
+        },
+        {
+          "text": "senso",
+          "start": 4.61,
+          "end": 4.911
+        },
+        {
+          "text": "su",
+          "start": 4.971,
+          "end": 5.051
+        },
+        {
+          "text": "questa",
+          "start": 5.091,
+          "end": 5.331
+        },
+        {
+          "text": "colonna?",
+          "start": 5.371,
+          "end": 5.731
+        }
+      ]
+    },
+    {
+      "start": 6.571,
+      "end": 9.371,
+      "text": "Nominale: posso solo dire uguale o diverso.",
+      "words": [
+        {
+          "text": "Nominale:",
+          "start": 6.571,
+          "end": 7.031
+        },
+        {
+          "text": "posso",
+          "start": 7.571,
+          "end": 7.791
+        },
+        {
+          "text": "solo",
+          "start": 7.851,
+          "end": 8.011
+        },
+        {
+          "text": "dire",
+          "start": 8.051,
+          "end": 8.211
+        },
+        {
+          "text": "uguale",
+          "start": 8.371,
+          "end": 8.711
+        },
+        {
+          "text": "o",
+          "start": 8.851,
+          "end": 8.891
+        },
+        {
+          "text": "diverso.",
+          "start": 8.931,
+          "end": 9.371
+        }
+      ]
+    },
+    {
+      "start": 10.091,
+      "end": 14.391,
+      "text": "Il codice postale è fatto di cifre, ma la media di due codici postali non",
+      "words": [
+        {
+          "text": "Il",
+          "start": 10.091,
+          "end": 10.171
+        },
+        {
+          "text": "codice",
+          "start": 10.231,
+          "end": 10.571
+        },
+        {
+          "text": "postale",
+          "start": 10.611,
+          "end": 11.091
+        },
+        {
+          "text": "è",
+          "start": 11.271,
+          "end": 11.311
+        },
+        {
+          "text": "fatto",
+          "start": 11.371,
+          "end": 11.571
+        },
+        {
+          "text": "di",
+          "start": 11.611,
+          "end": 11.671
+        },
+        {
+          "text": "cifre,",
+          "start": 11.711,
+          "end": 12.051
+        },
+        {
+          "text": "ma",
+          "start": 12.311,
+          "end": 12.371
+        },
+        {
+          "text": "la",
+          "start": 12.491,
+          "end": 12.551
+        },
+        {
+          "text": "media",
+          "start": 12.611,
+          "end": 12.971
+        },
+        {
+          "text": "di",
+          "start": 13.211,
+          "end": 13.271
+        },
+        {
+          "text": "due",
+          "start": 13.331,
+          "end": 13.451
+        },
+        {
+          "text": "codici",
+          "start": 13.491,
+          "end": 13.791
+        },
+        {
+          "text": "postali",
+          "start": 13.831,
+          "end": 14.211
+        },
+        {
+          "text": "non",
+          "start": 14.271,
+          "end": 14.391
+        }
+      ]
+    },
+    {
+      "start": 14.411,
+      "end": 15.171,
+      "text": "significa niente.",
+      "words": [
+        {
+          "text": "significa",
+          "start": 14.411,
+          "end": 14.791
+        },
+        {
+          "text": "niente.",
+          "start": 14.831,
+          "end": 15.171
+        }
+      ]
+    },
+    {
+      "start": 16.331,
+      "end": 20.452,
+      "text": "Ordinale: c'è un ordine, ma non so quanto distano due valori.",
+      "words": [
+        {
+          "text": "Ordinale:",
+          "start": 16.331,
+          "end": 16.891
+        },
+        {
+          "text": "c'è",
+          "start": 17.731,
+          "end": 17.851
+        },
+        {
+          "text": "un",
+          "start": 17.911,
+          "end": 18.011
+        },
+        {
+          "text": "ordine,",
+          "start": 18.051,
+          "end": 18.451
+        },
+        {
+          "text": "ma",
+          "start": 18.751,
+          "end": 18.831
+        },
+        {
+          "text": "non",
+          "start": 18.971,
+          "end": 19.111
+        },
+        {
+          "text": "so",
+          "start": 19.171,
+          "end": 19.271
+        },
+        {
+          "text": "quanto",
+          "start": 19.351,
+          "end": 19.631
+        },
+        {
+          "text": "distano",
+          "start": 19.651,
+          "end": 19.972
+        },
+        {
+          "text": "due",
+          "start": 20.032,
+          "end": 20.132
+        },
+        {
+          "text": "valori.",
+          "start": 20.172,
+          "end": 20.452
+        }
+      ]
+    },
+    {
+      "start": 20.872,
+      "end": 22.872,
+      "text": "Fra buono e ottimo non c'è un numero.",
+      "words": [
+        {
+          "text": "Fra",
+          "start": 20.872,
+          "end": 20.992
+        },
+        {
+          "text": "buono",
+          "start": 21.112,
+          "end": 21.412
+        },
+        {
+          "text": "e",
+          "start": 21.532,
+          "end": 21.572
+        },
+        {
+          "text": "ottimo",
+          "start": 21.632,
+          "end": 21.972
+        },
+        {
+          "text": "non",
+          "start": 22.192,
+          "end": 22.332
+        },
+        {
+          "text": "c'è",
+          "start": 22.392,
+          "end": 22.492
+        },
+        {
+          "text": "un",
+          "start": 22.532,
+          "end": 22.592
+        },
+        {
+          "text": "numero.",
+          "start": 22.632,
+          "end": 22.872
+        }
+      ]
+    },
+    {
+      "start": 23.912,
+      "end": 26.532,
+      "text": "Intervallo: le differenze hanno senso.",
+      "words": [
+        {
+          "text": "Intervallo:",
+          "start": 23.912,
+          "end": 24.452
+        },
+        {
+          "text": "le",
+          "start": 25.252,
+          "end": 25.332
+        },
+        {
+          "text": "differenze",
+          "start": 25.412,
+          "end": 25.952
+        },
+        {
+          "text": "hanno",
+          "start": 25.972,
+          "end": 26.152
+        },
+        {
+          "text": "senso.",
+          "start": 26.192,
+          "end": 26.532
+        }
+      ]
+    },
+    {
+      "start": 26.852,
+      "end": 29.012,
+      "text": "Tra dieci e venti gradi ci sono dieci gradi.",
+      "words": [
+        {
+          "text": "Tra",
+          "start": 26.852,
+          "end": 26.972
+        },
+        {
+          "text": "dieci",
+          "start": 27.032,
+          "end": 27.312
+        },
+        {
+          "text": "e",
+          "start": 27.372,
+          "end": 27.412
+        },
+        {
+          "text": "venti",
+          "start": 27.412,
+          "end": 27.612
+        },
+        {
+          "text": "gradi",
+          "start": 27.672,
+          "end": 27.912
+        },
+        {
+          "text": "ci",
+          "start": 28.092,
+          "end": 28.192
+        },
+        {
+          "text": "sono",
+          "start": 28.232,
+          "end": 28.412
+        },
+        {
+          "text": "dieci",
+          "start": 28.492,
+          "end": 28.712
+        },
+        {
+          "text": "gradi.",
+          "start": 28.752,
+          "end": 29.012
+        }
+      ]
+    },
+    {
+      "start": 30.392,
+      "end": 34.552,
+      "text": "Rapporto: anche le divisioni hanno senso, perché esiste uno zero vero.",
+      "words": [
+        {
+          "text": "Rapporto:",
+          "start": 30.392,
+          "end": 30.932
+        },
+        {
+          "text": "anche",
+          "start": 31.532,
+          "end": 31.792
+        },
+        {
+          "text": "le",
+          "start": 31.852,
+          "end": 31.912
+        },
+        {
+          "text": "divisioni",
+          "start": 31.932,
+          "end": 32.372
+        },
+        {
+          "text": "hanno",
+          "start": 32.372,
+          "end": 32.552
+        },
+        {
+          "text": "senso,",
+          "start": 32.592,
+          "end": 32.932
+        },
+        {
+          "text": "perché",
+          "start": 33.292,
+          "end": 33.472
+        },
+        {
+          "text": "esiste",
+          "start": 33.512,
+          "end": 33.772
+        },
+        {
+          "text": "uno",
+          "start": 33.832,
+          "end": 33.972
+        },
+        {
+          "text": "zero",
+          "start": 34.072,
+          "end": 34.292
+        },
+        {
+          "text": "vero.",
+          "start": 34.332,
+          "end": 34.552
+        }
+      ]
+    },
+    {
+      "start": 35.153,
+      "end": 38.333,
+      "text": "Una partita di tre ore dura il cinquanta per cento in più di una di",
+      "words": [
+        {
+          "text": "Una",
+          "start": 35.153,
+          "end": 35.273
+        },
+        {
+          "text": "partita",
+          "start": 35.313,
+          "end": 35.673
+        },
+        {
+          "text": "di",
+          "start": 35.713,
+          "end": 35.793
+        },
+        {
+          "text": "tre",
+          "start": 35.853,
+          "end": 35.973
+        },
+        {
+          "text": "ore",
+          "start": 36.113,
+          "end": 36.273
+        },
+        {
+          "text": "dura",
+          "start": 36.453,
+          "end": 36.653
+        },
+        {
+          "text": "il",
+          "start": 36.693,
+          "end": 36.753
+        },
+        {
+          "text": "cinquanta",
+          "start": 36.813,
+          "end": 37.273
+        },
+        {
+          "text": "per",
+          "start": 37.313,
+          "end": 37.413
+        },
+        {
+          "text": "cento",
+          "start": 37.453,
+          "end": 37.653
+        },
+        {
+          "text": "in",
+          "start": 37.693,
+          "end": 37.753
+        },
+        {
+          "text": "più",
+          "start": 37.773,
+          "end": 37.893
+        },
+        {
+          "text": "di",
+          "start": 37.993,
+          "end": 38.073
+        },
+        {
+          "text": "una",
+          "start": 38.113,
+          "end": 38.233
+        },
+        {
+          "text": "di",
+          "start": 38.273,
+          "end": 38.333
+        }
+      ]
+    },
+    {
+      "start": 38.373,
+      "end": 38.513,
+      "text": "due.",
+      "words": [
+        {
+          "text": "due.",
+          "start": 38.373,
+          "end": 38.513
+        }
+      ]
+    },
+    {
+      "start": 40.013,
+      "end": 45.193,
+      "text": "Attenzione al trucco classico: venti gradi Celsius non sono il doppio di dieci,",
+      "words": [
+        {
+          "text": "Attenzione",
+          "start": 40.013,
+          "end": 40.633
+        },
+        {
+          "text": "al",
+          "start": 40.653,
+          "end": 40.733
+        },
+        {
+          "text": "trucco",
+          "start": 40.753,
+          "end": 40.993
+        },
+        {
+          "text": "classico:",
+          "start": 41.053,
+          "end": 41.533
+        },
+        {
+          "text": "venti",
+          "start": 42.073,
+          "end": 42.393
+        },
+        {
+          "text": "gradi",
+          "start": 42.453,
+          "end": 42.693
+        },
+        {
+          "text": "Celsius",
+          "start": 42.753,
+          "end": 43.333
+        },
+        {
+          "text": "non",
+          "start": 43.693,
+          "end": 43.873
+        },
+        {
+          "text": "sono",
+          "start": 44.013,
+          "end": 44.313
+        },
+        {
+          "text": "il",
+          "start": 44.353,
+          "end": 44.413
+        },
+        {
+          "text": "doppio",
+          "start": 44.473,
+          "end": 44.713
+        },
+        {
+          "text": "di",
+          "start": 44.753,
+          "end": 44.813
+        },
+        {
+          "text": "dieci,",
+          "start": 44.853,
+          "end": 45.193
+        }
+      ]
+    },
+    {
+      "start": 45.613,
+      "end": 47.173,
+      "text": "perché lo zero Celsius è una scelta.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 45.613,
+          "end": 45.833
+        },
+        {
+          "text": "lo",
+          "start": 45.893,
+          "end": 45.953
+        },
+        {
+          "text": "zero",
+          "start": 46.013,
+          "end": 46.173
+        },
+        {
+          "text": "Celsius",
+          "start": 46.213,
+          "end": 46.553
+        },
+        {
+          "text": "è",
+          "start": 46.613,
+          "end": 46.653
+        },
+        {
+          "text": "una",
+          "start": 46.673,
+          "end": 46.793
+        },
+        {
+          "text": "scelta.",
+          "start": 46.813,
+          "end": 47.173
+        }
+      ]
+    },
+    {
+      "start": 47.793,
+      "end": 49.773,
+      "text": "In kelvin invece sì, lì il rapporto è vero.",
+      "words": [
+        {
+          "text": "In",
+          "start": 47.793,
+          "end": 47.873
+        },
+        {
+          "text": "kelvin",
+          "start": 47.933,
+          "end": 48.233
+        },
+        {
+          "text": "invece",
+          "start": 48.293,
+          "end": 48.533
+        },
+        {
+          "text": "sì,",
+          "start": 48.573,
+          "end": 48.653
+        },
+        {
+          "text": "lì",
+          "start": 48.993,
+          "end": 49.073
+        },
+        {
+          "text": "il",
+          "start": 49.113,
+          "end": 49.173
+        },
+        {
+          "text": "rapporto",
+          "start": 49.213,
+          "end": 49.513
+        },
+        {
+          "text": "è",
+          "start": 49.553,
+          "end": 49.593
+        },
+        {
+          "text": "vero.",
+          "start": 49.593,
+          "end": 49.773
+        }
+      ]
+    },
+    {
+      "start": 50.614,
+      "end": 52.574,
+      "text": "All'esame questa domanda è quasi garantita.",
+      "words": [
+        {
+          "text": "All'esame",
+          "start": 50.614,
+          "end": 50.974
+        },
+        {
+          "text": "questa",
+          "start": 51.014,
+          "end": 51.254
+        },
+        {
+          "text": "domanda",
+          "start": 51.294,
+          "end": 51.574
+        },
+        {
+          "text": "è",
+          "start": 51.614,
+          "end": 51.654
+        },
+        {
+          "text": "quasi",
+          "start": 51.794,
+          "end": 52.074
+        },
+        {
+          "text": "garantita.",
+          "start": 52.114,
+          "end": 52.574
+        }
+      ]
+    }
+  ]
+}

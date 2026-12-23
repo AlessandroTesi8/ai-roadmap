@@ -1,0 +1,660 @@
+{
+  "duration": 39.28,
+  "segments": [
+    {
+      "start": 0.673,
+      "end": 3.154,
+      "text": "L'algoritmo di Hunt è la base di quasi tutti gli altri.",
+      "words": [
+        {
+          "text": "L'algoritmo",
+          "start": 0.673,
+          "end": 1.194
+        },
+        {
+          "text": "di",
+          "start": 1.254,
+          "end": 1.314
+        },
+        {
+          "text": "Hunt",
+          "start": 1.354,
+          "end": 1.634
+        },
+        {
+          "text": "è",
+          "start": 1.814,
+          "end": 1.854
+        },
+        {
+          "text": "la",
+          "start": 1.874,
+          "end": 1.934
+        },
+        {
+          "text": "base",
+          "start": 1.974,
+          "end": 2.154
+        },
+        {
+          "text": "di",
+          "start": 2.194,
+          "end": 2.254
+        },
+        {
+          "text": "quasi",
+          "start": 2.314,
+          "end": 2.534
+        },
+        {
+          "text": "tutti",
+          "start": 2.574,
+          "end": 2.754
+        },
+        {
+          "text": "gli",
+          "start": 2.774,
+          "end": 2.874
+        },
+        {
+          "text": "altri.",
+          "start": 2.914,
+          "end": 3.154
+        }
+      ]
+    },
+    {
+      "start": 3.754,
+      "end": 5.514,
+      "text": "Guarda i record arrivati nel nodo.",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 3.754,
+          "end": 3.994
+        },
+        {
+          "text": "i",
+          "start": 4.094,
+          "end": 4.134
+        },
+        {
+          "text": "record",
+          "start": 4.174,
+          "end": 4.534
+        },
+        {
+          "text": "arrivati",
+          "start": 4.734,
+          "end": 5.094
+        },
+        {
+          "text": "nel",
+          "start": 5.134,
+          "end": 5.234
+        },
+        {
+          "text": "nodo.",
+          "start": 5.294,
+          "end": 5.514
+        }
+      ]
+    },
+    {
+      "start": 5.934,
+      "end": 7.095,
+      "text": "Sono tutti della stessa classe?",
+      "words": [
+        {
+          "text": "Sono",
+          "start": 5.934,
+          "end": 6.114
+        },
+        {
+          "text": "tutti",
+          "start": 6.154,
+          "end": 6.334
+        },
+        {
+          "text": "della",
+          "start": 6.374,
+          "end": 6.534
+        },
+        {
+          "text": "stessa",
+          "start": 6.554,
+          "end": 6.775
+        },
+        {
+          "text": "classe?",
+          "start": 6.795,
+          "end": 7.095
+        }
+      ]
+    },
+    {
+      "start": 7.635,
+      "end": 8.575,
+      "text": "Finito, è una foglia.",
+      "words": [
+        {
+          "text": "Finito,",
+          "start": 7.635,
+          "end": 7.935
+        },
+        {
+          "text": "è",
+          "start": 8.075,
+          "end": 8.115
+        },
+        {
+          "text": "una",
+          "start": 8.175,
+          "end": 8.275
+        },
+        {
+          "text": "foglia.",
+          "start": 8.295,
+          "end": 8.575
+        }
+      ]
+    },
+    {
+      "start": 9.095,
+      "end": 9.595,
+      "text": "Sono misti?",
+      "words": [
+        {
+          "text": "Sono",
+          "start": 9.095,
+          "end": 9.255
+        },
+        {
+          "text": "misti?",
+          "start": 9.295,
+          "end": 9.595
+        }
+      ]
+    },
+    {
+      "start": 10.135,
+      "end": 11.615,
+      "text": "Scegli una domanda e dividili.",
+      "words": [
+        {
+          "text": "Scegli",
+          "start": 10.135,
+          "end": 10.495
+        },
+        {
+          "text": "una",
+          "start": 10.535,
+          "end": 10.635
+        },
+        {
+          "text": "domanda",
+          "start": 10.655,
+          "end": 11.015
+        },
+        {
+          "text": "e",
+          "start": 11.135,
+          "end": 11.175
+        },
+        {
+          "text": "dividili.",
+          "start": 11.215,
+          "end": 11.615
+        }
+      ]
+    },
+    {
+      "start": 11.975,
+      "end": 13.276,
+      "text": "Poi ricomincia su ogni gruppo.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 11.975,
+          "end": 12.135
+        },
+        {
+          "text": "ricomincia",
+          "start": 12.335,
+          "end": 12.736
+        },
+        {
+          "text": "su",
+          "start": 12.776,
+          "end": 12.816
+        },
+        {
+          "text": "ogni",
+          "start": 12.876,
+          "end": 12.996
+        },
+        {
+          "text": "gruppo.",
+          "start": 13.016,
+          "end": 13.276
+        }
+      ]
+    },
+    {
+      "start": 14.076,
+      "end": 17.056,
+      "text": "Con i dieci clienti della banca: sette no e tre sì.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 14.076,
+          "end": 14.196
+        },
+        {
+          "text": "i",
+          "start": 14.236,
+          "end": 14.276
+        },
+        {
+          "text": "dieci",
+          "start": 14.296,
+          "end": 14.516
+        },
+        {
+          "text": "clienti",
+          "start": 14.536,
+          "end": 14.856
+        },
+        {
+          "text": "della",
+          "start": 14.896,
+          "end": 15.056
+        },
+        {
+          "text": "banca:",
+          "start": 15.096,
+          "end": 15.396
+        },
+        {
+          "text": "sette",
+          "start": 15.796,
+          "end": 16.096
+        },
+        {
+          "text": "no",
+          "start": 16.176,
+          "end": 16.256
+        },
+        {
+          "text": "e",
+          "start": 16.636,
+          "end": 16.676
+        },
+        {
+          "text": "tre",
+          "start": 16.736,
+          "end": 16.876
+        },
+        {
+          "text": "sì.",
+          "start": 16.956,
+          "end": 17.056
+        }
+      ]
+    },
+    {
+      "start": 17.636,
+      "end": 19.357,
+      "text": "Chi ha casa: tre no, puro.",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 17.636,
+          "end": 17.716
+        },
+        {
+          "text": "ha",
+          "start": 17.756,
+          "end": 17.816
+        },
+        {
+          "text": "casa:",
+          "start": 17.876,
+          "end": 18.156
+        },
+        {
+          "text": "tre",
+          "start": 18.437,
+          "end": 18.577
+        },
+        {
+          "text": "no,",
+          "start": 18.677,
+          "end": 18.757
+        },
+        {
+          "text": "puro.",
+          "start": 19.077,
+          "end": 19.357
+        }
+      ]
+    },
+    {
+      "start": 19.897,
+      "end": 22.517,
+      "text": "Gli altri, quattro e tre, si dividono per stato civile:",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 19.897,
+          "end": 19.997
+        },
+        {
+          "text": "altri,",
+          "start": 20.037,
+          "end": 20.297
+        },
+        {
+          "text": "quattro",
+          "start": 20.537,
+          "end": 20.837
+        },
+        {
+          "text": "e",
+          "start": 20.877,
+          "end": 20.917
+        },
+        {
+          "text": "tre,",
+          "start": 20.957,
+          "end": 21.097
+        },
+        {
+          "text": "si",
+          "start": 21.337,
+          "end": 21.417
+        },
+        {
+          "text": "dividono",
+          "start": 21.457,
+          "end": 21.777
+        },
+        {
+          "text": "per",
+          "start": 21.817,
+          "end": 21.917
+        },
+        {
+          "text": "stato",
+          "start": 21.957,
+          "end": 22.137
+        },
+        {
+          "text": "civile:",
+          "start": 22.197,
+          "end": 22.517
+        }
+      ]
+    },
+    {
+      "start": 22.877,
+      "end": 24.298,
+      "text": "gli sposati sono tutti no.",
+      "words": [
+        {
+          "text": "gli",
+          "start": 22.877,
+          "end": 22.997
+        },
+        {
+          "text": "sposati",
+          "start": 23.037,
+          "end": 23.497
+        },
+        {
+          "text": "sono",
+          "start": 23.637,
+          "end": 23.817
+        },
+        {
+          "text": "tutti",
+          "start": 23.877,
+          "end": 24.137
+        },
+        {
+          "text": "no.",
+          "start": 24.238,
+          "end": 24.298
+        }
+      ]
+    },
+    {
+      "start": 24.998,
+      "end": 27.178,
+      "text": "Restano uno e tre, e il reddito li separa.",
+      "words": [
+        {
+          "text": "Restano",
+          "start": 24.998,
+          "end": 25.318
+        },
+        {
+          "text": "uno",
+          "start": 25.478,
+          "end": 25.658
+        },
+        {
+          "text": "e",
+          "start": 25.778,
+          "end": 25.818
+        },
+        {
+          "text": "tre,",
+          "start": 25.878,
+          "end": 26.018
+        },
+        {
+          "text": "e",
+          "start": 26.258,
+          "end": 26.298
+        },
+        {
+          "text": "il",
+          "start": 26.338,
+          "end": 26.418
+        },
+        {
+          "text": "reddito",
+          "start": 26.438,
+          "end": 26.698
+        },
+        {
+          "text": "li",
+          "start": 26.738,
+          "end": 26.818
+        },
+        {
+          "text": "separa.",
+          "start": 26.838,
+          "end": 27.178
+        }
+      ]
+    },
+    {
+      "start": 27.938,
+      "end": 32.019,
+      "text": "L'algoritmo è avido: prende la domanda migliore in quel momento e non ci ripensa.",
+      "words": [
+        {
+          "text": "L'algoritmo",
+          "start": 27.938,
+          "end": 28.478
+        },
+        {
+          "text": "è",
+          "start": 28.618,
+          "end": 28.658
+        },
+        {
+          "text": "avido:",
+          "start": 28.798,
+          "end": 29.098
+        },
+        {
+          "text": "prende",
+          "start": 29.458,
+          "end": 29.738
+        },
+        {
+          "text": "la",
+          "start": 29.778,
+          "end": 29.818
+        },
+        {
+          "text": "domanda",
+          "start": 29.858,
+          "end": 30.119
+        },
+        {
+          "text": "migliore",
+          "start": 30.159,
+          "end": 30.459
+        },
+        {
+          "text": "in",
+          "start": 30.499,
+          "end": 30.559
+        },
+        {
+          "text": "quel",
+          "start": 30.599,
+          "end": 30.759
+        },
+        {
+          "text": "momento",
+          "start": 30.799,
+          "end": 31.119
+        },
+        {
+          "text": "e",
+          "start": 31.239,
+          "end": 31.279
+        },
+        {
+          "text": "non",
+          "start": 31.359,
+          "end": 31.479
+        },
+        {
+          "text": "ci",
+          "start": 31.519,
+          "end": 31.599
+        },
+        {
+          "text": "ripensa.",
+          "start": 31.639,
+          "end": 32.019
+        }
+      ]
+    },
+    {
+      "start": 32.559,
+      "end": 35.379,
+      "text": "Trovare l'albero perfetto sarebbe impossibile nella pratica.",
+      "words": [
+        {
+          "text": "Trovare",
+          "start": 32.559,
+          "end": 32.859
+        },
+        {
+          "text": "l'albero",
+          "start": 32.959,
+          "end": 33.279
+        },
+        {
+          "text": "perfetto",
+          "start": 33.319,
+          "end": 33.719
+        },
+        {
+          "text": "sarebbe",
+          "start": 33.759,
+          "end": 34.039
+        },
+        {
+          "text": "impossibile",
+          "start": 34.139,
+          "end": 34.759
+        },
+        {
+          "text": "nella",
+          "start": 34.799,
+          "end": 34.979
+        },
+        {
+          "text": "pratica.",
+          "start": 34.999,
+          "end": 35.379
+        }
+      ]
+    },
+    {
+      "start": 35.96,
+      "end": 38.78,
+      "text": "In cambio è veloce a costruire, e velocissimo da usare.",
+      "words": [
+        {
+          "text": "In",
+          "start": 35.96,
+          "end": 36.02
+        },
+        {
+          "text": "cambio",
+          "start": 36.06,
+          "end": 36.32
+        },
+        {
+          "text": "è",
+          "start": 36.4,
+          "end": 36.44
+        },
+        {
+          "text": "veloce",
+          "start": 36.5,
+          "end": 36.82
+        },
+        {
+          "text": "a",
+          "start": 36.88,
+          "end": 36.92
+        },
+        {
+          "text": "costruire,",
+          "start": 36.94,
+          "end": 37.44
+        },
+        {
+          "text": "e",
+          "start": 37.68,
+          "end": 37.72
+        },
+        {
+          "text": "velocissimo",
+          "start": 37.82,
+          "end": 38.38
+        },
+        {
+          "text": "da",
+          "start": 38.42,
+          "end": 38.48
+        },
+        {
+          "text": "usare.",
+          "start": 38.54,
+          "end": 38.78
+        }
+      ]
+    }
+  ]
+}

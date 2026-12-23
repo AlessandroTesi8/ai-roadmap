@@ -1,0 +1,773 @@
+{
+  "duration": 54.254,
+  "segments": [
+    {
+      "start": 0.727,
+      "end": 3.668,
+      "text": "Un bar incassa cinque euro, un altro undicimila.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.727,
+          "end": 0.807
+        },
+        {
+          "text": "bar",
+          "start": 0.827,
+          "end": 0.967
+        },
+        {
+          "text": "incassa",
+          "start": 1.027,
+          "end": 1.347
+        },
+        {
+          "text": "cinque",
+          "start": 1.467,
+          "end": 1.827
+        },
+        {
+          "text": "euro,",
+          "start": 1.947,
+          "end": 2.188
+        },
+        {
+          "text": "un",
+          "start": 2.368,
+          "end": 2.448
+        },
+        {
+          "text": "altro",
+          "start": 2.508,
+          "end": 2.748
+        },
+        {
+          "text": "undicimila.",
+          "start": 2.928,
+          "end": 3.668
+        }
+      ]
+    },
+    {
+      "start": 4.328,
+      "end": 5.768,
+      "text": "Guarda la riga degli originali:",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 4.328,
+          "end": 4.548
+        },
+        {
+          "text": "la",
+          "start": 4.608,
+          "end": 4.648
+        },
+        {
+          "text": "riga",
+          "start": 4.688,
+          "end": 4.888
+        },
+        {
+          "text": "degli",
+          "start": 5.068,
+          "end": 5.228
+        },
+        {
+          "text": "originali:",
+          "start": 5.248,
+          "end": 5.768
+        }
+      ]
+    },
+    {
+      "start": 6.368,
+      "end": 11.029,
+      "text": "la media è sei volte la mediana, perché due bar enormi trascinano tutto.",
+      "words": [
+        {
+          "text": "la",
+          "start": 6.368,
+          "end": 6.428
+        },
+        {
+          "text": "media",
+          "start": 6.448,
+          "end": 6.688
+        },
+        {
+          "text": "è",
+          "start": 6.848,
+          "end": 6.888
+        },
+        {
+          "text": "sei",
+          "start": 7.048,
+          "end": 7.208
+        },
+        {
+          "text": "volte",
+          "start": 7.248,
+          "end": 7.548
+        },
+        {
+          "text": "la",
+          "start": 7.588,
+          "end": 7.648
+        },
+        {
+          "text": "mediana,",
+          "start": 7.688,
+          "end": 8.148
+        },
+        {
+          "text": "perché",
+          "start": 8.508,
+          "end": 8.728
+        },
+        {
+          "text": "due",
+          "start": 8.908,
+          "end": 9.068
+        },
+        {
+          "text": "bar",
+          "start": 9.128,
+          "end": 9.308
+        },
+        {
+          "text": "enormi",
+          "start": 9.488,
+          "end": 10.029
+        },
+        {
+          "text": "trascinano",
+          "start": 10.149,
+          "end": 10.649
+        },
+        {
+          "text": "tutto.",
+          "start": 10.709,
+          "end": 11.029
+        }
+      ]
+    },
+    {
+      "start": 11.689,
+      "end": 13.389,
+      "text": "Ora prendi il logaritmo in base dieci.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 11.689,
+          "end": 11.809
+        },
+        {
+          "text": "prendi",
+          "start": 11.829,
+          "end": 12.049
+        },
+        {
+          "text": "il",
+          "start": 12.109,
+          "end": 12.169
+        },
+        {
+          "text": "logaritmo",
+          "start": 12.229,
+          "end": 12.689
+        },
+        {
+          "text": "in",
+          "start": 12.729,
+          "end": 12.789
+        },
+        {
+          "text": "base",
+          "start": 12.829,
+          "end": 13.029
+        },
+        {
+          "text": "dieci.",
+          "start": 13.069,
+          "end": 13.389
+        }
+      ]
+    },
+    {
+      "start": 14.009,
+      "end": 19.03,
+      "text": "Media e mediana coincidono, due virgola sessanta, e la distribuzione è diventata leggibile.",
+      "words": [
+        {
+          "text": "Media",
+          "start": 14.009,
+          "end": 14.249
+        },
+        {
+          "text": "e",
+          "start": 14.289,
+          "end": 14.329
+        },
+        {
+          "text": "mediana",
+          "start": 14.369,
+          "end": 14.709
+        },
+        {
+          "text": "coincidono,",
+          "start": 14.729,
+          "end": 15.349
+        },
+        {
+          "text": "due",
+          "start": 15.669,
+          "end": 15.829
+        },
+        {
+          "text": "virgola",
+          "start": 15.889,
+          "end": 16.169
+        },
+        {
+          "text": "sessanta,",
+          "start": 16.209,
+          "end": 16.749
+        },
+        {
+          "text": "e",
+          "start": 17.109,
+          "end": 17.149
+        },
+        {
+          "text": "la",
+          "start": 17.189,
+          "end": 17.229
+        },
+        {
+          "text": "distribuzione",
+          "start": 17.269,
+          "end": 17.95
+        },
+        {
+          "text": "è",
+          "start": 17.97,
+          "end": 18.01
+        },
+        {
+          "text": "diventata",
+          "start": 18.03,
+          "end": 18.45
+        },
+        {
+          "text": "leggibile.",
+          "start": 18.51,
+          "end": 19.03
+        }
+      ]
+    },
+    {
+      "start": 20.01,
+      "end": 25.451,
+      "text": "In generale il corso usa questa famiglia: potenze, e il logaritmo quando l'esponente è zero.",
+      "words": [
+        {
+          "text": "In",
+          "start": 20.01,
+          "end": 20.11
+        },
+        {
+          "text": "generale",
+          "start": 20.15,
+          "end": 20.57
+        },
+        {
+          "text": "il",
+          "start": 20.71,
+          "end": 20.77
+        },
+        {
+          "text": "corso",
+          "start": 20.83,
+          "end": 21.09
+        },
+        {
+          "text": "usa",
+          "start": 21.15,
+          "end": 21.29
+        },
+        {
+          "text": "questa",
+          "start": 21.35,
+          "end": 21.59
+        },
+        {
+          "text": "famiglia:",
+          "start": 21.63,
+          "end": 22.07
+        },
+        {
+          "text": "potenze,",
+          "start": 22.41,
+          "end": 23.05
+        },
+        {
+          "text": "e",
+          "start": 23.37,
+          "end": 23.41
+        },
+        {
+          "text": "il",
+          "start": 23.47,
+          "end": 23.53
+        },
+        {
+          "text": "logaritmo",
+          "start": 23.57,
+          "end": 24.05
+        },
+        {
+          "text": "quando",
+          "start": 24.19,
+          "end": 24.43
+        },
+        {
+          "text": "l'esponente",
+          "start": 24.47,
+          "end": 25.01
+        },
+        {
+          "text": "è",
+          "start": 25.05,
+          "end": 25.09
+        },
+        {
+          "text": "zero.",
+          "start": 25.17,
+          "end": 25.451
+        }
+      ]
+    },
+    {
+      "start": 26.011,
+      "end": 29.871,
+      "text": "Sono funzioni che conservano l'ordine: chi era più grande resta più grande.",
+      "words": [
+        {
+          "text": "Sono",
+          "start": 26.011,
+          "end": 26.171
+        },
+        {
+          "text": "funzioni",
+          "start": 26.211,
+          "end": 26.531
+        },
+        {
+          "text": "che",
+          "start": 26.611,
+          "end": 26.691
+        },
+        {
+          "text": "conservano",
+          "start": 26.791,
+          "end": 27.391
+        },
+        {
+          "text": "l'ordine:",
+          "start": 27.431,
+          "end": 27.891
+        },
+        {
+          "text": "chi",
+          "start": 28.251,
+          "end": 28.311
+        },
+        {
+          "text": "era",
+          "start": 28.311,
+          "end": 28.451
+        },
+        {
+          "text": "più",
+          "start": 28.491,
+          "end": 28.591
+        },
+        {
+          "text": "grande",
+          "start": 28.651,
+          "end": 28.971
+        },
+        {
+          "text": "resta",
+          "start": 29.151,
+          "end": 29.351
+        },
+        {
+          "text": "più",
+          "start": 29.391,
+          "end": 29.491
+        },
+        {
+          "text": "grande.",
+          "start": 29.531,
+          "end": 29.871
+        }
+      ]
+    },
+    {
+      "start": 30.691,
+      "end": 33.071,
+      "text": "Il logaritmo per dati positivi con la coda lunga.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 30.691,
+          "end": 30.771
+        },
+        {
+          "text": "logaritmo",
+          "start": 30.791,
+          "end": 31.271
+        },
+        {
+          "text": "per",
+          "start": 31.351,
+          "end": 31.491
+        },
+        {
+          "text": "dati",
+          "start": 31.551,
+          "end": 31.771
+        },
+        {
+          "text": "positivi",
+          "start": 31.831,
+          "end": 32.311
+        },
+        {
+          "text": "con",
+          "start": 32.371,
+          "end": 32.471
+        },
+        {
+          "text": "la",
+          "start": 32.491,
+          "end": 32.551
+        },
+        {
+          "text": "coda",
+          "start": 32.591,
+          "end": 32.771
+        },
+        {
+          "text": "lunga.",
+          "start": 32.811,
+          "end": 33.071
+        }
+      ]
+    },
+    {
+      "start": 33.652,
+      "end": 35.032,
+      "text": "La radice per i conteggi.",
+      "words": [
+        {
+          "text": "La",
+          "start": 33.652,
+          "end": 33.732
+        },
+        {
+          "text": "radice",
+          "start": 33.772,
+          "end": 34.152
+        },
+        {
+          "text": "per",
+          "start": 34.212,
+          "end": 34.312
+        },
+        {
+          "text": "i",
+          "start": 34.352,
+          "end": 34.392
+        },
+        {
+          "text": "conteggi.",
+          "start": 34.412,
+          "end": 35.032
+        }
+      ]
+    },
+    {
+      "start": 35.672,
+      "end": 38.752,
+      "text": "Il reciproco quando la varianza cresce troppo rispetto alla media.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 35.672,
+          "end": 35.772
+        },
+        {
+          "text": "reciproco",
+          "start": 35.852,
+          "end": 36.372
+        },
+        {
+          "text": "quando",
+          "start": 36.452,
+          "end": 36.712
+        },
+        {
+          "text": "la",
+          "start": 36.752,
+          "end": 36.812
+        },
+        {
+          "text": "varianza",
+          "start": 36.852,
+          "end": 37.252
+        },
+        {
+          "text": "cresce",
+          "start": 37.312,
+          "end": 37.632
+        },
+        {
+          "text": "troppo",
+          "start": 37.692,
+          "end": 37.972
+        },
+        {
+          "text": "rispetto",
+          "start": 37.992,
+          "end": 38.312
+        },
+        {
+          "text": "alla",
+          "start": 38.332,
+          "end": 38.472
+        },
+        {
+          "text": "media.",
+          "start": 38.472,
+          "end": 38.752
+        }
+      ]
+    },
+    {
+      "start": 39.452,
+      "end": 43.473,
+      "text": "Il reciproco in realtà rovescia l'ordine, a meno di mettere un coefficiente negativo.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 39.452,
+          "end": 39.532
+        },
+        {
+          "text": "reciproco",
+          "start": 39.572,
+          "end": 39.992
+        },
+        {
+          "text": "in",
+          "start": 40.132,
+          "end": 40.192
+        },
+        {
+          "text": "realtà",
+          "start": 40.252,
+          "end": 40.492
+        },
+        {
+          "text": "rovescia",
+          "start": 40.652,
+          "end": 41.093
+        },
+        {
+          "text": "l'ordine,",
+          "start": 41.133,
+          "end": 41.513
+        },
+        {
+          "text": "a",
+          "start": 41.713,
+          "end": 41.753
+        },
+        {
+          "text": "meno",
+          "start": 41.793,
+          "end": 41.913
+        },
+        {
+          "text": "di",
+          "start": 41.953,
+          "end": 41.993
+        },
+        {
+          "text": "mettere",
+          "start": 42.033,
+          "end": 42.293
+        },
+        {
+          "text": "un",
+          "start": 42.333,
+          "end": 42.393
+        },
+        {
+          "text": "coefficiente",
+          "start": 42.433,
+          "end": 42.993
+        },
+        {
+          "text": "negativo.",
+          "start": 43.033,
+          "end": 43.473
+        }
+      ]
+    },
+    {
+      "start": 44.113,
+      "end": 44.853,
+      "text": "Gli scopi sono tre:",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 44.113,
+          "end": 44.213
+        },
+        {
+          "text": "scopi",
+          "start": 44.253,
+          "end": 44.473
+        },
+        {
+          "text": "sono",
+          "start": 44.533,
+          "end": 44.673
+        },
+        {
+          "text": "tre:",
+          "start": 44.733,
+          "end": 44.853
+        }
+      ]
+    },
+    {
+      "start": 45.473,
+      "end": 49.474,
+      "text": "varianza stabile, forma più normale, relazioni più lineari.",
+      "words": [
+        {
+          "text": "varianza",
+          "start": 45.473,
+          "end": 45.813
+        },
+        {
+          "text": "stabile,",
+          "start": 45.873,
+          "end": 46.273
+        },
+        {
+          "text": "forma",
+          "start": 46.753,
+          "end": 47.093
+        },
+        {
+          "text": "più",
+          "start": 47.173,
+          "end": 47.273
+        },
+        {
+          "text": "normale,",
+          "start": 47.393,
+          "end": 47.913
+        },
+        {
+          "text": "relazioni",
+          "start": 48.353,
+          "end": 48.834
+        },
+        {
+          "text": "più",
+          "start": 48.894,
+          "end": 48.994
+        },
+        {
+          "text": "lineari.",
+          "start": 49.054,
+          "end": 49.474
+        }
+      ]
+    },
+    {
+      "start": 50.194,
+      "end": 53.754,
+      "text": "Il logaritmo però non toglie la stagionalità, ne comprime solo i picchi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 50.194,
+          "end": 50.274
+        },
+        {
+          "text": "logaritmo",
+          "start": 50.294,
+          "end": 50.754
+        },
+        {
+          "text": "però",
+          "start": 50.794,
+          "end": 50.934
+        },
+        {
+          "text": "non",
+          "start": 51.194,
+          "end": 51.334
+        },
+        {
+          "text": "toglie",
+          "start": 51.394,
+          "end": 51.614
+        },
+        {
+          "text": "la",
+          "start": 51.654,
+          "end": 51.714
+        },
+        {
+          "text": "stagionalità,",
+          "start": 51.734,
+          "end": 52.294
+        },
+        {
+          "text": "ne",
+          "start": 52.814,
+          "end": 52.874
+        },
+        {
+          "text": "comprime",
+          "start": 52.914,
+          "end": 53.214
+        },
+        {
+          "text": "solo",
+          "start": 53.274,
+          "end": 53.414
+        },
+        {
+          "text": "i",
+          "start": 53.454,
+          "end": 53.494
+        },
+        {
+          "text": "picchi.",
+          "start": 53.494,
+          "end": 53.754
+        }
+      ]
+    }
+  ]
+}

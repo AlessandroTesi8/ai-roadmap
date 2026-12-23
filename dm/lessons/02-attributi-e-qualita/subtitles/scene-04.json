@@ -1,0 +1,868 @@
+{
+  "duration": 66.699,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 2.28,
+      "text": "Secondo una stima citata nelle slide,",
+      "words": [
+        {
+          "text": "Secondo",
+          "start": 0.06,
+          "end": 0.42
+        },
+        {
+          "text": "una",
+          "start": 0.44,
+          "end": 0.56
+        },
+        {
+          "text": "stima",
+          "start": 0.62,
+          "end": 0.96
+        },
+        {
+          "text": "citata",
+          "start": 1.16,
+          "end": 1.48
+        },
+        {
+          "text": "nelle",
+          "start": 1.52,
+          "end": 1.7
+        },
+        {
+          "text": "slide,",
+          "start": 1.76,
+          "end": 2.28
+        }
+      ]
+    },
+    {
+      "start": 2.921,
+      "end": 7.762,
+      "text": "i dati di cattiva qualità costano a un'azienda tipica almeno il dieci per cento del",
+      "words": [
+        {
+          "text": "i",
+          "start": 2.921,
+          "end": 2.961
+        },
+        {
+          "text": "dati",
+          "start": 3.021,
+          "end": 3.221
+        },
+        {
+          "text": "di",
+          "start": 3.261,
+          "end": 3.321
+        },
+        {
+          "text": "cattiva",
+          "start": 3.361,
+          "end": 3.701
+        },
+        {
+          "text": "qualità",
+          "start": 3.761,
+          "end": 4.101
+        },
+        {
+          "text": "costano",
+          "start": 4.461,
+          "end": 4.821
+        },
+        {
+          "text": "a",
+          "start": 4.861,
+          "end": 4.901
+        },
+        {
+          "text": "un'azienda",
+          "start": 4.941,
+          "end": 5.401
+        },
+        {
+          "text": "tipica",
+          "start": 5.481,
+          "end": 5.841
+        },
+        {
+          "text": "almeno",
+          "start": 6.021,
+          "end": 6.541
+        },
+        {
+          "text": "il",
+          "start": 6.601,
+          "end": 6.661
+        },
+        {
+          "text": "dieci",
+          "start": 6.761,
+          "end": 7.061
+        },
+        {
+          "text": "per",
+          "start": 7.121,
+          "end": 7.241
+        },
+        {
+          "text": "cento",
+          "start": 7.321,
+          "end": 7.621
+        },
+        {
+          "text": "del",
+          "start": 7.642,
+          "end": 7.762
+        }
+      ]
+    },
+    {
+      "start": 7.802,
+      "end": 8.342,
+      "text": "fatturato.",
+      "words": [
+        {
+          "text": "fatturato.",
+          "start": 7.802,
+          "end": 8.342
+        }
+      ]
+    },
+    {
+      "start": 9.282,
+      "end": 11.342,
+      "text": "E un modello allenato su dati sbagliati",
+      "words": [
+        {
+          "text": "E",
+          "start": 9.282,
+          "end": 9.322
+        },
+        {
+          "text": "un",
+          "start": 9.442,
+          "end": 9.522
+        },
+        {
+          "text": "modello",
+          "start": 9.562,
+          "end": 9.902
+        },
+        {
+          "text": "allenato",
+          "start": 9.942,
+          "end": 10.322
+        },
+        {
+          "text": "su",
+          "start": 10.382,
+          "end": 10.442
+        },
+        {
+          "text": "dati",
+          "start": 10.502,
+          "end": 10.682
+        },
+        {
+          "text": "sbagliati",
+          "start": 10.742,
+          "end": 11.342
+        }
+      ]
+    },
+    {
+      "start": 11.922,
+      "end": 13.563,
+      "text": "nega prestiti a chi li merita.",
+      "words": [
+        {
+          "text": "nega",
+          "start": 11.922,
+          "end": 12.142
+        },
+        {
+          "text": "prestiti",
+          "start": 12.202,
+          "end": 12.662
+        },
+        {
+          "text": "a",
+          "start": 12.883,
+          "end": 12.923
+        },
+        {
+          "text": "chi",
+          "start": 12.963,
+          "end": 13.043
+        },
+        {
+          "text": "li",
+          "start": 13.103,
+          "end": 13.163
+        },
+        {
+          "text": "merita.",
+          "start": 13.203,
+          "end": 13.563
+        }
+      ]
+    },
+    {
+      "start": 15.243,
+      "end": 18.344,
+      "text": "Errore sintattico: il valore non è ammesso.",
+      "words": [
+        {
+          "text": "Errore",
+          "start": 15.243,
+          "end": 15.563
+        },
+        {
+          "text": "sintattico:",
+          "start": 15.643,
+          "end": 16.443
+        },
+        {
+          "text": "il",
+          "start": 17.203,
+          "end": 17.283
+        },
+        {
+          "text": "valore",
+          "start": 17.323,
+          "end": 17.583
+        },
+        {
+          "text": "non",
+          "start": 17.723,
+          "end": 17.844
+        },
+        {
+          "text": "è",
+          "start": 17.884,
+          "end": 17.924
+        },
+        {
+          "text": "ammesso.",
+          "start": 17.944,
+          "end": 18.344
+        }
+      ]
+    },
+    {
+      "start": 18.924,
+      "end": 21.604,
+      "text": "Facile da trovare, basta l'elenco dei valori possibili.",
+      "words": [
+        {
+          "text": "Facile",
+          "start": 18.924,
+          "end": 19.284
+        },
+        {
+          "text": "da",
+          "start": 19.324,
+          "end": 19.384
+        },
+        {
+          "text": "trovare,",
+          "start": 19.444,
+          "end": 19.824
+        },
+        {
+          "text": "basta",
+          "start": 19.884,
+          "end": 20.124
+        },
+        {
+          "text": "l'elenco",
+          "start": 20.284,
+          "end": 20.664
+        },
+        {
+          "text": "dei",
+          "start": 20.724,
+          "end": 20.824
+        },
+        {
+          "text": "valori",
+          "start": 20.844,
+          "end": 21.084
+        },
+        {
+          "text": "possibili.",
+          "start": 21.124,
+          "end": 21.604
+        }
+      ]
+    },
+    {
+      "start": 22.824,
+      "end": 27.405,
+      "text": "Errore semantico: il valore è ammesso, ma non è vero.",
+      "words": [
+        {
+          "text": "Errore",
+          "start": 22.824,
+          "end": 23.145
+        },
+        {
+          "text": "semantico:",
+          "start": 23.265,
+          "end": 24.005
+        },
+        {
+          "text": "il",
+          "start": 24.825,
+          "end": 24.905
+        },
+        {
+          "text": "valore",
+          "start": 24.945,
+          "end": 25.225
+        },
+        {
+          "text": "è",
+          "start": 25.385,
+          "end": 25.425
+        },
+        {
+          "text": "ammesso,",
+          "start": 25.505,
+          "end": 26.085
+        },
+        {
+          "text": "ma",
+          "start": 26.585,
+          "end": 26.665
+        },
+        {
+          "text": "non",
+          "start": 26.825,
+          "end": 26.985
+        },
+        {
+          "text": "è",
+          "start": 27.045,
+          "end": 27.085
+        },
+        {
+          "text": "vero.",
+          "start": 27.125,
+          "end": 27.405
+        }
+      ]
+    },
+    {
+      "start": 28.246,
+      "end": 32.846,
+      "text": "Difficile, perché serve conoscenza esterna, per esempio una regola aziendale.",
+      "words": [
+        {
+          "text": "Difficile,",
+          "start": 28.246,
+          "end": 28.866
+        },
+        {
+          "text": "perché",
+          "start": 28.926,
+          "end": 29.146
+        },
+        {
+          "text": "serve",
+          "start": 29.186,
+          "end": 29.426
+        },
+        {
+          "text": "conoscenza",
+          "start": 29.566,
+          "end": 30.186
+        },
+        {
+          "text": "esterna,",
+          "start": 30.246,
+          "end": 30.826
+        },
+        {
+          "text": "per",
+          "start": 31.226,
+          "end": 31.326
+        },
+        {
+          "text": "esempio",
+          "start": 31.346,
+          "end": 31.666
+        },
+        {
+          "text": "una",
+          "start": 31.806,
+          "end": 31.946
+        },
+        {
+          "text": "regola",
+          "start": 31.986,
+          "end": 32.226
+        },
+        {
+          "text": "aziendale.",
+          "start": 32.266,
+          "end": 32.846
+        }
+      ]
+    },
+    {
+      "start": 34.047,
+      "end": 36.207,
+      "text": "Completezza: mancano pezzi.",
+      "words": [
+        {
+          "text": "Completezza:",
+          "start": 34.047,
+          "end": 34.707
+        },
+        {
+          "text": "mancano",
+          "start": 35.487,
+          "end": 35.807
+        },
+        {
+          "text": "pezzi.",
+          "start": 35.867,
+          "end": 36.207
+        }
+      ]
+    },
+    {
+      "start": 37.007,
+      "end": 39.528,
+      "text": "E il caso più insidioso è quando mancano righe intere.",
+      "words": [
+        {
+          "text": "E",
+          "start": 37.007,
+          "end": 37.047
+        },
+        {
+          "text": "il",
+          "start": 37.127,
+          "end": 37.207
+        },
+        {
+          "text": "caso",
+          "start": 37.247,
+          "end": 37.407
+        },
+        {
+          "text": "più",
+          "start": 37.447,
+          "end": 37.527
+        },
+        {
+          "text": "insidioso",
+          "start": 37.547,
+          "end": 37.967
+        },
+        {
+          "text": "è",
+          "start": 38.027,
+          "end": 38.067
+        },
+        {
+          "text": "quando",
+          "start": 38.087,
+          "end": 38.368
+        },
+        {
+          "text": "mancano",
+          "start": 38.468,
+          "end": 38.808
+        },
+        {
+          "text": "righe",
+          "start": 38.868,
+          "end": 39.048
+        },
+        {
+          "text": "intere.",
+          "start": 39.128,
+          "end": 39.528
+        }
+      ]
+    },
+    {
+      "start": 40.348,
+      "end": 43.048,
+      "text": "Se una banca ha dati solo sui clienti accettati,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 40.348,
+          "end": 40.408
+        },
+        {
+          "text": "una",
+          "start": 40.468,
+          "end": 40.568
+        },
+        {
+          "text": "banca",
+          "start": 40.608,
+          "end": 40.848
+        },
+        {
+          "text": "ha",
+          "start": 40.988,
+          "end": 41.048
+        },
+        {
+          "text": "dati",
+          "start": 41.168,
+          "end": 41.368
+        },
+        {
+          "text": "solo",
+          "start": 41.488,
+          "end": 41.688
+        },
+        {
+          "text": "sui",
+          "start": 41.748,
+          "end": 41.928
+        },
+        {
+          "text": "clienti",
+          "start": 41.988,
+          "end": 42.368
+        },
+        {
+          "text": "accettati,",
+          "start": 42.428,
+          "end": 43.048
+        }
+      ]
+    },
+    {
+      "start": 43.529,
+      "end": 45.669,
+      "text": "non saprà mai come si sarebbero comportati gli altri.",
+      "words": [
+        {
+          "text": "non",
+          "start": 43.529,
+          "end": 43.649
+        },
+        {
+          "text": "saprà",
+          "start": 43.669,
+          "end": 43.869
+        },
+        {
+          "text": "mai",
+          "start": 43.929,
+          "end": 44.089
+        },
+        {
+          "text": "come",
+          "start": 44.129,
+          "end": 44.289
+        },
+        {
+          "text": "si",
+          "start": 44.329,
+          "end": 44.389
+        },
+        {
+          "text": "sarebbero",
+          "start": 44.429,
+          "end": 44.729
+        },
+        {
+          "text": "comportati",
+          "start": 44.769,
+          "end": 45.229
+        },
+        {
+          "text": "gli",
+          "start": 45.249,
+          "end": 45.349
+        },
+        {
+          "text": "altri.",
+          "start": 45.409,
+          "end": 45.669
+        }
+      ]
+    },
+    {
+      "start": 46.989,
+      "end": 51.37,
+      "text": "Sbilanciamento: quasi tutti i pezzi sono buoni, e quelli difettosi,",
+      "words": [
+        {
+          "text": "Sbilanciamento:",
+          "start": 46.989,
+          "end": 47.749
+        },
+        {
+          "text": "quasi",
+          "start": 48.39,
+          "end": 48.63
+        },
+        {
+          "text": "tutti",
+          "start": 48.69,
+          "end": 48.91
+        },
+        {
+          "text": "i",
+          "start": 48.95,
+          "end": 48.99
+        },
+        {
+          "text": "pezzi",
+          "start": 48.99,
+          "end": 49.29
+        },
+        {
+          "text": "sono",
+          "start": 49.35,
+          "end": 49.51
+        },
+        {
+          "text": "buoni,",
+          "start": 49.55,
+          "end": 49.87
+        },
+        {
+          "text": "e",
+          "start": 50.37,
+          "end": 50.41
+        },
+        {
+          "text": "quelli",
+          "start": 50.43,
+          "end": 50.63
+        },
+        {
+          "text": "difettosi,",
+          "start": 50.67,
+          "end": 51.37
+        }
+      ]
+    },
+    {
+      "start": 51.59,
+      "end": 53.871,
+      "text": "proprio quelli che cerchi, sono una manciata.",
+      "words": [
+        {
+          "text": "proprio",
+          "start": 51.59,
+          "end": 51.85
+        },
+        {
+          "text": "quelli",
+          "start": 51.89,
+          "end": 52.07
+        },
+        {
+          "text": "che",
+          "start": 52.09,
+          "end": 52.15
+        },
+        {
+          "text": "cerchi,",
+          "start": 52.21,
+          "end": 52.55
+        },
+        {
+          "text": "sono",
+          "start": 52.89,
+          "end": 53.07
+        },
+        {
+          "text": "una",
+          "start": 53.17,
+          "end": 53.29
+        },
+        {
+          "text": "manciata.",
+          "start": 53.33,
+          "end": 53.871
+        }
+      ]
+    },
+    {
+      "start": 54.731,
+      "end": 55.351,
+      "text": "E l'attualità.",
+      "words": [
+        {
+          "text": "E",
+          "start": 54.731,
+          "end": 54.771
+        },
+        {
+          "text": "l'attualità.",
+          "start": 54.871,
+          "end": 55.351
+        }
+      ]
+    },
+    {
+      "start": 56.691,
+      "end": 60.732,
+      "text": "Poi ci sono i duplicati, che spuntano ogni volta che unisci fonti diverse.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 56.691,
+          "end": 56.811
+        },
+        {
+          "text": "ci",
+          "start": 56.851,
+          "end": 56.931
+        },
+        {
+          "text": "sono",
+          "start": 56.971,
+          "end": 57.111
+        },
+        {
+          "text": "i",
+          "start": 57.171,
+          "end": 57.211
+        },
+        {
+          "text": "duplicati,",
+          "start": 57.211,
+          "end": 57.711
+        },
+        {
+          "text": "che",
+          "start": 58.191,
+          "end": 58.271
+        },
+        {
+          "text": "spuntano",
+          "start": 58.291,
+          "end": 58.632
+        },
+        {
+          "text": "ogni",
+          "start": 58.792,
+          "end": 59.052
+        },
+        {
+          "text": "volta",
+          "start": 59.112,
+          "end": 59.472
+        },
+        {
+          "text": "che",
+          "start": 59.532,
+          "end": 59.612
+        },
+        {
+          "text": "unisci",
+          "start": 59.652,
+          "end": 59.912
+        },
+        {
+          "text": "fonti",
+          "start": 59.972,
+          "end": 60.232
+        },
+        {
+          "text": "diverse.",
+          "start": 60.272,
+          "end": 60.732
+        }
+      ]
+    },
+    {
+      "start": 61.372,
+      "end": 63.773,
+      "text": "Un duplicato pesa due volte nelle tue statistiche,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 61.372,
+          "end": 61.472
+        },
+        {
+          "text": "duplicato",
+          "start": 61.492,
+          "end": 61.952
+        },
+        {
+          "text": "pesa",
+          "start": 61.992,
+          "end": 62.192
+        },
+        {
+          "text": "due",
+          "start": 62.272,
+          "end": 62.432
+        },
+        {
+          "text": "volte",
+          "start": 62.472,
+          "end": 62.812
+        },
+        {
+          "text": "nelle",
+          "start": 62.852,
+          "end": 63.032
+        },
+        {
+          "text": "tue",
+          "start": 63.052,
+          "end": 63.172
+        },
+        {
+          "text": "statistiche,",
+          "start": 63.212,
+          "end": 63.773
+        }
+      ]
+    },
+    {
+      "start": 64.433,
+      "end": 65.313,
+      "text": "e nessuno te lo dice.",
+      "words": [
+        {
+          "text": "e",
+          "start": 64.433,
+          "end": 64.47300000000001
+        },
+        {
+          "text": "nessuno",
+          "start": 64.553,
+          "end": 64.873
+        },
+        {
+          "text": "te",
+          "start": 64.893,
+          "end": 64.953
+        },
+        {
+          "text": "lo",
+          "start": 64.993,
+          "end": 65.053
+        },
+        {
+          "text": "dice.",
+          "start": 65.093,
+          "end": 65.313
+        }
+      ]
+    }
+  ]
+}

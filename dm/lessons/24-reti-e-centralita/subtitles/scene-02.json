@@ -1,0 +1,774 @@
+{
+  "duration": 49.767,
+  "segments": [
+    {
+      "start": 0.604,
+      "end": 1.324,
+      "text": "Fissiamo le parole.",
+      "words": [
+        {
+          "text": "Fissiamo",
+          "start": 0.604,
+          "end": 0.924
+        },
+        {
+          "text": "le",
+          "start": 0.964,
+          "end": 1.024
+        },
+        {
+          "text": "parole.",
+          "start": 1.064,
+          "end": 1.324
+        }
+      ]
+    },
+    {
+      "start": 2.144,
+      "end": 4.144,
+      "text": "N nodi, L archi.",
+      "words": [
+        {
+          "text": "N",
+          "start": 2.144,
+          "end": 2.184
+        },
+        {
+          "text": "nodi,",
+          "start": 2.584,
+          "end": 2.904
+        },
+        {
+          "text": "L",
+          "start": 3.484,
+          "end": 3.524
+        },
+        {
+          "text": "archi.",
+          "start": 3.804,
+          "end": 4.144
+        }
+      ]
+    },
+    {
+      "start": 4.684,
+      "end": 6.285,
+      "text": "Il grado è il numero di collegamenti.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 4.684,
+          "end": 4.764
+        },
+        {
+          "text": "grado",
+          "start": 4.804,
+          "end": 5.064
+        },
+        {
+          "text": "è",
+          "start": 5.184,
+          "end": 5.224
+        },
+        {
+          "text": "il",
+          "start": 5.264,
+          "end": 5.324
+        },
+        {
+          "text": "numero",
+          "start": 5.364,
+          "end": 5.604
+        },
+        {
+          "text": "di",
+          "start": 5.644,
+          "end": 5.704
+        },
+        {
+          "text": "collegamenti.",
+          "start": 5.724,
+          "end": 6.285
+        }
+      ]
+    },
+    {
+      "start": 7.065,
+      "end": 10.325,
+      "text": "Se gli archi hanno un verso, si distinguono quelli che entrano e quelli che escono.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 7.065,
+          "end": 7.125
+        },
+        {
+          "text": "gli",
+          "start": 7.145,
+          "end": 7.245
+        },
+        {
+          "text": "archi",
+          "start": 7.285,
+          "end": 7.465
+        },
+        {
+          "text": "hanno",
+          "start": 7.485,
+          "end": 7.645
+        },
+        {
+          "text": "un",
+          "start": 7.705,
+          "end": 7.745
+        },
+        {
+          "text": "verso,",
+          "start": 7.805,
+          "end": 8.185
+        },
+        {
+          "text": "si",
+          "start": 8.325,
+          "end": 8.385
+        },
+        {
+          "text": "distinguono",
+          "start": 8.425,
+          "end": 8.805
+        },
+        {
+          "text": "quelli",
+          "start": 8.845,
+          "end": 9.025
+        },
+        {
+          "text": "che",
+          "start": 9.065,
+          "end": 9.145
+        },
+        {
+          "text": "entrano",
+          "start": 9.225,
+          "end": 9.545
+        },
+        {
+          "text": "e",
+          "start": 9.585,
+          "end": 9.625
+        },
+        {
+          "text": "quelli",
+          "start": 9.645,
+          "end": 9.845
+        },
+        {
+          "text": "che",
+          "start": 9.865,
+          "end": 9.945
+        },
+        {
+          "text": "escono.",
+          "start": 10.005,
+          "end": 10.325
+        }
+      ]
+    },
+    {
+      "start": 11.205,
+      "end": 14.385,
+      "text": "Il grado medio, senza verso, è due L diviso N:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 11.205,
+          "end": 11.285
+        },
+        {
+          "text": "grado",
+          "start": 11.305,
+          "end": 11.525
+        },
+        {
+          "text": "medio,",
+          "start": 11.565,
+          "end": 11.925
+        },
+        {
+          "text": "senza",
+          "start": 12.105,
+          "end": 12.325
+        },
+        {
+          "text": "verso,",
+          "start": 12.365,
+          "end": 12.685
+        },
+        {
+          "text": "è",
+          "start": 12.905,
+          "end": 12.945
+        },
+        {
+          "text": "due",
+          "start": 13.145,
+          "end": 13.305
+        },
+        {
+          "text": "L",
+          "start": 13.445,
+          "end": 13.485
+        },
+        {
+          "text": "diviso",
+          "start": 13.805,
+          "end": 14.125
+        },
+        {
+          "text": "N:",
+          "start": 14.345,
+          "end": 14.385
+        }
+      ]
+    },
+    {
+      "start": 14.885,
+      "end": 16.405,
+      "text": "ogni arco conta per due nodi.",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 14.885,
+          "end": 15.065
+        },
+        {
+          "text": "arco",
+          "start": 15.185,
+          "end": 15.445
+        },
+        {
+          "text": "conta",
+          "start": 15.585,
+          "end": 15.825
+        },
+        {
+          "text": "per",
+          "start": 15.865,
+          "end": 15.985
+        },
+        {
+          "text": "due",
+          "start": 16.045,
+          "end": 16.165
+        },
+        {
+          "text": "nodi.",
+          "start": 16.205,
+          "end": 16.405
+        }
+      ]
+    },
+    {
+      "start": 17.245,
+      "end": 18.825,
+      "text": "Con il verso è L diviso N.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 17.245,
+          "end": 17.345
+        },
+        {
+          "text": "il",
+          "start": 17.385,
+          "end": 17.445
+        },
+        {
+          "text": "verso",
+          "start": 17.485,
+          "end": 17.785
+        },
+        {
+          "text": "è",
+          "start": 17.905,
+          "end": 17.945
+        },
+        {
+          "text": "L",
+          "start": 18.205,
+          "end": 18.245
+        },
+        {
+          "text": "diviso",
+          "start": 18.385,
+          "end": 18.645
+        },
+        {
+          "text": "N.",
+          "start": 18.785,
+          "end": 18.825
+        }
+      ]
+    },
+    {
+      "start": 19.545,
+      "end": 21.285,
+      "text": "Domanda facile, errore frequente.",
+      "words": [
+        {
+          "text": "Domanda",
+          "start": 19.545,
+          "end": 19.825
+        },
+        {
+          "text": "facile,",
+          "start": 19.865,
+          "end": 20.245
+        },
+        {
+          "text": "errore",
+          "start": 20.545,
+          "end": 20.805
+        },
+        {
+          "text": "frequente.",
+          "start": 20.845,
+          "end": 21.285
+        }
+      ]
+    },
+    {
+      "start": 22.186,
+      "end": 25.346,
+      "text": "La matrice di adiacenza ha un uno dove c'è un arco.",
+      "words": [
+        {
+          "text": "La",
+          "start": 22.186,
+          "end": 22.266
+        },
+        {
+          "text": "matrice",
+          "start": 22.306,
+          "end": 22.766
+        },
+        {
+          "text": "di",
+          "start": 22.826,
+          "end": 22.906
+        },
+        {
+          "text": "adiacenza",
+          "start": 22.946,
+          "end": 23.626
+        },
+        {
+          "text": "ha",
+          "start": 23.866,
+          "end": 23.926
+        },
+        {
+          "text": "un",
+          "start": 24.066,
+          "end": 24.186
+        },
+        {
+          "text": "uno",
+          "start": 24.266,
+          "end": 24.466
+        },
+        {
+          "text": "dove",
+          "start": 24.646,
+          "end": 24.806
+        },
+        {
+          "text": "c'è",
+          "start": 24.846,
+          "end": 24.946
+        },
+        {
+          "text": "un",
+          "start": 24.986,
+          "end": 25.046
+        },
+        {
+          "text": "arco.",
+          "start": 25.106,
+          "end": 25.346
+        }
+      ]
+    },
+    {
+      "start": 25.926,
+      "end": 28.406,
+      "text": "Le collaborazioni sono reciproche, le citazioni no.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 25.926,
+          "end": 25.986
+        },
+        {
+          "text": "collaborazioni",
+          "start": 26.006,
+          "end": 26.626
+        },
+        {
+          "text": "sono",
+          "start": 26.686,
+          "end": 26.846
+        },
+        {
+          "text": "reciproche,",
+          "start": 26.906,
+          "end": 27.386
+        },
+        {
+          "text": "le",
+          "start": 27.506,
+          "end": 27.566
+        },
+        {
+          "text": "citazioni",
+          "start": 27.606,
+          "end": 28.086
+        },
+        {
+          "text": "no.",
+          "start": 28.326,
+          "end": 28.406
+        }
+      ]
+    },
+    {
+      "start": 29.246,
+      "end": 32.766,
+      "text": "Gli archi possono avere un peso, un nodo può puntare a sé stesso,",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 29.246,
+          "end": 29.326
+        },
+        {
+          "text": "archi",
+          "start": 29.366,
+          "end": 29.586
+        },
+        {
+          "text": "possono",
+          "start": 29.686,
+          "end": 29.966
+        },
+        {
+          "text": "avere",
+          "start": 29.986,
+          "end": 30.166
+        },
+        {
+          "text": "un",
+          "start": 30.206,
+          "end": 30.286
+        },
+        {
+          "text": "peso,",
+          "start": 30.346,
+          "end": 30.666
+        },
+        {
+          "text": "un",
+          "start": 31.186,
+          "end": 31.246
+        },
+        {
+          "text": "nodo",
+          "start": 31.286,
+          "end": 31.486
+        },
+        {
+          "text": "può",
+          "start": 31.586,
+          "end": 31.686
+        },
+        {
+          "text": "puntare",
+          "start": 31.766,
+          "end": 32.166
+        },
+        {
+          "text": "a",
+          "start": 32.206,
+          "end": 32.246
+        },
+        {
+          "text": "sé",
+          "start": 32.266,
+          "end": 32.346
+        },
+        {
+          "text": "stesso,",
+          "start": 32.406,
+          "end": 32.766
+        }
+      ]
+    },
+    {
+      "start": 33.346,
+      "end": 34.786,
+      "text": "due nodi possono avere più archi.",
+      "words": [
+        {
+          "text": "due",
+          "start": 33.346,
+          "end": 33.506
+        },
+        {
+          "text": "nodi",
+          "start": 33.546,
+          "end": 33.786
+        },
+        {
+          "text": "possono",
+          "start": 33.846,
+          "end": 34.106
+        },
+        {
+          "text": "avere",
+          "start": 34.146,
+          "end": 34.326
+        },
+        {
+          "text": "più",
+          "start": 34.346,
+          "end": 34.426
+        },
+        {
+          "text": "archi.",
+          "start": 34.526,
+          "end": 34.786
+        }
+      ]
+    },
+    {
+      "start": 35.426,
+      "end": 38.107,
+      "text": "Nelle reti bipartite ci sono due specie di nodi,",
+      "words": [
+        {
+          "text": "Nelle",
+          "start": 35.426,
+          "end": 35.606
+        },
+        {
+          "text": "reti",
+          "start": 35.646,
+          "end": 35.846
+        },
+        {
+          "text": "bipartite",
+          "start": 35.926,
+          "end": 36.606
+        },
+        {
+          "text": "ci",
+          "start": 36.926,
+          "end": 37.026
+        },
+        {
+          "text": "sono",
+          "start": 37.066,
+          "end": 37.226
+        },
+        {
+          "text": "due",
+          "start": 37.327,
+          "end": 37.467
+        },
+        {
+          "text": "specie",
+          "start": 37.507,
+          "end": 37.767
+        },
+        {
+          "text": "di",
+          "start": 37.807,
+          "end": 37.847
+        },
+        {
+          "text": "nodi,",
+          "start": 37.907,
+          "end": 38.107
+        }
+      ]
+    },
+    {
+      "start": 38.527,
+      "end": 41.867,
+      "text": "come attori e film: si possono proiettare su una sola.",
+      "words": [
+        {
+          "text": "come",
+          "start": 38.527,
+          "end": 38.707
+        },
+        {
+          "text": "attori",
+          "start": 38.807,
+          "end": 39.187
+        },
+        {
+          "text": "e",
+          "start": 39.227,
+          "end": 39.267
+        },
+        {
+          "text": "film:",
+          "start": 39.347,
+          "end": 39.607
+        },
+        {
+          "text": "si",
+          "start": 40.127,
+          "end": 40.187
+        },
+        {
+          "text": "possono",
+          "start": 40.227,
+          "end": 40.507
+        },
+        {
+          "text": "proiettare",
+          "start": 40.527,
+          "end": 41.047
+        },
+        {
+          "text": "su",
+          "start": 41.247,
+          "end": 41.327
+        },
+        {
+          "text": "una",
+          "start": 41.407,
+          "end": 41.547
+        },
+        {
+          "text": "sola.",
+          "start": 41.607,
+          "end": 41.867
+        }
+      ]
+    },
+    {
+      "start": 42.747,
+      "end": 44.687,
+      "text": "E la scelta più importante la fai tu,",
+      "words": [
+        {
+          "text": "E",
+          "start": 42.747,
+          "end": 42.787
+        },
+        {
+          "text": "la",
+          "start": 42.827,
+          "end": 42.887
+        },
+        {
+          "text": "scelta",
+          "start": 42.887,
+          "end": 43.147
+        },
+        {
+          "text": "più",
+          "start": 43.207,
+          "end": 43.287
+        },
+        {
+          "text": "importante",
+          "start": 43.347,
+          "end": 44.047
+        },
+        {
+          "text": "la",
+          "start": 44.347,
+          "end": 44.407
+        },
+        {
+          "text": "fai",
+          "start": 44.447,
+          "end": 44.567
+        },
+        {
+          "text": "tu,",
+          "start": 44.607,
+          "end": 44.687
+        }
+      ]
+    },
+    {
+      "start": 45.327,
+      "end": 46.447,
+      "text": "prima di ogni calcolo:",
+      "words": [
+        {
+          "text": "prima",
+          "start": 45.327,
+          "end": 45.587
+        },
+        {
+          "text": "di",
+          "start": 45.727,
+          "end": 45.787
+        },
+        {
+          "text": "ogni",
+          "start": 45.847,
+          "end": 46.007
+        },
+        {
+          "text": "calcolo:",
+          "start": 46.047,
+          "end": 46.447
+        }
+      ]
+    },
+    {
+      "start": 47.107,
+      "end": 49.167,
+      "text": "che cosa vuol dire essere collegati.",
+      "words": [
+        {
+          "text": "che",
+          "start": 47.107,
+          "end": 47.187
+        },
+        {
+          "text": "cosa",
+          "start": 47.307,
+          "end": 47.527
+        },
+        {
+          "text": "vuol",
+          "start": 47.587,
+          "end": 47.747
+        },
+        {
+          "text": "dire",
+          "start": 47.807,
+          "end": 48.047
+        },
+        {
+          "text": "essere",
+          "start": 48.347,
+          "end": 48.647
+        },
+        {
+          "text": "collegati.",
+          "start": 48.687,
+          "end": 49.167
+        }
+      ]
+    }
+  ]
+}

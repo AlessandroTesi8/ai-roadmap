@@ -1,0 +1,696 @@
+{
+  "duration": 42.125,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 4.22,
+      "text": "K-means sta in quattro righe, ed è uno degli algoritmi più usati al mondo.",
+      "words": [
+        {
+          "text": "K-means",
+          "start": 0.02,
+          "end": 0.58
+        },
+        {
+          "text": "sta",
+          "start": 0.72,
+          "end": 0.84
+        },
+        {
+          "text": "in",
+          "start": 0.94,
+          "end": 1.0
+        },
+        {
+          "text": "quattro",
+          "start": 1.1,
+          "end": 1.48
+        },
+        {
+          "text": "righe,",
+          "start": 1.54,
+          "end": 1.8
+        },
+        {
+          "text": "ed",
+          "start": 2.24,
+          "end": 2.34
+        },
+        {
+          "text": "è",
+          "start": 2.38,
+          "end": 2.42
+        },
+        {
+          "text": "uno",
+          "start": 2.46,
+          "end": 2.58
+        },
+        {
+          "text": "degli",
+          "start": 2.62,
+          "end": 2.78
+        },
+        {
+          "text": "algoritmi",
+          "start": 2.8,
+          "end": 3.26
+        },
+        {
+          "text": "più",
+          "start": 3.36,
+          "end": 3.46
+        },
+        {
+          "text": "usati",
+          "start": 3.5,
+          "end": 3.78
+        },
+        {
+          "text": "al",
+          "start": 3.82,
+          "end": 3.88
+        },
+        {
+          "text": "mondo.",
+          "start": 3.92,
+          "end": 4.22
+        }
+      ]
+    },
+    {
+      "start": 4.98,
+      "end": 6.62,
+      "text": "Decidi quanti gruppi vuoi, K,",
+      "words": [
+        {
+          "text": "Decidi",
+          "start": 4.98,
+          "end": 5.3
+        },
+        {
+          "text": "quanti",
+          "start": 5.34,
+          "end": 5.64
+        },
+        {
+          "text": "gruppi",
+          "start": 5.66,
+          "end": 5.92
+        },
+        {
+          "text": "vuoi,",
+          "start": 5.98,
+          "end": 6.22
+        },
+        {
+          "text": "K,",
+          "start": 6.58,
+          "end": 6.62
+        }
+      ]
+    },
+    {
+      "start": 7.541,
+      "end": 9.301,
+      "text": "e metti K centri da qualche parte.",
+      "words": [
+        {
+          "text": "e",
+          "start": 7.541,
+          "end": 7.581
+        },
+        {
+          "text": "metti",
+          "start": 7.621,
+          "end": 7.921
+        },
+        {
+          "text": "K",
+          "start": 8.021,
+          "end": 8.061
+        },
+        {
+          "text": "centri",
+          "start": 8.321,
+          "end": 8.621
+        },
+        {
+          "text": "da",
+          "start": 8.661,
+          "end": 8.721
+        },
+        {
+          "text": "qualche",
+          "start": 8.761,
+          "end": 8.981
+        },
+        {
+          "text": "parte.",
+          "start": 9.021,
+          "end": 9.301
+        }
+      ]
+    },
+    {
+      "start": 9.601,
+      "end": 10.241,
+      "text": "Spesso a caso.",
+      "words": [
+        {
+          "text": "Spesso",
+          "start": 9.601,
+          "end": 9.861
+        },
+        {
+          "text": "a",
+          "start": 9.901,
+          "end": 9.941
+        },
+        {
+          "text": "caso.",
+          "start": 9.981,
+          "end": 10.241
+        }
+      ]
+    },
+    {
+      "start": 11.101,
+      "end": 12.941,
+      "text": "Ogni punto va con il centro più vicino.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 11.101,
+          "end": 11.261
+        },
+        {
+          "text": "punto",
+          "start": 11.321,
+          "end": 11.581
+        },
+        {
+          "text": "va",
+          "start": 11.661,
+          "end": 11.721
+        },
+        {
+          "text": "con",
+          "start": 11.781,
+          "end": 11.901
+        },
+        {
+          "text": "il",
+          "start": 11.941,
+          "end": 12.021
+        },
+        {
+          "text": "centro",
+          "start": 12.081,
+          "end": 12.381
+        },
+        {
+          "text": "più",
+          "start": 12.441,
+          "end": 12.521
+        },
+        {
+          "text": "vicino.",
+          "start": 12.581,
+          "end": 12.941
+        }
+      ]
+    },
+    {
+      "start": 13.601,
+      "end": 16.861,
+      "text": "Poi ogni centro si sposta nella media dei punti che ha raccolto.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 13.601,
+          "end": 13.781
+        },
+        {
+          "text": "ogni",
+          "start": 13.841,
+          "end": 13.981
+        },
+        {
+          "text": "centro",
+          "start": 14.041,
+          "end": 14.321
+        },
+        {
+          "text": "si",
+          "start": 14.401,
+          "end": 14.481
+        },
+        {
+          "text": "sposta",
+          "start": 14.561,
+          "end": 15.041
+        },
+        {
+          "text": "nella",
+          "start": 15.241,
+          "end": 15.441
+        },
+        {
+          "text": "media",
+          "start": 15.481,
+          "end": 15.701
+        },
+        {
+          "text": "dei",
+          "start": 15.741,
+          "end": 15.861
+        },
+        {
+          "text": "punti",
+          "start": 15.921,
+          "end": 16.181
+        },
+        {
+          "text": "che",
+          "start": 16.221,
+          "end": 16.301
+        },
+        {
+          "text": "ha",
+          "start": 16.321,
+          "end": 16.361
+        },
+        {
+          "text": "raccolto.",
+          "start": 16.421,
+          "end": 16.861
+        }
+      ]
+    },
+    {
+      "start": 17.521,
+      "end": 21.261,
+      "text": "E ricominci, perché spostando i centri alcuni punti cambiano idea.",
+      "words": [
+        {
+          "text": "E",
+          "start": 17.521,
+          "end": 17.561
+        },
+        {
+          "text": "ricominci,",
+          "start": 17.581,
+          "end": 18.041
+        },
+        {
+          "text": "perché",
+          "start": 18.381,
+          "end": 18.601
+        },
+        {
+          "text": "spostando",
+          "start": 18.741,
+          "end": 19.441
+        },
+        {
+          "text": "i",
+          "start": 19.501,
+          "end": 19.541
+        },
+        {
+          "text": "centri",
+          "start": 19.581,
+          "end": 19.961
+        },
+        {
+          "text": "alcuni",
+          "start": 20.081,
+          "end": 20.341
+        },
+        {
+          "text": "punti",
+          "start": 20.381,
+          "end": 20.621
+        },
+        {
+          "text": "cambiano",
+          "start": 20.661,
+          "end": 20.981
+        },
+        {
+          "text": "idea.",
+          "start": 21.021,
+          "end": 21.261
+        }
+      ]
+    },
+    {
+      "start": 22.262,
+      "end": 25.002,
+      "text": "Con due centri, il confine fra i cluster è una retta:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 22.262,
+          "end": 22.402
+        },
+        {
+          "text": "due",
+          "start": 22.502,
+          "end": 22.642
+        },
+        {
+          "text": "centri,",
+          "start": 22.682,
+          "end": 23.042
+        },
+        {
+          "text": "il",
+          "start": 23.222,
+          "end": 23.302
+        },
+        {
+          "text": "confine",
+          "start": 23.342,
+          "end": 23.702
+        },
+        {
+          "text": "fra",
+          "start": 23.742,
+          "end": 23.842
+        },
+        {
+          "text": "i",
+          "start": 23.882,
+          "end": 23.922
+        },
+        {
+          "text": "cluster",
+          "start": 23.922,
+          "end": 24.322
+        },
+        {
+          "text": "è",
+          "start": 24.482,
+          "end": 24.522
+        },
+        {
+          "text": "una",
+          "start": 24.562,
+          "end": 24.662
+        },
+        {
+          "text": "retta:",
+          "start": 24.722,
+          "end": 25.002
+        }
+      ]
+    },
+    {
+      "start": 25.442,
+      "end": 26.902,
+      "text": "la perpendicolare a metà strada.",
+      "words": [
+        {
+          "text": "la",
+          "start": 25.442,
+          "end": 25.522
+        },
+        {
+          "text": "perpendicolare",
+          "start": 25.562,
+          "end": 26.182
+        },
+        {
+          "text": "a",
+          "start": 26.282,
+          "end": 26.322
+        },
+        {
+          "text": "metà",
+          "start": 26.362,
+          "end": 26.542
+        },
+        {
+          "text": "strada.",
+          "start": 26.582,
+          "end": 26.902
+        }
+      ]
+    },
+    {
+      "start": 27.762,
+      "end": 31.182,
+      "text": "All'esame disegna quella, e vedrai chi sta di qua e chi di là,",
+      "words": [
+        {
+          "text": "All'esame",
+          "start": 27.762,
+          "end": 28.122
+        },
+        {
+          "text": "disegna",
+          "start": 28.302,
+          "end": 28.642
+        },
+        {
+          "text": "quella,",
+          "start": 28.702,
+          "end": 29.022
+        },
+        {
+          "text": "e",
+          "start": 29.422,
+          "end": 29.462
+        },
+        {
+          "text": "vedrai",
+          "start": 29.502,
+          "end": 29.782
+        },
+        {
+          "text": "chi",
+          "start": 29.822,
+          "end": 29.922
+        },
+        {
+          "text": "sta",
+          "start": 29.962,
+          "end": 30.082
+        },
+        {
+          "text": "di",
+          "start": 30.162,
+          "end": 30.242
+        },
+        {
+          "text": "qua",
+          "start": 30.342,
+          "end": 30.482
+        },
+        {
+          "text": "e",
+          "start": 30.762,
+          "end": 30.802
+        },
+        {
+          "text": "chi",
+          "start": 30.842,
+          "end": 30.942
+        },
+        {
+          "text": "di",
+          "start": 30.982,
+          "end": 31.042
+        },
+        {
+          "text": "là,",
+          "start": 31.102,
+          "end": 31.182
+        }
+      ]
+    },
+    {
+      "start": 31.522,
+      "end": 33.162,
+      "text": "senza calcolare tutte le distanze.",
+      "words": [
+        {
+          "text": "senza",
+          "start": 31.522,
+          "end": 31.762
+        },
+        {
+          "text": "calcolare",
+          "start": 31.802,
+          "end": 32.162
+        },
+        {
+          "text": "tutte",
+          "start": 32.262,
+          "end": 32.502
+        },
+        {
+          "text": "le",
+          "start": 32.542,
+          "end": 32.602
+        },
+        {
+          "text": "distanze.",
+          "start": 32.642,
+          "end": 33.162
+        }
+      ]
+    },
+    {
+      "start": 34.262,
+      "end": 38.243,
+      "text": "Il costo è lineare nel numero di punti: per questo regge anche milioni di righe.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 34.262,
+          "end": 34.342
+        },
+        {
+          "text": "costo",
+          "start": 34.382,
+          "end": 34.642
+        },
+        {
+          "text": "è",
+          "start": 34.702,
+          "end": 34.742
+        },
+        {
+          "text": "lineare",
+          "start": 34.822,
+          "end": 35.282
+        },
+        {
+          "text": "nel",
+          "start": 35.342,
+          "end": 35.462
+        },
+        {
+          "text": "numero",
+          "start": 35.502,
+          "end": 35.722
+        },
+        {
+          "text": "di",
+          "start": 35.762,
+          "end": 35.822
+        },
+        {
+          "text": "punti:",
+          "start": 35.862,
+          "end": 36.202
+        },
+        {
+          "text": "per",
+          "start": 36.623,
+          "end": 36.723
+        },
+        {
+          "text": "questo",
+          "start": 36.743,
+          "end": 36.963
+        },
+        {
+          "text": "regge",
+          "start": 37.003,
+          "end": 37.203
+        },
+        {
+          "text": "anche",
+          "start": 37.263,
+          "end": 37.423
+        },
+        {
+          "text": "milioni",
+          "start": 37.503,
+          "end": 37.843
+        },
+        {
+          "text": "di",
+          "start": 37.883,
+          "end": 37.943
+        },
+        {
+          "text": "righe.",
+          "start": 38.003,
+          "end": 38.243
+        }
+      ]
+    },
+    {
+      "start": 38.743,
+      "end": 41.623,
+      "text": "E di solito quasi tutto il lavoro è fatto nelle prime iterazioni.",
+      "words": [
+        {
+          "text": "E",
+          "start": 38.743,
+          "end": 38.783
+        },
+        {
+          "text": "di",
+          "start": 38.863,
+          "end": 38.923
+        },
+        {
+          "text": "solito",
+          "start": 38.963,
+          "end": 39.263
+        },
+        {
+          "text": "quasi",
+          "start": 39.343,
+          "end": 39.603
+        },
+        {
+          "text": "tutto",
+          "start": 39.643,
+          "end": 39.843
+        },
+        {
+          "text": "il",
+          "start": 39.863,
+          "end": 39.903
+        },
+        {
+          "text": "lavoro",
+          "start": 39.943,
+          "end": 40.163
+        },
+        {
+          "text": "è",
+          "start": 40.203,
+          "end": 40.243
+        },
+        {
+          "text": "fatto",
+          "start": 40.243,
+          "end": 40.483
+        },
+        {
+          "text": "nelle",
+          "start": 40.523,
+          "end": 40.723
+        },
+        {
+          "text": "prime",
+          "start": 40.743,
+          "end": 40.943
+        },
+        {
+          "text": "iterazioni.",
+          "start": 41.003,
+          "end": 41.623
+        }
+      ]
+    }
+  ]
+}

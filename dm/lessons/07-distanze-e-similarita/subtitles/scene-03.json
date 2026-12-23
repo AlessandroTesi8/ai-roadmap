@@ -1,0 +1,652 @@
+{
+  "duration": 48.99,
+  "segments": [
+    {
+      "start": 0.447,
+      "end": 2.387,
+      "text": "Due clienti, dieci prodotti.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 0.447,
+          "end": 0.607
+        },
+        {
+          "text": "clienti,",
+          "start": 0.667,
+          "end": 1.207
+        },
+        {
+          "text": "dieci",
+          "start": 1.587,
+          "end": 1.867
+        },
+        {
+          "text": "prodotti.",
+          "start": 1.927,
+          "end": 2.387
+        }
+      ]
+    },
+    {
+      "start": 3.127,
+      "end": 5.647,
+      "text": "Il primo ha comprato solo il primo prodotto.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 3.127,
+          "end": 3.207
+        },
+        {
+          "text": "primo",
+          "start": 3.247,
+          "end": 3.467
+        },
+        {
+          "text": "ha",
+          "start": 3.667,
+          "end": 3.727
+        },
+        {
+          "text": "comprato",
+          "start": 3.787,
+          "end": 4.187
+        },
+        {
+          "text": "solo",
+          "start": 4.387,
+          "end": 4.667
+        },
+        {
+          "text": "il",
+          "start": 4.707,
+          "end": 4.787
+        },
+        {
+          "text": "primo",
+          "start": 4.867,
+          "end": 5.147
+        },
+        {
+          "text": "prodotto.",
+          "start": 5.207,
+          "end": 5.647
+        }
+      ]
+    },
+    {
+      "start": 6.467,
+      "end": 9.267,
+      "text": "Il secondo ha comprato il settimo e il decimo.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 6.467,
+          "end": 6.547
+        },
+        {
+          "text": "secondo",
+          "start": 6.587,
+          "end": 7.027
+        },
+        {
+          "text": "ha",
+          "start": 7.187,
+          "end": 7.267
+        },
+        {
+          "text": "comprato",
+          "start": 7.327,
+          "end": 7.727
+        },
+        {
+          "text": "il",
+          "start": 7.787,
+          "end": 7.867
+        },
+        {
+          "text": "settimo",
+          "start": 7.967,
+          "end": 8.407
+        },
+        {
+          "text": "e",
+          "start": 8.667,
+          "end": 8.707
+        },
+        {
+          "text": "il",
+          "start": 8.767,
+          "end": 8.847
+        },
+        {
+          "text": "decimo.",
+          "start": 8.907,
+          "end": 9.267
+        }
+      ]
+    },
+    {
+      "start": 10.227,
+      "end": 10.767,
+      "text": "Si somigliano?",
+      "words": [
+        {
+          "text": "Si",
+          "start": 10.227,
+          "end": 10.287
+        },
+        {
+          "text": "somigliano?",
+          "start": 10.347,
+          "end": 10.767
+        }
+      ]
+    },
+    {
+      "start": 11.767,
+      "end": 13.808,
+      "text": "A occhio per niente: non hanno nulla in comune.",
+      "words": [
+        {
+          "text": "A",
+          "start": 11.767,
+          "end": 11.807
+        },
+        {
+          "text": "occhio",
+          "start": 11.887,
+          "end": 12.107
+        },
+        {
+          "text": "per",
+          "start": 12.147,
+          "end": 12.267
+        },
+        {
+          "text": "niente:",
+          "start": 12.347,
+          "end": 12.707
+        },
+        {
+          "text": "non",
+          "start": 12.787,
+          "end": 12.887
+        },
+        {
+          "text": "hanno",
+          "start": 12.907,
+          "end": 13.088
+        },
+        {
+          "text": "nulla",
+          "start": 13.168,
+          "end": 13.368
+        },
+        {
+          "text": "in",
+          "start": 13.408,
+          "end": 13.468
+        },
+        {
+          "text": "comune.",
+          "start": 13.488,
+          "end": 13.808
+        }
+      ]
+    },
+    {
+      "start": 14.708,
+      "end": 18.988,
+      "text": "Il simple matching conta tutte le posizioni uguali, zeri compresi:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 14.708,
+          "end": 14.788
+        },
+        {
+          "text": "simple",
+          "start": 14.868,
+          "end": 15.208
+        },
+        {
+          "text": "matching",
+          "start": 15.228,
+          "end": 15.628
+        },
+        {
+          "text": "conta",
+          "start": 15.828,
+          "end": 16.128
+        },
+        {
+          "text": "tutte",
+          "start": 16.308,
+          "end": 16.628
+        },
+        {
+          "text": "le",
+          "start": 16.668,
+          "end": 16.728
+        },
+        {
+          "text": "posizioni",
+          "start": 16.768,
+          "end": 17.268
+        },
+        {
+          "text": "uguali,",
+          "start": 17.328,
+          "end": 17.708
+        },
+        {
+          "text": "zeri",
+          "start": 18.148,
+          "end": 18.368
+        },
+        {
+          "text": "compresi:",
+          "start": 18.428,
+          "end": 18.988
+        }
+      ]
+    },
+    {
+      "start": 19.568,
+      "end": 21.748,
+      "text": "sette su dieci, zero virgola sette.",
+      "words": [
+        {
+          "text": "sette",
+          "start": 19.568,
+          "end": 19.828
+        },
+        {
+          "text": "su",
+          "start": 19.888,
+          "end": 19.948
+        },
+        {
+          "text": "dieci,",
+          "start": 20.008,
+          "end": 20.288
+        },
+        {
+          "text": "zero",
+          "start": 20.908,
+          "end": 21.108
+        },
+        {
+          "text": "virgola",
+          "start": 21.128,
+          "end": 21.428
+        },
+        {
+          "text": "sette.",
+          "start": 21.468,
+          "end": 21.748
+        }
+      ]
+    },
+    {
+      "start": 22.788,
+      "end": 23.848,
+      "text": "Sembrano quasi gemelli.",
+      "words": [
+        {
+          "text": "Sembrano",
+          "start": 22.788,
+          "end": 23.128
+        },
+        {
+          "text": "quasi",
+          "start": 23.188,
+          "end": 23.388
+        },
+        {
+          "text": "gemelli.",
+          "start": 23.468,
+          "end": 23.848
+        }
+      ]
+    },
+    {
+      "start": 24.708,
+      "end": 27.549,
+      "text": "Jaccard ignora le posizioni in cui sono entrambi zero,",
+      "words": [
+        {
+          "text": "Jaccard",
+          "start": 24.708,
+          "end": 25.068
+        },
+        {
+          "text": "ignora",
+          "start": 25.268,
+          "end": 25.748
+        },
+        {
+          "text": "le",
+          "start": 25.828,
+          "end": 25.888
+        },
+        {
+          "text": "posizioni",
+          "start": 25.908,
+          "end": 26.368
+        },
+        {
+          "text": "in",
+          "start": 26.408,
+          "end": 26.448
+        },
+        {
+          "text": "cui",
+          "start": 26.488,
+          "end": 26.608
+        },
+        {
+          "text": "sono",
+          "start": 26.628,
+          "end": 26.788
+        },
+        {
+          "text": "entrambi",
+          "start": 26.828,
+          "end": 27.188
+        },
+        {
+          "text": "zero,",
+          "start": 27.289,
+          "end": 27.549
+        }
+      ]
+    },
+    {
+      "start": 27.889,
+      "end": 29.489,
+      "text": "e conta gli uni in comune:",
+      "words": [
+        {
+          "text": "e",
+          "start": 27.889,
+          "end": 27.929
+        },
+        {
+          "text": "conta",
+          "start": 27.969,
+          "end": 28.269
+        },
+        {
+          "text": "gli",
+          "start": 28.309,
+          "end": 28.489
+        },
+        {
+          "text": "uni",
+          "start": 28.529,
+          "end": 28.729
+        },
+        {
+          "text": "in",
+          "start": 28.949,
+          "end": 29.049
+        },
+        {
+          "text": "comune:",
+          "start": 29.109,
+          "end": 29.489
+        }
+      ]
+    },
+    {
+      "start": 30.389,
+      "end": 32.229,
+      "text": "zero su tre, cioè zero.",
+      "words": [
+        {
+          "text": "zero",
+          "start": 30.389,
+          "end": 30.569
+        },
+        {
+          "text": "su",
+          "start": 30.609,
+          "end": 30.669
+        },
+        {
+          "text": "tre,",
+          "start": 30.729,
+          "end": 30.829
+        },
+        {
+          "text": "cioè",
+          "start": 31.549,
+          "end": 31.709
+        },
+        {
+          "text": "zero.",
+          "start": 31.969,
+          "end": 32.229
+        }
+      ]
+    },
+    {
+      "start": 33.169,
+      "end": 36.869,
+      "text": "È la distinzione fra simmetrico e asimmetrico che avevamo promesso.",
+      "words": [
+        {
+          "text": "È",
+          "start": 33.169,
+          "end": 33.209
+        },
+        {
+          "text": "la",
+          "start": 33.269,
+          "end": 33.329
+        },
+        {
+          "text": "distinzione",
+          "start": 33.369,
+          "end": 33.869
+        },
+        {
+          "text": "fra",
+          "start": 33.929,
+          "end": 34.029
+        },
+        {
+          "text": "simmetrico",
+          "start": 34.169,
+          "end": 34.789
+        },
+        {
+          "text": "e",
+          "start": 34.949,
+          "end": 34.989
+        },
+        {
+          "text": "asimmetrico",
+          "start": 35.049,
+          "end": 35.769
+        },
+        {
+          "text": "che",
+          "start": 35.969,
+          "end": 36.049
+        },
+        {
+          "text": "avevamo",
+          "start": 36.109,
+          "end": 36.409
+        },
+        {
+          "text": "promesso.",
+          "start": 36.429,
+          "end": 36.869
+        }
+      ]
+    },
+    {
+      "start": 37.629,
+      "end": 42.45,
+      "text": "In un supermercato con diecimila prodotti, il simple matching direbbe che tutti i clienti sono",
+      "words": [
+        {
+          "text": "In",
+          "start": 37.629,
+          "end": 37.729
+        },
+        {
+          "text": "un",
+          "start": 37.749,
+          "end": 37.809
+        },
+        {
+          "text": "supermercato",
+          "start": 37.849,
+          "end": 38.469
+        },
+        {
+          "text": "con",
+          "start": 38.529,
+          "end": 38.649
+        },
+        {
+          "text": "diecimila",
+          "start": 38.769,
+          "end": 39.229
+        },
+        {
+          "text": "prodotti,",
+          "start": 39.269,
+          "end": 39.749
+        },
+        {
+          "text": "il",
+          "start": 40.149,
+          "end": 40.229
+        },
+        {
+          "text": "simple",
+          "start": 40.289,
+          "end": 40.629
+        },
+        {
+          "text": "matching",
+          "start": 40.649,
+          "end": 40.969
+        },
+        {
+          "text": "direbbe",
+          "start": 41.009,
+          "end": 41.309
+        },
+        {
+          "text": "che",
+          "start": 41.349,
+          "end": 41.429
+        },
+        {
+          "text": "tutti",
+          "start": 41.55,
+          "end": 41.81
+        },
+        {
+          "text": "i",
+          "start": 41.85,
+          "end": 41.89
+        },
+        {
+          "text": "clienti",
+          "start": 41.87,
+          "end": 42.25
+        },
+        {
+          "text": "sono",
+          "start": 42.31,
+          "end": 42.45
+        }
+      ]
+    },
+    {
+      "start": 42.49,
+      "end": 42.83,
+      "text": "uguali.",
+      "words": [
+        {
+          "text": "uguali.",
+          "start": 42.49,
+          "end": 42.83
+        }
+      ]
+    },
+    {
+      "start": 43.41,
+      "end": 43.83,
+      "text": "Jaccard no.",
+      "words": [
+        {
+          "text": "Jaccard",
+          "start": 43.41,
+          "end": 43.71
+        },
+        {
+          "text": "no.",
+          "start": 43.75,
+          "end": 43.83
+        }
+      ]
+    },
+    {
+      "start": 44.73,
+      "end": 48.49,
+      "text": "Esercizio da esame garantito: quattro conteggi, due frazioni.",
+      "words": [
+        {
+          "text": "Esercizio",
+          "start": 44.73,
+          "end": 45.29
+        },
+        {
+          "text": "da",
+          "start": 45.43,
+          "end": 45.51
+        },
+        {
+          "text": "esame",
+          "start": 45.57,
+          "end": 45.89
+        },
+        {
+          "text": "garantito:",
+          "start": 46.01,
+          "end": 46.57
+        },
+        {
+          "text": "quattro",
+          "start": 47.01,
+          "end": 47.27
+        },
+        {
+          "text": "conteggi,",
+          "start": 47.31,
+          "end": 47.73
+        },
+        {
+          "text": "due",
+          "start": 47.95,
+          "end": 48.05
+        },
+        {
+          "text": "frazioni.",
+          "start": 48.07,
+          "end": 48.49
+        }
+      ]
+    }
+  ]
+}

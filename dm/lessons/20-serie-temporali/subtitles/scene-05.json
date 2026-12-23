@@ -1,0 +1,445 @@
+{
+  "duration": 32.627,
+  "segments": [
+    {
+      "start": 0.539,
+      "end": 2.899,
+      "text": "Quattro componenti, una sola imprevedibile.",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 0.539,
+          "end": 0.799
+        },
+        {
+          "text": "componenti,",
+          "start": 0.819,
+          "end": 1.379
+        },
+        {
+          "text": "una",
+          "start": 1.739,
+          "end": 1.979
+        },
+        {
+          "text": "sola",
+          "start": 2.059,
+          "end": 2.279
+        },
+        {
+          "text": "imprevedibile.",
+          "start": 2.299,
+          "end": 2.899
+        }
+      ]
+    },
+    {
+      "start": 3.82,
+      "end": 6.38,
+      "text": "La distanza euclidea è semplice e fragile.",
+      "words": [
+        {
+          "text": "La",
+          "start": 3.82,
+          "end": 3.88
+        },
+        {
+          "text": "distanza",
+          "start": 3.96,
+          "end": 4.32
+        },
+        {
+          "text": "euclidea",
+          "start": 4.36,
+          "end": 4.82
+        },
+        {
+          "text": "è",
+          "start": 4.94,
+          "end": 4.98
+        },
+        {
+          "text": "semplice",
+          "start": 5.1,
+          "end": 5.56
+        },
+        {
+          "text": "e",
+          "start": 5.86,
+          "end": 5.9
+        },
+        {
+          "text": "fragile.",
+          "start": 5.96,
+          "end": 6.38
+        }
+      ]
+    },
+    {
+      "start": 7.04,
+      "end": 10.601,
+      "text": "Le quattro distorsioni vanno tolte prima, quando non ti interessano.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 7.04,
+          "end": 7.12
+        },
+        {
+          "text": "quattro",
+          "start": 7.241,
+          "end": 7.581
+        },
+        {
+          "text": "distorsioni",
+          "start": 7.621,
+          "end": 8.201
+        },
+        {
+          "text": "vanno",
+          "start": 8.341,
+          "end": 8.561
+        },
+        {
+          "text": "tolte",
+          "start": 8.621,
+          "end": 8.901
+        },
+        {
+          "text": "prima,",
+          "start": 8.941,
+          "end": 9.301
+        },
+        {
+          "text": "quando",
+          "start": 9.541,
+          "end": 9.801
+        },
+        {
+          "text": "non",
+          "start": 9.821,
+          "end": 9.941
+        },
+        {
+          "text": "ti",
+          "start": 9.961,
+          "end": 10.021
+        },
+        {
+          "text": "interessano.",
+          "start": 10.061,
+          "end": 10.601
+        }
+      ]
+    },
+    {
+      "start": 11.242,
+      "end": 14.082,
+      "text": "E la lunghezza decide se guardi la forma o la struttura.",
+      "words": [
+        {
+          "text": "E",
+          "start": 11.242,
+          "end": 11.282
+        },
+        {
+          "text": "la",
+          "start": 11.342,
+          "end": 11.382
+        },
+        {
+          "text": "lunghezza",
+          "start": 11.422,
+          "end": 11.762
+        },
+        {
+          "text": "decide",
+          "start": 11.822,
+          "end": 12.122
+        },
+        {
+          "text": "se",
+          "start": 12.162,
+          "end": 12.242
+        },
+        {
+          "text": "guardi",
+          "start": 12.282,
+          "end": 12.602
+        },
+        {
+          "text": "la",
+          "start": 12.682,
+          "end": 12.742
+        },
+        {
+          "text": "forma",
+          "start": 12.802,
+          "end": 13.182
+        },
+        {
+          "text": "o",
+          "start": 13.462,
+          "end": 13.502
+        },
+        {
+          "text": "la",
+          "start": 13.542,
+          "end": 13.602
+        },
+        {
+          "text": "struttura.",
+          "start": 13.642,
+          "end": 14.082
+        }
+      ]
+    },
+    {
+      "start": 15.343,
+      "end": 17.443,
+      "text": "Manca un problema, forse il più comune.",
+      "words": [
+        {
+          "text": "Manca",
+          "start": 15.343,
+          "end": 15.543
+        },
+        {
+          "text": "un",
+          "start": 15.583,
+          "end": 15.643
+        },
+        {
+          "text": "problema,",
+          "start": 15.663,
+          "end": 16.023
+        },
+        {
+          "text": "forse",
+          "start": 16.483,
+          "end": 16.703
+        },
+        {
+          "text": "il",
+          "start": 16.823,
+          "end": 16.903
+        },
+        {
+          "text": "più",
+          "start": 16.943,
+          "end": 17.043
+        },
+        {
+          "text": "comune.",
+          "start": 17.103,
+          "end": 17.443
+        }
+      ]
+    },
+    {
+      "start": 18.163,
+      "end": 22.344,
+      "text": "Due persone dicono la stessa parola, ma una la dice più lentamente.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 18.163,
+          "end": 18.283
+        },
+        {
+          "text": "persone",
+          "start": 18.303,
+          "end": 18.663
+        },
+        {
+          "text": "dicono",
+          "start": 18.724,
+          "end": 19.004
+        },
+        {
+          "text": "la",
+          "start": 19.164,
+          "end": 19.264
+        },
+        {
+          "text": "stessa",
+          "start": 19.344,
+          "end": 19.684
+        },
+        {
+          "text": "parola,",
+          "start": 19.744,
+          "end": 20.104
+        },
+        {
+          "text": "ma",
+          "start": 20.544,
+          "end": 20.624
+        },
+        {
+          "text": "una",
+          "start": 20.904,
+          "end": 21.124
+        },
+        {
+          "text": "la",
+          "start": 21.364,
+          "end": 21.424
+        },
+        {
+          "text": "dice",
+          "start": 21.464,
+          "end": 21.664
+        },
+        {
+          "text": "più",
+          "start": 21.704,
+          "end": 21.804
+        },
+        {
+          "text": "lentamente.",
+          "start": 21.864,
+          "end": 22.344
+        }
+      ]
+    },
+    {
+      "start": 23.265,
+      "end": 24.185,
+      "text": "La forma è uguale,",
+      "words": [
+        {
+          "text": "La",
+          "start": 23.265,
+          "end": 23.305
+        },
+        {
+          "text": "forma",
+          "start": 23.345,
+          "end": 23.565
+        },
+        {
+          "text": "è",
+          "start": 23.685,
+          "end": 23.725
+        },
+        {
+          "text": "uguale,",
+          "start": 23.785,
+          "end": 24.185
+        }
+      ]
+    },
+    {
+      "start": 24.905,
+      "end": 26.425,
+      "text": "i picchi cadono in momenti diversi.",
+      "words": [
+        {
+          "text": "i",
+          "start": 24.905,
+          "end": 24.945
+        },
+        {
+          "text": "picchi",
+          "start": 24.985,
+          "end": 25.265
+        },
+        {
+          "text": "cadono",
+          "start": 25.325,
+          "end": 25.645
+        },
+        {
+          "text": "in",
+          "start": 25.685,
+          "end": 25.725
+        },
+        {
+          "text": "momenti",
+          "start": 25.745,
+          "end": 26.005
+        },
+        {
+          "text": "diversi.",
+          "start": 26.045,
+          "end": 26.425
+        }
+      ]
+    },
+    {
+      "start": 27.226,
+      "end": 28.766,
+      "text": "Nessuna sottrazione può aggiustarlo.",
+      "words": [
+        {
+          "text": "Nessuna",
+          "start": 27.226,
+          "end": 27.506
+        },
+        {
+          "text": "sottrazione",
+          "start": 27.546,
+          "end": 28.046
+        },
+        {
+          "text": "può",
+          "start": 28.086,
+          "end": 28.166
+        },
+        {
+          "text": "aggiustarlo.",
+          "start": 28.206,
+          "end": 28.766
+        }
+      ]
+    },
+    {
+      "start": 29.626,
+      "end": 32.127,
+      "text": "Serve una distanza capace di piegare il tempo.",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 29.626,
+          "end": 29.866
+        },
+        {
+          "text": "una",
+          "start": 29.926,
+          "end": 30.046
+        },
+        {
+          "text": "distanza",
+          "start": 30.086,
+          "end": 30.487
+        },
+        {
+          "text": "capace",
+          "start": 30.547,
+          "end": 30.867
+        },
+        {
+          "text": "di",
+          "start": 30.907,
+          "end": 30.967
+        },
+        {
+          "text": "piegare",
+          "start": 31.087,
+          "end": 31.567
+        },
+        {
+          "text": "il",
+          "start": 31.627,
+          "end": 31.707
+        },
+        {
+          "text": "tempo.",
+          "start": 31.767,
+          "end": 32.127
+        }
+      ]
+    }
+  ]
+}

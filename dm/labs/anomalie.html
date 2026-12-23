@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Anomalie</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Anomalie</h1><p>Lezione 40 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Distanza contro LOF</h2>
+<p class="lead">Il cerchio è grande quanto il punteggio. Trascina il punto P, clic nel vuoto per aggiungere, doppio clic per togliere.</p>
+<label class="ctl"><span class="n">k</span><input type="range" id="ak" min="1" max="12" value="4" step="1"><output id="ako"></output></label>
+<div class="btns"><button id="a1">Gruppo denso e gruppo rado</button><button id="a2">Due outlier vicini</button><button id="a3">Un gruppo solo</button></div>
+<div class="row"><div class="col"><b>Distanza dal k-esimo vicino</b><canvas id="ac1" width="440" height="330"></canvas></div><div class="col"><b>LOF</b><canvas id="ac2" width="440" height="330"></canvas></div></div>
+<div class="calc" id="ao"></div>
+</section>
+</main>
+<script>
+{
+  const R = seed(17), G = (x, y, n, s) => Array.from({ length: n }, () => [x + gauss(R) * s, y + gauss(R) * s]), S = { a: [[3.4, 3.1], ...G(2.3, 2.2, 28, 0.2), ...G(7, 6, 24, 1.05)], b: [[8.4, 1.7], [8.6, 1.9], ...G(3.5, 5.5, 34, 0.75)], c: [[5, 8.6], ...G(5, 5, 40, 0.9)] }; let P = S.a.map((p) => [...p]), v1, v2;
+  const draw = () => {
+    const k = Math.min(val("ak"), P.length - 1), N = P.map((p, i) => P.map((q, j) => [dist(p, q), j]).filter((x) => x[1] !== i).sort((a, b) => a[0] - b[0]).slice(0, k)), kd = N.map((n) => n[k - 1][0]), lrd = N.map((n) => 1 / Math.max(1e-6, mean(n.map(([d, j]) => Math.max(d, kd[j]))))), lof = N.map((n, i) => mean(n.map(([, j]) => lrd[j])) / lrd[i]);
+    const show = (c, s, f) => { const v = plot(c, [], [0, 10, 0, 10]), g = c.getContext("2d"), top = s.map((x, i) => [x, i]).sort((a, b) => b[0] - a[0]).slice(0, 3).map((x) => x[1]); P.forEach((p, i) => { const x = v.X(p[0]), y = v.Y(p[1]); g.fillStyle = "#c24f1c33"; g.beginPath(); g.arc(x, y, f(s[i]), 0, 7); g.fill(); g.fillStyle = i ? (top.includes(i) ? "#c24f1c" : "#2a6fdb") : "#1f2328"; g.beginPath(); g.arc(x, y, 4, 0, 7); g.fill(); if (top.includes(i) || !i) g.fillText((i ? "" : "P ") + f2(s[i]), x + 8, y - 8); }); return v; };
+    v1 = show($("#ac1"), kd, (x) => Math.min(60, x * 18)); v2 = show($("#ac2"), lof, (x) => Math.min(60, Math.max(0, (x - 1) * 14))); const rk = (s) => s.filter((x) => x > s[0]).length + 1;
+    $("#ao").innerHTML = `punto P (nero), k = ${k}\ndistanza dal ${k}° vicino: ${f2(kd[0])}, è il ${rk(kd)}° più strano su ${P.length}\nLOF: densità dei vicini / la sua = <b>${f2(lof[0])}</b>, è il ${rk(lof)}° più strano`;
+  };
+  const set = (k) => { P = S[k].map((p) => [...p]); draw(); }; click("a1", () => set("a")); click("a2", () => set("b")); click("a3", () => set("c")); on("ak", draw);
+  const o = { add: (x, y) => P.push([x, y]), del: (i) => i && P.length > 5 && P.splice(i, 1) }; drag($("#ac1"), () => ({ v: v1, pts: P }), draw, o); drag($("#ac2"), () => ({ v: v2, pts: P }), draw, o);
+}
+</script>
+</body></html>

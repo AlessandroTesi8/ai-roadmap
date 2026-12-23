@@ -1,0 +1,812 @@
+{
+  "duration": 55.278,
+  "segments": [
+    {
+      "start": 1.268,
+      "end": 3.408,
+      "text": "La parte che tutti immaginano, l'algoritmo,",
+      "words": [
+        {
+          "text": "La",
+          "start": 1.268,
+          "end": 1.328
+        },
+        {
+          "text": "parte",
+          "start": 1.368,
+          "end": 1.588
+        },
+        {
+          "text": "che",
+          "start": 1.628,
+          "end": 1.708
+        },
+        {
+          "text": "tutti",
+          "start": 1.728,
+          "end": 1.908
+        },
+        {
+          "text": "immaginano,",
+          "start": 1.968,
+          "end": 2.548
+        },
+        {
+          "text": "l'algoritmo,",
+          "start": 2.748,
+          "end": 3.408
+        }
+      ]
+    },
+    {
+      "start": 4.029,
+      "end": 5.689,
+      "text": "è una tappa sola di un percorso più lungo.",
+      "words": [
+        {
+          "text": "è",
+          "start": 4.029,
+          "end": 4.069
+        },
+        {
+          "text": "una",
+          "start": 4.109,
+          "end": 4.229
+        },
+        {
+          "text": "tappa",
+          "start": 4.269,
+          "end": 4.469
+        },
+        {
+          "text": "sola",
+          "start": 4.529,
+          "end": 4.709
+        },
+        {
+          "text": "di",
+          "start": 4.749,
+          "end": 4.789
+        },
+        {
+          "text": "un",
+          "start": 4.809,
+          "end": 4.869
+        },
+        {
+          "text": "percorso",
+          "start": 4.889,
+          "end": 5.249
+        },
+        {
+          "text": "più",
+          "start": 5.269,
+          "end": 5.369
+        },
+        {
+          "text": "lungo.",
+          "start": 5.449,
+          "end": 5.689
+        }
+      ]
+    },
+    {
+      "start": 6.209,
+      "end": 9.59,
+      "text": "Si chiama KDD, knowledge discovery in databases.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 6.209,
+          "end": 6.269
+        },
+        {
+          "text": "chiama",
+          "start": 6.309,
+          "end": 6.489
+        },
+        {
+          "text": "KDD,",
+          "start": 6.689,
+          "end": 7.309
+        },
+        {
+          "text": "knowledge",
+          "start": 7.949,
+          "end": 8.349
+        },
+        {
+          "text": "discovery",
+          "start": 8.449,
+          "end": 8.929
+        },
+        {
+          "text": "in",
+          "start": 8.949,
+          "end": 9.009
+        },
+        {
+          "text": "databases.",
+          "start": 9.029,
+          "end": 9.59
+        }
+      ]
+    },
+    {
+      "start": 10.73,
+      "end": 12.73,
+      "text": "Si parte dai database, spesso più di uno.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 10.73,
+          "end": 10.79
+        },
+        {
+          "text": "parte",
+          "start": 10.83,
+          "end": 11.03
+        },
+        {
+          "text": "dai",
+          "start": 11.07,
+          "end": 11.19
+        },
+        {
+          "text": "database,",
+          "start": 11.23,
+          "end": 11.81
+        },
+        {
+          "text": "spesso",
+          "start": 11.95,
+          "end": 12.19
+        },
+        {
+          "text": "più",
+          "start": 12.23,
+          "end": 12.33
+        },
+        {
+          "text": "di",
+          "start": 12.37,
+          "end": 12.45
+        },
+        {
+          "text": "uno.",
+          "start": 12.55,
+          "end": 12.73
+        }
+      ]
+    },
+    {
+      "start": 13.25,
+      "end": 14.931,
+      "text": "Si puliscono e si uniscono.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 13.25,
+          "end": 13.31
+        },
+        {
+          "text": "puliscono",
+          "start": 13.37,
+          "end": 13.89
+        },
+        {
+          "text": "e",
+          "start": 14.17,
+          "end": 14.21
+        },
+        {
+          "text": "si",
+          "start": 14.29,
+          "end": 14.37
+        },
+        {
+          "text": "uniscono.",
+          "start": 14.45,
+          "end": 14.931
+        }
+      ]
+    },
+    {
+      "start": 15.331,
+      "end": 20.352,
+      "text": "Finiscono in un data warehouse, cioè un database costruito per rispondere a domande di analisi.",
+      "words": [
+        {
+          "text": "Finiscono",
+          "start": 15.331,
+          "end": 15.751
+        },
+        {
+          "text": "in",
+          "start": 15.931,
+          "end": 16.031
+        },
+        {
+          "text": "un",
+          "start": 16.071,
+          "end": 16.151
+        },
+        {
+          "text": "data",
+          "start": 16.211,
+          "end": 16.451
+        },
+        {
+          "text": "warehouse,",
+          "start": 16.551,
+          "end": 17.151
+        },
+        {
+          "text": "cioè",
+          "start": 17.631,
+          "end": 17.751
+        },
+        {
+          "text": "un",
+          "start": 17.791,
+          "end": 17.831
+        },
+        {
+          "text": "database",
+          "start": 17.851,
+          "end": 18.311
+        },
+        {
+          "text": "costruito",
+          "start": 18.351,
+          "end": 18.811
+        },
+        {
+          "text": "per",
+          "start": 18.851,
+          "end": 18.951
+        },
+        {
+          "text": "rispondere",
+          "start": 18.991,
+          "end": 19.471
+        },
+        {
+          "text": "a",
+          "start": 19.511,
+          "end": 19.551
+        },
+        {
+          "text": "domande",
+          "start": 19.571,
+          "end": 19.851
+        },
+        {
+          "text": "di",
+          "start": 19.871,
+          "end": 19.932
+        },
+        {
+          "text": "analisi.",
+          "start": 19.972,
+          "end": 20.352
+        }
+      ]
+    },
+    {
+      "start": 21.372,
+      "end": 25.313,
+      "text": "Poi scegli solo i dati che servono, e li trasformi nella forma giusta.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 21.372,
+          "end": 21.572
+        },
+        {
+          "text": "scegli",
+          "start": 21.952,
+          "end": 22.192
+        },
+        {
+          "text": "solo",
+          "start": 22.352,
+          "end": 22.572
+        },
+        {
+          "text": "i",
+          "start": 22.632,
+          "end": 22.672
+        },
+        {
+          "text": "dati",
+          "start": 22.692,
+          "end": 22.892
+        },
+        {
+          "text": "che",
+          "start": 22.932,
+          "end": 23.012
+        },
+        {
+          "text": "servono,",
+          "start": 23.112,
+          "end": 23.532
+        },
+        {
+          "text": "e",
+          "start": 23.812,
+          "end": 23.852
+        },
+        {
+          "text": "li",
+          "start": 23.872,
+          "end": 23.952
+        },
+        {
+          "text": "trasformi",
+          "start": 23.992,
+          "end": 24.452
+        },
+        {
+          "text": "nella",
+          "start": 24.552,
+          "end": 24.712
+        },
+        {
+          "text": "forma",
+          "start": 24.752,
+          "end": 24.952
+        },
+        {
+          "text": "giusta.",
+          "start": 25.012,
+          "end": 25.313
+        }
+      ]
+    },
+    {
+      "start": 26.053,
+      "end": 28.033,
+      "text": "Adesso, finalmente, il data mining.",
+      "words": [
+        {
+          "text": "Adesso,",
+          "start": 26.053,
+          "end": 26.413
+        },
+        {
+          "text": "finalmente,",
+          "start": 26.493,
+          "end": 27.113
+        },
+        {
+          "text": "il",
+          "start": 27.293,
+          "end": 27.373
+        },
+        {
+          "text": "data",
+          "start": 27.413,
+          "end": 27.613
+        },
+        {
+          "text": "mining.",
+          "start": 27.653,
+          "end": 28.033
+        }
+      ]
+    },
+    {
+      "start": 29.553,
+      "end": 32.434,
+      "text": "E alla fine controlli quali pattern sono davvero interessanti,",
+      "words": [
+        {
+          "text": "E",
+          "start": 29.553,
+          "end": 29.593
+        },
+        {
+          "text": "alla",
+          "start": 29.613,
+          "end": 29.713
+        },
+        {
+          "text": "fine",
+          "start": 29.753,
+          "end": 29.913
+        },
+        {
+          "text": "controlli",
+          "start": 29.953,
+          "end": 30.313
+        },
+        {
+          "text": "quali",
+          "start": 30.373,
+          "end": 30.613
+        },
+        {
+          "text": "pattern",
+          "start": 30.674,
+          "end": 31.074
+        },
+        {
+          "text": "sono",
+          "start": 31.194,
+          "end": 31.374
+        },
+        {
+          "text": "davvero",
+          "start": 31.434,
+          "end": 31.754
+        },
+        {
+          "text": "interessanti,",
+          "start": 31.794,
+          "end": 32.434
+        }
+      ]
+    },
+    {
+      "start": 32.714,
+      "end": 34.134,
+      "text": "e li presenti in modo comprensibile.",
+      "words": [
+        {
+          "text": "e",
+          "start": 32.714,
+          "end": 32.754
+        },
+        {
+          "text": "li",
+          "start": 32.794,
+          "end": 32.854
+        },
+        {
+          "text": "presenti",
+          "start": 32.894,
+          "end": 33.234
+        },
+        {
+          "text": "in",
+          "start": 33.254,
+          "end": 33.294
+        },
+        {
+          "text": "modo",
+          "start": 33.334,
+          "end": 33.474
+        },
+        {
+          "text": "comprensibile.",
+          "start": 33.514,
+          "end": 34.134
+        }
+      ]
+    },
+    {
+      "start": 35.314,
+      "end": 38.155,
+      "text": "I dati possono essere primari, raccolti apposta per te.",
+      "words": [
+        {
+          "text": "I",
+          "start": 35.314,
+          "end": 35.354
+        },
+        {
+          "text": "dati",
+          "start": 35.394,
+          "end": 35.694
+        },
+        {
+          "text": "possono",
+          "start": 35.854,
+          "end": 36.135
+        },
+        {
+          "text": "essere",
+          "start": 36.155,
+          "end": 36.395
+        },
+        {
+          "text": "primari,",
+          "start": 36.455,
+          "end": 36.895
+        },
+        {
+          "text": "raccolti",
+          "start": 37.155,
+          "end": 37.475
+        },
+        {
+          "text": "apposta",
+          "start": 37.515,
+          "end": 37.855
+        },
+        {
+          "text": "per",
+          "start": 37.875,
+          "end": 37.995
+        },
+        {
+          "text": "te.",
+          "start": 38.055,
+          "end": 38.155
+        }
+      ]
+    },
+    {
+      "start": 38.775,
+      "end": 40.835,
+      "text": "O secondari, nati per un altro motivo.",
+      "words": [
+        {
+          "text": "O",
+          "start": 38.775,
+          "end": 38.815
+        },
+        {
+          "text": "secondari,",
+          "start": 38.915,
+          "end": 39.475
+        },
+        {
+          "text": "nati",
+          "start": 39.835,
+          "end": 40.035
+        },
+        {
+          "text": "per",
+          "start": 40.075,
+          "end": 40.175
+        },
+        {
+          "text": "un",
+          "start": 40.195,
+          "end": 40.255
+        },
+        {
+          "text": "altro",
+          "start": 40.295,
+          "end": 40.495
+        },
+        {
+          "text": "motivo.",
+          "start": 40.535,
+          "end": 40.835
+        }
+      ]
+    },
+    {
+      "start": 41.416,
+      "end": 45.316,
+      "text": "Quasi sempre lavorerai con i secondi, e devi chiederti chi li ha raccolti,",
+      "words": [
+        {
+          "text": "Quasi",
+          "start": 41.416,
+          "end": 41.616
+        },
+        {
+          "text": "sempre",
+          "start": 41.656,
+          "end": 41.956
+        },
+        {
+          "text": "lavorerai",
+          "start": 42.016,
+          "end": 42.396
+        },
+        {
+          "text": "con",
+          "start": 42.436,
+          "end": 42.556
+        },
+        {
+          "text": "i",
+          "start": 42.596,
+          "end": 42.636
+        },
+        {
+          "text": "secondi,",
+          "start": 42.656,
+          "end": 43.116
+        },
+        {
+          "text": "e",
+          "start": 43.536,
+          "end": 43.576
+        },
+        {
+          "text": "devi",
+          "start": 43.596,
+          "end": 43.736
+        },
+        {
+          "text": "chiederti",
+          "start": 43.776,
+          "end": 44.156
+        },
+        {
+          "text": "chi",
+          "start": 44.316,
+          "end": 44.436
+        },
+        {
+          "text": "li",
+          "start": 44.636,
+          "end": 44.716
+        },
+        {
+          "text": "ha",
+          "start": 44.736,
+          "end": 44.776
+        },
+        {
+          "text": "raccolti,",
+          "start": 44.836,
+          "end": 45.316
+        }
+      ]
+    },
+    {
+      "start": 45.536,
+      "end": 45.896,
+      "text": "e perché.",
+      "words": [
+        {
+          "text": "e",
+          "start": 45.536,
+          "end": 45.576
+        },
+        {
+          "text": "perché.",
+          "start": 45.616,
+          "end": 45.896
+        }
+      ]
+    },
+    {
+      "start": 47.117,
+      "end": 49.817,
+      "text": "Ma prima ancora del primo passo c'è una domanda da capire.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 47.117,
+          "end": 47.177
+        },
+        {
+          "text": "prima",
+          "start": 47.297,
+          "end": 47.477
+        },
+        {
+          "text": "ancora",
+          "start": 47.517,
+          "end": 47.737
+        },
+        {
+          "text": "del",
+          "start": 47.777,
+          "end": 47.877
+        },
+        {
+          "text": "primo",
+          "start": 47.897,
+          "end": 48.077
+        },
+        {
+          "text": "passo",
+          "start": 48.117,
+          "end": 48.457
+        },
+        {
+          "text": "c'è",
+          "start": 48.677,
+          "end": 48.777
+        },
+        {
+          "text": "una",
+          "start": 48.817,
+          "end": 48.917
+        },
+        {
+          "text": "domanda",
+          "start": 48.957,
+          "end": 49.277
+        },
+        {
+          "text": "da",
+          "start": 49.317,
+          "end": 49.397
+        },
+        {
+          "text": "capire.",
+          "start": 49.437,
+          "end": 49.817
+        }
+      ]
+    },
+    {
+      "start": 50.357,
+      "end": 54.778,
+      "text": "Senza quella, il miglior algoritmo del mondo risponde a qualcosa che nessuno ha chiesto.",
+      "words": [
+        {
+          "text": "Senza",
+          "start": 50.357,
+          "end": 50.577
+        },
+        {
+          "text": "quella,",
+          "start": 50.617,
+          "end": 50.937
+        },
+        {
+          "text": "il",
+          "start": 51.157,
+          "end": 51.237
+        },
+        {
+          "text": "miglior",
+          "start": 51.317,
+          "end": 51.597
+        },
+        {
+          "text": "algoritmo",
+          "start": 51.657,
+          "end": 52.198
+        },
+        {
+          "text": "del",
+          "start": 52.238,
+          "end": 52.358
+        },
+        {
+          "text": "mondo",
+          "start": 52.438,
+          "end": 52.758
+        },
+        {
+          "text": "risponde",
+          "start": 53.018,
+          "end": 53.358
+        },
+        {
+          "text": "a",
+          "start": 53.378,
+          "end": 53.418
+        },
+        {
+          "text": "qualcosa",
+          "start": 53.438,
+          "end": 53.778
+        },
+        {
+          "text": "che",
+          "start": 53.838,
+          "end": 53.918
+        },
+        {
+          "text": "nessuno",
+          "start": 54.018,
+          "end": 54.378
+        },
+        {
+          "text": "ha",
+          "start": 54.378,
+          "end": 54.418
+        },
+        {
+          "text": "chiesto.",
+          "start": 54.478,
+          "end": 54.778
+        }
+      ]
+    }
+  ]
+}

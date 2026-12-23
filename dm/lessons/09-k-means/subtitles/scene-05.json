@@ -1,0 +1,661 @@
+{
+  "duration": 45.09,
+  "segments": [
+    {
+      "start": 0.747,
+      "end": 4.187,
+      "text": "K-means immagina i cluster come palle, più o meno uguali.",
+      "words": [
+        {
+          "text": "K-means",
+          "start": 0.747,
+          "end": 1.267
+        },
+        {
+          "text": "immagina",
+          "start": 1.747,
+          "end": 2.087
+        },
+        {
+          "text": "i",
+          "start": 2.107,
+          "end": 2.1470000000000002
+        },
+        {
+          "text": "cluster",
+          "start": 2.167,
+          "end": 2.547
+        },
+        {
+          "text": "come",
+          "start": 2.607,
+          "end": 2.787
+        },
+        {
+          "text": "palle,",
+          "start": 2.887,
+          "end": 3.307
+        },
+        {
+          "text": "più",
+          "start": 3.547,
+          "end": 3.647
+        },
+        {
+          "text": "o",
+          "start": 3.647,
+          "end": 3.687
+        },
+        {
+          "text": "meno",
+          "start": 3.687,
+          "end": 3.827
+        },
+        {
+          "text": "uguali.",
+          "start": 3.847,
+          "end": 4.187
+        }
+      ]
+    },
+    {
+      "start": 5.007,
+      "end": 8.488,
+      "text": "Quando la realtà è diversa, sbaglia, e sbaglia con sicurezza.",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 5.007,
+          "end": 5.227
+        },
+        {
+          "text": "la",
+          "start": 5.287,
+          "end": 5.327
+        },
+        {
+          "text": "realtà",
+          "start": 5.367,
+          "end": 5.608
+        },
+        {
+          "text": "è",
+          "start": 5.668,
+          "end": 5.708
+        },
+        {
+          "text": "diversa,",
+          "start": 5.728,
+          "end": 6.208
+        },
+        {
+          "text": "sbaglia,",
+          "start": 6.608,
+          "end": 7.068
+        },
+        {
+          "text": "e",
+          "start": 7.348,
+          "end": 7.388
+        },
+        {
+          "text": "sbaglia",
+          "start": 7.428,
+          "end": 7.768
+        },
+        {
+          "text": "con",
+          "start": 7.808,
+          "end": 7.928
+        },
+        {
+          "text": "sicurezza.",
+          "start": 7.968,
+          "end": 8.488
+        }
+      ]
+    },
+    {
+      "start": 9.428,
+      "end": 12.448,
+      "text": "Un gruppo grande accanto a due piccoli: spezza il grande,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 9.428,
+          "end": 9.488
+        },
+        {
+          "text": "gruppo",
+          "start": 9.528,
+          "end": 9.728
+        },
+        {
+          "text": "grande",
+          "start": 9.788,
+          "end": 10.148
+        },
+        {
+          "text": "accanto",
+          "start": 10.168,
+          "end": 10.468
+        },
+        {
+          "text": "a",
+          "start": 10.488,
+          "end": 10.528
+        },
+        {
+          "text": "due",
+          "start": 10.528,
+          "end": 10.628
+        },
+        {
+          "text": "piccoli:",
+          "start": 10.668,
+          "end": 11.068
+        },
+        {
+          "text": "spezza",
+          "start": 11.548,
+          "end": 11.908
+        },
+        {
+          "text": "il",
+          "start": 11.928,
+          "end": 12.008
+        },
+        {
+          "text": "grande,",
+          "start": 12.048,
+          "end": 12.448
+        }
+      ]
+    },
+    {
+      "start": 12.508,
+      "end": 13.708,
+      "text": "perché così l'errore scende.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 12.508,
+          "end": 12.708
+        },
+        {
+          "text": "così",
+          "start": 12.748,
+          "end": 12.928
+        },
+        {
+          "text": "l'errore",
+          "start": 12.988,
+          "end": 13.288
+        },
+        {
+          "text": "scende.",
+          "start": 13.328,
+          "end": 13.708
+        }
+      ]
+    },
+    {
+      "start": 14.588,
+      "end": 17.128,
+      "text": "Un gruppo rado e due densi: stessa storia.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 14.588,
+          "end": 14.668
+        },
+        {
+          "text": "gruppo",
+          "start": 14.708,
+          "end": 14.948
+        },
+        {
+          "text": "rado",
+          "start": 15.008,
+          "end": 15.328
+        },
+        {
+          "text": "e",
+          "start": 15.488,
+          "end": 15.528
+        },
+        {
+          "text": "due",
+          "start": 15.568,
+          "end": 15.688
+        },
+        {
+          "text": "densi:",
+          "start": 15.728,
+          "end": 16.108
+        },
+        {
+          "text": "stessa",
+          "start": 16.508,
+          "end": 16.748
+        },
+        {
+          "text": "storia.",
+          "start": 16.788,
+          "end": 17.128
+        }
+      ]
+    },
+    {
+      "start": 17.968,
+      "end": 20.369,
+      "text": "Due mezzelune: le taglia con una retta.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 17.968,
+          "end": 18.128
+        },
+        {
+          "text": "mezzelune:",
+          "start": 18.168,
+          "end": 18.688
+        },
+        {
+          "text": "le",
+          "start": 19.188,
+          "end": 19.268
+        },
+        {
+          "text": "taglia",
+          "start": 19.348,
+          "end": 19.628
+        },
+        {
+          "text": "con",
+          "start": 19.728,
+          "end": 19.868
+        },
+        {
+          "text": "una",
+          "start": 19.888,
+          "end": 20.028
+        },
+        {
+          "text": "retta.",
+          "start": 20.068,
+          "end": 20.369
+        }
+      ]
+    },
+    {
+      "start": 21.229,
+      "end": 23.969,
+      "text": "E un outlier lontanissimo si porta via il centro,",
+      "words": [
+        {
+          "text": "E",
+          "start": 21.229,
+          "end": 21.269
+        },
+        {
+          "text": "un",
+          "start": 21.409,
+          "end": 21.509
+        },
+        {
+          "text": "outlier",
+          "start": 21.549,
+          "end": 22.049
+        },
+        {
+          "text": "lontanissimo",
+          "start": 22.109,
+          "end": 22.769
+        },
+        {
+          "text": "si",
+          "start": 22.869,
+          "end": 22.949
+        },
+        {
+          "text": "porta",
+          "start": 23.009,
+          "end": 23.289
+        },
+        {
+          "text": "via",
+          "start": 23.309,
+          "end": 23.429
+        },
+        {
+          "text": "il",
+          "start": 23.469,
+          "end": 23.529
+        },
+        {
+          "text": "centro,",
+          "start": 23.569,
+          "end": 23.969
+        }
+      ]
+    },
+    {
+      "start": 24.369,
+      "end": 27.109,
+      "text": "perché la media, lo sappiamo, è sensibile agli estremi.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 24.369,
+          "end": 24.589
+        },
+        {
+          "text": "la",
+          "start": 24.629,
+          "end": 24.689
+        },
+        {
+          "text": "media,",
+          "start": 24.729,
+          "end": 25.009
+        },
+        {
+          "text": "lo",
+          "start": 25.309,
+          "end": 25.369
+        },
+        {
+          "text": "sappiamo,",
+          "start": 25.409,
+          "end": 25.829
+        },
+        {
+          "text": "è",
+          "start": 25.969,
+          "end": 26.009
+        },
+        {
+          "text": "sensibile",
+          "start": 26.069,
+          "end": 26.529
+        },
+        {
+          "text": "agli",
+          "start": 26.549,
+          "end": 26.689
+        },
+        {
+          "text": "estremi.",
+          "start": 26.709,
+          "end": 27.109
+        }
+      ]
+    },
+    {
+      "start": 28.329,
+      "end": 29.409,
+      "text": "Un trucco funziona spesso:",
+      "words": [
+        {
+          "text": "Un",
+          "start": 28.329,
+          "end": 28.409
+        },
+        {
+          "text": "trucco",
+          "start": 28.429,
+          "end": 28.649
+        },
+        {
+          "text": "funziona",
+          "start": 28.709,
+          "end": 29.029
+        },
+        {
+          "text": "spesso:",
+          "start": 29.069,
+          "end": 29.409
+        }
+      ]
+    },
+    {
+      "start": 30.149,
+      "end": 32.349,
+      "text": "chiedi molti più cluster del necessario.",
+      "words": [
+        {
+          "text": "chiedi",
+          "start": 30.149,
+          "end": 30.389
+        },
+        {
+          "text": "molti",
+          "start": 30.549,
+          "end": 30.889
+        },
+        {
+          "text": "più",
+          "start": 30.949,
+          "end": 31.049
+        },
+        {
+          "text": "cluster",
+          "start": 31.109,
+          "end": 31.509
+        },
+        {
+          "text": "del",
+          "start": 31.549,
+          "end": 31.669
+        },
+        {
+          "text": "necessario.",
+          "start": 31.729,
+          "end": 32.349
+        }
+      ]
+    },
+    {
+      "start": 33.029,
+      "end": 36.29,
+      "text": "Ognuno sarà un pezzetto di un gruppo vero, e poi li ricomponi.",
+      "words": [
+        {
+          "text": "Ognuno",
+          "start": 33.029,
+          "end": 33.389
+        },
+        {
+          "text": "sarà",
+          "start": 33.449,
+          "end": 33.609
+        },
+        {
+          "text": "un",
+          "start": 33.649,
+          "end": 33.689
+        },
+        {
+          "text": "pezzetto",
+          "start": 33.709,
+          "end": 34.069
+        },
+        {
+          "text": "di",
+          "start": 34.089,
+          "end": 34.149
+        },
+        {
+          "text": "un",
+          "start": 34.189,
+          "end": 34.249
+        },
+        {
+          "text": "gruppo",
+          "start": 34.289,
+          "end": 34.549
+        },
+        {
+          "text": "vero,",
+          "start": 34.589,
+          "end": 34.85
+        },
+        {
+          "text": "e",
+          "start": 35.37,
+          "end": 35.41
+        },
+        {
+          "text": "poi",
+          "start": 35.47,
+          "end": 35.61
+        },
+        {
+          "text": "li",
+          "start": 35.67,
+          "end": 35.73
+        },
+        {
+          "text": "ricomponi.",
+          "start": 35.77,
+          "end": 36.29
+        }
+      ]
+    },
+    {
+      "start": 37.17,
+      "end": 40.87,
+      "text": "E prima e dopo si può aiutare: normalizzare, togliere gli outlier,",
+      "words": [
+        {
+          "text": "E",
+          "start": 37.17,
+          "end": 37.21
+        },
+        {
+          "text": "prima",
+          "start": 37.29,
+          "end": 37.49
+        },
+        {
+          "text": "e",
+          "start": 37.55,
+          "end": 37.59
+        },
+        {
+          "text": "dopo",
+          "start": 37.59,
+          "end": 37.77
+        },
+        {
+          "text": "si",
+          "start": 37.81,
+          "end": 37.89
+        },
+        {
+          "text": "può",
+          "start": 37.91,
+          "end": 37.99
+        },
+        {
+          "text": "aiutare:",
+          "start": 38.05,
+          "end": 38.49
+        },
+        {
+          "text": "normalizzare,",
+          "start": 38.87,
+          "end": 39.69
+        },
+        {
+          "text": "togliere",
+          "start": 39.77,
+          "end": 40.11
+        },
+        {
+          "text": "gli",
+          "start": 40.13,
+          "end": 40.21
+        },
+        {
+          "text": "outlier,",
+          "start": 40.25,
+          "end": 40.87
+        }
+      ]
+    },
+    {
+      "start": 41.13,
+      "end": 44.59,
+      "text": "e alla fine sistemare i cluster troppo piccoli, troppo larghi o troppo vicini.",
+      "words": [
+        {
+          "text": "e",
+          "start": 41.13,
+          "end": 41.17
+        },
+        {
+          "text": "alla",
+          "start": 41.17,
+          "end": 41.27
+        },
+        {
+          "text": "fine",
+          "start": 41.29,
+          "end": 41.43
+        },
+        {
+          "text": "sistemare",
+          "start": 41.49,
+          "end": 41.87
+        },
+        {
+          "text": "i",
+          "start": 41.89,
+          "end": 41.93
+        },
+        {
+          "text": "cluster",
+          "start": 41.93,
+          "end": 42.25
+        },
+        {
+          "text": "troppo",
+          "start": 42.31,
+          "end": 42.53
+        },
+        {
+          "text": "piccoli,",
+          "start": 42.57,
+          "end": 42.93
+        },
+        {
+          "text": "troppo",
+          "start": 43.17,
+          "end": 43.43
+        },
+        {
+          "text": "larghi",
+          "start": 43.47,
+          "end": 43.79
+        },
+        {
+          "text": "o",
+          "start": 43.95,
+          "end": 43.99
+        },
+        {
+          "text": "troppo",
+          "start": 44.01,
+          "end": 44.21
+        },
+        {
+          "text": "vicini.",
+          "start": 44.25,
+          "end": 44.59
+        }
+      ]
+    }
+  ]
+}

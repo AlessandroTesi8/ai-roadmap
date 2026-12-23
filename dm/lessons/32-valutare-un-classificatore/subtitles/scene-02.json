@@ -1,0 +1,522 @@
+{
+  "duration": 37.958,
+  "segments": [
+    {
+      "start": 0.996,
+      "end": 3.236,
+      "text": "Se gli errori pesano in modo diverso, scrivilo.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 0.996,
+          "end": 1.056
+        },
+        {
+          "text": "gli",
+          "start": 1.116,
+          "end": 1.236
+        },
+        {
+          "text": "errori",
+          "start": 1.256,
+          "end": 1.496
+        },
+        {
+          "text": "pesano",
+          "start": 1.556,
+          "end": 1.816
+        },
+        {
+          "text": "in",
+          "start": 1.836,
+          "end": 1.896
+        },
+        {
+          "text": "modo",
+          "start": 1.916,
+          "end": 2.076
+        },
+        {
+          "text": "diverso,",
+          "start": 2.116,
+          "end": 2.556
+        },
+        {
+          "text": "scrivilo.",
+          "start": 2.856,
+          "end": 3.236
+        }
+      ]
+    },
+    {
+      "start": 3.716,
+      "end": 4.776,
+      "text": "Una matrice dei costi:",
+      "words": [
+        {
+          "text": "Una",
+          "start": 3.716,
+          "end": 3.836
+        },
+        {
+          "text": "matrice",
+          "start": 3.876,
+          "end": 4.236
+        },
+        {
+          "text": "dei",
+          "start": 4.276,
+          "end": 4.396
+        },
+        {
+          "text": "costi:",
+          "start": 4.436,
+          "end": 4.776
+        }
+      ]
+    },
+    {
+      "start": 5.536,
+      "end": 9.056,
+      "text": "mancare un positivo costa cento, un falso allarme costa uno,",
+      "words": [
+        {
+          "text": "mancare",
+          "start": 5.536,
+          "end": 5.876
+        },
+        {
+          "text": "un",
+          "start": 5.916,
+          "end": 5.976
+        },
+        {
+          "text": "positivo",
+          "start": 6.016,
+          "end": 6.436
+        },
+        {
+          "text": "costa",
+          "start": 6.496,
+          "end": 6.776
+        },
+        {
+          "text": "cento,",
+          "start": 6.896,
+          "end": 7.316
+        },
+        {
+          "text": "un",
+          "start": 7.836,
+          "end": 7.916
+        },
+        {
+          "text": "falso",
+          "start": 7.936,
+          "end": 8.176
+        },
+        {
+          "text": "allarme",
+          "start": 8.216,
+          "end": 8.556
+        },
+        {
+          "text": "costa",
+          "start": 8.576,
+          "end": 8.816
+        },
+        {
+          "text": "uno,",
+          "start": 8.916,
+          "end": 9.056
+        }
+      ]
+    },
+    {
+      "start": 9.556,
+      "end": 12.576,
+      "text": "e trovarne uno giusto porta addirittura un guadagno, meno uno.",
+      "words": [
+        {
+          "text": "e",
+          "start": 9.556,
+          "end": 9.596
+        },
+        {
+          "text": "trovarne",
+          "start": 9.676,
+          "end": 10.076
+        },
+        {
+          "text": "uno",
+          "start": 10.116,
+          "end": 10.236
+        },
+        {
+          "text": "giusto",
+          "start": 10.336,
+          "end": 10.676
+        },
+        {
+          "text": "porta",
+          "start": 10.756,
+          "end": 10.956
+        },
+        {
+          "text": "addirittura",
+          "start": 10.976,
+          "end": 11.356
+        },
+        {
+          "text": "un",
+          "start": 11.396,
+          "end": 11.456
+        },
+        {
+          "text": "guadagno,",
+          "start": 11.476,
+          "end": 11.956
+        },
+        {
+          "text": "meno",
+          "start": 12.136,
+          "end": 12.336
+        },
+        {
+          "text": "uno.",
+          "start": 12.416,
+          "end": 12.576
+        }
+      ]
+    },
+    {
+      "start": 13.657,
+      "end": 16.037,
+      "text": "Il primo modello ha l'ottanta per cento di accuratezza.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 13.657,
+          "end": 13.737
+        },
+        {
+          "text": "primo",
+          "start": 13.777,
+          "end": 13.957
+        },
+        {
+          "text": "modello",
+          "start": 14.017,
+          "end": 14.317
+        },
+        {
+          "text": "ha",
+          "start": 14.317,
+          "end": 14.357
+        },
+        {
+          "text": "l'ottanta",
+          "start": 14.417,
+          "end": 14.897
+        },
+        {
+          "text": "per",
+          "start": 14.937,
+          "end": 15.057
+        },
+        {
+          "text": "cento",
+          "start": 15.077,
+          "end": 15.317
+        },
+        {
+          "text": "di",
+          "start": 15.357,
+          "end": 15.397
+        },
+        {
+          "text": "accuratezza.",
+          "start": 15.437,
+          "end": 16.037
+        }
+      ]
+    },
+    {
+      "start": 16.677,
+      "end": 20.237,
+      "text": "Moltiplichi cella per cella e sommi: tremilanovecentodieci.",
+      "words": [
+        {
+          "text": "Moltiplichi",
+          "start": 16.677,
+          "end": 17.217
+        },
+        {
+          "text": "cella",
+          "start": 17.377,
+          "end": 17.637
+        },
+        {
+          "text": "per",
+          "start": 17.677,
+          "end": 17.817
+        },
+        {
+          "text": "cella",
+          "start": 17.877,
+          "end": 18.177
+        },
+        {
+          "text": "e",
+          "start": 18.357,
+          "end": 18.397
+        },
+        {
+          "text": "sommi:",
+          "start": 18.497,
+          "end": 18.777
+        },
+        {
+          "text": "tremilanovecentodieci.",
+          "start": 19.197,
+          "end": 20.237
+        }
+      ]
+    },
+    {
+      "start": 21.377,
+      "end": 22.797,
+      "text": "Il secondo ha il novanta per cento.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 21.377,
+          "end": 21.457
+        },
+        {
+          "text": "secondo",
+          "start": 21.497,
+          "end": 21.757
+        },
+        {
+          "text": "ha",
+          "start": 21.777,
+          "end": 21.817
+        },
+        {
+          "text": "il",
+          "start": 21.857,
+          "end": 21.917
+        },
+        {
+          "text": "novanta",
+          "start": 21.937,
+          "end": 22.317
+        },
+        {
+          "text": "per",
+          "start": 22.357,
+          "end": 22.457
+        },
+        {
+          "text": "cento.",
+          "start": 22.497,
+          "end": 22.797
+        }
+      ]
+    },
+    {
+      "start": 23.357,
+      "end": 25.837,
+      "text": "Costo: quattromiladuecentocinquantacinque.",
+      "words": [
+        {
+          "text": "Costo:",
+          "start": 23.357,
+          "end": 23.697
+        },
+        {
+          "text": "quattromiladuecentocinquantacinque.",
+          "start": 24.137,
+          "end": 25.837
+        }
+      ]
+    },
+    {
+      "start": 26.617,
+      "end": 28.038,
+      "text": "Il più accurato è il peggiore.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 26.617,
+          "end": 26.717
+        },
+        {
+          "text": "più",
+          "start": 26.777,
+          "end": 26.878
+        },
+        {
+          "text": "accurato",
+          "start": 26.918,
+          "end": 27.338
+        },
+        {
+          "text": "è",
+          "start": 27.398,
+          "end": 27.438
+        },
+        {
+          "text": "il",
+          "start": 27.458,
+          "end": 27.518
+        },
+        {
+          "text": "peggiore.",
+          "start": 27.618,
+          "end": 28.038
+        }
+      ]
+    },
+    {
+      "start": 28.738,
+      "end": 31.938,
+      "text": "Cinque malati in più persi contano più di tutto il resto.",
+      "words": [
+        {
+          "text": "Cinque",
+          "start": 28.738,
+          "end": 29.098
+        },
+        {
+          "text": "malati",
+          "start": 29.138,
+          "end": 29.418
+        },
+        {
+          "text": "in",
+          "start": 29.478,
+          "end": 29.518
+        },
+        {
+          "text": "più",
+          "start": 29.578,
+          "end": 29.678
+        },
+        {
+          "text": "persi",
+          "start": 29.718,
+          "end": 30.138
+        },
+        {
+          "text": "contano",
+          "start": 30.438,
+          "end": 30.758
+        },
+        {
+          "text": "più",
+          "start": 30.898,
+          "end": 31.058
+        },
+        {
+          "text": "di",
+          "start": 31.118,
+          "end": 31.198
+        },
+        {
+          "text": "tutto",
+          "start": 31.258,
+          "end": 31.478
+        },
+        {
+          "text": "il",
+          "start": 31.518,
+          "end": 31.578
+        },
+        {
+          "text": "resto.",
+          "start": 31.618,
+          "end": 31.938
+        }
+      ]
+    },
+    {
+      "start": 32.698,
+      "end": 37.458,
+      "text": "Quindi, prima di scegliere una misura, chiediti quanto ti costa ogni tipo di sbaglio.",
+      "words": [
+        {
+          "text": "Quindi,",
+          "start": 32.698,
+          "end": 32.938
+        },
+        {
+          "text": "prima",
+          "start": 33.118,
+          "end": 33.358
+        },
+        {
+          "text": "di",
+          "start": 33.418,
+          "end": 33.478
+        },
+        {
+          "text": "scegliere",
+          "start": 33.558,
+          "end": 33.918
+        },
+        {
+          "text": "una",
+          "start": 33.958,
+          "end": 34.058
+        },
+        {
+          "text": "misura,",
+          "start": 34.098,
+          "end": 34.518
+        },
+        {
+          "text": "chiediti",
+          "start": 35.018,
+          "end": 35.418
+        },
+        {
+          "text": "quanto",
+          "start": 35.518,
+          "end": 35.858
+        },
+        {
+          "text": "ti",
+          "start": 35.918,
+          "end": 35.998
+        },
+        {
+          "text": "costa",
+          "start": 36.098,
+          "end": 36.458
+        },
+        {
+          "text": "ogni",
+          "start": 36.518,
+          "end": 36.698
+        },
+        {
+          "text": "tipo",
+          "start": 36.758,
+          "end": 36.958
+        },
+        {
+          "text": "di",
+          "start": 36.998,
+          "end": 37.058
+        },
+        {
+          "text": "sbaglio.",
+          "start": 37.098,
+          "end": 37.458
+        }
+      ]
+    }
+  ]
+}

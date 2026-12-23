@@ -1,0 +1,844 @@
+{
+  "duration": 48.696,
+  "segments": [
+    {
+      "start": 1.109,
+      "end": 3.429,
+      "text": "Un outlier è un oggetto molto diverso dagli altri.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 1.109,
+          "end": 1.189
+        },
+        {
+          "text": "outlier",
+          "start": 1.209,
+          "end": 1.709
+        },
+        {
+          "text": "è",
+          "start": 1.909,
+          "end": 1.949
+        },
+        {
+          "text": "un",
+          "start": 1.969,
+          "end": 2.029
+        },
+        {
+          "text": "oggetto",
+          "start": 2.049,
+          "end": 2.349
+        },
+        {
+          "text": "molto",
+          "start": 2.409,
+          "end": 2.649
+        },
+        {
+          "text": "diverso",
+          "start": 2.669,
+          "end": 2.949
+        },
+        {
+          "text": "dagli",
+          "start": 2.989,
+          "end": 3.149
+        },
+        {
+          "text": "altri.",
+          "start": 3.189,
+          "end": 3.429
+        }
+      ]
+    },
+    {
+      "start": 4.19,
+      "end": 5.49,
+      "text": "Che farne dipende dalla domanda.",
+      "words": [
+        {
+          "text": "Che",
+          "start": 4.19,
+          "end": 4.27
+        },
+        {
+          "text": "farne",
+          "start": 4.31,
+          "end": 4.57
+        },
+        {
+          "text": "dipende",
+          "start": 4.63,
+          "end": 4.93
+        },
+        {
+          "text": "dalla",
+          "start": 4.97,
+          "end": 5.13
+        },
+        {
+          "text": "domanda.",
+          "start": 5.15,
+          "end": 5.49
+        }
+      ]
+    },
+    {
+      "start": 5.95,
+      "end": 8.49,
+      "text": "Se è una virgola fuori posto, è rumore, e lo togli.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 5.95,
+          "end": 6.03
+        },
+        {
+          "text": "è",
+          "start": 6.15,
+          "end": 6.19
+        },
+        {
+          "text": "una",
+          "start": 6.23,
+          "end": 6.31
+        },
+        {
+          "text": "virgola",
+          "start": 6.35,
+          "end": 6.63
+        },
+        {
+          "text": "fuori",
+          "start": 6.67,
+          "end": 6.85
+        },
+        {
+          "text": "posto,",
+          "start": 6.89,
+          "end": 7.21
+        },
+        {
+          "text": "è",
+          "start": 7.35,
+          "end": 7.39
+        },
+        {
+          "text": "rumore,",
+          "start": 7.43,
+          "end": 7.81
+        },
+        {
+          "text": "e",
+          "start": 8.03,
+          "end": 8.07
+        },
+        {
+          "text": "lo",
+          "start": 8.09,
+          "end": 8.15
+        },
+        {
+          "text": "togli.",
+          "start": 8.19,
+          "end": 8.49
+        }
+      ]
+    },
+    {
+      "start": 9.11,
+      "end": 13.211,
+      "text": "A volte conviene toglierlo anche se è vero, perché un solo valore enorme rovina la",
+      "words": [
+        {
+          "text": "A",
+          "start": 9.11,
+          "end": 9.15
+        },
+        {
+          "text": "volte",
+          "start": 9.15,
+          "end": 9.33
+        },
+        {
+          "text": "conviene",
+          "start": 9.41,
+          "end": 9.71
+        },
+        {
+          "text": "toglierlo",
+          "start": 9.77,
+          "end": 10.151
+        },
+        {
+          "text": "anche",
+          "start": 10.231,
+          "end": 10.411
+        },
+        {
+          "text": "se",
+          "start": 10.451,
+          "end": 10.511
+        },
+        {
+          "text": "è",
+          "start": 10.551,
+          "end": 10.591
+        },
+        {
+          "text": "vero,",
+          "start": 10.611,
+          "end": 10.831
+        },
+        {
+          "text": "perché",
+          "start": 10.911,
+          "end": 11.131
+        },
+        {
+          "text": "un",
+          "start": 11.551,
+          "end": 11.631
+        },
+        {
+          "text": "solo",
+          "start": 11.671,
+          "end": 11.871
+        },
+        {
+          "text": "valore",
+          "start": 11.891,
+          "end": 12.151
+        },
+        {
+          "text": "enorme",
+          "start": 12.191,
+          "end": 12.631
+        },
+        {
+          "text": "rovina",
+          "start": 12.851,
+          "end": 13.111
+        },
+        {
+          "text": "la",
+          "start": 13.171,
+          "end": 13.211
+        }
+      ]
+    },
+    {
+      "start": 13.251,
+      "end": 13.511,
+      "text": "media.",
+      "words": [
+        {
+          "text": "media.",
+          "start": 13.251,
+          "end": 13.511
+        }
+      ]
+    },
+    {
+      "start": 14.171,
+      "end": 15.931,
+      "text": "Ma se cerchi frodi con la carta di credito,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 14.171,
+          "end": 14.231
+        },
+        {
+          "text": "se",
+          "start": 14.351,
+          "end": 14.411
+        },
+        {
+          "text": "cerchi",
+          "start": 14.471,
+          "end": 14.711
+        },
+        {
+          "text": "frodi",
+          "start": 14.751,
+          "end": 14.971
+        },
+        {
+          "text": "con",
+          "start": 15.011,
+          "end": 15.091
+        },
+        {
+          "text": "la",
+          "start": 15.131,
+          "end": 15.171
+        },
+        {
+          "text": "carta",
+          "start": 15.191,
+          "end": 15.411
+        },
+        {
+          "text": "di",
+          "start": 15.451,
+          "end": 15.491
+        },
+        {
+          "text": "credito,",
+          "start": 15.531,
+          "end": 15.931
+        }
+      ]
+    },
+    {
+      "start": 16.271,
+      "end": 18.172,
+      "text": "l'outlier è il motivo per cui lavori.",
+      "words": [
+        {
+          "text": "l'outlier",
+          "start": 16.271,
+          "end": 16.812
+        },
+        {
+          "text": "è",
+          "start": 16.952,
+          "end": 16.992
+        },
+        {
+          "text": "il",
+          "start": 17.052,
+          "end": 17.132
+        },
+        {
+          "text": "motivo",
+          "start": 17.232,
+          "end": 17.572
+        },
+        {
+          "text": "per",
+          "start": 17.632,
+          "end": 17.732
+        },
+        {
+          "text": "cui",
+          "start": 17.752,
+          "end": 17.872
+        },
+        {
+          "text": "lavori.",
+          "start": 17.892,
+          "end": 18.172
+        }
+      ]
+    },
+    {
+      "start": 19.152,
+      "end": 21.452,
+      "text": "Si trovano con la frequenza, con il box plot,",
+      "words": [
+        {
+          "text": "Si",
+          "start": 19.152,
+          "end": 19.212
+        },
+        {
+          "text": "trovano",
+          "start": 19.252,
+          "end": 19.552
+        },
+        {
+          "text": "con",
+          "start": 19.672,
+          "end": 19.772
+        },
+        {
+          "text": "la",
+          "start": 19.812,
+          "end": 19.872
+        },
+        {
+          "text": "frequenza,",
+          "start": 19.892,
+          "end": 20.412
+        },
+        {
+          "text": "con",
+          "start": 20.712,
+          "end": 20.812
+        },
+        {
+          "text": "il",
+          "start": 20.852,
+          "end": 20.912
+        },
+        {
+          "text": "box",
+          "start": 20.932,
+          "end": 21.072
+        },
+        {
+          "text": "plot,",
+          "start": 21.152,
+          "end": 21.452
+        }
+      ]
+    },
+    {
+      "start": 21.712,
+      "end": 23.392,
+      "text": "con gli scatter, con la PCA,",
+      "words": [
+        {
+          "text": "con",
+          "start": 21.712,
+          "end": 21.792
+        },
+        {
+          "text": "gli",
+          "start": 21.792,
+          "end": 21.892
+        },
+        {
+          "text": "scatter,",
+          "start": 21.932,
+          "end": 22.412
+        },
+        {
+          "text": "con",
+          "start": 22.812,
+          "end": 22.892
+        },
+        {
+          "text": "la",
+          "start": 22.932,
+          "end": 22.992
+        },
+        {
+          "text": "PCA,",
+          "start": 23.032,
+          "end": 23.392
+        }
+      ]
+    },
+    {
+      "start": 24.033,
+      "end": 25.613,
+      "text": "o guardando chi resta fuori dai cluster.",
+      "words": [
+        {
+          "text": "o",
+          "start": 24.033,
+          "end": 24.073
+        },
+        {
+          "text": "guardando",
+          "start": 24.113,
+          "end": 24.433
+        },
+        {
+          "text": "chi",
+          "start": 24.473,
+          "end": 24.553
+        },
+        {
+          "text": "resta",
+          "start": 24.593,
+          "end": 24.793
+        },
+        {
+          "text": "fuori",
+          "start": 24.833,
+          "end": 25.013
+        },
+        {
+          "text": "dai",
+          "start": 25.033,
+          "end": 25.153
+        },
+        {
+          "text": "cluster.",
+          "start": 25.173,
+          "end": 25.613
+        }
+      ]
+    },
+    {
+      "start": 26.613,
+      "end": 27.953,
+      "text": "E poi i valori mancanti.",
+      "words": [
+        {
+          "text": "E",
+          "start": 26.613,
+          "end": 26.653
+        },
+        {
+          "text": "poi",
+          "start": 26.713,
+          "end": 26.873
+        },
+        {
+          "text": "i",
+          "start": 27.033,
+          "end": 27.073
+        },
+        {
+          "text": "valori",
+          "start": 27.113,
+          "end": 27.373
+        },
+        {
+          "text": "mancanti.",
+          "start": 27.413,
+          "end": 27.953
+        }
+      ]
+    },
+    {
+      "start": 28.833,
+      "end": 31.214,
+      "text": "Qualcuno non ha risposto, un sensore si è rotto,",
+      "words": [
+        {
+          "text": "Qualcuno",
+          "start": 28.833,
+          "end": 29.193
+        },
+        {
+          "text": "non",
+          "start": 29.253,
+          "end": 29.353
+        },
+        {
+          "text": "ha",
+          "start": 29.373,
+          "end": 29.433
+        },
+        {
+          "text": "risposto,",
+          "start": 29.453,
+          "end": 29.953
+        },
+        {
+          "text": "un",
+          "start": 30.153,
+          "end": 30.234
+        },
+        {
+          "text": "sensore",
+          "start": 30.274,
+          "end": 30.614
+        },
+        {
+          "text": "si",
+          "start": 30.674,
+          "end": 30.714
+        },
+        {
+          "text": "è",
+          "start": 30.754,
+          "end": 30.794
+        },
+        {
+          "text": "rotto,",
+          "start": 30.874,
+          "end": 31.214
+        }
+      ]
+    },
+    {
+      "start": 31.754,
+      "end": 35.014,
+      "text": "o la domanda non aveva senso: il reddito annuo di un bambino.",
+      "words": [
+        {
+          "text": "o",
+          "start": 31.754,
+          "end": 31.794
+        },
+        {
+          "text": "la",
+          "start": 31.814,
+          "end": 31.874
+        },
+        {
+          "text": "domanda",
+          "start": 31.894,
+          "end": 32.174
+        },
+        {
+          "text": "non",
+          "start": 32.214,
+          "end": 32.334
+        },
+        {
+          "text": "aveva",
+          "start": 32.354,
+          "end": 32.554
+        },
+        {
+          "text": "senso:",
+          "start": 32.614,
+          "end": 32.974
+        },
+        {
+          "text": "il",
+          "start": 33.334,
+          "end": 33.434
+        },
+        {
+          "text": "reddito",
+          "start": 33.634,
+          "end": 33.994
+        },
+        {
+          "text": "annuo",
+          "start": 34.094,
+          "end": 34.394
+        },
+        {
+          "text": "di",
+          "start": 34.454,
+          "end": 34.514
+        },
+        {
+          "text": "un",
+          "start": 34.554,
+          "end": 34.614
+        },
+        {
+          "text": "bambino.",
+          "start": 34.634,
+          "end": 35.014
+        }
+      ]
+    },
+    {
+      "start": 36.054,
+      "end": 38.475,
+      "text": "Il guaio è che spesso non si presentano come mancanti.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 36.054,
+          "end": 36.114
+        },
+        {
+          "text": "guaio",
+          "start": 36.154,
+          "end": 36.374
+        },
+        {
+          "text": "è",
+          "start": 36.414,
+          "end": 36.454
+        },
+        {
+          "text": "che",
+          "start": 36.474,
+          "end": 36.554
+        },
+        {
+          "text": "spesso",
+          "start": 36.594,
+          "end": 36.875
+        },
+        {
+          "text": "non",
+          "start": 36.935,
+          "end": 37.055
+        },
+        {
+          "text": "si",
+          "start": 37.115,
+          "end": 37.195
+        },
+        {
+          "text": "presentano",
+          "start": 37.235,
+          "end": 37.775
+        },
+        {
+          "text": "come",
+          "start": 37.815,
+          "end": 37.955
+        },
+        {
+          "text": "mancanti.",
+          "start": 37.995,
+          "end": 38.475
+        }
+      ]
+    },
+    {
+      "start": 39.375,
+      "end": 41.755,
+      "text": "Nelle slide c'è un sensore del vento pieno di zeri.",
+      "words": [
+        {
+          "text": "Nelle",
+          "start": 39.375,
+          "end": 39.555
+        },
+        {
+          "text": "slide",
+          "start": 39.595,
+          "end": 39.955
+        },
+        {
+          "text": "c'è",
+          "start": 40.055,
+          "end": 40.135
+        },
+        {
+          "text": "un",
+          "start": 40.175,
+          "end": 40.255
+        },
+        {
+          "text": "sensore",
+          "start": 40.295,
+          "end": 40.675
+        },
+        {
+          "text": "del",
+          "start": 40.695,
+          "end": 40.795
+        },
+        {
+          "text": "vento",
+          "start": 40.835,
+          "end": 41.055
+        },
+        {
+          "text": "pieno",
+          "start": 41.095,
+          "end": 41.295
+        },
+        {
+          "text": "di",
+          "start": 41.335,
+          "end": 41.395
+        },
+        {
+          "text": "zeri.",
+          "start": 41.495,
+          "end": 41.755
+        }
+      ]
+    },
+    {
+      "start": 42.355,
+      "end": 45.076,
+      "text": "Non era calma piatta: era il sensore bloccato.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 42.355,
+          "end": 42.475
+        },
+        {
+          "text": "era",
+          "start": 42.515,
+          "end": 42.655
+        },
+        {
+          "text": "calma",
+          "start": 42.715,
+          "end": 42.975
+        },
+        {
+          "text": "piatta:",
+          "start": 43.015,
+          "end": 43.415
+        },
+        {
+          "text": "era",
+          "start": 43.736,
+          "end": 43.876
+        },
+        {
+          "text": "il",
+          "start": 43.916,
+          "end": 43.976
+        },
+        {
+          "text": "sensore",
+          "start": 44.056,
+          "end": 44.516
+        },
+        {
+          "text": "bloccato.",
+          "start": 44.556,
+          "end": 45.076
+        }
+      ]
+    },
+    {
+      "start": 45.776,
+      "end": 48.196,
+      "text": "Se calcoli la media con quegli zeri, il vento sembra sparire.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 45.776,
+          "end": 45.836
+        },
+        {
+          "text": "calcoli",
+          "start": 45.896,
+          "end": 46.176
+        },
+        {
+          "text": "la",
+          "start": 46.236,
+          "end": 46.276
+        },
+        {
+          "text": "media",
+          "start": 46.316,
+          "end": 46.496
+        },
+        {
+          "text": "con",
+          "start": 46.536,
+          "end": 46.656
+        },
+        {
+          "text": "quegli",
+          "start": 46.696,
+          "end": 46.936
+        },
+        {
+          "text": "zeri,",
+          "start": 47.036,
+          "end": 47.296
+        },
+        {
+          "text": "il",
+          "start": 47.316,
+          "end": 47.356
+        },
+        {
+          "text": "vento",
+          "start": 47.396,
+          "end": 47.596
+        },
+        {
+          "text": "sembra",
+          "start": 47.636,
+          "end": 47.856
+        },
+        {
+          "text": "sparire.",
+          "start": 47.876,
+          "end": 48.196
+        }
+      ]
+    }
+  ]
+}

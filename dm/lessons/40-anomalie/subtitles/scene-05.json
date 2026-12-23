@@ -1,0 +1,487 @@
+{
+  "duration": 33.388,
+  "segments": [
+    {
+      "start": 0.465,
+      "end": 1.425,
+      "text": "Mettiamo tutto in fila.",
+      "words": [
+        {
+          "text": "Mettiamo",
+          "start": 0.465,
+          "end": 0.785
+        },
+        {
+          "text": "tutto",
+          "start": 0.865,
+          "end": 1.065
+        },
+        {
+          "text": "in",
+          "start": 1.105,
+          "end": 1.165
+        },
+        {
+          "text": "fila.",
+          "start": 1.185,
+          "end": 1.425
+        }
+      ]
+    },
+    {
+      "start": 2.025,
+      "end": 2.985,
+      "text": "I tre che abbiamo visto.",
+      "words": [
+        {
+          "text": "I",
+          "start": 2.025,
+          "end": 2.065
+        },
+        {
+          "text": "tre",
+          "start": 2.105,
+          "end": 2.245
+        },
+        {
+          "text": "che",
+          "start": 2.325,
+          "end": 2.405
+        },
+        {
+          "text": "abbiamo",
+          "start": 2.445,
+          "end": 2.665
+        },
+        {
+          "text": "visto.",
+          "start": 2.725,
+          "end": 2.985
+        }
+      ]
+    },
+    {
+      "start": 3.905,
+      "end": 6.585,
+      "text": "Poi c'è il clustering: chi è lontano da ogni centro,",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 3.905,
+          "end": 4.045
+        },
+        {
+          "text": "c'è",
+          "start": 4.065,
+          "end": 4.145
+        },
+        {
+          "text": "il",
+          "start": 4.185,
+          "end": 4.245
+        },
+        {
+          "text": "clustering:",
+          "start": 4.285,
+          "end": 4.785
+        },
+        {
+          "text": "chi",
+          "start": 5.185,
+          "end": 5.245
+        },
+        {
+          "text": "è",
+          "start": 5.305,
+          "end": 5.345
+        },
+        {
+          "text": "lontano",
+          "start": 5.385,
+          "end": 5.765
+        },
+        {
+          "text": "da",
+          "start": 5.805,
+          "end": 5.865
+        },
+        {
+          "text": "ogni",
+          "start": 5.925,
+          "end": 6.085
+        },
+        {
+          "text": "centro,",
+          "start": 6.125,
+          "end": 6.585
+        }
+      ]
+    },
+    {
+      "start": 6.785,
+      "end": 8.706,
+      "text": "o chi DBSCAN chiama rumore.",
+      "words": [
+        {
+          "text": "o",
+          "start": 6.785,
+          "end": 6.825
+        },
+        {
+          "text": "chi",
+          "start": 7.165,
+          "end": 7.305
+        },
+        {
+          "text": "DBSCAN",
+          "start": 7.465,
+          "end": 8.046
+        },
+        {
+          "text": "chiama",
+          "start": 8.106,
+          "end": 8.326
+        },
+        {
+          "text": "rumore.",
+          "start": 8.366,
+          "end": 8.706
+        }
+      ]
+    },
+    {
+      "start": 9.626,
+      "end": 14.186,
+      "text": "Comodo, ma attento: tante anomalie simili fra loro formano un cluster,",
+      "words": [
+        {
+          "text": "Comodo,",
+          "start": 9.626,
+          "end": 9.966
+        },
+        {
+          "text": "ma",
+          "start": 10.286,
+          "end": 10.346
+        },
+        {
+          "text": "attento:",
+          "start": 10.686,
+          "end": 11.126
+        },
+        {
+          "text": "tante",
+          "start": 11.586,
+          "end": 11.826
+        },
+        {
+          "text": "anomalie",
+          "start": 11.866,
+          "end": 12.246
+        },
+        {
+          "text": "simili",
+          "start": 12.326,
+          "end": 12.646
+        },
+        {
+          "text": "fra",
+          "start": 12.686,
+          "end": 12.806
+        },
+        {
+          "text": "loro",
+          "start": 12.886,
+          "end": 13.126
+        },
+        {
+          "text": "formano",
+          "start": 13.346,
+          "end": 13.646
+        },
+        {
+          "text": "un",
+          "start": 13.666,
+          "end": 13.726
+        },
+        {
+          "text": "cluster,",
+          "start": 13.746,
+          "end": 14.186
+        }
+      ]
+    },
+    {
+      "start": 14.666,
+      "end": 15.666,
+      "text": "e sembrano normali.",
+      "words": [
+        {
+          "text": "e",
+          "start": 14.666,
+          "end": 14.706
+        },
+        {
+          "text": "sembrano",
+          "start": 14.866,
+          "end": 15.226
+        },
+        {
+          "text": "normali.",
+          "start": 15.286,
+          "end": 15.666
+        }
+      ]
+    },
+    {
+      "start": 16.526,
+      "end": 20.247,
+      "text": "E se hai le etichette, è una classificazione con una classe rarissima:",
+      "words": [
+        {
+          "text": "E",
+          "start": 16.526,
+          "end": 16.566
+        },
+        {
+          "text": "se",
+          "start": 16.646,
+          "end": 16.706
+        },
+        {
+          "text": "hai",
+          "start": 16.746,
+          "end": 16.846
+        },
+        {
+          "text": "le",
+          "start": 16.866,
+          "end": 16.926
+        },
+        {
+          "text": "etichette,",
+          "start": 16.946,
+          "end": 17.406
+        },
+        {
+          "text": "è",
+          "start": 17.786,
+          "end": 17.826
+        },
+        {
+          "text": "una",
+          "start": 17.906,
+          "end": 18.006
+        },
+        {
+          "text": "classificazione",
+          "start": 18.046,
+          "end": 18.786
+        },
+        {
+          "text": "con",
+          "start": 18.846,
+          "end": 18.946
+        },
+        {
+          "text": "una",
+          "start": 18.966,
+          "end": 19.086
+        },
+        {
+          "text": "classe",
+          "start": 19.126,
+          "end": 19.467
+        },
+        {
+          "text": "rarissima:",
+          "start": 19.687,
+          "end": 20.247
+        }
+      ]
+    },
+    {
+      "start": 20.827,
+      "end": 23.847,
+      "text": "tutto quello che abbiamo detto sulle classi sbilanciate torna utile.",
+      "words": [
+        {
+          "text": "tutto",
+          "start": 20.827,
+          "end": 21.107
+        },
+        {
+          "text": "quello",
+          "start": 21.147,
+          "end": 21.347
+        },
+        {
+          "text": "che",
+          "start": 21.387,
+          "end": 21.447
+        },
+        {
+          "text": "abbiamo",
+          "start": 21.467,
+          "end": 21.707
+        },
+        {
+          "text": "detto",
+          "start": 21.747,
+          "end": 21.947
+        },
+        {
+          "text": "sulle",
+          "start": 21.987,
+          "end": 22.147
+        },
+        {
+          "text": "classi",
+          "start": 22.167,
+          "end": 22.427
+        },
+        {
+          "text": "sbilanciate",
+          "start": 22.467,
+          "end": 23.047
+        },
+        {
+          "text": "torna",
+          "start": 23.247,
+          "end": 23.507
+        },
+        {
+          "text": "utile.",
+          "start": 23.567,
+          "end": 23.847
+        }
+      ]
+    },
+    {
+      "start": 25.247,
+      "end": 27.507,
+      "text": "Non esiste il metodo giusto in generale.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 25.247,
+          "end": 25.387
+        },
+        {
+          "text": "esiste",
+          "start": 25.427,
+          "end": 25.807
+        },
+        {
+          "text": "il",
+          "start": 26.047,
+          "end": 26.127
+        },
+        {
+          "text": "metodo",
+          "start": 26.167,
+          "end": 26.487
+        },
+        {
+          "text": "giusto",
+          "start": 26.547,
+          "end": 26.847
+        },
+        {
+          "text": "in",
+          "start": 26.927,
+          "end": 27.007
+        },
+        {
+          "text": "generale.",
+          "start": 27.047,
+          "end": 27.507
+        }
+      ]
+    },
+    {
+      "start": 28.207,
+      "end": 31.328,
+      "text": "Metodi diversi hanno idee diverse di che cosa è strano,",
+      "words": [
+        {
+          "text": "Metodi",
+          "start": 28.207,
+          "end": 28.527
+        },
+        {
+          "text": "diversi",
+          "start": 28.587,
+          "end": 29.007
+        },
+        {
+          "text": "hanno",
+          "start": 29.147,
+          "end": 29.327
+        },
+        {
+          "text": "idee",
+          "start": 29.387,
+          "end": 29.587
+        },
+        {
+          "text": "diverse",
+          "start": 29.647,
+          "end": 30.147
+        },
+        {
+          "text": "di",
+          "start": 30.207,
+          "end": 30.287
+        },
+        {
+          "text": "che",
+          "start": 30.387,
+          "end": 30.467
+        },
+        {
+          "text": "cosa",
+          "start": 30.587,
+          "end": 30.828
+        },
+        {
+          "text": "è",
+          "start": 30.868,
+          "end": 30.908
+        },
+        {
+          "text": "strano,",
+          "start": 30.928,
+          "end": 31.328
+        }
+      ]
+    },
+    {
+      "start": 31.788,
+      "end": 32.888,
+      "text": "e danno risposte diverse.",
+      "words": [
+        {
+          "text": "e",
+          "start": 31.788,
+          "end": 31.828
+        },
+        {
+          "text": "danno",
+          "start": 31.868,
+          "end": 32.068
+        },
+        {
+          "text": "risposte",
+          "start": 32.108,
+          "end": 32.448
+        },
+        {
+          "text": "diverse.",
+          "start": 32.488,
+          "end": 32.888
+        }
+      ]
+    }
+  ]
+}

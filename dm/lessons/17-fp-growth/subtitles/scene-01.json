@@ -1,0 +1,638 @@
+{
+  "duration": 39.063,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.2,
+      "text": "Molti scontrini cominciano allo stesso modo.",
+      "words": [
+        {
+          "text": "Molti",
+          "start": 0.04,
+          "end": 0.28
+        },
+        {
+          "text": "scontrini",
+          "start": 0.34,
+          "end": 0.86
+        },
+        {
+          "text": "cominciano",
+          "start": 1.0,
+          "end": 1.46
+        },
+        {
+          "text": "allo",
+          "start": 1.5,
+          "end": 1.62
+        },
+        {
+          "text": "stesso",
+          "start": 1.64,
+          "end": 1.9
+        },
+        {
+          "text": "modo.",
+          "start": 1.96,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "start": 2.84,
+      "end": 4.26,
+      "text": "Perché scriverli ogni volta da capo?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 2.84,
+          "end": 3.06
+        },
+        {
+          "text": "scriverli",
+          "start": 3.12,
+          "end": 3.5
+        },
+        {
+          "text": "ogni",
+          "start": 3.52,
+          "end": 3.66
+        },
+        {
+          "text": "volta",
+          "start": 3.68,
+          "end": 3.86
+        },
+        {
+          "text": "da",
+          "start": 3.9,
+          "end": 3.96
+        },
+        {
+          "text": "capo?",
+          "start": 4.02,
+          "end": 4.26
+        }
+      ]
+    },
+    {
+      "start": 5.42,
+      "end": 8.181,
+      "text": "Dieci transazioni, con gli item in ordine alfabetico.",
+      "words": [
+        {
+          "text": "Dieci",
+          "start": 5.42,
+          "end": 5.66
+        },
+        {
+          "text": "transazioni,",
+          "start": 5.72,
+          "end": 6.381
+        },
+        {
+          "text": "con",
+          "start": 6.761,
+          "end": 6.861
+        },
+        {
+          "text": "gli",
+          "start": 6.861,
+          "end": 6.961
+        },
+        {
+          "text": "item",
+          "start": 7.061,
+          "end": 7.241
+        },
+        {
+          "text": "in",
+          "start": 7.281,
+          "end": 7.341
+        },
+        {
+          "text": "ordine",
+          "start": 7.381,
+          "end": 7.601
+        },
+        {
+          "text": "alfabetico.",
+          "start": 7.641,
+          "end": 8.181
+        }
+      ]
+    },
+    {
+      "start": 8.921,
+      "end": 11.501,
+      "text": "Le inserisci una alla volta in un albero di prefissi.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 8.921,
+          "end": 8.981
+        },
+        {
+          "text": "inserisci",
+          "start": 9.021,
+          "end": 9.461
+        },
+        {
+          "text": "una",
+          "start": 9.641,
+          "end": 9.761
+        },
+        {
+          "text": "alla",
+          "start": 9.801,
+          "end": 9.941
+        },
+        {
+          "text": "volta",
+          "start": 9.961,
+          "end": 10.261
+        },
+        {
+          "text": "in",
+          "start": 10.441,
+          "end": 10.521
+        },
+        {
+          "text": "un",
+          "start": 10.541,
+          "end": 10.601
+        },
+        {
+          "text": "albero",
+          "start": 10.641,
+          "end": 10.901
+        },
+        {
+          "text": "di",
+          "start": 10.921,
+          "end": 10.981
+        },
+        {
+          "text": "prefissi.",
+          "start": 11.021,
+          "end": 11.501
+        }
+      ]
+    },
+    {
+      "start": 12.361,
+      "end": 13.661,
+      "text": "A B crea due nodi.",
+      "words": [
+        {
+          "text": "A",
+          "start": 12.361,
+          "end": 12.401
+        },
+        {
+          "text": "B",
+          "start": 12.541,
+          "end": 12.581
+        },
+        {
+          "text": "crea",
+          "start": 13.021,
+          "end": 13.241
+        },
+        {
+          "text": "due",
+          "start": 13.281,
+          "end": 13.401
+        },
+        {
+          "text": "nodi.",
+          "start": 13.441,
+          "end": 13.661
+        }
+      ]
+    },
+    {
+      "start": 14.601,
+      "end": 17.281,
+      "text": "A C D E riusa il nodo A, che passa a due,",
+      "words": [
+        {
+          "text": "A",
+          "start": 14.601,
+          "end": 14.641
+        },
+        {
+          "text": "C",
+          "start": 14.741,
+          "end": 14.781
+        },
+        {
+          "text": "D",
+          "start": 14.941,
+          "end": 14.981
+        },
+        {
+          "text": "E",
+          "start": 15.121,
+          "end": 15.161
+        },
+        {
+          "text": "riusa",
+          "start": 15.661,
+          "end": 15.961
+        },
+        {
+          "text": "il",
+          "start": 15.981,
+          "end": 16.041
+        },
+        {
+          "text": "nodo",
+          "start": 16.061,
+          "end": 16.221
+        },
+        {
+          "text": "A,",
+          "start": 16.281,
+          "end": 16.321
+        },
+        {
+          "text": "che",
+          "start": 16.601,
+          "end": 16.681
+        },
+        {
+          "text": "passa",
+          "start": 16.741,
+          "end": 16.961
+        },
+        {
+          "text": "a",
+          "start": 17.021,
+          "end": 17.061
+        },
+        {
+          "text": "due,",
+          "start": 17.101,
+          "end": 17.281
+        }
+      ]
+    },
+    {
+      "start": 17.681,
+      "end": 18.761,
+      "text": "e poi prende un'altra strada.",
+      "words": [
+        {
+          "text": "e",
+          "start": 17.681,
+          "end": 17.721
+        },
+        {
+          "text": "poi",
+          "start": 17.781,
+          "end": 17.901
+        },
+        {
+          "text": "prende",
+          "start": 17.941,
+          "end": 18.161
+        },
+        {
+          "text": "un'altra",
+          "start": 18.181,
+          "end": 18.421
+        },
+        {
+          "text": "strada.",
+          "start": 18.461,
+          "end": 18.761
+        }
+      ]
+    },
+    {
+      "start": 19.682,
+      "end": 20.642,
+      "text": "Alla fine ottieni questo.",
+      "words": [
+        {
+          "text": "Alla",
+          "start": 19.682,
+          "end": 19.822
+        },
+        {
+          "text": "fine",
+          "start": 19.842,
+          "end": 20.002
+        },
+        {
+          "text": "ottieni",
+          "start": 20.042,
+          "end": 20.282
+        },
+        {
+          "text": "questo.",
+          "start": 20.322,
+          "end": 20.642
+        }
+      ]
+    },
+    {
+      "start": 21.642,
+      "end": 24.002,
+      "text": "Sette transazioni cominciano per A, tre per B.",
+      "words": [
+        {
+          "text": "Sette",
+          "start": 21.642,
+          "end": 21.862
+        },
+        {
+          "text": "transazioni",
+          "start": 21.902,
+          "end": 22.482
+        },
+        {
+          "text": "cominciano",
+          "start": 22.522,
+          "end": 22.922
+        },
+        {
+          "text": "per",
+          "start": 22.962,
+          "end": 23.062
+        },
+        {
+          "text": "A,",
+          "start": 23.082,
+          "end": 23.122
+        },
+        {
+          "text": "tre",
+          "start": 23.422,
+          "end": 23.562
+        },
+        {
+          "text": "per",
+          "start": 23.782,
+          "end": 23.902
+        },
+        {
+          "text": "B.",
+          "start": 23.962,
+          "end": 24.002
+        }
+      ]
+    },
+    {
+      "start": 25.062,
+      "end": 27.302,
+      "text": "Ogni nodo dice quanti scontrini sono passati di lì.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 25.062,
+          "end": 25.222
+        },
+        {
+          "text": "nodo",
+          "start": 25.262,
+          "end": 25.482
+        },
+        {
+          "text": "dice",
+          "start": 25.522,
+          "end": 25.722
+        },
+        {
+          "text": "quanti",
+          "start": 25.782,
+          "end": 26.022
+        },
+        {
+          "text": "scontrini",
+          "start": 26.062,
+          "end": 26.502
+        },
+        {
+          "text": "sono",
+          "start": 26.562,
+          "end": 26.702
+        },
+        {
+          "text": "passati",
+          "start": 26.742,
+          "end": 27.062
+        },
+        {
+          "text": "di",
+          "start": 27.102,
+          "end": 27.162
+        },
+        {
+          "text": "lì.",
+          "start": 27.222,
+          "end": 27.302
+        }
+      ]
+    },
+    {
+      "start": 28.042,
+      "end": 30.942,
+      "text": "E una tabella a lato collega tutti i nodi con lo stesso item,",
+      "words": [
+        {
+          "text": "E",
+          "start": 28.042,
+          "end": 28.082
+        },
+        {
+          "text": "una",
+          "start": 28.142,
+          "end": 28.262
+        },
+        {
+          "text": "tabella",
+          "start": 28.302,
+          "end": 28.602
+        },
+        {
+          "text": "a",
+          "start": 28.642,
+          "end": 28.682
+        },
+        {
+          "text": "lato",
+          "start": 28.702,
+          "end": 28.902
+        },
+        {
+          "text": "collega",
+          "start": 28.962,
+          "end": 29.282
+        },
+        {
+          "text": "tutti",
+          "start": 29.362,
+          "end": 29.642
+        },
+        {
+          "text": "i",
+          "start": 29.682,
+          "end": 29.722
+        },
+        {
+          "text": "nodi",
+          "start": 29.742,
+          "end": 29.962
+        },
+        {
+          "text": "con",
+          "start": 30.022,
+          "end": 30.122
+        },
+        {
+          "text": "lo",
+          "start": 30.162,
+          "end": 30.242
+        },
+        {
+          "text": "stesso",
+          "start": 30.262,
+          "end": 30.562
+        },
+        {
+          "text": "item,",
+          "start": 30.722,
+          "end": 30.942
+        }
+      ]
+    },
+    {
+      "start": 31.162,
+      "end": 32.443,
+      "text": "così li trovi senza cercare.",
+      "words": [
+        {
+          "text": "così",
+          "start": 31.162,
+          "end": 31.362
+        },
+        {
+          "text": "li",
+          "start": 31.442,
+          "end": 31.522
+        },
+        {
+          "text": "trovi",
+          "start": 31.542,
+          "end": 31.743
+        },
+        {
+          "text": "senza",
+          "start": 31.783,
+          "end": 32.003
+        },
+        {
+          "text": "cercare.",
+          "start": 32.043,
+          "end": 32.443
+        }
+      ]
+    },
+    {
+      "start": 33.543,
+      "end": 36.343,
+      "text": "Se ci pensi, l'albero contiene tutta l'informazione che serve.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 33.543,
+          "end": 33.603
+        },
+        {
+          "text": "ci",
+          "start": 33.663,
+          "end": 33.743
+        },
+        {
+          "text": "pensi,",
+          "start": 33.783,
+          "end": 34.043
+        },
+        {
+          "text": "l'albero",
+          "start": 34.083,
+          "end": 34.423
+        },
+        {
+          "text": "contiene",
+          "start": 34.463,
+          "end": 34.803
+        },
+        {
+          "text": "tutta",
+          "start": 34.943,
+          "end": 35.203
+        },
+        {
+          "text": "l'informazione",
+          "start": 35.243,
+          "end": 35.823
+        },
+        {
+          "text": "che",
+          "start": 35.843,
+          "end": 35.923
+        },
+        {
+          "text": "serve.",
+          "start": 36.003,
+          "end": 36.343
+        }
+      ]
+    },
+    {
+      "start": 36.963,
+      "end": 38.563,
+      "text": "Da adesso il database lo puoi chiudere.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 36.963,
+          "end": 37.023
+        },
+        {
+          "text": "adesso",
+          "start": 37.063,
+          "end": 37.343
+        },
+        {
+          "text": "il",
+          "start": 37.363,
+          "end": 37.423
+        },
+        {
+          "text": "database",
+          "start": 37.423,
+          "end": 37.863
+        },
+        {
+          "text": "lo",
+          "start": 38.023,
+          "end": 38.103
+        },
+        {
+          "text": "puoi",
+          "start": 38.123,
+          "end": 38.243
+        },
+        {
+          "text": "chiudere.",
+          "start": 38.263,
+          "end": 38.563
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,682 @@
+{
+  "duration": 45.246,
+  "segments": [
+    {
+      "start": 0.38,
+      "end": 2.36,
+      "text": "Spearman fa un trucco semplice:",
+      "words": [
+        {
+          "text": "Spearman",
+          "start": 0.38,
+          "end": 0.88
+        },
+        {
+          "text": "fa",
+          "start": 1.16,
+          "end": 1.24
+        },
+        {
+          "text": "un",
+          "start": 1.36,
+          "end": 1.48
+        },
+        {
+          "text": "trucco",
+          "start": 1.54,
+          "end": 1.8
+        },
+        {
+          "text": "semplice:",
+          "start": 1.86,
+          "end": 2.36
+        }
+      ]
+    },
+    {
+      "start": 2.98,
+      "end": 5.661,
+      "text": "butta via i valori, e tiene le posizioni in classifica.",
+      "words": [
+        {
+          "text": "butta",
+          "start": 2.98,
+          "end": 3.2
+        },
+        {
+          "text": "via",
+          "start": 3.24,
+          "end": 3.38
+        },
+        {
+          "text": "i",
+          "start": 3.44,
+          "end": 3.48
+        },
+        {
+          "text": "valori,",
+          "start": 3.48,
+          "end": 3.8
+        },
+        {
+          "text": "e",
+          "start": 4.16,
+          "end": 4.2
+        },
+        {
+          "text": "tiene",
+          "start": 4.22,
+          "end": 4.44
+        },
+        {
+          "text": "le",
+          "start": 4.5,
+          "end": 4.56
+        },
+        {
+          "text": "posizioni",
+          "start": 4.58,
+          "end": 4.981
+        },
+        {
+          "text": "in",
+          "start": 5.021,
+          "end": 5.061
+        },
+        {
+          "text": "classifica.",
+          "start": 5.081,
+          "end": 5.661
+        }
+      ]
+    },
+    {
+      "start": 6.321,
+      "end": 8.781,
+      "text": "Il più piccolo ha rango uno, il secondo due,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 6.321,
+          "end": 6.401
+        },
+        {
+          "text": "più",
+          "start": 6.421,
+          "end": 6.521
+        },
+        {
+          "text": "piccolo",
+          "start": 6.561,
+          "end": 6.901
+        },
+        {
+          "text": "ha",
+          "start": 7.001,
+          "end": 7.041
+        },
+        {
+          "text": "rango",
+          "start": 7.121,
+          "end": 7.321
+        },
+        {
+          "text": "uno,",
+          "start": 7.401,
+          "end": 7.561
+        },
+        {
+          "text": "il",
+          "start": 8.041,
+          "end": 8.121
+        },
+        {
+          "text": "secondo",
+          "start": 8.161,
+          "end": 8.461
+        },
+        {
+          "text": "due,",
+          "start": 8.541,
+          "end": 8.781
+        }
+      ]
+    },
+    {
+      "start": 9.101,
+      "end": 9.581,
+      "text": "e così via.",
+      "words": [
+        {
+          "text": "e",
+          "start": 9.101,
+          "end": 9.141
+        },
+        {
+          "text": "così",
+          "start": 9.181,
+          "end": 9.361
+        },
+        {
+          "text": "via.",
+          "start": 9.421,
+          "end": 9.581
+        }
+      ]
+    },
+    {
+      "start": 10.481,
+      "end": 11.741,
+      "text": "Vedi il novemila in fondo?",
+      "words": [
+        {
+          "text": "Vedi",
+          "start": 10.481,
+          "end": 10.641
+        },
+        {
+          "text": "il",
+          "start": 10.681,
+          "end": 10.741
+        },
+        {
+          "text": "novemila",
+          "start": 10.821,
+          "end": 11.281
+        },
+        {
+          "text": "in",
+          "start": 11.341,
+          "end": 11.401
+        },
+        {
+          "text": "fondo?",
+          "start": 11.441,
+          "end": 11.741
+        }
+      ]
+    },
+    {
+      "start": 12.402,
+      "end": 13.782,
+      "text": "Per Spearman è soltanto il quarto.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 12.402,
+          "end": 12.502
+        },
+        {
+          "text": "Spearman",
+          "start": 12.542,
+          "end": 12.882
+        },
+        {
+          "text": "è",
+          "start": 12.942,
+          "end": 12.982
+        },
+        {
+          "text": "soltanto",
+          "start": 12.982,
+          "end": 13.322
+        },
+        {
+          "text": "il",
+          "start": 13.362,
+          "end": 13.422
+        },
+        {
+          "text": "quarto.",
+          "start": 13.442,
+          "end": 13.782
+        }
+      ]
+    },
+    {
+      "start": 14.322,
+      "end": 16.562,
+      "text": "Poteva essere cento o un milione, non cambia niente.",
+      "words": [
+        {
+          "text": "Poteva",
+          "start": 14.322,
+          "end": 14.542
+        },
+        {
+          "text": "essere",
+          "start": 14.582,
+          "end": 14.802
+        },
+        {
+          "text": "cento",
+          "start": 14.842,
+          "end": 15.202
+        },
+        {
+          "text": "o",
+          "start": 15.242,
+          "end": 15.282
+        },
+        {
+          "text": "un",
+          "start": 15.322,
+          "end": 15.402
+        },
+        {
+          "text": "milione,",
+          "start": 15.442,
+          "end": 15.842
+        },
+        {
+          "text": "non",
+          "start": 15.882,
+          "end": 15.982
+        },
+        {
+          "text": "cambia",
+          "start": 16.022,
+          "end": 16.242
+        },
+        {
+          "text": "niente.",
+          "start": 16.282,
+          "end": 16.562
+        }
+      ]
+    },
+    {
+      "start": 17.582,
+      "end": 20.163,
+      "text": "Poi guardi quanto differiscono i ranghi, al quadrato.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 17.582,
+          "end": 17.702
+        },
+        {
+          "text": "guardi",
+          "start": 17.742,
+          "end": 18.042
+        },
+        {
+          "text": "quanto",
+          "start": 18.102,
+          "end": 18.362
+        },
+        {
+          "text": "differiscono",
+          "start": 18.402,
+          "end": 18.862
+        },
+        {
+          "text": "i",
+          "start": 18.902,
+          "end": 18.942
+        },
+        {
+          "text": "ranghi,",
+          "start": 18.942,
+          "end": 19.302
+        },
+        {
+          "text": "al",
+          "start": 19.563,
+          "end": 19.663
+        },
+        {
+          "text": "quadrato.",
+          "start": 19.703,
+          "end": 20.163
+        }
+      ]
+    },
+    {
+      "start": 20.943,
+      "end": 23.983,
+      "text": "Qui la somma è due, e il risultato è zero virgola otto.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 20.943,
+          "end": 21.043
+        },
+        {
+          "text": "la",
+          "start": 21.263,
+          "end": 21.323
+        },
+        {
+          "text": "somma",
+          "start": 21.363,
+          "end": 21.543
+        },
+        {
+          "text": "è",
+          "start": 21.583,
+          "end": 21.623
+        },
+        {
+          "text": "due,",
+          "start": 21.663,
+          "end": 21.843
+        },
+        {
+          "text": "e",
+          "start": 22.283,
+          "end": 22.323
+        },
+        {
+          "text": "il",
+          "start": 22.383,
+          "end": 22.463
+        },
+        {
+          "text": "risultato",
+          "start": 22.523,
+          "end": 22.943
+        },
+        {
+          "text": "è",
+          "start": 23.003,
+          "end": 23.043
+        },
+        {
+          "text": "zero",
+          "start": 23.143,
+          "end": 23.323
+        },
+        {
+          "text": "virgola",
+          "start": 23.363,
+          "end": 23.663
+        },
+        {
+          "text": "otto.",
+          "start": 23.743,
+          "end": 23.983
+        }
+      ]
+    },
+    {
+      "start": 24.983,
+      "end": 28.024,
+      "text": "Vale uno ogni volta che le due classifiche coincidono,",
+      "words": [
+        {
+          "text": "Vale",
+          "start": 24.983,
+          "end": 25.183
+        },
+        {
+          "text": "uno",
+          "start": 25.303,
+          "end": 25.523
+        },
+        {
+          "text": "ogni",
+          "start": 25.703,
+          "end": 25.843
+        },
+        {
+          "text": "volta",
+          "start": 25.883,
+          "end": 26.123
+        },
+        {
+          "text": "che",
+          "start": 26.183,
+          "end": 26.263
+        },
+        {
+          "text": "le",
+          "start": 26.343,
+          "end": 26.423
+        },
+        {
+          "text": "due",
+          "start": 26.463,
+          "end": 26.604
+        },
+        {
+          "text": "classifiche",
+          "start": 26.644,
+          "end": 27.204
+        },
+        {
+          "text": "coincidono,",
+          "start": 27.284,
+          "end": 28.024
+        }
+      ]
+    },
+    {
+      "start": 28.484,
+      "end": 31.424,
+      "text": "anche se la relazione è una curva: basta che sia monotona,",
+      "words": [
+        {
+          "text": "anche",
+          "start": 28.484,
+          "end": 28.684
+        },
+        {
+          "text": "se",
+          "start": 28.744,
+          "end": 28.824
+        },
+        {
+          "text": "la",
+          "start": 28.924,
+          "end": 28.984
+        },
+        {
+          "text": "relazione",
+          "start": 29.044,
+          "end": 29.444
+        },
+        {
+          "text": "è",
+          "start": 29.484,
+          "end": 29.524
+        },
+        {
+          "text": "una",
+          "start": 29.544,
+          "end": 29.644
+        },
+        {
+          "text": "curva:",
+          "start": 29.684,
+          "end": 29.984
+        },
+        {
+          "text": "basta",
+          "start": 30.424,
+          "end": 30.624
+        },
+        {
+          "text": "che",
+          "start": 30.664,
+          "end": 30.724
+        },
+        {
+          "text": "sia",
+          "start": 30.764,
+          "end": 30.864
+        },
+        {
+          "text": "monotona,",
+          "start": 30.904,
+          "end": 31.424
+        }
+      ]
+    },
+    {
+      "start": 31.644,
+      "end": 32.764,
+      "text": "cioè che salga sempre.",
+      "words": [
+        {
+          "text": "cioè",
+          "start": 31.644,
+          "end": 31.784
+        },
+        {
+          "text": "che",
+          "start": 31.904,
+          "end": 31.984
+        },
+        {
+          "text": "salga",
+          "start": 32.084,
+          "end": 32.364
+        },
+        {
+          "text": "sempre.",
+          "start": 32.404,
+          "end": 32.764
+        }
+      ]
+    },
+    {
+      "start": 33.804,
+      "end": 37.105,
+      "text": "Regola del corso: variabili numeriche, Pearson.",
+      "words": [
+        {
+          "text": "Regola",
+          "start": 33.804,
+          "end": 34.145
+        },
+        {
+          "text": "del",
+          "start": 34.305,
+          "end": 34.445
+        },
+        {
+          "text": "corso:",
+          "start": 34.505,
+          "end": 34.905
+        },
+        {
+          "text": "variabili",
+          "start": 35.485,
+          "end": 35.845
+        },
+        {
+          "text": "numeriche,",
+          "start": 35.885,
+          "end": 36.365
+        },
+        {
+          "text": "Pearson.",
+          "start": 36.705,
+          "end": 37.105
+        }
+      ]
+    },
+    {
+      "start": 37.745,
+      "end": 39.265,
+      "text": "Ordinali, Spearman.",
+      "words": [
+        {
+          "text": "Ordinali,",
+          "start": 37.745,
+          "end": 38.445
+        },
+        {
+          "text": "Spearman.",
+          "start": 38.805,
+          "end": 39.265
+        }
+      ]
+    },
+    {
+      "start": 39.885,
+      "end": 43.686,
+      "text": "Nominali, nessuno dei due: lì serve la tabella di contingenza,",
+      "words": [
+        {
+          "text": "Nominali,",
+          "start": 39.885,
+          "end": 40.405
+        },
+        {
+          "text": "nessuno",
+          "start": 40.705,
+          "end": 41.125
+        },
+        {
+          "text": "dei",
+          "start": 41.165,
+          "end": 41.266
+        },
+        {
+          "text": "due:",
+          "start": 41.286,
+          "end": 41.446
+        },
+        {
+          "text": "lì",
+          "start": 41.966,
+          "end": 42.046
+        },
+        {
+          "text": "serve",
+          "start": 42.206,
+          "end": 42.446
+        },
+        {
+          "text": "la",
+          "start": 42.506,
+          "end": 42.566
+        },
+        {
+          "text": "tabella",
+          "start": 42.586,
+          "end": 42.886
+        },
+        {
+          "text": "di",
+          "start": 42.906,
+          "end": 42.966
+        },
+        {
+          "text": "contingenza,",
+          "start": 42.986,
+          "end": 43.686
+        }
+      ]
+    },
+    {
+      "start": 43.906,
+      "end": 44.746,
+      "text": "con il chi quadro.",
+      "words": [
+        {
+          "text": "con",
+          "start": 43.906,
+          "end": 44.046
+        },
+        {
+          "text": "il",
+          "start": 44.086,
+          "end": 44.166
+        },
+        {
+          "text": "chi",
+          "start": 44.226,
+          "end": 44.326
+        },
+        {
+          "text": "quadro.",
+          "start": 44.406,
+          "end": 44.746
+        }
+      ]
+    }
+  ]
+}

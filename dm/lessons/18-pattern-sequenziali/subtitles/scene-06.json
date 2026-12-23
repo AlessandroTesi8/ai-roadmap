@@ -1,0 +1,455 @@
+{
+  "duration": 26.691,
+  "segments": [
+    {
+      "start": 0.629,
+      "end": 4.249,
+      "text": "Le graffe raccolgono ciò che accade insieme, e k conta gli eventi.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 0.629,
+          "end": 0.689
+        },
+        {
+          "text": "graffe",
+          "start": 0.729,
+          "end": 1.049
+        },
+        {
+          "text": "raccolgono",
+          "start": 1.209,
+          "end": 1.689
+        },
+        {
+          "text": "ciò",
+          "start": 1.809,
+          "end": 1.929
+        },
+        {
+          "text": "che",
+          "start": 1.989,
+          "end": 2.069
+        },
+        {
+          "text": "accade",
+          "start": 2.089,
+          "end": 2.329
+        },
+        {
+          "text": "insieme,",
+          "start": 2.389,
+          "end": 2.789
+        },
+        {
+          "text": "e",
+          "start": 3.189,
+          "end": 3.229
+        },
+        {
+          "text": "k",
+          "start": 3.289,
+          "end": 3.329
+        },
+        {
+          "text": "conta",
+          "start": 3.589,
+          "end": 3.829
+        },
+        {
+          "text": "gli",
+          "start": 3.849,
+          "end": 3.929
+        },
+        {
+          "text": "eventi.",
+          "start": 3.949,
+          "end": 4.249
+        }
+      ]
+    },
+    {
+      "start": 4.869,
+      "end": 7.429,
+      "text": "Contenuta vuol dire in ordine, anche con salti.",
+      "words": [
+        {
+          "text": "Contenuta",
+          "start": 4.869,
+          "end": 5.329
+        },
+        {
+          "text": "vuol",
+          "start": 5.469,
+          "end": 5.609
+        },
+        {
+          "text": "dire",
+          "start": 5.629,
+          "end": 5.809
+        },
+        {
+          "text": "in",
+          "start": 5.929,
+          "end": 6.009
+        },
+        {
+          "text": "ordine,",
+          "start": 6.069,
+          "end": 6.389
+        },
+        {
+          "text": "anche",
+          "start": 6.669,
+          "end": 6.849
+        },
+        {
+          "text": "con",
+          "start": 6.949,
+          "end": 7.069
+        },
+        {
+          "text": "salti.",
+          "start": 7.109,
+          "end": 7.429
+        }
+      ]
+    },
+    {
+      "start": 8.009,
+      "end": 9.69,
+      "text": "Il supporto conta le sequenze.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 8.009,
+          "end": 8.089
+        },
+        {
+          "text": "supporto",
+          "start": 8.129,
+          "end": 8.57
+        },
+        {
+          "text": "conta",
+          "start": 8.71,
+          "end": 9.01
+        },
+        {
+          "text": "le",
+          "start": 9.09,
+          "end": 9.15
+        },
+        {
+          "text": "sequenze.",
+          "start": 9.19,
+          "end": 9.69
+        }
+      ]
+    },
+    {
+      "start": 10.35,
+      "end": 12.39,
+      "text": "GSP incastra testa e coda.",
+      "words": [
+        {
+          "text": "GSP",
+          "start": 10.35,
+          "end": 10.73
+        },
+        {
+          "text": "incastra",
+          "start": 10.97,
+          "end": 11.35
+        },
+        {
+          "text": "testa",
+          "start": 11.45,
+          "end": 11.79
+        },
+        {
+          "text": "e",
+          "start": 12.01,
+          "end": 12.05
+        },
+        {
+          "text": "coda.",
+          "start": 12.11,
+          "end": 12.39
+        }
+      ]
+    },
+    {
+      "start": 12.87,
+      "end": 15.03,
+      "text": "E il nuovo evento mantiene la posizione che aveva.",
+      "words": [
+        {
+          "text": "E",
+          "start": 12.87,
+          "end": 12.91
+        },
+        {
+          "text": "il",
+          "start": 12.97,
+          "end": 13.03
+        },
+        {
+          "text": "nuovo",
+          "start": 13.07,
+          "end": 13.21
+        },
+        {
+          "text": "evento",
+          "start": 13.25,
+          "end": 13.57
+        },
+        {
+          "text": "mantiene",
+          "start": 13.71,
+          "end": 14.09
+        },
+        {
+          "text": "la",
+          "start": 14.13,
+          "end": 14.17
+        },
+        {
+          "text": "posizione",
+          "start": 14.21,
+          "end": 14.63
+        },
+        {
+          "text": "che",
+          "start": 14.67,
+          "end": 14.73
+        },
+        {
+          "text": "aveva.",
+          "start": 14.77,
+          "end": 15.03
+        }
+      ]
+    },
+    {
+      "start": 15.75,
+      "end": 17.15,
+      "text": "C'è però una cosa che non torna.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 15.75,
+          "end": 15.83
+        },
+        {
+          "text": "però",
+          "start": 15.87,
+          "end": 15.99
+        },
+        {
+          "text": "una",
+          "start": 16.05,
+          "end": 16.15
+        },
+        {
+          "text": "cosa",
+          "start": 16.19,
+          "end": 16.37
+        },
+        {
+          "text": "che",
+          "start": 16.43,
+          "end": 16.49
+        },
+        {
+          "text": "non",
+          "start": 16.57,
+          "end": 16.69
+        },
+        {
+          "text": "torna.",
+          "start": 16.79,
+          "end": 17.15
+        }
+      ]
+    },
+    {
+      "start": 17.67,
+      "end": 20.931,
+      "text": "Se un cliente compra il latte oggi e i biscotti fra sei mesi,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 17.67,
+          "end": 17.73
+        },
+        {
+          "text": "un",
+          "start": 17.77,
+          "end": 17.83
+        },
+        {
+          "text": "cliente",
+          "start": 17.85,
+          "end": 18.17
+        },
+        {
+          "text": "compra",
+          "start": 18.27,
+          "end": 18.55
+        },
+        {
+          "text": "il",
+          "start": 18.63,
+          "end": 18.67
+        },
+        {
+          "text": "latte",
+          "start": 18.69,
+          "end": 18.97
+        },
+        {
+          "text": "oggi",
+          "start": 19.09,
+          "end": 19.35
+        },
+        {
+          "text": "e",
+          "start": 19.47,
+          "end": 19.51
+        },
+        {
+          "text": "i",
+          "start": 19.53,
+          "end": 19.57
+        },
+        {
+          "text": "biscotti",
+          "start": 19.59,
+          "end": 20.01
+        },
+        {
+          "text": "fra",
+          "start": 20.07,
+          "end": 20.17
+        },
+        {
+          "text": "sei",
+          "start": 20.351,
+          "end": 20.551
+        },
+        {
+          "text": "mesi,",
+          "start": 20.591,
+          "end": 20.931
+        }
+      ]
+    },
+    {
+      "start": 21.331,
+      "end": 22.051,
+      "text": "noi lo contiamo.",
+      "words": [
+        {
+          "text": "noi",
+          "start": 21.331,
+          "end": 21.491
+        },
+        {
+          "text": "lo",
+          "start": 21.531,
+          "end": 21.611
+        },
+        {
+          "text": "contiamo.",
+          "start": 21.651,
+          "end": 22.051
+        }
+      ]
+    },
+    {
+      "start": 22.451,
+      "end": 25.011,
+      "text": "Ma nessuno pensa che i biscotti fossero per quel latte.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 22.451,
+          "end": 22.511
+        },
+        {
+          "text": "nessuno",
+          "start": 22.651,
+          "end": 23.011
+        },
+        {
+          "text": "pensa",
+          "start": 23.051,
+          "end": 23.271
+        },
+        {
+          "text": "che",
+          "start": 23.311,
+          "end": 23.391
+        },
+        {
+          "text": "i",
+          "start": 23.431,
+          "end": 23.471
+        },
+        {
+          "text": "biscotti",
+          "start": 23.471,
+          "end": 23.831
+        },
+        {
+          "text": "fossero",
+          "start": 23.891,
+          "end": 24.231
+        },
+        {
+          "text": "per",
+          "start": 24.271,
+          "end": 24.391
+        },
+        {
+          "text": "quel",
+          "start": 24.471,
+          "end": 24.631
+        },
+        {
+          "text": "latte.",
+          "start": 24.671,
+          "end": 25.011
+        }
+      ]
+    },
+    {
+      "start": 25.471,
+      "end": 26.191,
+      "text": "Ci manca il tempo.",
+      "words": [
+        {
+          "text": "Ci",
+          "start": 25.471,
+          "end": 25.551
+        },
+        {
+          "text": "manca",
+          "start": 25.591,
+          "end": 25.811
+        },
+        {
+          "text": "il",
+          "start": 25.831,
+          "end": 25.891
+        },
+        {
+          "text": "tempo.",
+          "start": 25.931,
+          "end": 26.191
+        }
+      ]
+    }
+  ]
+}

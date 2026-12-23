@@ -1,0 +1,754 @@
+{
+  "duration": 58.931,
+  "segments": [
+    {
+      "start": 0.365,
+      "end": 2.186,
+      "text": "SMOTE tira linee fra punti.",
+      "words": [
+        {
+          "text": "SMOTE",
+          "start": 0.365,
+          "end": 0.745
+        },
+        {
+          "text": "tira",
+          "start": 0.905,
+          "end": 1.145
+        },
+        {
+          "text": "linee",
+          "start": 1.205,
+          "end": 1.546
+        },
+        {
+          "text": "fra",
+          "start": 1.626,
+          "end": 1.726
+        },
+        {
+          "text": "punti.",
+          "start": 1.786,
+          "end": 2.186
+        }
+      ]
+    },
+    {
+      "start": 2.806,
+      "end": 5.786,
+      "text": "I metodi recenti imparano la distribuzione intera.",
+      "words": [
+        {
+          "text": "I",
+          "start": 2.806,
+          "end": 2.846
+        },
+        {
+          "text": "metodi",
+          "start": 2.886,
+          "end": 3.166
+        },
+        {
+          "text": "recenti",
+          "start": 3.226,
+          "end": 3.666
+        },
+        {
+          "text": "imparano",
+          "start": 3.906,
+          "end": 4.526
+        },
+        {
+          "text": "la",
+          "start": 4.586,
+          "end": 4.646
+        },
+        {
+          "text": "distribuzione",
+          "start": 4.686,
+          "end": 5.326
+        },
+        {
+          "text": "intera.",
+          "start": 5.366,
+          "end": 5.786
+        }
+      ]
+    },
+    {
+      "start": 6.826,
+      "end": 9.126,
+      "text": "Le reti generative avversarie sono una sfida:",
+      "words": [
+        {
+          "text": "Le",
+          "start": 6.826,
+          "end": 6.886
+        },
+        {
+          "text": "reti",
+          "start": 6.926,
+          "end": 7.106
+        },
+        {
+          "text": "generative",
+          "start": 7.186,
+          "end": 7.646
+        },
+        {
+          "text": "avversarie",
+          "start": 7.686,
+          "end": 8.306
+        },
+        {
+          "text": "sono",
+          "start": 8.406,
+          "end": 8.566
+        },
+        {
+          "text": "una",
+          "start": 8.606,
+          "end": 8.706
+        },
+        {
+          "text": "sfida:",
+          "start": 8.766,
+          "end": 9.126
+        }
+      ]
+    },
+    {
+      "start": 9.806,
+      "end": 11.946,
+      "text": "un falsario produce esempi dal rumore,",
+      "words": [
+        {
+          "text": "un",
+          "start": 9.806,
+          "end": 9.886
+        },
+        {
+          "text": "falsario",
+          "start": 9.926,
+          "end": 10.426
+        },
+        {
+          "text": "produce",
+          "start": 10.566,
+          "end": 10.946
+        },
+        {
+          "text": "esempi",
+          "start": 11.006,
+          "end": 11.326
+        },
+        {
+          "text": "dal",
+          "start": 11.366,
+          "end": 11.486
+        },
+        {
+          "text": "rumore,",
+          "start": 11.546,
+          "end": 11.946
+        }
+      ]
+    },
+    {
+      "start": 12.546,
+      "end": 14.447,
+      "text": "un esperto cerca di smascherarlo.",
+      "words": [
+        {
+          "text": "un",
+          "start": 12.546,
+          "end": 12.646
+        },
+        {
+          "text": "esperto",
+          "start": 12.686,
+          "end": 13.246
+        },
+        {
+          "text": "cerca",
+          "start": 13.446,
+          "end": 13.686
+        },
+        {
+          "text": "di",
+          "start": 13.726,
+          "end": 13.766
+        },
+        {
+          "text": "smascherarlo.",
+          "start": 13.806,
+          "end": 14.447
+        }
+      ]
+    },
+    {
+      "start": 15.347,
+      "end": 17.867,
+      "text": "Migliorano insieme, finché i falsi sembrano veri.",
+      "words": [
+        {
+          "text": "Migliorano",
+          "start": 15.347,
+          "end": 15.727
+        },
+        {
+          "text": "insieme,",
+          "start": 15.767,
+          "end": 16.187
+        },
+        {
+          "text": "finché",
+          "start": 16.347,
+          "end": 16.647
+        },
+        {
+          "text": "i",
+          "start": 16.687,
+          "end": 16.727
+        },
+        {
+          "text": "falsi",
+          "start": 16.767,
+          "end": 17.147
+        },
+        {
+          "text": "sembrano",
+          "start": 17.227,
+          "end": 17.587
+        },
+        {
+          "text": "veri.",
+          "start": 17.607,
+          "end": 17.867
+        }
+      ]
+    },
+    {
+      "start": 18.527,
+      "end": 21.807,
+      "text": "L'esperto massimizza, il falsario minimizza.",
+      "words": [
+        {
+          "text": "L'esperto",
+          "start": 18.527,
+          "end": 18.967
+        },
+        {
+          "text": "massimizza,",
+          "start": 19.147,
+          "end": 19.867
+        },
+        {
+          "text": "il",
+          "start": 20.347,
+          "end": 20.427
+        },
+        {
+          "text": "falsario",
+          "start": 20.467,
+          "end": 21.007
+        },
+        {
+          "text": "minimizza.",
+          "start": 21.247,
+          "end": 21.807
+        }
+      ]
+    },
+    {
+      "start": 22.987,
+      "end": 26.828,
+      "text": "Il falsario non vede mai gli originali: sente solo il giudizio.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 22.987,
+          "end": 23.067
+        },
+        {
+          "text": "falsario",
+          "start": 23.107,
+          "end": 23.567
+        },
+        {
+          "text": "non",
+          "start": 23.787,
+          "end": 23.927
+        },
+        {
+          "text": "vede",
+          "start": 23.967,
+          "end": 24.167
+        },
+        {
+          "text": "mai",
+          "start": 24.287,
+          "end": 24.527
+        },
+        {
+          "text": "gli",
+          "start": 24.587,
+          "end": 24.687
+        },
+        {
+          "text": "originali:",
+          "start": 24.727,
+          "end": 25.267
+        },
+        {
+          "text": "sente",
+          "start": 25.787,
+          "end": 26.027
+        },
+        {
+          "text": "solo",
+          "start": 26.107,
+          "end": 26.287
+        },
+        {
+          "text": "il",
+          "start": 26.327,
+          "end": 26.367
+        },
+        {
+          "text": "giudizio.",
+          "start": 26.387,
+          "end": 26.828
+        }
+      ]
+    },
+    {
+      "start": 27.768,
+      "end": 30.268,
+      "text": "All'inizio è così scarso che il giudizio è sempre no,",
+      "words": [
+        {
+          "text": "All'inizio",
+          "start": 27.768,
+          "end": 28.148
+        },
+        {
+          "text": "è",
+          "start": 28.228,
+          "end": 28.268
+        },
+        {
+          "text": "così",
+          "start": 28.328,
+          "end": 28.548
+        },
+        {
+          "text": "scarso",
+          "start": 28.608,
+          "end": 29.088
+        },
+        {
+          "text": "che",
+          "start": 29.128,
+          "end": 29.188
+        },
+        {
+          "text": "il",
+          "start": 29.228,
+          "end": 29.268
+        },
+        {
+          "text": "giudizio",
+          "start": 29.288,
+          "end": 29.628
+        },
+        {
+          "text": "è",
+          "start": 29.688,
+          "end": 29.728
+        },
+        {
+          "text": "sempre",
+          "start": 29.808,
+          "end": 30.128
+        },
+        {
+          "text": "no,",
+          "start": 30.188,
+          "end": 30.268
+        }
+      ]
+    },
+    {
+      "start": 30.708,
+      "end": 31.748,
+      "text": "e non impara niente.",
+      "words": [
+        {
+          "text": "e",
+          "start": 30.708,
+          "end": 30.748
+        },
+        {
+          "text": "non",
+          "start": 30.788,
+          "end": 30.888
+        },
+        {
+          "text": "impara",
+          "start": 30.928,
+          "end": 31.248
+        },
+        {
+          "text": "niente.",
+          "start": 31.308,
+          "end": 31.748
+        }
+      ]
+    },
+    {
+      "start": 32.548,
+      "end": 35.708,
+      "text": "Si cambia la sua funzione di costo, e il segnale torna forte.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 32.548,
+          "end": 32.608
+        },
+        {
+          "text": "cambia",
+          "start": 32.668,
+          "end": 32.908
+        },
+        {
+          "text": "la",
+          "start": 32.968,
+          "end": 33.008
+        },
+        {
+          "text": "sua",
+          "start": 33.028,
+          "end": 33.148
+        },
+        {
+          "text": "funzione",
+          "start": 33.188,
+          "end": 33.548
+        },
+        {
+          "text": "di",
+          "start": 33.568,
+          "end": 33.628
+        },
+        {
+          "text": "costo,",
+          "start": 33.688,
+          "end": 34.088
+        },
+        {
+          "text": "e",
+          "start": 34.448,
+          "end": 34.488
+        },
+        {
+          "text": "il",
+          "start": 34.528,
+          "end": 34.588
+        },
+        {
+          "text": "segnale",
+          "start": 34.648,
+          "end": 35.068
+        },
+        {
+          "text": "torna",
+          "start": 35.108,
+          "end": 35.328
+        },
+        {
+          "text": "forte.",
+          "start": 35.368,
+          "end": 35.708
+        }
+      ]
+    },
+    {
+      "start": 36.728,
+      "end": 38.708,
+      "text": "Per le tabelle c'è CTGAN:",
+      "words": [
+        {
+          "text": "Per",
+          "start": 36.728,
+          "end": 36.868
+        },
+        {
+          "text": "le",
+          "start": 36.908,
+          "end": 36.968
+        },
+        {
+          "text": "tabelle",
+          "start": 36.988,
+          "end": 37.388
+        },
+        {
+          "text": "c'è",
+          "start": 37.708,
+          "end": 37.848
+        },
+        {
+          "text": "CTGAN:",
+          "start": 38.048,
+          "end": 38.708
+        }
+      ]
+    },
+    {
+      "start": 39.449,
+      "end": 43.649,
+      "text": "gestisce numeri con più picchi, categorie, e può generare su richiesta.",
+      "words": [
+        {
+          "text": "gestisce",
+          "start": 39.449,
+          "end": 39.809
+        },
+        {
+          "text": "numeri",
+          "start": 39.949,
+          "end": 40.209
+        },
+        {
+          "text": "con",
+          "start": 40.249,
+          "end": 40.369
+        },
+        {
+          "text": "più",
+          "start": 40.409,
+          "end": 40.509
+        },
+        {
+          "text": "picchi,",
+          "start": 40.589,
+          "end": 40.969
+        },
+        {
+          "text": "categorie,",
+          "start": 41.269,
+          "end": 41.909
+        },
+        {
+          "text": "e",
+          "start": 42.389,
+          "end": 42.429
+        },
+        {
+          "text": "può",
+          "start": 42.469,
+          "end": 42.569
+        },
+        {
+          "text": "generare",
+          "start": 42.649,
+          "end": 43.029
+        },
+        {
+          "text": "su",
+          "start": 43.089,
+          "end": 43.149
+        },
+        {
+          "text": "richiesta.",
+          "start": 43.209,
+          "end": 43.649
+        }
+      ]
+    },
+    {
+      "start": 44.589,
+      "end": 46.949,
+      "text": "L'altra strada è l'autoencoder variazionale:",
+      "words": [
+        {
+          "text": "L'altra",
+          "start": 44.589,
+          "end": 44.829
+        },
+        {
+          "text": "strada",
+          "start": 44.889,
+          "end": 45.209
+        },
+        {
+          "text": "è",
+          "start": 45.409,
+          "end": 45.449
+        },
+        {
+          "text": "l'autoencoder",
+          "start": 45.569,
+          "end": 46.209
+        },
+        {
+          "text": "variazionale:",
+          "start": 46.269,
+          "end": 46.949
+        }
+      ]
+    },
+    {
+      "start": 47.709,
+      "end": 51.429,
+      "text": "comprime ogni esempio in una piccola nuvola, non in un punto,",
+      "words": [
+        {
+          "text": "comprime",
+          "start": 47.709,
+          "end": 48.089
+        },
+        {
+          "text": "ogni",
+          "start": 48.329,
+          "end": 48.529
+        },
+        {
+          "text": "esempio",
+          "start": 48.589,
+          "end": 49.069
+        },
+        {
+          "text": "in",
+          "start": 49.209,
+          "end": 49.289
+        },
+        {
+          "text": "una",
+          "start": 49.329,
+          "end": 49.449
+        },
+        {
+          "text": "piccola",
+          "start": 49.529,
+          "end": 49.889
+        },
+        {
+          "text": "nuvola,",
+          "start": 49.929,
+          "end": 50.289
+        },
+        {
+          "text": "non",
+          "start": 50.729,
+          "end": 50.869
+        },
+        {
+          "text": "in",
+          "start": 50.909,
+          "end": 50.989
+        },
+        {
+          "text": "un",
+          "start": 51.009,
+          "end": 51.069
+        },
+        {
+          "text": "punto,",
+          "start": 51.129,
+          "end": 51.429
+        }
+      ]
+    },
+    {
+      "start": 51.95,
+      "end": 53.95,
+      "text": "e poi genera pescando dalle nuvole.",
+      "words": [
+        {
+          "text": "e",
+          "start": 51.95,
+          "end": 51.99
+        },
+        {
+          "text": "poi",
+          "start": 52.11,
+          "end": 52.31
+        },
+        {
+          "text": "genera",
+          "start": 52.39,
+          "end": 52.73
+        },
+        {
+          "text": "pescando",
+          "start": 52.85,
+          "end": 53.37
+        },
+        {
+          "text": "dalle",
+          "start": 53.43,
+          "end": 53.61
+        },
+        {
+          "text": "nuvole.",
+          "start": 53.65,
+          "end": 53.95
+        }
+      ]
+    },
+    {
+      "start": 54.89,
+      "end": 58.37,
+      "text": "Per riequilibrare le classi, si addestrano solo sulla minoranza.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 54.89,
+          "end": 54.99
+        },
+        {
+          "text": "riequilibrare",
+          "start": 55.03,
+          "end": 55.65
+        },
+        {
+          "text": "le",
+          "start": 55.69,
+          "end": 55.75
+        },
+        {
+          "text": "classi,",
+          "start": 55.79,
+          "end": 56.21
+        },
+        {
+          "text": "si",
+          "start": 56.55,
+          "end": 56.61
+        },
+        {
+          "text": "addestrano",
+          "start": 56.65,
+          "end": 57.17
+        },
+        {
+          "text": "solo",
+          "start": 57.33,
+          "end": 57.61
+        },
+        {
+          "text": "sulla",
+          "start": 57.65,
+          "end": 57.85
+        },
+        {
+          "text": "minoranza.",
+          "start": 57.87,
+          "end": 58.37
+        }
+      ]
+    }
+  ]
+}

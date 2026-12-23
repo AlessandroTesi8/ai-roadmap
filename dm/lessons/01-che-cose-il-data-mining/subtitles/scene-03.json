@@ -1,0 +1,741 @@
+{
+  "duration": 52.747,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 3.14,
+      "text": "I compiti del data mining si dividono in due famiglie.",
+      "words": [
+        {
+          "text": "I",
+          "start": 0.06,
+          "end": 0.1
+        },
+        {
+          "text": "compiti",
+          "start": 0.22,
+          "end": 0.6
+        },
+        {
+          "text": "del",
+          "start": 0.66,
+          "end": 0.78
+        },
+        {
+          "text": "data",
+          "start": 0.84,
+          "end": 1.02
+        },
+        {
+          "text": "mining",
+          "start": 1.08,
+          "end": 1.5
+        },
+        {
+          "text": "si",
+          "start": 1.7,
+          "end": 1.76
+        },
+        {
+          "text": "dividono",
+          "start": 1.82,
+          "end": 2.22
+        },
+        {
+          "text": "in",
+          "start": 2.3,
+          "end": 2.38
+        },
+        {
+          "text": "due",
+          "start": 2.5,
+          "end": 2.66
+        },
+        {
+          "text": "famiglie.",
+          "start": 2.7,
+          "end": 3.14
+        }
+      ]
+    },
+    {
+      "start": 3.84,
+      "end": 7.521,
+      "text": "Predittivi: uso quello che so per indovinare quello che non so.",
+      "words": [
+        {
+          "text": "Predittivi:",
+          "start": 3.84,
+          "end": 4.461
+        },
+        {
+          "text": "uso",
+          "start": 4.981,
+          "end": 5.161
+        },
+        {
+          "text": "quello",
+          "start": 5.281,
+          "end": 5.501
+        },
+        {
+          "text": "che",
+          "start": 5.541,
+          "end": 5.621
+        },
+        {
+          "text": "so",
+          "start": 5.741,
+          "end": 5.841
+        },
+        {
+          "text": "per",
+          "start": 6.081,
+          "end": 6.201
+        },
+        {
+          "text": "indovinare",
+          "start": 6.261,
+          "end": 6.821
+        },
+        {
+          "text": "quello",
+          "start": 6.901,
+          "end": 7.121
+        },
+        {
+          "text": "che",
+          "start": 7.141,
+          "end": 7.221
+        },
+        {
+          "text": "non",
+          "start": 7.261,
+          "end": 7.361
+        },
+        {
+          "text": "so.",
+          "start": 7.421,
+          "end": 7.521
+        }
+      ]
+    },
+    {
+      "start": 8.341,
+      "end": 12.822,
+      "text": "Descrittivi: non c'è niente da indovinare, voglio capire come sono fatti i dati.",
+      "words": [
+        {
+          "text": "Descrittivi:",
+          "start": 8.341,
+          "end": 9.021
+        },
+        {
+          "text": "non",
+          "start": 9.521,
+          "end": 9.641
+        },
+        {
+          "text": "c'è",
+          "start": 9.661,
+          "end": 9.761
+        },
+        {
+          "text": "niente",
+          "start": 9.801,
+          "end": 10.021
+        },
+        {
+          "text": "da",
+          "start": 10.041,
+          "end": 10.101
+        },
+        {
+          "text": "indovinare,",
+          "start": 10.121,
+          "end": 10.581
+        },
+        {
+          "text": "voglio",
+          "start": 10.881,
+          "end": 11.121
+        },
+        {
+          "text": "capire",
+          "start": 11.241,
+          "end": 11.641
+        },
+        {
+          "text": "come",
+          "start": 11.782,
+          "end": 12.042
+        },
+        {
+          "text": "sono",
+          "start": 12.102,
+          "end": 12.262
+        },
+        {
+          "text": "fatti",
+          "start": 12.282,
+          "end": 12.502
+        },
+        {
+          "text": "i",
+          "start": 12.542,
+          "end": 12.582
+        },
+        {
+          "text": "dati.",
+          "start": 12.582,
+          "end": 12.822
+        }
+      ]
+    },
+    {
+      "start": 13.742,
+      "end": 15.342,
+      "text": "La classificazione è predittiva.",
+      "words": [
+        {
+          "text": "La",
+          "start": 13.742,
+          "end": 13.782
+        },
+        {
+          "text": "classificazione",
+          "start": 13.822,
+          "end": 14.582
+        },
+        {
+          "text": "è",
+          "start": 14.682,
+          "end": 14.722
+        },
+        {
+          "text": "predittiva.",
+          "start": 14.802,
+          "end": 15.342
+        }
+      ]
+    },
+    {
+      "start": 15.802,
+      "end": 19.463,
+      "text": "Prendo transazioni passate, già marcate come frode o regolari,",
+      "words": [
+        {
+          "text": "Prendo",
+          "start": 15.802,
+          "end": 16.062
+        },
+        {
+          "text": "transazioni",
+          "start": 16.142,
+          "end": 16.642
+        },
+        {
+          "text": "passate,",
+          "start": 16.702,
+          "end": 17.222
+        },
+        {
+          "text": "già",
+          "start": 17.482,
+          "end": 17.562
+        },
+        {
+          "text": "marcate",
+          "start": 17.602,
+          "end": 17.982
+        },
+        {
+          "text": "come",
+          "start": 18.082,
+          "end": 18.262
+        },
+        {
+          "text": "frode",
+          "start": 18.342,
+          "end": 18.722
+        },
+        {
+          "text": "o",
+          "start": 18.862,
+          "end": 18.902
+        },
+        {
+          "text": "regolari,",
+          "start": 19.002,
+          "end": 19.463
+        }
+      ]
+    },
+    {
+      "start": 19.883,
+      "end": 22.363,
+      "text": "imparo un modello, e lo uso su quelle nuove.",
+      "words": [
+        {
+          "text": "imparo",
+          "start": 19.883,
+          "end": 20.183
+        },
+        {
+          "text": "un",
+          "start": 20.263,
+          "end": 20.343
+        },
+        {
+          "text": "modello,",
+          "start": 20.363,
+          "end": 20.823
+        },
+        {
+          "text": "e",
+          "start": 21.163,
+          "end": 21.203
+        },
+        {
+          "text": "lo",
+          "start": 21.263,
+          "end": 21.343
+        },
+        {
+          "text": "uso",
+          "start": 21.423,
+          "end": 21.603
+        },
+        {
+          "text": "su",
+          "start": 21.763,
+          "end": 21.823
+        },
+        {
+          "text": "quelle",
+          "start": 21.883,
+          "end": 22.083
+        },
+        {
+          "text": "nuove.",
+          "start": 22.123,
+          "end": 22.363
+        }
+      ]
+    },
+    {
+      "start": 23.323,
+      "end": 28.904,
+      "text": "Il clustering è descrittivo: raggruppo oggetti simili, senza che nessuno mi dica i gruppi giusti.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 23.323,
+          "end": 23.403
+        },
+        {
+          "text": "clustering",
+          "start": 23.483,
+          "end": 24.023
+        },
+        {
+          "text": "è",
+          "start": 24.163,
+          "end": 24.203
+        },
+        {
+          "text": "descrittivo:",
+          "start": 24.323,
+          "end": 25.023
+        },
+        {
+          "text": "raggruppo",
+          "start": 25.483,
+          "end": 25.843
+        },
+        {
+          "text": "oggetti",
+          "start": 25.903,
+          "end": 26.303
+        },
+        {
+          "text": "simili,",
+          "start": 26.423,
+          "end": 26.823
+        },
+        {
+          "text": "senza",
+          "start": 26.983,
+          "end": 27.204
+        },
+        {
+          "text": "che",
+          "start": 27.264,
+          "end": 27.344
+        },
+        {
+          "text": "nessuno",
+          "start": 27.444,
+          "end": 27.924
+        },
+        {
+          "text": "mi",
+          "start": 27.964,
+          "end": 28.024
+        },
+        {
+          "text": "dica",
+          "start": 28.064,
+          "end": 28.244
+        },
+        {
+          "text": "i",
+          "start": 28.284,
+          "end": 28.324
+        },
+        {
+          "text": "gruppi",
+          "start": 28.324,
+          "end": 28.564
+        },
+        {
+          "text": "giusti.",
+          "start": 28.604,
+          "end": 28.904
+        }
+      ]
+    },
+    {
+      "start": 29.864,
+      "end": 33.064,
+      "text": "Le regole di associazione cercano cose che compaiono insieme.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 29.864,
+          "end": 29.924
+        },
+        {
+          "text": "regole",
+          "start": 29.984,
+          "end": 30.224
+        },
+        {
+          "text": "di",
+          "start": 30.264,
+          "end": 30.304
+        },
+        {
+          "text": "associazione",
+          "start": 30.344,
+          "end": 31.044
+        },
+        {
+          "text": "cercano",
+          "start": 31.184,
+          "end": 31.484
+        },
+        {
+          "text": "cose",
+          "start": 31.524,
+          "end": 31.724
+        },
+        {
+          "text": "che",
+          "start": 31.864,
+          "end": 31.944
+        },
+        {
+          "text": "compaiono",
+          "start": 32.084,
+          "end": 32.604
+        },
+        {
+          "text": "insieme.",
+          "start": 32.644,
+          "end": 33.064
+        }
+      ]
+    },
+    {
+      "start": 33.584,
+      "end": 38.205,
+      "text": "L'esempio delle slide è famoso: chi compra pannolini e latte tende a comprare birra.",
+      "words": [
+        {
+          "text": "L'esempio",
+          "start": 33.584,
+          "end": 33.944
+        },
+        {
+          "text": "delle",
+          "start": 34.044,
+          "end": 34.224
+        },
+        {
+          "text": "slide",
+          "start": 34.264,
+          "end": 34.584
+        },
+        {
+          "text": "è",
+          "start": 34.604,
+          "end": 34.644
+        },
+        {
+          "text": "famoso:",
+          "start": 34.664,
+          "end": 35.025
+        },
+        {
+          "text": "chi",
+          "start": 35.365,
+          "end": 35.445
+        },
+        {
+          "text": "compra",
+          "start": 35.505,
+          "end": 35.745
+        },
+        {
+          "text": "pannolini",
+          "start": 35.805,
+          "end": 36.345
+        },
+        {
+          "text": "e",
+          "start": 36.485,
+          "end": 36.525
+        },
+        {
+          "text": "latte",
+          "start": 36.625,
+          "end": 36.985
+        },
+        {
+          "text": "tende",
+          "start": 37.105,
+          "end": 37.365
+        },
+        {
+          "text": "a",
+          "start": 37.385,
+          "end": 37.425
+        },
+        {
+          "text": "comprare",
+          "start": 37.465,
+          "end": 37.845
+        },
+        {
+          "text": "birra.",
+          "start": 37.905,
+          "end": 38.205
+        }
+      ]
+    },
+    {
+      "start": 39.065,
+      "end": 42.806,
+      "text": "E il rilevamento di anomalie cerca proprio chi non segue gli schemi.",
+      "words": [
+        {
+          "text": "E",
+          "start": 39.065,
+          "end": 39.105
+        },
+        {
+          "text": "il",
+          "start": 39.185,
+          "end": 39.265
+        },
+        {
+          "text": "rilevamento",
+          "start": 39.365,
+          "end": 40.025
+        },
+        {
+          "text": "di",
+          "start": 40.085,
+          "end": 40.145
+        },
+        {
+          "text": "anomalie",
+          "start": 40.185,
+          "end": 40.665
+        },
+        {
+          "text": "cerca",
+          "start": 40.945,
+          "end": 41.165
+        },
+        {
+          "text": "proprio",
+          "start": 41.225,
+          "end": 41.505
+        },
+        {
+          "text": "chi",
+          "start": 41.665,
+          "end": 41.785
+        },
+        {
+          "text": "non",
+          "start": 41.885,
+          "end": 42.025
+        },
+        {
+          "text": "segue",
+          "start": 42.085,
+          "end": 42.325
+        },
+        {
+          "text": "gli",
+          "start": 42.345,
+          "end": 42.445
+        },
+        {
+          "text": "schemi.",
+          "start": 42.505,
+          "end": 42.806
+        }
+      ]
+    },
+    {
+      "start": 43.826,
+      "end": 45.686,
+      "text": "La differenza chiave è l'etichetta.",
+      "words": [
+        {
+          "text": "La",
+          "start": 43.826,
+          "end": 43.886
+        },
+        {
+          "text": "differenza",
+          "start": 43.986,
+          "end": 44.426
+        },
+        {
+          "text": "chiave",
+          "start": 44.486,
+          "end": 44.786
+        },
+        {
+          "text": "è",
+          "start": 44.926,
+          "end": 44.966
+        },
+        {
+          "text": "l'etichetta.",
+          "start": 45.086,
+          "end": 45.686
+        }
+      ]
+    },
+    {
+      "start": 46.246,
+      "end": 49.666,
+      "text": "Se nei dati c'è già la risposta giusta, puoi imparare a prevederla.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 46.246,
+          "end": 46.326
+        },
+        {
+          "text": "nei",
+          "start": 46.406,
+          "end": 46.546
+        },
+        {
+          "text": "dati",
+          "start": 46.586,
+          "end": 46.866
+        },
+        {
+          "text": "c'è",
+          "start": 46.966,
+          "end": 47.086
+        },
+        {
+          "text": "già",
+          "start": 47.186,
+          "end": 47.286
+        },
+        {
+          "text": "la",
+          "start": 47.386,
+          "end": 47.446
+        },
+        {
+          "text": "risposta",
+          "start": 47.486,
+          "end": 47.866
+        },
+        {
+          "text": "giusta,",
+          "start": 47.926,
+          "end": 48.306
+        },
+        {
+          "text": "puoi",
+          "start": 48.506,
+          "end": 48.646
+        },
+        {
+          "text": "imparare",
+          "start": 48.666,
+          "end": 49.026
+        },
+        {
+          "text": "a",
+          "start": 49.066,
+          "end": 49.106
+        },
+        {
+          "text": "prevederla.",
+          "start": 49.126,
+          "end": 49.666
+        }
+      ]
+    },
+    {
+      "start": 50.246,
+      "end": 52.247,
+      "text": "Se non c'è, puoi solo descrivere.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 50.246,
+          "end": 50.346
+        },
+        {
+          "text": "non",
+          "start": 50.466,
+          "end": 50.627
+        },
+        {
+          "text": "c'è,",
+          "start": 50.707,
+          "end": 50.847
+        },
+        {
+          "text": "puoi",
+          "start": 51.167,
+          "end": 51.327
+        },
+        {
+          "text": "solo",
+          "start": 51.387,
+          "end": 51.567
+        },
+        {
+          "text": "descrivere.",
+          "start": 51.667,
+          "end": 52.247
+        }
+      ]
+    }
+  ]
+}

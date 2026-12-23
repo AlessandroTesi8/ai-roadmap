@@ -1,0 +1,670 @@
+{
+  "duration": 44.101,
+  "segments": [
+    {
+      "start": 0.345,
+      "end": 2.605,
+      "text": "La strategia congiunta, in due esempi.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.345,
+          "end": 0.405
+        },
+        {
+          "text": "strategia",
+          "start": 0.445,
+          "end": 0.885
+        },
+        {
+          "text": "congiunta,",
+          "start": 0.925,
+          "end": 1.485
+        },
+        {
+          "text": "in",
+          "start": 1.765,
+          "end": 1.865
+        },
+        {
+          "text": "due",
+          "start": 1.945,
+          "end": 2.145
+        },
+        {
+          "text": "esempi.",
+          "start": 2.205,
+          "end": 2.605
+        }
+      ]
+    },
+    {
+      "start": 3.305,
+      "end": 6.486,
+      "text": "Nel K-means multi-view ogni vista tiene i suoi centri,",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 3.305,
+          "end": 3.465
+        },
+        {
+          "text": "K-means",
+          "start": 3.525,
+          "end": 3.985
+        },
+        {
+          "text": "multi-view",
+          "start": 4.125,
+          "end": 4.585
+        },
+        {
+          "text": "ogni",
+          "start": 5.005,
+          "end": 5.165
+        },
+        {
+          "text": "vista",
+          "start": 5.205,
+          "end": 5.485
+        },
+        {
+          "text": "tiene",
+          "start": 5.585,
+          "end": 5.805
+        },
+        {
+          "text": "i",
+          "start": 5.865,
+          "end": 5.905
+        },
+        {
+          "text": "suoi",
+          "start": 5.905,
+          "end": 6.085
+        },
+        {
+          "text": "centri,",
+          "start": 6.126,
+          "end": 6.486
+        }
+      ]
+    },
+    {
+      "start": 6.766,
+      "end": 7.686,
+      "text": "nel suo spazio.",
+      "words": [
+        {
+          "text": "nel",
+          "start": 6.766,
+          "end": 6.906
+        },
+        {
+          "text": "suo",
+          "start": 7.006,
+          "end": 7.166
+        },
+        {
+          "text": "spazio.",
+          "start": 7.226,
+          "end": 7.686
+        }
+      ]
+    },
+    {
+      "start": 8.066,
+      "end": 9.326,
+      "text": "Ma le assegnazioni viaggiano.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 8.066,
+          "end": 8.126
+        },
+        {
+          "text": "le",
+          "start": 8.186,
+          "end": 8.246
+        },
+        {
+          "text": "assegnazioni",
+          "start": 8.286,
+          "end": 8.886
+        },
+        {
+          "text": "viaggiano.",
+          "start": 8.926,
+          "end": 9.326
+        }
+      ]
+    },
+    {
+      "start": 10.066,
+      "end": 12.867,
+      "text": "Raggruppi con il testo, passi i gruppi alle immagini,",
+      "words": [
+        {
+          "text": "Raggruppi",
+          "start": 10.066,
+          "end": 10.406
+        },
+        {
+          "text": "con",
+          "start": 10.446,
+          "end": 10.586
+        },
+        {
+          "text": "il",
+          "start": 10.626,
+          "end": 10.706
+        },
+        {
+          "text": "testo,",
+          "start": 10.766,
+          "end": 11.106
+        },
+        {
+          "text": "passi",
+          "start": 11.586,
+          "end": 11.846
+        },
+        {
+          "text": "i",
+          "start": 11.886,
+          "end": 11.926
+        },
+        {
+          "text": "gruppi",
+          "start": 11.926,
+          "end": 12.147
+        },
+        {
+          "text": "alle",
+          "start": 12.187,
+          "end": 12.327
+        },
+        {
+          "text": "immagini,",
+          "start": 12.387,
+          "end": 12.867
+        }
+      ]
+    },
+    {
+      "start": 13.347,
+      "end": 16.567,
+      "text": "lì ricalcoli i centri e correggi, poi torni al testo.",
+      "words": [
+        {
+          "text": "lì",
+          "start": 13.347,
+          "end": 13.447
+        },
+        {
+          "text": "ricalcoli",
+          "start": 13.707,
+          "end": 14.207
+        },
+        {
+          "text": "i",
+          "start": 14.227,
+          "end": 14.267
+        },
+        {
+          "text": "centri",
+          "start": 14.307,
+          "end": 14.647
+        },
+        {
+          "text": "e",
+          "start": 14.687,
+          "end": 14.727
+        },
+        {
+          "text": "correggi,",
+          "start": 14.787,
+          "end": 15.307
+        },
+        {
+          "text": "poi",
+          "start": 15.607,
+          "end": 15.787
+        },
+        {
+          "text": "torni",
+          "start": 15.827,
+          "end": 16.067
+        },
+        {
+          "text": "al",
+          "start": 16.127,
+          "end": 16.187
+        },
+        {
+          "text": "testo.",
+          "start": 16.247,
+          "end": 16.567
+        }
+      ]
+    },
+    {
+      "start": 17.187,
+      "end": 18.268,
+      "text": "Finché non cambia più niente.",
+      "words": [
+        {
+          "text": "Finché",
+          "start": 17.187,
+          "end": 17.407
+        },
+        {
+          "text": "non",
+          "start": 17.447,
+          "end": 17.547
+        },
+        {
+          "text": "cambia",
+          "start": 17.567,
+          "end": 17.767
+        },
+        {
+          "text": "più",
+          "start": 17.807,
+          "end": 17.887
+        },
+        {
+          "text": "niente.",
+          "start": 17.948,
+          "end": 18.268
+        }
+      ]
+    },
+    {
+      "start": 19.068,
+      "end": 21.868,
+      "text": "Le caratteristiche non si mescolano mai: si scambiano opinioni.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 19.068,
+          "end": 19.128
+        },
+        {
+          "text": "caratteristiche",
+          "start": 19.168,
+          "end": 19.768
+        },
+        {
+          "text": "non",
+          "start": 19.808,
+          "end": 19.928
+        },
+        {
+          "text": "si",
+          "start": 19.968,
+          "end": 20.028
+        },
+        {
+          "text": "mescolano",
+          "start": 20.068,
+          "end": 20.468
+        },
+        {
+          "text": "mai:",
+          "start": 20.508,
+          "end": 20.708
+        },
+        {
+          "text": "si",
+          "start": 20.948,
+          "end": 21.028
+        },
+        {
+          "text": "scambiano",
+          "start": 21.068,
+          "end": 21.408
+        },
+        {
+          "text": "opinioni.",
+          "start": 21.468,
+          "end": 21.868
+        }
+      ]
+    },
+    {
+      "start": 22.608,
+      "end": 24.169,
+      "text": "Eredita però i difetti di K-means.",
+      "words": [
+        {
+          "text": "Eredita",
+          "start": 22.608,
+          "end": 22.928
+        },
+        {
+          "text": "però",
+          "start": 22.968,
+          "end": 23.128
+        },
+        {
+          "text": "i",
+          "start": 23.288,
+          "end": 23.328
+        },
+        {
+          "text": "difetti",
+          "start": 23.348,
+          "end": 23.648
+        },
+        {
+          "text": "di",
+          "start": 23.668,
+          "end": 23.728
+        },
+        {
+          "text": "K-means.",
+          "start": 23.768,
+          "end": 24.169
+        }
+      ]
+    },
+    {
+      "start": 25.069,
+      "end": 28.069,
+      "text": "Lo spectral clustering trasforma ogni vista in un grafo,",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 25.069,
+          "end": 25.149
+        },
+        {
+          "text": "spectral",
+          "start": 25.189,
+          "end": 25.589
+        },
+        {
+          "text": "clustering",
+          "start": 25.649,
+          "end": 26.229
+        },
+        {
+          "text": "trasforma",
+          "start": 26.369,
+          "end": 26.809
+        },
+        {
+          "text": "ogni",
+          "start": 26.909,
+          "end": 27.109
+        },
+        {
+          "text": "vista",
+          "start": 27.169,
+          "end": 27.449
+        },
+        {
+          "text": "in",
+          "start": 27.509,
+          "end": 27.569
+        },
+        {
+          "text": "un",
+          "start": 27.609,
+          "end": 27.689
+        },
+        {
+          "text": "grafo,",
+          "start": 27.729,
+          "end": 28.069
+        }
+      ]
+    },
+    {
+      "start": 28.369,
+      "end": 29.689,
+      "text": "e trova forme non tonde.",
+      "words": [
+        {
+          "text": "e",
+          "start": 28.369,
+          "end": 28.409
+        },
+        {
+          "text": "trova",
+          "start": 28.469,
+          "end": 28.669
+        },
+        {
+          "text": "forme",
+          "start": 28.729,
+          "end": 28.989
+        },
+        {
+          "text": "non",
+          "start": 29.109,
+          "end": 29.269
+        },
+        {
+          "text": "tonde.",
+          "start": 29.349,
+          "end": 29.689
+        }
+      ]
+    },
+    {
+      "start": 30.33,
+      "end": 33.25,
+      "text": "La versione co-regolarizzata mette tutto in una formula:",
+      "words": [
+        {
+          "text": "La",
+          "start": 30.33,
+          "end": 30.39
+        },
+        {
+          "text": "versione",
+          "start": 30.43,
+          "end": 30.79
+        },
+        {
+          "text": "co-regolarizzata",
+          "start": 30.95,
+          "end": 31.93
+        },
+        {
+          "text": "mette",
+          "start": 32.15,
+          "end": 32.35
+        },
+        {
+          "text": "tutto",
+          "start": 32.39,
+          "end": 32.57
+        },
+        {
+          "text": "in",
+          "start": 32.61,
+          "end": 32.67
+        },
+        {
+          "text": "una",
+          "start": 32.69,
+          "end": 32.81
+        },
+        {
+          "text": "formula:",
+          "start": 32.85,
+          "end": 33.25
+        }
+      ]
+    },
+    {
+      "start": 34.03,
+      "end": 38.131,
+      "text": "resta fedele a ogni vista, ma paga una multa quando le viste non sono d'accordo.",
+      "words": [
+        {
+          "text": "resta",
+          "start": 34.03,
+          "end": 34.27
+        },
+        {
+          "text": "fedele",
+          "start": 34.31,
+          "end": 34.61
+        },
+        {
+          "text": "a",
+          "start": 34.65,
+          "end": 34.69
+        },
+        {
+          "text": "ogni",
+          "start": 34.73,
+          "end": 34.89
+        },
+        {
+          "text": "vista,",
+          "start": 34.93,
+          "end": 35.25
+        },
+        {
+          "text": "ma",
+          "start": 35.55,
+          "end": 35.61
+        },
+        {
+          "text": "paga",
+          "start": 35.671,
+          "end": 35.891
+        },
+        {
+          "text": "una",
+          "start": 35.991,
+          "end": 36.131
+        },
+        {
+          "text": "multa",
+          "start": 36.191,
+          "end": 36.511
+        },
+        {
+          "text": "quando",
+          "start": 36.631,
+          "end": 36.911
+        },
+        {
+          "text": "le",
+          "start": 36.931,
+          "end": 37.011
+        },
+        {
+          "text": "viste",
+          "start": 37.031,
+          "end": 37.271
+        },
+        {
+          "text": "non",
+          "start": 37.311,
+          "end": 37.431
+        },
+        {
+          "text": "sono",
+          "start": 37.471,
+          "end": 37.651
+        },
+        {
+          "text": "d'accordo.",
+          "start": 37.691,
+          "end": 38.131
+        }
+      ]
+    },
+    {
+      "start": 38.971,
+      "end": 40.911,
+      "text": "Lambda decide quanto è salata la multa.",
+      "words": [
+        {
+          "text": "Lambda",
+          "start": 38.971,
+          "end": 39.311
+        },
+        {
+          "text": "decide",
+          "start": 39.471,
+          "end": 39.771
+        },
+        {
+          "text": "quanto",
+          "start": 39.851,
+          "end": 40.131
+        },
+        {
+          "text": "è",
+          "start": 40.171,
+          "end": 40.211
+        },
+        {
+          "text": "salata",
+          "start": 40.231,
+          "end": 40.511
+        },
+        {
+          "text": "la",
+          "start": 40.551,
+          "end": 40.591
+        },
+        {
+          "text": "multa.",
+          "start": 40.631,
+          "end": 40.911
+        }
+      ]
+    },
+    {
+      "start": 41.592,
+      "end": 43.412,
+      "text": "A zero, ognuno va per conto suo.",
+      "words": [
+        {
+          "text": "A",
+          "start": 41.592,
+          "end": 41.632
+        },
+        {
+          "text": "zero,",
+          "start": 41.732,
+          "end": 41.972
+        },
+        {
+          "text": "ognuno",
+          "start": 42.292,
+          "end": 42.692
+        },
+        {
+          "text": "va",
+          "start": 42.732,
+          "end": 42.792
+        },
+        {
+          "text": "per",
+          "start": 42.852,
+          "end": 42.952
+        },
+        {
+          "text": "conto",
+          "start": 42.992,
+          "end": 43.192
+        },
+        {
+          "text": "suo.",
+          "start": 43.252,
+          "end": 43.412
+        }
+      ]
+    }
+  ]
+}

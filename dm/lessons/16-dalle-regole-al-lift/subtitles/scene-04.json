@@ -1,0 +1,685 @@
+{
+  "duration": 49.32,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.12,
+      "text": "Finora solo prodotti nel carrello.",
+      "words": [
+        {
+          "text": "Finora",
+          "start": 0.04,
+          "end": 0.36
+        },
+        {
+          "text": "solo",
+          "start": 0.62,
+          "end": 0.9
+        },
+        {
+          "text": "prodotti",
+          "start": 0.96,
+          "end": 1.34
+        },
+        {
+          "text": "nel",
+          "start": 1.38,
+          "end": 1.52
+        },
+        {
+          "text": "carrello.",
+          "start": 1.58,
+          "end": 2.12
+        }
+      ]
+    },
+    {
+      "start": 2.6,
+      "end": 4.26,
+      "text": "E se i dati sono una tabella normale?",
+      "words": [
+        {
+          "text": "E",
+          "start": 2.6,
+          "end": 2.64
+        },
+        {
+          "text": "se",
+          "start": 2.74,
+          "end": 2.82
+        },
+        {
+          "text": "i",
+          "start": 2.86,
+          "end": 2.9
+        },
+        {
+          "text": "dati",
+          "start": 2.9,
+          "end": 3.1
+        },
+        {
+          "text": "sono",
+          "start": 3.16,
+          "end": 3.34
+        },
+        {
+          "text": "una",
+          "start": 3.4,
+          "end": 3.5
+        },
+        {
+          "text": "tabella",
+          "start": 3.54,
+          "end": 3.82
+        },
+        {
+          "text": "normale?",
+          "start": 3.86,
+          "end": 4.26
+        }
+      ]
+    },
+    {
+      "start": 5.26,
+      "end": 9.101,
+      "text": "Per gli attributi categorici crei un item per ogni coppia attributo e valore:",
+      "words": [
+        {
+          "text": "Per",
+          "start": 5.26,
+          "end": 5.36
+        },
+        {
+          "text": "gli",
+          "start": 5.36,
+          "end": 5.46
+        },
+        {
+          "text": "attributi",
+          "start": 5.48,
+          "end": 5.84
+        },
+        {
+          "text": "categorici",
+          "start": 5.9,
+          "end": 6.5
+        },
+        {
+          "text": "crei",
+          "start": 6.62,
+          "end": 6.881
+        },
+        {
+          "text": "un",
+          "start": 6.941,
+          "end": 7.041
+        },
+        {
+          "text": "item",
+          "start": 7.221,
+          "end": 7.441
+        },
+        {
+          "text": "per",
+          "start": 7.521,
+          "end": 7.641
+        },
+        {
+          "text": "ogni",
+          "start": 7.681,
+          "end": 7.841
+        },
+        {
+          "text": "coppia",
+          "start": 7.901,
+          "end": 8.221
+        },
+        {
+          "text": "attributo",
+          "start": 8.241,
+          "end": 8.701
+        },
+        {
+          "text": "e",
+          "start": 8.741,
+          "end": 8.781
+        },
+        {
+          "text": "valore:",
+          "start": 8.801,
+          "end": 9.101
+        }
+      ]
+    },
+    {
+      "start": 9.861,
+      "end": 12.581,
+      "text": "genere uguale maschio, browser uguale Firefox.",
+      "words": [
+        {
+          "text": "genere",
+          "start": 9.861,
+          "end": 10.221
+        },
+        {
+          "text": "uguale",
+          "start": 10.261,
+          "end": 10.481
+        },
+        {
+          "text": "maschio,",
+          "start": 10.501,
+          "end": 10.961
+        },
+        {
+          "text": "browser",
+          "start": 11.281,
+          "end": 11.761
+        },
+        {
+          "text": "uguale",
+          "start": 11.821,
+          "end": 12.101
+        },
+        {
+          "text": "Firefox.",
+          "start": 12.141,
+          "end": 12.581
+        }
+      ]
+    },
+    {
+      "start": 13.481,
+      "end": 17.441,
+      "text": "E ottieni regole come questa: chi è laureato e usa la banca online tende a",
+      "words": [
+        {
+          "text": "E",
+          "start": 13.481,
+          "end": 13.521
+        },
+        {
+          "text": "ottieni",
+          "start": 13.581,
+          "end": 13.881
+        },
+        {
+          "text": "regole",
+          "start": 13.921,
+          "end": 14.161
+        },
+        {
+          "text": "come",
+          "start": 14.181,
+          "end": 14.301
+        },
+        {
+          "text": "questa:",
+          "start": 14.341,
+          "end": 14.601
+        },
+        {
+          "text": "chi",
+          "start": 15.061,
+          "end": 15.141
+        },
+        {
+          "text": "è",
+          "start": 15.201,
+          "end": 15.241
+        },
+        {
+          "text": "laureato",
+          "start": 15.281,
+          "end": 15.801
+        },
+        {
+          "text": "e",
+          "start": 15.901,
+          "end": 15.941
+        },
+        {
+          "text": "usa",
+          "start": 16.001,
+          "end": 16.141
+        },
+        {
+          "text": "la",
+          "start": 16.201,
+          "end": 16.241
+        },
+        {
+          "text": "banca",
+          "start": 16.281,
+          "end": 16.501
+        },
+        {
+          "text": "online",
+          "start": 16.541,
+          "end": 16.961
+        },
+        {
+          "text": "tende",
+          "start": 17.141,
+          "end": 17.361
+        },
+        {
+          "text": "a",
+          "start": 17.401,
+          "end": 17.441
+        }
+      ]
+    },
+    {
+      "start": 17.481,
+      "end": 18.761,
+      "text": "preoccuparsi della privacy.",
+      "words": [
+        {
+          "text": "preoccuparsi",
+          "start": 17.481,
+          "end": 18.121
+        },
+        {
+          "text": "della",
+          "start": 18.161,
+          "end": 18.321
+        },
+        {
+          "text": "privacy.",
+          "start": 18.341,
+          "end": 18.761
+        }
+      ]
+    },
+    {
+      "start": 19.901,
+      "end": 23.382,
+      "text": "Se un attributo ha cinquanta stati, molti saranno rarissimi:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 19.901,
+          "end": 19.981
+        },
+        {
+          "text": "un",
+          "start": 20.041,
+          "end": 20.102
+        },
+        {
+          "text": "attributo",
+          "start": 20.122,
+          "end": 20.522
+        },
+        {
+          "text": "ha",
+          "start": 20.542,
+          "end": 20.602
+        },
+        {
+          "text": "cinquanta",
+          "start": 20.662,
+          "end": 21.162
+        },
+        {
+          "text": "stati,",
+          "start": 21.242,
+          "end": 21.622
+        },
+        {
+          "text": "molti",
+          "start": 22.062,
+          "end": 22.362
+        },
+        {
+          "text": "saranno",
+          "start": 22.442,
+          "end": 22.762
+        },
+        {
+          "text": "rarissimi:",
+          "start": 22.842,
+          "end": 23.382
+        }
+      ]
+    },
+    {
+      "start": 23.782,
+      "end": 24.782,
+      "text": "conviene raggrupparli.",
+      "words": [
+        {
+          "text": "conviene",
+          "start": 23.782,
+          "end": 24.102
+        },
+        {
+          "text": "raggrupparli.",
+          "start": 24.142,
+          "end": 24.782
+        }
+      ]
+    },
+    {
+      "start": 25.762,
+      "end": 27.102,
+      "text": "Per i numeri, si discretizza.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 25.762,
+          "end": 25.862
+        },
+        {
+          "text": "i",
+          "start": 25.902,
+          "end": 25.942
+        },
+        {
+          "text": "numeri,",
+          "start": 25.962,
+          "end": 26.222
+        },
+        {
+          "text": "si",
+          "start": 26.402,
+          "end": 26.462
+        },
+        {
+          "text": "discretizza.",
+          "start": 26.502,
+          "end": 27.102
+        }
+      ]
+    },
+    {
+      "start": 27.922,
+      "end": 29.462,
+      "text": "Qui c'è un equilibrio delicato.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 27.922,
+          "end": 28.022
+        },
+        {
+          "text": "c'è",
+          "start": 28.082,
+          "end": 28.202
+        },
+        {
+          "text": "un",
+          "start": 28.262,
+          "end": 28.322
+        },
+        {
+          "text": "equilibrio",
+          "start": 28.362,
+          "end": 28.822
+        },
+        {
+          "text": "delicato.",
+          "start": 28.902,
+          "end": 29.462
+        }
+      ]
+    },
+    {
+      "start": 30.222,
+      "end": 33.803,
+      "text": "Intervalli larghi mescolano persone diverse, e la confidenza cala.",
+      "words": [
+        {
+          "text": "Intervalli",
+          "start": 30.222,
+          "end": 30.662
+        },
+        {
+          "text": "larghi",
+          "start": 30.702,
+          "end": 30.982
+        },
+        {
+          "text": "mescolano",
+          "start": 31.182,
+          "end": 31.622
+        },
+        {
+          "text": "persone",
+          "start": 31.662,
+          "end": 31.962
+        },
+        {
+          "text": "diverse,",
+          "start": 32.002,
+          "end": 32.402
+        },
+        {
+          "text": "e",
+          "start": 32.822,
+          "end": 32.862
+        },
+        {
+          "text": "la",
+          "start": 32.922,
+          "end": 32.982
+        },
+        {
+          "text": "confidenza",
+          "start": 33.022,
+          "end": 33.483
+        },
+        {
+          "text": "cala.",
+          "start": 33.523,
+          "end": 33.803
+        }
+      ]
+    },
+    {
+      "start": 34.443,
+      "end": 37.863,
+      "text": "Intervalli stretti contengono poche persone, e cala il supporto.",
+      "words": [
+        {
+          "text": "Intervalli",
+          "start": 34.443,
+          "end": 34.863
+        },
+        {
+          "text": "stretti",
+          "start": 34.903,
+          "end": 35.263
+        },
+        {
+          "text": "contengono",
+          "start": 35.383,
+          "end": 35.883
+        },
+        {
+          "text": "poche",
+          "start": 35.983,
+          "end": 36.223
+        },
+        {
+          "text": "persone,",
+          "start": 36.243,
+          "end": 36.663
+        },
+        {
+          "text": "e",
+          "start": 37.023,
+          "end": 37.063
+        },
+        {
+          "text": "cala",
+          "start": 37.123,
+          "end": 37.323
+        },
+        {
+          "text": "il",
+          "start": 37.363,
+          "end": 37.403
+        },
+        {
+          "text": "supporto.",
+          "start": 37.443,
+          "end": 37.863
+        }
+      ]
+    },
+    {
+      "start": 38.823,
+      "end": 41.023,
+      "text": "Oppure la parte destra diventa una statistica:",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 38.823,
+          "end": 39.123
+        },
+        {
+          "text": "la",
+          "start": 39.243,
+          "end": 39.303
+        },
+        {
+          "text": "parte",
+          "start": 39.343,
+          "end": 39.563
+        },
+        {
+          "text": "destra",
+          "start": 39.603,
+          "end": 39.883
+        },
+        {
+          "text": "diventa",
+          "start": 39.923,
+          "end": 40.243
+        },
+        {
+          "text": "una",
+          "start": 40.303,
+          "end": 40.423
+        },
+        {
+          "text": "statistica:",
+          "start": 40.463,
+          "end": 41.023
+        }
+      ]
+    },
+    {
+      "start": 41.663,
+      "end": 46.844,
+      "text": "chi ha fra ventuno e trent'anni e usa la chat passa online in media quattordici",
+      "words": [
+        {
+          "text": "chi",
+          "start": 41.663,
+          "end": 41.743
+        },
+        {
+          "text": "ha",
+          "start": 41.803,
+          "end": 41.843
+        },
+        {
+          "text": "fra",
+          "start": 41.903,
+          "end": 42.023
+        },
+        {
+          "text": "ventuno",
+          "start": 42.123,
+          "end": 42.663
+        },
+        {
+          "text": "e",
+          "start": 42.723,
+          "end": 42.763
+        },
+        {
+          "text": "trent'anni",
+          "start": 42.803,
+          "end": 43.563
+        },
+        {
+          "text": "e",
+          "start": 43.723,
+          "end": 43.763
+        },
+        {
+          "text": "usa",
+          "start": 43.823,
+          "end": 43.963
+        },
+        {
+          "text": "la",
+          "start": 44.003,
+          "end": 44.063
+        },
+        {
+          "text": "chat",
+          "start": 44.143,
+          "end": 44.403
+        },
+        {
+          "text": "passa",
+          "start": 44.743,
+          "end": 45.043
+        },
+        {
+          "text": "online",
+          "start": 45.123,
+          "end": 45.563
+        },
+        {
+          "text": "in",
+          "start": 45.603,
+          "end": 45.663
+        },
+        {
+          "text": "media",
+          "start": 45.703,
+          "end": 45.983
+        },
+        {
+          "text": "quattordici",
+          "start": 46.123,
+          "end": 46.844
+        }
+      ]
+    },
+    {
+      "start": 46.944,
+      "end": 48.784,
+      "text": "ore, con deviazione quattro.",
+      "words": [
+        {
+          "text": "ore,",
+          "start": 46.944,
+          "end": 47.144
+        },
+        {
+          "text": "con",
+          "start": 47.344,
+          "end": 47.524
+        },
+        {
+          "text": "deviazione",
+          "start": 47.564,
+          "end": 48.204
+        },
+        {
+          "text": "quattro.",
+          "start": 48.384,
+          "end": 48.784
+        }
+      ]
+    }
+  ]
+}

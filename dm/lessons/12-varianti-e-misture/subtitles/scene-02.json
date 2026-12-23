@@ -1,0 +1,757 @@
+{
+  "duration": 49.589,
+  "segments": [
+    {
+      "start": 0.285,
+      "end": 3.085,
+      "text": "Continuando a dividere arrivi a cluster di un punto solo.",
+      "words": [
+        {
+          "text": "Continuando",
+          "start": 0.285,
+          "end": 0.765
+        },
+        {
+          "text": "a",
+          "start": 0.785,
+          "end": 0.8250000000000001
+        },
+        {
+          "text": "dividere",
+          "start": 0.845,
+          "end": 1.285
+        },
+        {
+          "text": "arrivi",
+          "start": 1.445,
+          "end": 1.705
+        },
+        {
+          "text": "a",
+          "start": 1.725,
+          "end": 1.7650000000000001
+        },
+        {
+          "text": "cluster",
+          "start": 1.785,
+          "end": 2.165
+        },
+        {
+          "text": "di",
+          "start": 2.225,
+          "end": 2.285
+        },
+        {
+          "text": "un",
+          "start": 2.345,
+          "end": 2.405
+        },
+        {
+          "text": "punto",
+          "start": 2.445,
+          "end": 2.725
+        },
+        {
+          "text": "solo.",
+          "start": 2.805,
+          "end": 3.085
+        }
+      ]
+    },
+    {
+      "start": 3.705,
+      "end": 5.186,
+      "text": "Serve un criterio per dire basta.",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 3.705,
+          "end": 3.905
+        },
+        {
+          "text": "un",
+          "start": 3.945,
+          "end": 4.005
+        },
+        {
+          "text": "criterio",
+          "start": 4.025,
+          "end": 4.506
+        },
+        {
+          "text": "per",
+          "start": 4.546,
+          "end": 4.646
+        },
+        {
+          "text": "dire",
+          "start": 4.686,
+          "end": 4.846
+        },
+        {
+          "text": "basta.",
+          "start": 4.886,
+          "end": 5.186
+        }
+      ]
+    },
+    {
+      "start": 5.706,
+      "end": 7.766,
+      "text": "Il BIC mette sulla bilancia due cose:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 5.706,
+          "end": 5.806
+        },
+        {
+          "text": "BIC",
+          "start": 5.886,
+          "end": 6.126
+        },
+        {
+          "text": "mette",
+          "start": 6.526,
+          "end": 6.726
+        },
+        {
+          "text": "sulla",
+          "start": 6.766,
+          "end": 6.946
+        },
+        {
+          "text": "bilancia",
+          "start": 6.966,
+          "end": 7.286
+        },
+        {
+          "text": "due",
+          "start": 7.326,
+          "end": 7.466
+        },
+        {
+          "text": "cose:",
+          "start": 7.506,
+          "end": 7.766
+        }
+      ]
+    },
+    {
+      "start": 8.406,
+      "end": 11.266,
+      "text": "quanto bene il modello spiega i dati, e quanto è complicato.",
+      "words": [
+        {
+          "text": "quanto",
+          "start": 8.406,
+          "end": 8.706
+        },
+        {
+          "text": "bene",
+          "start": 8.746,
+          "end": 8.926
+        },
+        {
+          "text": "il",
+          "start": 8.966,
+          "end": 9.026
+        },
+        {
+          "text": "modello",
+          "start": 9.066,
+          "end": 9.366
+        },
+        {
+          "text": "spiega",
+          "start": 9.406,
+          "end": 9.686
+        },
+        {
+          "text": "i",
+          "start": 9.706,
+          "end": 9.746
+        },
+        {
+          "text": "dati,",
+          "start": 9.746,
+          "end": 10.006
+        },
+        {
+          "text": "e",
+          "start": 10.406,
+          "end": 10.446
+        },
+        {
+          "text": "quanto",
+          "start": 10.486,
+          "end": 10.686
+        },
+        {
+          "text": "è",
+          "start": 10.706,
+          "end": 10.746
+        },
+        {
+          "text": "complicato.",
+          "start": 10.766,
+          "end": 11.266
+        }
+      ]
+    },
+    {
+      "start": 12.026,
+      "end": 14.006,
+      "text": "Ogni parametro in più costa una penalità,",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 12.026,
+          "end": 12.186
+        },
+        {
+          "text": "parametro",
+          "start": 12.246,
+          "end": 12.666
+        },
+        {
+          "text": "in",
+          "start": 12.706,
+          "end": 12.766
+        },
+        {
+          "text": "più",
+          "start": 12.826,
+          "end": 12.926
+        },
+        {
+          "text": "costa",
+          "start": 13.066,
+          "end": 13.326
+        },
+        {
+          "text": "una",
+          "start": 13.366,
+          "end": 13.486
+        },
+        {
+          "text": "penalità,",
+          "start": 13.566,
+          "end": 14.006
+        }
+      ]
+    },
+    {
+      "start": 14.586,
+      "end": 16.746,
+      "text": "che cresce con il logaritmo del numero di dati.",
+      "words": [
+        {
+          "text": "che",
+          "start": 14.586,
+          "end": 14.666
+        },
+        {
+          "text": "cresce",
+          "start": 14.746,
+          "end": 15.046
+        },
+        {
+          "text": "con",
+          "start": 15.106,
+          "end": 15.226
+        },
+        {
+          "text": "il",
+          "start": 15.246,
+          "end": 15.326
+        },
+        {
+          "text": "logaritmo",
+          "start": 15.346,
+          "end": 15.846
+        },
+        {
+          "text": "del",
+          "start": 15.906,
+          "end": 16.026
+        },
+        {
+          "text": "numero",
+          "start": 16.066,
+          "end": 16.326
+        },
+        {
+          "text": "di",
+          "start": 16.346,
+          "end": 16.426
+        },
+        {
+          "text": "dati.",
+          "start": 16.466,
+          "end": 16.746
+        }
+      ]
+    },
+    {
+      "start": 17.366,
+      "end": 20.787,
+      "text": "In K-means i parametri sono soprattutto le coordinate dei centri:",
+      "words": [
+        {
+          "text": "In",
+          "start": 17.366,
+          "end": 17.446
+        },
+        {
+          "text": "K-means",
+          "start": 17.486,
+          "end": 18.026
+        },
+        {
+          "text": "i",
+          "start": 18.246,
+          "end": 18.286
+        },
+        {
+          "text": "parametri",
+          "start": 18.326,
+          "end": 18.706
+        },
+        {
+          "text": "sono",
+          "start": 18.766,
+          "end": 18.906
+        },
+        {
+          "text": "soprattutto",
+          "start": 18.987,
+          "end": 19.567
+        },
+        {
+          "text": "le",
+          "start": 19.607,
+          "end": 19.667
+        },
+        {
+          "text": "coordinate",
+          "start": 19.707,
+          "end": 20.247
+        },
+        {
+          "text": "dei",
+          "start": 20.267,
+          "end": 20.367
+        },
+        {
+          "text": "centri:",
+          "start": 20.407,
+          "end": 20.787
+        }
+      ]
+    },
+    {
+      "start": 21.087,
+      "end": 21.787,
+      "text": "K per d.",
+      "words": [
+        {
+          "text": "K",
+          "start": 21.087,
+          "end": 21.127
+        },
+        {
+          "text": "per",
+          "start": 21.547,
+          "end": 21.687
+        },
+        {
+          "text": "d.",
+          "start": 21.747,
+          "end": 21.787
+        }
+      ]
+    },
+    {
+      "start": 22.907,
+      "end": 23.647,
+      "text": "L'uso è semplice.",
+      "words": [
+        {
+          "text": "L'uso",
+          "start": 22.907,
+          "end": 23.107
+        },
+        {
+          "text": "è",
+          "start": 23.147,
+          "end": 23.187
+        },
+        {
+          "text": "semplice.",
+          "start": 23.247,
+          "end": 23.647
+        }
+      ]
+    },
+    {
+      "start": 24.187,
+      "end": 27.347,
+      "text": "Calcoli il BIC del cluster intero, poi quello dei due figli.",
+      "words": [
+        {
+          "text": "Calcoli",
+          "start": 24.187,
+          "end": 24.567
+        },
+        {
+          "text": "il",
+          "start": 24.587,
+          "end": 24.667
+        },
+        {
+          "text": "BIC",
+          "start": 24.707,
+          "end": 24.867
+        },
+        {
+          "text": "del",
+          "start": 24.967,
+          "end": 25.087
+        },
+        {
+          "text": "cluster",
+          "start": 25.127,
+          "end": 25.507
+        },
+        {
+          "text": "intero,",
+          "start": 25.567,
+          "end": 25.987
+        },
+        {
+          "text": "poi",
+          "start": 26.287,
+          "end": 26.427
+        },
+        {
+          "text": "quello",
+          "start": 26.467,
+          "end": 26.667
+        },
+        {
+          "text": "dei",
+          "start": 26.707,
+          "end": 26.827
+        },
+        {
+          "text": "due",
+          "start": 26.847,
+          "end": 26.987
+        },
+        {
+          "text": "figli.",
+          "start": 27.047,
+          "end": 27.347
+        }
+      ]
+    },
+    {
+      "start": 28.007,
+      "end": 31.807,
+      "text": "Nell'esempio, millenovecentottanta contro duemiladuecentoquarantacinque:",
+      "words": [
+        {
+          "text": "Nell'esempio,",
+          "start": 28.007,
+          "end": 28.547
+        },
+        {
+          "text": "millenovecentottanta",
+          "start": 28.947,
+          "end": 30.047
+        },
+        {
+          "text": "contro",
+          "start": 30.067,
+          "end": 30.327
+        },
+        {
+          "text": "duemiladuecentoquarantacinque:",
+          "start": 30.407,
+          "end": 31.807
+        }
+      ]
+    },
+    {
+      "start": 32.407,
+      "end": 35.668,
+      "text": "i due figli spiegano abbastanza meglio da ripagare la complessità,",
+      "words": [
+        {
+          "text": "i",
+          "start": 32.407,
+          "end": 32.447
+        },
+        {
+          "text": "due",
+          "start": 32.467,
+          "end": 32.587
+        },
+        {
+          "text": "figli",
+          "start": 32.607,
+          "end": 32.807
+        },
+        {
+          "text": "spiegano",
+          "start": 32.867,
+          "end": 33.207
+        },
+        {
+          "text": "abbastanza",
+          "start": 33.347,
+          "end": 34.068
+        },
+        {
+          "text": "meglio",
+          "start": 34.108,
+          "end": 34.448
+        },
+        {
+          "text": "da",
+          "start": 34.488,
+          "end": 34.548
+        },
+        {
+          "text": "ripagare",
+          "start": 34.588,
+          "end": 34.968
+        },
+        {
+          "text": "la",
+          "start": 35.028,
+          "end": 35.068
+        },
+        {
+          "text": "complessità,",
+          "start": 35.108,
+          "end": 35.668
+        }
+      ]
+    },
+    {
+      "start": 36.108,
+      "end": 37.188,
+      "text": "e la divisione resta.",
+      "words": [
+        {
+          "text": "e",
+          "start": 36.108,
+          "end": 36.148
+        },
+        {
+          "text": "la",
+          "start": 36.168,
+          "end": 36.228
+        },
+        {
+          "text": "divisione",
+          "start": 36.268,
+          "end": 36.708
+        },
+        {
+          "text": "resta.",
+          "start": 36.868,
+          "end": 37.188
+        }
+      ]
+    },
+    {
+      "start": 37.848,
+      "end": 40.488,
+      "text": "Se fosse stato più basso, il cluster sarebbe rimasto intero.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 37.848,
+          "end": 37.908
+        },
+        {
+          "text": "fosse",
+          "start": 37.948,
+          "end": 38.148
+        },
+        {
+          "text": "stato",
+          "start": 38.188,
+          "end": 38.388
+        },
+        {
+          "text": "più",
+          "start": 38.428,
+          "end": 38.508
+        },
+        {
+          "text": "basso,",
+          "start": 38.548,
+          "end": 38.848
+        },
+        {
+          "text": "il",
+          "start": 39.068,
+          "end": 39.148
+        },
+        {
+          "text": "cluster",
+          "start": 39.188,
+          "end": 39.548
+        },
+        {
+          "text": "sarebbe",
+          "start": 39.628,
+          "end": 39.868
+        },
+        {
+          "text": "rimasto",
+          "start": 39.908,
+          "end": 40.168
+        },
+        {
+          "text": "intero.",
+          "start": 40.208,
+          "end": 40.488
+        }
+      ]
+    },
+    {
+      "start": 41.448,
+      "end": 44.908,
+      "text": "Attenzione al segno: con questa formula più alto è meglio.",
+      "words": [
+        {
+          "text": "Attenzione",
+          "start": 41.448,
+          "end": 41.808
+        },
+        {
+          "text": "al",
+          "start": 41.828,
+          "end": 41.908
+        },
+        {
+          "text": "segno:",
+          "start": 41.968,
+          "end": 42.248
+        },
+        {
+          "text": "con",
+          "start": 42.748,
+          "end": 42.868
+        },
+        {
+          "text": "questa",
+          "start": 42.908,
+          "end": 43.128
+        },
+        {
+          "text": "formula",
+          "start": 43.208,
+          "end": 43.648
+        },
+        {
+          "text": "più",
+          "start": 43.808,
+          "end": 43.928
+        },
+        {
+          "text": "alto",
+          "start": 44.008,
+          "end": 44.288
+        },
+        {
+          "text": "è",
+          "start": 44.428,
+          "end": 44.468
+        },
+        {
+          "text": "meglio.",
+          "start": 44.568,
+          "end": 44.908
+        }
+      ]
+    },
+    {
+      "start": 45.408,
+      "end": 49.089,
+      "text": "In altri testi, e in alcune librerie, il BIC è definito al contrario.",
+      "words": [
+        {
+          "text": "In",
+          "start": 45.408,
+          "end": 45.488
+        },
+        {
+          "text": "altri",
+          "start": 45.508,
+          "end": 45.708
+        },
+        {
+          "text": "testi,",
+          "start": 45.768,
+          "end": 46.148
+        },
+        {
+          "text": "e",
+          "start": 46.328,
+          "end": 46.368
+        },
+        {
+          "text": "in",
+          "start": 46.408,
+          "end": 46.468
+        },
+        {
+          "text": "alcune",
+          "start": 46.488,
+          "end": 46.768
+        },
+        {
+          "text": "librerie,",
+          "start": 46.808,
+          "end": 47.268
+        },
+        {
+          "text": "il",
+          "start": 47.688,
+          "end": 47.768
+        },
+        {
+          "text": "BIC",
+          "start": 47.828,
+          "end": 48.009
+        },
+        {
+          "text": "è",
+          "start": 48.089,
+          "end": 48.129
+        },
+        {
+          "text": "definito",
+          "start": 48.149,
+          "end": 48.529
+        },
+        {
+          "text": "al",
+          "start": 48.549,
+          "end": 48.629
+        },
+        {
+          "text": "contrario.",
+          "start": 48.649,
+          "end": 49.089
+        }
+      ]
+    }
+  ]
+}

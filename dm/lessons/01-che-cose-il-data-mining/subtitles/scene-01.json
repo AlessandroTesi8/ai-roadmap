@@ -1,0 +1,769 @@
+{
+  "duration": 52.562,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 3.701,
+      "text": "Ogni giorno raccogliamo più dati di quanti ne possiamo guardare.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 0.04,
+          "end": 0.22
+        },
+        {
+          "text": "giorno",
+          "start": 0.3,
+          "end": 0.64
+        },
+        {
+          "text": "raccogliamo",
+          "start": 0.88,
+          "end": 1.32
+        },
+        {
+          "text": "più",
+          "start": 1.48,
+          "end": 1.64
+        },
+        {
+          "text": "dati",
+          "start": 1.78,
+          "end": 2.14
+        },
+        {
+          "text": "di",
+          "start": 2.26,
+          "end": 2.32
+        },
+        {
+          "text": "quanti",
+          "start": 2.38,
+          "end": 2.64
+        },
+        {
+          "text": "ne",
+          "start": 2.701,
+          "end": 2.761
+        },
+        {
+          "text": "possiamo",
+          "start": 2.801,
+          "end": 3.161
+        },
+        {
+          "text": "guardare.",
+          "start": 3.221,
+          "end": 3.701
+        }
+      ]
+    },
+    {
+      "start": 4.421,
+      "end": 5.481,
+      "text": "Il problema non è averli.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 4.421,
+          "end": 4.501
+        },
+        {
+          "text": "problema",
+          "start": 4.521,
+          "end": 4.841
+        },
+        {
+          "text": "non",
+          "start": 4.901,
+          "end": 5.001
+        },
+        {
+          "text": "è",
+          "start": 5.041,
+          "end": 5.081
+        },
+        {
+          "text": "averli.",
+          "start": 5.101,
+          "end": 5.481
+        }
+      ]
+    },
+    {
+      "start": 5.861,
+      "end": 7.641,
+      "text": "Il problema è capirci qualcosa.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 5.861,
+          "end": 5.961
+        },
+        {
+          "text": "problema",
+          "start": 6.021,
+          "end": 6.381
+        },
+        {
+          "text": "è",
+          "start": 6.501,
+          "end": 6.541
+        },
+        {
+          "text": "capirci",
+          "start": 6.641,
+          "end": 7.101
+        },
+        {
+          "text": "qualcosa.",
+          "start": 7.141,
+          "end": 7.641
+        }
+      ]
+    },
+    {
+      "start": 8.442,
+      "end": 10.222,
+      "text": "Il data mining è proprio questo:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 8.442,
+          "end": 8.542
+        },
+        {
+          "text": "data",
+          "start": 8.602,
+          "end": 8.842
+        },
+        {
+          "text": "mining",
+          "start": 8.902,
+          "end": 9.302
+        },
+        {
+          "text": "è",
+          "start": 9.482,
+          "end": 9.522
+        },
+        {
+          "text": "proprio",
+          "start": 9.582,
+          "end": 9.842
+        },
+        {
+          "text": "questo:",
+          "start": 9.902,
+          "end": 10.222
+        }
+      ]
+    },
+    {
+      "start": 10.782,
+      "end": 15.163,
+      "text": "tecniche efficienti per scavare in collezioni enormi, e tirare fuori schemi utili.",
+      "words": [
+        {
+          "text": "tecniche",
+          "start": 10.782,
+          "end": 11.202
+        },
+        {
+          "text": "efficienti",
+          "start": 11.242,
+          "end": 11.762
+        },
+        {
+          "text": "per",
+          "start": 11.802,
+          "end": 11.902
+        },
+        {
+          "text": "scavare",
+          "start": 11.942,
+          "end": 12.262
+        },
+        {
+          "text": "in",
+          "start": 12.302,
+          "end": 12.362
+        },
+        {
+          "text": "collezioni",
+          "start": 12.402,
+          "end": 12.902
+        },
+        {
+          "text": "enormi,",
+          "start": 12.982,
+          "end": 13.463
+        },
+        {
+          "text": "e",
+          "start": 13.803,
+          "end": 13.843
+        },
+        {
+          "text": "tirare",
+          "start": 13.943,
+          "end": 14.203
+        },
+        {
+          "text": "fuori",
+          "start": 14.243,
+          "end": 14.443
+        },
+        {
+          "text": "schemi",
+          "start": 14.503,
+          "end": 14.783
+        },
+        {
+          "text": "utili.",
+          "start": 14.883,
+          "end": 15.163
+        }
+      ]
+    },
+    {
+      "start": 15.703,
+      "end": 16.903,
+      "text": "E possibilmente inattesi.",
+      "words": [
+        {
+          "text": "E",
+          "start": 15.703,
+          "end": 15.743
+        },
+        {
+          "text": "possibilmente",
+          "start": 15.843,
+          "end": 16.403
+        },
+        {
+          "text": "inattesi.",
+          "start": 16.443,
+          "end": 16.903
+        }
+      ]
+    },
+    {
+      "start": 17.723,
+      "end": 20.124,
+      "text": "Se scopro che chi compra il pane compra anche il latte,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 17.723,
+          "end": 17.783
+        },
+        {
+          "text": "scopro",
+          "start": 17.843,
+          "end": 18.183
+        },
+        {
+          "text": "che",
+          "start": 18.223,
+          "end": 18.303
+        },
+        {
+          "text": "chi",
+          "start": 18.363,
+          "end": 18.443
+        },
+        {
+          "text": "compra",
+          "start": 18.503,
+          "end": 18.763
+        },
+        {
+          "text": "il",
+          "start": 18.804,
+          "end": 18.864
+        },
+        {
+          "text": "pane",
+          "start": 18.904,
+          "end": 19.204
+        },
+        {
+          "text": "compra",
+          "start": 19.264,
+          "end": 19.504
+        },
+        {
+          "text": "anche",
+          "start": 19.544,
+          "end": 19.704
+        },
+        {
+          "text": "il",
+          "start": 19.724,
+          "end": 19.764
+        },
+        {
+          "text": "latte,",
+          "start": 19.784,
+          "end": 20.124
+        }
+      ]
+    },
+    {
+      "start": 20.804,
+      "end": 21.864,
+      "text": "grazie, lo sapevo già.",
+      "words": [
+        {
+          "text": "grazie,",
+          "start": 20.804,
+          "end": 21.184
+        },
+        {
+          "text": "lo",
+          "start": 21.344,
+          "end": 21.424
+        },
+        {
+          "text": "sapevo",
+          "start": 21.464,
+          "end": 21.724
+        },
+        {
+          "text": "già.",
+          "start": 21.784,
+          "end": 21.864
+        }
+      ]
+    },
+    {
+      "start": 22.884,
+      "end": 26.405,
+      "text": "C'è un motivo commerciale: conoscere i clienti, scoprire le frodi,",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 22.884,
+          "end": 22.984
+        },
+        {
+          "text": "un",
+          "start": 23.004,
+          "end": 23.044
+        },
+        {
+          "text": "motivo",
+          "start": 23.064,
+          "end": 23.324
+        },
+        {
+          "text": "commerciale:",
+          "start": 23.364,
+          "end": 23.884
+        },
+        {
+          "text": "conoscere",
+          "start": 24.245,
+          "end": 24.645
+        },
+        {
+          "text": "i",
+          "start": 24.665,
+          "end": 24.705
+        },
+        {
+          "text": "clienti,",
+          "start": 24.705,
+          "end": 25.145
+        },
+        {
+          "text": "scoprire",
+          "start": 25.425,
+          "end": 25.865
+        },
+        {
+          "text": "le",
+          "start": 25.925,
+          "end": 25.985
+        },
+        {
+          "text": "frodi,",
+          "start": 26.025,
+          "end": 26.405
+        }
+      ]
+    },
+    {
+      "start": 26.645,
+      "end": 28.045,
+      "text": "offrire servizi su misura.",
+      "words": [
+        {
+          "text": "offrire",
+          "start": 26.645,
+          "end": 27.005
+        },
+        {
+          "text": "servizi",
+          "start": 27.085,
+          "end": 27.505
+        },
+        {
+          "text": "su",
+          "start": 27.565,
+          "end": 27.645
+        },
+        {
+          "text": "misura.",
+          "start": 27.705,
+          "end": 28.045
+        }
+      ]
+    },
+    {
+      "start": 28.725,
+      "end": 33.646,
+      "text": "E c'è un motivo scientifico: un satellite produce più immagini di quante un gruppo di",
+      "words": [
+        {
+          "text": "E",
+          "start": 28.725,
+          "end": 28.765
+        },
+        {
+          "text": "c'è",
+          "start": 28.805,
+          "end": 28.885
+        },
+        {
+          "text": "un",
+          "start": 28.925,
+          "end": 28.985
+        },
+        {
+          "text": "motivo",
+          "start": 29.005,
+          "end": 29.265
+        },
+        {
+          "text": "scientifico:",
+          "start": 29.345,
+          "end": 30.046
+        },
+        {
+          "text": "un",
+          "start": 30.586,
+          "end": 30.686
+        },
+        {
+          "text": "satellite",
+          "start": 30.746,
+          "end": 31.186
+        },
+        {
+          "text": "produce",
+          "start": 31.226,
+          "end": 31.586
+        },
+        {
+          "text": "più",
+          "start": 31.666,
+          "end": 31.786
+        },
+        {
+          "text": "immagini",
+          "start": 31.866,
+          "end": 32.526
+        },
+        {
+          "text": "di",
+          "start": 32.706,
+          "end": 32.766
+        },
+        {
+          "text": "quante",
+          "start": 32.806,
+          "end": 33.126
+        },
+        {
+          "text": "un",
+          "start": 33.166,
+          "end": 33.226
+        },
+        {
+          "text": "gruppo",
+          "start": 33.266,
+          "end": 33.546
+        },
+        {
+          "text": "di",
+          "start": 33.586,
+          "end": 33.646
+        }
+      ]
+    },
+    {
+      "start": 33.666,
+      "end": 35.227,
+      "text": "ricerca possa sfogliare in una vita.",
+      "words": [
+        {
+          "text": "ricerca",
+          "start": 33.666,
+          "end": 34.006
+        },
+        {
+          "text": "possa",
+          "start": 34.066,
+          "end": 34.266
+        },
+        {
+          "text": "sfogliare",
+          "start": 34.306,
+          "end": 34.706
+        },
+        {
+          "text": "in",
+          "start": 34.746,
+          "end": 34.806
+        },
+        {
+          "text": "una",
+          "start": 34.826,
+          "end": 34.947
+        },
+        {
+          "text": "vita.",
+          "start": 34.987,
+          "end": 35.227
+        }
+      ]
+    },
+    {
+      "start": 37.067,
+      "end": 38.327,
+      "text": "Non è una disciplina isolata.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 37.067,
+          "end": 37.187
+        },
+        {
+          "text": "è",
+          "start": 37.247,
+          "end": 37.287
+        },
+        {
+          "text": "una",
+          "start": 37.307,
+          "end": 37.407
+        },
+        {
+          "text": "disciplina",
+          "start": 37.427,
+          "end": 37.847
+        },
+        {
+          "text": "isolata.",
+          "start": 37.907,
+          "end": 38.327
+        }
+      ]
+    },
+    {
+      "start": 39.027,
+      "end": 42.868,
+      "text": "Prende idee dalla statistica, dal machine learning, dai database,",
+      "words": [
+        {
+          "text": "Prende",
+          "start": 39.027,
+          "end": 39.267
+        },
+        {
+          "text": "idee",
+          "start": 39.327,
+          "end": 39.507
+        },
+        {
+          "text": "dalla",
+          "start": 39.547,
+          "end": 39.727
+        },
+        {
+          "text": "statistica,",
+          "start": 39.767,
+          "end": 40.348
+        },
+        {
+          "text": "dal",
+          "start": 40.628,
+          "end": 40.748
+        },
+        {
+          "text": "machine",
+          "start": 40.808,
+          "end": 41.128
+        },
+        {
+          "text": "learning,",
+          "start": 41.188,
+          "end": 41.608
+        },
+        {
+          "text": "dai",
+          "start": 42.008,
+          "end": 42.168
+        },
+        {
+          "text": "database,",
+          "start": 42.208,
+          "end": 42.868
+        }
+      ]
+    },
+    {
+      "start": 42.968,
+      "end": 44.088,
+      "text": "dalla visualizzazione.",
+      "words": [
+        {
+          "text": "dalla",
+          "start": 42.968,
+          "end": 43.168
+        },
+        {
+          "text": "visualizzazione.",
+          "start": 43.208,
+          "end": 44.088
+        }
+      ]
+    },
+    {
+      "start": 45.008,
+      "end": 49.909,
+      "text": "La parola che le tiene insieme è efficienza: un metodo bellissimo che non regge un",
+      "words": [
+        {
+          "text": "La",
+          "start": 45.008,
+          "end": 45.088
+        },
+        {
+          "text": "parola",
+          "start": 45.128,
+          "end": 45.388
+        },
+        {
+          "text": "che",
+          "start": 45.428,
+          "end": 45.508
+        },
+        {
+          "text": "le",
+          "start": 45.548,
+          "end": 45.608
+        },
+        {
+          "text": "tiene",
+          "start": 45.649,
+          "end": 45.849
+        },
+        {
+          "text": "insieme",
+          "start": 45.889,
+          "end": 46.269
+        },
+        {
+          "text": "è",
+          "start": 46.349,
+          "end": 46.389
+        },
+        {
+          "text": "efficienza:",
+          "start": 46.609,
+          "end": 47.349
+        },
+        {
+          "text": "un",
+          "start": 47.869,
+          "end": 47.969
+        },
+        {
+          "text": "metodo",
+          "start": 48.009,
+          "end": 48.309
+        },
+        {
+          "text": "bellissimo",
+          "start": 48.369,
+          "end": 49.069
+        },
+        {
+          "text": "che",
+          "start": 49.169,
+          "end": 49.249
+        },
+        {
+          "text": "non",
+          "start": 49.349,
+          "end": 49.469
+        },
+        {
+          "text": "regge",
+          "start": 49.549,
+          "end": 49.789
+        },
+        {
+          "text": "un",
+          "start": 49.869,
+          "end": 49.909
+        }
+      ]
+    },
+    {
+      "start": 49.949,
+      "end": 52.03,
+      "text": "milione di righe, qui, serve a poco.",
+      "words": [
+        {
+          "text": "milione",
+          "start": 49.949,
+          "end": 50.389
+        },
+        {
+          "text": "di",
+          "start": 50.429,
+          "end": 50.489
+        },
+        {
+          "text": "righe,",
+          "start": 50.549,
+          "end": 50.809
+        },
+        {
+          "text": "qui,",
+          "start": 51.17,
+          "end": 51.29
+        },
+        {
+          "text": "serve",
+          "start": 51.53,
+          "end": 51.71
+        },
+        {
+          "text": "a",
+          "start": 51.73,
+          "end": 51.77
+        },
+        {
+          "text": "poco.",
+          "start": 51.81,
+          "end": 52.03
+        }
+      ]
+    }
+  ]
+}

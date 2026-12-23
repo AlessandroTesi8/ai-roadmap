@@ -1,0 +1,717 @@
+{
+  "duration": 51.832,
+  "segments": [
+    {
+      "start": 0.488,
+      "end": 3.088,
+      "text": "Un modello fa ottantacinque per cento su trenta esempi,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.488,
+          "end": 0.548
+        },
+        {
+          "text": "modello",
+          "start": 0.588,
+          "end": 0.908
+        },
+        {
+          "text": "fa",
+          "start": 0.968,
+          "end": 1.048
+        },
+        {
+          "text": "ottantacinque",
+          "start": 1.108,
+          "end": 1.688
+        },
+        {
+          "text": "per",
+          "start": 1.728,
+          "end": 1.828
+        },
+        {
+          "text": "cento",
+          "start": 1.868,
+          "end": 2.148
+        },
+        {
+          "text": "su",
+          "start": 2.228,
+          "end": 2.288
+        },
+        {
+          "text": "trenta",
+          "start": 2.368,
+          "end": 2.628
+        },
+        {
+          "text": "esempi,",
+          "start": 2.668,
+          "end": 3.088
+        }
+      ]
+    },
+    {
+      "start": 3.368,
+      "end": 5.389,
+      "text": "un altro settantacinque su cinquemila.",
+      "words": [
+        {
+          "text": "un",
+          "start": 3.368,
+          "end": 3.448
+        },
+        {
+          "text": "altro",
+          "start": 3.488,
+          "end": 3.728
+        },
+        {
+          "text": "settantacinque",
+          "start": 3.788,
+          "end": 4.608
+        },
+        {
+          "text": "su",
+          "start": 4.648,
+          "end": 4.708
+        },
+        {
+          "text": "cinquemila.",
+          "start": 4.809,
+          "end": 5.389
+        }
+      ]
+    },
+    {
+      "start": 6.069,
+      "end": 6.749,
+      "text": "Il primo è migliore?",
+      "words": [
+        {
+          "text": "Il",
+          "start": 6.069,
+          "end": 6.149
+        },
+        {
+          "text": "primo",
+          "start": 6.169,
+          "end": 6.329
+        },
+        {
+          "text": "è",
+          "start": 6.369,
+          "end": 6.409
+        },
+        {
+          "text": "migliore?",
+          "start": 6.409,
+          "end": 6.749
+        }
+      ]
+    },
+    {
+      "start": 7.929,
+      "end": 11.209,
+      "text": "Ogni accuratezza misurata è come lanciare una moneta truccata:",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 7.929,
+          "end": 8.109
+        },
+        {
+          "text": "accuratezza",
+          "start": 8.169,
+          "end": 8.729
+        },
+        {
+          "text": "misurata",
+          "start": 8.789,
+          "end": 9.309
+        },
+        {
+          "text": "è",
+          "start": 9.589,
+          "end": 9.629
+        },
+        {
+          "text": "come",
+          "start": 9.689,
+          "end": 9.849
+        },
+        {
+          "text": "lanciare",
+          "start": 9.909,
+          "end": 10.269
+        },
+        {
+          "text": "una",
+          "start": 10.29,
+          "end": 10.389
+        },
+        {
+          "text": "moneta",
+          "start": 10.409,
+          "end": 10.689
+        },
+        {
+          "text": "truccata:",
+          "start": 10.73,
+          "end": 11.209
+        }
+      ]
+    },
+    {
+      "start": 11.909,
+      "end": 13.609,
+      "text": "con pochi lanci, il risultato balla.",
+      "words": [
+        {
+          "text": "con",
+          "start": 11.909,
+          "end": 12.029
+        },
+        {
+          "text": "pochi",
+          "start": 12.069,
+          "end": 12.249
+        },
+        {
+          "text": "lanci,",
+          "start": 12.29,
+          "end": 12.609
+        },
+        {
+          "text": "il",
+          "start": 12.749,
+          "end": 12.829
+        },
+        {
+          "text": "risultato",
+          "start": 12.87,
+          "end": 13.249
+        },
+        {
+          "text": "balla.",
+          "start": 13.309,
+          "end": 13.609
+        }
+      ]
+    },
+    {
+      "start": 14.429,
+      "end": 17.489,
+      "text": "Questa formula dà l'intervallo in cui sta quella vera.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 14.429,
+          "end": 14.65
+        },
+        {
+          "text": "formula",
+          "start": 14.689,
+          "end": 15.15
+        },
+        {
+          "text": "dà",
+          "start": 15.489,
+          "end": 15.569
+        },
+        {
+          "text": "l'intervallo",
+          "start": 15.65,
+          "end": 16.329
+        },
+        {
+          "text": "in",
+          "start": 16.389,
+          "end": 16.469
+        },
+        {
+          "text": "cui",
+          "start": 16.529,
+          "end": 16.669
+        },
+        {
+          "text": "sta",
+          "start": 16.73,
+          "end": 16.849
+        },
+        {
+          "text": "quella",
+          "start": 16.95,
+          "end": 17.209
+        },
+        {
+          "text": "vera.",
+          "start": 17.249,
+          "end": 17.489
+        }
+      ]
+    },
+    {
+      "start": 18.57,
+      "end": 22.891,
+      "text": "Con cento esempi, un ottanta per cento può essere settantuno o ottantasette.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 18.57,
+          "end": 18.71
+        },
+        {
+          "text": "cento",
+          "start": 18.77,
+          "end": 19.05
+        },
+        {
+          "text": "esempi,",
+          "start": 19.09,
+          "end": 19.55
+        },
+        {
+          "text": "un",
+          "start": 19.77,
+          "end": 19.85
+        },
+        {
+          "text": "ottanta",
+          "start": 19.891,
+          "end": 20.27
+        },
+        {
+          "text": "per",
+          "start": 20.31,
+          "end": 20.41
+        },
+        {
+          "text": "cento",
+          "start": 20.49,
+          "end": 20.79
+        },
+        {
+          "text": "può",
+          "start": 20.831,
+          "end": 20.91
+        },
+        {
+          "text": "essere",
+          "start": 20.971,
+          "end": 21.21
+        },
+        {
+          "text": "settantuno",
+          "start": 21.251,
+          "end": 21.91
+        },
+        {
+          "text": "o",
+          "start": 22.031,
+          "end": 22.071
+        },
+        {
+          "text": "ottantasette.",
+          "start": 22.13,
+          "end": 22.891
+        }
+      ]
+    },
+    {
+      "start": 23.611,
+      "end": 25.45,
+      "text": "Con cinquemila, è quasi fermo.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 23.611,
+          "end": 23.751
+        },
+        {
+          "text": "cinquemila,",
+          "start": 23.831,
+          "end": 24.43
+        },
+        {
+          "text": "è",
+          "start": 24.79,
+          "end": 24.831
+        },
+        {
+          "text": "quasi",
+          "start": 24.891,
+          "end": 25.09
+        },
+        {
+          "text": "fermo.",
+          "start": 25.15,
+          "end": 25.45
+        }
+      ]
+    },
+    {
+      "start": 26.671,
+      "end": 29.55,
+      "text": "Per confrontare due modelli guarda la differenza degli errori:",
+      "words": [
+        {
+          "text": "Per",
+          "start": 26.671,
+          "end": 26.77
+        },
+        {
+          "text": "confrontare",
+          "start": 26.79,
+          "end": 27.29
+        },
+        {
+          "text": "due",
+          "start": 27.37,
+          "end": 27.471
+        },
+        {
+          "text": "modelli",
+          "start": 27.49,
+          "end": 27.831
+        },
+        {
+          "text": "guarda",
+          "start": 28.031,
+          "end": 28.29
+        },
+        {
+          "text": "la",
+          "start": 28.35,
+          "end": 28.41
+        },
+        {
+          "text": "differenza",
+          "start": 28.43,
+          "end": 28.95
+        },
+        {
+          "text": "degli",
+          "start": 28.99,
+          "end": 29.171
+        },
+        {
+          "text": "errori:",
+          "start": 29.21,
+          "end": 29.55
+        }
+      ]
+    },
+    {
+      "start": 30.07,
+      "end": 30.63,
+      "text": "dieci punti.",
+      "words": [
+        {
+          "text": "dieci",
+          "start": 30.07,
+          "end": 30.29
+        },
+        {
+          "text": "punti.",
+          "start": 30.331,
+          "end": 30.63
+        }
+      ]
+    },
+    {
+      "start": 31.492,
+      "end": 35.632,
+      "text": "Le due incertezze si sommano, e quasi tutta viene dai trenta esempi.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 31.492,
+          "end": 31.551
+        },
+        {
+          "text": "due",
+          "start": 31.591,
+          "end": 31.691
+        },
+        {
+          "text": "incertezze",
+          "start": 31.712,
+          "end": 32.132
+        },
+        {
+          "text": "si",
+          "start": 32.191,
+          "end": 32.251
+        },
+        {
+          "text": "sommano,",
+          "start": 32.311,
+          "end": 32.691
+        },
+        {
+          "text": "e",
+          "start": 33.191,
+          "end": 33.231
+        },
+        {
+          "text": "quasi",
+          "start": 33.511,
+          "end": 33.791
+        },
+        {
+          "text": "tutta",
+          "start": 33.852,
+          "end": 34.191
+        },
+        {
+          "text": "viene",
+          "start": 34.391,
+          "end": 34.651
+        },
+        {
+          "text": "dai",
+          "start": 34.691,
+          "end": 34.831
+        },
+        {
+          "text": "trenta",
+          "start": 34.891,
+          "end": 35.171
+        },
+        {
+          "text": "esempi.",
+          "start": 35.231,
+          "end": 35.632
+        }
+      ]
+    },
+    {
+      "start": 36.412,
+      "end": 40.212,
+      "text": "Il risultato è dieci punti, più o meno quasi tredici.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 36.412,
+          "end": 36.492
+        },
+        {
+          "text": "risultato",
+          "start": 36.531,
+          "end": 36.971
+        },
+        {
+          "text": "è",
+          "start": 37.031,
+          "end": 37.072
+        },
+        {
+          "text": "dieci",
+          "start": 37.371,
+          "end": 37.691
+        },
+        {
+          "text": "punti,",
+          "start": 37.731,
+          "end": 38.111
+        },
+        {
+          "text": "più",
+          "start": 38.591,
+          "end": 38.751
+        },
+        {
+          "text": "o",
+          "start": 38.852,
+          "end": 38.892
+        },
+        {
+          "text": "meno",
+          "start": 38.931,
+          "end": 39.231
+        },
+        {
+          "text": "quasi",
+          "start": 39.471,
+          "end": 39.751
+        },
+        {
+          "text": "tredici.",
+          "start": 39.791,
+          "end": 40.212
+        }
+      ]
+    },
+    {
+      "start": 41.051,
+      "end": 42.391,
+      "text": "Dentro l'intervallo c'è lo zero:",
+      "words": [
+        {
+          "text": "Dentro",
+          "start": 41.051,
+          "end": 41.331
+        },
+        {
+          "text": "l'intervallo",
+          "start": 41.371,
+          "end": 41.852
+        },
+        {
+          "text": "c'è",
+          "start": 41.871,
+          "end": 41.951
+        },
+        {
+          "text": "lo",
+          "start": 42.011,
+          "end": 42.072
+        },
+        {
+          "text": "zero:",
+          "start": 42.151,
+          "end": 42.391
+        }
+      ]
+    },
+    {
+      "start": 43.011,
+      "end": 44.293,
+      "text": "non puoi dire chi è migliore.",
+      "words": [
+        {
+          "text": "non",
+          "start": 43.011,
+          "end": 43.151
+        },
+        {
+          "text": "puoi",
+          "start": 43.191,
+          "end": 43.352
+        },
+        {
+          "text": "dire",
+          "start": 43.391,
+          "end": 43.591
+        },
+        {
+          "text": "chi",
+          "start": 43.671,
+          "end": 43.751
+        },
+        {
+          "text": "è",
+          "start": 43.811,
+          "end": 43.852
+        },
+        {
+          "text": "migliore.",
+          "start": 43.871,
+          "end": 44.293
+        }
+      ]
+    },
+    {
+      "start": 45.192,
+      "end": 48.712,
+      "text": "All'esame la frase che conta è questa: se contiene lo zero,",
+      "words": [
+        {
+          "text": "All'esame",
+          "start": 45.192,
+          "end": 45.712
+        },
+        {
+          "text": "la",
+          "start": 45.912,
+          "end": 45.992
+        },
+        {
+          "text": "frase",
+          "start": 46.032,
+          "end": 46.272
+        },
+        {
+          "text": "che",
+          "start": 46.312,
+          "end": 46.392
+        },
+        {
+          "text": "conta",
+          "start": 46.432,
+          "end": 46.653
+        },
+        {
+          "text": "è",
+          "start": 46.653,
+          "end": 46.693
+        },
+        {
+          "text": "questa:",
+          "start": 46.772,
+          "end": 47.132
+        },
+        {
+          "text": "se",
+          "start": 47.632,
+          "end": 47.712
+        },
+        {
+          "text": "contiene",
+          "start": 47.772,
+          "end": 48.233
+        },
+        {
+          "text": "lo",
+          "start": 48.293,
+          "end": 48.373
+        },
+        {
+          "text": "zero,",
+          "start": 48.453,
+          "end": 48.712
+        }
+      ]
+    },
+    {
+      "start": 48.932,
+      "end": 51.332,
+      "text": "la differenza non è statisticamente significativa.",
+      "words": [
+        {
+          "text": "la",
+          "start": 48.932,
+          "end": 48.992
+        },
+        {
+          "text": "differenza",
+          "start": 49.032,
+          "end": 49.532
+        },
+        {
+          "text": "non",
+          "start": 49.653,
+          "end": 49.812
+        },
+        {
+          "text": "è",
+          "start": 49.852,
+          "end": 49.892
+        },
+        {
+          "text": "statisticamente",
+          "start": 49.953,
+          "end": 50.653
+        },
+        {
+          "text": "significativa.",
+          "start": 50.692,
+          "end": 51.332
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,758 @@
+{
+  "duration": 47.086,
+  "segments": [
+    {
+      "start": 0.629,
+      "end": 4.029,
+      "text": "Una variabile alla volta non basta: le relazioni stanno fra le colonne.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.629,
+          "end": 0.749
+        },
+        {
+          "text": "variabile",
+          "start": 0.769,
+          "end": 1.129
+        },
+        {
+          "text": "alla",
+          "start": 1.149,
+          "end": 1.249
+        },
+        {
+          "text": "volta",
+          "start": 1.269,
+          "end": 1.449
+        },
+        {
+          "text": "non",
+          "start": 1.469,
+          "end": 1.569
+        },
+        {
+          "text": "basta:",
+          "start": 1.589,
+          "end": 1.869
+        },
+        {
+          "text": "le",
+          "start": 2.369,
+          "end": 2.429
+        },
+        {
+          "text": "relazioni",
+          "start": 2.469,
+          "end": 2.969
+        },
+        {
+          "text": "stanno",
+          "start": 3.049,
+          "end": 3.329
+        },
+        {
+          "text": "fra",
+          "start": 3.369,
+          "end": 3.469
+        },
+        {
+          "text": "le",
+          "start": 3.549,
+          "end": 3.609
+        },
+        {
+          "text": "colonne.",
+          "start": 3.629,
+          "end": 4.029
+        }
+      ]
+    },
+    {
+      "start": 4.669,
+      "end": 9.09,
+      "text": "Lo scatter plot mette due attributi sugli assi, e un terzo nel colore.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 4.669,
+          "end": 4.749
+        },
+        {
+          "text": "scatter",
+          "start": 4.829,
+          "end": 5.209
+        },
+        {
+          "text": "plot",
+          "start": 5.289,
+          "end": 5.549
+        },
+        {
+          "text": "mette",
+          "start": 5.829,
+          "end": 6.109
+        },
+        {
+          "text": "due",
+          "start": 6.249,
+          "end": 6.449
+        },
+        {
+          "text": "attributi",
+          "start": 6.489,
+          "end": 6.889
+        },
+        {
+          "text": "sugli",
+          "start": 6.949,
+          "end": 7.149
+        },
+        {
+          "text": "assi,",
+          "start": 7.209,
+          "end": 7.489
+        },
+        {
+          "text": "e",
+          "start": 7.769,
+          "end": 7.809
+        },
+        {
+          "text": "un",
+          "start": 7.889,
+          "end": 8.01
+        },
+        {
+          "text": "terzo",
+          "start": 8.09,
+          "end": 8.45
+        },
+        {
+          "text": "nel",
+          "start": 8.61,
+          "end": 8.73
+        },
+        {
+          "text": "colore.",
+          "start": 8.77,
+          "end": 9.09
+        }
+      ]
+    },
+    {
+      "start": 9.77,
+      "end": 13.49,
+      "text": "Con lunghezza e larghezza del petalo, le tre specie di iris si separano quasi da",
+      "words": [
+        {
+          "text": "Con",
+          "start": 9.77,
+          "end": 9.91
+        },
+        {
+          "text": "lunghezza",
+          "start": 9.97,
+          "end": 10.39
+        },
+        {
+          "text": "e",
+          "start": 10.43,
+          "end": 10.47
+        },
+        {
+          "text": "larghezza",
+          "start": 10.49,
+          "end": 10.87
+        },
+        {
+          "text": "del",
+          "start": 10.91,
+          "end": 11.03
+        },
+        {
+          "text": "petalo,",
+          "start": 11.13,
+          "end": 11.51
+        },
+        {
+          "text": "le",
+          "start": 11.75,
+          "end": 11.81
+        },
+        {
+          "text": "tre",
+          "start": 11.85,
+          "end": 11.97
+        },
+        {
+          "text": "specie",
+          "start": 12.01,
+          "end": 12.23
+        },
+        {
+          "text": "di",
+          "start": 12.29,
+          "end": 12.35
+        },
+        {
+          "text": "iris",
+          "start": 12.39,
+          "end": 12.61
+        },
+        {
+          "text": "si",
+          "start": 12.71,
+          "end": 12.79
+        },
+        {
+          "text": "separano",
+          "start": 12.83,
+          "end": 13.17
+        },
+        {
+          "text": "quasi",
+          "start": 13.21,
+          "end": 13.39
+        },
+        {
+          "text": "da",
+          "start": 13.43,
+          "end": 13.49
+        }
+      ]
+    },
+    {
+      "start": 13.55,
+      "end": 13.77,
+      "text": "sole.",
+      "words": [
+        {
+          "text": "sole.",
+          "start": 13.55,
+          "end": 13.77
+        }
+      ]
+    },
+    {
+      "start": 14.43,
+      "end": 17.21,
+      "text": "E vedi anche gli outlier che, attributo per attributo,",
+      "words": [
+        {
+          "text": "E",
+          "start": 14.43,
+          "end": 14.47
+        },
+        {
+          "text": "vedi",
+          "start": 14.51,
+          "end": 14.69
+        },
+        {
+          "text": "anche",
+          "start": 14.77,
+          "end": 14.97
+        },
+        {
+          "text": "gli",
+          "start": 15.01,
+          "end": 15.09
+        },
+        {
+          "text": "outlier",
+          "start": 15.13,
+          "end": 15.79
+        },
+        {
+          "text": "che,",
+          "start": 15.89,
+          "end": 15.99
+        },
+        {
+          "text": "attributo",
+          "start": 16.15,
+          "end": 16.59
+        },
+        {
+          "text": "per",
+          "start": 16.63,
+          "end": 16.71
+        },
+        {
+          "text": "attributo,",
+          "start": 16.75,
+          "end": 17.21
+        }
+      ]
+    },
+    {
+      "start": 17.43,
+      "end": 18.27,
+      "text": "sembravano normali.",
+      "words": [
+        {
+          "text": "sembravano",
+          "start": 17.43,
+          "end": 17.85
+        },
+        {
+          "text": "normali.",
+          "start": 17.89,
+          "end": 18.27
+        }
+      ]
+    },
+    {
+      "start": 19.03,
+      "end": 20.931,
+      "text": "La scatter matrix fa tutte le coppie.",
+      "words": [
+        {
+          "text": "La",
+          "start": 19.03,
+          "end": 19.11
+        },
+        {
+          "text": "scatter",
+          "start": 19.15,
+          "end": 19.45
+        },
+        {
+          "text": "matrix",
+          "start": 19.51,
+          "end": 19.83
+        },
+        {
+          "text": "fa",
+          "start": 20.09,
+          "end": 20.171
+        },
+        {
+          "text": "tutte",
+          "start": 20.311,
+          "end": 20.531
+        },
+        {
+          "text": "le",
+          "start": 20.551,
+          "end": 20.611
+        },
+        {
+          "text": "coppie.",
+          "start": 20.631,
+          "end": 20.931
+        }
+      ]
+    },
+    {
+      "start": 21.791,
+      "end": 25.111,
+      "text": "Quando gli attributi sono tanti, ci sono le coordinate parallele:",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 21.791,
+          "end": 22.031
+        },
+        {
+          "text": "gli",
+          "start": 22.051,
+          "end": 22.131
+        },
+        {
+          "text": "attributi",
+          "start": 22.151,
+          "end": 22.531
+        },
+        {
+          "text": "sono",
+          "start": 22.591,
+          "end": 22.751
+        },
+        {
+          "text": "tanti,",
+          "start": 22.811,
+          "end": 23.191
+        },
+        {
+          "text": "ci",
+          "start": 23.391,
+          "end": 23.471
+        },
+        {
+          "text": "sono",
+          "start": 23.531,
+          "end": 23.731
+        },
+        {
+          "text": "le",
+          "start": 23.791,
+          "end": 23.851
+        },
+        {
+          "text": "coordinate",
+          "start": 23.931,
+          "end": 24.551
+        },
+        {
+          "text": "parallele:",
+          "start": 24.611,
+          "end": 25.111
+        }
+      ]
+    },
+    {
+      "start": 25.691,
+      "end": 30.091,
+      "text": "gli assi stanno in piedi uno accanto all'altro, e ogni oggetto è una linea che",
+      "words": [
+        {
+          "text": "gli",
+          "start": 25.691,
+          "end": 25.771
+        },
+        {
+          "text": "assi",
+          "start": 25.811,
+          "end": 25.971
+        },
+        {
+          "text": "stanno",
+          "start": 26.011,
+          "end": 26.231
+        },
+        {
+          "text": "in",
+          "start": 26.251,
+          "end": 26.331
+        },
+        {
+          "text": "piedi",
+          "start": 26.371,
+          "end": 26.691
+        },
+        {
+          "text": "uno",
+          "start": 26.911,
+          "end": 27.051
+        },
+        {
+          "text": "accanto",
+          "start": 27.091,
+          "end": 27.431
+        },
+        {
+          "text": "all'altro,",
+          "start": 27.451,
+          "end": 27.911
+        },
+        {
+          "text": "e",
+          "start": 28.351,
+          "end": 28.391
+        },
+        {
+          "text": "ogni",
+          "start": 28.551,
+          "end": 28.711
+        },
+        {
+          "text": "oggetto",
+          "start": 28.751,
+          "end": 29.151
+        },
+        {
+          "text": "è",
+          "start": 29.251,
+          "end": 29.291
+        },
+        {
+          "text": "una",
+          "start": 29.371,
+          "end": 29.491
+        },
+        {
+          "text": "linea",
+          "start": 29.591,
+          "end": 29.911
+        },
+        {
+          "text": "che",
+          "start": 30.011,
+          "end": 30.091
+        }
+      ]
+    },
+    {
+      "start": 30.131,
+      "end": 30.771,
+      "text": "li attraversa.",
+      "words": [
+        {
+          "text": "li",
+          "start": 30.131,
+          "end": 30.211
+        },
+        {
+          "text": "attraversa.",
+          "start": 30.251,
+          "end": 30.771
+        }
+      ]
+    },
+    {
+      "start": 31.511,
+      "end": 35.332,
+      "text": "Le classi diventano fasci di linee, ma solo se ordini bene gli assi.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 31.511,
+          "end": 31.571
+        },
+        {
+          "text": "classi",
+          "start": 31.611,
+          "end": 31.971
+        },
+        {
+          "text": "diventano",
+          "start": 32.111,
+          "end": 32.532
+        },
+        {
+          "text": "fasci",
+          "start": 32.632,
+          "end": 32.992
+        },
+        {
+          "text": "di",
+          "start": 33.052,
+          "end": 33.132
+        },
+        {
+          "text": "linee,",
+          "start": 33.172,
+          "end": 33.492
+        },
+        {
+          "text": "ma",
+          "start": 33.712,
+          "end": 33.792
+        },
+        {
+          "text": "solo",
+          "start": 33.912,
+          "end": 34.132
+        },
+        {
+          "text": "se",
+          "start": 34.292,
+          "end": 34.352
+        },
+        {
+          "text": "ordini",
+          "start": 34.432,
+          "end": 34.692
+        },
+        {
+          "text": "bene",
+          "start": 34.752,
+          "end": 34.912
+        },
+        {
+          "text": "gli",
+          "start": 34.952,
+          "end": 35.052
+        },
+        {
+          "text": "assi.",
+          "start": 35.092,
+          "end": 35.332
+        }
+      ]
+    },
+    {
+      "start": 36.052,
+      "end": 38.412,
+      "text": "Il radar è la stessa idea, con gli assi a raggiera.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 36.052,
+          "end": 36.132
+        },
+        {
+          "text": "radar",
+          "start": 36.172,
+          "end": 36.412
+        },
+        {
+          "text": "è",
+          "start": 36.432,
+          "end": 36.472
+        },
+        {
+          "text": "la",
+          "start": 36.512,
+          "end": 36.552
+        },
+        {
+          "text": "stessa",
+          "start": 36.592,
+          "end": 36.812
+        },
+        {
+          "text": "idea,",
+          "start": 36.852,
+          "end": 37.052
+        },
+        {
+          "text": "con",
+          "start": 37.292,
+          "end": 37.392
+        },
+        {
+          "text": "gli",
+          "start": 37.412,
+          "end": 37.512
+        },
+        {
+          "text": "assi",
+          "start": 37.552,
+          "end": 37.772
+        },
+        {
+          "text": "a",
+          "start": 37.892,
+          "end": 37.932
+        },
+        {
+          "text": "raggiera.",
+          "start": 38.012,
+          "end": 38.412
+        }
+      ]
+    },
+    {
+      "start": 39.212,
+      "end": 43.712,
+      "text": "E tieni a mente questa asimmetria: un grafico può confermare che c'è struttura,",
+      "words": [
+        {
+          "text": "E",
+          "start": 39.212,
+          "end": 39.252
+        },
+        {
+          "text": "tieni",
+          "start": 39.352,
+          "end": 39.552
+        },
+        {
+          "text": "a",
+          "start": 39.572,
+          "end": 39.612
+        },
+        {
+          "text": "mente",
+          "start": 39.652,
+          "end": 39.852
+        },
+        {
+          "text": "questa",
+          "start": 39.912,
+          "end": 40.152
+        },
+        {
+          "text": "asimmetria:",
+          "start": 40.232,
+          "end": 40.872
+        },
+        {
+          "text": "un",
+          "start": 41.392,
+          "end": 41.472
+        },
+        {
+          "text": "grafico",
+          "start": 41.532,
+          "end": 41.912
+        },
+        {
+          "text": "può",
+          "start": 41.992,
+          "end": 42.092
+        },
+        {
+          "text": "confermare",
+          "start": 42.172,
+          "end": 42.792
+        },
+        {
+          "text": "che",
+          "start": 42.852,
+          "end": 42.932
+        },
+        {
+          "text": "c'è",
+          "start": 43.032,
+          "end": 43.152
+        },
+        {
+          "text": "struttura,",
+          "start": 43.212,
+          "end": 43.712
+        }
+      ]
+    },
+    {
+      "start": 44.372,
+      "end": 46.433,
+      "text": "ma non può dimostrare che non ce n'è.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 44.372,
+          "end": 44.452
+        },
+        {
+          "text": "non",
+          "start": 44.512,
+          "end": 44.652
+        },
+        {
+          "text": "può",
+          "start": 44.733,
+          "end": 44.853
+        },
+        {
+          "text": "dimostrare",
+          "start": 44.913,
+          "end": 45.573
+        },
+        {
+          "text": "che",
+          "start": 45.653,
+          "end": 45.753
+        },
+        {
+          "text": "non",
+          "start": 45.953,
+          "end": 46.153
+        },
+        {
+          "text": "ce",
+          "start": 46.213,
+          "end": 46.313
+        },
+        {
+          "text": "n'è.",
+          "start": 46.353,
+          "end": 46.433
+        }
+      ]
+    }
+  ]
+}

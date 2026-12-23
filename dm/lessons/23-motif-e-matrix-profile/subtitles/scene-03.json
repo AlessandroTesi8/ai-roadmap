@@ -1,0 +1,683 @@
+{
+  "duration": 42.992,
+  "segments": [
+    {
+      "start": 0.249,
+      "end": 2.289,
+      "text": "Una volta calcolato, si legge a occhio.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.249,
+          "end": 0.389
+        },
+        {
+          "text": "volta",
+          "start": 0.429,
+          "end": 0.669
+        },
+        {
+          "text": "calcolato,",
+          "start": 0.729,
+          "end": 1.249
+        },
+        {
+          "text": "si",
+          "start": 1.529,
+          "end": 1.609
+        },
+        {
+          "text": "legge",
+          "start": 1.649,
+          "end": 1.889
+        },
+        {
+          "text": "a",
+          "start": 1.929,
+          "end": 1.969
+        },
+        {
+          "text": "occhio.",
+          "start": 2.029,
+          "end": 2.289
+        }
+      ]
+    },
+    {
+      "start": 2.809,
+      "end": 4.189,
+      "text": "Le valli sono i motif.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 2.809,
+          "end": 2.869
+        },
+        {
+          "text": "valli",
+          "start": 2.909,
+          "end": 3.229
+        },
+        {
+          "text": "sono",
+          "start": 3.429,
+          "end": 3.629
+        },
+        {
+          "text": "i",
+          "start": 3.749,
+          "end": 3.789
+        },
+        {
+          "text": "motif.",
+          "start": 3.849,
+          "end": 4.189
+        }
+      ]
+    },
+    {
+      "start": 4.769,
+      "end": 7.689,
+      "text": "E arrivano almeno in coppia, perché se io ho un sosia,",
+      "words": [
+        {
+          "text": "E",
+          "start": 4.769,
+          "end": 4.809
+        },
+        {
+          "text": "arrivano",
+          "start": 4.849,
+          "end": 5.169
+        },
+        {
+          "text": "almeno",
+          "start": 5.209,
+          "end": 5.449
+        },
+        {
+          "text": "in",
+          "start": 5.489,
+          "end": 5.549
+        },
+        {
+          "text": "coppia,",
+          "start": 5.589,
+          "end": 5.889
+        },
+        {
+          "text": "perché",
+          "start": 6.269,
+          "end": 6.509
+        },
+        {
+          "text": "se",
+          "start": 6.729,
+          "end": 6.809
+        },
+        {
+          "text": "io",
+          "start": 6.929,
+          "end": 7.049
+        },
+        {
+          "text": "ho",
+          "start": 7.069,
+          "end": 7.129
+        },
+        {
+          "text": "un",
+          "start": 7.189,
+          "end": 7.269
+        },
+        {
+          "text": "sosia,",
+          "start": 7.349,
+          "end": 7.689
+        }
+      ]
+    },
+    {
+      "start": 7.949,
+      "end": 9.05,
+      "text": "anche il mio sosia ha me.",
+      "words": [
+        {
+          "text": "anche",
+          "start": 7.949,
+          "end": 8.129
+        },
+        {
+          "text": "il",
+          "start": 8.169,
+          "end": 8.229
+        },
+        {
+          "text": "mio",
+          "start": 8.229,
+          "end": 8.349
+        },
+        {
+          "text": "sosia",
+          "start": 8.389,
+          "end": 8.69
+        },
+        {
+          "text": "ha",
+          "start": 8.81,
+          "end": 8.87
+        },
+        {
+          "text": "me.",
+          "start": 8.97,
+          "end": 9.05
+        }
+      ]
+    },
+    {
+      "start": 9.85,
+      "end": 11.41,
+      "text": "I due minimi hanno lo stesso valore.",
+      "words": [
+        {
+          "text": "I",
+          "start": 9.85,
+          "end": 9.89
+        },
+        {
+          "text": "due",
+          "start": 9.91,
+          "end": 10.05
+        },
+        {
+          "text": "minimi",
+          "start": 10.07,
+          "end": 10.35
+        },
+        {
+          "text": "hanno",
+          "start": 10.47,
+          "end": 10.65
+        },
+        {
+          "text": "lo",
+          "start": 10.69,
+          "end": 10.75
+        },
+        {
+          "text": "stesso",
+          "start": 10.79,
+          "end": 11.07
+        },
+        {
+          "text": "valore.",
+          "start": 11.09,
+          "end": 11.41
+        }
+      ]
+    },
+    {
+      "start": 12.23,
+      "end": 16.49,
+      "text": "Le montagne sono le anomalie: quel pezzo non somiglia a nessun altro.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 12.23,
+          "end": 12.29
+        },
+        {
+          "text": "montagne",
+          "start": 12.35,
+          "end": 12.87
+        },
+        {
+          "text": "sono",
+          "start": 13.11,
+          "end": 13.33
+        },
+        {
+          "text": "le",
+          "start": 13.55,
+          "end": 13.61
+        },
+        {
+          "text": "anomalie:",
+          "start": 13.67,
+          "end": 14.21
+        },
+        {
+          "text": "quel",
+          "start": 14.73,
+          "end": 14.87
+        },
+        {
+          "text": "pezzo",
+          "start": 14.91,
+          "end": 15.17
+        },
+        {
+          "text": "non",
+          "start": 15.35,
+          "end": 15.47
+        },
+        {
+          "text": "somiglia",
+          "start": 15.53,
+          "end": 15.85
+        },
+        {
+          "text": "a",
+          "start": 15.87,
+          "end": 15.91
+        },
+        {
+          "text": "nessun",
+          "start": 15.91,
+          "end": 16.17
+        },
+        {
+          "text": "altro.",
+          "start": 16.21,
+          "end": 16.49
+        }
+      ]
+    },
+    {
+      "start": 17.09,
+      "end": 18.79,
+      "text": "In inglese si chiamano discord.",
+      "words": [
+        {
+          "text": "In",
+          "start": 17.09,
+          "end": 17.17
+        },
+        {
+          "text": "inglese",
+          "start": 17.19,
+          "end": 17.57
+        },
+        {
+          "text": "si",
+          "start": 17.71,
+          "end": 17.79
+        },
+        {
+          "text": "chiamano",
+          "start": 17.83,
+          "end": 18.11
+        },
+        {
+          "text": "discord.",
+          "start": 18.33,
+          "end": 18.79
+        }
+      ]
+    },
+    {
+      "start": 19.69,
+      "end": 22.511,
+      "text": "Un battito strano in un elettrocardiogramma salta fuori così,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 19.69,
+          "end": 19.77
+        },
+        {
+          "text": "battito",
+          "start": 19.81,
+          "end": 20.13
+        },
+        {
+          "text": "strano",
+          "start": 20.19,
+          "end": 20.51
+        },
+        {
+          "text": "in",
+          "start": 20.65,
+          "end": 20.73
+        },
+        {
+          "text": "un",
+          "start": 20.75,
+          "end": 20.83
+        },
+        {
+          "text": "elettrocardiogramma",
+          "start": 20.87,
+          "end": 21.71
+        },
+        {
+          "text": "salta",
+          "start": 21.89,
+          "end": 22.09
+        },
+        {
+          "text": "fuori",
+          "start": 22.11,
+          "end": 22.291
+        },
+        {
+          "text": "così,",
+          "start": 22.331,
+          "end": 22.511
+        }
+      ]
+    },
+    {
+      "start": 22.951,
+      "end": 25.351,
+      "text": "senza aver mai descritto com'è fatto un battito strano.",
+      "words": [
+        {
+          "text": "senza",
+          "start": 22.951,
+          "end": 23.171
+        },
+        {
+          "text": "aver",
+          "start": 23.211,
+          "end": 23.351
+        },
+        {
+          "text": "mai",
+          "start": 23.391,
+          "end": 23.511
+        },
+        {
+          "text": "descritto",
+          "start": 23.531,
+          "end": 23.951
+        },
+        {
+          "text": "com'è",
+          "start": 24.011,
+          "end": 24.191
+        },
+        {
+          "text": "fatto",
+          "start": 24.271,
+          "end": 24.491
+        },
+        {
+          "text": "un",
+          "start": 24.531,
+          "end": 24.591
+        },
+        {
+          "text": "battito",
+          "start": 24.651,
+          "end": 24.971
+        },
+        {
+          "text": "strano.",
+          "start": 25.031,
+          "end": 25.351
+        }
+      ]
+    },
+    {
+      "start": 26.331,
+      "end": 28.331,
+      "text": "C'è un modo geometrico di vederlo.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 26.331,
+          "end": 26.451
+        },
+        {
+          "text": "un",
+          "start": 26.551,
+          "end": 26.631
+        },
+        {
+          "text": "modo",
+          "start": 26.731,
+          "end": 26.971
+        },
+        {
+          "text": "geometrico",
+          "start": 27.071,
+          "end": 27.751
+        },
+        {
+          "text": "di",
+          "start": 27.811,
+          "end": 27.871
+        },
+        {
+          "text": "vederlo.",
+          "start": 27.911,
+          "end": 28.331
+        }
+      ]
+    },
+    {
+      "start": 29.171,
+      "end": 33.071,
+      "text": "Ogni finestra è un punto in uno spazio con m dimensioni.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 29.171,
+          "end": 29.431
+        },
+        {
+          "text": "finestra",
+          "start": 29.531,
+          "end": 30.171
+        },
+        {
+          "text": "è",
+          "start": 30.451,
+          "end": 30.491
+        },
+        {
+          "text": "un",
+          "start": 30.571,
+          "end": 30.651
+        },
+        {
+          "text": "punto",
+          "start": 30.731,
+          "end": 31.031
+        },
+        {
+          "text": "in",
+          "start": 31.091,
+          "end": 31.151
+        },
+        {
+          "text": "uno",
+          "start": 31.191,
+          "end": 31.311
+        },
+        {
+          "text": "spazio",
+          "start": 31.351,
+          "end": 31.751
+        },
+        {
+          "text": "con",
+          "start": 31.791,
+          "end": 31.931
+        },
+        {
+          "text": "m",
+          "start": 32.251,
+          "end": 32.291
+        },
+        {
+          "text": "dimensioni.",
+          "start": 32.411,
+          "end": 33.071
+        }
+      ]
+    },
+    {
+      "start": 33.691,
+      "end": 37.672,
+      "text": "I motif sono dove i punti si affollano, le anomalie sono i punti isolati.",
+      "words": [
+        {
+          "text": "I",
+          "start": 33.691,
+          "end": 33.731
+        },
+        {
+          "text": "motif",
+          "start": 33.791,
+          "end": 34.111
+        },
+        {
+          "text": "sono",
+          "start": 34.351,
+          "end": 34.491
+        },
+        {
+          "text": "dove",
+          "start": 34.531,
+          "end": 34.651
+        },
+        {
+          "text": "i",
+          "start": 34.691,
+          "end": 34.731
+        },
+        {
+          "text": "punti",
+          "start": 34.751,
+          "end": 34.971
+        },
+        {
+          "text": "si",
+          "start": 35.011,
+          "end": 35.071
+        },
+        {
+          "text": "affollano,",
+          "start": 35.111,
+          "end": 35.551
+        },
+        {
+          "text": "le",
+          "start": 36.072,
+          "end": 36.132
+        },
+        {
+          "text": "anomalie",
+          "start": 36.172,
+          "end": 36.592
+        },
+        {
+          "text": "sono",
+          "start": 36.852,
+          "end": 36.992
+        },
+        {
+          "text": "i",
+          "start": 37.012,
+          "end": 37.052
+        },
+        {
+          "text": "punti",
+          "start": 37.072,
+          "end": 37.252
+        },
+        {
+          "text": "isolati.",
+          "start": 37.292,
+          "end": 37.672
+        }
+      ]
+    },
+    {
+      "start": 38.332,
+      "end": 40.972,
+      "text": "È la stessa idea di densità che abbiamo visto con DBSCAN,",
+      "words": [
+        {
+          "text": "È",
+          "start": 38.332,
+          "end": 38.372
+        },
+        {
+          "text": "la",
+          "start": 38.412,
+          "end": 38.492
+        },
+        {
+          "text": "stessa",
+          "start": 38.532,
+          "end": 38.792
+        },
+        {
+          "text": "idea",
+          "start": 38.832,
+          "end": 38.992
+        },
+        {
+          "text": "di",
+          "start": 39.032,
+          "end": 39.132
+        },
+        {
+          "text": "densità",
+          "start": 39.132,
+          "end": 39.492
+        },
+        {
+          "text": "che",
+          "start": 39.592,
+          "end": 39.672
+        },
+        {
+          "text": "abbiamo",
+          "start": 39.712,
+          "end": 39.932
+        },
+        {
+          "text": "visto",
+          "start": 39.972,
+          "end": 40.172
+        },
+        {
+          "text": "con",
+          "start": 40.212,
+          "end": 40.352
+        },
+        {
+          "text": "DBSCAN,",
+          "start": 40.412,
+          "end": 40.972
+        }
+      ]
+    },
+    {
+      "start": 41.452,
+      "end": 42.492,
+      "text": "applicata al tempo.",
+      "words": [
+        {
+          "text": "applicata",
+          "start": 41.452,
+          "end": 41.912
+        },
+        {
+          "text": "al",
+          "start": 42.032,
+          "end": 42.132
+        },
+        {
+          "text": "tempo.",
+          "start": 42.192,
+          "end": 42.492
+        }
+      ]
+    }
+  ]
+}

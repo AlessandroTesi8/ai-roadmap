@@ -1,0 +1,653 @@
+{
+  "duration": 45.017,
+  "segments": [
+    {
+      "start": 0.99,
+      "end": 4.451,
+      "text": "I tre vincoli hanno nomi quasi inglesi, ma idee semplici.",
+      "words": [
+        {
+          "text": "I",
+          "start": 0.99,
+          "end": 1.03
+        },
+        {
+          "text": "tre",
+          "start": 1.05,
+          "end": 1.15
+        },
+        {
+          "text": "vincoli",
+          "start": 1.21,
+          "end": 1.61
+        },
+        {
+          "text": "hanno",
+          "start": 1.67,
+          "end": 1.89
+        },
+        {
+          "text": "nomi",
+          "start": 1.951,
+          "end": 2.131
+        },
+        {
+          "text": "quasi",
+          "start": 2.291,
+          "end": 2.631
+        },
+        {
+          "text": "inglesi,",
+          "start": 2.711,
+          "end": 3.231
+        },
+        {
+          "text": "ma",
+          "start": 3.311,
+          "end": 3.391
+        },
+        {
+          "text": "idee",
+          "start": 3.691,
+          "end": 3.931
+        },
+        {
+          "text": "semplici.",
+          "start": 3.971,
+          "end": 4.451
+        }
+      ]
+    },
+    {
+      "start": 5.231,
+      "end": 8.431,
+      "text": "Il gap è la distanza fra due elementi consecutivi del pattern.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 5.231,
+          "end": 5.311
+        },
+        {
+          "text": "gap",
+          "start": 5.371,
+          "end": 5.611
+        },
+        {
+          "text": "è",
+          "start": 5.791,
+          "end": 5.831
+        },
+        {
+          "text": "la",
+          "start": 5.851,
+          "end": 5.911
+        },
+        {
+          "text": "distanza",
+          "start": 5.971,
+          "end": 6.371
+        },
+        {
+          "text": "fra",
+          "start": 6.411,
+          "end": 6.511
+        },
+        {
+          "text": "due",
+          "start": 6.611,
+          "end": 6.751
+        },
+        {
+          "text": "elementi",
+          "start": 6.791,
+          "end": 7.131
+        },
+        {
+          "text": "consecutivi",
+          "start": 7.191,
+          "end": 7.731
+        },
+        {
+          "text": "del",
+          "start": 7.771,
+          "end": 7.891
+        },
+        {
+          "text": "pattern.",
+          "start": 7.971,
+          "end": 8.431
+        }
+      ]
+    },
+    {
+      "start": 9.112,
+      "end": 10.692,
+      "text": "Lo span è la durata totale.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 9.112,
+          "end": 9.172
+        },
+        {
+          "text": "span",
+          "start": 9.232,
+          "end": 9.552
+        },
+        {
+          "text": "è",
+          "start": 9.812,
+          "end": 9.852
+        },
+        {
+          "text": "la",
+          "start": 9.872,
+          "end": 9.932
+        },
+        {
+          "text": "durata",
+          "start": 9.972,
+          "end": 10.252
+        },
+        {
+          "text": "totale.",
+          "start": 10.312,
+          "end": 10.692
+        }
+      ]
+    },
+    {
+      "start": 11.772,
+      "end": 13.392,
+      "text": "Max-gap: non più di tanto.",
+      "words": [
+        {
+          "text": "Max-gap:",
+          "start": 11.772,
+          "end": 12.332
+        },
+        {
+          "text": "non",
+          "start": 12.692,
+          "end": 12.812
+        },
+        {
+          "text": "più",
+          "start": 12.832,
+          "end": 12.932
+        },
+        {
+          "text": "di",
+          "start": 12.972,
+          "end": 13.012
+        },
+        {
+          "text": "tanto.",
+          "start": 13.052,
+          "end": 13.392
+        }
+      ]
+    },
+    {
+      "start": 13.932,
+      "end": 15.412,
+      "text": "Min-gap: più di tanto.",
+      "words": [
+        {
+          "text": "Min-gap:",
+          "start": 13.932,
+          "end": 14.392
+        },
+        {
+          "text": "più",
+          "start": 14.732,
+          "end": 14.852
+        },
+        {
+          "text": "di",
+          "start": 14.932,
+          "end": 15.012
+        },
+        {
+          "text": "tanto.",
+          "start": 15.052,
+          "end": 15.412
+        }
+      ]
+    },
+    {
+      "start": 16.193,
+      "end": 18.733,
+      "text": "Max-span: tutto entro un certo tempo.",
+      "words": [
+        {
+          "text": "Max-span:",
+          "start": 16.193,
+          "end": 16.933
+        },
+        {
+          "text": "tutto",
+          "start": 17.453,
+          "end": 17.793
+        },
+        {
+          "text": "entro",
+          "start": 17.873,
+          "end": 18.053
+        },
+        {
+          "text": "un",
+          "start": 18.093,
+          "end": 18.153
+        },
+        {
+          "text": "certo",
+          "start": 18.173,
+          "end": 18.393
+        },
+        {
+          "text": "tempo.",
+          "start": 18.433,
+          "end": 18.733
+        }
+      ]
+    },
+    {
+      "start": 19.993,
+      "end": 24.954,
+      "text": "Negli esercizi del corso, min-gap uguale a uno vuol dire gap strettamente maggiore di uno.",
+      "words": [
+        {
+          "text": "Negli",
+          "start": 19.993,
+          "end": 20.153
+        },
+        {
+          "text": "esercizi",
+          "start": 20.173,
+          "end": 20.573
+        },
+        {
+          "text": "del",
+          "start": 20.593,
+          "end": 20.733
+        },
+        {
+          "text": "corso,",
+          "start": 20.813,
+          "end": 21.253
+        },
+        {
+          "text": "min-gap",
+          "start": 21.493,
+          "end": 21.933
+        },
+        {
+          "text": "uguale",
+          "start": 21.993,
+          "end": 22.273
+        },
+        {
+          "text": "a",
+          "start": 22.293,
+          "end": 22.333
+        },
+        {
+          "text": "uno",
+          "start": 22.413,
+          "end": 22.573
+        },
+        {
+          "text": "vuol",
+          "start": 22.633,
+          "end": 22.774
+        },
+        {
+          "text": "dire",
+          "start": 22.814,
+          "end": 22.974
+        },
+        {
+          "text": "gap",
+          "start": 23.054,
+          "end": 23.274
+        },
+        {
+          "text": "strettamente",
+          "start": 23.414,
+          "end": 24.134
+        },
+        {
+          "text": "maggiore",
+          "start": 24.194,
+          "end": 24.554
+        },
+        {
+          "text": "di",
+          "start": 24.594,
+          "end": 24.674
+        },
+        {
+          "text": "uno.",
+          "start": 24.774,
+          "end": 24.954
+        }
+      ]
+    },
+    {
+      "start": 25.614,
+      "end": 28.974,
+      "text": "Leggi sempre il testo, perché altrove la convenzione può cambiare.",
+      "words": [
+        {
+          "text": "Leggi",
+          "start": 25.614,
+          "end": 25.834
+        },
+        {
+          "text": "sempre",
+          "start": 25.914,
+          "end": 26.194
+        },
+        {
+          "text": "il",
+          "start": 26.254,
+          "end": 26.334
+        },
+        {
+          "text": "testo,",
+          "start": 26.394,
+          "end": 26.794
+        },
+        {
+          "text": "perché",
+          "start": 27.014,
+          "end": 27.254
+        },
+        {
+          "text": "altrove",
+          "start": 27.394,
+          "end": 27.714
+        },
+        {
+          "text": "la",
+          "start": 27.754,
+          "end": 27.814
+        },
+        {
+          "text": "convenzione",
+          "start": 27.854,
+          "end": 28.334
+        },
+        {
+          "text": "può",
+          "start": 28.354,
+          "end": 28.454
+        },
+        {
+          "text": "cambiare.",
+          "start": 28.514,
+          "end": 28.974
+        }
+      ]
+    },
+    {
+      "start": 30.035,
+      "end": 32.675,
+      "text": "Sei e poi cinque: il sei sta al tempo uno,",
+      "words": [
+        {
+          "text": "Sei",
+          "start": 30.035,
+          "end": 30.235
+        },
+        {
+          "text": "e",
+          "start": 30.315,
+          "end": 30.355
+        },
+        {
+          "text": "poi",
+          "start": 30.375,
+          "end": 30.515
+        },
+        {
+          "text": "cinque:",
+          "start": 30.575,
+          "end": 30.995
+        },
+        {
+          "text": "il",
+          "start": 31.395,
+          "end": 31.495
+        },
+        {
+          "text": "sei",
+          "start": 31.555,
+          "end": 31.735
+        },
+        {
+          "text": "sta",
+          "start": 31.855,
+          "end": 31.955
+        },
+        {
+          "text": "al",
+          "start": 32.035,
+          "end": 32.115
+        },
+        {
+          "text": "tempo",
+          "start": 32.155,
+          "end": 32.395
+        },
+        {
+          "text": "uno,",
+          "start": 32.515,
+          "end": 32.675
+        }
+      ]
+    },
+    {
+      "start": 32.915,
+      "end": 33.875,
+      "text": "il cinque al tempo tre.",
+      "words": [
+        {
+          "text": "il",
+          "start": 32.915,
+          "end": 32.995
+        },
+        {
+          "text": "cinque",
+          "start": 33.035,
+          "end": 33.295
+        },
+        {
+          "text": "al",
+          "start": 33.335,
+          "end": 33.395
+        },
+        {
+          "text": "tempo",
+          "start": 33.435,
+          "end": 33.675
+        },
+        {
+          "text": "tre.",
+          "start": 33.735,
+          "end": 33.875
+        }
+      ]
+    },
+    {
+      "start": 34.235,
+      "end": 35.715,
+      "text": "Distanza due, permessa.",
+      "words": [
+        {
+          "text": "Distanza",
+          "start": 34.235,
+          "end": 34.655
+        },
+        {
+          "text": "due,",
+          "start": 34.755,
+          "end": 34.955
+        },
+        {
+          "text": "permessa.",
+          "start": 35.215,
+          "end": 35.715
+        }
+      ]
+    },
+    {
+      "start": 36.616,
+      "end": 39.156,
+      "text": "Uno e poi quattro: distanza tre, vietata.",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 36.616,
+          "end": 36.756
+        },
+        {
+          "text": "e",
+          "start": 36.796,
+          "end": 36.836
+        },
+        {
+          "text": "poi",
+          "start": 36.876,
+          "end": 37.016
+        },
+        {
+          "text": "quattro:",
+          "start": 37.076,
+          "end": 37.456
+        },
+        {
+          "text": "distanza",
+          "start": 37.816,
+          "end": 38.196
+        },
+        {
+          "text": "tre,",
+          "start": 38.276,
+          "end": 38.396
+        },
+        {
+          "text": "vietata.",
+          "start": 38.716,
+          "end": 39.156
+        }
+      ]
+    },
+    {
+      "start": 40.076,
+      "end": 43.597,
+      "text": "Se non ci sono i tempi, il tempo di un elemento è la sua posizione,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 40.076,
+          "end": 40.136
+        },
+        {
+          "text": "non",
+          "start": 40.176,
+          "end": 40.276
+        },
+        {
+          "text": "ci",
+          "start": 40.296,
+          "end": 40.376
+        },
+        {
+          "text": "sono",
+          "start": 40.416,
+          "end": 40.556
+        },
+        {
+          "text": "i",
+          "start": 40.616,
+          "end": 40.656
+        },
+        {
+          "text": "tempi,",
+          "start": 40.676,
+          "end": 41.076
+        },
+        {
+          "text": "il",
+          "start": 41.356,
+          "end": 41.456
+        },
+        {
+          "text": "tempo",
+          "start": 41.516,
+          "end": 41.796
+        },
+        {
+          "text": "di",
+          "start": 41.836,
+          "end": 41.896
+        },
+        {
+          "text": "un",
+          "start": 41.916,
+          "end": 41.996
+        },
+        {
+          "text": "elemento",
+          "start": 42.056,
+          "end": 42.556
+        },
+        {
+          "text": "è",
+          "start": 42.696,
+          "end": 42.736
+        },
+        {
+          "text": "la",
+          "start": 42.756,
+          "end": 42.816
+        },
+        {
+          "text": "sua",
+          "start": 42.856,
+          "end": 42.956
+        },
+        {
+          "text": "posizione,",
+          "start": 43.016,
+          "end": 43.597
+        }
+      ]
+    },
+    {
+      "start": 43.737,
+      "end": 44.517,
+      "text": "partendo da zero.",
+      "words": [
+        {
+          "text": "partendo",
+          "start": 43.737,
+          "end": 44.117
+        },
+        {
+          "text": "da",
+          "start": 44.157,
+          "end": 44.217
+        },
+        {
+          "text": "zero.",
+          "start": 44.297,
+          "end": 44.517
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "duration": 38.873,
+  "segments": [
+    {
+      "start": 1.009,
+      "end": 5.609,
+      "text": "C'è anche la via indiretta: prendi un albero, trasforma ogni percorso in una regola,",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 1.009,
+          "end": 1.109
+        },
+        {
+          "text": "anche",
+          "start": 1.149,
+          "end": 1.309
+        },
+        {
+          "text": "la",
+          "start": 1.329,
+          "end": 1.389
+        },
+        {
+          "text": "via",
+          "start": 1.409,
+          "end": 1.509
+        },
+        {
+          "text": "indiretta:",
+          "start": 1.529,
+          "end": 1.969
+        },
+        {
+          "text": "prendi",
+          "start": 2.309,
+          "end": 2.549
+        },
+        {
+          "text": "un",
+          "start": 2.589,
+          "end": 2.649
+        },
+        {
+          "text": "albero,",
+          "start": 2.709,
+          "end": 3.029
+        },
+        {
+          "text": "trasforma",
+          "start": 3.249,
+          "end": 3.729
+        },
+        {
+          "text": "ogni",
+          "start": 3.949,
+          "end": 4.209
+        },
+        {
+          "text": "percorso",
+          "start": 4.289,
+          "end": 4.889
+        },
+        {
+          "text": "in",
+          "start": 4.949,
+          "end": 5.009
+        },
+        {
+          "text": "una",
+          "start": 5.049,
+          "end": 5.169
+        },
+        {
+          "text": "regola,",
+          "start": 5.209,
+          "end": 5.609
+        }
+      ]
+    },
+    {
+      "start": 6.209,
+      "end": 8.13,
+      "text": "e semplifica le regole una per una.",
+      "words": [
+        {
+          "text": "e",
+          "start": 6.209,
+          "end": 6.249
+        },
+        {
+          "text": "semplifica",
+          "start": 6.389,
+          "end": 7.029
+        },
+        {
+          "text": "le",
+          "start": 7.07,
+          "end": 7.13
+        },
+        {
+          "text": "regole",
+          "start": 7.17,
+          "end": 7.49
+        },
+        {
+          "text": "una",
+          "start": 7.65,
+          "end": 7.79
+        },
+        {
+          "text": "per",
+          "start": 7.83,
+          "end": 7.95
+        },
+        {
+          "text": "una.",
+          "start": 7.99,
+          "end": 8.13
+        }
+      ]
+    },
+    {
+      "start": 9.21,
+      "end": 11.05,
+      "text": "Dopo la semplificazione possono sovrapporsi,",
+      "words": [
+        {
+          "text": "Dopo",
+          "start": 9.21,
+          "end": 9.37
+        },
+        {
+          "text": "la",
+          "start": 9.41,
+          "end": 9.45
+        },
+        {
+          "text": "semplificazione",
+          "start": 9.47,
+          "end": 10.11
+        },
+        {
+          "text": "possono",
+          "start": 10.15,
+          "end": 10.43
+        },
+        {
+          "text": "sovrapporsi,",
+          "start": 10.45,
+          "end": 11.05
+        }
+      ]
+    },
+    {
+      "start": 11.67,
+      "end": 13.85,
+      "text": "e per questo servono l'ordine e il default.",
+      "words": [
+        {
+          "text": "e",
+          "start": 11.67,
+          "end": 11.71
+        },
+        {
+          "text": "per",
+          "start": 11.75,
+          "end": 11.85
+        },
+        {
+          "text": "questo",
+          "start": 11.87,
+          "end": 12.07
+        },
+        {
+          "text": "servono",
+          "start": 12.11,
+          "end": 12.45
+        },
+        {
+          "text": "l'ordine",
+          "start": 12.59,
+          "end": 13.07
+        },
+        {
+          "text": "e",
+          "start": 13.23,
+          "end": 13.27
+        },
+        {
+          "text": "il",
+          "start": 13.33,
+          "end": 13.39
+        },
+        {
+          "text": "default.",
+          "start": 13.43,
+          "end": 13.85
+        }
+      ]
+    },
+    {
+      "start": 14.59,
+      "end": 16.631,
+      "text": "Due numeri, sempre insieme.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 14.59,
+          "end": 14.73
+        },
+        {
+          "text": "numeri,",
+          "start": 14.75,
+          "end": 15.01
+        },
+        {
+          "text": "sempre",
+          "start": 15.77,
+          "end": 16.131
+        },
+        {
+          "text": "insieme.",
+          "start": 16.191,
+          "end": 16.631
+        }
+      ]
+    },
+    {
+      "start": 17.231,
+      "end": 19.951,
+      "text": "La formula di FOIL, con quel p davanti.",
+      "words": [
+        {
+          "text": "La",
+          "start": 17.231,
+          "end": 17.291
+        },
+        {
+          "text": "formula",
+          "start": 17.331,
+          "end": 17.671
+        },
+        {
+          "text": "di",
+          "start": 17.691,
+          "end": 17.751
+        },
+        {
+          "text": "FOIL,",
+          "start": 17.791,
+          "end": 18.171
+        },
+        {
+          "text": "con",
+          "start": 18.531,
+          "end": 18.671
+        },
+        {
+          "text": "quel",
+          "start": 18.791,
+          "end": 18.991
+        },
+        {
+          "text": "p",
+          "start": 19.211,
+          "end": 19.251
+        },
+        {
+          "text": "davanti.",
+          "start": 19.371,
+          "end": 19.951
+        }
+      ]
+    },
+    {
+      "start": 20.631,
+      "end": 21.891,
+      "text": "Le tre fasi di RIPPER.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 20.631,
+          "end": 20.711
+        },
+        {
+          "text": "tre",
+          "start": 20.771,
+          "end": 20.931
+        },
+        {
+          "text": "fasi",
+          "start": 21.071,
+          "end": 21.351
+        },
+        {
+          "text": "di",
+          "start": 21.391,
+          "end": 21.451
+        },
+        {
+          "text": "RIPPER.",
+          "start": 21.511,
+          "end": 21.891
+        }
+      ]
+    },
+    {
+      "start": 22.711,
+      "end": 23.671,
+      "text": "E un vantaggio pratico:",
+      "words": [
+        {
+          "text": "E",
+          "start": 22.711,
+          "end": 22.751
+        },
+        {
+          "text": "un",
+          "start": 22.791,
+          "end": 22.851
+        },
+        {
+          "text": "vantaggio",
+          "start": 22.891,
+          "end": 23.251
+        },
+        {
+          "text": "pratico:",
+          "start": 23.291,
+          "end": 23.671
+        }
+      ]
+    },
+    {
+      "start": 24.251,
+      "end": 27.472,
+      "text": "partendo dalla classe rara, le dedicano attenzione.",
+      "words": [
+        {
+          "text": "partendo",
+          "start": 24.251,
+          "end": 24.731
+        },
+        {
+          "text": "dalla",
+          "start": 24.791,
+          "end": 25.032
+        },
+        {
+          "text": "classe",
+          "start": 25.072,
+          "end": 25.432
+        },
+        {
+          "text": "rara,",
+          "start": 25.492,
+          "end": 25.792
+        },
+        {
+          "text": "le",
+          "start": 26.252,
+          "end": 26.332
+        },
+        {
+          "text": "dedicano",
+          "start": 26.392,
+          "end": 26.752
+        },
+        {
+          "text": "attenzione.",
+          "start": 26.812,
+          "end": 27.472
+        }
+      ]
+    },
+    {
+      "start": 28.952,
+      "end": 32.372,
+      "text": "Alberi e regole riassumono i dati e poi li dimenticano.",
+      "words": [
+        {
+          "text": "Alberi",
+          "start": 28.952,
+          "end": 29.252
+        },
+        {
+          "text": "e",
+          "start": 29.272,
+          "end": 29.312
+        },
+        {
+          "text": "regole",
+          "start": 29.372,
+          "end": 29.672
+        },
+        {
+          "text": "riassumono",
+          "start": 29.752,
+          "end": 30.312
+        },
+        {
+          "text": "i",
+          "start": 30.352,
+          "end": 30.392
+        },
+        {
+          "text": "dati",
+          "start": 30.412,
+          "end": 30.712
+        },
+        {
+          "text": "e",
+          "start": 31.092,
+          "end": 31.132
+        },
+        {
+          "text": "poi",
+          "start": 31.192,
+          "end": 31.372
+        },
+        {
+          "text": "li",
+          "start": 31.452,
+          "end": 31.552
+        },
+        {
+          "text": "dimenticano.",
+          "start": 31.612,
+          "end": 32.372
+        }
+      ]
+    },
+    {
+      "start": 33.072,
+      "end": 35.113,
+      "text": "Il prossimo classificatore fa il contrario:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 33.072,
+          "end": 33.152
+        },
+        {
+          "text": "prossimo",
+          "start": 33.192,
+          "end": 33.512
+        },
+        {
+          "text": "classificatore",
+          "start": 33.532,
+          "end": 34.173
+        },
+        {
+          "text": "fa",
+          "start": 34.253,
+          "end": 34.313
+        },
+        {
+          "text": "il",
+          "start": 34.373,
+          "end": 34.453
+        },
+        {
+          "text": "contrario:",
+          "start": 34.493,
+          "end": 35.113
+        }
+      ]
+    },
+    {
+      "start": 35.793,
+      "end": 38.373,
+      "text": "non riassume niente, e ricorda tutto.",
+      "words": [
+        {
+          "text": "non",
+          "start": 35.793,
+          "end": 35.933
+        },
+        {
+          "text": "riassume",
+          "start": 35.993,
+          "end": 36.473
+        },
+        {
+          "text": "niente,",
+          "start": 36.553,
+          "end": 37.033
+        },
+        {
+          "text": "e",
+          "start": 37.613,
+          "end": 37.653
+        },
+        {
+          "text": "ricorda",
+          "start": 37.693,
+          "end": 38.053
+        },
+        {
+          "text": "tutto.",
+          "start": 38.093,
+          "end": 38.373
+        }
+      ]
+    }
+  ]
+}

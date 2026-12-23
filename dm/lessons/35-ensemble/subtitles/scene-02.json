@@ -1,0 +1,742 @@
+{
+  "duration": 46.512,
+  "segments": [
+    {
+      "start": 0.889,
+      "end": 3.949,
+      "text": "Primo modo: dare a ognuno dati un po' diversi.",
+      "words": [
+        {
+          "text": "Primo",
+          "start": 0.889,
+          "end": 1.089
+        },
+        {
+          "text": "modo:",
+          "start": 1.129,
+          "end": 1.309
+        },
+        {
+          "text": "dare",
+          "start": 1.989,
+          "end": 2.149
+        },
+        {
+          "text": "a",
+          "start": 2.169,
+          "end": 2.209
+        },
+        {
+          "text": "ognuno",
+          "start": 2.229,
+          "end": 2.509
+        },
+        {
+          "text": "dati",
+          "start": 2.549,
+          "end": 2.769
+        },
+        {
+          "text": "un",
+          "start": 3.189,
+          "end": 3.269
+        },
+        {
+          "text": "po'",
+          "start": 3.329,
+          "end": 3.389
+        },
+        {
+          "text": "diversi.",
+          "start": 3.489,
+          "end": 3.949
+        }
+      ]
+    },
+    {
+      "start": 4.569,
+      "end": 5.409,
+      "text": "Hai mille record.",
+      "words": [
+        {
+          "text": "Hai",
+          "start": 4.569,
+          "end": 4.709
+        },
+        {
+          "text": "mille",
+          "start": 4.809,
+          "end": 5.009
+        },
+        {
+          "text": "record.",
+          "start": 5.069,
+          "end": 5.409
+        }
+      ]
+    },
+    {
+      "start": 5.849,
+      "end": 8.79,
+      "text": "Ne peschi mille, rimettendo ogni volta il pescato nel sacchetto.",
+      "words": [
+        {
+          "text": "Ne",
+          "start": 5.849,
+          "end": 5.909
+        },
+        {
+          "text": "peschi",
+          "start": 5.949,
+          "end": 6.169
+        },
+        {
+          "text": "mille,",
+          "start": 6.209,
+          "end": 6.489
+        },
+        {
+          "text": "rimettendo",
+          "start": 6.709,
+          "end": 7.129
+        },
+        {
+          "text": "ogni",
+          "start": 7.289,
+          "end": 7.469
+        },
+        {
+          "text": "volta",
+          "start": 7.509,
+          "end": 7.769
+        },
+        {
+          "text": "il",
+          "start": 7.809,
+          "end": 7.869
+        },
+        {
+          "text": "pescato",
+          "start": 7.889,
+          "end": 8.21
+        },
+        {
+          "text": "nel",
+          "start": 8.25,
+          "end": 8.37
+        },
+        {
+          "text": "sacchetto.",
+          "start": 8.41,
+          "end": 8.79
+        }
+      ]
+    },
+    {
+      "start": 9.39,
+      "end": 11.21,
+      "text": "Qualcuno esce due volte, qualcuno mai.",
+      "words": [
+        {
+          "text": "Qualcuno",
+          "start": 9.39,
+          "end": 9.77
+        },
+        {
+          "text": "esce",
+          "start": 9.89,
+          "end": 10.05
+        },
+        {
+          "text": "due",
+          "start": 10.09,
+          "end": 10.19
+        },
+        {
+          "text": "volte,",
+          "start": 10.21,
+          "end": 10.57
+        },
+        {
+          "text": "qualcuno",
+          "start": 10.67,
+          "end": 10.97
+        },
+        {
+          "text": "mai.",
+          "start": 11.01,
+          "end": 11.21
+        }
+      ]
+    },
+    {
+      "start": 11.81,
+      "end": 13.83,
+      "text": "Su ogni campione addestri un modello.",
+      "words": [
+        {
+          "text": "Su",
+          "start": 11.81,
+          "end": 11.89
+        },
+        {
+          "text": "ogni",
+          "start": 11.99,
+          "end": 12.21
+        },
+        {
+          "text": "campione",
+          "start": 12.29,
+          "end": 12.79
+        },
+        {
+          "text": "addestri",
+          "start": 12.91,
+          "end": 13.31
+        },
+        {
+          "text": "un",
+          "start": 13.35,
+          "end": 13.41
+        },
+        {
+          "text": "modello.",
+          "start": 13.43,
+          "end": 13.83
+        }
+      ]
+    },
+    {
+      "start": 14.33,
+      "end": 14.81,
+      "text": "E poi si vota.",
+      "words": [
+        {
+          "text": "E",
+          "start": 14.33,
+          "end": 14.37
+        },
+        {
+          "text": "poi",
+          "start": 14.39,
+          "end": 14.51
+        },
+        {
+          "text": "si",
+          "start": 14.53,
+          "end": 14.59
+        },
+        {
+          "text": "vota.",
+          "start": 14.63,
+          "end": 14.81
+        }
+      ]
+    },
+    {
+      "start": 15.63,
+      "end": 17.75,
+      "text": "Quanti record diversi ci sono in un campione?",
+      "words": [
+        {
+          "text": "Quanti",
+          "start": 15.63,
+          "end": 15.87
+        },
+        {
+          "text": "record",
+          "start": 15.91,
+          "end": 16.19
+        },
+        {
+          "text": "diversi",
+          "start": 16.29,
+          "end": 16.69
+        },
+        {
+          "text": "ci",
+          "start": 16.73,
+          "end": 16.81
+        },
+        {
+          "text": "sono",
+          "start": 16.87,
+          "end": 17.05
+        },
+        {
+          "text": "in",
+          "start": 17.09,
+          "end": 17.15
+        },
+        {
+          "text": "un",
+          "start": 17.19,
+          "end": 17.27
+        },
+        {
+          "text": "campione?",
+          "start": 17.31,
+          "end": 17.75
+        }
+      ]
+    },
+    {
+      "start": 18.25,
+      "end": 19.95,
+      "text": "Circa il sessantatré per cento.",
+      "words": [
+        {
+          "text": "Circa",
+          "start": 18.25,
+          "end": 18.63
+        },
+        {
+          "text": "il",
+          "start": 18.79,
+          "end": 18.89
+        },
+        {
+          "text": "sessantatré",
+          "start": 19.03,
+          "end": 19.49
+        },
+        {
+          "text": "per",
+          "start": 19.53,
+          "end": 19.63
+        },
+        {
+          "text": "cento.",
+          "start": 19.67,
+          "end": 19.95
+        }
+      ]
+    },
+    {
+      "start": 20.57,
+      "end": 24.391,
+      "text": "Gli altri restano fuori, e sono preziosi: quel modello non li ha mai visti,",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 20.57,
+          "end": 20.67
+        },
+        {
+          "text": "altri",
+          "start": 20.69,
+          "end": 20.89
+        },
+        {
+          "text": "restano",
+          "start": 21.05,
+          "end": 21.35
+        },
+        {
+          "text": "fuori,",
+          "start": 21.39,
+          "end": 21.67
+        },
+        {
+          "text": "e",
+          "start": 22.01,
+          "end": 22.05
+        },
+        {
+          "text": "sono",
+          "start": 22.07,
+          "end": 22.21
+        },
+        {
+          "text": "preziosi:",
+          "start": 22.23,
+          "end": 22.751
+        },
+        {
+          "text": "quel",
+          "start": 23.051,
+          "end": 23.211
+        },
+        {
+          "text": "modello",
+          "start": 23.251,
+          "end": 23.511
+        },
+        {
+          "text": "non",
+          "start": 23.571,
+          "end": 23.671
+        },
+        {
+          "text": "li",
+          "start": 23.691,
+          "end": 23.751
+        },
+        {
+          "text": "ha",
+          "start": 23.771,
+          "end": 23.831
+        },
+        {
+          "text": "mai",
+          "start": 23.871,
+          "end": 24.011
+        },
+        {
+          "text": "visti,",
+          "start": 24.051,
+          "end": 24.391
+        }
+      ]
+    },
+    {
+      "start": 24.671,
+      "end": 26.231,
+      "text": "quindi li usi per esaminarlo gratis.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 24.671,
+          "end": 24.891
+        },
+        {
+          "text": "li",
+          "start": 24.931,
+          "end": 24.991
+        },
+        {
+          "text": "usi",
+          "start": 25.051,
+          "end": 25.191
+        },
+        {
+          "text": "per",
+          "start": 25.251,
+          "end": 25.351
+        },
+        {
+          "text": "esaminarlo",
+          "start": 25.371,
+          "end": 25.831
+        },
+        {
+          "text": "gratis.",
+          "start": 25.851,
+          "end": 26.231
+        }
+      ]
+    },
+    {
+      "start": 27.211,
+      "end": 29.911,
+      "text": "Nell'esempio delle slide ogni modello è un taglio solo,",
+      "words": [
+        {
+          "text": "Nell'esempio",
+          "start": 27.211,
+          "end": 27.631
+        },
+        {
+          "text": "delle",
+          "start": 27.671,
+          "end": 27.811
+        },
+        {
+          "text": "slide",
+          "start": 27.851,
+          "end": 28.211
+        },
+        {
+          "text": "ogni",
+          "start": 28.411,
+          "end": 28.591
+        },
+        {
+          "text": "modello",
+          "start": 28.651,
+          "end": 28.991
+        },
+        {
+          "text": "è",
+          "start": 29.111,
+          "end": 29.151
+        },
+        {
+          "text": "un",
+          "start": 29.231,
+          "end": 29.311
+        },
+        {
+          "text": "taglio",
+          "start": 29.371,
+          "end": 29.591
+        },
+        {
+          "text": "solo,",
+          "start": 29.671,
+          "end": 29.911
+        }
+      ]
+    },
+    {
+      "start": 30.451,
+      "end": 31.751,
+      "text": "e da solo ne sbaglia almeno tre.",
+      "words": [
+        {
+          "text": "e",
+          "start": 30.451,
+          "end": 30.491
+        },
+        {
+          "text": "da",
+          "start": 30.551,
+          "end": 30.611
+        },
+        {
+          "text": "solo",
+          "start": 30.651,
+          "end": 30.851
+        },
+        {
+          "text": "ne",
+          "start": 30.911,
+          "end": 30.991
+        },
+        {
+          "text": "sbaglia",
+          "start": 31.031,
+          "end": 31.311
+        },
+        {
+          "text": "almeno",
+          "start": 31.391,
+          "end": 31.611
+        },
+        {
+          "text": "tre.",
+          "start": 31.651,
+          "end": 31.751
+        }
+      ]
+    },
+    {
+      "start": 32.431,
+      "end": 34.571,
+      "text": "Dieci tagli insieme indovinano tutto:",
+      "words": [
+        {
+          "text": "Dieci",
+          "start": 32.431,
+          "end": 32.731
+        },
+        {
+          "text": "tagli",
+          "start": 32.771,
+          "end": 33.031
+        },
+        {
+          "text": "insieme",
+          "start": 33.091,
+          "end": 33.491
+        },
+        {
+          "text": "indovinano",
+          "start": 33.611,
+          "end": 34.151
+        },
+        {
+          "text": "tutto:",
+          "start": 34.271,
+          "end": 34.571
+        }
+      ]
+    },
+    {
+      "start": 35.171,
+      "end": 38.052,
+      "text": "il voto disegna un confine che nessuno di loro sapeva disegnare.",
+      "words": [
+        {
+          "text": "il",
+          "start": 35.171,
+          "end": 35.251
+        },
+        {
+          "text": "voto",
+          "start": 35.331,
+          "end": 35.531
+        },
+        {
+          "text": "disegna",
+          "start": 35.571,
+          "end": 35.871
+        },
+        {
+          "text": "un",
+          "start": 35.891,
+          "end": 35.971
+        },
+        {
+          "text": "confine",
+          "start": 35.991,
+          "end": 36.471
+        },
+        {
+          "text": "che",
+          "start": 36.511,
+          "end": 36.591
+        },
+        {
+          "text": "nessuno",
+          "start": 36.651,
+          "end": 37.011
+        },
+        {
+          "text": "di",
+          "start": 37.051,
+          "end": 37.111
+        },
+        {
+          "text": "loro",
+          "start": 37.151,
+          "end": 37.291
+        },
+        {
+          "text": "sapeva",
+          "start": 37.332,
+          "end": 37.572
+        },
+        {
+          "text": "disegnare.",
+          "start": 37.612,
+          "end": 38.052
+        }
+      ]
+    },
+    {
+      "start": 39.012,
+      "end": 43.312,
+      "text": "Il bagging calma i modelli nervosi, quelli che cambiano molto con pochi dati diversi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 39.012,
+          "end": 39.092
+        },
+        {
+          "text": "bagging",
+          "start": 39.132,
+          "end": 39.472
+        },
+        {
+          "text": "calma",
+          "start": 39.652,
+          "end": 39.992
+        },
+        {
+          "text": "i",
+          "start": 40.052,
+          "end": 40.092
+        },
+        {
+          "text": "modelli",
+          "start": 40.092,
+          "end": 40.392
+        },
+        {
+          "text": "nervosi,",
+          "start": 40.452,
+          "end": 40.892
+        },
+        {
+          "text": "quelli",
+          "start": 41.192,
+          "end": 41.372
+        },
+        {
+          "text": "che",
+          "start": 41.392,
+          "end": 41.452
+        },
+        {
+          "text": "cambiano",
+          "start": 41.492,
+          "end": 41.812
+        },
+        {
+          "text": "molto",
+          "start": 41.872,
+          "end": 42.212
+        },
+        {
+          "text": "con",
+          "start": 42.252,
+          "end": 42.372
+        },
+        {
+          "text": "pochi",
+          "start": 42.432,
+          "end": 42.632
+        },
+        {
+          "text": "dati",
+          "start": 42.672,
+          "end": 42.852
+        },
+        {
+          "text": "diversi.",
+          "start": 42.892,
+          "end": 43.312
+        }
+      ]
+    },
+    {
+      "start": 43.832,
+      "end": 46.012,
+      "text": "Se il modello è troppo semplice, aiuta poco.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 43.832,
+          "end": 43.892
+        },
+        {
+          "text": "il",
+          "start": 43.912,
+          "end": 43.972
+        },
+        {
+          "text": "modello",
+          "start": 43.972,
+          "end": 44.232
+        },
+        {
+          "text": "è",
+          "start": 44.272,
+          "end": 44.312
+        },
+        {
+          "text": "troppo",
+          "start": 44.372,
+          "end": 44.632
+        },
+        {
+          "text": "semplice,",
+          "start": 44.692,
+          "end": 45.172
+        },
+        {
+          "text": "aiuta",
+          "start": 45.592,
+          "end": 45.792
+        },
+        {
+          "text": "poco.",
+          "start": 45.832,
+          "end": 46.012
+        }
+      ]
+    }
+  ]
+}

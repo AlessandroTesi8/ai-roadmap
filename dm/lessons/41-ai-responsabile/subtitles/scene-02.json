@@ -1,0 +1,681 @@
+{
+  "duration": 47.835,
+  "segments": [
+    {
+      "start": 0.94,
+      "end": 2.581,
+      "text": "Che cos'è un dato personale?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 0.94,
+          "end": 1.021
+        },
+        {
+          "text": "cos'è",
+          "start": 1.121,
+          "end": 1.361
+        },
+        {
+          "text": "un",
+          "start": 1.541,
+          "end": 1.641
+        },
+        {
+          "text": "dato",
+          "start": 1.701,
+          "end": 1.901
+        },
+        {
+          "text": "personale?",
+          "start": 1.941,
+          "end": 2.581
+        }
+      ]
+    },
+    {
+      "start": 3.321,
+      "end": 4.061,
+      "text": "Non solo il nome.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 3.321,
+          "end": 3.461
+        },
+        {
+          "text": "solo",
+          "start": 3.521,
+          "end": 3.701
+        },
+        {
+          "text": "il",
+          "start": 3.741,
+          "end": 3.801
+        },
+        {
+          "text": "nome.",
+          "start": 3.841,
+          "end": 4.061
+        }
+      ]
+    },
+    {
+      "start": 4.641,
+      "end": 7.962,
+      "text": "Qualunque cosa permetta di arrivare a te, anche per vie traverse:",
+      "words": [
+        {
+          "text": "Qualunque",
+          "start": 4.641,
+          "end": 5.041
+        },
+        {
+          "text": "cosa",
+          "start": 5.081,
+          "end": 5.281
+        },
+        {
+          "text": "permetta",
+          "start": 5.341,
+          "end": 5.741
+        },
+        {
+          "text": "di",
+          "start": 5.801,
+          "end": 5.861
+        },
+        {
+          "text": "arrivare",
+          "start": 5.901,
+          "end": 6.261
+        },
+        {
+          "text": "a",
+          "start": 6.301,
+          "end": 6.341
+        },
+        {
+          "text": "te,",
+          "start": 6.421,
+          "end": 6.501
+        },
+        {
+          "text": "anche",
+          "start": 6.841,
+          "end": 7.061
+        },
+        {
+          "text": "per",
+          "start": 7.101,
+          "end": 7.221
+        },
+        {
+          "text": "vie",
+          "start": 7.261,
+          "end": 7.381
+        },
+        {
+          "text": "traverse:",
+          "start": 7.421,
+          "end": 7.962
+        }
+      ]
+    },
+    {
+      "start": 8.562,
+      "end": 11.422,
+      "text": "una targa, un percorso quotidiano casa e lavoro.",
+      "words": [
+        {
+          "text": "una",
+          "start": 8.562,
+          "end": 8.682
+        },
+        {
+          "text": "targa,",
+          "start": 8.722,
+          "end": 9.162
+        },
+        {
+          "text": "un",
+          "start": 9.422,
+          "end": 9.522
+        },
+        {
+          "text": "percorso",
+          "start": 9.602,
+          "end": 10.122
+        },
+        {
+          "text": "quotidiano",
+          "start": 10.162,
+          "end": 10.622
+        },
+        {
+          "text": "casa",
+          "start": 10.762,
+          "end": 10.982
+        },
+        {
+          "text": "e",
+          "start": 11.022,
+          "end": 11.062
+        },
+        {
+          "text": "lavoro.",
+          "start": 11.102,
+          "end": 11.422
+        }
+      ]
+    },
+    {
+      "start": 12.602,
+      "end": 16.643,
+      "text": "Alcune categorie sono più delicate, come la salute o le opinioni politiche,",
+      "words": [
+        {
+          "text": "Alcune",
+          "start": 12.602,
+          "end": 12.862
+        },
+        {
+          "text": "categorie",
+          "start": 12.902,
+          "end": 13.302
+        },
+        {
+          "text": "sono",
+          "start": 13.342,
+          "end": 13.502
+        },
+        {
+          "text": "più",
+          "start": 13.542,
+          "end": 13.622
+        },
+        {
+          "text": "delicate,",
+          "start": 13.662,
+          "end": 14.082
+        },
+        {
+          "text": "come",
+          "start": 14.402,
+          "end": 14.582
+        },
+        {
+          "text": "la",
+          "start": 14.723,
+          "end": 14.783
+        },
+        {
+          "text": "salute",
+          "start": 14.843,
+          "end": 15.223
+        },
+        {
+          "text": "o",
+          "start": 15.623,
+          "end": 15.663
+        },
+        {
+          "text": "le",
+          "start": 15.723,
+          "end": 15.783
+        },
+        {
+          "text": "opinioni",
+          "start": 15.823,
+          "end": 16.163
+        },
+        {
+          "text": "politiche,",
+          "start": 16.223,
+          "end": 16.643
+        }
+      ]
+    },
+    {
+      "start": 17.063,
+      "end": 18.383,
+      "text": "e la legge le protegge di più.",
+      "words": [
+        {
+          "text": "e",
+          "start": 17.063,
+          "end": 17.103
+        },
+        {
+          "text": "la",
+          "start": 17.163,
+          "end": 17.223
+        },
+        {
+          "text": "legge",
+          "start": 17.243,
+          "end": 17.503
+        },
+        {
+          "text": "le",
+          "start": 17.703,
+          "end": 17.783
+        },
+        {
+          "text": "protegge",
+          "start": 17.823,
+          "end": 18.143
+        },
+        {
+          "text": "di",
+          "start": 18.183,
+          "end": 18.243
+        },
+        {
+          "text": "più.",
+          "start": 18.263,
+          "end": 18.383
+        }
+      ]
+    },
+    {
+      "start": 19.543,
+      "end": 21.644,
+      "text": "E ora la distinzione che chiedono sempre.",
+      "words": [
+        {
+          "text": "E",
+          "start": 19.543,
+          "end": 19.583
+        },
+        {
+          "text": "ora",
+          "start": 19.663,
+          "end": 19.763
+        },
+        {
+          "text": "la",
+          "start": 19.943,
+          "end": 20.003
+        },
+        {
+          "text": "distinzione",
+          "start": 20.043,
+          "end": 20.703
+        },
+        {
+          "text": "che",
+          "start": 20.783,
+          "end": 20.863
+        },
+        {
+          "text": "chiedono",
+          "start": 20.903,
+          "end": 21.203
+        },
+        {
+          "text": "sempre.",
+          "start": 21.263,
+          "end": 21.644
+        }
+      ]
+    },
+    {
+      "start": 22.584,
+      "end": 24.764,
+      "text": "Se sostituisci il nome con un codice,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 22.584,
+          "end": 22.664
+        },
+        {
+          "text": "sostituisci",
+          "start": 22.784,
+          "end": 23.424
+        },
+        {
+          "text": "il",
+          "start": 23.504,
+          "end": 23.604
+        },
+        {
+          "text": "nome",
+          "start": 23.664,
+          "end": 23.864
+        },
+        {
+          "text": "con",
+          "start": 23.924,
+          "end": 24.044
+        },
+        {
+          "text": "un",
+          "start": 24.104,
+          "end": 24.184
+        },
+        {
+          "text": "codice,",
+          "start": 24.264,
+          "end": 24.764
+        }
+      ]
+    },
+    {
+      "start": 25.564,
+      "end": 30.505,
+      "text": "e tieni la tabella dei codici in cassaforte, hai fatto una pseudonimizzazione.",
+      "words": [
+        {
+          "text": "e",
+          "start": 25.564,
+          "end": 25.604
+        },
+        {
+          "text": "tieni",
+          "start": 25.764,
+          "end": 25.944
+        },
+        {
+          "text": "la",
+          "start": 26.024,
+          "end": 26.084
+        },
+        {
+          "text": "tabella",
+          "start": 26.104,
+          "end": 26.424
+        },
+        {
+          "text": "dei",
+          "start": 26.464,
+          "end": 26.564
+        },
+        {
+          "text": "codici",
+          "start": 26.604,
+          "end": 26.904
+        },
+        {
+          "text": "in",
+          "start": 26.944,
+          "end": 27.004
+        },
+        {
+          "text": "cassaforte,",
+          "start": 27.044,
+          "end": 27.664
+        },
+        {
+          "text": "hai",
+          "start": 28.084,
+          "end": 28.184
+        },
+        {
+          "text": "fatto",
+          "start": 28.224,
+          "end": 28.485
+        },
+        {
+          "text": "una",
+          "start": 28.565,
+          "end": 28.705
+        },
+        {
+          "text": "pseudonimizzazione.",
+          "start": 28.905,
+          "end": 30.505
+        }
+      ]
+    },
+    {
+      "start": 31.305,
+      "end": 35.125,
+      "text": "È utile, ma il dato resta personale: qualcuno può tornare indietro.",
+      "words": [
+        {
+          "text": "È",
+          "start": 31.305,
+          "end": 31.345
+        },
+        {
+          "text": "utile,",
+          "start": 31.425,
+          "end": 31.745
+        },
+        {
+          "text": "ma",
+          "start": 32.085,
+          "end": 32.145
+        },
+        {
+          "text": "il",
+          "start": 32.205,
+          "end": 32.285
+        },
+        {
+          "text": "dato",
+          "start": 32.305,
+          "end": 32.505
+        },
+        {
+          "text": "resta",
+          "start": 32.545,
+          "end": 32.765
+        },
+        {
+          "text": "personale:",
+          "start": 32.805,
+          "end": 33.325
+        },
+        {
+          "text": "qualcuno",
+          "start": 33.625,
+          "end": 34.045
+        },
+        {
+          "text": "può",
+          "start": 34.085,
+          "end": 34.185
+        },
+        {
+          "text": "tornare",
+          "start": 34.305,
+          "end": 34.685
+        },
+        {
+          "text": "indietro.",
+          "start": 34.725,
+          "end": 35.125
+        }
+      ]
+    },
+    {
+      "start": 36.026,
+      "end": 40.706,
+      "text": "Anonimo vuol dire che nessuno, con mezzi ragionevoli, può risalire alla persona.",
+      "words": [
+        {
+          "text": "Anonimo",
+          "start": 36.026,
+          "end": 36.546
+        },
+        {
+          "text": "vuol",
+          "start": 36.846,
+          "end": 36.986
+        },
+        {
+          "text": "dire",
+          "start": 37.006,
+          "end": 37.166
+        },
+        {
+          "text": "che",
+          "start": 37.206,
+          "end": 37.306
+        },
+        {
+          "text": "nessuno,",
+          "start": 37.446,
+          "end": 38.066
+        },
+        {
+          "text": "con",
+          "start": 38.226,
+          "end": 38.366
+        },
+        {
+          "text": "mezzi",
+          "start": 38.426,
+          "end": 38.666
+        },
+        {
+          "text": "ragionevoli,",
+          "start": 38.726,
+          "end": 39.266
+        },
+        {
+          "text": "può",
+          "start": 39.546,
+          "end": 39.626
+        },
+        {
+          "text": "risalire",
+          "start": 39.686,
+          "end": 40.066
+        },
+        {
+          "text": "alla",
+          "start": 40.086,
+          "end": 40.226
+        },
+        {
+          "text": "persona.",
+          "start": 40.246,
+          "end": 40.706
+        }
+      ]
+    },
+    {
+      "start": 41.246,
+      "end": 42.927,
+      "text": "Solo allora la legge non si applica più.",
+      "words": [
+        {
+          "text": "Solo",
+          "start": 41.246,
+          "end": 41.406
+        },
+        {
+          "text": "allora",
+          "start": 41.446,
+          "end": 41.766
+        },
+        {
+          "text": "la",
+          "start": 41.946,
+          "end": 42.006
+        },
+        {
+          "text": "legge",
+          "start": 42.046,
+          "end": 42.247
+        },
+        {
+          "text": "non",
+          "start": 42.267,
+          "end": 42.367
+        },
+        {
+          "text": "si",
+          "start": 42.407,
+          "end": 42.447
+        },
+        {
+          "text": "applica",
+          "start": 42.507,
+          "end": 42.767
+        },
+        {
+          "text": "più.",
+          "start": 42.807,
+          "end": 42.927
+        }
+      ]
+    },
+    {
+      "start": 43.767,
+      "end": 47.287,
+      "text": "Ed è molto più difficile di quanto sembri, come vedremo nella prossima lezione.",
+      "words": [
+        {
+          "text": "Ed",
+          "start": 43.767,
+          "end": 43.847
+        },
+        {
+          "text": "è",
+          "start": 43.887,
+          "end": 43.927
+        },
+        {
+          "text": "molto",
+          "start": 44.007,
+          "end": 44.287
+        },
+        {
+          "text": "più",
+          "start": 44.327,
+          "end": 44.407
+        },
+        {
+          "text": "difficile",
+          "start": 44.447,
+          "end": 44.827
+        },
+        {
+          "text": "di",
+          "start": 44.867,
+          "end": 44.927
+        },
+        {
+          "text": "quanto",
+          "start": 44.947,
+          "end": 45.207
+        },
+        {
+          "text": "sembri,",
+          "start": 45.247,
+          "end": 45.587
+        },
+        {
+          "text": "come",
+          "start": 45.907,
+          "end": 46.067
+        },
+        {
+          "text": "vedremo",
+          "start": 46.107,
+          "end": 46.367
+        },
+        {
+          "text": "nella",
+          "start": 46.407,
+          "end": 46.567
+        },
+        {
+          "text": "prossima",
+          "start": 46.567,
+          "end": 46.887
+        },
+        {
+          "text": "lezione.",
+          "start": 46.927,
+          "end": 47.287
+        }
+      ]
+    }
+  ]
+}

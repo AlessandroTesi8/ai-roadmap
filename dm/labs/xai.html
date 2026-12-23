@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Spiegare le decisioni</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Spiegare le decisioni</h1><p>Lezione 44 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · LIME su un confine curvo</h2>
+<p class="lead">Lo sfondo è la black box. Trascina x: LIME genera vicini, li pesa per distanza e adatta una retta.</p>
+<label class="ctl"><span class="n">Ampiezza del vicinato</span><input type="range" id="xw" min="0.3" max="5" value="0.8" step="0.1"><output id="xwo"></output></label>
+<label class="ctl"><span class="n">Lasso (penalità)</span><input type="range" id="xl" min="0" max="0.3" value="0" step="0.01"><output id="xlo"></output></label>
+<div class="row"><div class="col"><canvas id="xcv" width="520" height="410"></canvas></div><div class="col"><div id="xb"></div><div class="calc" id="xo"></div></div></div>
+</section>
+<section class="card">
+<h2>2 · Shapley con due e tre giocatori</h2>
+<p class="lead">Scrivi la previsione per ogni gruppo di feature presenti.</p>
+<div class="btns"><button id="s2">Due feature</button><button id="s3">Tre feature</button><button id="sn">Rendi A inutile</button></div>
+<div class="row"><div class="col scroll" id="st"></div><div class="col"><div id="sb"></div><div class="calc" id="so"></div></div></div>
+</section>
+</main>
+<script>
+{
+  const f = (x, y) => 1 / (1 + Math.exp(-3 * (y - 5 - 2.6 * Math.sin(x * 0.95)))), R = seed(31), Z = Array.from({ length: 260 }, () => [gauss(R), gauss(R)]), q = [[2.6, 6]]; let v;
+  const draw = () => {
+    const w = val("xw"), l = val("xl"), x = q[0], N = Z.map(([a, b]) => { const p = [x[0] + a * w, x[1] + b * w]; return { p, y: f(...p), k: Math.exp(-(a * a + b * b) / 2) }; }), W = sum(N.map((n) => n.k)), m = (g) => sum(N.map((n) => n.k * g(n))) / W, mx = [0, 1].map((i) => m((n) => n.p[i])), my = m((n) => n.y), S = [0, 1].map((i) => [0, 1].map((j) => m((n) => (n.p[i] - mx[i]) * (n.p[j] - mx[j])))), c = [0, 1].map((i) => m((n) => (n.p[i] - mx[i]) * (n.y - my))), sf = (z, t) => Math.sign(z) * Math.max(0, Math.abs(z) - t); let b = [0, 0]; const t = l * w * 0.5;
+    for (let i = 0; i < 200; i++) { b[0] = sf(c[0] - S[0][1] * b[1], t) / S[0][0]; b[1] = sf(c[1] - S[0][1] * b[0], t) / S[1][1]; }
+    const g = (p) => my + b[0] * (p[0] - mx[0]) + b[1] * (p[1] - mx[1]), fid = sum(N.map((n) => n.k * +(g(n.p) > 0.5 === n.y > 0.5))) / W; const L = []; if (Math.abs(b[1]) > 1e-6 && Math.abs(b[1]) >= Math.abs(b[0]) * 0.05) [-2, 12].forEach((a) => L.push([a, mx[1] + (0.5 - my - b[0] * (a - mx[0])) / b[1]])); else if (Math.abs(b[0]) > 1e-6) [-2, 12].forEach((a) => L.push([mx[0] + (0.5 - my - b[1] * (a - mx[1])) / b[0], a]));
+    v = plot($("#xcv"), [], [0, 10, 0, 10]); const h = $("#xcv").getContext("2d"), s = 0.2; for (let a = 0; a < 10; a += s) for (let d = 0; d < 10; d += s) { h.fillStyle = f(a + s / 2, d + s / 2) > 0.5 ? "#dbe7fb" : "#fbe6da"; h.fillRect(v.X(a), v.Y(d + s), v.X(s) - v.X(0) + 0.6, v.Y(0) - v.Y(s) + 0.6); }
+    N.forEach((n) => { if (n.p[0] < 0 || n.p[0] > 10 || n.p[1] < 0 || n.p[1] > 10) return; h.globalAlpha = 0.15 + 0.75 * n.k; h.fillStyle = PAL[+(n.y <= 0.5)]; h.beginPath(); h.arc(v.X(n.p[0]), v.Y(n.p[1]), 3, 0, 7); h.fill(); }); h.globalAlpha = 1; if (L.length) { h.save(); h.beginPath(); h.rect(v.X(0), v.Y(10), v.X(10) - v.X(0), v.Y(0) - v.Y(10)); h.clip(); h.strokeStyle = "#1f2328"; h.lineWidth = 3; h.beginPath(); h.moveTo(v.X(L[0][0]), v.Y(L[0][1])); h.lineTo(v.X(L[1][0]), v.Y(L[1][1])); h.stroke(); h.restore(); } h.fillStyle = "#1f2328"; h.beginPath(); h.arc(v.X(x[0]), v.Y(x[1]), 8, 0, 7); h.fill();
+    const M = Math.max(...b.map(Math.abs), 1e-6); bars($("#xb"), [["peso di x₁", Math.abs(b[0]), b[0] >= 0 ? "#2a6fdb" : "#c24f1c", f2(b[0], 3)], ["peso di x₂", Math.abs(b[1]), b[1] >= 0 ? "#2a6fdb" : "#c24f1c", f2(b[1], 3)]], M); $("#xo").innerHTML = `black box in x: ${f2(f(...x), 3)} → ${f(...x) > 0.5 ? "blu" : "arancio"}\nretta in x: ${f2(g(x), 3)}\nfedeltà locale: <b>${f2(100 * fid, 1)}%</b>${b.some((z) => z === 0) ? "\nIl Lasso ha azzerato almeno un peso." : ""}\nLa linea nera è il confine del modello lineare.`;
+  };
+  on("xw xl", draw); drag($("#xcv"), () => ({ v, pts: q }), draw);
+}
+{
+  let n = 2, V = [310, 330, 300, 300]; const nm = (m) => (m ? "ABC".split("").filter((_, i) => (m >> i) & 1).join(" e ") : "nessuna"), fac = (k) => (k < 2 ? 1 : k * fac(k - 1)), bit = (m) => sum([0, 1, 2].map((i) => (m >> i) & 1));
+  const out = () => { const phi = Array.from({ length: n }, (_, i) => { const t = V.map((_, m) => ((m >> i) & 1 ? null : [(fac(bit(m)) * fac(n - bit(m) - 1)) / fac(n), V[m | (1 << i)] - V[m], m])).filter(Boolean); return { v: sum(t.map((q) => q[0] * q[1])), t }; }), M = Math.max(...phi.map((p) => Math.abs(p.v)), 1); bars($("#sb"), phi.map((p, i) => ["φ " + "ABC"[i], Math.abs(p.v), p.v >= 0 ? "#2a6fdb" : "#c24f1c", f2(p.v)]), M); $("#so").innerHTML = `${phi.map((p, i) => `φ_${"ABC"[i]} = ${p.t.map(([w, d, m]) => `${f2(w)}·(${d})`).join(" + ")} = <b>${f2(p.v)}</b>`).join("\n")}\nsomma = ${f2(sum(phi.map((p) => p.v)))}   previsione − base = ${V.at(-1) - V[0]} ✓\nOgni termine: peso della coalizione × contributo di chi entra.`; };
+  const build = () => { table($("#st"), ["presenti", "previsione"], V.map((v, m) => [nm(m), `<input type="number" value="${v}" data-m="${m}">`])); $$("#st input").forEach((e) => (e.oninput = () => { V[e.dataset.m] = +e.value || 0; out(); })); out(); };
+  click("s2", () => { n = 2; V = [310, 330, 300, 300]; build(); }); click("s3", () => { n = 3; V = [310, 340, 320, 350, 260, 290, 270, 300]; build(); }); click("sn", () => { V = V.map((_, m) => V[m & ~1]); build(); }); build();
+}
+</script>
+</body></html>

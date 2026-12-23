@@ -1,0 +1,742 @@
+{
+  "duration": 52.063,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.72,
+      "text": "Provare tutte le divisioni è impossibile.",
+      "words": [
+        {
+          "text": "Provare",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "text": "tutte",
+          "start": 0.6,
+          "end": 1.0
+        },
+        {
+          "text": "le",
+          "start": 1.06,
+          "end": 1.12
+        },
+        {
+          "text": "divisioni",
+          "start": 1.16,
+          "end": 1.76
+        },
+        {
+          "text": "è",
+          "start": 1.96,
+          "end": 2.0
+        },
+        {
+          "text": "impossibile.",
+          "start": 2.06,
+          "end": 2.72
+        }
+      ]
+    },
+    {
+      "start": 3.38,
+      "end": 5.701,
+      "text": "Louvain va per tentativi, in modo avido.",
+      "words": [
+        {
+          "text": "Louvain",
+          "start": 3.38,
+          "end": 3.68
+        },
+        {
+          "text": "va",
+          "start": 3.8,
+          "end": 3.88
+        },
+        {
+          "text": "per",
+          "start": 4.0,
+          "end": 4.14
+        },
+        {
+          "text": "tentativi,",
+          "start": 4.22,
+          "end": 4.801
+        },
+        {
+          "text": "in",
+          "start": 5.001,
+          "end": 5.061
+        },
+        {
+          "text": "modo",
+          "start": 5.101,
+          "end": 5.301
+        },
+        {
+          "text": "avido.",
+          "start": 5.401,
+          "end": 5.701
+        }
+      ]
+    },
+    {
+      "start": 6.501,
+      "end": 7.761,
+      "text": "All'inizio ognuno per sé.",
+      "words": [
+        {
+          "text": "All'inizio",
+          "start": 6.501,
+          "end": 6.961
+        },
+        {
+          "text": "ognuno",
+          "start": 7.161,
+          "end": 7.441
+        },
+        {
+          "text": "per",
+          "start": 7.481,
+          "end": 7.581
+        },
+        {
+          "text": "sé.",
+          "start": 7.661,
+          "end": 7.761
+        }
+      ]
+    },
+    {
+      "start": 8.461,
+      "end": 12.921,
+      "text": "Poi prendi un nodo, e chiediti: se lo spostassi nella comunità di un vicino,",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 8.461,
+          "end": 8.661
+        },
+        {
+          "text": "prendi",
+          "start": 8.741,
+          "end": 9.021
+        },
+        {
+          "text": "un",
+          "start": 9.081,
+          "end": 9.141
+        },
+        {
+          "text": "nodo,",
+          "start": 9.201,
+          "end": 9.461
+        },
+        {
+          "text": "e",
+          "start": 9.841,
+          "end": 9.881
+        },
+        {
+          "text": "chiediti:",
+          "start": 9.941,
+          "end": 10.301
+        },
+        {
+          "text": "se",
+          "start": 10.701,
+          "end": 10.781
+        },
+        {
+          "text": "lo",
+          "start": 10.841,
+          "end": 10.901
+        },
+        {
+          "text": "spostassi",
+          "start": 10.941,
+          "end": 11.501
+        },
+        {
+          "text": "nella",
+          "start": 11.561,
+          "end": 11.761
+        },
+        {
+          "text": "comunità",
+          "start": 11.801,
+          "end": 12.181
+        },
+        {
+          "text": "di",
+          "start": 12.241,
+          "end": 12.301
+        },
+        {
+          "text": "un",
+          "start": 12.361,
+          "end": 12.421
+        },
+        {
+          "text": "vicino,",
+          "start": 12.461,
+          "end": 12.921
+        }
+      ]
+    },
+    {
+      "start": 13.282,
+      "end": 15.142,
+      "text": "la modularità crescerebbe?",
+      "words": [
+        {
+          "text": "la",
+          "start": 13.282,
+          "end": 13.362
+        },
+        {
+          "text": "modularità",
+          "start": 13.522,
+          "end": 14.162
+        },
+        {
+          "text": "crescerebbe?",
+          "start": 14.602,
+          "end": 15.142
+        }
+      ]
+    },
+    {
+      "start": 15.902,
+      "end": 17.802,
+      "text": "Se sì, lo sposti dove cresce di più.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 15.902,
+          "end": 15.982
+        },
+        {
+          "text": "sì,",
+          "start": 16.062,
+          "end": 16.162
+        },
+        {
+          "text": "lo",
+          "start": 16.522,
+          "end": 16.602
+        },
+        {
+          "text": "sposti",
+          "start": 16.642,
+          "end": 17.022
+        },
+        {
+          "text": "dove",
+          "start": 17.082,
+          "end": 17.222
+        },
+        {
+          "text": "cresce",
+          "start": 17.282,
+          "end": 17.542
+        },
+        {
+          "text": "di",
+          "start": 17.582,
+          "end": 17.662
+        },
+        {
+          "text": "più.",
+          "start": 17.702,
+          "end": 17.802
+        }
+      ]
+    },
+    {
+      "start": 18.882,
+      "end": 21.643,
+      "text": "Giri su tutti i nodi finché nessuno vuole muoversi.",
+      "words": [
+        {
+          "text": "Giri",
+          "start": 18.882,
+          "end": 19.102
+        },
+        {
+          "text": "su",
+          "start": 19.162,
+          "end": 19.222
+        },
+        {
+          "text": "tutti",
+          "start": 19.342,
+          "end": 19.622
+        },
+        {
+          "text": "i",
+          "start": 19.662,
+          "end": 19.702
+        },
+        {
+          "text": "nodi",
+          "start": 19.722,
+          "end": 19.982
+        },
+        {
+          "text": "finché",
+          "start": 20.162,
+          "end": 20.422
+        },
+        {
+          "text": "nessuno",
+          "start": 20.522,
+          "end": 20.942
+        },
+        {
+          "text": "vuole",
+          "start": 20.982,
+          "end": 21.182
+        },
+        {
+          "text": "muoversi.",
+          "start": 21.222,
+          "end": 21.643
+        }
+      ]
+    },
+    {
+      "start": 22.523,
+      "end": 26.203,
+      "text": "A quel punto comprimi: ogni comunità diventa un unico nodo,",
+      "words": [
+        {
+          "text": "A",
+          "start": 22.523,
+          "end": 22.563
+        },
+        {
+          "text": "quel",
+          "start": 22.603,
+          "end": 22.743
+        },
+        {
+          "text": "punto",
+          "start": 22.763,
+          "end": 23.043
+        },
+        {
+          "text": "comprimi:",
+          "start": 23.143,
+          "end": 23.683
+        },
+        {
+          "text": "ogni",
+          "start": 24.223,
+          "end": 24.403
+        },
+        {
+          "text": "comunità",
+          "start": 24.463,
+          "end": 24.903
+        },
+        {
+          "text": "diventa",
+          "start": 24.983,
+          "end": 25.323
+        },
+        {
+          "text": "un",
+          "start": 25.503,
+          "end": 25.603
+        },
+        {
+          "text": "unico",
+          "start": 25.663,
+          "end": 25.923
+        },
+        {
+          "text": "nodo,",
+          "start": 25.963,
+          "end": 26.203
+        }
+      ]
+    },
+    {
+      "start": 26.783,
+      "end": 29.423,
+      "text": "e gli archi fra due comunità si sommano in un peso.",
+      "words": [
+        {
+          "text": "e",
+          "start": 26.783,
+          "end": 26.823
+        },
+        {
+          "text": "gli",
+          "start": 26.843,
+          "end": 26.923
+        },
+        {
+          "text": "archi",
+          "start": 26.963,
+          "end": 27.183
+        },
+        {
+          "text": "fra",
+          "start": 27.243,
+          "end": 27.363
+        },
+        {
+          "text": "due",
+          "start": 27.443,
+          "end": 27.603
+        },
+        {
+          "text": "comunità",
+          "start": 27.643,
+          "end": 28.023
+        },
+        {
+          "text": "si",
+          "start": 28.123,
+          "end": 28.203
+        },
+        {
+          "text": "sommano",
+          "start": 28.303,
+          "end": 28.743
+        },
+        {
+          "text": "in",
+          "start": 28.943,
+          "end": 29.023
+        },
+        {
+          "text": "un",
+          "start": 29.043,
+          "end": 29.103
+        },
+        {
+          "text": "peso.",
+          "start": 29.143,
+          "end": 29.423
+        }
+      ]
+    },
+    {
+      "start": 30.564,
+      "end": 32.304,
+      "text": "E ricominci sulla rete rimpicciolita.",
+      "words": [
+        {
+          "text": "E",
+          "start": 30.564,
+          "end": 30.604
+        },
+        {
+          "text": "ricominci",
+          "start": 30.644,
+          "end": 31.084
+        },
+        {
+          "text": "sulla",
+          "start": 31.204,
+          "end": 31.404
+        },
+        {
+          "text": "rete",
+          "start": 31.444,
+          "end": 31.604
+        },
+        {
+          "text": "rimpicciolita.",
+          "start": 31.644,
+          "end": 32.304
+        }
+      ]
+    },
+    {
+      "start": 33.304,
+      "end": 36.204,
+      "text": "È uno degli algoritmi più usati al mondo, perché è rapidissimo,",
+      "words": [
+        {
+          "text": "È",
+          "start": 33.304,
+          "end": 33.344
+        },
+        {
+          "text": "uno",
+          "start": 33.404,
+          "end": 33.524
+        },
+        {
+          "text": "degli",
+          "start": 33.564,
+          "end": 33.704
+        },
+        {
+          "text": "algoritmi",
+          "start": 33.724,
+          "end": 34.164
+        },
+        {
+          "text": "più",
+          "start": 34.224,
+          "end": 34.304
+        },
+        {
+          "text": "usati",
+          "start": 34.364,
+          "end": 34.604
+        },
+        {
+          "text": "al",
+          "start": 34.644,
+          "end": 34.704
+        },
+        {
+          "text": "mondo,",
+          "start": 34.744,
+          "end": 35.024
+        },
+        {
+          "text": "perché",
+          "start": 35.104,
+          "end": 35.344
+        },
+        {
+          "text": "è",
+          "start": 35.424,
+          "end": 35.464
+        },
+        {
+          "text": "rapidissimo,",
+          "start": 35.524,
+          "end": 36.204
+        }
+      ]
+    },
+    {
+      "start": 36.604,
+      "end": 38.284,
+      "text": "e i livelli formano una gerarchia.",
+      "words": [
+        {
+          "text": "e",
+          "start": 36.604,
+          "end": 36.644
+        },
+        {
+          "text": "i",
+          "start": 36.704,
+          "end": 36.744
+        },
+        {
+          "text": "livelli",
+          "start": 36.784,
+          "end": 37.164
+        },
+        {
+          "text": "formano",
+          "start": 37.224,
+          "end": 37.584
+        },
+        {
+          "text": "una",
+          "start": 37.644,
+          "end": 37.744
+        },
+        {
+          "text": "gerarchia.",
+          "start": 37.784,
+          "end": 38.284
+        }
+      ]
+    },
+    {
+      "start": 39.485,
+      "end": 40.125,
+      "text": "Due difetti.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 39.485,
+          "end": 39.645
+        },
+        {
+          "text": "difetti.",
+          "start": 39.685,
+          "end": 40.125
+        }
+      ]
+    },
+    {
+      "start": 40.825,
+      "end": 43.505,
+      "text": "Cambiando l'ordine dei nodi può cambiare il risultato.",
+      "words": [
+        {
+          "text": "Cambiando",
+          "start": 40.825,
+          "end": 41.285
+        },
+        {
+          "text": "l'ordine",
+          "start": 41.325,
+          "end": 41.705
+        },
+        {
+          "text": "dei",
+          "start": 41.745,
+          "end": 41.865
+        },
+        {
+          "text": "nodi",
+          "start": 41.905,
+          "end": 42.185
+        },
+        {
+          "text": "può",
+          "start": 42.265,
+          "end": 42.385
+        },
+        {
+          "text": "cambiare",
+          "start": 42.445,
+          "end": 42.805
+        },
+        {
+          "text": "il",
+          "start": 42.845,
+          "end": 42.905
+        },
+        {
+          "text": "risultato.",
+          "start": 42.945,
+          "end": 43.505
+        }
+      ]
+    },
+    {
+      "start": 44.385,
+      "end": 48.126,
+      "text": "E la modularità ha un limite di risoluzione: in una rete enorme,",
+      "words": [
+        {
+          "text": "E",
+          "start": 44.385,
+          "end": 44.425
+        },
+        {
+          "text": "la",
+          "start": 44.485,
+          "end": 44.565
+        },
+        {
+          "text": "modularità",
+          "start": 44.665,
+          "end": 45.225
+        },
+        {
+          "text": "ha",
+          "start": 45.405,
+          "end": 45.445
+        },
+        {
+          "text": "un",
+          "start": 45.525,
+          "end": 45.605
+        },
+        {
+          "text": "limite",
+          "start": 45.665,
+          "end": 46.005
+        },
+        {
+          "text": "di",
+          "start": 46.045,
+          "end": 46.105
+        },
+        {
+          "text": "risoluzione:",
+          "start": 46.165,
+          "end": 46.845
+        },
+        {
+          "text": "in",
+          "start": 47.305,
+          "end": 47.385
+        },
+        {
+          "text": "una",
+          "start": 47.405,
+          "end": 47.526
+        },
+        {
+          "text": "rete",
+          "start": 47.566,
+          "end": 47.746
+        },
+        {
+          "text": "enorme,",
+          "start": 47.786,
+          "end": 48.126
+        }
+      ]
+    },
+    {
+      "start": 48.306,
+      "end": 51.466,
+      "text": "due gruppetti piccoli e ben distinti possono finire fusi.",
+      "words": [
+        {
+          "text": "due",
+          "start": 48.306,
+          "end": 48.446
+        },
+        {
+          "text": "gruppetti",
+          "start": 48.486,
+          "end": 48.946
+        },
+        {
+          "text": "piccoli",
+          "start": 48.986,
+          "end": 49.386
+        },
+        {
+          "text": "e",
+          "start": 49.446,
+          "end": 49.486
+        },
+        {
+          "text": "ben",
+          "start": 49.526,
+          "end": 49.666
+        },
+        {
+          "text": "distinti",
+          "start": 49.706,
+          "end": 50.246
+        },
+        {
+          "text": "possono",
+          "start": 50.446,
+          "end": 50.806
+        },
+        {
+          "text": "finire",
+          "start": 50.826,
+          "end": 51.126
+        },
+        {
+          "text": "fusi.",
+          "start": 51.166,
+          "end": 51.466
+        }
+      ]
+    }
+  ]
+}

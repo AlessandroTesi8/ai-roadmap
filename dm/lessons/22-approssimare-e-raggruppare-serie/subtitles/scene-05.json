@@ -1,0 +1,679 @@
+{
+  "duration": 43.365,
+  "segments": [
+    {
+      "start": 0.202,
+      "end": 3.302,
+      "text": "Ora che sappiamo confrontare le serie, possiamo raggrupparle.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 0.202,
+          "end": 0.342
+        },
+        {
+          "text": "che",
+          "start": 0.402,
+          "end": 0.482
+        },
+        {
+          "text": "sappiamo",
+          "start": 0.542,
+          "end": 0.842
+        },
+        {
+          "text": "confrontare",
+          "start": 0.902,
+          "end": 1.502
+        },
+        {
+          "text": "le",
+          "start": 1.542,
+          "end": 1.602
+        },
+        {
+          "text": "serie,",
+          "start": 1.642,
+          "end": 2.002
+        },
+        {
+          "text": "possiamo",
+          "start": 2.142,
+          "end": 2.542
+        },
+        {
+          "text": "raggrupparle.",
+          "start": 2.602,
+          "end": 3.302
+        }
+      ]
+    },
+    {
+      "start": 3.862,
+      "end": 8.143,
+      "text": "Il modo diretto: ogni serie è un oggetto, e fra gli oggetti c'è una distanza.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 3.862,
+          "end": 3.942
+        },
+        {
+          "text": "modo",
+          "start": 3.962,
+          "end": 4.122
+        },
+        {
+          "text": "diretto:",
+          "start": 4.162,
+          "end": 4.562
+        },
+        {
+          "text": "ogni",
+          "start": 5.002,
+          "end": 5.202
+        },
+        {
+          "text": "serie",
+          "start": 5.322,
+          "end": 5.642
+        },
+        {
+          "text": "è",
+          "start": 5.802,
+          "end": 5.842
+        },
+        {
+          "text": "un",
+          "start": 5.882,
+          "end": 5.942
+        },
+        {
+          "text": "oggetto,",
+          "start": 5.982,
+          "end": 6.382
+        },
+        {
+          "text": "e",
+          "start": 6.762,
+          "end": 6.802
+        },
+        {
+          "text": "fra",
+          "start": 6.822,
+          "end": 6.922
+        },
+        {
+          "text": "gli",
+          "start": 6.942,
+          "end": 7.022
+        },
+        {
+          "text": "oggetti",
+          "start": 7.062,
+          "end": 7.402
+        },
+        {
+          "text": "c'è",
+          "start": 7.462,
+          "end": 7.562
+        },
+        {
+          "text": "una",
+          "start": 7.582,
+          "end": 7.683
+        },
+        {
+          "text": "distanza.",
+          "start": 7.703,
+          "end": 8.143
+        }
+      ]
+    },
+    {
+      "start": 8.943,
+      "end": 11.803,
+      "text": "Oppure estrai caratteristiche, e torni a una tabella normale.",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 8.943,
+          "end": 9.223
+        },
+        {
+          "text": "estrai",
+          "start": 9.323,
+          "end": 9.603
+        },
+        {
+          "text": "caratteristiche,",
+          "start": 9.623,
+          "end": 10.263
+        },
+        {
+          "text": "e",
+          "start": 10.503,
+          "end": 10.543
+        },
+        {
+          "text": "torni",
+          "start": 10.603,
+          "end": 10.843
+        },
+        {
+          "text": "a",
+          "start": 10.883,
+          "end": 10.923
+        },
+        {
+          "text": "una",
+          "start": 10.943,
+          "end": 11.043
+        },
+        {
+          "text": "tabella",
+          "start": 11.083,
+          "end": 11.383
+        },
+        {
+          "text": "normale.",
+          "start": 11.423,
+          "end": 11.803
+        }
+      ]
+    },
+    {
+      "start": 12.383,
+      "end": 15.403,
+      "text": "Oppure approssimi prima, e raggruppi le versioni corte.",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 12.383,
+          "end": 12.663
+        },
+        {
+          "text": "approssimi",
+          "start": 12.783,
+          "end": 13.423
+        },
+        {
+          "text": "prima,",
+          "start": 13.483,
+          "end": 13.823
+        },
+        {
+          "text": "e",
+          "start": 14.003,
+          "end": 14.043
+        },
+        {
+          "text": "raggruppi",
+          "start": 14.123,
+          "end": 14.523
+        },
+        {
+          "text": "le",
+          "start": 14.563,
+          "end": 14.623
+        },
+        {
+          "text": "versioni",
+          "start": 14.643,
+          "end": 15.023
+        },
+        {
+          "text": "corte.",
+          "start": 15.063,
+          "end": 15.403
+        }
+      ]
+    },
+    {
+      "start": 16.203,
+      "end": 21.064,
+      "text": "L'ultimo è diverso: hai una serie sola, lunghissima, la tagli in finestre che scorrono,",
+      "words": [
+        {
+          "text": "L'ultimo",
+          "start": 16.203,
+          "end": 16.503
+        },
+        {
+          "text": "è",
+          "start": 16.543,
+          "end": 16.583
+        },
+        {
+          "text": "diverso:",
+          "start": 16.603,
+          "end": 16.963
+        },
+        {
+          "text": "hai",
+          "start": 17.423,
+          "end": 17.543
+        },
+        {
+          "text": "una",
+          "start": 17.623,
+          "end": 17.763
+        },
+        {
+          "text": "serie",
+          "start": 17.823,
+          "end": 18.043
+        },
+        {
+          "text": "sola,",
+          "start": 18.103,
+          "end": 18.363
+        },
+        {
+          "text": "lunghissima,",
+          "start": 18.443,
+          "end": 19.183
+        },
+        {
+          "text": "la",
+          "start": 19.603,
+          "end": 19.663
+        },
+        {
+          "text": "tagli",
+          "start": 19.703,
+          "end": 19.944
+        },
+        {
+          "text": "in",
+          "start": 19.964,
+          "end": 20.024
+        },
+        {
+          "text": "finestre",
+          "start": 20.064,
+          "end": 20.424
+        },
+        {
+          "text": "che",
+          "start": 20.464,
+          "end": 20.544
+        },
+        {
+          "text": "scorrono,",
+          "start": 20.584,
+          "end": 21.064
+        }
+      ]
+    },
+    {
+      "start": 21.304,
+      "end": 22.364,
+      "text": "e raggruppi le finestre.",
+      "words": [
+        {
+          "text": "e",
+          "start": 21.304,
+          "end": 21.344
+        },
+        {
+          "text": "raggruppi",
+          "start": 21.424,
+          "end": 21.804
+        },
+        {
+          "text": "le",
+          "start": 21.844,
+          "end": 21.904
+        },
+        {
+          "text": "finestre.",
+          "start": 21.944,
+          "end": 22.364
+        }
+      ]
+    },
+    {
+      "start": 23.444,
+      "end": 27.584,
+      "text": "Il gerarchico è molto amato, perché il dendrogramma di venti curve si legge a occhio.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 23.444,
+          "end": 23.544
+        },
+        {
+          "text": "gerarchico",
+          "start": 23.584,
+          "end": 24.124
+        },
+        {
+          "text": "è",
+          "start": 24.264,
+          "end": 24.304
+        },
+        {
+          "text": "molto",
+          "start": 24.404,
+          "end": 24.644
+        },
+        {
+          "text": "amato,",
+          "start": 24.684,
+          "end": 25.024
+        },
+        {
+          "text": "perché",
+          "start": 25.344,
+          "end": 25.564
+        },
+        {
+          "text": "il",
+          "start": 25.624,
+          "end": 25.684
+        },
+        {
+          "text": "dendrogramma",
+          "start": 25.724,
+          "end": 26.224
+        },
+        {
+          "text": "di",
+          "start": 26.284,
+          "end": 26.324
+        },
+        {
+          "text": "venti",
+          "start": 26.364,
+          "end": 26.564
+        },
+        {
+          "text": "curve",
+          "start": 26.604,
+          "end": 26.824
+        },
+        {
+          "text": "si",
+          "start": 26.864,
+          "end": 26.944
+        },
+        {
+          "text": "legge",
+          "start": 26.984,
+          "end": 27.204
+        },
+        {
+          "text": "a",
+          "start": 27.244,
+          "end": 27.284
+        },
+        {
+          "text": "occhio.",
+          "start": 27.304,
+          "end": 27.584
+        }
+      ]
+    },
+    {
+      "start": 28.004,
+      "end": 31.444,
+      "text": "Ma vuole tutte le distanze, e se usi la DTW sono care.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 28.004,
+          "end": 28.064
+        },
+        {
+          "text": "vuole",
+          "start": 28.144,
+          "end": 28.324
+        },
+        {
+          "text": "tutte",
+          "start": 28.424,
+          "end": 28.744
+        },
+        {
+          "text": "le",
+          "start": 28.784,
+          "end": 28.844
+        },
+        {
+          "text": "distanze,",
+          "start": 28.884,
+          "end": 29.444
+        },
+        {
+          "text": "e",
+          "start": 29.724,
+          "end": 29.764
+        },
+        {
+          "text": "se",
+          "start": 29.824,
+          "end": 29.904
+        },
+        {
+          "text": "usi",
+          "start": 29.964,
+          "end": 30.084
+        },
+        {
+          "text": "la",
+          "start": 30.124,
+          "end": 30.204
+        },
+        {
+          "text": "DTW",
+          "start": 30.224,
+          "end": 30.824
+        },
+        {
+          "text": "sono",
+          "start": 30.964,
+          "end": 31.144
+        },
+        {
+          "text": "care.",
+          "start": 31.184,
+          "end": 31.444
+        }
+      ]
+    },
+    {
+      "start": 32.265,
+      "end": 33.405,
+      "text": "K-means è più veloce.",
+      "words": [
+        {
+          "text": "K-means",
+          "start": 32.265,
+          "end": 32.745
+        },
+        {
+          "text": "è",
+          "start": 32.865,
+          "end": 32.905
+        },
+        {
+          "text": "più",
+          "start": 32.945,
+          "end": 33.025
+        },
+        {
+          "text": "veloce.",
+          "start": 33.085,
+          "end": 33.405
+        }
+      ]
+    },
+    {
+      "start": 33.905,
+      "end": 38.065,
+      "text": "Attenzione solo a una cosa: la media punto per punto di due serie sfasate può",
+      "words": [
+        {
+          "text": "Attenzione",
+          "start": 33.905,
+          "end": 34.305
+        },
+        {
+          "text": "solo",
+          "start": 34.365,
+          "end": 34.525
+        },
+        {
+          "text": "a",
+          "start": 34.585,
+          "end": 34.625
+        },
+        {
+          "text": "una",
+          "start": 34.625,
+          "end": 34.745
+        },
+        {
+          "text": "cosa:",
+          "start": 34.785,
+          "end": 35.045
+        },
+        {
+          "text": "la",
+          "start": 35.505,
+          "end": 35.565
+        },
+        {
+          "text": "media",
+          "start": 35.605,
+          "end": 35.825
+        },
+        {
+          "text": "punto",
+          "start": 35.865,
+          "end": 36.125
+        },
+        {
+          "text": "per",
+          "start": 36.165,
+          "end": 36.285
+        },
+        {
+          "text": "punto",
+          "start": 36.345,
+          "end": 36.645
+        },
+        {
+          "text": "di",
+          "start": 36.685,
+          "end": 36.765
+        },
+        {
+          "text": "due",
+          "start": 36.845,
+          "end": 36.985
+        },
+        {
+          "text": "serie",
+          "start": 37.065,
+          "end": 37.285
+        },
+        {
+          "text": "sfasate",
+          "start": 37.325,
+          "end": 37.825
+        },
+        {
+          "text": "può",
+          "start": 37.945,
+          "end": 38.065
+        }
+      ]
+    },
+    {
+      "start": 38.225,
+      "end": 39.825,
+      "text": "non somigliare a nessuna delle due.",
+      "words": [
+        {
+          "text": "non",
+          "start": 38.225,
+          "end": 38.385
+        },
+        {
+          "text": "somigliare",
+          "start": 38.445,
+          "end": 38.905
+        },
+        {
+          "text": "a",
+          "start": 38.945,
+          "end": 38.985
+        },
+        {
+          "text": "nessuna",
+          "start": 39.045,
+          "end": 39.405
+        },
+        {
+          "text": "delle",
+          "start": 39.445,
+          "end": 39.605
+        },
+        {
+          "text": "due.",
+          "start": 39.645,
+          "end": 39.825
+        }
+      ]
+    },
+    {
+      "start": 40.425,
+      "end": 42.865,
+      "text": "Con la DTW serve una media fatta apposta.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 40.425,
+          "end": 40.545
+        },
+        {
+          "text": "la",
+          "start": 40.585,
+          "end": 40.665
+        },
+        {
+          "text": "DTW",
+          "start": 40.705,
+          "end": 41.285
+        },
+        {
+          "text": "serve",
+          "start": 41.405,
+          "end": 41.645
+        },
+        {
+          "text": "una",
+          "start": 41.685,
+          "end": 41.805
+        },
+        {
+          "text": "media",
+          "start": 41.845,
+          "end": 42.125
+        },
+        {
+          "text": "fatta",
+          "start": 42.165,
+          "end": 42.405
+        },
+        {
+          "text": "apposta.",
+          "start": 42.445,
+          "end": 42.865
+        }
+      ]
+    }
+  ]
+}

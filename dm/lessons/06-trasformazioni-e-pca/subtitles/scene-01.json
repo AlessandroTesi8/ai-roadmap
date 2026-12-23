@@ -1,0 +1,706 @@
+{
+  "duration": 48.446,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.08,
+      "text": "Prendi due persone.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 0.02,
+          "end": 0.3
+        },
+        {
+          "text": "due",
+          "start": 0.38,
+          "end": 0.52
+        },
+        {
+          "text": "persone.",
+          "start": 0.56,
+          "end": 1.08
+        }
+      ]
+    },
+    {
+      "start": 1.52,
+      "end": 5.541,
+      "text": "Hanno quarant'anni di differenza, e mille euro di differenza nel reddito.",
+      "words": [
+        {
+          "text": "Hanno",
+          "start": 1.52,
+          "end": 1.74
+        },
+        {
+          "text": "quarant'anni",
+          "start": 1.86,
+          "end": 2.48
+        },
+        {
+          "text": "di",
+          "start": 2.52,
+          "end": 2.58
+        },
+        {
+          "text": "differenza,",
+          "start": 2.62,
+          "end": 3.3
+        },
+        {
+          "text": "e",
+          "start": 3.54,
+          "end": 3.58
+        },
+        {
+          "text": "mille",
+          "start": 3.72,
+          "end": 4.021
+        },
+        {
+          "text": "euro",
+          "start": 4.081,
+          "end": 4.301
+        },
+        {
+          "text": "di",
+          "start": 4.341,
+          "end": 4.421
+        },
+        {
+          "text": "differenza",
+          "start": 4.461,
+          "end": 4.941
+        },
+        {
+          "text": "nel",
+          "start": 4.981,
+          "end": 5.121
+        },
+        {
+          "text": "reddito.",
+          "start": 5.161,
+          "end": 5.541
+        }
+      ]
+    },
+    {
+      "start": 6.321,
+      "end": 10.641,
+      "text": "Se calcoli la distanza così com'è, l'età sparisce: quaranta contro mille.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 6.321,
+          "end": 6.381
+        },
+        {
+          "text": "calcoli",
+          "start": 6.441,
+          "end": 6.781
+        },
+        {
+          "text": "la",
+          "start": 6.841,
+          "end": 6.901
+        },
+        {
+          "text": "distanza",
+          "start": 6.941,
+          "end": 7.361
+        },
+        {
+          "text": "così",
+          "start": 7.441,
+          "end": 7.641
+        },
+        {
+          "text": "com'è,",
+          "start": 7.741,
+          "end": 7.961
+        },
+        {
+          "text": "l'età",
+          "start": 8.401,
+          "end": 8.581
+        },
+        {
+          "text": "sparisce:",
+          "start": 8.621,
+          "end": 9.081
+        },
+        {
+          "text": "quaranta",
+          "start": 9.521,
+          "end": 10.001
+        },
+        {
+          "text": "contro",
+          "start": 10.041,
+          "end": 10.301
+        },
+        {
+          "text": "mille.",
+          "start": 10.341,
+          "end": 10.641
+        }
+      ]
+    },
+    {
+      "start": 11.321,
+      "end": 13.482,
+      "text": "È un problema di scala, non di importanza.",
+      "words": [
+        {
+          "text": "È",
+          "start": 11.321,
+          "end": 11.361
+        },
+        {
+          "text": "un",
+          "start": 11.381,
+          "end": 11.441
+        },
+        {
+          "text": "problema",
+          "start": 11.461,
+          "end": 11.762
+        },
+        {
+          "text": "di",
+          "start": 11.802,
+          "end": 11.862
+        },
+        {
+          "text": "scala,",
+          "start": 11.902,
+          "end": 12.222
+        },
+        {
+          "text": "non",
+          "start": 12.622,
+          "end": 12.762
+        },
+        {
+          "text": "di",
+          "start": 12.782,
+          "end": 12.822
+        },
+        {
+          "text": "importanza.",
+          "start": 12.862,
+          "end": 13.482
+        }
+      ]
+    },
+    {
+      "start": 14.402,
+      "end": 18.382,
+      "text": "Il min-max schiaccia tutto in un intervallo, di solito da zero a uno.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 14.402,
+          "end": 14.502
+        },
+        {
+          "text": "min-max",
+          "start": 14.542,
+          "end": 14.962
+        },
+        {
+          "text": "schiaccia",
+          "start": 15.222,
+          "end": 15.622
+        },
+        {
+          "text": "tutto",
+          "start": 15.722,
+          "end": 15.962
+        },
+        {
+          "text": "in",
+          "start": 16.002,
+          "end": 16.062
+        },
+        {
+          "text": "un",
+          "start": 16.102,
+          "end": 16.162
+        },
+        {
+          "text": "intervallo,",
+          "start": 16.202,
+          "end": 16.802
+        },
+        {
+          "text": "di",
+          "start": 17.142,
+          "end": 17.202
+        },
+        {
+          "text": "solito",
+          "start": 17.242,
+          "end": 17.542
+        },
+        {
+          "text": "da",
+          "start": 17.602,
+          "end": 17.662
+        },
+        {
+          "text": "zero",
+          "start": 17.822,
+          "end": 18.062
+        },
+        {
+          "text": "a",
+          "start": 18.122,
+          "end": 18.162
+        },
+        {
+          "text": "uno.",
+          "start": 18.242,
+          "end": 18.382
+        }
+      ]
+    },
+    {
+      "start": 18.982,
+      "end": 23.283,
+      "text": "Semplice, ma basta un valore enorme e tutti gli altri si ammassano vicino a zero.",
+      "words": [
+        {
+          "text": "Semplice,",
+          "start": 18.982,
+          "end": 19.483
+        },
+        {
+          "text": "ma",
+          "start": 19.803,
+          "end": 19.863
+        },
+        {
+          "text": "basta",
+          "start": 19.923,
+          "end": 20.143
+        },
+        {
+          "text": "un",
+          "start": 20.223,
+          "end": 20.303
+        },
+        {
+          "text": "valore",
+          "start": 20.363,
+          "end": 20.643
+        },
+        {
+          "text": "enorme",
+          "start": 20.703,
+          "end": 21.143
+        },
+        {
+          "text": "e",
+          "start": 21.283,
+          "end": 21.323
+        },
+        {
+          "text": "tutti",
+          "start": 21.403,
+          "end": 21.643
+        },
+        {
+          "text": "gli",
+          "start": 21.683,
+          "end": 21.783
+        },
+        {
+          "text": "altri",
+          "start": 21.803,
+          "end": 22.043
+        },
+        {
+          "text": "si",
+          "start": 22.083,
+          "end": 22.143
+        },
+        {
+          "text": "ammassano",
+          "start": 22.183,
+          "end": 22.583
+        },
+        {
+          "text": "vicino",
+          "start": 22.623,
+          "end": 22.863
+        },
+        {
+          "text": "a",
+          "start": 22.903,
+          "end": 22.943
+        },
+        {
+          "text": "zero.",
+          "start": 23.003,
+          "end": 23.283
+        }
+      ]
+    },
+    {
+      "start": 24.283,
+      "end": 28.184,
+      "text": "Lo z-score toglie la media e divide per la deviazione standard:",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 24.283,
+          "end": 24.343
+        },
+        {
+          "text": "z-score",
+          "start": 24.423,
+          "end": 25.023
+        },
+        {
+          "text": "toglie",
+          "start": 25.163,
+          "end": 25.463
+        },
+        {
+          "text": "la",
+          "start": 25.563,
+          "end": 25.623
+        },
+        {
+          "text": "media",
+          "start": 25.683,
+          "end": 26.043
+        },
+        {
+          "text": "e",
+          "start": 26.343,
+          "end": 26.383
+        },
+        {
+          "text": "divide",
+          "start": 26.463,
+          "end": 26.803
+        },
+        {
+          "text": "per",
+          "start": 26.863,
+          "end": 26.983
+        },
+        {
+          "text": "la",
+          "start": 27.023,
+          "end": 27.083
+        },
+        {
+          "text": "deviazione",
+          "start": 27.144,
+          "end": 27.624
+        },
+        {
+          "text": "standard:",
+          "start": 27.684,
+          "end": 28.184
+        }
+      ]
+    },
+    {
+      "start": 28.744,
+      "end": 31.884,
+      "text": "il risultato dice a quante deviazioni sei dal centro.",
+      "words": [
+        {
+          "text": "il",
+          "start": 28.744,
+          "end": 28.824
+        },
+        {
+          "text": "risultato",
+          "start": 28.864,
+          "end": 29.304
+        },
+        {
+          "text": "dice",
+          "start": 29.344,
+          "end": 29.564
+        },
+        {
+          "text": "a",
+          "start": 29.744,
+          "end": 29.784
+        },
+        {
+          "text": "quante",
+          "start": 29.924,
+          "end": 30.244
+        },
+        {
+          "text": "deviazioni",
+          "start": 30.284,
+          "end": 30.844
+        },
+        {
+          "text": "sei",
+          "start": 30.964,
+          "end": 31.184
+        },
+        {
+          "text": "dal",
+          "start": 31.244,
+          "end": 31.384
+        },
+        {
+          "text": "centro.",
+          "start": 31.464,
+          "end": 31.884
+        }
+      ]
+    },
+    {
+      "start": 32.484,
+      "end": 34.824,
+      "text": "È quello da usare quando non hai motivi per scegliere altro.",
+      "words": [
+        {
+          "text": "È",
+          "start": 32.484,
+          "end": 32.524
+        },
+        {
+          "text": "quello",
+          "start": 32.564,
+          "end": 32.724
+        },
+        {
+          "text": "da",
+          "start": 32.764,
+          "end": 32.804
+        },
+        {
+          "text": "usare",
+          "start": 32.864,
+          "end": 33.124
+        },
+        {
+          "text": "quando",
+          "start": 33.164,
+          "end": 33.404
+        },
+        {
+          "text": "non",
+          "start": 33.464,
+          "end": 33.584
+        },
+        {
+          "text": "hai",
+          "start": 33.604,
+          "end": 33.684
+        },
+        {
+          "text": "motivi",
+          "start": 33.724,
+          "end": 33.984
+        },
+        {
+          "text": "per",
+          "start": 34.024,
+          "end": 34.124
+        },
+        {
+          "text": "scegliere",
+          "start": 34.144,
+          "end": 34.484
+        },
+        {
+          "text": "altro.",
+          "start": 34.564,
+          "end": 34.824
+        }
+      ]
+    },
+    {
+      "start": 35.765,
+      "end": 38.565,
+      "text": "Il decimal scaling divide per una potenza di dieci.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 35.765,
+          "end": 35.845
+        },
+        {
+          "text": "decimal",
+          "start": 35.905,
+          "end": 36.305
+        },
+        {
+          "text": "scaling",
+          "start": 36.365,
+          "end": 36.825
+        },
+        {
+          "text": "divide",
+          "start": 37.045,
+          "end": 37.345
+        },
+        {
+          "text": "per",
+          "start": 37.385,
+          "end": 37.485
+        },
+        {
+          "text": "una",
+          "start": 37.525,
+          "end": 37.645
+        },
+        {
+          "text": "potenza",
+          "start": 37.685,
+          "end": 38.065
+        },
+        {
+          "text": "di",
+          "start": 38.105,
+          "end": 38.165
+        },
+        {
+          "text": "dieci.",
+          "start": 38.225,
+          "end": 38.565
+        }
+      ]
+    },
+    {
+      "start": 39.085,
+      "end": 42.826,
+      "text": "Il massimo in valore assoluto è settecentouno, quindi serve mille,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 39.085,
+          "end": 39.145
+        },
+        {
+          "text": "massimo",
+          "start": 39.185,
+          "end": 39.545
+        },
+        {
+          "text": "in",
+          "start": 39.685,
+          "end": 39.765
+        },
+        {
+          "text": "valore",
+          "start": 39.785,
+          "end": 40.005
+        },
+        {
+          "text": "assoluto",
+          "start": 40.045,
+          "end": 40.385
+        },
+        {
+          "text": "è",
+          "start": 40.425,
+          "end": 40.465
+        },
+        {
+          "text": "settecentouno,",
+          "start": 40.525,
+          "end": 41.305
+        },
+        {
+          "text": "quindi",
+          "start": 41.805,
+          "end": 41.985
+        },
+        {
+          "text": "serve",
+          "start": 42.045,
+          "end": 42.285
+        },
+        {
+          "text": "mille,",
+          "start": 42.465,
+          "end": 42.826
+        }
+      ]
+    },
+    {
+      "start": 43.126,
+      "end": 44.346,
+      "text": "cioè j uguale a tre.",
+      "words": [
+        {
+          "text": "cioè",
+          "start": 43.126,
+          "end": 43.286
+        },
+        {
+          "text": "j",
+          "start": 43.506,
+          "end": 43.546
+        },
+        {
+          "text": "uguale",
+          "start": 43.866,
+          "end": 44.126
+        },
+        {
+          "text": "a",
+          "start": 44.146,
+          "end": 44.186
+        },
+        {
+          "text": "tre.",
+          "start": 44.226,
+          "end": 44.346
+        }
+      ]
+    },
+    {
+      "start": 44.986,
+      "end": 47.946,
+      "text": "E settecentouno diventa zero virgola settecentouno.",
+      "words": [
+        {
+          "text": "E",
+          "start": 44.986,
+          "end": 45.026
+        },
+        {
+          "text": "settecentouno",
+          "start": 45.086,
+          "end": 45.806
+        },
+        {
+          "text": "diventa",
+          "start": 45.866,
+          "end": 46.206
+        },
+        {
+          "text": "zero",
+          "start": 46.406,
+          "end": 46.706
+        },
+        {
+          "text": "virgola",
+          "start": 46.786,
+          "end": 47.166
+        },
+        {
+          "text": "settecentouno.",
+          "start": 47.226,
+          "end": 47.946
+        }
+      ]
+    }
+  ]
+}

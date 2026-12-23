@@ -1,0 +1,555 @@
+{
+  "duration": 39.9,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 5.223,
+      "text": "Riduci le righe con un campione rappresentativo, e stratifica quando una classe è rara.",
+      "words": [
+        {
+          "text": "Riduci",
+          "start": 0.06,
+          "end": 0.42
+        },
+        {
+          "text": "le",
+          "start": 0.5,
+          "end": 0.56
+        },
+        {
+          "text": "righe",
+          "start": 0.62,
+          "end": 0.9
+        },
+        {
+          "text": "con",
+          "start": 1.081,
+          "end": 1.221
+        },
+        {
+          "text": "un",
+          "start": 1.241,
+          "end": 1.321
+        },
+        {
+          "text": "campione",
+          "start": 1.361,
+          "end": 1.761
+        },
+        {
+          "text": "rappresentativo,",
+          "start": 1.821,
+          "end": 2.641
+        },
+        {
+          "text": "e",
+          "start": 3.162,
+          "end": 3.202
+        },
+        {
+          "text": "stratifica",
+          "start": 3.322,
+          "end": 3.962
+        },
+        {
+          "text": "quando",
+          "start": 4.182,
+          "end": 4.422
+        },
+        {
+          "text": "una",
+          "start": 4.442,
+          "end": 4.542
+        },
+        {
+          "text": "classe",
+          "start": 4.582,
+          "end": 4.862
+        },
+        {
+          "text": "è",
+          "start": 4.882,
+          "end": 4.922
+        },
+        {
+          "text": "rara.",
+          "start": 4.983,
+          "end": 5.223
+        }
+      ]
+    },
+    {
+      "start": 6.183,
+      "end": 11.746,
+      "text": "Riduci le colonne con filter, wrapper o embedded: sapere la differenza è una classica domanda.",
+      "words": [
+        {
+          "text": "Riduci",
+          "start": 6.183,
+          "end": 6.503
+        },
+        {
+          "text": "le",
+          "start": 6.563,
+          "end": 6.623
+        },
+        {
+          "text": "colonne",
+          "start": 6.663,
+          "end": 7.044
+        },
+        {
+          "text": "con",
+          "start": 7.104,
+          "end": 7.284
+        },
+        {
+          "text": "filter,",
+          "start": 7.344,
+          "end": 7.784
+        },
+        {
+          "text": "wrapper",
+          "start": 8.044,
+          "end": 8.504
+        },
+        {
+          "text": "o",
+          "start": 8.744,
+          "end": 8.784
+        },
+        {
+          "text": "embedded:",
+          "start": 8.824,
+          "end": 9.405
+        },
+        {
+          "text": "sapere",
+          "start": 9.845,
+          "end": 10.125
+        },
+        {
+          "text": "la",
+          "start": 10.185,
+          "end": 10.245
+        },
+        {
+          "text": "differenza",
+          "start": 10.265,
+          "end": 10.745
+        },
+        {
+          "text": "è",
+          "start": 10.765,
+          "end": 10.805
+        },
+        {
+          "text": "una",
+          "start": 10.825,
+          "end": 10.906
+        },
+        {
+          "text": "classica",
+          "start": 10.946,
+          "end": 11.326
+        },
+        {
+          "text": "domanda.",
+          "start": 11.366,
+          "end": 11.746
+        }
+      ]
+    },
+    {
+      "start": 12.626,
+      "end": 14.908,
+      "text": "Riempi i buchi sapendo che cosa rovini.",
+      "words": [
+        {
+          "text": "Riempi",
+          "start": 12.626,
+          "end": 12.927
+        },
+        {
+          "text": "i",
+          "start": 12.987,
+          "end": 13.027
+        },
+        {
+          "text": "buchi",
+          "start": 13.047,
+          "end": 13.347
+        },
+        {
+          "text": "sapendo",
+          "start": 13.547,
+          "end": 13.927
+        },
+        {
+          "text": "che",
+          "start": 13.987,
+          "end": 14.087
+        },
+        {
+          "text": "cosa",
+          "start": 14.227,
+          "end": 14.507
+        },
+        {
+          "text": "rovini.",
+          "start": 14.567,
+          "end": 14.908
+        }
+      ]
+    },
+    {
+      "start": 15.648,
+      "end": 20.15,
+      "text": "Discretizza con larghezza o con frequenza uguale, e fai i conti senza errori:",
+      "words": [
+        {
+          "text": "Discretizza",
+          "start": 15.648,
+          "end": 16.268
+        },
+        {
+          "text": "con",
+          "start": 16.328,
+          "end": 16.468
+        },
+        {
+          "text": "larghezza",
+          "start": 16.508,
+          "end": 17.069
+        },
+        {
+          "text": "o",
+          "start": 17.269,
+          "end": 17.309
+        },
+        {
+          "text": "con",
+          "start": 17.349,
+          "end": 17.489
+        },
+        {
+          "text": "frequenza",
+          "start": 17.529,
+          "end": 17.989
+        },
+        {
+          "text": "uguale,",
+          "start": 18.049,
+          "end": 18.429
+        },
+        {
+          "text": "e",
+          "start": 18.91,
+          "end": 18.95
+        },
+        {
+          "text": "fai",
+          "start": 19.01,
+          "end": 19.13
+        },
+        {
+          "text": "i",
+          "start": 19.15,
+          "end": 19.19
+        },
+        {
+          "text": "conti",
+          "start": 19.21,
+          "end": 19.45
+        },
+        {
+          "text": "senza",
+          "start": 19.51,
+          "end": 19.75
+        },
+        {
+          "text": "errori:",
+          "start": 19.81,
+          "end": 20.15
+        }
+      ]
+    },
+    {
+      "start": 20.45,
+      "end": 21.751,
+      "text": "all'esame sono punti regalati.",
+      "words": [
+        {
+          "text": "all'esame",
+          "start": 20.45,
+          "end": 20.831
+        },
+        {
+          "text": "sono",
+          "start": 20.871,
+          "end": 21.031
+        },
+        {
+          "text": "punti",
+          "start": 21.071,
+          "end": 21.291
+        },
+        {
+          "text": "regalati.",
+          "start": 21.331,
+          "end": 21.751
+        }
+      ]
+    },
+    {
+      "start": 22.812,
+      "end": 25.453,
+      "text": "Se hai le classi, lascia decidere all'entropia.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 22.812,
+          "end": 22.872
+        },
+        {
+          "text": "hai",
+          "start": 22.892,
+          "end": 22.992
+        },
+        {
+          "text": "le",
+          "start": 23.032,
+          "end": 23.112
+        },
+        {
+          "text": "classi,",
+          "start": 23.152,
+          "end": 23.552
+        },
+        {
+          "text": "lascia",
+          "start": 23.872,
+          "end": 24.172
+        },
+        {
+          "text": "decidere",
+          "start": 24.212,
+          "end": 24.713
+        },
+        {
+          "text": "all'entropia.",
+          "start": 24.833,
+          "end": 25.453
+        }
+      ]
+    },
+    {
+      "start": 26.854,
+      "end": 29.035,
+      "text": "Finora abbiamo scelto fra le colonne che c'erano.",
+      "words": [
+        {
+          "text": "Finora",
+          "start": 26.854,
+          "end": 27.134
+        },
+        {
+          "text": "abbiamo",
+          "start": 27.254,
+          "end": 27.514
+        },
+        {
+          "text": "scelto",
+          "start": 27.554,
+          "end": 27.854
+        },
+        {
+          "text": "fra",
+          "start": 27.894,
+          "end": 28.014
+        },
+        {
+          "text": "le",
+          "start": 28.074,
+          "end": 28.134
+        },
+        {
+          "text": "colonne",
+          "start": 28.154,
+          "end": 28.474
+        },
+        {
+          "text": "che",
+          "start": 28.494,
+          "end": 28.574
+        },
+        {
+          "text": "c'erano.",
+          "start": 28.635,
+          "end": 29.035
+        }
+      ]
+    },
+    {
+      "start": 29.515,
+      "end": 30.856,
+      "text": "Ma si possono anche inventare.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 29.515,
+          "end": 29.575
+        },
+        {
+          "text": "si",
+          "start": 29.715,
+          "end": 29.795
+        },
+        {
+          "text": "possono",
+          "start": 29.815,
+          "end": 30.095
+        },
+        {
+          "text": "anche",
+          "start": 30.135,
+          "end": 30.295
+        },
+        {
+          "text": "inventare.",
+          "start": 30.335,
+          "end": 30.856
+        }
+      ]
+    },
+    {
+      "start": 31.736,
+      "end": 35.678,
+      "text": "Massa diviso volume fa densità, e a volte la densità è l'unica cosa che serviva.",
+      "words": [
+        {
+          "text": "Massa",
+          "start": 31.736,
+          "end": 32.016
+        },
+        {
+          "text": "diviso",
+          "start": 32.076,
+          "end": 32.356
+        },
+        {
+          "text": "volume",
+          "start": 32.396,
+          "end": 32.717
+        },
+        {
+          "text": "fa",
+          "start": 32.757,
+          "end": 32.817
+        },
+        {
+          "text": "densità,",
+          "start": 32.877,
+          "end": 33.257
+        },
+        {
+          "text": "e",
+          "start": 33.637,
+          "end": 33.677
+        },
+        {
+          "text": "a",
+          "start": 33.737,
+          "end": 33.777
+        },
+        {
+          "text": "volte",
+          "start": 33.817,
+          "end": 34.057
+        },
+        {
+          "text": "la",
+          "start": 34.117,
+          "end": 34.157
+        },
+        {
+          "text": "densità",
+          "start": 34.217,
+          "end": 34.537
+        },
+        {
+          "text": "è",
+          "start": 34.578,
+          "end": 34.618
+        },
+        {
+          "text": "l'unica",
+          "start": 34.638,
+          "end": 34.898
+        },
+        {
+          "text": "cosa",
+          "start": 34.958,
+          "end": 35.138
+        },
+        {
+          "text": "che",
+          "start": 35.158,
+          "end": 35.238
+        },
+        {
+          "text": "serviva.",
+          "start": 35.298,
+          "end": 35.678
+        }
+      ]
+    },
+    {
+      "start": 36.659,
+      "end": 39.4,
+      "text": "Nella prossima lezione, le trasformazioni e la PCA.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 36.659,
+          "end": 36.819
+        },
+        {
+          "text": "prossima",
+          "start": 36.839,
+          "end": 37.159
+        },
+        {
+          "text": "lezione,",
+          "start": 37.199,
+          "end": 37.539
+        },
+        {
+          "text": "le",
+          "start": 37.719,
+          "end": 37.779
+        },
+        {
+          "text": "trasformazioni",
+          "start": 37.839,
+          "end": 38.68
+        },
+        {
+          "text": "e",
+          "start": 38.86,
+          "end": 38.9
+        },
+        {
+          "text": "la",
+          "start": 38.96,
+          "end": 39.02
+        },
+        {
+          "text": "PCA.",
+          "start": 39.06,
+          "end": 39.4
+        }
+      ]
+    }
+  ]
+}

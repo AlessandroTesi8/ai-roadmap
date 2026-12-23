@@ -1,0 +1,735 @@
+{
+  "duration": 51.968,
+  "segments": [
+    {
+      "start": 0.984,
+      "end": 4.064,
+      "text": "Discretizzare vuol dire trasformare un numero in una classe.",
+      "words": [
+        {
+          "text": "Discretizzare",
+          "start": 0.984,
+          "end": 1.744
+        },
+        {
+          "text": "vuol",
+          "start": 1.784,
+          "end": 1.904
+        },
+        {
+          "text": "dire",
+          "start": 1.924,
+          "end": 2.084
+        },
+        {
+          "text": "trasformare",
+          "start": 2.144,
+          "end": 2.724
+        },
+        {
+          "text": "un",
+          "start": 2.764,
+          "end": 2.844
+        },
+        {
+          "text": "numero",
+          "start": 2.904,
+          "end": 3.224
+        },
+        {
+          "text": "in",
+          "start": 3.444,
+          "end": 3.524
+        },
+        {
+          "text": "una",
+          "start": 3.564,
+          "end": 3.664
+        },
+        {
+          "text": "classe.",
+          "start": 3.704,
+          "end": 4.064
+        }
+      ]
+    },
+    {
+      "start": 4.625,
+      "end": 8.645,
+      "text": "Dodici prezzi di birra, da cento a centosessanta: li voglio in quattro classi.",
+      "words": [
+        {
+          "text": "Dodici",
+          "start": 4.625,
+          "end": 4.945
+        },
+        {
+          "text": "prezzi",
+          "start": 4.985,
+          "end": 5.245
+        },
+        {
+          "text": "di",
+          "start": 5.265,
+          "end": 5.345
+        },
+        {
+          "text": "birra,",
+          "start": 5.365,
+          "end": 5.645
+        },
+        {
+          "text": "da",
+          "start": 5.825,
+          "end": 5.885
+        },
+        {
+          "text": "cento",
+          "start": 5.965,
+          "end": 6.245
+        },
+        {
+          "text": "a",
+          "start": 6.265,
+          "end": 6.305
+        },
+        {
+          "text": "centosessanta:",
+          "start": 6.345,
+          "end": 7.105
+        },
+        {
+          "text": "li",
+          "start": 7.565,
+          "end": 7.645
+        },
+        {
+          "text": "voglio",
+          "start": 7.665,
+          "end": 7.885
+        },
+        {
+          "text": "in",
+          "start": 7.925,
+          "end": 8.005
+        },
+        {
+          "text": "quattro",
+          "start": 8.025,
+          "end": 8.265
+        },
+        {
+          "text": "classi.",
+          "start": 8.305,
+          "end": 8.645
+        }
+      ]
+    },
+    {
+      "start": 9.525,
+      "end": 12.065,
+      "text": "Binning naturale: intervalli larghi uguale.",
+      "words": [
+        {
+          "text": "Binning",
+          "start": 9.525,
+          "end": 9.865
+        },
+        {
+          "text": "naturale:",
+          "start": 9.925,
+          "end": 10.405
+        },
+        {
+          "text": "intervalli",
+          "start": 10.945,
+          "end": 11.405
+        },
+        {
+          "text": "larghi",
+          "start": 11.465,
+          "end": 11.705
+        },
+        {
+          "text": "uguale.",
+          "start": 11.745,
+          "end": 12.065
+        }
+      ]
+    },
+    {
+      "start": 12.565,
+      "end": 13.945,
+      "text": "Sessanta diviso quattro, quindici.",
+      "words": [
+        {
+          "text": "Sessanta",
+          "start": 12.565,
+          "end": 12.965
+        },
+        {
+          "text": "diviso",
+          "start": 13.005,
+          "end": 13.225
+        },
+        {
+          "text": "quattro,",
+          "start": 13.265,
+          "end": 13.525
+        },
+        {
+          "text": "quindici.",
+          "start": 13.545,
+          "end": 13.945
+        }
+      ]
+    },
+    {
+      "start": 14.765,
+      "end": 17.785,
+      "text": "Tre, tre, quattro e due birre: qui va bene,",
+      "words": [
+        {
+          "text": "Tre,",
+          "start": 14.765,
+          "end": 14.905
+        },
+        {
+          "text": "tre,",
+          "start": 15.265,
+          "end": 15.405
+        },
+        {
+          "text": "quattro",
+          "start": 15.705,
+          "end": 16.065
+        },
+        {
+          "text": "e",
+          "start": 16.205,
+          "end": 16.245
+        },
+        {
+          "text": "due",
+          "start": 16.305,
+          "end": 16.425
+        },
+        {
+          "text": "birre:",
+          "start": 16.465,
+          "end": 16.745
+        },
+        {
+          "text": "qui",
+          "start": 17.265,
+          "end": 17.365
+        },
+        {
+          "text": "va",
+          "start": 17.405,
+          "end": 17.485
+        },
+        {
+          "text": "bene,",
+          "start": 17.525,
+          "end": 17.785
+        }
+      ]
+    },
+    {
+      "start": 18.165,
+      "end": 21.726,
+      "text": "ma se ci fosse un prezzo di mille, finirebbero quasi tutte nella prima classe.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 18.165,
+          "end": 18.205
+        },
+        {
+          "text": "se",
+          "start": 18.285,
+          "end": 18.345
+        },
+        {
+          "text": "ci",
+          "start": 18.385,
+          "end": 18.466
+        },
+        {
+          "text": "fosse",
+          "start": 18.506,
+          "end": 18.726
+        },
+        {
+          "text": "un",
+          "start": 18.766,
+          "end": 18.826
+        },
+        {
+          "text": "prezzo",
+          "start": 18.866,
+          "end": 19.146
+        },
+        {
+          "text": "di",
+          "start": 19.186,
+          "end": 19.266
+        },
+        {
+          "text": "mille,",
+          "start": 19.346,
+          "end": 19.706
+        },
+        {
+          "text": "finirebbero",
+          "start": 19.986,
+          "end": 20.466
+        },
+        {
+          "text": "quasi",
+          "start": 20.526,
+          "end": 20.726
+        },
+        {
+          "text": "tutte",
+          "start": 20.766,
+          "end": 20.986
+        },
+        {
+          "text": "nella",
+          "start": 21.006,
+          "end": 21.166
+        },
+        {
+          "text": "prima",
+          "start": 21.186,
+          "end": 21.366
+        },
+        {
+          "text": "classe.",
+          "start": 21.406,
+          "end": 21.726
+        }
+      ]
+    },
+    {
+      "start": 22.666,
+      "end": 27.006,
+      "text": "Frequenza uguale: dodici birre, quattro classi, tre per ciascuna.",
+      "words": [
+        {
+          "text": "Frequenza",
+          "start": 22.666,
+          "end": 23.126
+        },
+        {
+          "text": "uguale:",
+          "start": 23.306,
+          "end": 23.766
+        },
+        {
+          "text": "dodici",
+          "start": 24.306,
+          "end": 24.646
+        },
+        {
+          "text": "birre,",
+          "start": 24.686,
+          "end": 25.046
+        },
+        {
+          "text": "quattro",
+          "start": 25.266,
+          "end": 25.526
+        },
+        {
+          "text": "classi,",
+          "start": 25.566,
+          "end": 25.946
+        },
+        {
+          "text": "tre",
+          "start": 26.326,
+          "end": 26.426
+        },
+        {
+          "text": "per",
+          "start": 26.486,
+          "end": 26.566
+        },
+        {
+          "text": "ciascuna.",
+          "start": 26.626,
+          "end": 27.006
+        }
+      ]
+    },
+    {
+      "start": 27.826,
+      "end": 29.206,
+      "text": "Ordino e taglio ogni tre.",
+      "words": [
+        {
+          "text": "Ordino",
+          "start": 27.826,
+          "end": 28.226
+        },
+        {
+          "text": "e",
+          "start": 28.546,
+          "end": 28.586
+        },
+        {
+          "text": "taglio",
+          "start": 28.626,
+          "end": 28.846
+        },
+        {
+          "text": "ogni",
+          "start": 28.886,
+          "end": 29.046
+        },
+        {
+          "text": "tre.",
+          "start": 29.086,
+          "end": 29.206
+        }
+      ]
+    },
+    {
+      "start": 30.046,
+      "end": 33.947,
+      "text": "Le classi sono bilanciate, però i confini possono separare valori quasi identici.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 30.046,
+          "end": 30.106
+        },
+        {
+          "text": "classi",
+          "start": 30.126,
+          "end": 30.386
+        },
+        {
+          "text": "sono",
+          "start": 30.426,
+          "end": 30.566
+        },
+        {
+          "text": "bilanciate,",
+          "start": 30.606,
+          "end": 31.106
+        },
+        {
+          "text": "però",
+          "start": 31.206,
+          "end": 31.326
+        },
+        {
+          "text": "i",
+          "start": 31.406,
+          "end": 31.446
+        },
+        {
+          "text": "confini",
+          "start": 31.466,
+          "end": 31.926
+        },
+        {
+          "text": "possono",
+          "start": 31.986,
+          "end": 32.326
+        },
+        {
+          "text": "separare",
+          "start": 32.366,
+          "end": 32.747
+        },
+        {
+          "text": "valori",
+          "start": 32.787,
+          "end": 33.027
+        },
+        {
+          "text": "quasi",
+          "start": 33.087,
+          "end": 33.327
+        },
+        {
+          "text": "identici.",
+          "start": 33.387,
+          "end": 33.947
+        }
+      ]
+    },
+    {
+      "start": 34.967,
+      "end": 37.227,
+      "text": "Questi metodi non guardano la classe da prevedere.",
+      "words": [
+        {
+          "text": "Questi",
+          "start": 34.967,
+          "end": 35.207
+        },
+        {
+          "text": "metodi",
+          "start": 35.247,
+          "end": 35.567
+        },
+        {
+          "text": "non",
+          "start": 35.707,
+          "end": 35.827
+        },
+        {
+          "text": "guardano",
+          "start": 35.887,
+          "end": 36.247
+        },
+        {
+          "text": "la",
+          "start": 36.307,
+          "end": 36.347
+        },
+        {
+          "text": "classe",
+          "start": 36.387,
+          "end": 36.647
+        },
+        {
+          "text": "da",
+          "start": 36.687,
+          "end": 36.727
+        },
+        {
+          "text": "prevedere.",
+          "start": 36.767,
+          "end": 37.227
+        }
+      ]
+    },
+    {
+      "start": 37.927,
+      "end": 39.127,
+      "text": "Se ce l'hai, puoi fare di meglio:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 37.927,
+          "end": 37.987
+        },
+        {
+          "text": "ce",
+          "start": 38.047,
+          "end": 38.107
+        },
+        {
+          "text": "l'hai,",
+          "start": 38.147,
+          "end": 38.327
+        },
+        {
+          "text": "puoi",
+          "start": 38.447,
+          "end": 38.567
+        },
+        {
+          "text": "fare",
+          "start": 38.607,
+          "end": 38.747
+        },
+        {
+          "text": "di",
+          "start": 38.787,
+          "end": 38.847
+        },
+        {
+          "text": "meglio:",
+          "start": 38.867,
+          "end": 39.127
+        }
+      ]
+    },
+    {
+      "start": 39.907,
+      "end": 43.827,
+      "text": "scegli il taglio che rende ogni intervallo il più puro possibile,",
+      "words": [
+        {
+          "text": "scegli",
+          "start": 39.907,
+          "end": 40.327
+        },
+        {
+          "text": "il",
+          "start": 40.387,
+          "end": 40.467
+        },
+        {
+          "text": "taglio",
+          "start": 40.567,
+          "end": 40.967
+        },
+        {
+          "text": "che",
+          "start": 41.027,
+          "end": 41.107
+        },
+        {
+          "text": "rende",
+          "start": 41.147,
+          "end": 41.407
+        },
+        {
+          "text": "ogni",
+          "start": 41.627,
+          "end": 41.867
+        },
+        {
+          "text": "intervallo",
+          "start": 41.927,
+          "end": 42.527
+        },
+        {
+          "text": "il",
+          "start": 42.567,
+          "end": 42.647
+        },
+        {
+          "text": "più",
+          "start": 42.747,
+          "end": 42.867
+        },
+        {
+          "text": "puro",
+          "start": 43.007,
+          "end": 43.247
+        },
+        {
+          "text": "possibile,",
+          "start": 43.287,
+          "end": 43.827
+        }
+      ]
+    },
+    {
+      "start": 44.007,
+      "end": 45.207,
+      "text": "misurando l'entropia.",
+      "words": [
+        {
+          "text": "misurando",
+          "start": 44.007,
+          "end": 44.487
+        },
+        {
+          "text": "l'entropia.",
+          "start": 44.587,
+          "end": 45.207
+        }
+      ]
+    },
+    {
+      "start": 45.887,
+      "end": 48.488,
+      "text": "Poi riprendi l'intervallo più confuso, e tagli ancora.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 45.887,
+          "end": 46.027
+        },
+        {
+          "text": "riprendi",
+          "start": 46.087,
+          "end": 46.387
+        },
+        {
+          "text": "l'intervallo",
+          "start": 46.427,
+          "end": 46.928
+        },
+        {
+          "text": "più",
+          "start": 46.968,
+          "end": 47.068
+        },
+        {
+          "text": "confuso,",
+          "start": 47.128,
+          "end": 47.588
+        },
+        {
+          "text": "e",
+          "start": 47.908,
+          "end": 47.948
+        },
+        {
+          "text": "tagli",
+          "start": 47.968,
+          "end": 48.148
+        },
+        {
+          "text": "ancora.",
+          "start": 48.188,
+          "end": 48.488
+        }
+      ]
+    },
+    {
+      "start": 49.288,
+      "end": 51.468,
+      "text": "È esattamente quello che farà un albero di decisione.",
+      "words": [
+        {
+          "text": "È",
+          "start": 49.288,
+          "end": 49.328
+        },
+        {
+          "text": "esattamente",
+          "start": 49.428,
+          "end": 49.948
+        },
+        {
+          "text": "quello",
+          "start": 49.988,
+          "end": 50.188
+        },
+        {
+          "text": "che",
+          "start": 50.208,
+          "end": 50.288
+        },
+        {
+          "text": "farà",
+          "start": 50.308,
+          "end": 50.468
+        },
+        {
+          "text": "un",
+          "start": 50.548,
+          "end": 50.608
+        },
+        {
+          "text": "albero",
+          "start": 50.648,
+          "end": 50.888
+        },
+        {
+          "text": "di",
+          "start": 50.928,
+          "end": 50.988
+        },
+        {
+          "text": "decisione.",
+          "start": 51.028,
+          "end": 51.468
+        }
+      ]
+    }
+  ]
+}

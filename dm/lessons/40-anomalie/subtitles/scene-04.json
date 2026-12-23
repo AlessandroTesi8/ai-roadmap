@@ -1,0 +1,781 @@
+{
+  "duration": 54.825,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.82,
+      "text": "Una casa isolata, a cento metri dalla prossima.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.04,
+          "end": 0.18
+        },
+        {
+          "text": "casa",
+          "start": 0.22,
+          "end": 0.46
+        },
+        {
+          "text": "isolata,",
+          "start": 0.52,
+          "end": 1.04
+        },
+        {
+          "text": "a",
+          "start": 1.48,
+          "end": 1.52
+        },
+        {
+          "text": "cento",
+          "start": 1.6,
+          "end": 1.86
+        },
+        {
+          "text": "metri",
+          "start": 1.9,
+          "end": 2.12
+        },
+        {
+          "text": "dalla",
+          "start": 2.18,
+          "end": 2.34
+        },
+        {
+          "text": "prossima.",
+          "start": 2.38,
+          "end": 2.82
+        }
+      ]
+    },
+    {
+      "start": 3.46,
+      "end": 4.8,
+      "text": "In campagna è normale.",
+      "words": [
+        {
+          "text": "In",
+          "start": 3.46,
+          "end": 3.54
+        },
+        {
+          "text": "campagna",
+          "start": 3.58,
+          "end": 4.04
+        },
+        {
+          "text": "è",
+          "start": 4.3,
+          "end": 4.34
+        },
+        {
+          "text": "normale.",
+          "start": 4.4,
+          "end": 4.8
+        }
+      ]
+    },
+    {
+      "start": 5.36,
+      "end": 6.941,
+      "text": "In centro città è strana.",
+      "words": [
+        {
+          "text": "In",
+          "start": 5.36,
+          "end": 5.44
+        },
+        {
+          "text": "centro",
+          "start": 5.5,
+          "end": 5.801
+        },
+        {
+          "text": "città",
+          "start": 5.841,
+          "end": 6.101
+        },
+        {
+          "text": "è",
+          "start": 6.501,
+          "end": 6.541
+        },
+        {
+          "text": "strana.",
+          "start": 6.601,
+          "end": 6.941
+        }
+      ]
+    },
+    {
+      "start": 7.921,
+      "end": 11.281,
+      "text": "Quindi non conta la densità in assoluto, ma rispetto al quartiere.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 7.921,
+          "end": 8.181
+        },
+        {
+          "text": "non",
+          "start": 8.381,
+          "end": 8.541
+        },
+        {
+          "text": "conta",
+          "start": 8.601,
+          "end": 8.901
+        },
+        {
+          "text": "la",
+          "start": 8.941,
+          "end": 9.001
+        },
+        {
+          "text": "densità",
+          "start": 9.021,
+          "end": 9.381
+        },
+        {
+          "text": "in",
+          "start": 9.441,
+          "end": 9.521
+        },
+        {
+          "text": "assoluto,",
+          "start": 9.541,
+          "end": 10.001
+        },
+        {
+          "text": "ma",
+          "start": 10.161,
+          "end": 10.221
+        },
+        {
+          "text": "rispetto",
+          "start": 10.301,
+          "end": 10.681
+        },
+        {
+          "text": "al",
+          "start": 10.721,
+          "end": 10.801
+        },
+        {
+          "text": "quartiere.",
+          "start": 10.821,
+          "end": 11.281
+        }
+      ]
+    },
+    {
+      "start": 12.141,
+      "end": 14.521,
+      "text": "È l'idea del local outlier factor.",
+      "words": [
+        {
+          "text": "È",
+          "start": 12.141,
+          "end": 12.181
+        },
+        {
+          "text": "l'idea",
+          "start": 12.241,
+          "end": 12.541
+        },
+        {
+          "text": "del",
+          "start": 12.641,
+          "end": 12.781
+        },
+        {
+          "text": "local",
+          "start": 12.881,
+          "end": 13.261
+        },
+        {
+          "text": "outlier",
+          "start": 13.401,
+          "end": 13.961
+        },
+        {
+          "text": "factor.",
+          "start": 14.061,
+          "end": 14.521
+        }
+      ]
+    },
+    {
+      "start": 15.401,
+      "end": 20.142,
+      "text": "Prima una distanza ammorbidita, la stessa che hai visto in HDBSCAN:",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 15.401,
+          "end": 15.681
+        },
+        {
+          "text": "una",
+          "start": 16.101,
+          "end": 16.261
+        },
+        {
+          "text": "distanza",
+          "start": 16.321,
+          "end": 16.761
+        },
+        {
+          "text": "ammorbidita,",
+          "start": 16.841,
+          "end": 17.482
+        },
+        {
+          "text": "la",
+          "start": 18.002,
+          "end": 18.082
+        },
+        {
+          "text": "stessa",
+          "start": 18.102,
+          "end": 18.342
+        },
+        {
+          "text": "che",
+          "start": 18.382,
+          "end": 18.462
+        },
+        {
+          "text": "hai",
+          "start": 18.462,
+          "end": 18.522
+        },
+        {
+          "text": "visto",
+          "start": 18.542,
+          "end": 18.782
+        },
+        {
+          "text": "in",
+          "start": 19.082,
+          "end": 19.202
+        },
+        {
+          "text": "HDBSCAN:",
+          "start": 19.482,
+          "end": 20.142
+        }
+      ]
+    },
+    {
+      "start": 20.842,
+      "end": 22.662,
+      "text": "mai più piccola del raggio del vicino.",
+      "words": [
+        {
+          "text": "mai",
+          "start": 20.842,
+          "end": 21.042
+        },
+        {
+          "text": "più",
+          "start": 21.142,
+          "end": 21.242
+        },
+        {
+          "text": "piccola",
+          "start": 21.342,
+          "end": 21.702
+        },
+        {
+          "text": "del",
+          "start": 21.742,
+          "end": 21.842
+        },
+        {
+          "text": "raggio",
+          "start": 21.882,
+          "end": 22.122
+        },
+        {
+          "text": "del",
+          "start": 22.162,
+          "end": 22.262
+        },
+        {
+          "text": "vicino.",
+          "start": 22.302,
+          "end": 22.662
+        }
+      ]
+    },
+    {
+      "start": 23.602,
+      "end": 24.582,
+      "text": "Poi la densità locale:",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 23.602,
+          "end": 23.742
+        },
+        {
+          "text": "la",
+          "start": 23.802,
+          "end": 23.842
+        },
+        {
+          "text": "densità",
+          "start": 23.882,
+          "end": 24.202
+        },
+        {
+          "text": "locale:",
+          "start": 24.262,
+          "end": 24.582
+        }
+      ]
+    },
+    {
+      "start": 25.182,
+      "end": 27.062,
+      "text": "uno diviso la media di queste distanze.",
+      "words": [
+        {
+          "text": "uno",
+          "start": 25.182,
+          "end": 25.382
+        },
+        {
+          "text": "diviso",
+          "start": 25.562,
+          "end": 25.822
+        },
+        {
+          "text": "la",
+          "start": 25.862,
+          "end": 25.922
+        },
+        {
+          "text": "media",
+          "start": 25.962,
+          "end": 26.182
+        },
+        {
+          "text": "di",
+          "start": 26.222,
+          "end": 26.282
+        },
+        {
+          "text": "queste",
+          "start": 26.322,
+          "end": 26.542
+        },
+        {
+          "text": "distanze.",
+          "start": 26.582,
+          "end": 27.062
+        }
+      ]
+    },
+    {
+      "start": 27.702,
+      "end": 28.823,
+      "text": "E infine il confronto:",
+      "words": [
+        {
+          "text": "E",
+          "start": 27.702,
+          "end": 27.742
+        },
+        {
+          "text": "infine",
+          "start": 27.802,
+          "end": 28.082
+        },
+        {
+          "text": "il",
+          "start": 28.122,
+          "end": 28.182
+        },
+        {
+          "text": "confronto:",
+          "start": 28.222,
+          "end": 28.823
+        }
+      ]
+    },
+    {
+      "start": 29.463,
+      "end": 32.063,
+      "text": "quanto sono densi i miei vicini, rispetto a me?",
+      "words": [
+        {
+          "text": "quanto",
+          "start": 29.463,
+          "end": 29.863
+        },
+        {
+          "text": "sono",
+          "start": 29.923,
+          "end": 30.123
+        },
+        {
+          "text": "densi",
+          "start": 30.163,
+          "end": 30.503
+        },
+        {
+          "text": "i",
+          "start": 30.543,
+          "end": 30.583
+        },
+        {
+          "text": "miei",
+          "start": 30.583,
+          "end": 30.723
+        },
+        {
+          "text": "vicini,",
+          "start": 30.743,
+          "end": 31.123
+        },
+        {
+          "text": "rispetto",
+          "start": 31.363,
+          "end": 31.823
+        },
+        {
+          "text": "a",
+          "start": 31.883,
+          "end": 31.923
+        },
+        {
+          "text": "me?",
+          "start": 31.983,
+          "end": 32.063
+        }
+      ]
+    },
+    {
+      "start": 33.163,
+      "end": 34.823,
+      "text": "Se è circa uno, siamo uguali.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 33.163,
+          "end": 33.243
+        },
+        {
+          "text": "è",
+          "start": 33.283,
+          "end": 33.323
+        },
+        {
+          "text": "circa",
+          "start": 33.363,
+          "end": 33.623
+        },
+        {
+          "text": "uno,",
+          "start": 33.723,
+          "end": 33.883
+        },
+        {
+          "text": "siamo",
+          "start": 34.263,
+          "end": 34.463
+        },
+        {
+          "text": "uguali.",
+          "start": 34.503,
+          "end": 34.823
+        }
+      ]
+    },
+    {
+      "start": 35.363,
+      "end": 38.203,
+      "text": "Se è molto di più, io sono isolato e loro no.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 35.363,
+          "end": 35.443
+        },
+        {
+          "text": "è",
+          "start": 35.503,
+          "end": 35.543
+        },
+        {
+          "text": "molto",
+          "start": 35.623,
+          "end": 35.903
+        },
+        {
+          "text": "di",
+          "start": 35.963,
+          "end": 36.023
+        },
+        {
+          "text": "più,",
+          "start": 36.063,
+          "end": 36.183
+        },
+        {
+          "text": "io",
+          "start": 36.663,
+          "end": 36.783
+        },
+        {
+          "text": "sono",
+          "start": 36.863,
+          "end": 37.043
+        },
+        {
+          "text": "isolato",
+          "start": 37.123,
+          "end": 37.543
+        },
+        {
+          "text": "e",
+          "start": 37.743,
+          "end": 37.783
+        },
+        {
+          "text": "loro",
+          "start": 37.883,
+          "end": 38.083
+        },
+        {
+          "text": "no.",
+          "start": 38.123,
+          "end": 38.203
+        }
+      ]
+    },
+    {
+      "start": 39.523,
+      "end": 41.284,
+      "text": "Un conto intero, su cinque numeri.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 39.523,
+          "end": 39.603
+        },
+        {
+          "text": "conto",
+          "start": 39.663,
+          "end": 39.884
+        },
+        {
+          "text": "intero,",
+          "start": 39.944,
+          "end": 40.324
+        },
+        {
+          "text": "su",
+          "start": 40.564,
+          "end": 40.624
+        },
+        {
+          "text": "cinque",
+          "start": 40.704,
+          "end": 40.964
+        },
+        {
+          "text": "numeri.",
+          "start": 41.024,
+          "end": 41.284
+        }
+      ]
+    },
+    {
+      "start": 42.184,
+      "end": 45.944,
+      "text": "Il dieci ha come vicini quattro e tre, a sei e sette:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 42.184,
+          "end": 42.264
+        },
+        {
+          "text": "dieci",
+          "start": 42.324,
+          "end": 42.644
+        },
+        {
+          "text": "ha",
+          "start": 42.884,
+          "end": 42.944
+        },
+        {
+          "text": "come",
+          "start": 43.004,
+          "end": 43.164
+        },
+        {
+          "text": "vicini",
+          "start": 43.224,
+          "end": 43.544
+        },
+        {
+          "text": "quattro",
+          "start": 43.664,
+          "end": 44.064
+        },
+        {
+          "text": "e",
+          "start": 44.244,
+          "end": 44.284
+        },
+        {
+          "text": "tre,",
+          "start": 44.344,
+          "end": 44.464
+        },
+        {
+          "text": "a",
+          "start": 44.904,
+          "end": 44.944
+        },
+        {
+          "text": "sei",
+          "start": 45.064,
+          "end": 45.264
+        },
+        {
+          "text": "e",
+          "start": 45.504,
+          "end": 45.544
+        },
+        {
+          "text": "sette:",
+          "start": 45.624,
+          "end": 45.944
+        }
+      ]
+    },
+    {
+      "start": 46.524,
+      "end": 49.364,
+      "text": "media sei e mezzo, densità zero quindici.",
+      "words": [
+        {
+          "text": "media",
+          "start": 46.524,
+          "end": 46.804
+        },
+        {
+          "text": "sei",
+          "start": 47.004,
+          "end": 47.124
+        },
+        {
+          "text": "e",
+          "start": 47.164,
+          "end": 47.204
+        },
+        {
+          "text": "mezzo,",
+          "start": 47.244,
+          "end": 47.544
+        },
+        {
+          "text": "densità",
+          "start": 48.004,
+          "end": 48.364
+        },
+        {
+          "text": "zero",
+          "start": 48.684,
+          "end": 48.864
+        },
+        {
+          "text": "quindici.",
+          "start": 48.924,
+          "end": 49.364
+        }
+      ]
+    },
+    {
+      "start": 50.064,
+      "end": 52.025,
+      "text": "I suoi vicini hanno zero sessantasette.",
+      "words": [
+        {
+          "text": "I",
+          "start": 50.064,
+          "end": 50.104
+        },
+        {
+          "text": "suoi",
+          "start": 50.144,
+          "end": 50.284
+        },
+        {
+          "text": "vicini",
+          "start": 50.304,
+          "end": 50.624
+        },
+        {
+          "text": "hanno",
+          "start": 50.664,
+          "end": 50.844
+        },
+        {
+          "text": "zero",
+          "start": 50.964,
+          "end": 51.184
+        },
+        {
+          "text": "sessantasette.",
+          "start": 51.245,
+          "end": 52.025
+        }
+      ]
+    },
+    {
+      "start": 52.645,
+      "end": 54.325,
+      "text": "Il rapporto fa quattro virgola tre.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 52.645,
+          "end": 52.725
+        },
+        {
+          "text": "rapporto",
+          "start": 52.765,
+          "end": 53.145
+        },
+        {
+          "text": "fa",
+          "start": 53.205,
+          "end": 53.285
+        },
+        {
+          "text": "quattro",
+          "start": 53.465,
+          "end": 53.825
+        },
+        {
+          "text": "virgola",
+          "start": 53.865,
+          "end": 54.185
+        },
+        {
+          "text": "tre.",
+          "start": 54.225,
+          "end": 54.325
+        }
+      ]
+    }
+  ]
+}

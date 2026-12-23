@@ -1,0 +1,669 @@
+{
+  "duration": 46.497,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 0.86,
+      "text": "Due strategie.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 0.08,
+          "end": 0.28
+        },
+        {
+          "text": "strategie.",
+          "start": 0.34,
+          "end": 0.86
+        }
+      ]
+    },
+    {
+      "start": 1.58,
+      "end": 3.301,
+      "text": "La prima è fermarsi in tempo:",
+      "words": [
+        {
+          "text": "La",
+          "start": 1.58,
+          "end": 1.64
+        },
+        {
+          "text": "prima",
+          "start": 1.68,
+          "end": 1.92
+        },
+        {
+          "text": "è",
+          "start": 2.24,
+          "end": 2.2800000000000002
+        },
+        {
+          "text": "fermarsi",
+          "start": 2.42,
+          "end": 2.861
+        },
+        {
+          "text": "in",
+          "start": 2.901,
+          "end": 2.941
+        },
+        {
+          "text": "tempo:",
+          "start": 3.001,
+          "end": 3.301
+        }
+      ]
+    },
+    {
+      "start": 3.961,
+      "end": 7.401,
+      "text": "se nel nodo restano pochi record, o nessuna domanda migliora,",
+      "words": [
+        {
+          "text": "se",
+          "start": 3.961,
+          "end": 4.041
+        },
+        {
+          "text": "nel",
+          "start": 4.081,
+          "end": 4.201
+        },
+        {
+          "text": "nodo",
+          "start": 4.261,
+          "end": 4.461
+        },
+        {
+          "text": "restano",
+          "start": 4.621,
+          "end": 4.941
+        },
+        {
+          "text": "pochi",
+          "start": 5.021,
+          "end": 5.241
+        },
+        {
+          "text": "record,",
+          "start": 5.301,
+          "end": 5.801
+        },
+        {
+          "text": "o",
+          "start": 6.061,
+          "end": 6.101
+        },
+        {
+          "text": "nessuna",
+          "start": 6.221,
+          "end": 6.581
+        },
+        {
+          "text": "domanda",
+          "start": 6.641,
+          "end": 6.961
+        },
+        {
+          "text": "migliora,",
+          "start": 7.001,
+          "end": 7.401
+        }
+      ]
+    },
+    {
+      "start": 7.741,
+      "end": 8.101,
+      "text": "basta.",
+      "words": [
+        {
+          "text": "basta.",
+          "start": 7.741,
+          "end": 8.101
+        }
+      ]
+    },
+    {
+      "start": 9.042,
+      "end": 10.342,
+      "text": "È veloce, ma miope:",
+      "words": [
+        {
+          "text": "È",
+          "start": 9.042,
+          "end": 9.082
+        },
+        {
+          "text": "veloce,",
+          "start": 9.182,
+          "end": 9.582
+        },
+        {
+          "text": "ma",
+          "start": 9.902,
+          "end": 9.962
+        },
+        {
+          "text": "miope:",
+          "start": 10.022,
+          "end": 10.342
+        }
+      ]
+    },
+    {
+      "start": 10.942,
+      "end": 13.422,
+      "text": "a volte una divisione inutile ne prepara una ottima.",
+      "words": [
+        {
+          "text": "a",
+          "start": 10.942,
+          "end": 10.982
+        },
+        {
+          "text": "volte",
+          "start": 11.022,
+          "end": 11.262
+        },
+        {
+          "text": "una",
+          "start": 11.322,
+          "end": 11.442
+        },
+        {
+          "text": "divisione",
+          "start": 11.482,
+          "end": 11.842
+        },
+        {
+          "text": "inutile",
+          "start": 11.862,
+          "end": 12.202
+        },
+        {
+          "text": "ne",
+          "start": 12.342,
+          "end": 12.402
+        },
+        {
+          "text": "prepara",
+          "start": 12.442,
+          "end": 12.742
+        },
+        {
+          "text": "una",
+          "start": 12.842,
+          "end": 12.962
+        },
+        {
+          "text": "ottima.",
+          "start": 13.062,
+          "end": 13.422
+        }
+      ]
+    },
+    {
+      "start": 14.323,
+      "end": 17.943,
+      "text": "La seconda è far crescere l'albero intero, e poi tagliare dal basso.",
+      "words": [
+        {
+          "text": "La",
+          "start": 14.323,
+          "end": 14.383
+        },
+        {
+          "text": "seconda",
+          "start": 14.443,
+          "end": 14.763
+        },
+        {
+          "text": "è",
+          "start": 14.943,
+          "end": 14.983
+        },
+        {
+          "text": "far",
+          "start": 15.063,
+          "end": 15.183
+        },
+        {
+          "text": "crescere",
+          "start": 15.243,
+          "end": 15.583
+        },
+        {
+          "text": "l'albero",
+          "start": 15.643,
+          "end": 15.983
+        },
+        {
+          "text": "intero,",
+          "start": 16.023,
+          "end": 16.403
+        },
+        {
+          "text": "e",
+          "start": 16.743,
+          "end": 16.783
+        },
+        {
+          "text": "poi",
+          "start": 16.823,
+          "end": 16.983
+        },
+        {
+          "text": "tagliare",
+          "start": 17.203,
+          "end": 17.483
+        },
+        {
+          "text": "dal",
+          "start": 17.523,
+          "end": 17.623
+        },
+        {
+          "text": "basso.",
+          "start": 17.663,
+          "end": 17.943
+        }
+      ]
+    },
+    {
+      "start": 18.763,
+      "end": 20.284,
+      "text": "Per ogni sottoalbero ti chiedi:",
+      "words": [
+        {
+          "text": "Per",
+          "start": 18.763,
+          "end": 18.863
+        },
+        {
+          "text": "ogni",
+          "start": 18.923,
+          "end": 19.083
+        },
+        {
+          "text": "sottoalbero",
+          "start": 19.163,
+          "end": 19.864
+        },
+        {
+          "text": "ti",
+          "start": 19.904,
+          "end": 19.964
+        },
+        {
+          "text": "chiedi:",
+          "start": 20.004,
+          "end": 20.284
+        }
+      ]
+    },
+    {
+      "start": 20.844,
+      "end": 24.464,
+      "text": "se lo sostituisco con una foglia, l'errore stimato peggiora?",
+      "words": [
+        {
+          "text": "se",
+          "start": 20.844,
+          "end": 20.944
+        },
+        {
+          "text": "lo",
+          "start": 21.024,
+          "end": 21.104
+        },
+        {
+          "text": "sostituisco",
+          "start": 21.164,
+          "end": 21.744
+        },
+        {
+          "text": "con",
+          "start": 21.884,
+          "end": 22.044
+        },
+        {
+          "text": "una",
+          "start": 22.084,
+          "end": 22.204
+        },
+        {
+          "text": "foglia,",
+          "start": 22.264,
+          "end": 22.724
+        },
+        {
+          "text": "l'errore",
+          "start": 23.144,
+          "end": 23.444
+        },
+        {
+          "text": "stimato",
+          "start": 23.544,
+          "end": 24.024
+        },
+        {
+          "text": "peggiora?",
+          "start": 24.084,
+          "end": 24.464
+        }
+      ]
+    },
+    {
+      "start": 25.444,
+      "end": 25.885,
+      "text": "L'esempio.",
+      "words": [
+        {
+          "text": "L'esempio.",
+          "start": 25.444,
+          "end": 25.885
+        }
+      ]
+    },
+    {
+      "start": 26.365,
+      "end": 28.665,
+      "text": "Un nodo con venti sì e dieci no:",
+      "words": [
+        {
+          "text": "Un",
+          "start": 26.365,
+          "end": 26.465
+        },
+        {
+          "text": "nodo",
+          "start": 26.505,
+          "end": 26.745
+        },
+        {
+          "text": "con",
+          "start": 26.825,
+          "end": 26.985
+        },
+        {
+          "text": "venti",
+          "start": 27.145,
+          "end": 27.485
+        },
+        {
+          "text": "sì",
+          "start": 27.625,
+          "end": 27.725
+        },
+        {
+          "text": "e",
+          "start": 28.185,
+          "end": 28.225
+        },
+        {
+          "text": "dieci",
+          "start": 28.285,
+          "end": 28.545
+        },
+        {
+          "text": "no:",
+          "start": 28.605,
+          "end": 28.665
+        }
+      ]
+    },
+    {
+      "start": 29.365,
+      "end": 30.505,
+      "text": "come foglia sbaglia dieci.",
+      "words": [
+        {
+          "text": "come",
+          "start": 29.365,
+          "end": 29.525
+        },
+        {
+          "text": "foglia",
+          "start": 29.585,
+          "end": 29.885
+        },
+        {
+          "text": "sbaglia",
+          "start": 29.945,
+          "end": 30.225
+        },
+        {
+          "text": "dieci.",
+          "start": 30.245,
+          "end": 30.505
+        }
+      ]
+    },
+    {
+      "start": 31.346,
+      "end": 33.106,
+      "text": "Diviso in quattro, sbaglia nove.",
+      "words": [
+        {
+          "text": "Diviso",
+          "start": 31.346,
+          "end": 31.606
+        },
+        {
+          "text": "in",
+          "start": 31.666,
+          "end": 31.726
+        },
+        {
+          "text": "quattro,",
+          "start": 31.786,
+          "end": 32.286
+        },
+        {
+          "text": "sbaglia",
+          "start": 32.526,
+          "end": 32.826
+        },
+        {
+          "text": "nove.",
+          "start": 32.886,
+          "end": 33.106
+        }
+      ]
+    },
+    {
+      "start": 33.806,
+      "end": 34.526,
+      "text": "Un errore in meno.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 33.806,
+          "end": 33.886
+        },
+        {
+          "text": "errore",
+          "start": 33.926,
+          "end": 34.206
+        },
+        {
+          "text": "in",
+          "start": 34.246,
+          "end": 34.306
+        },
+        {
+          "text": "meno.",
+          "start": 34.326,
+          "end": 34.526
+        }
+      ]
+    },
+    {
+      "start": 35.286,
+      "end": 38.667,
+      "text": "Ma quattro foglie pagano due punti di multa, una sola mezzo.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 35.286,
+          "end": 35.326
+        },
+        {
+          "text": "quattro",
+          "start": 35.466,
+          "end": 35.726
+        },
+        {
+          "text": "foglie",
+          "start": 35.766,
+          "end": 36.026
+        },
+        {
+          "text": "pagano",
+          "start": 36.086,
+          "end": 36.386
+        },
+        {
+          "text": "due",
+          "start": 36.486,
+          "end": 36.646
+        },
+        {
+          "text": "punti",
+          "start": 36.686,
+          "end": 36.967
+        },
+        {
+          "text": "di",
+          "start": 37.007,
+          "end": 37.047
+        },
+        {
+          "text": "multa,",
+          "start": 37.087,
+          "end": 37.407
+        },
+        {
+          "text": "una",
+          "start": 37.707,
+          "end": 37.827
+        },
+        {
+          "text": "sola",
+          "start": 37.867,
+          "end": 38.067
+        },
+        {
+          "text": "mezzo.",
+          "start": 38.287,
+          "end": 38.667
+        }
+      ]
+    },
+    {
+      "start": 39.407,
+      "end": 41.847,
+      "text": "Dieci e mezzo contro undici: si pota.",
+      "words": [
+        {
+          "text": "Dieci",
+          "start": 39.407,
+          "end": 39.607
+        },
+        {
+          "text": "e",
+          "start": 39.647,
+          "end": 39.687
+        },
+        {
+          "text": "mezzo",
+          "start": 39.727,
+          "end": 40.027
+        },
+        {
+          "text": "contro",
+          "start": 40.227,
+          "end": 40.567
+        },
+        {
+          "text": "undici:",
+          "start": 40.667,
+          "end": 41.007
+        },
+        {
+          "text": "si",
+          "start": 41.467,
+          "end": 41.547
+        },
+        {
+          "text": "pota.",
+          "start": 41.607,
+          "end": 41.847
+        }
+      ]
+    },
+    {
+      "start": 42.508,
+      "end": 45.968,
+      "text": "Il guadagno era troppo piccolo per giustificare tre foglie in più.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 42.508,
+          "end": 42.588
+        },
+        {
+          "text": "guadagno",
+          "start": 42.608,
+          "end": 43.008
+        },
+        {
+          "text": "era",
+          "start": 43.128,
+          "end": 43.268
+        },
+        {
+          "text": "troppo",
+          "start": 43.388,
+          "end": 43.748
+        },
+        {
+          "text": "piccolo",
+          "start": 43.788,
+          "end": 44.228
+        },
+        {
+          "text": "per",
+          "start": 44.408,
+          "end": 44.528
+        },
+        {
+          "text": "giustificare",
+          "start": 44.588,
+          "end": 45.108
+        },
+        {
+          "text": "tre",
+          "start": 45.228,
+          "end": 45.388
+        },
+        {
+          "text": "foglie",
+          "start": 45.488,
+          "end": 45.728
+        },
+        {
+          "text": "in",
+          "start": 45.768,
+          "end": 45.828
+        },
+        {
+          "text": "più.",
+          "start": 45.868,
+          "end": 45.968
+        }
+      ]
+    }
+  ]
+}

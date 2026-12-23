@@ -1,0 +1,722 @@
+{
+  "duration": 47.723,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 5.74,
+      "text": "Nel millenovecentottantacinque tre ricercatori scoprono che sopra l'Antartide l'ozono è crollato.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 0.06,
+          "end": 0.2
+        },
+        {
+          "text": "millenovecentottantacinque",
+          "start": 0.24,
+          "end": 1.7
+        },
+        {
+          "text": "tre",
+          "start": 1.98,
+          "end": 2.14
+        },
+        {
+          "text": "ricercatori",
+          "start": 2.24,
+          "end": 2.86
+        },
+        {
+          "text": "scoprono",
+          "start": 2.92,
+          "end": 3.32
+        },
+        {
+          "text": "che",
+          "start": 3.36,
+          "end": 3.44
+        },
+        {
+          "text": "sopra",
+          "start": 3.54,
+          "end": 3.76
+        },
+        {
+          "text": "l'Antartide",
+          "start": 3.8,
+          "end": 4.46
+        },
+        {
+          "text": "l'ozono",
+          "start": 4.64,
+          "end": 5.06
+        },
+        {
+          "text": "è",
+          "start": 5.12,
+          "end": 5.16
+        },
+        {
+          "text": "crollato.",
+          "start": 5.2,
+          "end": 5.74
+        }
+      ]
+    },
+    {
+      "start": 6.44,
+      "end": 8.141,
+      "text": "Perché il satellite non se n'era accorto?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 6.44,
+          "end": 6.66
+        },
+        {
+          "text": "il",
+          "start": 6.72,
+          "end": 6.78
+        },
+        {
+          "text": "satellite",
+          "start": 6.82,
+          "end": 7.261
+        },
+        {
+          "text": "non",
+          "start": 7.321,
+          "end": 7.441
+        },
+        {
+          "text": "se",
+          "start": 7.461,
+          "end": 7.521
+        },
+        {
+          "text": "n'era",
+          "start": 7.561,
+          "end": 7.701
+        },
+        {
+          "text": "accorto?",
+          "start": 7.721,
+          "end": 8.141
+        }
+      ]
+    },
+    {
+      "start": 8.761,
+      "end": 9.501,
+      "text": "Se n'era accorto.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 8.761,
+          "end": 8.841
+        },
+        {
+          "text": "n'era",
+          "start": 8.881,
+          "end": 9.041
+        },
+        {
+          "text": "accorto.",
+          "start": 9.061,
+          "end": 9.501
+        }
+      ]
+    },
+    {
+      "start": 9.961,
+      "end": 13.141,
+      "text": "Ma i valori erano così bassi che il programma li buttava via,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 9.961,
+          "end": 10.021
+        },
+        {
+          "text": "i",
+          "start": 10.181,
+          "end": 10.221
+        },
+        {
+          "text": "valori",
+          "start": 10.261,
+          "end": 10.541
+        },
+        {
+          "text": "erano",
+          "start": 10.581,
+          "end": 10.801
+        },
+        {
+          "text": "così",
+          "start": 10.901,
+          "end": 11.141
+        },
+        {
+          "text": "bassi",
+          "start": 11.241,
+          "end": 11.681
+        },
+        {
+          "text": "che",
+          "start": 11.961,
+          "end": 12.041
+        },
+        {
+          "text": "il",
+          "start": 12.081,
+          "end": 12.141
+        },
+        {
+          "text": "programma",
+          "start": 12.161,
+          "end": 12.501
+        },
+        {
+          "text": "li",
+          "start": 12.541,
+          "end": 12.601
+        },
+        {
+          "text": "buttava",
+          "start": 12.641,
+          "end": 12.941
+        },
+        {
+          "text": "via,",
+          "start": 12.981,
+          "end": 13.141
+        }
+      ]
+    },
+    {
+      "start": 13.541,
+      "end": 14.081,
+      "text": "come errori.",
+      "words": [
+        {
+          "text": "come",
+          "start": 13.541,
+          "end": 13.721
+        },
+        {
+          "text": "errori.",
+          "start": 13.781,
+          "end": 14.081
+        }
+      ]
+    },
+    {
+      "start": 15.381,
+      "end": 16.601,
+      "text": "Ecco la definizione classica:",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 15.381,
+          "end": 15.541
+        },
+        {
+          "text": "la",
+          "start": 15.601,
+          "end": 15.641
+        },
+        {
+          "text": "definizione",
+          "start": 15.661,
+          "end": 16.101
+        },
+        {
+          "text": "classica:",
+          "start": 16.141,
+          "end": 16.601
+        }
+      ]
+    },
+    {
+      "start": 17.241,
+      "end": 21.142,
+      "text": "un dato talmente diverso da far pensare che venga da un altro meccanismo.",
+      "words": [
+        {
+          "text": "un",
+          "start": 17.241,
+          "end": 17.321
+        },
+        {
+          "text": "dato",
+          "start": 17.341,
+          "end": 17.561
+        },
+        {
+          "text": "talmente",
+          "start": 17.661,
+          "end": 18.301
+        },
+        {
+          "text": "diverso",
+          "start": 18.341,
+          "end": 18.861
+        },
+        {
+          "text": "da",
+          "start": 19.181,
+          "end": 19.241
+        },
+        {
+          "text": "far",
+          "start": 19.301,
+          "end": 19.421
+        },
+        {
+          "text": "pensare",
+          "start": 19.461,
+          "end": 19.781
+        },
+        {
+          "text": "che",
+          "start": 19.821,
+          "end": 19.901
+        },
+        {
+          "text": "venga",
+          "start": 19.941,
+          "end": 20.141
+        },
+        {
+          "text": "da",
+          "start": 20.181,
+          "end": 20.241
+        },
+        {
+          "text": "un",
+          "start": 20.281,
+          "end": 20.341
+        },
+        {
+          "text": "altro",
+          "start": 20.381,
+          "end": 20.581
+        },
+        {
+          "text": "meccanismo.",
+          "start": 20.621,
+          "end": 21.142
+        }
+      ]
+    },
+    {
+      "start": 21.842,
+      "end": 23.222,
+      "text": "E non va confuso con il rumore.",
+      "words": [
+        {
+          "text": "E",
+          "start": 21.842,
+          "end": 21.882
+        },
+        {
+          "text": "non",
+          "start": 21.982,
+          "end": 22.102
+        },
+        {
+          "text": "va",
+          "start": 22.122,
+          "end": 22.182
+        },
+        {
+          "text": "confuso",
+          "start": 22.222,
+          "end": 22.562
+        },
+        {
+          "text": "con",
+          "start": 22.602,
+          "end": 22.722
+        },
+        {
+          "text": "il",
+          "start": 22.742,
+          "end": 22.822
+        },
+        {
+          "text": "rumore.",
+          "start": 22.862,
+          "end": 23.222
+        }
+      ]
+    },
+    {
+      "start": 24.142,
+      "end": 25.522,
+      "text": "Un peso scritto male è rumore.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 24.142,
+          "end": 24.222
+        },
+        {
+          "text": "peso",
+          "start": 24.282,
+          "end": 24.502
+        },
+        {
+          "text": "scritto",
+          "start": 24.542,
+          "end": 24.842
+        },
+        {
+          "text": "male",
+          "start": 24.882,
+          "end": 25.062
+        },
+        {
+          "text": "è",
+          "start": 25.102,
+          "end": 25.142
+        },
+        {
+          "text": "rumore.",
+          "start": 25.182,
+          "end": 25.522
+        }
+      ]
+    },
+    {
+      "start": 26.162,
+      "end": 30.182,
+      "text": "Una carta di credito che compra in tre continenti nello stesso giorno è un'anomalia.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 26.162,
+          "end": 26.282
+        },
+        {
+          "text": "carta",
+          "start": 26.342,
+          "end": 26.582
+        },
+        {
+          "text": "di",
+          "start": 26.622,
+          "end": 26.682
+        },
+        {
+          "text": "credito",
+          "start": 26.702,
+          "end": 27.082
+        },
+        {
+          "text": "che",
+          "start": 27.122,
+          "end": 27.202
+        },
+        {
+          "text": "compra",
+          "start": 27.262,
+          "end": 27.522
+        },
+        {
+          "text": "in",
+          "start": 27.582,
+          "end": 27.642
+        },
+        {
+          "text": "tre",
+          "start": 27.682,
+          "end": 27.802
+        },
+        {
+          "text": "continenti",
+          "start": 27.882,
+          "end": 28.442
+        },
+        {
+          "text": "nello",
+          "start": 28.482,
+          "end": 28.642
+        },
+        {
+          "text": "stesso",
+          "start": 28.662,
+          "end": 28.902
+        },
+        {
+          "text": "giorno",
+          "start": 28.942,
+          "end": 29.262
+        },
+        {
+          "text": "è",
+          "start": 29.542,
+          "end": 29.582
+        },
+        {
+          "text": "un'anomalia.",
+          "start": 29.662,
+          "end": 30.182
+        }
+      ]
+    },
+    {
+      "start": 31.462,
+      "end": 32.802,
+      "text": "Un metodo può dire sì o no,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 31.462,
+          "end": 31.542
+        },
+        {
+          "text": "metodo",
+          "start": 31.582,
+          "end": 31.862
+        },
+        {
+          "text": "può",
+          "start": 31.902,
+          "end": 31.982
+        },
+        {
+          "text": "dire",
+          "start": 32.062,
+          "end": 32.242
+        },
+        {
+          "text": "sì",
+          "start": 32.462,
+          "end": 32.542
+        },
+        {
+          "text": "o",
+          "start": 32.622,
+          "end": 32.662
+        },
+        {
+          "text": "no,",
+          "start": 32.722,
+          "end": 32.802
+        }
+      ]
+    },
+    {
+      "start": 33.422,
+      "end": 34.402,
+      "text": "oppure dare un punteggio:",
+      "words": [
+        {
+          "text": "oppure",
+          "start": 33.422,
+          "end": 33.682
+        },
+        {
+          "text": "dare",
+          "start": 33.722,
+          "end": 33.862
+        },
+        {
+          "text": "un",
+          "start": 33.902,
+          "end": 33.962
+        },
+        {
+          "text": "punteggio:",
+          "start": 33.982,
+          "end": 34.402
+        }
+      ]
+    },
+    {
+      "start": 35.142,
+      "end": 38.083,
+      "text": "il punteggio è meglio, perché puoi ordinare e controllare i primi.",
+      "words": [
+        {
+          "text": "il",
+          "start": 35.142,
+          "end": 35.223
+        },
+        {
+          "text": "punteggio",
+          "start": 35.243,
+          "end": 35.543
+        },
+        {
+          "text": "è",
+          "start": 35.583,
+          "end": 35.623
+        },
+        {
+          "text": "meglio,",
+          "start": 35.643,
+          "end": 35.943
+        },
+        {
+          "text": "perché",
+          "start": 36.243,
+          "end": 36.463
+        },
+        {
+          "text": "puoi",
+          "start": 36.543,
+          "end": 36.703
+        },
+        {
+          "text": "ordinare",
+          "start": 36.763,
+          "end": 37.183
+        },
+        {
+          "text": "e",
+          "start": 37.203,
+          "end": 37.243
+        },
+        {
+          "text": "controllare",
+          "start": 37.263,
+          "end": 37.723
+        },
+        {
+          "text": "i",
+          "start": 37.763,
+          "end": 37.803
+        },
+        {
+          "text": "primi.",
+          "start": 37.803,
+          "end": 38.083
+        }
+      ]
+    },
+    {
+      "start": 39.023,
+      "end": 40.203,
+      "text": "Conta il contesto.",
+      "words": [
+        {
+          "text": "Conta",
+          "start": 39.023,
+          "end": 39.323
+        },
+        {
+          "text": "il",
+          "start": 39.383,
+          "end": 39.443
+        },
+        {
+          "text": "contesto.",
+          "start": 39.523,
+          "end": 40.203
+        }
+      ]
+    },
+    {
+      "start": 41.063,
+      "end": 42.063,
+      "text": "E attento a due trappole:",
+      "words": [
+        {
+          "text": "E",
+          "start": 41.063,
+          "end": 41.103
+        },
+        {
+          "text": "attento",
+          "start": 41.123,
+          "end": 41.443
+        },
+        {
+          "text": "a",
+          "start": 41.463,
+          "end": 41.503
+        },
+        {
+          "text": "due",
+          "start": 41.523,
+          "end": 41.623
+        },
+        {
+          "text": "trappole:",
+          "start": 41.663,
+          "end": 42.063
+        }
+      ]
+    },
+    {
+      "start": 42.683,
+      "end": 47.223,
+      "text": "gli outlier che si coprono a vicenda, e i normali accusati ingiustamente.",
+      "words": [
+        {
+          "text": "gli",
+          "start": 42.683,
+          "end": 42.763
+        },
+        {
+          "text": "outlier",
+          "start": 42.803,
+          "end": 43.363
+        },
+        {
+          "text": "che",
+          "start": 43.483,
+          "end": 43.563
+        },
+        {
+          "text": "si",
+          "start": 43.623,
+          "end": 43.683
+        },
+        {
+          "text": "coprono",
+          "start": 43.723,
+          "end": 44.003
+        },
+        {
+          "text": "a",
+          "start": 44.023,
+          "end": 44.063
+        },
+        {
+          "text": "vicenda,",
+          "start": 44.083,
+          "end": 44.523
+        },
+        {
+          "text": "e",
+          "start": 45.063,
+          "end": 45.103
+        },
+        {
+          "text": "i",
+          "start": 45.303,
+          "end": 45.343
+        },
+        {
+          "text": "normali",
+          "start": 45.423,
+          "end": 45.983
+        },
+        {
+          "text": "accusati",
+          "start": 46.203,
+          "end": 46.583
+        },
+        {
+          "text": "ingiustamente.",
+          "start": 46.623,
+          "end": 47.223
+        }
+      ]
+    }
+  ]
+}

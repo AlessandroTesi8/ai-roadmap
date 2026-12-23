@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Privacy</h1><p>Lezione 42 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Generalizza finché è 2-anonima</h2>
+<p class="lead">Scegli quanto rendere vago ogni quasi-identificatore. Le righe uguali hanno lo stesso colore.</p>
+<div class="row"><div class="col"><label class="ctl"><span class="n">Età (livello)</span><input type="range" id="pa" min="0" max="3" value="0" step="1"><output id="pao"></output></label><label class="ctl"><span class="n">CAP (cifre nascoste)</span><input type="range" id="pz" min="0" max="5" value="0" step="1"><output id="pzo"></output></label><label class="ctl"><span class="n">Sesso nascosto</span><input type="range" id="pg" min="0" max="1" value="0" step="1"><output id="pgo"></output></label>
+<div class="btns"><label><input type="checkbox" id="qa" checked> età</label><label><input type="checkbox" id="qz"> CAP</label><label><input type="checkbox" id="qg" checked> sesso</label></div><p class="hint">Le caselle dicono quali colonne sono quasi-identificatori, cioè che cosa sa l'attaccante.</p><div class="calc" id="po"></div></div><div class="col scroll" id="pt"></div></div>
+</section>
+<section class="card">
+<h2>2 · Rumore di Laplace</h2>
+<p class="lead">Quanti pazienti hanno il diabete? Con Alice la risposta è n, senza Alice n − 1.</p>
+<label class="ctl"><span class="n">ε</span><input type="range" id="le" min="0.05" max="3" value="0.5" step="0.05"><output id="leo"></output></label>
+<label class="ctl"><span class="n">Risposta vera n</span><input type="range" id="ln" min="2" max="200" value="4" step="1"><output id="lno"></output></label>
+<div class="btns"><button id="l1">Fai la domanda</button><button id="l100">Falla cento volte</button><button id="l0">Dimentica le risposte</button></div>
+<canvas id="lcv" width="820" height="280"></canvas>
+<div class="calc" id="lo"></div>
+</section>
+</main>
+<script>
+{
+  const D = [[23, "56124", "F", "influenza"], [27, "56127", "F", "asma"], [28, "56121", "M", "diabete"], [24, "56125", "M", "diabete"], [35, "56128", "F", "influenza"], [38, "57121", "F", "tumore"], [36, "57122", "M", "asma"], [31, "57125", "M", "asma"], [47, "57128", "F", "diabete"], [44, "57126", "F", "influenza"], [49, "57123", "M", "tumore"], [42, "56129", "M", "influenza"]];
+  const age = (a, l) => (l === 0 ? a : l === 1 ? `${Math.floor(a / 10) * 10}–${Math.floor(a / 10) * 10 + 9}` : l === 2 ? (a < 35 ? "&lt; 35" : "≥ 35") : "*");
+  on("pa pz pg qa qz qg", () => { const a = val("pa"), z = val("pz"), g = val("pg"), Q = [val("qa"), val("qz"), val("qg")], r = D.map((d) => [age(d[0], a), d[1].slice(0, 5 - z) + "*".repeat(z), g ? "*" : d[2], d[3]]), key = (x) => Q.map((q, i) => (q ? x[i] : "")).join("|"), C = {}; r.forEach((x) => (C[key(x)] ||= []).push(x)); const ks = Object.keys(C), k = Math.min(...Object.values(C).map((c) => c.length)), l = Math.min(...Object.values(C).map((c) => new Set(c.map((x) => x[3])).size)), loss = (a / 3 + z / 5 + g) / 3;
+    table($("#pt"), ["", "età", "CAP", "sesso", "malattia"], r.map((x, i) => { const n = C[key(x)].length; return [i + 1, ...x.map((c, j) => (j < 3 && Q[j] ? `<span style="color:${n < 2 ? "#d23c3c" : PAL[ks.indexOf(key(x)) % 9]};font-weight:700">${c}</span>` : c))]; }));
+    $("#po").innerHTML = `${ks.length} gruppi, il più piccolo ha ${k} ${k === 1 ? "riga" : "righe"}\n<b>k = ${k}</b>: rischio di collegamento al massimo 1/${k}\n<b>l = ${l}</b>: valori sensibili distinti nel gruppo peggiore${k > 1 && l < 2 ? "\n<b>Attacco per omogeneità possibile!</b>" : ""}\nrighe uniche: ${Object.values(C).filter((c) => c.length === 1).length}\ninformazione persa: ${f2(100 * loss, 0)}%`; });
+}
+{
+  let A = []; const lap = (b) => { const u = Math.random() - 0.5; return -b * Math.sign(u) * Math.log(1 - 2 * Math.abs(u)); };
+  const draw = () => { const e = val("le"), n = val("ln"), b = 1 / e, w = Math.max(6, 4 * b), d = (m) => (x) => Math.exp(-Math.abs(x - m) / b) / (2 * b); plot($("#lcv"), [{ f: d(n), color: "#2a6fdb" }, { f: d(n - 1), color: "#c24f1c" }, ...(A.length ? [{ pts: [[mean(A), 0], [mean(A), 9]], color: "#1f9d6b" }] : [])], [n - w, n + w, 0, 0.55 * e], { marks: A.slice(-100).map((x) => [x, 0, "#1f232866"]), xl: "risposta pubblicata", yl: "blu: con Alice, rosso: senza" }); $("#lo").innerHTML = `rumore Lap(1/ε) = Lap(${f2(b)}), deviazione standard ${f2(Math.SQRT2 * b)}\nrapporto massimo fra le due curve: e^ε = <b>${f2(Math.exp(e), 3)}</b>\n${A.length ? `ultima risposta ${f2(A.at(-1))} (errore ${f2((100 * Math.abs(A.at(-1) - n)) / n, 0)}%)\nmedia di ${A.length} risposte: ${f2(mean(A))}   budget consumato: ${f2(A.length * e, 1)}${A.length > 50 ? "\n<b>La media rivela quasi il valore vero: per questo ogni domanda si paga.</b>" : ""}` : "Nessuna risposta ancora."}`; };
+  on("le ln", () => { A = []; draw(); }); const ask = (k) => { for (let i = 0; i < k; i++) A.push(val("ln") + lap(1 / val("le"))); draw(); }; click("l1", () => ask(1)); click("l100", () => ask(100)); click("l0", () => { A = []; draw(); });
+}
+</script>
+</body></html>

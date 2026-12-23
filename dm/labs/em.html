@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Misture ed EM</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Misture ed EM</h1><p>Lezione 12 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · EM in una dimensione</h2>
+<p class="lead">Quaranta punti da due gruppi. Il colore dice quanto ciascun punto appartiene alla prima gaussiana.</p>
+<label class="ctl"><span class="n">Distanza fra le due gobbe</span><input type="range" id="ed" min="0.5" max="7" value="4" step="0.25"><output id="edo"></output></label>
+<label class="ctl"><span class="n">Centro iniziale 1</span><input type="range" id="e1" min="-3" max="9" value="0" step="0.1"><output id="e1o"></output></label>
+<label class="ctl"><span class="n">Centro iniziale 2</span><input type="range" id="e2" min="-3" max="9" value="2" step="0.1"><output id="e2o"></output></label>
+<div class="btns"><button id="en">Un passo EM</button><button id="ef">Venti passi</button><button id="e0">Da capo</button><button id="eu">Centri uguali</button></div>
+<canvas id="ecv" width="820" height="300"></canvas>
+<div class="calc" id="eo"></div>
+</section>
+</main>
+<script>
+{
+  const R = seed(9), Z = Array.from({ length: 40 }, (_, i) => [i < 20 ? 0 : 1, gauss(R)]); let X, M, t;
+  const N = (x, m, s) => Math.exp(-((x - m) ** 2) / (2 * s * s)) / (s * Math.sqrt(2 * Math.PI));
+  const init = () => { X = Z.map(([g, z]) => (g ? val("ed") : 0) + z); M = [{ p: 0.5, m: val("e1"), s: 1 }, { p: 0.5, m: val("e2"), s: 1 }]; t = 0; draw(); };
+  const resp = () => X.map((x) => { const a = M.map((c) => c.p * N(x, c.m, c.s)), s = a[0] + a[1]; return s > 0 ? a[0] / s : 0.5; });
+  const step = () => { const g = resp(); M = M.map((_, k) => { const w = g.map((v) => (k ? 1 - v : v)), n = sum(w); if (n < 1e-6) return M[k]; const m = sum(w.map((v, i) => v * X[i])) / n; return { p: n / X.length, m, s: Math.max(0.15, Math.sqrt(sum(w.map((v, i) => v * (X[i] - m) ** 2)) / n)) }; }); t++; };
+  const draw = () => {
+    const g = resp(), mix = (v) => `rgb(${Math.round(194 + (42 - 194) * v)},${Math.round(79 + (111 - 79) * v)},${Math.round(28 + (219 - 28) * v)})`;
+    plot($("#ecv"), [{ f: (x) => M[0].p * N(x, M[0].m, M[0].s) + M[1].p * N(x, M[1].m, M[1].s), color: "#c9ccd1", w: 5 }, { f: (x) => M[0].p * N(x, M[0].m, M[0].s), color: "#2a6fdb" }, { f: (x) => M[1].p * N(x, M[1].m, M[1].s), color: "#c24f1c" }], [-3, 10, -0.03, 0.42], { marks: X.map((x, i) => [x, -0.012, mix(g[i])]) });
+    const L = sum(X.map((x) => Math.log(M[0].p * N(x, M[0].m, M[0].s) + M[1].p * N(x, M[1].m, M[1].s) + 1e-300)));
+    $("#eo").innerHTML = `passo ${t}\ngaussiana 1: π = ${f2(M[0].p)}, μ = ${f2(M[0].m)}, σ = ${f2(M[0].s)}\ngaussiana 2: π = ${f2(M[1].p)}, μ = ${f2(M[1].m)}, σ = ${f2(M[1].s)}\nlog-verosimiglianza = <b>${f2(L, 3)}</b> (non scende mai)\npunti incerti (fra 0.2 e 0.8): ${g.filter((v) => v > 0.2 && v < 0.8).length} su 40${Math.abs(M[0].m - M[1].m) < 1e-6 ? "\n<b>I due centri coincidono: ogni punto vale 0.5 e nulla li separa più.</b>" : ""}`;
+  };
+  click("en", () => { step(); draw(); }); click("ef", () => { for (let i = 0; i < 20; i++) step(); draw(); }); click("e0", init); click("eu", () => { $("#e1").value = $("#e2").value = 2; init(); });
+  on("ed e1 e2", init);
+}
+</script>
+</body></html>

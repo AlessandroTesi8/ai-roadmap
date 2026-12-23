@@ -1,0 +1,717 @@
+{
+  "duration": 46.291,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 4.14,
+      "text": "Da un itemset frequente con k elementi puoi ricavare molte regole:",
+      "words": [
+        {
+          "text": "Da",
+          "start": 0.04,
+          "end": 0.08
+        },
+        {
+          "text": "un",
+          "start": 0.12,
+          "end": 0.2
+        },
+        {
+          "text": "itemset",
+          "start": 0.28,
+          "end": 0.7
+        },
+        {
+          "text": "frequente",
+          "start": 0.76,
+          "end": 1.32
+        },
+        {
+          "text": "con",
+          "start": 1.4,
+          "end": 1.58
+        },
+        {
+          "text": "k",
+          "start": 1.7,
+          "end": 1.74
+        },
+        {
+          "text": "elementi",
+          "start": 2.12,
+          "end": 2.62
+        },
+        {
+          "text": "puoi",
+          "start": 2.86,
+          "end": 2.98
+        },
+        {
+          "text": "ricavare",
+          "start": 3.02,
+          "end": 3.38
+        },
+        {
+          "text": "molte",
+          "start": 3.5,
+          "end": 3.8
+        },
+        {
+          "text": "regole:",
+          "start": 3.84,
+          "end": 4.14
+        }
+      ]
+    },
+    {
+      "start": 4.62,
+      "end": 6.86,
+      "text": "ogni modo di dividerlo in due parti non vuote.",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 4.62,
+          "end": 4.82
+        },
+        {
+          "text": "modo",
+          "start": 4.94,
+          "end": 5.2
+        },
+        {
+          "text": "di",
+          "start": 5.24,
+          "end": 5.32
+        },
+        {
+          "text": "dividerlo",
+          "start": 5.34,
+          "end": 5.8
+        },
+        {
+          "text": "in",
+          "start": 5.86,
+          "end": 5.92
+        },
+        {
+          "text": "due",
+          "start": 5.94,
+          "end": 6.06
+        },
+        {
+          "text": "parti",
+          "start": 6.1,
+          "end": 6.36
+        },
+        {
+          "text": "non",
+          "start": 6.42,
+          "end": 6.52
+        },
+        {
+          "text": "vuote.",
+          "start": 6.58,
+          "end": 6.86
+        }
+      ]
+    },
+    {
+      "start": 7.561,
+      "end": 9.221,
+      "text": "Con quattro elementi, quattordici.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 7.561,
+          "end": 7.681
+        },
+        {
+          "text": "quattro",
+          "start": 7.721,
+          "end": 7.961
+        },
+        {
+          "text": "elementi,",
+          "start": 7.981,
+          "end": 8.401
+        },
+        {
+          "text": "quattordici.",
+          "start": 8.621,
+          "end": 9.221
+        }
+      ]
+    },
+    {
+      "start": 9.881,
+      "end": 10.941,
+      "text": "Anche qui conviene potare.",
+      "words": [
+        {
+          "text": "Anche",
+          "start": 9.881,
+          "end": 10.041
+        },
+        {
+          "text": "qui",
+          "start": 10.101,
+          "end": 10.181
+        },
+        {
+          "text": "conviene",
+          "start": 10.241,
+          "end": 10.561
+        },
+        {
+          "text": "potare.",
+          "start": 10.581,
+          "end": 10.941
+        }
+      ]
+    },
+    {
+      "start": 11.601,
+      "end": 12.261,
+      "text": "Guarda la catena.",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 11.601,
+          "end": 11.841
+        },
+        {
+          "text": "la",
+          "start": 11.881,
+          "end": 11.921
+        },
+        {
+          "text": "catena.",
+          "start": 11.961,
+          "end": 12.261
+        }
+      ]
+    },
+    {
+      "start": 12.881,
+      "end": 16.381,
+      "text": "Il numeratore è sempre il supporto di A B C D.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 12.881,
+          "end": 12.941
+        },
+        {
+          "text": "numeratore",
+          "start": 12.981,
+          "end": 13.381
+        },
+        {
+          "text": "è",
+          "start": 13.421,
+          "end": 13.461
+        },
+        {
+          "text": "sempre",
+          "start": 13.521,
+          "end": 13.781
+        },
+        {
+          "text": "il",
+          "start": 13.841,
+          "end": 13.901
+        },
+        {
+          "text": "supporto",
+          "start": 13.961,
+          "end": 14.481
+        },
+        {
+          "text": "di",
+          "start": 14.541,
+          "end": 14.621
+        },
+        {
+          "text": "A",
+          "start": 14.881,
+          "end": 14.921
+        },
+        {
+          "text": "B",
+          "start": 15.321,
+          "end": 15.361
+        },
+        {
+          "text": "C",
+          "start": 15.801,
+          "end": 15.841
+        },
+        {
+          "text": "D.",
+          "start": 16.341,
+          "end": 16.381
+        }
+      ]
+    },
+    {
+      "start": 16.981,
+      "end": 19.181,
+      "text": "Il denominatore è il supporto della parte sinistra.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 16.981,
+          "end": 17.081
+        },
+        {
+          "text": "denominatore",
+          "start": 17.121,
+          "end": 17.681
+        },
+        {
+          "text": "è",
+          "start": 17.781,
+          "end": 17.821
+        },
+        {
+          "text": "il",
+          "start": 17.841,
+          "end": 17.901
+        },
+        {
+          "text": "supporto",
+          "start": 17.941,
+          "end": 18.341
+        },
+        {
+          "text": "della",
+          "start": 18.381,
+          "end": 18.541
+        },
+        {
+          "text": "parte",
+          "start": 18.561,
+          "end": 18.761
+        },
+        {
+          "text": "sinistra.",
+          "start": 18.801,
+          "end": 19.181
+        }
+      ]
+    },
+    {
+      "start": 19.981,
+      "end": 23.382,
+      "text": "Se la sinistra si accorcia, il suo supporto cresce o resta uguale,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 19.981,
+          "end": 20.041
+        },
+        {
+          "text": "la",
+          "start": 20.101,
+          "end": 20.161
+        },
+        {
+          "text": "sinistra",
+          "start": 20.201,
+          "end": 20.541
+        },
+        {
+          "text": "si",
+          "start": 20.621,
+          "end": 20.661
+        },
+        {
+          "text": "accorcia,",
+          "start": 20.721,
+          "end": 21.281
+        },
+        {
+          "text": "il",
+          "start": 21.561,
+          "end": 21.641
+        },
+        {
+          "text": "suo",
+          "start": 21.681,
+          "end": 21.782
+        },
+        {
+          "text": "supporto",
+          "start": 21.822,
+          "end": 22.182
+        },
+        {
+          "text": "cresce",
+          "start": 22.262,
+          "end": 22.642
+        },
+        {
+          "text": "o",
+          "start": 22.762,
+          "end": 22.802
+        },
+        {
+          "text": "resta",
+          "start": 22.862,
+          "end": 23.022
+        },
+        {
+          "text": "uguale,",
+          "start": 23.062,
+          "end": 23.382
+        }
+      ]
+    },
+    {
+      "start": 23.802,
+      "end": 24.902,
+      "text": "e la confidenza scende.",
+      "words": [
+        {
+          "text": "e",
+          "start": 23.802,
+          "end": 23.842
+        },
+        {
+          "text": "la",
+          "start": 23.882,
+          "end": 23.922
+        },
+        {
+          "text": "confidenza",
+          "start": 23.942,
+          "end": 24.422
+        },
+        {
+          "text": "scende.",
+          "start": 24.502,
+          "end": 24.902
+        }
+      ]
+    },
+    {
+      "start": 25.462,
+      "end": 28.922,
+      "text": "Quindi se da B C D ad A è troppo debole,",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 25.462,
+          "end": 25.742
+        },
+        {
+          "text": "se",
+          "start": 25.982,
+          "end": 26.062
+        },
+        {
+          "text": "da",
+          "start": 26.142,
+          "end": 26.242
+        },
+        {
+          "text": "B",
+          "start": 26.522,
+          "end": 26.562
+        },
+        {
+          "text": "C",
+          "start": 26.962,
+          "end": 27.002
+        },
+        {
+          "text": "D",
+          "start": 27.402,
+          "end": 27.442
+        },
+        {
+          "text": "ad",
+          "start": 27.782,
+          "end": 27.902
+        },
+        {
+          "text": "A",
+          "start": 27.962,
+          "end": 28.002
+        },
+        {
+          "text": "è",
+          "start": 28.262,
+          "end": 28.302
+        },
+        {
+          "text": "troppo",
+          "start": 28.322,
+          "end": 28.562
+        },
+        {
+          "text": "debole,",
+          "start": 28.602,
+          "end": 28.922
+        }
+      ]
+    },
+    {
+      "start": 29.382,
+      "end": 33.102,
+      "text": "tutte le regole con A a destra e altro ancora sono da buttare.",
+      "words": [
+        {
+          "text": "tutte",
+          "start": 29.382,
+          "end": 29.582
+        },
+        {
+          "text": "le",
+          "start": 29.602,
+          "end": 29.662
+        },
+        {
+          "text": "regole",
+          "start": 29.702,
+          "end": 29.982
+        },
+        {
+          "text": "con",
+          "start": 30.082,
+          "end": 30.242
+        },
+        {
+          "text": "A",
+          "start": 30.422,
+          "end": 30.462
+        },
+        {
+          "text": "a",
+          "start": 30.622,
+          "end": 30.662
+        },
+        {
+          "text": "destra",
+          "start": 30.742,
+          "end": 31.142
+        },
+        {
+          "text": "e",
+          "start": 31.382,
+          "end": 31.422
+        },
+        {
+          "text": "altro",
+          "start": 31.482,
+          "end": 31.682
+        },
+        {
+          "text": "ancora",
+          "start": 31.722,
+          "end": 32.022
+        },
+        {
+          "text": "sono",
+          "start": 32.422,
+          "end": 32.582
+        },
+        {
+          "text": "da",
+          "start": 32.622,
+          "end": 32.682
+        },
+        {
+          "text": "buttare.",
+          "start": 32.722,
+          "end": 33.102
+        }
+      ]
+    },
+    {
+      "start": 34.062,
+      "end": 34.662,
+      "text": "Attenzione però.",
+      "words": [
+        {
+          "text": "Attenzione",
+          "start": 34.062,
+          "end": 34.502
+        },
+        {
+          "text": "però.",
+          "start": 34.522,
+          "end": 34.662
+        }
+      ]
+    },
+    {
+      "start": 35.122,
+      "end": 37.423,
+      "text": "Questo vale solo dentro lo stesso itemset.",
+      "words": [
+        {
+          "text": "Questo",
+          "start": 35.122,
+          "end": 35.322
+        },
+        {
+          "text": "vale",
+          "start": 35.342,
+          "end": 35.522
+        },
+        {
+          "text": "solo",
+          "start": 35.662,
+          "end": 35.962
+        },
+        {
+          "text": "dentro",
+          "start": 36.082,
+          "end": 36.463
+        },
+        {
+          "text": "lo",
+          "start": 36.523,
+          "end": 36.583
+        },
+        {
+          "text": "stesso",
+          "start": 36.603,
+          "end": 36.863
+        },
+        {
+          "text": "itemset.",
+          "start": 37.003,
+          "end": 37.423
+        }
+      ]
+    },
+    {
+      "start": 37.843,
+      "end": 43.063,
+      "text": "In generale la confidenza non è antimonotona: aggiungere un prodotto a sinistra può alzarla o",
+      "words": [
+        {
+          "text": "In",
+          "start": 37.843,
+          "end": 37.923
+        },
+        {
+          "text": "generale",
+          "start": 37.983,
+          "end": 38.363
+        },
+        {
+          "text": "la",
+          "start": 38.403,
+          "end": 38.443
+        },
+        {
+          "text": "confidenza",
+          "start": 38.483,
+          "end": 38.963
+        },
+        {
+          "text": "non",
+          "start": 39.083,
+          "end": 39.243
+        },
+        {
+          "text": "è",
+          "start": 39.323,
+          "end": 39.363
+        },
+        {
+          "text": "antimonotona:",
+          "start": 39.443,
+          "end": 40.123
+        },
+        {
+          "text": "aggiungere",
+          "start": 40.663,
+          "end": 41.003
+        },
+        {
+          "text": "un",
+          "start": 41.043,
+          "end": 41.103
+        },
+        {
+          "text": "prodotto",
+          "start": 41.123,
+          "end": 41.443
+        },
+        {
+          "text": "a",
+          "start": 41.483,
+          "end": 41.523
+        },
+        {
+          "text": "sinistra",
+          "start": 41.583,
+          "end": 41.963
+        },
+        {
+          "text": "può",
+          "start": 42.083,
+          "end": 42.203
+        },
+        {
+          "text": "alzarla",
+          "start": 42.263,
+          "end": 42.883
+        },
+        {
+          "text": "o",
+          "start": 43.023,
+          "end": 43.063
+        }
+      ]
+    },
+    {
+      "start": 43.103,
+      "end": 43.723,
+      "text": "abbassarla.",
+      "words": [
+        {
+          "text": "abbassarla.",
+          "start": 43.103,
+          "end": 43.723
+        }
+      ]
+    },
+    {
+      "start": 44.183,
+      "end": 45.723,
+      "text": "È una domanda trabocchetto classica.",
+      "words": [
+        {
+          "text": "È",
+          "start": 44.183,
+          "end": 44.223
+        },
+        {
+          "text": "una",
+          "start": 44.263,
+          "end": 44.363
+        },
+        {
+          "text": "domanda",
+          "start": 44.383,
+          "end": 44.683
+        },
+        {
+          "text": "trabocchetto",
+          "start": 44.743,
+          "end": 45.243
+        },
+        {
+          "text": "classica.",
+          "start": 45.283,
+          "end": 45.723
+        }
+      ]
+    }
+  ]
+}

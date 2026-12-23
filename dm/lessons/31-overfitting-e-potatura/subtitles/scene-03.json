@@ -1,0 +1,593 @@
+{
+  "duration": 40.488,
+  "segments": [
+    {
+      "start": 1.565,
+      "end": 4.805,
+      "text": "Errore di training, più omega per il numero di foglie,",
+      "words": [
+        {
+          "text": "Errore",
+          "start": 1.565,
+          "end": 1.825
+        },
+        {
+          "text": "di",
+          "start": 1.865,
+          "end": 1.925
+        },
+        {
+          "text": "training,",
+          "start": 1.965,
+          "end": 2.385
+        },
+        {
+          "text": "più",
+          "start": 2.865,
+          "end": 2.965
+        },
+        {
+          "text": "omega",
+          "start": 3.185,
+          "end": 3.505
+        },
+        {
+          "text": "per",
+          "start": 3.785,
+          "end": 3.905
+        },
+        {
+          "text": "il",
+          "start": 3.945,
+          "end": 4.025
+        },
+        {
+          "text": "numero",
+          "start": 4.065,
+          "end": 4.325
+        },
+        {
+          "text": "di",
+          "start": 4.345,
+          "end": 4.405
+        },
+        {
+          "text": "foglie,",
+          "start": 4.445,
+          "end": 4.805
+        }
+      ]
+    },
+    {
+      "start": 5.305,
+      "end": 6.385,
+      "text": "diviso il numero di record.",
+      "words": [
+        {
+          "text": "diviso",
+          "start": 5.305,
+          "end": 5.565
+        },
+        {
+          "text": "il",
+          "start": 5.605,
+          "end": 5.665
+        },
+        {
+          "text": "numero",
+          "start": 5.685,
+          "end": 5.885
+        },
+        {
+          "text": "di",
+          "start": 5.925,
+          "end": 5.985
+        },
+        {
+          "text": "record.",
+          "start": 6.045,
+          "end": 6.385
+        }
+      ]
+    },
+    {
+      "start": 7.245,
+      "end": 8.106,
+      "text": "L'esempio delle slide.",
+      "words": [
+        {
+          "text": "L'esempio",
+          "start": 7.245,
+          "end": 7.545
+        },
+        {
+          "text": "delle",
+          "start": 7.565,
+          "end": 7.725
+        },
+        {
+          "text": "slide.",
+          "start": 7.765,
+          "end": 8.106
+        }
+      ]
+    },
+    {
+      "start": 8.826,
+      "end": 12.826,
+      "text": "L'albero di sinistra sbaglia quattro record su ventiquattro, ma ha sette foglie.",
+      "words": [
+        {
+          "text": "L'albero",
+          "start": 8.826,
+          "end": 9.086
+        },
+        {
+          "text": "di",
+          "start": 9.126,
+          "end": 9.166
+        },
+        {
+          "text": "sinistra",
+          "start": 9.206,
+          "end": 9.566
+        },
+        {
+          "text": "sbaglia",
+          "start": 9.666,
+          "end": 9.946
+        },
+        {
+          "text": "quattro",
+          "start": 10.066,
+          "end": 10.446
+        },
+        {
+          "text": "record",
+          "start": 10.486,
+          "end": 10.806
+        },
+        {
+          "text": "su",
+          "start": 10.906,
+          "end": 10.966
+        },
+        {
+          "text": "ventiquattro,",
+          "start": 11.046,
+          "end": 11.626
+        },
+        {
+          "text": "ma",
+          "start": 12.046,
+          "end": 12.106
+        },
+        {
+          "text": "ha",
+          "start": 12.146,
+          "end": 12.186
+        },
+        {
+          "text": "sette",
+          "start": 12.266,
+          "end": 12.506
+        },
+        {
+          "text": "foglie.",
+          "start": 12.526,
+          "end": 12.826
+        }
+      ]
+    },
+    {
+      "start": 13.606,
+      "end": 16.026,
+      "text": "Quello di destra ne sbaglia sei, con quattro foglie.",
+      "words": [
+        {
+          "text": "Quello",
+          "start": 13.606,
+          "end": 13.806
+        },
+        {
+          "text": "di",
+          "start": 13.826,
+          "end": 13.886
+        },
+        {
+          "text": "destra",
+          "start": 13.906,
+          "end": 14.186
+        },
+        {
+          "text": "ne",
+          "start": 14.246,
+          "end": 14.306
+        },
+        {
+          "text": "sbaglia",
+          "start": 14.346,
+          "end": 14.626
+        },
+        {
+          "text": "sei,",
+          "start": 14.726,
+          "end": 14.946
+        },
+        {
+          "text": "con",
+          "start": 15.306,
+          "end": 15.426
+        },
+        {
+          "text": "quattro",
+          "start": 15.466,
+          "end": 15.706
+        },
+        {
+          "text": "foglie.",
+          "start": 15.746,
+          "end": 16.026
+        }
+      ]
+    },
+    {
+      "start": 16.946,
+      "end": 18.046,
+      "text": "Con omega uguale a uno:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 16.946,
+          "end": 17.066
+        },
+        {
+          "text": "omega",
+          "start": 17.286,
+          "end": 17.546
+        },
+        {
+          "text": "uguale",
+          "start": 17.586,
+          "end": 17.786
+        },
+        {
+          "text": "a",
+          "start": 17.806,
+          "end": 17.846
+        },
+        {
+          "text": "uno:",
+          "start": 17.886,
+          "end": 18.046
+        }
+      ]
+    },
+    {
+      "start": 18.686,
+      "end": 20.126,
+      "text": "quattro più sette, undici.",
+      "words": [
+        {
+          "text": "quattro",
+          "start": 18.686,
+          "end": 18.986
+        },
+        {
+          "text": "più",
+          "start": 19.026,
+          "end": 19.106
+        },
+        {
+          "text": "sette,",
+          "start": 19.186,
+          "end": 19.486
+        },
+        {
+          "text": "undici.",
+          "start": 19.766,
+          "end": 20.126
+        }
+      ]
+    },
+    {
+      "start": 20.706,
+      "end": 22.027,
+      "text": "Sei più quattro, dieci.",
+      "words": [
+        {
+          "text": "Sei",
+          "start": 20.706,
+          "end": 20.847
+        },
+        {
+          "text": "più",
+          "start": 20.867,
+          "end": 20.967
+        },
+        {
+          "text": "quattro,",
+          "start": 21.027,
+          "end": 21.367
+        },
+        {
+          "text": "dieci.",
+          "start": 21.687,
+          "end": 22.027
+        }
+      ]
+    },
+    {
+      "start": 22.687,
+      "end": 25.907,
+      "text": "Vince il più piccolo, anche se sul training sbaglia di più.",
+      "words": [
+        {
+          "text": "Vince",
+          "start": 22.687,
+          "end": 22.987
+        },
+        {
+          "text": "il",
+          "start": 23.147,
+          "end": 23.227
+        },
+        {
+          "text": "più",
+          "start": 23.267,
+          "end": 23.387
+        },
+        {
+          "text": "piccolo,",
+          "start": 23.467,
+          "end": 23.847
+        },
+        {
+          "text": "anche",
+          "start": 24.387,
+          "end": 24.547
+        },
+        {
+          "text": "se",
+          "start": 24.607,
+          "end": 24.667
+        },
+        {
+          "text": "sul",
+          "start": 24.727,
+          "end": 24.847
+        },
+        {
+          "text": "training",
+          "start": 24.907,
+          "end": 25.267
+        },
+        {
+          "text": "sbaglia",
+          "start": 25.387,
+          "end": 25.667
+        },
+        {
+          "text": "di",
+          "start": 25.687,
+          "end": 25.747
+        },
+        {
+          "text": "più.",
+          "start": 25.807,
+          "end": 25.907
+        }
+      ]
+    },
+    {
+      "start": 27.047,
+      "end": 27.887,
+      "text": "Ho aggiunto una colonna.",
+      "words": [
+        {
+          "text": "Ho",
+          "start": 27.047,
+          "end": 27.107
+        },
+        {
+          "text": "aggiunto",
+          "start": 27.147,
+          "end": 27.387
+        },
+        {
+          "text": "una",
+          "start": 27.407,
+          "end": 27.487
+        },
+        {
+          "text": "colonna.",
+          "start": 27.527,
+          "end": 27.887
+        }
+      ]
+    },
+    {
+      "start": 28.567,
+      "end": 31.167,
+      "text": "Con omega a un mezzo, il verdetto si ribalta.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 28.567,
+          "end": 28.707
+        },
+        {
+          "text": "omega",
+          "start": 28.807,
+          "end": 29.087
+        },
+        {
+          "text": "a",
+          "start": 29.267,
+          "end": 29.307
+        },
+        {
+          "text": "un",
+          "start": 29.387,
+          "end": 29.467
+        },
+        {
+          "text": "mezzo,",
+          "start": 29.527,
+          "end": 29.947
+        },
+        {
+          "text": "il",
+          "start": 30.207,
+          "end": 30.287
+        },
+        {
+          "text": "verdetto",
+          "start": 30.327,
+          "end": 30.647
+        },
+        {
+          "text": "si",
+          "start": 30.687,
+          "end": 30.747
+        },
+        {
+          "text": "ribalta.",
+          "start": 30.787,
+          "end": 31.167
+        }
+      ]
+    },
+    {
+      "start": 32.027,
+      "end": 35.168,
+      "text": "Omega è il prezzo di una foglia, misurato in errori.",
+      "words": [
+        {
+          "text": "Omega",
+          "start": 32.027,
+          "end": 32.327
+        },
+        {
+          "text": "è",
+          "start": 32.547,
+          "end": 32.587
+        },
+        {
+          "text": "il",
+          "start": 32.647,
+          "end": 32.727
+        },
+        {
+          "text": "prezzo",
+          "start": 32.827,
+          "end": 33.207
+        },
+        {
+          "text": "di",
+          "start": 33.267,
+          "end": 33.327
+        },
+        {
+          "text": "una",
+          "start": 33.387,
+          "end": 33.507
+        },
+        {
+          "text": "foglia,",
+          "start": 33.587,
+          "end": 33.948
+        },
+        {
+          "text": "misurato",
+          "start": 34.308,
+          "end": 34.668
+        },
+        {
+          "text": "in",
+          "start": 34.708,
+          "end": 34.768
+        },
+        {
+          "text": "errori.",
+          "start": 34.808,
+          "end": 35.168
+        }
+      ]
+    },
+    {
+      "start": 36.268,
+      "end": 39.308,
+      "text": "Se nel testo dell'esercizio c'è scritto zero cinque per foglia,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 36.268,
+          "end": 36.348
+        },
+        {
+          "text": "nel",
+          "start": 36.468,
+          "end": 36.608
+        },
+        {
+          "text": "testo",
+          "start": 36.648,
+          "end": 36.868
+        },
+        {
+          "text": "dell'esercizio",
+          "start": 36.908,
+          "end": 37.448
+        },
+        {
+          "text": "c'è",
+          "start": 37.468,
+          "end": 37.568
+        },
+        {
+          "text": "scritto",
+          "start": 37.608,
+          "end": 37.928
+        },
+        {
+          "text": "zero",
+          "start": 38.168,
+          "end": 38.428
+        },
+        {
+          "text": "cinque",
+          "start": 38.488,
+          "end": 38.788
+        },
+        {
+          "text": "per",
+          "start": 38.808,
+          "end": 38.928
+        },
+        {
+          "text": "foglia,",
+          "start": 38.988,
+          "end": 39.308
+        }
+      ]
+    },
+    {
+      "start": 39.668,
+      "end": 39.988,
+      "text": "è questo.",
+      "words": [
+        {
+          "text": "è",
+          "start": 39.668,
+          "end": 39.708
+        },
+        {
+          "text": "questo.",
+          "start": 39.728,
+          "end": 39.988
+        }
+      ]
+    }
+  ]
+}

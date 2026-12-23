@@ -1,0 +1,393 @@
+{
+  "duration": 27.453,
+  "segments": [
+    {
+      "start": 0.951,
+      "end": 1.491,
+      "text": "Quattro righe.",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 0.951,
+          "end": 1.231
+        },
+        {
+          "text": "righe.",
+          "start": 1.291,
+          "end": 1.491
+        }
+      ]
+    },
+    {
+      "start": 1.991,
+      "end": 5.631,
+      "text": "Se le sai applicare sull'esempio con due neuroni, le sai applicare sempre.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 1.991,
+          "end": 2.051
+        },
+        {
+          "text": "le",
+          "start": 2.091,
+          "end": 2.151
+        },
+        {
+          "text": "sai",
+          "start": 2.191,
+          "end": 2.331
+        },
+        {
+          "text": "applicare",
+          "start": 2.371,
+          "end": 2.711
+        },
+        {
+          "text": "sull'esempio",
+          "start": 2.751,
+          "end": 3.211
+        },
+        {
+          "text": "con",
+          "start": 3.251,
+          "end": 3.391
+        },
+        {
+          "text": "due",
+          "start": 3.491,
+          "end": 3.671
+        },
+        {
+          "text": "neuroni,",
+          "start": 3.731,
+          "end": 4.171
+        },
+        {
+          "text": "le",
+          "start": 4.351,
+          "end": 4.411
+        },
+        {
+          "text": "sai",
+          "start": 4.451,
+          "end": 4.571
+        },
+        {
+          "text": "applicare",
+          "start": 4.631,
+          "end": 5.031
+        },
+        {
+          "text": "sempre.",
+          "start": 5.251,
+          "end": 5.631
+        }
+      ]
+    },
+    {
+      "start": 6.571,
+      "end": 9.031,
+      "text": "Rifallo a mano almeno una volta, con altri numeri:",
+      "words": [
+        {
+          "text": "Rifallo",
+          "start": 6.571,
+          "end": 6.891
+        },
+        {
+          "text": "a",
+          "start": 6.911,
+          "end": 6.951
+        },
+        {
+          "text": "mano",
+          "start": 6.991,
+          "end": 7.151
+        },
+        {
+          "text": "almeno",
+          "start": 7.211,
+          "end": 7.531
+        },
+        {
+          "text": "una",
+          "start": 7.591,
+          "end": 7.711
+        },
+        {
+          "text": "volta,",
+          "start": 7.751,
+          "end": 8.091
+        },
+        {
+          "text": "con",
+          "start": 8.311,
+          "end": 8.431
+        },
+        {
+          "text": "altri",
+          "start": 8.471,
+          "end": 8.691
+        },
+        {
+          "text": "numeri:",
+          "start": 8.751,
+          "end": 9.031
+        }
+      ]
+    },
+    {
+      "start": 9.612,
+      "end": 11.432,
+      "text": "nel laboratorio puoi controllarti a ogni passo.",
+      "words": [
+        {
+          "text": "nel",
+          "start": 9.612,
+          "end": 9.712
+        },
+        {
+          "text": "laboratorio",
+          "start": 9.752,
+          "end": 10.192
+        },
+        {
+          "text": "puoi",
+          "start": 10.232,
+          "end": 10.352
+        },
+        {
+          "text": "controllarti",
+          "start": 10.392,
+          "end": 10.872
+        },
+        {
+          "text": "a",
+          "start": 10.892,
+          "end": 10.932
+        },
+        {
+          "text": "ogni",
+          "start": 10.952,
+          "end": 11.112
+        },
+        {
+          "text": "passo.",
+          "start": 11.152,
+          "end": 11.432
+        }
+      ]
+    },
+    {
+      "start": 12.672,
+      "end": 15.072,
+      "text": "Alberi, regole, vicini, reti.",
+      "words": [
+        {
+          "text": "Alberi,",
+          "start": 12.672,
+          "end": 13.012
+        },
+        {
+          "text": "regole,",
+          "start": 13.312,
+          "end": 13.692
+        },
+        {
+          "text": "vicini,",
+          "start": 13.972,
+          "end": 14.452
+        },
+        {
+          "text": "reti.",
+          "start": 14.772,
+          "end": 15.072
+        }
+      ]
+    },
+    {
+      "start": 15.652,
+      "end": 17.752,
+      "text": "Tutti cercano di sbagliare il meno possibile.",
+      "words": [
+        {
+          "text": "Tutti",
+          "start": 15.652,
+          "end": 15.992
+        },
+        {
+          "text": "cercano",
+          "start": 16.052,
+          "end": 16.392
+        },
+        {
+          "text": "di",
+          "start": 16.432,
+          "end": 16.492
+        },
+        {
+          "text": "sbagliare",
+          "start": 16.532,
+          "end": 16.892
+        },
+        {
+          "text": "il",
+          "start": 16.932,
+          "end": 16.972
+        },
+        {
+          "text": "meno",
+          "start": 17.012,
+          "end": 17.172
+        },
+        {
+          "text": "possibile.",
+          "start": 17.212,
+          "end": 17.752
+        }
+      ]
+    },
+    {
+      "start": 18.472,
+      "end": 22.453,
+      "text": "Ma se le frodi sono una su mille, il modo più facile per sbagliare poco",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 18.472,
+          "end": 18.532
+        },
+        {
+          "text": "se",
+          "start": 18.672,
+          "end": 18.752
+        },
+        {
+          "text": "le",
+          "start": 18.792,
+          "end": 18.832
+        },
+        {
+          "text": "frodi",
+          "start": 18.872,
+          "end": 19.092
+        },
+        {
+          "text": "sono",
+          "start": 19.152,
+          "end": 19.332
+        },
+        {
+          "text": "una",
+          "start": 19.532,
+          "end": 19.692
+        },
+        {
+          "text": "su",
+          "start": 19.772,
+          "end": 19.852
+        },
+        {
+          "text": "mille,",
+          "start": 19.972,
+          "end": 20.332
+        },
+        {
+          "text": "il",
+          "start": 20.832,
+          "end": 20.912
+        },
+        {
+          "text": "modo",
+          "start": 20.952,
+          "end": 21.113
+        },
+        {
+          "text": "più",
+          "start": 21.133,
+          "end": 21.233
+        },
+        {
+          "text": "facile",
+          "start": 21.273,
+          "end": 21.593
+        },
+        {
+          "text": "per",
+          "start": 21.633,
+          "end": 21.733
+        },
+        {
+          "text": "sbagliare",
+          "start": 21.773,
+          "end": 22.153
+        },
+        {
+          "text": "poco",
+          "start": 22.193,
+          "end": 22.453
+        }
+      ]
+    },
+    {
+      "start": 22.733,
+      "end": 23.933,
+      "text": "è non trovarne nessuna.",
+      "words": [
+        {
+          "text": "è",
+          "start": 22.733,
+          "end": 22.773
+        },
+        {
+          "text": "non",
+          "start": 22.893,
+          "end": 23.013
+        },
+        {
+          "text": "trovarne",
+          "start": 23.053,
+          "end": 23.453
+        },
+        {
+          "text": "nessuna.",
+          "start": 23.513,
+          "end": 23.933
+        }
+      ]
+    },
+    {
+      "start": 24.773,
+      "end": 26.953,
+      "text": "Prossima lezione: le classi sbilanciate.",
+      "words": [
+        {
+          "text": "Prossima",
+          "start": 24.773,
+          "end": 25.113
+        },
+        {
+          "text": "lezione:",
+          "start": 25.133,
+          "end": 25.533
+        },
+        {
+          "text": "le",
+          "start": 26.033,
+          "end": 26.093
+        },
+        {
+          "text": "classi",
+          "start": 26.113,
+          "end": 26.393
+        },
+        {
+          "text": "sbilanciate.",
+          "start": 26.433,
+          "end": 26.953
+        }
+      ]
+    }
+  ]
+}

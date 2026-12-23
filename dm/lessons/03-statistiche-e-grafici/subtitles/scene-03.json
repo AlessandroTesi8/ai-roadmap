@@ -1,0 +1,727 @@
+{
+  "duration": 51.565,
+  "segments": [
+    {
+      "start": 0.242,
+      "end": 6.002,
+      "text": "L'istogramma taglia l'asse in intervalli, e per ognuno disegna una barra alta quanti valori ci",
+      "words": [
+        {
+          "text": "L'istogramma",
+          "start": 0.242,
+          "end": 0.902
+        },
+        {
+          "text": "taglia",
+          "start": 1.222,
+          "end": 1.482
+        },
+        {
+          "text": "l'asse",
+          "start": 1.542,
+          "end": 1.842
+        },
+        {
+          "text": "in",
+          "start": 1.902,
+          "end": 1.982
+        },
+        {
+          "text": "intervalli,",
+          "start": 2.022,
+          "end": 2.662
+        },
+        {
+          "text": "e",
+          "start": 3.082,
+          "end": 3.122
+        },
+        {
+          "text": "per",
+          "start": 3.242,
+          "end": 3.382
+        },
+        {
+          "text": "ognuno",
+          "start": 3.422,
+          "end": 3.802
+        },
+        {
+          "text": "disegna",
+          "start": 3.862,
+          "end": 4.222
+        },
+        {
+          "text": "una",
+          "start": 4.242,
+          "end": 4.342
+        },
+        {
+          "text": "barra",
+          "start": 4.422,
+          "end": 4.662
+        },
+        {
+          "text": "alta",
+          "start": 4.762,
+          "end": 5.042
+        },
+        {
+          "text": "quanti",
+          "start": 5.222,
+          "end": 5.542
+        },
+        {
+          "text": "valori",
+          "start": 5.582,
+          "end": 5.882
+        },
+        {
+          "text": "ci",
+          "start": 5.922,
+          "end": 6.002
+        }
+      ]
+    },
+    {
+      "start": 6.062,
+      "end": 6.422,
+      "text": "cadono.",
+      "words": [
+        {
+          "text": "cadono.",
+          "start": 6.062,
+          "end": 6.422
+        }
+      ]
+    },
+    {
+      "start": 7.282,
+      "end": 10.022,
+      "text": "Sembra innocente, ma una scelta cambia tutto:",
+      "words": [
+        {
+          "text": "Sembra",
+          "start": 7.282,
+          "end": 7.502
+        },
+        {
+          "text": "innocente,",
+          "start": 7.522,
+          "end": 8.102
+        },
+        {
+          "text": "ma",
+          "start": 8.542,
+          "end": 8.602
+        },
+        {
+          "text": "una",
+          "start": 8.682,
+          "end": 8.822
+        },
+        {
+          "text": "scelta",
+          "start": 8.862,
+          "end": 9.222
+        },
+        {
+          "text": "cambia",
+          "start": 9.302,
+          "end": 9.642
+        },
+        {
+          "text": "tutto:",
+          "start": 9.682,
+          "end": 10.022
+        }
+      ]
+    },
+    {
+      "start": 10.742,
+      "end": 11.942,
+      "text": "quanti intervalli?",
+      "words": [
+        {
+          "text": "quanti",
+          "start": 10.742,
+          "end": 11.202
+        },
+        {
+          "text": "intervalli?",
+          "start": 11.282,
+          "end": 11.942
+        }
+      ]
+    },
+    {
+      "start": 12.743,
+      "end": 17.103,
+      "text": "Con cinque barre, una distribuzione a due gobbe sembra una collina sola.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 12.743,
+          "end": 12.903
+        },
+        {
+          "text": "cinque",
+          "start": 12.983,
+          "end": 13.283
+        },
+        {
+          "text": "barre,",
+          "start": 13.323,
+          "end": 13.663
+        },
+        {
+          "text": "una",
+          "start": 14.043,
+          "end": 14.163
+        },
+        {
+          "text": "distribuzione",
+          "start": 14.203,
+          "end": 14.843
+        },
+        {
+          "text": "a",
+          "start": 14.903,
+          "end": 14.943
+        },
+        {
+          "text": "due",
+          "start": 14.983,
+          "end": 15.123
+        },
+        {
+          "text": "gobbe",
+          "start": 15.163,
+          "end": 15.483
+        },
+        {
+          "text": "sembra",
+          "start": 15.563,
+          "end": 15.843
+        },
+        {
+          "text": "una",
+          "start": 16.223,
+          "end": 16.363
+        },
+        {
+          "text": "collina",
+          "start": 16.423,
+          "end": 16.783
+        },
+        {
+          "text": "sola.",
+          "start": 16.843,
+          "end": 17.103
+        }
+      ]
+    },
+    {
+      "start": 17.743,
+      "end": 19.743,
+      "text": "Con duecento, diventa un pettine.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 17.743,
+          "end": 17.883
+        },
+        {
+          "text": "duecento,",
+          "start": 17.943,
+          "end": 18.523
+        },
+        {
+          "text": "diventa",
+          "start": 18.863,
+          "end": 19.203
+        },
+        {
+          "text": "un",
+          "start": 19.243,
+          "end": 19.303
+        },
+        {
+          "text": "pettine.",
+          "start": 19.343,
+          "end": 19.743
+        }
+      ]
+    },
+    {
+      "start": 20.663,
+      "end": 23.923,
+      "text": "La struttura c'è, ma non la vedi in nessuno dei due casi.",
+      "words": [
+        {
+          "text": "La",
+          "start": 20.663,
+          "end": 20.743
+        },
+        {
+          "text": "struttura",
+          "start": 20.783,
+          "end": 21.203
+        },
+        {
+          "text": "c'è,",
+          "start": 21.263,
+          "end": 21.403
+        },
+        {
+          "text": "ma",
+          "start": 21.823,
+          "end": 21.903
+        },
+        {
+          "text": "non",
+          "start": 21.983,
+          "end": 22.123
+        },
+        {
+          "text": "la",
+          "start": 22.183,
+          "end": 22.263
+        },
+        {
+          "text": "vedi",
+          "start": 22.303,
+          "end": 22.563
+        },
+        {
+          "text": "in",
+          "start": 22.743,
+          "end": 22.823
+        },
+        {
+          "text": "nessuno",
+          "start": 22.883,
+          "end": 23.343
+        },
+        {
+          "text": "dei",
+          "start": 23.383,
+          "end": 23.483
+        },
+        {
+          "text": "due",
+          "start": 23.503,
+          "end": 23.603
+        },
+        {
+          "text": "casi.",
+          "start": 23.643,
+          "end": 23.923
+        }
+      ]
+    },
+    {
+      "start": 24.943,
+      "end": 27.803,
+      "text": "La regola di Sturges dà un punto di partenza:",
+      "words": [
+        {
+          "text": "La",
+          "start": 24.943,
+          "end": 25.003
+        },
+        {
+          "text": "regola",
+          "start": 25.043,
+          "end": 25.283
+        },
+        {
+          "text": "di",
+          "start": 25.323,
+          "end": 25.383
+        },
+        {
+          "text": "Sturges",
+          "start": 25.443,
+          "end": 26.083
+        },
+        {
+          "text": "dà",
+          "start": 26.623,
+          "end": 26.703
+        },
+        {
+          "text": "un",
+          "start": 26.763,
+          "end": 26.823
+        },
+        {
+          "text": "punto",
+          "start": 26.883,
+          "end": 27.123
+        },
+        {
+          "text": "di",
+          "start": 27.163,
+          "end": 27.223
+        },
+        {
+          "text": "partenza:",
+          "start": 27.263,
+          "end": 27.803
+        }
+      ]
+    },
+    {
+      "start": 28.324,
+      "end": 29.884,
+      "text": "logaritmo in base due di n,",
+      "words": [
+        {
+          "text": "logaritmo",
+          "start": 28.324,
+          "end": 28.844
+        },
+        {
+          "text": "in",
+          "start": 28.904,
+          "end": 28.964
+        },
+        {
+          "text": "base",
+          "start": 29.004,
+          "end": 29.224
+        },
+        {
+          "text": "due",
+          "start": 29.304,
+          "end": 29.464
+        },
+        {
+          "text": "di",
+          "start": 29.544,
+          "end": 29.624
+        },
+        {
+          "text": "n,",
+          "start": 29.844,
+          "end": 29.884
+        }
+      ]
+    },
+    {
+      "start": 30.564,
+      "end": 32.204,
+      "text": "più uno, arrotondato in su.",
+      "words": [
+        {
+          "text": "più",
+          "start": 30.564,
+          "end": 30.684
+        },
+        {
+          "text": "uno,",
+          "start": 30.804,
+          "end": 31.004
+        },
+        {
+          "text": "arrotondato",
+          "start": 31.444,
+          "end": 31.924
+        },
+        {
+          "text": "in",
+          "start": 31.964,
+          "end": 32.044
+        },
+        {
+          "text": "su.",
+          "start": 32.104,
+          "end": 32.204
+        }
+      ]
+    },
+    {
+      "start": 33.004,
+      "end": 35.744,
+      "text": "Con centocinquanta fiori sono nove intervalli.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 33.004,
+          "end": 33.124
+        },
+        {
+          "text": "centocinquanta",
+          "start": 33.184,
+          "end": 33.884
+        },
+        {
+          "text": "fiori",
+          "start": 33.944,
+          "end": 34.284
+        },
+        {
+          "text": "sono",
+          "start": 34.644,
+          "end": 34.804
+        },
+        {
+          "text": "nove",
+          "start": 34.884,
+          "end": 35.104
+        },
+        {
+          "text": "intervalli.",
+          "start": 35.144,
+          "end": 35.744
+        }
+      ]
+    },
+    {
+      "start": 36.344,
+      "end": 39.684,
+      "text": "Va bene per dati quasi normali, e non troppo numerosi.",
+      "words": [
+        {
+          "text": "Va",
+          "start": 36.344,
+          "end": 36.404
+        },
+        {
+          "text": "bene",
+          "start": 36.444,
+          "end": 36.604
+        },
+        {
+          "text": "per",
+          "start": 36.644,
+          "end": 36.764
+        },
+        {
+          "text": "dati",
+          "start": 36.804,
+          "end": 37.024
+        },
+        {
+          "text": "quasi",
+          "start": 37.264,
+          "end": 37.644
+        },
+        {
+          "text": "normali,",
+          "start": 37.724,
+          "end": 38.244
+        },
+        {
+          "text": "e",
+          "start": 38.564,
+          "end": 38.604
+        },
+        {
+          "text": "non",
+          "start": 38.704,
+          "end": 38.844
+        },
+        {
+          "text": "troppo",
+          "start": 38.904,
+          "end": 39.184
+        },
+        {
+          "text": "numerosi.",
+          "start": 39.224,
+          "end": 39.684
+        }
+      ]
+    },
+    {
+      "start": 40.564,
+      "end": 45.045,
+      "text": "La regola di Scott sceglie invece la larghezza, e tiene conto anche di quanto i",
+      "words": [
+        {
+          "text": "La",
+          "start": 40.564,
+          "end": 40.624
+        },
+        {
+          "text": "regola",
+          "start": 40.664,
+          "end": 40.904
+        },
+        {
+          "text": "di",
+          "start": 40.944,
+          "end": 41.004
+        },
+        {
+          "text": "Scott",
+          "start": 41.064,
+          "end": 41.424
+        },
+        {
+          "text": "sceglie",
+          "start": 41.744,
+          "end": 42.004
+        },
+        {
+          "text": "invece",
+          "start": 42.044,
+          "end": 42.324
+        },
+        {
+          "text": "la",
+          "start": 42.384,
+          "end": 42.444
+        },
+        {
+          "text": "larghezza,",
+          "start": 42.484,
+          "end": 43.004
+        },
+        {
+          "text": "e",
+          "start": 43.545,
+          "end": 43.585
+        },
+        {
+          "text": "tiene",
+          "start": 43.605,
+          "end": 43.785
+        },
+        {
+          "text": "conto",
+          "start": 43.825,
+          "end": 44.065
+        },
+        {
+          "text": "anche",
+          "start": 44.245,
+          "end": 44.505
+        },
+        {
+          "text": "di",
+          "start": 44.545,
+          "end": 44.605
+        },
+        {
+          "text": "quanto",
+          "start": 44.645,
+          "end": 44.965
+        },
+        {
+          "text": "i",
+          "start": 45.005,
+          "end": 45.045
+        }
+      ]
+    },
+    {
+      "start": 45.065,
+      "end": 46.025,
+      "text": "dati sono sparsi.",
+      "words": [
+        {
+          "text": "dati",
+          "start": 45.065,
+          "end": 45.265
+        },
+        {
+          "text": "sono",
+          "start": 45.305,
+          "end": 45.465
+        },
+        {
+          "text": "sparsi.",
+          "start": 45.525,
+          "end": 46.025
+        }
+      ]
+    },
+    {
+      "start": 46.765,
+      "end": 48.305,
+      "text": "Il consiglio pratico è più semplice:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 46.765,
+          "end": 46.845
+        },
+        {
+          "text": "consiglio",
+          "start": 46.865,
+          "end": 47.205
+        },
+        {
+          "text": "pratico",
+          "start": 47.225,
+          "end": 47.525
+        },
+        {
+          "text": "è",
+          "start": 47.565,
+          "end": 47.605
+        },
+        {
+          "text": "più",
+          "start": 47.625,
+          "end": 47.705
+        },
+        {
+          "text": "semplice:",
+          "start": 47.825,
+          "end": 48.305
+        }
+      ]
+    },
+    {
+      "start": 48.865,
+      "end": 51.065,
+      "text": "provane tre, e guarda se la storia cambia.",
+      "words": [
+        {
+          "text": "provane",
+          "start": 48.865,
+          "end": 49.185
+        },
+        {
+          "text": "tre,",
+          "start": 49.245,
+          "end": 49.405
+        },
+        {
+          "text": "e",
+          "start": 49.905,
+          "end": 49.945
+        },
+        {
+          "text": "guarda",
+          "start": 50.005,
+          "end": 50.245
+        },
+        {
+          "text": "se",
+          "start": 50.305,
+          "end": 50.365
+        },
+        {
+          "text": "la",
+          "start": 50.405,
+          "end": 50.465
+        },
+        {
+          "text": "storia",
+          "start": 50.485,
+          "end": 50.725
+        },
+        {
+          "text": "cambia.",
+          "start": 50.765,
+          "end": 51.065
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,700 @@
+{
+  "duration": 55.355,
+  "segments": [
+    {
+      "start": 0.487,
+      "end": 1.968,
+      "text": "Il viaggio ha sei tappe.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.487,
+          "end": 0.567
+        },
+        {
+          "text": "viaggio",
+          "start": 0.587,
+          "end": 0.927
+        },
+        {
+          "text": "ha",
+          "start": 1.108,
+          "end": 1.168
+        },
+        {
+          "text": "sei",
+          "start": 1.367,
+          "end": 1.547
+        },
+        {
+          "text": "tappe.",
+          "start": 1.627,
+          "end": 1.968
+        }
+      ]
+    },
+    {
+      "start": 2.688,
+      "end": 4.508,
+      "text": "Prima impariamo a conoscere i dati.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 2.688,
+          "end": 2.927
+        },
+        {
+          "text": "impariamo",
+          "start": 3.168,
+          "end": 3.587
+        },
+        {
+          "text": "a",
+          "start": 3.627,
+          "end": 3.668
+        },
+        {
+          "text": "conoscere",
+          "start": 3.707,
+          "end": 4.127
+        },
+        {
+          "text": "i",
+          "start": 4.168,
+          "end": 4.208
+        },
+        {
+          "text": "dati.",
+          "start": 4.207,
+          "end": 4.508
+        }
+      ]
+    },
+    {
+      "start": 5.148,
+      "end": 8.788,
+      "text": "Poi a raggrupparli, a trovare cosa compare insieme,",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 5.148,
+          "end": 5.368
+        },
+        {
+          "text": "a",
+          "start": 5.648,
+          "end": 5.689
+        },
+        {
+          "text": "raggrupparli,",
+          "start": 5.769,
+          "end": 6.489
+        },
+        {
+          "text": "a",
+          "start": 6.968,
+          "end": 7.008
+        },
+        {
+          "text": "trovare",
+          "start": 7.069,
+          "end": 7.388
+        },
+        {
+          "text": "cosa",
+          "start": 7.508,
+          "end": 7.828
+        },
+        {
+          "text": "compare",
+          "start": 7.868,
+          "end": 8.248
+        },
+        {
+          "text": "insieme,",
+          "start": 8.328,
+          "end": 8.788
+        }
+      ]
+    },
+    {
+      "start": 9.388,
+      "end": 12.168,
+      "text": "a lavorare con serie temporali, reti e testi.",
+      "words": [
+        {
+          "text": "a",
+          "start": 9.388,
+          "end": 9.428
+        },
+        {
+          "text": "lavorare",
+          "start": 9.468,
+          "end": 9.808
+        },
+        {
+          "text": "con",
+          "start": 9.868,
+          "end": 10.028
+        },
+        {
+          "text": "serie",
+          "start": 10.108,
+          "end": 10.328
+        },
+        {
+          "text": "temporali,",
+          "start": 10.368,
+          "end": 10.909
+        },
+        {
+          "text": "reti",
+          "start": 11.209,
+          "end": 11.468
+        },
+        {
+          "text": "e",
+          "start": 11.709,
+          "end": 11.749
+        },
+        {
+          "text": "testi.",
+          "start": 11.828,
+          "end": 12.168
+        }
+      ]
+    },
+    {
+      "start": 12.909,
+      "end": 14.269,
+      "text": "Poi la classificazione.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 12.909,
+          "end": 13.09
+        },
+        {
+          "text": "la",
+          "start": 13.29,
+          "end": 13.349
+        },
+        {
+          "text": "classificazione.",
+          "start": 13.409,
+          "end": 14.269
+        }
+      ]
+    },
+    {
+      "start": 14.809,
+      "end": 18.889,
+      "text": "E infine la parte più attuale: anomalie, privacy, spiegabilità.",
+      "words": [
+        {
+          "text": "E",
+          "start": 14.809,
+          "end": 14.85
+        },
+        {
+          "text": "infine",
+          "start": 14.909,
+          "end": 15.23
+        },
+        {
+          "text": "la",
+          "start": 15.269,
+          "end": 15.329
+        },
+        {
+          "text": "parte",
+          "start": 15.37,
+          "end": 15.609
+        },
+        {
+          "text": "più",
+          "start": 15.669,
+          "end": 15.749
+        },
+        {
+          "text": "attuale:",
+          "start": 15.79,
+          "end": 16.249
+        },
+        {
+          "text": "anomalie,",
+          "start": 16.669,
+          "end": 17.209
+        },
+        {
+          "text": "privacy,",
+          "start": 17.51,
+          "end": 18.049
+        },
+        {
+          "text": "spiegabilità.",
+          "start": 18.29,
+          "end": 18.889
+        }
+      ]
+    },
+    {
+      "start": 20.09,
+      "end": 21.23,
+      "text": "L'esame ha due strade.",
+      "words": [
+        {
+          "text": "L'esame",
+          "start": 20.09,
+          "end": 20.43
+        },
+        {
+          "text": "ha",
+          "start": 20.65,
+          "end": 20.691
+        },
+        {
+          "text": "due",
+          "start": 20.77,
+          "end": 20.891
+        },
+        {
+          "text": "strade.",
+          "start": 20.91,
+          "end": 21.23
+        }
+      ]
+    },
+    {
+      "start": 21.93,
+      "end": 25.77,
+      "text": "Con il progetto, lo discuti all'orale, insieme a domande sul programma.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 21.93,
+          "end": 22.05
+        },
+        {
+          "text": "il",
+          "start": 22.09,
+          "end": 22.171
+        },
+        {
+          "text": "progetto,",
+          "start": 22.21,
+          "end": 22.71
+        },
+        {
+          "text": "lo",
+          "start": 23.031,
+          "end": 23.111
+        },
+        {
+          "text": "discuti",
+          "start": 23.15,
+          "end": 23.531
+        },
+        {
+          "text": "all'orale,",
+          "start": 23.57,
+          "end": 24.01
+        },
+        {
+          "text": "insieme",
+          "start": 24.35,
+          "end": 24.65
+        },
+        {
+          "text": "a",
+          "start": 24.71,
+          "end": 24.751
+        },
+        {
+          "text": "domande",
+          "start": 24.79,
+          "end": 25.13
+        },
+        {
+          "text": "sul",
+          "start": 25.171,
+          "end": 25.29
+        },
+        {
+          "text": "programma.",
+          "start": 25.331,
+          "end": 25.77
+        }
+      ]
+    },
+    {
+      "start": 26.43,
+      "end": 30.091,
+      "text": "Senza, fai uno scritto con teoria ed esercizi, e poi l'orale.",
+      "words": [
+        {
+          "text": "Senza,",
+          "start": 26.43,
+          "end": 26.811
+        },
+        {
+          "text": "fai",
+          "start": 27.111,
+          "end": 27.27
+        },
+        {
+          "text": "uno",
+          "start": 27.311,
+          "end": 27.43
+        },
+        {
+          "text": "scritto",
+          "start": 27.471,
+          "end": 27.832
+        },
+        {
+          "text": "con",
+          "start": 27.871,
+          "end": 28.031
+        },
+        {
+          "text": "teoria",
+          "start": 28.091,
+          "end": 28.392
+        },
+        {
+          "text": "ed",
+          "start": 28.452,
+          "end": 28.512
+        },
+        {
+          "text": "esercizi,",
+          "start": 28.571,
+          "end": 29.151
+        },
+        {
+          "text": "e",
+          "start": 29.512,
+          "end": 29.552
+        },
+        {
+          "text": "poi",
+          "start": 29.612,
+          "end": 29.732
+        },
+        {
+          "text": "l'orale.",
+          "start": 29.772,
+          "end": 30.091
+        }
+      ]
+    },
+    {
+      "start": 30.791,
+      "end": 33.492,
+      "text": "In tutti e due i casi le simulazioni a mano contano:",
+      "words": [
+        {
+          "text": "In",
+          "start": 30.791,
+          "end": 30.851
+        },
+        {
+          "text": "tutti",
+          "start": 30.892,
+          "end": 31.091
+        },
+        {
+          "text": "e",
+          "start": 31.091,
+          "end": 31.131
+        },
+        {
+          "text": "due",
+          "start": 31.151,
+          "end": 31.251
+        },
+        {
+          "text": "i",
+          "start": 31.272,
+          "end": 31.311999999999998
+        },
+        {
+          "text": "casi",
+          "start": 31.332,
+          "end": 31.631
+        },
+        {
+          "text": "le",
+          "start": 31.811,
+          "end": 31.892
+        },
+        {
+          "text": "simulazioni",
+          "start": 31.931,
+          "end": 32.471
+        },
+        {
+          "text": "a",
+          "start": 32.531,
+          "end": 32.571
+        },
+        {
+          "text": "mano",
+          "start": 32.651,
+          "end": 32.871
+        },
+        {
+          "text": "contano:",
+          "start": 33.012,
+          "end": 33.492
+        }
+      ]
+    },
+    {
+      "start": 34.012,
+      "end": 37.452,
+      "text": "k-means, Apriori, alberi, DTW.",
+      "words": [
+        {
+          "text": "k-means,",
+          "start": 34.012,
+          "end": 34.612
+        },
+        {
+          "text": "Apriori,",
+          "start": 35.071,
+          "end": 35.632
+        },
+        {
+          "text": "alberi,",
+          "start": 36.113,
+          "end": 36.493
+        },
+        {
+          "text": "DTW.",
+          "start": 36.833,
+          "end": 37.452
+        }
+      ]
+    },
+    {
+      "start": 38.312,
+      "end": 41.672,
+      "text": "Qui le troverai tutte, con esercizi infiniti nel ripasso.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 38.312,
+          "end": 38.412
+        },
+        {
+          "text": "le",
+          "start": 38.593,
+          "end": 38.672
+        },
+        {
+          "text": "troverai",
+          "start": 38.713,
+          "end": 39.032
+        },
+        {
+          "text": "tutte,",
+          "start": 39.072,
+          "end": 39.373
+        },
+        {
+          "text": "con",
+          "start": 39.672,
+          "end": 39.792
+        },
+        {
+          "text": "esercizi",
+          "start": 39.812,
+          "end": 40.312
+        },
+        {
+          "text": "infiniti",
+          "start": 40.512,
+          "end": 41.053
+        },
+        {
+          "text": "nel",
+          "start": 41.093,
+          "end": 41.213
+        },
+        {
+          "text": "ripasso.",
+          "start": 41.252,
+          "end": 41.672
+        }
+      ]
+    },
+    {
+      "start": 43.032,
+      "end": 44.913,
+      "text": "Da questa lezione porta via tre frasi:",
+      "words": [
+        {
+          "text": "Da",
+          "start": 43.032,
+          "end": 43.093
+        },
+        {
+          "text": "questa",
+          "start": 43.132,
+          "end": 43.333
+        },
+        {
+          "text": "lezione",
+          "start": 43.374,
+          "end": 43.694
+        },
+        {
+          "text": "porta",
+          "start": 43.853,
+          "end": 44.073
+        },
+        {
+          "text": "via",
+          "start": 44.113,
+          "end": 44.254
+        },
+        {
+          "text": "tre",
+          "start": 44.374,
+          "end": 44.513
+        },
+        {
+          "text": "frasi:",
+          "start": 44.573,
+          "end": 44.913
+        }
+      ]
+    },
+    {
+      "start": 45.613,
+      "end": 51.135,
+      "text": "cosa cerchiamo, il processo, e la differenza fra prevedere e descrivere.",
+      "words": [
+        {
+          "text": "cosa",
+          "start": 45.613,
+          "end": 45.853
+        },
+        {
+          "text": "cerchiamo,",
+          "start": 45.893,
+          "end": 46.374
+        },
+        {
+          "text": "il",
+          "start": 46.934,
+          "end": 47.034
+        },
+        {
+          "text": "processo,",
+          "start": 47.113,
+          "end": 47.733
+        },
+        {
+          "text": "e",
+          "start": 48.273,
+          "end": 48.313
+        },
+        {
+          "text": "la",
+          "start": 48.453,
+          "end": 48.534
+        },
+        {
+          "text": "differenza",
+          "start": 48.594,
+          "end": 49.133
+        },
+        {
+          "text": "fra",
+          "start": 49.194,
+          "end": 49.314
+        },
+        {
+          "text": "prevedere",
+          "start": 49.474,
+          "end": 50.173
+        },
+        {
+          "text": "e",
+          "start": 50.513,
+          "end": 50.553
+        },
+        {
+          "text": "descrivere.",
+          "start": 50.633,
+          "end": 51.135
+        }
+      ]
+    },
+    {
+      "start": 52.035,
+      "end": 54.855,
+      "text": "E adesso apriamo una tabella, e guardiamo che cosa c'è dentro.",
+      "words": [
+        {
+          "text": "E",
+          "start": 52.035,
+          "end": 52.075
+        },
+        {
+          "text": "adesso",
+          "start": 52.095,
+          "end": 52.355
+        },
+        {
+          "text": "apriamo",
+          "start": 52.535,
+          "end": 52.794
+        },
+        {
+          "text": "una",
+          "start": 52.834,
+          "end": 52.934
+        },
+        {
+          "text": "tabella,",
+          "start": 52.954,
+          "end": 53.294
+        },
+        {
+          "text": "e",
+          "start": 53.635,
+          "end": 53.675
+        },
+        {
+          "text": "guardiamo",
+          "start": 53.695,
+          "end": 54.054
+        },
+        {
+          "text": "che",
+          "start": 54.095,
+          "end": 54.174
+        },
+        {
+          "text": "cosa",
+          "start": 54.234,
+          "end": 54.394
+        },
+        {
+          "text": "c'è",
+          "start": 54.434,
+          "end": 54.535
+        },
+        {
+          "text": "dentro.",
+          "start": 54.575,
+          "end": 54.855
+        }
+      ]
+    }
+  ]
+}

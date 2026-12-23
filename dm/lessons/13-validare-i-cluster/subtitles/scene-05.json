@@ -1,0 +1,621 @@
+{
+  "duration": 45.011,
+  "segments": [
+    {
+      "start": 0.328,
+      "end": 4.029,
+      "text": "A volte le classi vere le conosci, e vuoi sapere se il clustering le ritrova.",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.328,
+          "end": 0.368
+        },
+        {
+          "text": "volte",
+          "start": 0.389,
+          "end": 0.609
+        },
+        {
+          "text": "le",
+          "start": 0.649,
+          "end": 0.709
+        },
+        {
+          "text": "classi",
+          "start": 0.729,
+          "end": 0.989
+        },
+        {
+          "text": "vere",
+          "start": 1.049,
+          "end": 1.209
+        },
+        {
+          "text": "le",
+          "start": 1.329,
+          "end": 1.389
+        },
+        {
+          "text": "conosci,",
+          "start": 1.429,
+          "end": 1.829
+        },
+        {
+          "text": "e",
+          "start": 2.209,
+          "end": 2.249
+        },
+        {
+          "text": "vuoi",
+          "start": 2.289,
+          "end": 2.429
+        },
+        {
+          "text": "sapere",
+          "start": 2.469,
+          "end": 2.729
+        },
+        {
+          "text": "se",
+          "start": 2.809,
+          "end": 2.869
+        },
+        {
+          "text": "il",
+          "start": 2.929,
+          "end": 3.009
+        },
+        {
+          "text": "clustering",
+          "start": 3.069,
+          "end": 3.569
+        },
+        {
+          "text": "le",
+          "start": 3.609,
+          "end": 3.649
+        },
+        {
+          "text": "ritrova.",
+          "start": 3.689,
+          "end": 4.029
+        }
+      ]
+    },
+    {
+      "start": 4.849,
+      "end": 8.989,
+      "text": "La purezza chiede: in questo cluster, quanto pesa la classe più numerosa?",
+      "words": [
+        {
+          "text": "La",
+          "start": 4.849,
+          "end": 4.909
+        },
+        {
+          "text": "purezza",
+          "start": 4.949,
+          "end": 5.309
+        },
+        {
+          "text": "chiede:",
+          "start": 5.369,
+          "end": 5.669
+        },
+        {
+          "text": "in",
+          "start": 6.249,
+          "end": 6.329
+        },
+        {
+          "text": "questo",
+          "start": 6.349,
+          "end": 6.569
+        },
+        {
+          "text": "cluster,",
+          "start": 6.609,
+          "end": 6.989
+        },
+        {
+          "text": "quanto",
+          "start": 7.189,
+          "end": 7.589
+        },
+        {
+          "text": "pesa",
+          "start": 7.649,
+          "end": 7.929
+        },
+        {
+          "text": "la",
+          "start": 8.049,
+          "end": 8.089
+        },
+        {
+          "text": "classe",
+          "start": 8.109,
+          "end": 8.389
+        },
+        {
+          "text": "più",
+          "start": 8.429,
+          "end": 8.529
+        },
+        {
+          "text": "numerosa?",
+          "start": 8.589,
+          "end": 8.989
+        }
+      ]
+    },
+    {
+      "start": 9.809,
+      "end": 12.049,
+      "text": "L'entropia chiede: quanto è mescolato?",
+      "words": [
+        {
+          "text": "L'entropia",
+          "start": 9.809,
+          "end": 10.349
+        },
+        {
+          "text": "chiede:",
+          "start": 10.429,
+          "end": 10.709
+        },
+        {
+          "text": "quanto",
+          "start": 11.009,
+          "end": 11.389
+        },
+        {
+          "text": "è",
+          "start": 11.429,
+          "end": 11.469
+        },
+        {
+          "text": "mescolato?",
+          "start": 11.509,
+          "end": 12.049
+        }
+      ]
+    },
+    {
+      "start": 12.569,
+      "end": 14.009,
+      "text": "Zero vuol dire una classe sola.",
+      "words": [
+        {
+          "text": "Zero",
+          "start": 12.569,
+          "end": 12.809
+        },
+        {
+          "text": "vuol",
+          "start": 12.889,
+          "end": 13.029
+        },
+        {
+          "text": "dire",
+          "start": 13.069,
+          "end": 13.229
+        },
+        {
+          "text": "una",
+          "start": 13.309,
+          "end": 13.429
+        },
+        {
+          "text": "classe",
+          "start": 13.469,
+          "end": 13.729
+        },
+        {
+          "text": "sola.",
+          "start": 13.769,
+          "end": 14.009
+        }
+      ]
+    },
+    {
+      "start": 15.049,
+      "end": 18.59,
+      "text": "Tremila articoli di giornale, sei sezioni, sei cluster.",
+      "words": [
+        {
+          "text": "Tremila",
+          "start": 15.049,
+          "end": 15.409
+        },
+        {
+          "text": "articoli",
+          "start": 15.449,
+          "end": 15.81
+        },
+        {
+          "text": "di",
+          "start": 15.85,
+          "end": 15.91
+        },
+        {
+          "text": "giornale,",
+          "start": 15.95,
+          "end": 16.39
+        },
+        {
+          "text": "sei",
+          "start": 16.83,
+          "end": 17.01
+        },
+        {
+          "text": "sezioni,",
+          "start": 17.07,
+          "end": 17.59
+        },
+        {
+          "text": "sei",
+          "start": 18.05,
+          "end": 18.19
+        },
+        {
+          "text": "cluster.",
+          "start": 18.21,
+          "end": 18.59
+        }
+      ]
+    },
+    {
+      "start": 19.27,
+      "end": 24.23,
+      "text": "Il cluster tre è quasi tutto sport: seicentosettantuno su seicentottantacinque.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 19.27,
+          "end": 19.35
+        },
+        {
+          "text": "cluster",
+          "start": 19.41,
+          "end": 19.75
+        },
+        {
+          "text": "tre",
+          "start": 19.85,
+          "end": 19.99
+        },
+        {
+          "text": "è",
+          "start": 20.29,
+          "end": 20.33
+        },
+        {
+          "text": "quasi",
+          "start": 20.47,
+          "end": 20.71
+        },
+        {
+          "text": "tutto",
+          "start": 20.75,
+          "end": 20.95
+        },
+        {
+          "text": "sport:",
+          "start": 20.99,
+          "end": 21.31
+        },
+        {
+          "text": "seicentosettantuno",
+          "start": 21.83,
+          "end": 22.93
+        },
+        {
+          "text": "su",
+          "start": 23.03,
+          "end": 23.09
+        },
+        {
+          "text": "seicentottantacinque.",
+          "start": 23.21,
+          "end": 24.23
+        }
+      ]
+    },
+    {
+      "start": 24.79,
+      "end": 28.09,
+      "text": "Purezza zero novantotto, entropia quasi zero.",
+      "words": [
+        {
+          "text": "Purezza",
+          "start": 24.79,
+          "end": 25.19
+        },
+        {
+          "text": "zero",
+          "start": 25.51,
+          "end": 25.75
+        },
+        {
+          "text": "novantotto,",
+          "start": 25.83,
+          "end": 26.45
+        },
+        {
+          "text": "entropia",
+          "start": 26.95,
+          "end": 27.39
+        },
+        {
+          "text": "quasi",
+          "start": 27.57,
+          "end": 27.81
+        },
+        {
+          "text": "zero.",
+          "start": 27.89,
+          "end": 28.09
+        }
+      ]
+    },
+    {
+      "start": 29.01,
+      "end": 31.931,
+      "text": "Il quattro è un miscuglio di finanza, cronaca e nazionale:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 29.01,
+          "end": 29.09
+        },
+        {
+          "text": "quattro",
+          "start": 29.13,
+          "end": 29.45
+        },
+        {
+          "text": "è",
+          "start": 29.55,
+          "end": 29.59
+        },
+        {
+          "text": "un",
+          "start": 29.65,
+          "end": 29.71
+        },
+        {
+          "text": "miscuglio",
+          "start": 29.75,
+          "end": 30.23
+        },
+        {
+          "text": "di",
+          "start": 30.27,
+          "end": 30.33
+        },
+        {
+          "text": "finanza,",
+          "start": 30.39,
+          "end": 30.87
+        },
+        {
+          "text": "cronaca",
+          "start": 30.93,
+          "end": 31.311
+        },
+        {
+          "text": "e",
+          "start": 31.351,
+          "end": 31.391
+        },
+        {
+          "text": "nazionale:",
+          "start": 31.431,
+          "end": 31.931
+        }
+      ]
+    },
+    {
+      "start": 32.271,
+      "end": 33.771,
+      "text": "purezza zero quarantaquattro.",
+      "words": [
+        {
+          "text": "purezza",
+          "start": 32.271,
+          "end": 32.671
+        },
+        {
+          "text": "zero",
+          "start": 32.891,
+          "end": 33.071
+        },
+        {
+          "text": "quarantaquattro.",
+          "start": 33.111,
+          "end": 33.771
+        }
+      ]
+    },
+    {
+      "start": 34.491,
+      "end": 37.551,
+      "text": "Il totale è una media pesata per la dimensione dei cluster,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 34.491,
+          "end": 34.591
+        },
+        {
+          "text": "totale",
+          "start": 34.611,
+          "end": 34.991
+        },
+        {
+          "text": "è",
+          "start": 35.111,
+          "end": 35.151
+        },
+        {
+          "text": "una",
+          "start": 35.211,
+          "end": 35.331
+        },
+        {
+          "text": "media",
+          "start": 35.391,
+          "end": 35.651
+        },
+        {
+          "text": "pesata",
+          "start": 35.711,
+          "end": 36.151
+        },
+        {
+          "text": "per",
+          "start": 36.211,
+          "end": 36.351
+        },
+        {
+          "text": "la",
+          "start": 36.391,
+          "end": 36.451
+        },
+        {
+          "text": "dimensione",
+          "start": 36.491,
+          "end": 36.931
+        },
+        {
+          "text": "dei",
+          "start": 36.951,
+          "end": 37.071
+        },
+        {
+          "text": "cluster,",
+          "start": 37.091,
+          "end": 37.551
+        }
+      ]
+    },
+    {
+      "start": 37.791,
+      "end": 38.731,
+      "text": "non una media semplice.",
+      "words": [
+        {
+          "text": "non",
+          "start": 37.791,
+          "end": 37.911
+        },
+        {
+          "text": "una",
+          "start": 37.951,
+          "end": 38.051
+        },
+        {
+          "text": "media",
+          "start": 38.091,
+          "end": 38.271
+        },
+        {
+          "text": "semplice.",
+          "start": 38.311,
+          "end": 38.731
+        }
+      ]
+    },
+    {
+      "start": 39.531,
+      "end": 43.351,
+      "text": "Il trucco da conoscere: con un punto per cluster la purezza è perfetta,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 39.531,
+          "end": 39.611
+        },
+        {
+          "text": "trucco",
+          "start": 39.671,
+          "end": 39.931
+        },
+        {
+          "text": "da",
+          "start": 39.971,
+          "end": 40.031
+        },
+        {
+          "text": "conoscere:",
+          "start": 40.091,
+          "end": 40.571
+        },
+        {
+          "text": "con",
+          "start": 40.911,
+          "end": 41.051
+        },
+        {
+          "text": "un",
+          "start": 41.111,
+          "end": 41.191
+        },
+        {
+          "text": "punto",
+          "start": 41.251,
+          "end": 41.511
+        },
+        {
+          "text": "per",
+          "start": 41.531,
+          "end": 41.651
+        },
+        {
+          "text": "cluster",
+          "start": 41.711,
+          "end": 42.151
+        },
+        {
+          "text": "la",
+          "start": 42.351,
+          "end": 42.411
+        },
+        {
+          "text": "purezza",
+          "start": 42.451,
+          "end": 42.751
+        },
+        {
+          "text": "è",
+          "start": 42.791,
+          "end": 42.831
+        },
+        {
+          "text": "perfetta,",
+          "start": 42.851,
+          "end": 43.351
+        }
+      ]
+    },
+    {
+      "start": 44.011,
+      "end": 44.511,
+      "text": "e inutile.",
+      "words": [
+        {
+          "text": "e",
+          "start": 44.011,
+          "end": 44.051
+        },
+        {
+          "text": "inutile.",
+          "start": 44.131,
+          "end": 44.511
+        }
+      ]
+    }
+  ]
+}

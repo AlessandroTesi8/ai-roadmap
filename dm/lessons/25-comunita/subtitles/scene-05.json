@@ -1,0 +1,449 @@
+{
+  "duration": 34.787,
+  "segments": [
+    {
+      "start": 0.863,
+      "end": 3.223,
+      "text": "L'intuizione è chiara, la definizione no.",
+      "words": [
+        {
+          "text": "L'intuizione",
+          "start": 0.863,
+          "end": 1.383
+        },
+        {
+          "text": "è",
+          "start": 1.443,
+          "end": 1.483
+        },
+        {
+          "text": "chiara,",
+          "start": 1.543,
+          "end": 1.883
+        },
+        {
+          "text": "la",
+          "start": 2.303,
+          "end": 2.343
+        },
+        {
+          "text": "definizione",
+          "start": 2.383,
+          "end": 2.923
+        },
+        {
+          "text": "no.",
+          "start": 3.123,
+          "end": 3.223
+        }
+      ]
+    },
+    {
+      "start": 4.184,
+      "end": 7.124,
+      "text": "La modularità confronta con il caso, come il lift,",
+      "words": [
+        {
+          "text": "La",
+          "start": 4.184,
+          "end": 4.244
+        },
+        {
+          "text": "modularità",
+          "start": 4.304,
+          "end": 4.784
+        },
+        {
+          "text": "confronta",
+          "start": 4.904,
+          "end": 5.364
+        },
+        {
+          "text": "con",
+          "start": 5.424,
+          "end": 5.544
+        },
+        {
+          "text": "il",
+          "start": 5.584,
+          "end": 5.664
+        },
+        {
+          "text": "caso,",
+          "start": 5.724,
+          "end": 6.024
+        },
+        {
+          "text": "come",
+          "start": 6.344,
+          "end": 6.504
+        },
+        {
+          "text": "il",
+          "start": 6.644,
+          "end": 6.724
+        },
+        {
+          "text": "lift,",
+          "start": 6.804,
+          "end": 7.124
+        }
+      ]
+    },
+    {
+      "start": 7.464,
+      "end": 8.584,
+      "text": "come l'assortatività.",
+      "words": [
+        {
+          "text": "come",
+          "start": 7.464,
+          "end": 7.624
+        },
+        {
+          "text": "l'assortatività.",
+          "start": 7.764,
+          "end": 8.584
+        }
+      ]
+    },
+    {
+      "start": 9.004,
+      "end": 9.944,
+      "text": "È sempre la stessa idea.",
+      "words": [
+        {
+          "text": "È",
+          "start": 9.004,
+          "end": 9.044
+        },
+        {
+          "text": "sempre",
+          "start": 9.084,
+          "end": 9.324
+        },
+        {
+          "text": "la",
+          "start": 9.384,
+          "end": 9.444
+        },
+        {
+          "text": "stessa",
+          "start": 9.464,
+          "end": 9.684
+        },
+        {
+          "text": "idea.",
+          "start": 9.744,
+          "end": 9.944
+        }
+      ]
+    },
+    {
+      "start": 11.164,
+      "end": 13.565,
+      "text": "La forma per comunità è quella da usare nei conti.",
+      "words": [
+        {
+          "text": "La",
+          "start": 11.164,
+          "end": 11.224
+        },
+        {
+          "text": "forma",
+          "start": 11.264,
+          "end": 11.504
+        },
+        {
+          "text": "per",
+          "start": 11.544,
+          "end": 11.664
+        },
+        {
+          "text": "comunità",
+          "start": 11.704,
+          "end": 12.104
+        },
+        {
+          "text": "è",
+          "start": 12.344,
+          "end": 12.384
+        },
+        {
+          "text": "quella",
+          "start": 12.444,
+          "end": 12.644
+        },
+        {
+          "text": "da",
+          "start": 12.684,
+          "end": 12.724
+        },
+        {
+          "text": "usare",
+          "start": 12.765,
+          "end": 13.005
+        },
+        {
+          "text": "nei",
+          "start": 13.065,
+          "end": 13.185
+        },
+        {
+          "text": "conti.",
+          "start": 13.225,
+          "end": 13.565
+        }
+      ]
+    },
+    {
+      "start": 14.065,
+      "end": 16.845,
+      "text": "E Louvain alterna spostamenti e compressioni.",
+      "words": [
+        {
+          "text": "E",
+          "start": 14.065,
+          "end": 14.105
+        },
+        {
+          "text": "Louvain",
+          "start": 14.425,
+          "end": 14.725
+        },
+        {
+          "text": "alterna",
+          "start": 14.945,
+          "end": 15.325
+        },
+        {
+          "text": "spostamenti",
+          "start": 15.445,
+          "end": 16.025
+        },
+        {
+          "text": "e",
+          "start": 16.185,
+          "end": 16.225
+        },
+        {
+          "text": "compressioni.",
+          "start": 16.265,
+          "end": 16.845
+        }
+      ]
+    },
+    {
+      "start": 18.445,
+      "end": 21.245,
+      "text": "Abbiamo raggruppato punti, curve e nodi.",
+      "words": [
+        {
+          "text": "Abbiamo",
+          "start": 18.445,
+          "end": 18.745
+        },
+        {
+          "text": "raggruppato",
+          "start": 18.785,
+          "end": 19.265
+        },
+        {
+          "text": "punti,",
+          "start": 19.325,
+          "end": 19.725
+        },
+        {
+          "text": "curve",
+          "start": 20.065,
+          "end": 20.465
+        },
+        {
+          "text": "e",
+          "start": 20.785,
+          "end": 20.825
+        },
+        {
+          "text": "nodi.",
+          "start": 20.945,
+          "end": 21.245
+        }
+      ]
+    },
+    {
+      "start": 22.106,
+      "end": 27.626,
+      "text": "Ma un paziente ha l'età, il gruppo sanguigno, un elettrocardiogramma e una cartella scritta a",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 22.106,
+          "end": 22.146
+        },
+        {
+          "text": "un",
+          "start": 22.206,
+          "end": 22.266
+        },
+        {
+          "text": "paziente",
+          "start": 22.286,
+          "end": 22.686
+        },
+        {
+          "text": "ha",
+          "start": 22.786,
+          "end": 22.826
+        },
+        {
+          "text": "l'età,",
+          "start": 22.886,
+          "end": 23.106
+        },
+        {
+          "text": "il",
+          "start": 23.546,
+          "end": 23.626
+        },
+        {
+          "text": "gruppo",
+          "start": 23.686,
+          "end": 23.906
+        },
+        {
+          "text": "sanguigno,",
+          "start": 23.966,
+          "end": 24.546
+        },
+        {
+          "text": "un",
+          "start": 24.926,
+          "end": 25.026
+        },
+        {
+          "text": "elettrocardiogramma",
+          "start": 25.066,
+          "end": 26.066
+        },
+        {
+          "text": "e",
+          "start": 26.546,
+          "end": 26.586
+        },
+        {
+          "text": "una",
+          "start": 26.626,
+          "end": 26.746
+        },
+        {
+          "text": "cartella",
+          "start": 26.786,
+          "end": 27.146
+        },
+        {
+          "text": "scritta",
+          "start": 27.186,
+          "end": 27.526
+        },
+        {
+          "text": "a",
+          "start": 27.586,
+          "end": 27.626
+        }
+      ]
+    },
+    {
+      "start": 27.686,
+      "end": 28.046,
+      "text": "parole.",
+      "words": [
+        {
+          "text": "parole.",
+          "start": 27.686,
+          "end": 28.046
+        }
+      ]
+    },
+    {
+      "start": 28.686,
+      "end": 29.566,
+      "text": "Tutto insieme.",
+      "words": [
+        {
+          "text": "Tutto",
+          "start": 28.686,
+          "end": 29.026
+        },
+        {
+          "text": "insieme.",
+          "start": 29.086,
+          "end": 29.566
+        }
+      ]
+    },
+    {
+      "start": 30.467,
+      "end": 32.607,
+      "text": "Come si misura la distanza fra due pazienti?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 30.467,
+          "end": 30.647
+        },
+        {
+          "text": "si",
+          "start": 30.687,
+          "end": 30.767
+        },
+        {
+          "text": "misura",
+          "start": 30.807,
+          "end": 31.107
+        },
+        {
+          "text": "la",
+          "start": 31.167,
+          "end": 31.227
+        },
+        {
+          "text": "distanza",
+          "start": 31.267,
+          "end": 31.707
+        },
+        {
+          "text": "fra",
+          "start": 31.767,
+          "end": 31.867
+        },
+        {
+          "text": "due",
+          "start": 31.927,
+          "end": 32.047
+        },
+        {
+          "text": "pazienti?",
+          "start": 32.087,
+          "end": 32.607
+        }
+      ]
+    },
+    {
+      "start": 33.607,
+      "end": 34.287,
+      "text": "Prossima lezione.",
+      "words": [
+        {
+          "text": "Prossima",
+          "start": 33.607,
+          "end": 33.927
+        },
+        {
+          "text": "lezione.",
+          "start": 33.967,
+          "end": 34.287
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,670 @@
+{
+  "duration": 43.112,
+  "segments": [
+    {
+      "start": 0.585,
+      "end": 2.445,
+      "text": "Quattro distorsioni, quattro rimedi.",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 0.585,
+          "end": 0.845
+        },
+        {
+          "text": "distorsioni,",
+          "start": 0.885,
+          "end": 1.545
+        },
+        {
+          "text": "quattro",
+          "start": 1.805,
+          "end": 2.085
+        },
+        {
+          "text": "rimedi.",
+          "start": 2.125,
+          "end": 2.445
+        }
+      ]
+    },
+    {
+      "start": 3.086,
+      "end": 4.366,
+      "text": "Le serie sono a quote diverse?",
+      "words": [
+        {
+          "text": "Le",
+          "start": 3.086,
+          "end": 3.146
+        },
+        {
+          "text": "serie",
+          "start": 3.206,
+          "end": 3.426
+        },
+        {
+          "text": "sono",
+          "start": 3.466,
+          "end": 3.626
+        },
+        {
+          "text": "a",
+          "start": 3.666,
+          "end": 3.706
+        },
+        {
+          "text": "quote",
+          "start": 3.726,
+          "end": 3.906
+        },
+        {
+          "text": "diverse?",
+          "start": 3.946,
+          "end": 4.366
+        }
+      ]
+    },
+    {
+      "start": 4.886,
+      "end": 6.306,
+      "text": "Togli a ognuna la sua media.",
+      "words": [
+        {
+          "text": "Togli",
+          "start": 4.886,
+          "end": 5.166
+        },
+        {
+          "text": "a",
+          "start": 5.226,
+          "end": 5.266
+        },
+        {
+          "text": "ognuna",
+          "start": 5.346,
+          "end": 5.726
+        },
+        {
+          "text": "la",
+          "start": 5.786,
+          "end": 5.826
+        },
+        {
+          "text": "sua",
+          "start": 5.866,
+          "end": 5.986
+        },
+        {
+          "text": "media.",
+          "start": 6.026,
+          "end": 6.306
+        }
+      ]
+    },
+    {
+      "start": 6.966,
+      "end": 8.366,
+      "text": "Una oscilla molto, l'altra poco?",
+      "words": [
+        {
+          "text": "Una",
+          "start": 6.966,
+          "end": 7.106
+        },
+        {
+          "text": "oscilla",
+          "start": 7.166,
+          "end": 7.466
+        },
+        {
+          "text": "molto,",
+          "start": 7.526,
+          "end": 7.806
+        },
+        {
+          "text": "l'altra",
+          "start": 7.846,
+          "end": 8.086
+        },
+        {
+          "text": "poco?",
+          "start": 8.126,
+          "end": 8.366
+        }
+      ]
+    },
+    {
+      "start": 8.927,
+      "end": 12.467,
+      "text": "Dividi anche per la deviazione standard: è lo z-score che già conosci.",
+      "words": [
+        {
+          "text": "Dividi",
+          "start": 8.927,
+          "end": 9.187
+        },
+        {
+          "text": "anche",
+          "start": 9.267,
+          "end": 9.467
+        },
+        {
+          "text": "per",
+          "start": 9.527,
+          "end": 9.647
+        },
+        {
+          "text": "la",
+          "start": 9.667,
+          "end": 9.727
+        },
+        {
+          "text": "deviazione",
+          "start": 9.767,
+          "end": 10.167
+        },
+        {
+          "text": "standard:",
+          "start": 10.207,
+          "end": 10.647
+        },
+        {
+          "text": "è",
+          "start": 11.147,
+          "end": 11.187
+        },
+        {
+          "text": "lo",
+          "start": 11.267,
+          "end": 11.347
+        },
+        {
+          "text": "z-score",
+          "start": 11.427,
+          "end": 11.867
+        },
+        {
+          "text": "che",
+          "start": 11.887,
+          "end": 11.947
+        },
+        {
+          "text": "già",
+          "start": 11.987,
+          "end": 12.067
+        },
+        {
+          "text": "conosci.",
+          "start": 12.127,
+          "end": 12.467
+        }
+      ]
+    },
+    {
+      "start": 13.227,
+      "end": 14.287,
+      "text": "Ora hanno lo stesso volume.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 13.227,
+          "end": 13.367
+        },
+        {
+          "text": "hanno",
+          "start": 13.387,
+          "end": 13.567
+        },
+        {
+          "text": "lo",
+          "start": 13.587,
+          "end": 13.647
+        },
+        {
+          "text": "stesso",
+          "start": 13.667,
+          "end": 13.907
+        },
+        {
+          "text": "volume.",
+          "start": 13.967,
+          "end": 14.287
+        }
+      ]
+    },
+    {
+      "start": 15.148,
+      "end": 16.648,
+      "text": "Una sale piano piano nel tempo?",
+      "words": [
+        {
+          "text": "Una",
+          "start": 15.148,
+          "end": 15.288
+        },
+        {
+          "text": "sale",
+          "start": 15.388,
+          "end": 15.568
+        },
+        {
+          "text": "piano",
+          "start": 15.648,
+          "end": 15.908
+        },
+        {
+          "text": "piano",
+          "start": 15.948,
+          "end": 16.168
+        },
+        {
+          "text": "nel",
+          "start": 16.208,
+          "end": 16.328
+        },
+        {
+          "text": "tempo?",
+          "start": 16.368,
+          "end": 16.648
+        }
+      ]
+    },
+    {
+      "start": 17.268,
+      "end": 19.908,
+      "text": "Trovi la retta che la approssima meglio, e la sottrai.",
+      "words": [
+        {
+          "text": "Trovi",
+          "start": 17.268,
+          "end": 17.468
+        },
+        {
+          "text": "la",
+          "start": 17.528,
+          "end": 17.588
+        },
+        {
+          "text": "retta",
+          "start": 17.648,
+          "end": 18.008
+        },
+        {
+          "text": "che",
+          "start": 18.088,
+          "end": 18.168
+        },
+        {
+          "text": "la",
+          "start": 18.208,
+          "end": 18.268
+        },
+        {
+          "text": "approssima",
+          "start": 18.308,
+          "end": 18.688
+        },
+        {
+          "text": "meglio,",
+          "start": 18.748,
+          "end": 19.048
+        },
+        {
+          "text": "e",
+          "start": 19.208,
+          "end": 19.248
+        },
+        {
+          "text": "la",
+          "start": 19.308,
+          "end": 19.368
+        },
+        {
+          "text": "sottrai.",
+          "start": 19.428,
+          "end": 19.908
+        }
+      ]
+    },
+    {
+      "start": 20.448,
+      "end": 21.189,
+      "text": "Ci sono tremolii?",
+      "words": [
+        {
+          "text": "Ci",
+          "start": 20.448,
+          "end": 20.528
+        },
+        {
+          "text": "sono",
+          "start": 20.588,
+          "end": 20.748
+        },
+        {
+          "text": "tremolii?",
+          "start": 20.788,
+          "end": 21.189
+        }
+      ]
+    },
+    {
+      "start": 21.789,
+      "end": 24.569,
+      "text": "Sostituisci ogni valore con la media dei vicini.",
+      "words": [
+        {
+          "text": "Sostituisci",
+          "start": 21.789,
+          "end": 22.449
+        },
+        {
+          "text": "ogni",
+          "start": 22.669,
+          "end": 22.869
+        },
+        {
+          "text": "valore",
+          "start": 22.929,
+          "end": 23.229
+        },
+        {
+          "text": "con",
+          "start": 23.309,
+          "end": 23.449
+        },
+        {
+          "text": "la",
+          "start": 23.509,
+          "end": 23.589
+        },
+        {
+          "text": "media",
+          "start": 23.629,
+          "end": 23.949
+        },
+        {
+          "text": "dei",
+          "start": 23.989,
+          "end": 24.109
+        },
+        {
+          "text": "vicini.",
+          "start": 24.129,
+          "end": 24.569
+        }
+      ]
+    },
+    {
+      "start": 25.189,
+      "end": 28.77,
+      "text": "Con finestra tre, dai primi tre numeri ottieni ventidue,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 25.189,
+          "end": 25.329
+        },
+        {
+          "text": "finestra",
+          "start": 25.349,
+          "end": 25.749
+        },
+        {
+          "text": "tre,",
+          "start": 25.809,
+          "end": 25.949
+        },
+        {
+          "text": "dai",
+          "start": 26.329,
+          "end": 26.449
+        },
+        {
+          "text": "primi",
+          "start": 26.509,
+          "end": 26.709
+        },
+        {
+          "text": "tre",
+          "start": 26.769,
+          "end": 26.909
+        },
+        {
+          "text": "numeri",
+          "start": 27.009,
+          "end": 27.35
+        },
+        {
+          "text": "ottieni",
+          "start": 27.47,
+          "end": 27.83
+        },
+        {
+          "text": "ventidue,",
+          "start": 28.25,
+          "end": 28.77
+        }
+      ]
+    },
+    {
+      "start": 29.35,
+      "end": 31.71,
+      "text": "poi ventiquattro, poi ventiquattro virgola tre.",
+      "words": [
+        {
+          "text": "poi",
+          "start": 29.35,
+          "end": 29.49
+        },
+        {
+          "text": "ventiquattro,",
+          "start": 29.55,
+          "end": 30.25
+        },
+        {
+          "text": "poi",
+          "start": 30.57,
+          "end": 30.69
+        },
+        {
+          "text": "ventiquattro",
+          "start": 30.73,
+          "end": 31.21
+        },
+        {
+          "text": "virgola",
+          "start": 31.25,
+          "end": 31.53
+        },
+        {
+          "text": "tre.",
+          "start": 31.59,
+          "end": 31.71
+        }
+      ]
+    },
+    {
+      "start": 32.49,
+      "end": 35.031,
+      "text": "Agli estremi mancano dei vicini, quindi perdi qualche punto.",
+      "words": [
+        {
+          "text": "Agli",
+          "start": 32.49,
+          "end": 32.63
+        },
+        {
+          "text": "estremi",
+          "start": 32.65,
+          "end": 32.93
+        },
+        {
+          "text": "mancano",
+          "start": 32.99,
+          "end": 33.33
+        },
+        {
+          "text": "dei",
+          "start": 33.37,
+          "end": 33.471
+        },
+        {
+          "text": "vicini,",
+          "start": 33.491,
+          "end": 33.851
+        },
+        {
+          "text": "quindi",
+          "start": 33.891,
+          "end": 34.111
+        },
+        {
+          "text": "perdi",
+          "start": 34.211,
+          "end": 34.431
+        },
+        {
+          "text": "qualche",
+          "start": 34.471,
+          "end": 34.691
+        },
+        {
+          "text": "punto.",
+          "start": 34.751,
+          "end": 35.031
+        }
+      ]
+    },
+    {
+      "start": 35.751,
+      "end": 38.791,
+      "text": "Un avvertimento: non sempre è giusto togliere tutto.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 35.751,
+          "end": 35.831
+        },
+        {
+          "text": "avvertimento:",
+          "start": 35.851,
+          "end": 36.411
+        },
+        {
+          "text": "non",
+          "start": 36.891,
+          "end": 37.031
+        },
+        {
+          "text": "sempre",
+          "start": 37.111,
+          "end": 37.451
+        },
+        {
+          "text": "è",
+          "start": 37.491,
+          "end": 37.531
+        },
+        {
+          "text": "giusto",
+          "start": 37.611,
+          "end": 37.991
+        },
+        {
+          "text": "togliere",
+          "start": 38.071,
+          "end": 38.431
+        },
+        {
+          "text": "tutto.",
+          "start": 38.491,
+          "end": 38.791
+        }
+      ]
+    },
+    {
+      "start": 39.231,
+      "end": 42.612,
+      "text": "Se stai cercando chi ha la febbre, il livello è proprio quello che ti interessa.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 39.231,
+          "end": 39.291
+        },
+        {
+          "text": "stai",
+          "start": 39.331,
+          "end": 39.471
+        },
+        {
+          "text": "cercando",
+          "start": 39.491,
+          "end": 39.832
+        },
+        {
+          "text": "chi",
+          "start": 39.892,
+          "end": 39.952
+        },
+        {
+          "text": "ha",
+          "start": 39.972,
+          "end": 40.012
+        },
+        {
+          "text": "la",
+          "start": 40.052,
+          "end": 40.112
+        },
+        {
+          "text": "febbre,",
+          "start": 40.152,
+          "end": 40.512
+        },
+        {
+          "text": "il",
+          "start": 40.772,
+          "end": 40.852
+        },
+        {
+          "text": "livello",
+          "start": 40.892,
+          "end": 41.172
+        },
+        {
+          "text": "è",
+          "start": 41.312,
+          "end": 41.352
+        },
+        {
+          "text": "proprio",
+          "start": 41.392,
+          "end": 41.672
+        },
+        {
+          "text": "quello",
+          "start": 41.712,
+          "end": 41.932
+        },
+        {
+          "text": "che",
+          "start": 41.972,
+          "end": 42.052
+        },
+        {
+          "text": "ti",
+          "start": 42.092,
+          "end": 42.132
+        },
+        {
+          "text": "interessa.",
+          "start": 42.172,
+          "end": 42.612
+        }
+      ]
+    }
+  ]
+}

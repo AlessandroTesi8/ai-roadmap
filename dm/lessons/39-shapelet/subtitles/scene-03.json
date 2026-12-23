@@ -1,0 +1,663 @@
+{
+  "duration": 43.251,
+  "segments": [
+    {
+      "start": 0.887,
+      "end": 2.468,
+      "text": "E gli shapelet chi li sceglie?",
+      "words": [
+        {
+          "text": "E",
+          "start": 0.887,
+          "end": 0.927
+        },
+        {
+          "text": "gli",
+          "start": 0.927,
+          "end": 1.047
+        },
+        {
+          "text": "shapelet",
+          "start": 1.087,
+          "end": 1.467
+        },
+        {
+          "text": "chi",
+          "start": 1.907,
+          "end": 1.987
+        },
+        {
+          "text": "li",
+          "start": 2.047,
+          "end": 2.107
+        },
+        {
+          "text": "sceglie?",
+          "start": 2.147,
+          "end": 2.468
+        }
+      ]
+    },
+    {
+      "start": 3.348,
+      "end": 3.948,
+      "text": "La forza bruta.",
+      "words": [
+        {
+          "text": "La",
+          "start": 3.348,
+          "end": 3.388
+        },
+        {
+          "text": "forza",
+          "start": 3.428,
+          "end": 3.648
+        },
+        {
+          "text": "bruta.",
+          "start": 3.688,
+          "end": 3.948
+        }
+      ]
+    },
+    {
+      "start": 4.728,
+      "end": 8.568,
+      "text": "Prendi ogni pezzo, di ogni lunghezza, di ogni serie.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 4.728,
+          "end": 4.988
+        },
+        {
+          "text": "ogni",
+          "start": 5.228,
+          "end": 5.448
+        },
+        {
+          "text": "pezzo,",
+          "start": 5.488,
+          "end": 5.848
+        },
+        {
+          "text": "di",
+          "start": 6.348,
+          "end": 6.408
+        },
+        {
+          "text": "ogni",
+          "start": 6.608,
+          "end": 6.828
+        },
+        {
+          "text": "lunghezza,",
+          "start": 6.868,
+          "end": 7.348
+        },
+        {
+          "text": "di",
+          "start": 7.848,
+          "end": 7.928
+        },
+        {
+          "text": "ogni",
+          "start": 8.008,
+          "end": 8.188
+        },
+        {
+          "text": "serie.",
+          "start": 8.268,
+          "end": 8.568
+        }
+      ]
+    },
+    {
+      "start": 9.508,
+      "end": 12.208,
+      "text": "Per ogni candidato calcoli la distanza da tutte le serie,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 9.508,
+          "end": 9.608
+        },
+        {
+          "text": "ogni",
+          "start": 9.628,
+          "end": 9.768
+        },
+        {
+          "text": "candidato",
+          "start": 9.788,
+          "end": 10.228
+        },
+        {
+          "text": "calcoli",
+          "start": 10.268,
+          "end": 10.628
+        },
+        {
+          "text": "la",
+          "start": 10.748,
+          "end": 10.808
+        },
+        {
+          "text": "distanza",
+          "start": 10.848,
+          "end": 11.308
+        },
+        {
+          "text": "da",
+          "start": 11.368,
+          "end": 11.428
+        },
+        {
+          "text": "tutte",
+          "start": 11.528,
+          "end": 11.768
+        },
+        {
+          "text": "le",
+          "start": 11.808,
+          "end": 11.868
+        },
+        {
+          "text": "serie,",
+          "start": 11.908,
+          "end": 12.208
+        }
+      ]
+    },
+    {
+      "start": 12.588,
+      "end": 14.929,
+      "text": "e le metti in fila dalla più vicina alla più lontana.",
+      "words": [
+        {
+          "text": "e",
+          "start": 12.588,
+          "end": 12.628
+        },
+        {
+          "text": "le",
+          "start": 12.728,
+          "end": 12.788
+        },
+        {
+          "text": "metti",
+          "start": 12.808,
+          "end": 13.008
+        },
+        {
+          "text": "in",
+          "start": 13.048,
+          "end": 13.108
+        },
+        {
+          "text": "fila",
+          "start": 13.168,
+          "end": 13.428
+        },
+        {
+          "text": "dalla",
+          "start": 13.508,
+          "end": 13.708
+        },
+        {
+          "text": "più",
+          "start": 13.768,
+          "end": 13.869
+        },
+        {
+          "text": "vicina",
+          "start": 13.929,
+          "end": 14.229
+        },
+        {
+          "text": "alla",
+          "start": 14.269,
+          "end": 14.369
+        },
+        {
+          "text": "più",
+          "start": 14.409,
+          "end": 14.489
+        },
+        {
+          "text": "lontana.",
+          "start": 14.529,
+          "end": 14.929
+        }
+      ]
+    },
+    {
+      "start": 15.809,
+      "end": 17.629,
+      "text": "Poi cerchi il punto in cui tagliare la fila.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 15.809,
+          "end": 15.969
+        },
+        {
+          "text": "cerchi",
+          "start": 16.089,
+          "end": 16.309
+        },
+        {
+          "text": "il",
+          "start": 16.349,
+          "end": 16.409
+        },
+        {
+          "text": "punto",
+          "start": 16.429,
+          "end": 16.649
+        },
+        {
+          "text": "in",
+          "start": 16.669,
+          "end": 16.729
+        },
+        {
+          "text": "cui",
+          "start": 16.749,
+          "end": 16.849
+        },
+        {
+          "text": "tagliare",
+          "start": 16.909,
+          "end": 17.269
+        },
+        {
+          "text": "la",
+          "start": 17.309,
+          "end": 17.369
+        },
+        {
+          "text": "fila.",
+          "start": 17.409,
+          "end": 17.629
+        }
+      ]
+    },
+    {
+      "start": 18.429,
+      "end": 20.909,
+      "text": "È esattamente la soglia di un albero di decisione,",
+      "words": [
+        {
+          "text": "È",
+          "start": 18.429,
+          "end": 18.469
+        },
+        {
+          "text": "esattamente",
+          "start": 18.609,
+          "end": 19.389
+        },
+        {
+          "text": "la",
+          "start": 19.449,
+          "end": 19.489
+        },
+        {
+          "text": "soglia",
+          "start": 19.549,
+          "end": 19.789
+        },
+        {
+          "text": "di",
+          "start": 19.829,
+          "end": 19.869
+        },
+        {
+          "text": "un",
+          "start": 19.909,
+          "end": 19.969
+        },
+        {
+          "text": "albero",
+          "start": 20.029,
+          "end": 20.289
+        },
+        {
+          "text": "di",
+          "start": 20.329,
+          "end": 20.369
+        },
+        {
+          "text": "decisione,",
+          "start": 20.409,
+          "end": 20.909
+        }
+      ]
+    },
+    {
+      "start": 21.209,
+      "end": 22.689,
+      "text": "con lo stesso information gain.",
+      "words": [
+        {
+          "text": "con",
+          "start": 21.209,
+          "end": 21.329
+        },
+        {
+          "text": "lo",
+          "start": 21.369,
+          "end": 21.429
+        },
+        {
+          "text": "stesso",
+          "start": 21.489,
+          "end": 21.829
+        },
+        {
+          "text": "information",
+          "start": 21.869,
+          "end": 22.389
+        },
+        {
+          "text": "gain.",
+          "start": 22.429,
+          "end": 22.689
+        }
+      ]
+    },
+    {
+      "start": 23.669,
+      "end": 26.89,
+      "text": "Se le A stanno quasi tutte da una parte e le B dall'altra,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 23.669,
+          "end": 23.749
+        },
+        {
+          "text": "le",
+          "start": 23.909,
+          "end": 23.989
+        },
+        {
+          "text": "A",
+          "start": 24.069,
+          "end": 24.109
+        },
+        {
+          "text": "stanno",
+          "start": 24.349,
+          "end": 24.589
+        },
+        {
+          "text": "quasi",
+          "start": 24.649,
+          "end": 24.869
+        },
+        {
+          "text": "tutte",
+          "start": 24.909,
+          "end": 25.109
+        },
+        {
+          "text": "da",
+          "start": 25.149,
+          "end": 25.209
+        },
+        {
+          "text": "una",
+          "start": 25.249,
+          "end": 25.349
+        },
+        {
+          "text": "parte",
+          "start": 25.389,
+          "end": 25.79
+        },
+        {
+          "text": "e",
+          "start": 25.97,
+          "end": 26.01
+        },
+        {
+          "text": "le",
+          "start": 26.07,
+          "end": 26.15
+        },
+        {
+          "text": "B",
+          "start": 26.21,
+          "end": 26.25
+        },
+        {
+          "text": "dall'altra,",
+          "start": 26.35,
+          "end": 26.89
+        }
+      ]
+    },
+    {
+      "start": 27.19,
+      "end": 28.03,
+      "text": "il candidato è buono.",
+      "words": [
+        {
+          "text": "il",
+          "start": 27.19,
+          "end": 27.27
+        },
+        {
+          "text": "candidato",
+          "start": 27.29,
+          "end": 27.67
+        },
+        {
+          "text": "è",
+          "start": 27.71,
+          "end": 27.75
+        },
+        {
+          "text": "buono.",
+          "start": 27.77,
+          "end": 28.03
+        }
+      ]
+    },
+    {
+      "start": 29.11,
+      "end": 31.55,
+      "text": "Qui, con uno scambio, il guadagno è zero ventotto.",
+      "words": [
+        {
+          "text": "Qui,",
+          "start": 29.11,
+          "end": 29.23
+        },
+        {
+          "text": "con",
+          "start": 29.39,
+          "end": 29.53
+        },
+        {
+          "text": "uno",
+          "start": 29.55,
+          "end": 29.67
+        },
+        {
+          "text": "scambio,",
+          "start": 29.71,
+          "end": 30.11
+        },
+        {
+          "text": "il",
+          "start": 30.23,
+          "end": 30.31
+        },
+        {
+          "text": "guadagno",
+          "start": 30.35,
+          "end": 30.71
+        },
+        {
+          "text": "è",
+          "start": 30.75,
+          "end": 30.79
+        },
+        {
+          "text": "zero",
+          "start": 30.87,
+          "end": 31.05
+        },
+        {
+          "text": "ventotto.",
+          "start": 31.09,
+          "end": 31.55
+        }
+      ]
+    },
+    {
+      "start": 32.37,
+      "end": 33.03,
+      "text": "Tieni il migliore.",
+      "words": [
+        {
+          "text": "Tieni",
+          "start": 32.37,
+          "end": 32.53
+        },
+        {
+          "text": "il",
+          "start": 32.57,
+          "end": 32.63
+        },
+        {
+          "text": "migliore.",
+          "start": 32.67,
+          "end": 33.03
+        }
+      ]
+    },
+    {
+      "start": 34.13,
+      "end": 39.531,
+      "text": "Il problema: con appena duecento serie corte, i candidati sono sette milioni e mezzo.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 34.13,
+          "end": 34.21
+        },
+        {
+          "text": "problema:",
+          "start": 34.25,
+          "end": 34.61
+        },
+        {
+          "text": "con",
+          "start": 35.29,
+          "end": 35.41
+        },
+        {
+          "text": "appena",
+          "start": 35.43,
+          "end": 35.63
+        },
+        {
+          "text": "duecento",
+          "start": 35.71,
+          "end": 36.17
+        },
+        {
+          "text": "serie",
+          "start": 36.23,
+          "end": 36.49
+        },
+        {
+          "text": "corte,",
+          "start": 36.53,
+          "end": 36.89
+        },
+        {
+          "text": "i",
+          "start": 37.331,
+          "end": 37.371
+        },
+        {
+          "text": "candidati",
+          "start": 37.431,
+          "end": 37.911
+        },
+        {
+          "text": "sono",
+          "start": 37.971,
+          "end": 38.151
+        },
+        {
+          "text": "sette",
+          "start": 38.311,
+          "end": 38.631
+        },
+        {
+          "text": "milioni",
+          "start": 38.691,
+          "end": 39.031
+        },
+        {
+          "text": "e",
+          "start": 39.091,
+          "end": 39.131
+        },
+        {
+          "text": "mezzo.",
+          "start": 39.191,
+          "end": 39.531
+        }
+      ]
+    },
+    {
+      "start": 40.311,
+      "end": 42.751,
+      "text": "E ognuno va confrontato con duecento serie.",
+      "words": [
+        {
+          "text": "E",
+          "start": 40.311,
+          "end": 40.351
+        },
+        {
+          "text": "ognuno",
+          "start": 40.551,
+          "end": 40.971
+        },
+        {
+          "text": "va",
+          "start": 40.991,
+          "end": 41.051
+        },
+        {
+          "text": "confrontato",
+          "start": 41.111,
+          "end": 41.631
+        },
+        {
+          "text": "con",
+          "start": 41.691,
+          "end": 41.831
+        },
+        {
+          "text": "duecento",
+          "start": 41.931,
+          "end": 42.411
+        },
+        {
+          "text": "serie.",
+          "start": 42.451,
+          "end": 42.751
+        }
+      ]
+    }
+  ]
+}

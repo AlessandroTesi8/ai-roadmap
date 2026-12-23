@@ -1,0 +1,780 @@
+{
+  "duration": 52.846,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 2.56,
+      "text": "Ogni algoritmo ha in testa la sua idea di cluster.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 0.08,
+          "end": 0.26
+        },
+        {
+          "text": "algoritmo",
+          "start": 0.3,
+          "end": 0.82
+        },
+        {
+          "text": "ha",
+          "start": 0.96,
+          "end": 1.02
+        },
+        {
+          "text": "in",
+          "start": 1.08,
+          "end": 1.14
+        },
+        {
+          "text": "testa",
+          "start": 1.18,
+          "end": 1.44
+        },
+        {
+          "text": "la",
+          "start": 1.5,
+          "end": 1.54
+        },
+        {
+          "text": "sua",
+          "start": 1.58,
+          "end": 1.7
+        },
+        {
+          "text": "idea",
+          "start": 1.76,
+          "end": 1.94
+        },
+        {
+          "text": "di",
+          "start": 1.98,
+          "end": 2.04
+        },
+        {
+          "text": "cluster.",
+          "start": 2.1,
+          "end": 2.56
+        }
+      ]
+    },
+    {
+      "start": 3.2,
+      "end": 7.281,
+      "text": "Ben separati: tutti quelli di casa sono più vicini di qualunque estraneo.",
+      "words": [
+        {
+          "text": "Ben",
+          "start": 3.2,
+          "end": 3.34
+        },
+        {
+          "text": "separati:",
+          "start": 3.4,
+          "end": 3.9
+        },
+        {
+          "text": "tutti",
+          "start": 4.34,
+          "end": 4.561
+        },
+        {
+          "text": "quelli",
+          "start": 4.601,
+          "end": 4.821
+        },
+        {
+          "text": "di",
+          "start": 4.861,
+          "end": 4.921
+        },
+        {
+          "text": "casa",
+          "start": 4.981,
+          "end": 5.281
+        },
+        {
+          "text": "sono",
+          "start": 5.441,
+          "end": 5.621
+        },
+        {
+          "text": "più",
+          "start": 5.721,
+          "end": 5.841
+        },
+        {
+          "text": "vicini",
+          "start": 5.921,
+          "end": 6.281
+        },
+        {
+          "text": "di",
+          "start": 6.341,
+          "end": 6.401
+        },
+        {
+          "text": "qualunque",
+          "start": 6.441,
+          "end": 6.801
+        },
+        {
+          "text": "estraneo.",
+          "start": 6.821,
+          "end": 7.281
+        }
+      ]
+    },
+    {
+      "start": 8.001,
+      "end": 9.381,
+      "text": "Bellissimo e raro.",
+      "words": [
+        {
+          "text": "Bellissimo",
+          "start": 8.001,
+          "end": 8.621
+        },
+        {
+          "text": "e",
+          "start": 8.961,
+          "end": 9.001
+        },
+        {
+          "text": "raro.",
+          "start": 9.101,
+          "end": 9.381
+        }
+      ]
+    },
+    {
+      "start": 10.481,
+      "end": 14.802,
+      "text": "Basati sul centro: sei più vicino al centro del tuo gruppo che a quello degli",
+      "words": [
+        {
+          "text": "Basati",
+          "start": 10.481,
+          "end": 10.801
+        },
+        {
+          "text": "sul",
+          "start": 10.861,
+          "end": 11.001
+        },
+        {
+          "text": "centro:",
+          "start": 11.041,
+          "end": 11.421
+        },
+        {
+          "text": "sei",
+          "start": 12.021,
+          "end": 12.161
+        },
+        {
+          "text": "più",
+          "start": 12.201,
+          "end": 12.301
+        },
+        {
+          "text": "vicino",
+          "start": 12.381,
+          "end": 12.701
+        },
+        {
+          "text": "al",
+          "start": 12.741,
+          "end": 12.821
+        },
+        {
+          "text": "centro",
+          "start": 12.881,
+          "end": 13.201
+        },
+        {
+          "text": "del",
+          "start": 13.261,
+          "end": 13.362
+        },
+        {
+          "text": "tuo",
+          "start": 13.402,
+          "end": 13.522
+        },
+        {
+          "text": "gruppo",
+          "start": 13.562,
+          "end": 13.922
+        },
+        {
+          "text": "che",
+          "start": 14.182,
+          "end": 14.282
+        },
+        {
+          "text": "a",
+          "start": 14.322,
+          "end": 14.362
+        },
+        {
+          "text": "quello",
+          "start": 14.382,
+          "end": 14.602
+        },
+        {
+          "text": "degli",
+          "start": 14.622,
+          "end": 14.802
+        }
+      ]
+    },
+    {
+      "start": 14.842,
+      "end": 15.122,
+      "text": "altri.",
+      "words": [
+        {
+          "text": "altri.",
+          "start": 14.842,
+          "end": 15.122
+        }
+      ]
+    },
+    {
+      "start": 15.822,
+      "end": 20.802,
+      "text": "Il centro può essere la media, il centroide, che forse non corrisponde a nessun oggetto",
+      "words": [
+        {
+          "text": "Il",
+          "start": 15.822,
+          "end": 15.902
+        },
+        {
+          "text": "centro",
+          "start": 15.962,
+          "end": 16.282
+        },
+        {
+          "text": "può",
+          "start": 16.342,
+          "end": 16.422
+        },
+        {
+          "text": "essere",
+          "start": 16.482,
+          "end": 16.762
+        },
+        {
+          "text": "la",
+          "start": 16.862,
+          "end": 16.922
+        },
+        {
+          "text": "media,",
+          "start": 16.962,
+          "end": 17.282
+        },
+        {
+          "text": "il",
+          "start": 17.682,
+          "end": 17.762
+        },
+        {
+          "text": "centroide,",
+          "start": 17.802,
+          "end": 18.362
+        },
+        {
+          "text": "che",
+          "start": 18.742,
+          "end": 18.822
+        },
+        {
+          "text": "forse",
+          "start": 18.942,
+          "end": 19.222
+        },
+        {
+          "text": "non",
+          "start": 19.342,
+          "end": 19.482
+        },
+        {
+          "text": "corrisponde",
+          "start": 19.522,
+          "end": 20.022
+        },
+        {
+          "text": "a",
+          "start": 20.062,
+          "end": 20.102
+        },
+        {
+          "text": "nessun",
+          "start": 20.142,
+          "end": 20.442
+        },
+        {
+          "text": "oggetto",
+          "start": 20.482,
+          "end": 20.802
+        }
+      ]
+    },
+    {
+      "start": 20.862,
+      "end": 21.222,
+      "text": "reale.",
+      "words": [
+        {
+          "text": "reale.",
+          "start": 20.862,
+          "end": 21.222
+        }
+      ]
+    },
+    {
+      "start": 21.802,
+      "end": 24.663,
+      "text": "O il medoide, che invece è uno degli oggetti.",
+      "words": [
+        {
+          "text": "O",
+          "start": 21.802,
+          "end": 21.842
+        },
+        {
+          "text": "il",
+          "start": 21.962,
+          "end": 22.082
+        },
+        {
+          "text": "medoide,",
+          "start": 22.163,
+          "end": 22.663
+        },
+        {
+          "text": "che",
+          "start": 23.063,
+          "end": 23.143
+        },
+        {
+          "text": "invece",
+          "start": 23.183,
+          "end": 23.543
+        },
+        {
+          "text": "è",
+          "start": 23.783,
+          "end": 23.823
+        },
+        {
+          "text": "uno",
+          "start": 23.923,
+          "end": 24.043
+        },
+        {
+          "text": "degli",
+          "start": 24.083,
+          "end": 24.243
+        },
+        {
+          "text": "oggetti.",
+          "start": 24.263,
+          "end": 24.663
+        }
+      ]
+    },
+    {
+      "start": 25.523,
+      "end": 29.183,
+      "text": "Contigui: ti basta avere un vicino nel gruppo, come una catena.",
+      "words": [
+        {
+          "text": "Contigui:",
+          "start": 25.523,
+          "end": 25.963
+        },
+        {
+          "text": "ti",
+          "start": 26.503,
+          "end": 26.563
+        },
+        {
+          "text": "basta",
+          "start": 26.623,
+          "end": 26.803
+        },
+        {
+          "text": "avere",
+          "start": 26.843,
+          "end": 27.023
+        },
+        {
+          "text": "un",
+          "start": 27.103,
+          "end": 27.183
+        },
+        {
+          "text": "vicino",
+          "start": 27.243,
+          "end": 27.563
+        },
+        {
+          "text": "nel",
+          "start": 27.623,
+          "end": 27.743
+        },
+        {
+          "text": "gruppo,",
+          "start": 27.783,
+          "end": 28.123
+        },
+        {
+          "text": "come",
+          "start": 28.463,
+          "end": 28.603
+        },
+        {
+          "text": "una",
+          "start": 28.683,
+          "end": 28.783
+        },
+        {
+          "text": "catena.",
+          "start": 28.823,
+          "end": 29.183
+        }
+      ]
+    },
+    {
+      "start": 29.703,
+      "end": 34.224,
+      "text": "Così trovi forme strane, ma basta un ponte di punti rumorosi per fondere due gruppi.",
+      "words": [
+        {
+          "text": "Così",
+          "start": 29.703,
+          "end": 29.883
+        },
+        {
+          "text": "trovi",
+          "start": 29.943,
+          "end": 30.163
+        },
+        {
+          "text": "forme",
+          "start": 30.203,
+          "end": 30.423
+        },
+        {
+          "text": "strane,",
+          "start": 30.523,
+          "end": 30.883
+        },
+        {
+          "text": "ma",
+          "start": 31.204,
+          "end": 31.264
+        },
+        {
+          "text": "basta",
+          "start": 31.324,
+          "end": 31.564
+        },
+        {
+          "text": "un",
+          "start": 31.624,
+          "end": 31.684
+        },
+        {
+          "text": "ponte",
+          "start": 31.744,
+          "end": 32.024
+        },
+        {
+          "text": "di",
+          "start": 32.064,
+          "end": 32.124
+        },
+        {
+          "text": "punti",
+          "start": 32.184,
+          "end": 32.444
+        },
+        {
+          "text": "rumorosi",
+          "start": 32.504,
+          "end": 33.024
+        },
+        {
+          "text": "per",
+          "start": 33.164,
+          "end": 33.284
+        },
+        {
+          "text": "fondere",
+          "start": 33.324,
+          "end": 33.684
+        },
+        {
+          "text": "due",
+          "start": 33.724,
+          "end": 33.864
+        },
+        {
+          "text": "gruppi.",
+          "start": 33.904,
+          "end": 34.224
+        }
+      ]
+    },
+    {
+      "start": 35.584,
+      "end": 39.624,
+      "text": "Per densità: un cluster è una zona affollata circondata dal vuoto.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 35.584,
+          "end": 35.704
+        },
+        {
+          "text": "densità:",
+          "start": 35.744,
+          "end": 36.144
+        },
+        {
+          "text": "un",
+          "start": 36.704,
+          "end": 36.784
+        },
+        {
+          "text": "cluster",
+          "start": 36.824,
+          "end": 37.264
+        },
+        {
+          "text": "è",
+          "start": 37.444,
+          "end": 37.484
+        },
+        {
+          "text": "una",
+          "start": 37.524,
+          "end": 37.624
+        },
+        {
+          "text": "zona",
+          "start": 37.724,
+          "end": 37.924
+        },
+        {
+          "text": "affollata",
+          "start": 37.964,
+          "end": 38.564
+        },
+        {
+          "text": "circondata",
+          "start": 38.604,
+          "end": 39.124
+        },
+        {
+          "text": "dal",
+          "start": 39.164,
+          "end": 39.284
+        },
+        {
+          "text": "vuoto.",
+          "start": 39.324,
+          "end": 39.624
+        }
+      ]
+    },
+    {
+      "start": 40.605,
+      "end": 42.025,
+      "text": "E c'è la visione matematica:",
+      "words": [
+        {
+          "text": "E",
+          "start": 40.605,
+          "end": 40.645
+        },
+        {
+          "text": "c'è",
+          "start": 40.705,
+          "end": 40.805
+        },
+        {
+          "text": "la",
+          "start": 40.865,
+          "end": 40.925
+        },
+        {
+          "text": "visione",
+          "start": 40.985,
+          "end": 41.325
+        },
+        {
+          "text": "matematica:",
+          "start": 41.405,
+          "end": 42.025
+        }
+      ]
+    },
+    {
+      "start": 42.725,
+      "end": 45.925,
+      "text": "definisco una funzione che misura quanto è buona una divisione,",
+      "words": [
+        {
+          "text": "definisco",
+          "start": 42.725,
+          "end": 43.165
+        },
+        {
+          "text": "una",
+          "start": 43.225,
+          "end": 43.325
+        },
+        {
+          "text": "funzione",
+          "start": 43.385,
+          "end": 43.865
+        },
+        {
+          "text": "che",
+          "start": 44.005,
+          "end": 44.105
+        },
+        {
+          "text": "misura",
+          "start": 44.165,
+          "end": 44.465
+        },
+        {
+          "text": "quanto",
+          "start": 44.525,
+          "end": 44.785
+        },
+        {
+          "text": "è",
+          "start": 44.825,
+          "end": 44.865
+        },
+        {
+          "text": "buona",
+          "start": 44.925,
+          "end": 45.185
+        },
+        {
+          "text": "una",
+          "start": 45.245,
+          "end": 45.345
+        },
+        {
+          "text": "divisione,",
+          "start": 45.385,
+          "end": 45.925
+        }
+      ]
+    },
+    {
+      "start": 46.145,
+      "end": 47.025,
+      "text": "e cerco la migliore.",
+      "words": [
+        {
+          "text": "e",
+          "start": 46.145,
+          "end": 46.185
+        },
+        {
+          "text": "cerco",
+          "start": 46.245,
+          "end": 46.505
+        },
+        {
+          "text": "la",
+          "start": 46.545,
+          "end": 46.625
+        },
+        {
+          "text": "migliore.",
+          "start": 46.645,
+          "end": 47.025
+        }
+      ]
+    },
+    {
+      "start": 47.585,
+      "end": 52.346,
+      "text": "Provarle tutte è impossibile, quindi gli algoritmi si accontentano di soluzioni buone.",
+      "words": [
+        {
+          "text": "Provarle",
+          "start": 47.585,
+          "end": 48.025
+        },
+        {
+          "text": "tutte",
+          "start": 48.065,
+          "end": 48.445
+        },
+        {
+          "text": "è",
+          "start": 48.625,
+          "end": 48.665
+        },
+        {
+          "text": "impossibile,",
+          "start": 48.725,
+          "end": 49.346
+        },
+        {
+          "text": "quindi",
+          "start": 49.726,
+          "end": 49.966
+        },
+        {
+          "text": "gli",
+          "start": 50.006,
+          "end": 50.106
+        },
+        {
+          "text": "algoritmi",
+          "start": 50.126,
+          "end": 50.646
+        },
+        {
+          "text": "si",
+          "start": 50.746,
+          "end": 50.806
+        },
+        {
+          "text": "accontentano",
+          "start": 50.846,
+          "end": 51.406
+        },
+        {
+          "text": "di",
+          "start": 51.446,
+          "end": 51.506
+        },
+        {
+          "text": "soluzioni",
+          "start": 51.566,
+          "end": 52.006
+        },
+        {
+          "text": "buone.",
+          "start": 52.046,
+          "end": 52.346
+        }
+      ]
+    }
+  ]
+}

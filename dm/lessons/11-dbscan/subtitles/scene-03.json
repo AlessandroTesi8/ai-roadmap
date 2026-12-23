@@ -1,0 +1,811 @@
+{
+  "duration": 52.37,
+  "segments": [
+    {
+      "start": 0.423,
+      "end": 4.243,
+      "text": "Stessi nove punti dell'esercizio di K-means, ora con DBSCAN.",
+      "words": [
+        {
+          "text": "Stessi",
+          "start": 0.423,
+          "end": 0.763
+        },
+        {
+          "text": "nove",
+          "start": 0.823,
+          "end": 1.003
+        },
+        {
+          "text": "punti",
+          "start": 1.043,
+          "end": 1.343
+        },
+        {
+          "text": "dell'esercizio",
+          "start": 1.403,
+          "end": 2.083
+        },
+        {
+          "text": "di",
+          "start": 2.103,
+          "end": 2.163
+        },
+        {
+          "text": "K-means,",
+          "start": 2.223,
+          "end": 2.743
+        },
+        {
+          "text": "ora",
+          "start": 3.063,
+          "end": 3.223
+        },
+        {
+          "text": "con",
+          "start": 3.443,
+          "end": 3.623
+        },
+        {
+          "text": "DBSCAN.",
+          "start": 3.703,
+          "end": 4.243
+        }
+      ]
+    },
+    {
+      "start": 5.123,
+      "end": 7.604,
+      "text": "Trucco: lavora con i quadrati.",
+      "words": [
+        {
+          "text": "Trucco:",
+          "start": 5.123,
+          "end": 5.503
+        },
+        {
+          "text": "lavora",
+          "start": 6.164,
+          "end": 6.584
+        },
+        {
+          "text": "con",
+          "start": 6.744,
+          "end": 6.904
+        },
+        {
+          "text": "i",
+          "start": 6.944,
+          "end": 6.984
+        },
+        {
+          "text": "quadrati.",
+          "start": 7.044,
+          "end": 7.604
+        }
+      ]
+    },
+    {
+      "start": 8.664,
+      "end": 11.564,
+      "text": "Uno virgola otto al quadrato fa tre virgola ventiquattro,",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 8.664,
+          "end": 8.784
+        },
+        {
+          "text": "virgola",
+          "start": 8.824,
+          "end": 9.144
+        },
+        {
+          "text": "otto",
+          "start": 9.184,
+          "end": 9.384
+        },
+        {
+          "text": "al",
+          "start": 9.404,
+          "end": 9.484
+        },
+        {
+          "text": "quadrato",
+          "start": 9.524,
+          "end": 9.964
+        },
+        {
+          "text": "fa",
+          "start": 10.044,
+          "end": 10.124
+        },
+        {
+          "text": "tre",
+          "start": 10.384,
+          "end": 10.504
+        },
+        {
+          "text": "virgola",
+          "start": 10.584,
+          "end": 10.904
+        },
+        {
+          "text": "ventiquattro,",
+          "start": 10.924,
+          "end": 11.564
+        }
+      ]
+    },
+    {
+      "start": 11.864,
+      "end": 16.165,
+      "text": "quindi due punti sono vicini se la somma dei quadrati delle differenze è al massimo",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 11.864,
+          "end": 12.044
+        },
+        {
+          "text": "due",
+          "start": 12.124,
+          "end": 12.244
+        },
+        {
+          "text": "punti",
+          "start": 12.284,
+          "end": 12.584
+        },
+        {
+          "text": "sono",
+          "start": 12.644,
+          "end": 12.824
+        },
+        {
+          "text": "vicini",
+          "start": 12.884,
+          "end": 13.285
+        },
+        {
+          "text": "se",
+          "start": 13.505,
+          "end": 13.585
+        },
+        {
+          "text": "la",
+          "start": 13.625,
+          "end": 13.685
+        },
+        {
+          "text": "somma",
+          "start": 13.725,
+          "end": 13.965
+        },
+        {
+          "text": "dei",
+          "start": 14.005,
+          "end": 14.145
+        },
+        {
+          "text": "quadrati",
+          "start": 14.185,
+          "end": 14.645
+        },
+        {
+          "text": "delle",
+          "start": 14.765,
+          "end": 14.925
+        },
+        {
+          "text": "differenze",
+          "start": 14.965,
+          "end": 15.485
+        },
+        {
+          "text": "è",
+          "start": 15.625,
+          "end": 15.665
+        },
+        {
+          "text": "al",
+          "start": 15.705,
+          "end": 15.785
+        },
+        {
+          "text": "massimo",
+          "start": 15.825,
+          "end": 16.165
+        }
+      ]
+    },
+    {
+      "start": 16.225,
+      "end": 16.345,
+      "text": "tre.",
+      "words": [
+        {
+          "text": "tre.",
+          "start": 16.225,
+          "end": 16.345
+        }
+      ]
+    },
+    {
+      "start": 17.405,
+      "end": 19.805,
+      "text": "P sette vede P uno e P quattro:",
+      "words": [
+        {
+          "text": "P",
+          "start": 17.405,
+          "end": 17.445
+        },
+        {
+          "text": "sette",
+          "start": 17.585,
+          "end": 17.965
+        },
+        {
+          "text": "vede",
+          "start": 18.245,
+          "end": 18.465
+        },
+        {
+          "text": "P",
+          "start": 18.565,
+          "end": 18.605
+        },
+        {
+          "text": "uno",
+          "start": 18.785,
+          "end": 18.965
+        },
+        {
+          "text": "e",
+          "start": 19.165,
+          "end": 19.205
+        },
+        {
+          "text": "P",
+          "start": 19.265,
+          "end": 19.305
+        },
+        {
+          "text": "quattro:",
+          "start": 19.425,
+          "end": 19.805
+        }
+      ]
+    },
+    {
+      "start": 20.406,
+      "end": 22.446,
+      "text": "con sé stesso sono tre, è un core.",
+      "words": [
+        {
+          "text": "con",
+          "start": 20.406,
+          "end": 20.566
+        },
+        {
+          "text": "sé",
+          "start": 20.606,
+          "end": 20.686
+        },
+        {
+          "text": "stesso",
+          "start": 20.726,
+          "end": 21.026
+        },
+        {
+          "text": "sono",
+          "start": 21.106,
+          "end": 21.266
+        },
+        {
+          "text": "tre,",
+          "start": 21.326,
+          "end": 21.446
+        },
+        {
+          "text": "è",
+          "start": 21.906,
+          "end": 21.946
+        },
+        {
+          "text": "un",
+          "start": 22.006,
+          "end": 22.086
+        },
+        {
+          "text": "core.",
+          "start": 22.166,
+          "end": 22.446
+        }
+      ]
+    },
+    {
+      "start": 23.386,
+      "end": 25.506,
+      "text": "P quattro vede P sette e P cinque:",
+      "words": [
+        {
+          "text": "P",
+          "start": 23.386,
+          "end": 23.426
+        },
+        {
+          "text": "quattro",
+          "start": 23.506,
+          "end": 23.846
+        },
+        {
+          "text": "vede",
+          "start": 23.906,
+          "end": 24.106
+        },
+        {
+          "text": "P",
+          "start": 24.186,
+          "end": 24.226
+        },
+        {
+          "text": "sette",
+          "start": 24.366,
+          "end": 24.726
+        },
+        {
+          "text": "e",
+          "start": 24.866,
+          "end": 24.906
+        },
+        {
+          "text": "P",
+          "start": 24.986,
+          "end": 25.026
+        },
+        {
+          "text": "cinque:",
+          "start": 25.126,
+          "end": 25.506
+        }
+      ]
+    },
+    {
+      "start": 26.086,
+      "end": 26.766,
+      "text": "core anche lui.",
+      "words": [
+        {
+          "text": "core",
+          "start": 26.086,
+          "end": 26.326
+        },
+        {
+          "text": "anche",
+          "start": 26.386,
+          "end": 26.546
+        },
+        {
+          "text": "lui.",
+          "start": 26.606,
+          "end": 26.766
+        }
+      ]
+    },
+    {
+      "start": 27.487,
+      "end": 29.687,
+      "text": "P uno e P cinque ne vedono uno solo,",
+      "words": [
+        {
+          "text": "P",
+          "start": 27.487,
+          "end": 27.527
+        },
+        {
+          "text": "uno",
+          "start": 27.687,
+          "end": 27.847
+        },
+        {
+          "text": "e",
+          "start": 27.907,
+          "end": 27.947
+        },
+        {
+          "text": "P",
+          "start": 27.987,
+          "end": 28.027
+        },
+        {
+          "text": "cinque",
+          "start": 28.147,
+          "end": 28.507
+        },
+        {
+          "text": "ne",
+          "start": 28.547,
+          "end": 28.607
+        },
+        {
+          "text": "vedono",
+          "start": 28.627,
+          "end": 28.907
+        },
+        {
+          "text": "uno",
+          "start": 29.127,
+          "end": 29.307
+        },
+        {
+          "text": "solo,",
+          "start": 29.407,
+          "end": 29.687
+        }
+      ]
+    },
+    {
+      "start": 30.027,
+      "end": 32.287,
+      "text": "ma quell'uno è un core: sono border.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 30.027,
+          "end": 30.087
+        },
+        {
+          "text": "quell'uno",
+          "start": 30.147,
+          "end": 30.567
+        },
+        {
+          "text": "è",
+          "start": 30.627,
+          "end": 30.667
+        },
+        {
+          "text": "un",
+          "start": 30.707,
+          "end": 30.787
+        },
+        {
+          "text": "core:",
+          "start": 30.867,
+          "end": 31.167
+        },
+        {
+          "text": "sono",
+          "start": 31.567,
+          "end": 31.747
+        },
+        {
+          "text": "border.",
+          "start": 31.867,
+          "end": 32.287
+        }
+      ]
+    },
+    {
+      "start": 33.287,
+      "end": 34.908,
+      "text": "P due e P tre si vedono a vicenda,",
+      "words": [
+        {
+          "text": "P",
+          "start": 33.287,
+          "end": 33.327
+        },
+        {
+          "text": "due",
+          "start": 33.447,
+          "end": 33.587
+        },
+        {
+          "text": "e",
+          "start": 33.607,
+          "end": 33.647
+        },
+        {
+          "text": "P",
+          "start": 33.667,
+          "end": 33.707
+        },
+        {
+          "text": "tre",
+          "start": 33.787,
+          "end": 33.927
+        },
+        {
+          "text": "si",
+          "start": 34.027,
+          "end": 34.087
+        },
+        {
+          "text": "vedono",
+          "start": 34.127,
+          "end": 34.368
+        },
+        {
+          "text": "a",
+          "start": 34.388,
+          "end": 34.428
+        },
+        {
+          "text": "vicenda,",
+          "start": 34.468,
+          "end": 34.908
+        }
+      ]
+    },
+    {
+      "start": 35.288,
+      "end": 37.528,
+      "text": "però sono in due, e ne servivano tre:",
+      "words": [
+        {
+          "text": "però",
+          "start": 35.288,
+          "end": 35.448
+        },
+        {
+          "text": "sono",
+          "start": 35.788,
+          "end": 35.988
+        },
+        {
+          "text": "in",
+          "start": 36.068,
+          "end": 36.128
+        },
+        {
+          "text": "due,",
+          "start": 36.188,
+          "end": 36.368
+        },
+        {
+          "text": "e",
+          "start": 36.728,
+          "end": 36.768
+        },
+        {
+          "text": "ne",
+          "start": 36.788,
+          "end": 36.828
+        },
+        {
+          "text": "servivano",
+          "start": 36.868,
+          "end": 37.328
+        },
+        {
+          "text": "tre:",
+          "start": 37.408,
+          "end": 37.528
+        }
+      ]
+    },
+    {
+      "start": 38.228,
+      "end": 39.208,
+      "text": "rumore, tutti e due.",
+      "words": [
+        {
+          "text": "rumore,",
+          "start": 38.228,
+          "end": 38.548
+        },
+        {
+          "text": "tutti",
+          "start": 38.728,
+          "end": 38.948
+        },
+        {
+          "text": "e",
+          "start": 38.988,
+          "end": 39.028
+        },
+        {
+          "text": "due.",
+          "start": 39.048,
+          "end": 39.208
+        }
+      ]
+    },
+    {
+      "start": 39.888,
+      "end": 41.108,
+      "text": "Gli altri sono isolati.",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 39.888,
+          "end": 40.008
+        },
+        {
+          "text": "altri",
+          "start": 40.048,
+          "end": 40.328
+        },
+        {
+          "text": "sono",
+          "start": 40.488,
+          "end": 40.668
+        },
+        {
+          "text": "isolati.",
+          "start": 40.708,
+          "end": 41.108
+        }
+      ]
+    },
+    {
+      "start": 41.749,
+      "end": 45.049,
+      "text": "Un solo cluster, in alto a destra, e cinque punti di rumore.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 41.749,
+          "end": 41.829
+        },
+        {
+          "text": "solo",
+          "start": 41.869,
+          "end": 42.029
+        },
+        {
+          "text": "cluster,",
+          "start": 42.069,
+          "end": 42.469
+        },
+        {
+          "text": "in",
+          "start": 42.709,
+          "end": 42.769
+        },
+        {
+          "text": "alto",
+          "start": 42.809,
+          "end": 42.949
+        },
+        {
+          "text": "a",
+          "start": 42.989,
+          "end": 43.029
+        },
+        {
+          "text": "destra,",
+          "start": 43.029,
+          "end": 43.389
+        },
+        {
+          "text": "e",
+          "start": 43.789,
+          "end": 43.829
+        },
+        {
+          "text": "cinque",
+          "start": 43.929,
+          "end": 44.269
+        },
+        {
+          "text": "punti",
+          "start": 44.309,
+          "end": 44.569
+        },
+        {
+          "text": "di",
+          "start": 44.609,
+          "end": 44.649
+        },
+        {
+          "text": "rumore.",
+          "start": 44.709,
+          "end": 45.049
+        }
+      ]
+    },
+    {
+      "start": 45.929,
+      "end": 48.389,
+      "text": "K-means con gli stessi dati aveva detto due gruppi.",
+      "words": [
+        {
+          "text": "K-means",
+          "start": 45.929,
+          "end": 46.449
+        },
+        {
+          "text": "con",
+          "start": 46.589,
+          "end": 46.689
+        },
+        {
+          "text": "gli",
+          "start": 46.689,
+          "end": 46.789
+        },
+        {
+          "text": "stessi",
+          "start": 46.829,
+          "end": 47.069
+        },
+        {
+          "text": "dati",
+          "start": 47.129,
+          "end": 47.349
+        },
+        {
+          "text": "aveva",
+          "start": 47.389,
+          "end": 47.569
+        },
+        {
+          "text": "detto",
+          "start": 47.629,
+          "end": 47.829
+        },
+        {
+          "text": "due",
+          "start": 47.909,
+          "end": 48.029
+        },
+        {
+          "text": "gruppi.",
+          "start": 48.069,
+          "end": 48.389
+        }
+      ]
+    },
+    {
+      "start": 49.07,
+      "end": 51.87,
+      "text": "Nessuno dei due sbaglia: rispondono a domande diverse.",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 49.07,
+          "end": 49.39
+        },
+        {
+          "text": "dei",
+          "start": 49.43,
+          "end": 49.55
+        },
+        {
+          "text": "due",
+          "start": 49.57,
+          "end": 49.71
+        },
+        {
+          "text": "sbaglia:",
+          "start": 49.75,
+          "end": 50.13
+        },
+        {
+          "text": "rispondono",
+          "start": 50.49,
+          "end": 50.91
+        },
+        {
+          "text": "a",
+          "start": 50.95,
+          "end": 50.99
+        },
+        {
+          "text": "domande",
+          "start": 51.07,
+          "end": 51.41
+        },
+        {
+          "text": "diverse.",
+          "start": 51.45,
+          "end": 51.87
+        }
+      ]
+    }
+  ]
+}

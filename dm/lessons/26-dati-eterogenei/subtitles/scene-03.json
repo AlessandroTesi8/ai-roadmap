@@ -1,0 +1,673 @@
+{
+  "duration": 51.273,
+  "segments": [
+    {
+      "start": 0.35,
+      "end": 3.93,
+      "text": "Dati misti e dati multi-view non sono la stessa cosa.",
+      "words": [
+        {
+          "text": "Dati",
+          "start": 0.35,
+          "end": 0.57
+        },
+        {
+          "text": "misti",
+          "start": 0.65,
+          "end": 1.09
+        },
+        {
+          "text": "e",
+          "start": 1.33,
+          "end": 1.37
+        },
+        {
+          "text": "dati",
+          "start": 1.49,
+          "end": 1.73
+        },
+        {
+          "text": "multi-view",
+          "start": 1.89,
+          "end": 2.49
+        },
+        {
+          "text": "non",
+          "start": 2.87,
+          "end": 3.01
+        },
+        {
+          "text": "sono",
+          "start": 3.05,
+          "end": 3.25
+        },
+        {
+          "text": "la",
+          "start": 3.29,
+          "end": 3.35
+        },
+        {
+          "text": "stessa",
+          "start": 3.39,
+          "end": 3.63
+        },
+        {
+          "text": "cosa.",
+          "start": 3.67,
+          "end": 3.93
+        }
+      ]
+    },
+    {
+      "start": 4.85,
+      "end": 7.41,
+      "text": "Misti: una tabella con colonne di tipo diverso.",
+      "words": [
+        {
+          "text": "Misti:",
+          "start": 4.85,
+          "end": 5.19
+        },
+        {
+          "text": "una",
+          "start": 5.57,
+          "end": 5.69
+        },
+        {
+          "text": "tabella",
+          "start": 5.73,
+          "end": 6.07
+        },
+        {
+          "text": "con",
+          "start": 6.11,
+          "end": 6.23
+        },
+        {
+          "text": "colonne",
+          "start": 6.27,
+          "end": 6.63
+        },
+        {
+          "text": "di",
+          "start": 6.67,
+          "end": 6.73
+        },
+        {
+          "text": "tipo",
+          "start": 6.75,
+          "end": 6.93
+        },
+        {
+          "text": "diverso.",
+          "start": 6.97,
+          "end": 7.41
+        }
+      ]
+    },
+    {
+      "start": 7.91,
+      "end": 12.05,
+      "text": "Multi-view: gli stessi oggetti descritti da fonti diverse, immagini,",
+      "words": [
+        {
+          "text": "Multi-view:",
+          "start": 7.91,
+          "end": 8.39
+        },
+        {
+          "text": "gli",
+          "start": 8.67,
+          "end": 8.83
+        },
+        {
+          "text": "stessi",
+          "start": 8.89,
+          "end": 9.21
+        },
+        {
+          "text": "oggetti",
+          "start": 9.27,
+          "end": 9.63
+        },
+        {
+          "text": "descritti",
+          "start": 9.67,
+          "end": 10.09
+        },
+        {
+          "text": "da",
+          "start": 10.13,
+          "end": 10.19
+        },
+        {
+          "text": "fonti",
+          "start": 10.25,
+          "end": 10.49
+        },
+        {
+          "text": "diverse,",
+          "start": 10.53,
+          "end": 11.01
+        },
+        {
+          "text": "immagini,",
+          "start": 11.39,
+          "end": 12.05
+        }
+      ]
+    },
+    {
+      "start": 12.21,
+      "end": 13.491,
+      "text": "testo, comportamento.",
+      "words": [
+        {
+          "text": "testo,",
+          "start": 12.21,
+          "end": 12.71
+        },
+        {
+          "text": "comportamento.",
+          "start": 12.77,
+          "end": 13.491
+        }
+      ]
+    },
+    {
+      "start": 14.331,
+      "end": 15.031,
+      "text": "Quando le unisci?",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 14.331,
+          "end": 14.531
+        },
+        {
+          "text": "le",
+          "start": 14.571,
+          "end": 14.631
+        },
+        {
+          "text": "unisci?",
+          "start": 14.671,
+          "end": 15.031
+        }
+      ]
+    },
+    {
+      "start": 15.931,
+      "end": 19.811,
+      "text": "Prima: metti in fila tutte le caratteristiche, e fai un clustering solo.",
+      "words": [
+        {
+          "text": "Prima:",
+          "start": 15.931,
+          "end": 16.191
+        },
+        {
+          "text": "metti",
+          "start": 16.551,
+          "end": 16.751
+        },
+        {
+          "text": "in",
+          "start": 16.811,
+          "end": 16.871
+        },
+        {
+          "text": "fila",
+          "start": 16.911,
+          "end": 17.171
+        },
+        {
+          "text": "tutte",
+          "start": 17.271,
+          "end": 17.551
+        },
+        {
+          "text": "le",
+          "start": 17.591,
+          "end": 17.651
+        },
+        {
+          "text": "caratteristiche,",
+          "start": 17.671,
+          "end": 18.411
+        },
+        {
+          "text": "e",
+          "start": 18.591,
+          "end": 18.631
+        },
+        {
+          "text": "fai",
+          "start": 18.671,
+          "end": 18.851
+        },
+        {
+          "text": "un",
+          "start": 18.891,
+          "end": 18.971
+        },
+        {
+          "text": "clustering",
+          "start": 18.991,
+          "end": 19.471
+        },
+        {
+          "text": "solo.",
+          "start": 19.551,
+          "end": 19.811
+        }
+      ]
+    },
+    {
+      "start": 20.411,
+      "end": 21.531,
+      "text": "Il rischio è lo squilibrio.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 20.411,
+          "end": 20.511
+        },
+        {
+          "text": "rischio",
+          "start": 20.551,
+          "end": 20.851
+        },
+        {
+          "text": "è",
+          "start": 20.911,
+          "end": 20.951
+        },
+        {
+          "text": "lo",
+          "start": 20.971,
+          "end": 21.031
+        },
+        {
+          "text": "squilibrio.",
+          "start": 21.051,
+          "end": 21.531
+        }
+      ]
+    },
+    {
+      "start": 22.171,
+      "end": 26.491,
+      "text": "Cinque colonne anagrafiche contro quattrocento caratteristiche estratte dalla serie:",
+      "words": [
+        {
+          "text": "Cinque",
+          "start": 22.171,
+          "end": 22.491
+        },
+        {
+          "text": "colonne",
+          "start": 22.511,
+          "end": 22.811
+        },
+        {
+          "text": "anagrafiche",
+          "start": 22.851,
+          "end": 23.451
+        },
+        {
+          "text": "contro",
+          "start": 23.631,
+          "end": 23.951
+        },
+        {
+          "text": "quattrocento",
+          "start": 24.071,
+          "end": 24.831
+        },
+        {
+          "text": "caratteristiche",
+          "start": 24.871,
+          "end": 25.571
+        },
+        {
+          "text": "estratte",
+          "start": 25.611,
+          "end": 25.951
+        },
+        {
+          "text": "dalla",
+          "start": 25.971,
+          "end": 26.151
+        },
+        {
+          "text": "serie:",
+          "start": 26.191,
+          "end": 26.491
+        }
+      ]
+    },
+    {
+      "start": 27.031,
+      "end": 28.472,
+      "text": "la distanza la decide la serie.",
+      "words": [
+        {
+          "text": "la",
+          "start": 27.031,
+          "end": 27.091
+        },
+        {
+          "text": "distanza",
+          "start": 27.131,
+          "end": 27.491
+        },
+        {
+          "text": "la",
+          "start": 27.631,
+          "end": 27.691
+        },
+        {
+          "text": "decide",
+          "start": 27.731,
+          "end": 28.031
+        },
+        {
+          "text": "la",
+          "start": 28.091,
+          "end": 28.151
+        },
+        {
+          "text": "serie.",
+          "start": 28.191,
+          "end": 28.472
+        }
+      ]
+    },
+    {
+      "start": 29.352,
+      "end": 32.892,
+      "text": "Si rimedia scalando, selezionando, o pesando le viste.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 29.352,
+          "end": 29.412
+        },
+        {
+          "text": "rimedia",
+          "start": 29.452,
+          "end": 29.732
+        },
+        {
+          "text": "scalando,",
+          "start": 29.952,
+          "end": 30.492
+        },
+        {
+          "text": "selezionando,",
+          "start": 30.812,
+          "end": 31.712
+        },
+        {
+          "text": "o",
+          "start": 31.952,
+          "end": 31.992
+        },
+        {
+          "text": "pesando",
+          "start": 32.052,
+          "end": 32.432
+        },
+        {
+          "text": "le",
+          "start": 32.472,
+          "end": 32.532
+        },
+        {
+          "text": "viste.",
+          "start": 32.572,
+          "end": 32.892
+        }
+      ]
+    },
+    {
+      "start": 33.652,
+      "end": 38.912,
+      "text": "Oppure con un autoencoder, una rete che impara a riassumere ogni fonte in pochi numeri.",
+      "words": [
+        {
+          "text": "Oppure",
+          "start": 33.652,
+          "end": 33.992
+        },
+        {
+          "text": "con",
+          "start": 34.092,
+          "end": 34.212
+        },
+        {
+          "text": "un",
+          "start": 34.252,
+          "end": 34.332
+        },
+        {
+          "text": "autoencoder,",
+          "start": 34.372,
+          "end": 35.072
+        },
+        {
+          "text": "una",
+          "start": 35.512,
+          "end": 35.632
+        },
+        {
+          "text": "rete",
+          "start": 35.672,
+          "end": 35.892
+        },
+        {
+          "text": "che",
+          "start": 35.932,
+          "end": 36.032
+        },
+        {
+          "text": "impara",
+          "start": 36.092,
+          "end": 36.472
+        },
+        {
+          "text": "a",
+          "start": 36.492,
+          "end": 36.532
+        },
+        {
+          "text": "riassumere",
+          "start": 36.572,
+          "end": 37.092
+        },
+        {
+          "text": "ogni",
+          "start": 37.252,
+          "end": 37.452
+        },
+        {
+          "text": "fonte",
+          "start": 37.572,
+          "end": 37.972
+        },
+        {
+          "text": "in",
+          "start": 38.172,
+          "end": 38.272
+        },
+        {
+          "text": "pochi",
+          "start": 38.332,
+          "end": 38.552
+        },
+        {
+          "text": "numeri.",
+          "start": 38.592,
+          "end": 38.912
+        }
+      ]
+    },
+    {
+      "start": 39.992,
+      "end": 44.313,
+      "text": "Dopo: ogni vista ha il suo clustering, e alla fine si mettono d'accordo.",
+      "words": [
+        {
+          "text": "Dopo:",
+          "start": 39.992,
+          "end": 40.232
+        },
+        {
+          "text": "ogni",
+          "start": 40.932,
+          "end": 41.152
+        },
+        {
+          "text": "vista",
+          "start": 41.232,
+          "end": 41.552
+        },
+        {
+          "text": "ha",
+          "start": 41.572,
+          "end": 41.652
+        },
+        {
+          "text": "il",
+          "start": 41.672,
+          "end": 41.752
+        },
+        {
+          "text": "suo",
+          "start": 41.772,
+          "end": 41.912
+        },
+        {
+          "text": "clustering,",
+          "start": 41.932,
+          "end": 42.512
+        },
+        {
+          "text": "e",
+          "start": 42.812,
+          "end": 42.852
+        },
+        {
+          "text": "alla",
+          "start": 42.892,
+          "end": 43.032
+        },
+        {
+          "text": "fine",
+          "start": 43.072,
+          "end": 43.272
+        },
+        {
+          "text": "si",
+          "start": 43.433,
+          "end": 43.513
+        },
+        {
+          "text": "mettono",
+          "start": 43.573,
+          "end": 43.833
+        },
+        {
+          "text": "d'accordo.",
+          "start": 43.873,
+          "end": 44.313
+        }
+      ]
+    },
+    {
+      "start": 45.333,
+      "end": 48.753,
+      "text": "Durante: le viste si influenzano mentre si formano i gruppi.",
+      "words": [
+        {
+          "text": "Durante:",
+          "start": 45.333,
+          "end": 45.813
+        },
+        {
+          "text": "le",
+          "start": 46.333,
+          "end": 46.413
+        },
+        {
+          "text": "viste",
+          "start": 46.453,
+          "end": 46.693
+        },
+        {
+          "text": "si",
+          "start": 46.753,
+          "end": 46.813
+        },
+        {
+          "text": "influenzano",
+          "start": 46.893,
+          "end": 47.573
+        },
+        {
+          "text": "mentre",
+          "start": 47.613,
+          "end": 47.833
+        },
+        {
+          "text": "si",
+          "start": 47.893,
+          "end": 47.953
+        },
+        {
+          "text": "formano",
+          "start": 47.993,
+          "end": 48.313
+        },
+        {
+          "text": "i",
+          "start": 48.373,
+          "end": 48.413
+        },
+        {
+          "text": "gruppi.",
+          "start": 48.413,
+          "end": 48.753
+        }
+      ]
+    },
+    {
+      "start": 49.193,
+      "end": 50.773,
+      "text": "Più potente, più complicato.",
+      "words": [
+        {
+          "text": "Più",
+          "start": 49.193,
+          "end": 49.293
+        },
+        {
+          "text": "potente,",
+          "start": 49.353,
+          "end": 49.813
+        },
+        {
+          "text": "più",
+          "start": 50.133,
+          "end": 50.233
+        },
+        {
+          "text": "complicato.",
+          "start": 50.273,
+          "end": 50.773
+        }
+      ]
+    }
+  ]
+}

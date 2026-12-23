@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Clustering gerarchico</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Clustering gerarchico</h1><p>Lezione 10 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Costruisci il dendrogramma</h2>
+<p class="lead">Trascina i punti, clic nel vuoto per aggiungerne, doppio clic per toglierli.</p>
+<label class="ctl"><span class="n">Distanza fra cluster</span><select id="gm"><option value="min">MIN (single link)</option><option value="max">MAX (complete link)</option><option value="avg">Media di gruppo</option><option value="cen">Centroidi</option><option value="ward">Ward</option></select></label>
+<label class="ctl"><span class="n">Unioni fatte</span><input type="range" id="gt" min="0" max="11" value="0" step="1"><output id="gto"></output></label>
+<div class="btns"><button id="g1">Nove punti</button><button id="g2">Due mezzelune</button><button id="g3">Due gruppi e un ponte</button></div>
+<div class="row"><div class="col"><canvas id="gcv" width="440" height="380"></canvas></div><div class="col"><canvas id="gd" width="460" height="380"></canvas></div></div>
+<div class="calc" id="go"></div>
+</section>
+</main>
+<script>
+{
+  let P, v;
+  const S = { a: [[1, 1.5], [1.8, 2.4], [2.6, 1.2], [5, 5], [5.9, 5.6], [5.4, 6.6], [8, 2], [8.8, 2.9], [7.6, 3.4]], b: Array.from({ length: 11 }, (_, i) => { const t = (i * Math.PI) / 10; return [3.7 + 2.6 * Math.cos(t), 4.6 + 2.8 * Math.sin(t)]; }).concat(Array.from({ length: 11 }, (_, i) => { const t = (i * Math.PI) / 10; return [6.3 - 2.6 * Math.cos(t), 5.6 - 2.8 * Math.sin(t)]; })), c: [[1, 5], [1.5, 6], [2, 4.6], [2.2, 5.6], [7.8, 5], [8.2, 6], [8.8, 4.7], [8.6, 5.5], [5, 5.2]] };
+  const D = (A, B, m) => { const q = A.flatMap((i) => B.map((j) => dist(P[i], P[j]))), c = (K) => [mean(K.map((i) => P[i][0])), mean(K.map((i) => P[i][1]))]; return m === "min" ? Math.min(...q) : m === "max" ? Math.max(...q) : m === "avg" ? mean(q) : m === "cen" ? dist(c(A), c(B)) : ((A.length * B.length) / (A.length + B.length)) * dist(c(A), c(B)) ** 2; };
+  const draw = () => {
+    const m = val("gm"), n = P.length; $("#gt").max = n - 1; const t = Math.min(val("gt"), n - 1); $("#gto").value = t;
+    let K = P.map((_, i) => ({ m: [i], h: 0 })); const M = []; let at = null;
+    if (!t) at = [...K];
+    while (K.length > 1) { let b = null; for (let i = 0; i < K.length; i++) for (let j = i + 1; j < K.length; j++) { const d = D(K[i].m, K[j].m, m); if (!b || d < b.d - 1e-9) b = { d, i, j }; } const z = { m: [...K[b.i].m, ...K[b.j].m], h: b.d, l: K[b.i], r: K[b.j] }; M.push(z); K = K.filter((_, q) => q !== b.i && q !== b.j).concat(z); if (M.length === t) at = [...K]; }
+    const col = {}; [...at].sort((a, b) => Math.min(...a.m) - Math.min(...b.m)).forEach((k, i) => k.m.forEach((x) => (col[x] = k.m.length > 1 ? PAL[i % 9] : "#8a9097")));
+    v = plot($("#gcv"), M.slice(0, t).map((z) => { let b = null; z.l.m.forEach((i) => z.r.m.forEach((j) => { const d = dist(P[i], P[j]); if (!b || d < b[0]) b = [d, i, j]; })); return { pts: [P[b[1]], P[b[2]]], color: "#c9ccd1" }; }), [0, 10, 0, 10], { marks: P.map((p, i) => [...p, col[i], n < 14 ? `${i + 1}` : ""]) });
+    const g = $("#gd").getContext("2d"), H = Math.max(...M.map((z) => z.h)) * 1.06, ord = K[0].m, X = (i) => 40 + ((ord.indexOf(i) + 0.5) * 410) / n, Y = (h) => 345 - (h / H) * 325;
+    g.fillStyle = "#fff"; g.fillRect(0, 0, 460, 380); g.font = "12px sans-serif"; g.fillStyle = "#5c6168"; for (let i = 0; i <= 4; i++) g.fillText(f2((H * i) / 4, 1), 4, Y((H * i) / 4) + 4);
+    const go = (z) => { if (!z.l) { z.x = X(z.m[0]); g.fillStyle = col[z.m[0]]; g.textAlign = "center"; g.fillText(z.m[0] + 1, z.x, 362); g.textAlign = "left"; return; } go(z.l); go(z.r); z.x = (z.l.x + z.r.x) / 2; const k = M.indexOf(z) < t; g.strokeStyle = k ? col[z.m[0]] : "#d0d3d8"; g.lineWidth = k ? 2.5 : 1.5; g.beginPath(); g.moveTo(z.l.x, Y(z.l.h)); g.lineTo(z.l.x, Y(z.h)); g.lineTo(z.r.x, Y(z.h)); g.lineTo(z.r.x, Y(z.r.h)); g.stroke(); }; go(K[0]);
+    $("#go").innerHTML = M.slice(0, Math.max(t, 1)).slice(-9).map((z, i, a) => `unione ${Math.max(t, 1) - a.length + i + 1}: {${z.l.m.map((x) => x + 1)}} + {${z.r.m.map((x) => x + 1)}} a ${m === "ward" ? "ΔSSE" : "distanza"} <b>${f2(z.h)}</b>${t ? "" : " (la prossima)"}`).join("\n") + `\nCluster adesso: ${n - t}${M.some((z, i) => i && z.h < M[i - 1].h - 1e-6) ? "\n<b>Inversione: un'unione è più bassa della precedente.</b> Succede con i centroidi." : ""}`;
+  };
+  const set = (k) => { P = S[k].map((p) => [...p]); $("#gt").max = P.length - 1; $("#gt").value = k === "b" ? P.length - 2 : 0; draw(); };
+  P = S.a.map((p) => [...p]); on("gm gt", draw); click("g1", () => set("a")); click("g2", () => set("b")); click("g3", () => set("c"));
+  drag($("#gcv"), () => ({ v, pts: P }), draw, { add: (x, y) => P.length < 26 && P.push([x, y]), del: (i) => P.length > 3 && P.splice(i, 1) });
+}
+</script>
+</body></html>

@@ -1,0 +1,811 @@
+{
+  "duration": 50.61,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 3.941,
+      "text": "La varianza dice quanto una variabile si muove attorno alla sua media.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.06,
+          "end": 0.12
+        },
+        {
+          "text": "varianza",
+          "start": 0.16,
+          "end": 0.62
+        },
+        {
+          "text": "dice",
+          "start": 0.88,
+          "end": 1.12
+        },
+        {
+          "text": "quanto",
+          "start": 1.24,
+          "end": 1.72
+        },
+        {
+          "text": "una",
+          "start": 1.8,
+          "end": 1.92
+        },
+        {
+          "text": "variabile",
+          "start": 1.96,
+          "end": 2.42
+        },
+        {
+          "text": "si",
+          "start": 2.48,
+          "end": 2.56
+        },
+        {
+          "text": "muove",
+          "start": 2.62,
+          "end": 2.86
+        },
+        {
+          "text": "attorno",
+          "start": 2.9,
+          "end": 3.3
+        },
+        {
+          "text": "alla",
+          "start": 3.32,
+          "end": 3.46
+        },
+        {
+          "text": "sua",
+          "start": 3.5,
+          "end": 3.62
+        },
+        {
+          "text": "media.",
+          "start": 3.661,
+          "end": 3.941
+        }
+      ]
+    },
+    {
+      "start": 4.901,
+      "end": 8.481,
+      "text": "La covarianza dice se due variabili si muovono insieme.",
+      "words": [
+        {
+          "text": "La",
+          "start": 4.901,
+          "end": 5.001
+        },
+        {
+          "text": "covarianza",
+          "start": 5.101,
+          "end": 5.881
+        },
+        {
+          "text": "dice",
+          "start": 6.261,
+          "end": 6.541
+        },
+        {
+          "text": "se",
+          "start": 6.641,
+          "end": 6.721
+        },
+        {
+          "text": "due",
+          "start": 6.841,
+          "end": 7.001
+        },
+        {
+          "text": "variabili",
+          "start": 7.041,
+          "end": 7.521
+        },
+        {
+          "text": "si",
+          "start": 7.601,
+          "end": 7.681
+        },
+        {
+          "text": "muovono",
+          "start": 7.721,
+          "end": 8.041
+        },
+        {
+          "text": "insieme.",
+          "start": 8.081,
+          "end": 8.481
+        }
+      ]
+    },
+    {
+      "start": 9.661,
+      "end": 13.002,
+      "text": "Per ogni oggetto prendi lo scarto di x, lo scarto di y,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 9.661,
+          "end": 9.801
+        },
+        {
+          "text": "ogni",
+          "start": 9.861,
+          "end": 10.001
+        },
+        {
+          "text": "oggetto",
+          "start": 10.061,
+          "end": 10.441
+        },
+        {
+          "text": "prendi",
+          "start": 10.601,
+          "end": 10.881
+        },
+        {
+          "text": "lo",
+          "start": 10.942,
+          "end": 11.002
+        },
+        {
+          "text": "scarto",
+          "start": 11.062,
+          "end": 11.382
+        },
+        {
+          "text": "di",
+          "start": 11.422,
+          "end": 11.482
+        },
+        {
+          "text": "x,",
+          "start": 11.622,
+          "end": 11.662
+        },
+        {
+          "text": "lo",
+          "start": 12.122,
+          "end": 12.202
+        },
+        {
+          "text": "scarto",
+          "start": 12.242,
+          "end": 12.582
+        },
+        {
+          "text": "di",
+          "start": 12.622,
+          "end": 12.682
+        },
+        {
+          "text": "y,",
+          "start": 12.962,
+          "end": 13.002
+        }
+      ]
+    },
+    {
+      "start": 13.382,
+      "end": 14.162,
+      "text": "e li moltiplichi.",
+      "words": [
+        {
+          "text": "e",
+          "start": 13.382,
+          "end": 13.422
+        },
+        {
+          "text": "li",
+          "start": 13.502,
+          "end": 13.562
+        },
+        {
+          "text": "moltiplichi.",
+          "start": 13.602,
+          "end": 14.162
+        }
+      ]
+    },
+    {
+      "start": 15.082,
+      "end": 17.702,
+      "text": "Se tutti e due stanno sopra la media, prodotto positivo.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 15.082,
+          "end": 15.162
+        },
+        {
+          "text": "tutti",
+          "start": 15.262,
+          "end": 15.462
+        },
+        {
+          "text": "e",
+          "start": 15.502,
+          "end": 15.542
+        },
+        {
+          "text": "due",
+          "start": 15.562,
+          "end": 15.702
+        },
+        {
+          "text": "stanno",
+          "start": 15.742,
+          "end": 15.982
+        },
+        {
+          "text": "sopra",
+          "start": 16.042,
+          "end": 16.262
+        },
+        {
+          "text": "la",
+          "start": 16.322,
+          "end": 16.362
+        },
+        {
+          "text": "media,",
+          "start": 16.382,
+          "end": 16.662
+        },
+        {
+          "text": "prodotto",
+          "start": 16.862,
+          "end": 17.222
+        },
+        {
+          "text": "positivo.",
+          "start": 17.262,
+          "end": 17.702
+        }
+      ]
+    },
+    {
+      "start": 18.162,
+      "end": 20.123,
+      "text": "Tutti e due sotto: ancora positivo.",
+      "words": [
+        {
+          "text": "Tutti",
+          "start": 18.162,
+          "end": 18.343
+        },
+        {
+          "text": "e",
+          "start": 18.383,
+          "end": 18.423
+        },
+        {
+          "text": "due",
+          "start": 18.443,
+          "end": 18.563
+        },
+        {
+          "text": "sotto:",
+          "start": 18.603,
+          "end": 18.883
+        },
+        {
+          "text": "ancora",
+          "start": 19.283,
+          "end": 19.623
+        },
+        {
+          "text": "positivo.",
+          "start": 19.663,
+          "end": 20.123
+        }
+      ]
+    },
+    {
+      "start": 20.743,
+      "end": 22.623,
+      "text": "Uno sopra e uno sotto, negativo.",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 20.743,
+          "end": 20.883
+        },
+        {
+          "text": "sopra",
+          "start": 20.943,
+          "end": 21.203
+        },
+        {
+          "text": "e",
+          "start": 21.263,
+          "end": 21.303
+        },
+        {
+          "text": "uno",
+          "start": 21.343,
+          "end": 21.463
+        },
+        {
+          "text": "sotto,",
+          "start": 21.523,
+          "end": 21.823
+        },
+        {
+          "text": "negativo.",
+          "start": 22.143,
+          "end": 22.623
+        }
+      ]
+    },
+    {
+      "start": 23.323,
+      "end": 24.923,
+      "text": "Vince il quadrante che ha più peso.",
+      "words": [
+        {
+          "text": "Vince",
+          "start": 23.323,
+          "end": 23.623
+        },
+        {
+          "text": "il",
+          "start": 23.663,
+          "end": 23.723
+        },
+        {
+          "text": "quadrante",
+          "start": 23.743,
+          "end": 24.243
+        },
+        {
+          "text": "che",
+          "start": 24.283,
+          "end": 24.383
+        },
+        {
+          "text": "ha",
+          "start": 24.403,
+          "end": 24.443
+        },
+        {
+          "text": "più",
+          "start": 24.503,
+          "end": 24.583
+        },
+        {
+          "text": "peso.",
+          "start": 24.643,
+          "end": 24.923
+        }
+      ]
+    },
+    {
+      "start": 26.144,
+      "end": 29.164,
+      "text": "Tre punti: i prodotti sono due, zero e tre.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 26.144,
+          "end": 26.244
+        },
+        {
+          "text": "punti:",
+          "start": 26.324,
+          "end": 26.604
+        },
+        {
+          "text": "i",
+          "start": 26.944,
+          "end": 26.984
+        },
+        {
+          "text": "prodotti",
+          "start": 27.024,
+          "end": 27.364
+        },
+        {
+          "text": "sono",
+          "start": 27.404,
+          "end": 27.584
+        },
+        {
+          "text": "due,",
+          "start": 27.704,
+          "end": 27.964
+        },
+        {
+          "text": "zero",
+          "start": 28.364,
+          "end": 28.644
+        },
+        {
+          "text": "e",
+          "start": 28.884,
+          "end": 28.924
+        },
+        {
+          "text": "tre.",
+          "start": 29.024,
+          "end": 29.164
+        }
+      ]
+    },
+    {
+      "start": 29.724,
+      "end": 33.185,
+      "text": "Somma cinque, diviso n meno uno, cioè due, fa due e mezzo.",
+      "words": [
+        {
+          "text": "Somma",
+          "start": 29.724,
+          "end": 29.964
+        },
+        {
+          "text": "cinque,",
+          "start": 30.024,
+          "end": 30.384
+        },
+        {
+          "text": "diviso",
+          "start": 30.664,
+          "end": 30.964
+        },
+        {
+          "text": "n",
+          "start": 31.144,
+          "end": 31.184
+        },
+        {
+          "text": "meno",
+          "start": 31.244,
+          "end": 31.404
+        },
+        {
+          "text": "uno,",
+          "start": 31.524,
+          "end": 31.704
+        },
+        {
+          "text": "cioè",
+          "start": 31.824,
+          "end": 31.984
+        },
+        {
+          "text": "due,",
+          "start": 32.044,
+          "end": 32.244
+        },
+        {
+          "text": "fa",
+          "start": 32.484,
+          "end": 32.564
+        },
+        {
+          "text": "due",
+          "start": 32.664,
+          "end": 32.805
+        },
+        {
+          "text": "e",
+          "start": 32.825,
+          "end": 32.865
+        },
+        {
+          "text": "mezzo.",
+          "start": 32.885,
+          "end": 33.185
+        }
+      ]
+    },
+    {
+      "start": 34.285,
+      "end": 36.585,
+      "text": "E la covarianza di una variabile con sé stessa?",
+      "words": [
+        {
+          "text": "E",
+          "start": 34.285,
+          "end": 34.325
+        },
+        {
+          "text": "la",
+          "start": 34.445,
+          "end": 34.525
+        },
+        {
+          "text": "covarianza",
+          "start": 34.585,
+          "end": 35.185
+        },
+        {
+          "text": "di",
+          "start": 35.225,
+          "end": 35.265
+        },
+        {
+          "text": "una",
+          "start": 35.305,
+          "end": 35.405
+        },
+        {
+          "text": "variabile",
+          "start": 35.445,
+          "end": 35.865
+        },
+        {
+          "text": "con",
+          "start": 35.905,
+          "end": 36.025
+        },
+        {
+          "text": "sé",
+          "start": 36.085,
+          "end": 36.165
+        },
+        {
+          "text": "stessa?",
+          "start": 36.225,
+          "end": 36.585
+        }
+      ]
+    },
+    {
+      "start": 37.105,
+      "end": 37.765,
+      "text": "È la varianza.",
+      "words": [
+        {
+          "text": "È",
+          "start": 37.105,
+          "end": 37.145
+        },
+        {
+          "text": "la",
+          "start": 37.225,
+          "end": 37.265
+        },
+        {
+          "text": "varianza.",
+          "start": 37.305,
+          "end": 37.765
+        }
+      ]
+    },
+    {
+      "start": 38.745,
+      "end": 39.365,
+      "text": "C'è un difetto.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 38.745,
+          "end": 38.865
+        },
+        {
+          "text": "un",
+          "start": 38.905,
+          "end": 38.965
+        },
+        {
+          "text": "difetto.",
+          "start": 38.965,
+          "end": 39.365
+        }
+      ]
+    },
+    {
+      "start": 40.005,
+      "end": 41.306,
+      "text": "Due e mezzo è tanto o poco?",
+      "words": [
+        {
+          "text": "Due",
+          "start": 40.005,
+          "end": 40.146
+        },
+        {
+          "text": "e",
+          "start": 40.166,
+          "end": 40.206
+        },
+        {
+          "text": "mezzo",
+          "start": 40.186,
+          "end": 40.446
+        },
+        {
+          "text": "è",
+          "start": 40.526,
+          "end": 40.566
+        },
+        {
+          "text": "tanto",
+          "start": 40.626,
+          "end": 40.926
+        },
+        {
+          "text": "o",
+          "start": 40.946,
+          "end": 40.986
+        },
+        {
+          "text": "poco?",
+          "start": 41.046,
+          "end": 41.306
+        }
+      ]
+    },
+    {
+      "start": 41.926,
+      "end": 42.266,
+      "text": "Non si sa.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 41.926,
+          "end": 42.046
+        },
+        {
+          "text": "si",
+          "start": 42.066,
+          "end": 42.146
+        },
+        {
+          "text": "sa.",
+          "start": 42.186,
+          "end": 42.266
+        }
+      ]
+    },
+    {
+      "start": 43.066,
+      "end": 45.926,
+      "text": "Se misuri i redditi in migliaia, il numero si divide per mille,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 43.066,
+          "end": 43.146
+        },
+        {
+          "text": "misuri",
+          "start": 43.186,
+          "end": 43.486
+        },
+        {
+          "text": "i",
+          "start": 43.506,
+          "end": 43.546
+        },
+        {
+          "text": "redditi",
+          "start": 43.586,
+          "end": 43.926
+        },
+        {
+          "text": "in",
+          "start": 43.946,
+          "end": 43.986
+        },
+        {
+          "text": "migliaia,",
+          "start": 44.006,
+          "end": 44.486
+        },
+        {
+          "text": "il",
+          "start": 44.686,
+          "end": 44.766
+        },
+        {
+          "text": "numero",
+          "start": 44.826,
+          "end": 45.066
+        },
+        {
+          "text": "si",
+          "start": 45.106,
+          "end": 45.186
+        },
+        {
+          "text": "divide",
+          "start": 45.226,
+          "end": 45.466
+        },
+        {
+          "text": "per",
+          "start": 45.506,
+          "end": 45.606
+        },
+        {
+          "text": "mille,",
+          "start": 45.646,
+          "end": 45.926
+        }
+      ]
+    },
+    {
+      "start": 46.146,
+      "end": 47.567,
+      "text": "ma la relazione è la stessa.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 46.146,
+          "end": 46.206
+        },
+        {
+          "text": "la",
+          "start": 46.266,
+          "end": 46.346
+        },
+        {
+          "text": "relazione",
+          "start": 46.386,
+          "end": 46.886
+        },
+        {
+          "text": "è",
+          "start": 47.006,
+          "end": 47.046
+        },
+        {
+          "text": "la",
+          "start": 47.106,
+          "end": 47.166
+        },
+        {
+          "text": "stessa.",
+          "start": 47.226,
+          "end": 47.567
+        }
+      ]
+    },
+    {
+      "start": 48.127,
+      "end": 49.887,
+      "text": "Il segno si legge, la grandezza no.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 48.127,
+          "end": 48.207
+        },
+        {
+          "text": "segno",
+          "start": 48.267,
+          "end": 48.487
+        },
+        {
+          "text": "si",
+          "start": 48.547,
+          "end": 48.627
+        },
+        {
+          "text": "legge,",
+          "start": 48.667,
+          "end": 48.927
+        },
+        {
+          "text": "la",
+          "start": 49.227,
+          "end": 49.307
+        },
+        {
+          "text": "grandezza",
+          "start": 49.347,
+          "end": 49.767
+        },
+        {
+          "text": "no.",
+          "start": 49.827,
+          "end": 49.887
+        }
+      ]
+    }
+  ]
+}

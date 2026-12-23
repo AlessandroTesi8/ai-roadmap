@@ -1,0 +1,725 @@
+{
+  "duration": 44.644,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 4.44,
+      "text": "L'algoritmo si chiama GSP, e segue Apriori: genera, pota,",
+      "words": [
+        {
+          "text": "L'algoritmo",
+          "start": 0.04,
+          "end": 0.6
+        },
+        {
+          "text": "si",
+          "start": 0.76,
+          "end": 0.82
+        },
+        {
+          "text": "chiama",
+          "start": 0.88,
+          "end": 1.12
+        },
+        {
+          "text": "GSP,",
+          "start": 1.24,
+          "end": 1.76
+        },
+        {
+          "text": "e",
+          "start": 2.2,
+          "end": 2.24
+        },
+        {
+          "text": "segue",
+          "start": 2.28,
+          "end": 2.54
+        },
+        {
+          "text": "Apriori:",
+          "start": 2.64,
+          "end": 3.06
+        },
+        {
+          "text": "genera,",
+          "start": 3.48,
+          "end": 3.86
+        },
+        {
+          "text": "pota,",
+          "start": 4.14,
+          "end": 4.44
+        }
+      ]
+    },
+    {
+      "start": 4.82,
+      "end": 5.86,
+      "text": "conta, elimina.",
+      "words": [
+        {
+          "text": "conta,",
+          "start": 4.82,
+          "end": 5.16
+        },
+        {
+          "text": "elimina.",
+          "start": 5.48,
+          "end": 5.86
+        }
+      ]
+    },
+    {
+      "start": 6.561,
+      "end": 7.601,
+      "text": "Cambia il modo di unire.",
+      "words": [
+        {
+          "text": "Cambia",
+          "start": 6.561,
+          "end": 6.841
+        },
+        {
+          "text": "il",
+          "start": 6.901,
+          "end": 6.961
+        },
+        {
+          "text": "modo",
+          "start": 7.001,
+          "end": 7.181
+        },
+        {
+          "text": "di",
+          "start": 7.221,
+          "end": 7.281
+        },
+        {
+          "text": "unire.",
+          "start": 7.341,
+          "end": 7.601
+        }
+      ]
+    },
+    {
+      "start": 8.101,
+      "end": 11.001,
+      "text": "Togli il primo evento da una sequenza, l'ultimo dall'altra.",
+      "words": [
+        {
+          "text": "Togli",
+          "start": 8.101,
+          "end": 8.361
+        },
+        {
+          "text": "il",
+          "start": 8.421,
+          "end": 8.501
+        },
+        {
+          "text": "primo",
+          "start": 8.541,
+          "end": 8.721
+        },
+        {
+          "text": "evento",
+          "start": 8.781,
+          "end": 9.081
+        },
+        {
+          "text": "da",
+          "start": 9.121,
+          "end": 9.181
+        },
+        {
+          "text": "una",
+          "start": 9.221,
+          "end": 9.321
+        },
+        {
+          "text": "sequenza,",
+          "start": 9.381,
+          "end": 9.841
+        },
+        {
+          "text": "l'ultimo",
+          "start": 10.201,
+          "end": 10.521
+        },
+        {
+          "text": "dall'altra.",
+          "start": 10.561,
+          "end": 11.001
+        }
+      ]
+    },
+    {
+      "start": 11.601,
+      "end": 15.181,
+      "text": "Se quello che resta è identico, si incastrano come due tessere del domino.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 11.601,
+          "end": 11.681
+        },
+        {
+          "text": "quello",
+          "start": 11.721,
+          "end": 11.961
+        },
+        {
+          "text": "che",
+          "start": 11.981,
+          "end": 12.081
+        },
+        {
+          "text": "resta",
+          "start": 12.161,
+          "end": 12.401
+        },
+        {
+          "text": "è",
+          "start": 12.441,
+          "end": 12.481
+        },
+        {
+          "text": "identico,",
+          "start": 12.501,
+          "end": 13.001
+        },
+        {
+          "text": "si",
+          "start": 13.281,
+          "end": 13.341
+        },
+        {
+          "text": "incastrano",
+          "start": 13.401,
+          "end": 13.901
+        },
+        {
+          "text": "come",
+          "start": 13.941,
+          "end": 14.101
+        },
+        {
+          "text": "due",
+          "start": 14.181,
+          "end": 14.321
+        },
+        {
+          "text": "tessere",
+          "start": 14.361,
+          "end": 14.701
+        },
+        {
+          "text": "del",
+          "start": 14.721,
+          "end": 14.841
+        },
+        {
+          "text": "domino.",
+          "start": 14.861,
+          "end": 15.181
+        }
+      ]
+    },
+    {
+      "start": 16.041,
+      "end": 17.181,
+      "text": "Dove va il nuovo evento?",
+      "words": [
+        {
+          "text": "Dove",
+          "start": 16.041,
+          "end": 16.261
+        },
+        {
+          "text": "va",
+          "start": 16.321,
+          "end": 16.421
+        },
+        {
+          "text": "il",
+          "start": 16.521,
+          "end": 16.581
+        },
+        {
+          "text": "nuovo",
+          "start": 16.641,
+          "end": 16.801
+        },
+        {
+          "text": "evento?",
+          "start": 16.841,
+          "end": 17.181
+        }
+      ]
+    },
+    {
+      "start": 17.801,
+      "end": 18.442,
+      "text": "Copia da w due.",
+      "words": [
+        {
+          "text": "Copia",
+          "start": 17.801,
+          "end": 18.021
+        },
+        {
+          "text": "da",
+          "start": 18.041,
+          "end": 18.102
+        },
+        {
+          "text": "w",
+          "start": 18.142,
+          "end": 18.182
+        },
+        {
+          "text": "due.",
+          "start": 18.282,
+          "end": 18.442
+        }
+      ]
+    },
+    {
+      "start": 19.082,
+      "end": 21.622,
+      "text": "Se lì il cinque sta nello stesso elemento del quattro,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 19.082,
+          "end": 19.182
+        },
+        {
+          "text": "lì",
+          "start": 19.322,
+          "end": 19.422
+        },
+        {
+          "text": "il",
+          "start": 19.642,
+          "end": 19.722
+        },
+        {
+          "text": "cinque",
+          "start": 19.782,
+          "end": 20.082
+        },
+        {
+          "text": "sta",
+          "start": 20.122,
+          "end": 20.222
+        },
+        {
+          "text": "nello",
+          "start": 20.262,
+          "end": 20.462
+        },
+        {
+          "text": "stesso",
+          "start": 20.502,
+          "end": 20.762
+        },
+        {
+          "text": "elemento",
+          "start": 20.802,
+          "end": 21.102
+        },
+        {
+          "text": "del",
+          "start": 21.142,
+          "end": 21.242
+        },
+        {
+          "text": "quattro,",
+          "start": 21.282,
+          "end": 21.622
+        }
+      ]
+    },
+    {
+      "start": 21.862,
+      "end": 22.502,
+      "text": "resta insieme.",
+      "words": [
+        {
+          "text": "resta",
+          "start": 21.862,
+          "end": 22.082
+        },
+        {
+          "text": "insieme.",
+          "start": 22.122,
+          "end": 22.502
+        }
+      ]
+    },
+    {
+      "start": 22.862,
+      "end": 24.862,
+      "text": "Se sta da solo, diventa un elemento nuovo.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 22.862,
+          "end": 22.922
+        },
+        {
+          "text": "sta",
+          "start": 22.982,
+          "end": 23.082
+        },
+        {
+          "text": "da",
+          "start": 23.122,
+          "end": 23.182
+        },
+        {
+          "text": "solo,",
+          "start": 23.242,
+          "end": 23.482
+        },
+        {
+          "text": "diventa",
+          "start": 23.742,
+          "end": 24.082
+        },
+        {
+          "text": "un",
+          "start": 24.162,
+          "end": 24.222
+        },
+        {
+          "text": "elemento",
+          "start": 24.262,
+          "end": 24.602
+        },
+        {
+          "text": "nuovo.",
+          "start": 24.642,
+          "end": 24.862
+        }
+      ]
+    },
+    {
+      "start": 25.862,
+      "end": 29.742,
+      "text": "Il passo da uno a due è speciale: da due eventi nascono tre candidati,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 25.862,
+          "end": 25.942
+        },
+        {
+          "text": "passo",
+          "start": 25.982,
+          "end": 26.222
+        },
+        {
+          "text": "da",
+          "start": 26.322,
+          "end": 26.402
+        },
+        {
+          "text": "uno",
+          "start": 26.502,
+          "end": 26.642
+        },
+        {
+          "text": "a",
+          "start": 26.702,
+          "end": 26.742
+        },
+        {
+          "text": "due",
+          "start": 26.782,
+          "end": 26.942
+        },
+        {
+          "text": "è",
+          "start": 27.022,
+          "end": 27.062
+        },
+        {
+          "text": "speciale:",
+          "start": 27.122,
+          "end": 27.622
+        },
+        {
+          "text": "da",
+          "start": 28.022,
+          "end": 28.082
+        },
+        {
+          "text": "due",
+          "start": 28.142,
+          "end": 28.282
+        },
+        {
+          "text": "eventi",
+          "start": 28.302,
+          "end": 28.602
+        },
+        {
+          "text": "nascono",
+          "start": 28.642,
+          "end": 28.982
+        },
+        {
+          "text": "tre",
+          "start": 29.062,
+          "end": 29.162
+        },
+        {
+          "text": "candidati,",
+          "start": 29.222,
+          "end": 29.742
+        }
+      ]
+    },
+    {
+      "start": 30.002,
+      "end": 32.943,
+      "text": "perché possono venire in un ordine, nell'altro, o insieme.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 30.002,
+          "end": 30.223
+        },
+        {
+          "text": "possono",
+          "start": 30.283,
+          "end": 30.563
+        },
+        {
+          "text": "venire",
+          "start": 30.603,
+          "end": 30.883
+        },
+        {
+          "text": "in",
+          "start": 30.923,
+          "end": 31.003
+        },
+        {
+          "text": "un",
+          "start": 31.043,
+          "end": 31.103
+        },
+        {
+          "text": "ordine,",
+          "start": 31.163,
+          "end": 31.503
+        },
+        {
+          "text": "nell'altro,",
+          "start": 31.763,
+          "end": 32.303
+        },
+        {
+          "text": "o",
+          "start": 32.463,
+          "end": 32.503
+        },
+        {
+          "text": "insieme.",
+          "start": 32.563,
+          "end": 32.943
+        }
+      ]
+    },
+    {
+      "start": 33.523,
+      "end": 34.903,
+      "text": "E un evento può seguire sé stesso.",
+      "words": [
+        {
+          "text": "E",
+          "start": 33.523,
+          "end": 33.563
+        },
+        {
+          "text": "un",
+          "start": 33.623,
+          "end": 33.683
+        },
+        {
+          "text": "evento",
+          "start": 33.703,
+          "end": 33.963
+        },
+        {
+          "text": "può",
+          "start": 34.003,
+          "end": 34.083
+        },
+        {
+          "text": "seguire",
+          "start": 34.143,
+          "end": 34.423
+        },
+        {
+          "text": "sé",
+          "start": 34.463,
+          "end": 34.523
+        },
+        {
+          "text": "stesso.",
+          "start": 34.583,
+          "end": 34.903
+        }
+      ]
+    },
+    {
+      "start": 35.723,
+      "end": 40.303,
+      "text": "Per potare, cancelli un evento alla volta e controlli che ogni pezzo sia frequente.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 35.723,
+          "end": 35.863
+        },
+        {
+          "text": "potare,",
+          "start": 35.923,
+          "end": 36.283
+        },
+        {
+          "text": "cancelli",
+          "start": 36.483,
+          "end": 36.983
+        },
+        {
+          "text": "un",
+          "start": 37.063,
+          "end": 37.143
+        },
+        {
+          "text": "evento",
+          "start": 37.203,
+          "end": 37.563
+        },
+        {
+          "text": "alla",
+          "start": 37.603,
+          "end": 37.763
+        },
+        {
+          "text": "volta",
+          "start": 37.783,
+          "end": 38.123
+        },
+        {
+          "text": "e",
+          "start": 38.523,
+          "end": 38.563
+        },
+        {
+          "text": "controlli",
+          "start": 38.623,
+          "end": 38.983
+        },
+        {
+          "text": "che",
+          "start": 39.023,
+          "end": 39.103
+        },
+        {
+          "text": "ogni",
+          "start": 39.143,
+          "end": 39.323
+        },
+        {
+          "text": "pezzo",
+          "start": 39.383,
+          "end": 39.663
+        },
+        {
+          "text": "sia",
+          "start": 39.703,
+          "end": 39.823
+        },
+        {
+          "text": "frequente.",
+          "start": 39.843,
+          "end": 40.303
+        }
+      ]
+    },
+    {
+      "start": 40.923,
+      "end": 44.144,
+      "text": "Due di questi pezzi sono i genitori, che sai già essere frequenti.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 40.923,
+          "end": 41.083
+        },
+        {
+          "text": "di",
+          "start": 41.123,
+          "end": 41.183
+        },
+        {
+          "text": "questi",
+          "start": 41.223,
+          "end": 41.423
+        },
+        {
+          "text": "pezzi",
+          "start": 41.463,
+          "end": 41.723
+        },
+        {
+          "text": "sono",
+          "start": 41.783,
+          "end": 41.963
+        },
+        {
+          "text": "i",
+          "start": 42.003,
+          "end": 42.043
+        },
+        {
+          "text": "genitori,",
+          "start": 42.063,
+          "end": 42.484
+        },
+        {
+          "text": "che",
+          "start": 42.844,
+          "end": 42.924
+        },
+        {
+          "text": "sai",
+          "start": 42.984,
+          "end": 43.144
+        },
+        {
+          "text": "già",
+          "start": 43.184,
+          "end": 43.284
+        },
+        {
+          "text": "essere",
+          "start": 43.444,
+          "end": 43.704
+        },
+        {
+          "text": "frequenti.",
+          "start": 43.744,
+          "end": 44.144
+        }
+      ]
+    }
+  ]
+}

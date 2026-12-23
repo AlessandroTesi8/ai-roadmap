@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Reti</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Reti</h1><p>Lezioni 24 e 25 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Confronta le centralità</h2>
+<p class="lead">Clic su due nodi per aggiungere o togliere l'arco che li unisce. La dimensione segue la misura scelta.</p>
+<label class="ctl"><span class="n">Misura</span><select id="rm"><option value="b">Betweenness</option><option value="g">Grado</option><option value="c">Closeness</option><option value="p">PageRank</option><option value="l">Clustering</option></select></label>
+<div class="btns"><button id="r1">Aggira il ponte</button><button id="r0">Ripristina</button></div>
+<div class="row"><div class="col"><canvas id="rcv" width="520" height="330"></canvas></div><div class="col scroll" id="rt"></div></div>
+<div class="calc" id="ro"></div>
+</section>
+<section class="card">
+<h2>2 · Louvain in azione</h2>
+<p class="lead">Clic su un nodo per spostarlo nella comunità successiva. Oppure lascia fare all'algoritmo.</p>
+<div class="btns"><button id="l1">Fase 1: un nodo</button><button id="lf">Fase 1: fino in fondo</button><button id="l2">Mostra la fase 2</button><button id="l0">Da capo</button></div>
+<div class="row"><div class="col"><canvas id="lcv" width="520" height="330"></canvas></div><div class="col"><div class="calc" id="lo"></div></div></div>
+</section>
+</main>
+<script>
+const net = (cv, N, E, col, size) => { const g = cv.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, cv.width, cv.height); g.strokeStyle = "#b8bdc6"; g.lineWidth = 2; E.forEach(([a, b]) => { g.beginPath(); g.moveTo(...N[a]); g.lineTo(...N[b]); g.stroke(); }); g.textAlign = "center"; g.font = "600 13px sans-serif"; N.forEach((p, i) => { g.fillStyle = col(i); g.beginPath(); g.arc(p[0], p[1], size(i), 0, 7); g.fill(); g.fillStyle = "#fff"; g.fillText("ABCDEFGHIJKLMN"[i], p[0], p[1] + 5); }); };
+const hit = (cv, N, fn) => (cv.onclick = (e) => { const r = cv.getBoundingClientRect(), q = [((e.clientX - r.left) * cv.width) / r.width, ((e.clientY - r.top) * cv.height) / r.height], i = N.findIndex((p) => dist(p, q) < 24); if (i >= 0) fn(i); });
+{
+  const N = [[45, 50], [130, 95], [45, 190], [130, 270], [235, 175], [235, 290], [320, 175], [405, 175], [405, 60], [490, 175], [405, 290]], E0 = [[0, 1], [1, 2], [2, 3], [1, 4], [3, 4], [4, 5], [4, 6], [6, 7], [7, 8], [7, 9], [7, 10]], name = (i) => "ABCDEFGHIJKLMN"[i]; let E = E0.map((e) => [...e]), sel = -1;
+  const stat = () => {
+    const n = N.length, A = N.map((_, i) => E.flatMap(([a, b]) => (a === i ? [b] : b === i ? [a] : []))), B = Array(n).fill(0), C = [];
+    for (let s = 0; s < n; s++) { const d = Array(n).fill(-1), sg = Array(n).fill(0), pr = N.map(() => []), st = [], q = [s]; d[s] = 0; sg[s] = 1; while (q.length) { const v = q.shift(); st.push(v); A[v].forEach((w) => { if (d[w] < 0) { d[w] = d[v] + 1; q.push(w); } if (d[w] === d[v] + 1) { sg[w] += sg[v]; pr[w].push(v); } }); } const de = Array(n).fill(0); while (st.length) { const w = st.pop(); pr[w].forEach((v) => (de[v] += (sg[v] / sg[w]) * (1 + de[w]))); if (w !== s) B[w] += de[w] / 2; } const D = sum(d.filter((x) => x > 0)), re = d.filter((x) => x > 0).length; C.push(D ? (re / D) * (re / (n - 1)) : 0); }
+    let P = Array(n).fill(1 / n); for (let t = 0; t < 100; t++) { const dg = sum(P.filter((_, i) => !A[i].length)); P = P.map((_, i) => 0.15 / n + 0.85 * (dg / n + sum(A[i].map((j) => P[j] / A[j].length)))); }
+    const L = A.map((a) => { const k = a.length; return k < 2 ? 0 : (2 * E.filter(([x, y]) => a.includes(x) && a.includes(y)).length) / (k * (k - 1)); });
+    return { g: A.map((a) => a.length), b: B, c: C, p: P, l: L };
+  };
+  const draw = () => { const S = stat(), k = val("rm"), M = Math.max(...S[k], 1e-9); net($("#rcv"), N, E, (i) => (i === sel ? "#d23c3c" : S[k][i] >= M - 1e-9 ? "#c24f1c" : "#2a6fdb"), (i) => 11 + (13 * S[k][i]) / M); const T = (a) => { const m = Math.max(...a.map(Number)); return (v) => (m > 0 && Number(v) >= m - 1e-9 ? `<b style="color:var(--acc)">${v}</b>` : v); }, co = [S.g, S.b.map((x) => f2(x, 1)), S.c.map((x) => f2(x)), S.p.map((x) => f2(x, 3)), S.l.map((x) => f2(x))]; table($("#rt"), ["nodo", "grado", "between.", "closen.", "PageRank", "cluster."], N.map((_, i) => [name(i), ...co.map((c) => T(c)(c[i]))])); $("#ro").innerHTML = `${E.length} archi, grado medio 2·${E.length}/11 = ${f2((2 * E.length) / 11)}${sel >= 0 ? `\nScelto ${name(sel)}: ora clicca un altro nodo.` : ""}\nG ha grado ${S.g[6]} e betweenness <b>${f2(S.b[6], 1)}</b>`; };
+  const flip = (a, b) => { const i = E.findIndex(([x, y]) => (x === a && y === b) || (x === b && y === a)); i >= 0 ? E.splice(i, 1) : E.push([a, b]); };
+  hit($("#rcv"), N, (i) => { if (sel < 0) sel = i; else { if (sel !== i) flip(sel, i); sel = -1; } draw(); });
+  click("r1", () => { if (!E.some(([a, b]) => a === 5 && b === 10)) E.push([5, 10]); draw(); }); click("r0", () => { E = E0.map((e) => [...e]); sel = -1; draw(); }); on("rm", draw);
+}
+{
+  const N = [[60, 60], [60, 180], [150, 120], [240, 60], [330, 60], [285, 140], [300, 240], [400, 290], [440, 200]], E = [[0, 1], [0, 2], [1, 2], [2, 3], [3, 4], [3, 5], [4, 5], [5, 6], [6, 7], [6, 8], [7, 8]], m = E.length, K = N.map((_, i) => E.filter((e) => e.includes(i)).length), nm = (i) => "ABCDEFGHI"[i]; let C, pos, still, log;
+  const Q = (c) => sum([...new Set(c)].map((k) => E.filter(([a, b]) => c[a] === k && c[b] === k).length / m - (sum(K.filter((_, i) => c[i] === k)) / (2 * m)) ** 2));
+  const draw = () => { net($("#lcv"), N, E, (i) => PAL[C[i] % 9], () => 17); const g = [...new Set(C)]; $("#lo").innerHTML = `Q = <b>${f2(Q(C), 4)}</b>   ${g.length} comunità\n${g.map((k) => { const v = C.map((c, i) => (c === k ? i : -1)).filter((i) => i >= 0), l = E.filter(([a, b]) => C[a] === k && C[b] === k).length, d = sum(v.map((i) => K[i])); return `{${v.map(nm).join(",")}}: ${l}/${m} − (${d}/${2 * m})² = ${f2(l / m - (d / 2 / m) ** 2, 4)}`; }).join("\n")}\n\n${log}`; };
+  const step = () => { for (let t = 0; t < 9; t++) { const i = pos++ % 9, q0 = Q(C); let b = [1e-9, C[i]]; const tr = []; new Set(E.filter((e) => e.includes(i)).map(([x, y]) => C[x === i ? y : x])).forEach((k) => { if (k === C[i]) return; const c = [...C]; c[i] = k; const d = Q(c) - q0; tr.push(`comunità di ${nm(C.findIndex((z, j) => z === k && j !== i))}: ΔQ = ${f2(d, 4)}`); if (d > b[0]) b = [d, k]; }); if (b[1] !== C[i]) { C[i] = b[1]; still = 0; log = `Nodo ${nm(i)}\n${tr.join("\n")}\n→ si sposta`; return true; } still++; } log = "Nessuno spostamento migliora Q: fase 1 finita."; return false; };
+  const init = () => { C = N.map((_, i) => i); pos = 0; still = 0; log = "Ogni nodo è una comunità."; draw(); };
+  click("l1", () => { step(); draw(); }); click("lf", () => { for (let i = 0; i < 200 && step(); i++); draw(); }); click("l0", init);
+  click("l2", () => { const g = [...new Set(C)], w = (a, b) => E.filter(([x, y]) => (C[x] === a && C[y] === b) || (C[x] === b && C[y] === a)).length, L = (k) => `{${C.map((c, i) => (c === k ? nm(i) : "")).join("")}}`; log = `Fase 2, ogni comunità è un nodo:\n${g.map((k) => `${L(k)} cappio, archi interni ${w(k, k)}`).join("\n")}\n${g.flatMap((a, i) => g.slice(i + 1).map((b) => (w(a, b) ? `${L(a)} — ${L(b)} peso ${w(a, b)}` : ""))).filter(Boolean).join("\n")}`; draw(); });
+  hit($("#lcv"), N, (i) => { const g = [...new Set([...C, i])].sort((a, b) => a - b), q = Q(C); C[i] = g[(g.indexOf(C[i]) + 1) % g.length]; log = `Hai spostato ${nm(i)}: ΔQ = ${f2(Q(C) - q, 4)}`; draw(); }); init();
+}
+</script>
+</body></html>

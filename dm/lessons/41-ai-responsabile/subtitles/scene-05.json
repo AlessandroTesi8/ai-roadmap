@@ -1,0 +1,309 @@
+{
+  "duration": 20.572,
+  "segments": [
+    {
+      "start": 0.529,
+      "end": 5.91,
+      "text": "Sono definizioni, e all'orale si chiedono così: con una frase precisa e un esempio.",
+      "words": [
+        {
+          "text": "Sono",
+          "start": 0.529,
+          "end": 0.709
+        },
+        {
+          "text": "definizioni,",
+          "start": 0.829,
+          "end": 1.549
+        },
+        {
+          "text": "e",
+          "start": 1.909,
+          "end": 1.949
+        },
+        {
+          "text": "all'orale",
+          "start": 1.969,
+          "end": 2.289
+        },
+        {
+          "text": "si",
+          "start": 2.329,
+          "end": 2.389
+        },
+        {
+          "text": "chiedono",
+          "start": 2.429,
+          "end": 2.729
+        },
+        {
+          "text": "così:",
+          "start": 2.849,
+          "end": 3.069
+        },
+        {
+          "text": "con",
+          "start": 3.549,
+          "end": 3.669
+        },
+        {
+          "text": "una",
+          "start": 3.689,
+          "end": 3.789
+        },
+        {
+          "text": "frase",
+          "start": 3.829,
+          "end": 4.049
+        },
+        {
+          "text": "precisa",
+          "start": 4.209,
+          "end": 4.749
+        },
+        {
+          "text": "e",
+          "start": 5.13,
+          "end": 5.17
+        },
+        {
+          "text": "un",
+          "start": 5.31,
+          "end": 5.39
+        },
+        {
+          "text": "esempio.",
+          "start": 5.43,
+          "end": 5.91
+        }
+      ]
+    },
+    {
+      "start": 6.87,
+      "end": 7.99,
+      "text": "Resta la domanda pratica.",
+      "words": [
+        {
+          "text": "Resta",
+          "start": 6.87,
+          "end": 7.11
+        },
+        {
+          "text": "la",
+          "start": 7.21,
+          "end": 7.27
+        },
+        {
+          "text": "domanda",
+          "start": 7.31,
+          "end": 7.59
+        },
+        {
+          "text": "pratica.",
+          "start": 7.63,
+          "end": 7.99
+        }
+      ]
+    },
+    {
+      "start": 8.79,
+      "end": 10.971,
+      "text": "Ho una tabella di pazienti e voglio darla ai ricercatori.",
+      "words": [
+        {
+          "text": "Ho",
+          "start": 8.79,
+          "end": 8.83
+        },
+        {
+          "text": "una",
+          "start": 8.89,
+          "end": 8.99
+        },
+        {
+          "text": "tabella",
+          "start": 9.03,
+          "end": 9.29
+        },
+        {
+          "text": "di",
+          "start": 9.31,
+          "end": 9.37
+        },
+        {
+          "text": "pazienti",
+          "start": 9.41,
+          "end": 9.77
+        },
+        {
+          "text": "e",
+          "start": 9.81,
+          "end": 9.85
+        },
+        {
+          "text": "voglio",
+          "start": 9.87,
+          "end": 10.03
+        },
+        {
+          "text": "darla",
+          "start": 10.07,
+          "end": 10.29
+        },
+        {
+          "text": "ai",
+          "start": 10.31,
+          "end": 10.37
+        },
+        {
+          "text": "ricercatori.",
+          "start": 10.39,
+          "end": 10.971
+        }
+      ]
+    },
+    {
+      "start": 11.491,
+      "end": 12.851,
+      "text": "Tolgo i nomi, ed è fatta?",
+      "words": [
+        {
+          "text": "Tolgo",
+          "start": 11.491,
+          "end": 11.751
+        },
+        {
+          "text": "i",
+          "start": 11.811,
+          "end": 11.851
+        },
+        {
+          "text": "nomi,",
+          "start": 11.871,
+          "end": 12.131
+        },
+        {
+          "text": "ed",
+          "start": 12.391,
+          "end": 12.491
+        },
+        {
+          "text": "è",
+          "start": 12.511,
+          "end": 12.551
+        },
+        {
+          "text": "fatta?",
+          "start": 12.591,
+          "end": 12.851
+        }
+      ]
+    },
+    {
+      "start": 13.831,
+      "end": 15.551,
+      "text": "Nel Massachusetts la pensavano così.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 13.831,
+          "end": 13.951
+        },
+        {
+          "text": "Massachusetts",
+          "start": 13.971,
+          "end": 14.591
+        },
+        {
+          "text": "la",
+          "start": 14.751,
+          "end": 14.811
+        },
+        {
+          "text": "pensavano",
+          "start": 14.851,
+          "end": 15.291
+        },
+        {
+          "text": "così.",
+          "start": 15.351,
+          "end": 15.551
+        }
+      ]
+    },
+    {
+      "start": 16.031,
+      "end": 18.692,
+      "text": "Poi una studentessa ha trovato la cartella clinica del governatore.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 16.031,
+          "end": 16.151
+        },
+        {
+          "text": "una",
+          "start": 16.191,
+          "end": 16.271
+        },
+        {
+          "text": "studentessa",
+          "start": 16.291,
+          "end": 16.751
+        },
+        {
+          "text": "ha",
+          "start": 16.771,
+          "end": 16.811
+        },
+        {
+          "text": "trovato",
+          "start": 16.831,
+          "end": 17.112
+        },
+        {
+          "text": "la",
+          "start": 17.152,
+          "end": 17.212
+        },
+        {
+          "text": "cartella",
+          "start": 17.232,
+          "end": 17.612
+        },
+        {
+          "text": "clinica",
+          "start": 17.632,
+          "end": 17.972
+        },
+        {
+          "text": "del",
+          "start": 17.992,
+          "end": 18.112
+        },
+        {
+          "text": "governatore.",
+          "start": 18.132,
+          "end": 18.692
+        }
+      ]
+    },
+    {
+      "start": 19.432,
+      "end": 20.072,
+      "text": "Prossima lezione.",
+      "words": [
+        {
+          "text": "Prossima",
+          "start": 19.432,
+          "end": 19.752
+        },
+        {
+          "text": "lezione.",
+          "start": 19.792,
+          "end": 20.072
+        }
+      ]
+    }
+  ]
+}

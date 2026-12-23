@@ -1,0 +1,730 @@
+{
+  "duration": 51.654,
+  "segments": [
+    {
+      "start": 0.607,
+      "end": 3.368,
+      "text": "L'altra via: aggiungere alla minoranza.",
+      "words": [
+        {
+          "text": "L'altra",
+          "start": 0.607,
+          "end": 0.927
+        },
+        {
+          "text": "via:",
+          "start": 0.987,
+          "end": 1.208
+        },
+        {
+          "text": "aggiungere",
+          "start": 1.728,
+          "end": 2.428
+        },
+        {
+          "text": "alla",
+          "start": 2.648,
+          "end": 2.808
+        },
+        {
+          "text": "minoranza.",
+          "start": 2.828,
+          "end": 3.368
+        }
+      ]
+    },
+    {
+      "start": 4.168,
+      "end": 8.989,
+      "text": "Duplicare i punti esistenti è rischioso, perché il modello impara a memoria proprio quelli.",
+      "words": [
+        {
+          "text": "Duplicare",
+          "start": 4.168,
+          "end": 4.608
+        },
+        {
+          "text": "i",
+          "start": 4.648,
+          "end": 4.688
+        },
+        {
+          "text": "punti",
+          "start": 4.688,
+          "end": 4.908
+        },
+        {
+          "text": "esistenti",
+          "start": 4.948,
+          "end": 5.368
+        },
+        {
+          "text": "è",
+          "start": 5.408,
+          "end": 5.448
+        },
+        {
+          "text": "rischioso,",
+          "start": 5.508,
+          "end": 6.068
+        },
+        {
+          "text": "perché",
+          "start": 6.348,
+          "end": 6.588
+        },
+        {
+          "text": "il",
+          "start": 6.648,
+          "end": 6.708
+        },
+        {
+          "text": "modello",
+          "start": 6.768,
+          "end": 7.168
+        },
+        {
+          "text": "impara",
+          "start": 7.248,
+          "end": 7.628
+        },
+        {
+          "text": "a",
+          "start": 7.688,
+          "end": 7.728
+        },
+        {
+          "text": "memoria",
+          "start": 7.748,
+          "end": 8.148
+        },
+        {
+          "text": "proprio",
+          "start": 8.308,
+          "end": 8.648
+        },
+        {
+          "text": "quelli.",
+          "start": 8.688,
+          "end": 8.989
+        }
+      ]
+    },
+    {
+      "start": 9.989,
+      "end": 11.749,
+      "text": "SMOTE ne inventa di nuovi.",
+      "words": [
+        {
+          "text": "SMOTE",
+          "start": 9.989,
+          "end": 10.449
+        },
+        {
+          "text": "ne",
+          "start": 10.769,
+          "end": 10.869
+        },
+        {
+          "text": "inventa",
+          "start": 10.929,
+          "end": 11.329
+        },
+        {
+          "text": "di",
+          "start": 11.389,
+          "end": 11.449
+        },
+        {
+          "text": "nuovi.",
+          "start": 11.489,
+          "end": 11.749
+        }
+      ]
+    },
+    {
+      "start": 12.449,
+      "end": 16.089,
+      "text": "Prendi un punto raro, trovi i suoi vicini più prossimi fra i rari,",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 12.449,
+          "end": 12.689
+        },
+        {
+          "text": "un",
+          "start": 12.749,
+          "end": 12.789
+        },
+        {
+          "text": "punto",
+          "start": 12.809,
+          "end": 13.049
+        },
+        {
+          "text": "raro,",
+          "start": 13.089,
+          "end": 13.309
+        },
+        {
+          "text": "trovi",
+          "start": 13.789,
+          "end": 14.049
+        },
+        {
+          "text": "i",
+          "start": 14.109,
+          "end": 14.149
+        },
+        {
+          "text": "suoi",
+          "start": 14.189,
+          "end": 14.369
+        },
+        {
+          "text": "vicini",
+          "start": 14.409,
+          "end": 14.729
+        },
+        {
+          "text": "più",
+          "start": 14.769,
+          "end": 14.889
+        },
+        {
+          "text": "prossimi",
+          "start": 14.969,
+          "end": 15.469
+        },
+        {
+          "text": "fra",
+          "start": 15.529,
+          "end": 15.629
+        },
+        {
+          "text": "i",
+          "start": 15.709,
+          "end": 15.749
+        },
+        {
+          "text": "rari,",
+          "start": 15.809,
+          "end": 16.089
+        }
+      ]
+    },
+    {
+      "start": 16.409,
+      "end": 21.23,
+      "text": "di solito cinque, ne scegli uno, e metti un punto nuovo da qualche parte sul",
+      "words": [
+        {
+          "text": "di",
+          "start": 16.409,
+          "end": 16.489
+        },
+        {
+          "text": "solito",
+          "start": 16.529,
+          "end": 16.81
+        },
+        {
+          "text": "cinque,",
+          "start": 16.87,
+          "end": 17.21
+        },
+        {
+          "text": "ne",
+          "start": 17.75,
+          "end": 17.81
+        },
+        {
+          "text": "scegli",
+          "start": 17.87,
+          "end": 18.13
+        },
+        {
+          "text": "uno,",
+          "start": 18.21,
+          "end": 18.37
+        },
+        {
+          "text": "e",
+          "start": 18.87,
+          "end": 18.91
+        },
+        {
+          "text": "metti",
+          "start": 18.97,
+          "end": 19.19
+        },
+        {
+          "text": "un",
+          "start": 19.25,
+          "end": 19.33
+        },
+        {
+          "text": "punto",
+          "start": 19.41,
+          "end": 19.73
+        },
+        {
+          "text": "nuovo",
+          "start": 19.79,
+          "end": 20.11
+        },
+        {
+          "text": "da",
+          "start": 20.15,
+          "end": 20.23
+        },
+        {
+          "text": "qualche",
+          "start": 20.29,
+          "end": 20.59
+        },
+        {
+          "text": "parte",
+          "start": 20.67,
+          "end": 21.01
+        },
+        {
+          "text": "sul",
+          "start": 21.07,
+          "end": 21.23
+        }
+      ]
+    },
+    {
+      "start": 21.31,
+      "end": 22.33,
+      "text": "segmento che li unisce.",
+      "words": [
+        {
+          "text": "segmento",
+          "start": 21.31,
+          "end": 21.75
+        },
+        {
+          "text": "che",
+          "start": 21.79,
+          "end": 21.85
+        },
+        {
+          "text": "li",
+          "start": 21.89,
+          "end": 21.97
+        },
+        {
+          "text": "unisce.",
+          "start": 22.01,
+          "end": 22.33
+        }
+      ]
+    },
+    {
+      "start": 23.21,
+      "end": 25.691,
+      "text": "La formula è una passeggiata: parto da x,",
+      "words": [
+        {
+          "text": "La",
+          "start": 23.21,
+          "end": 23.27
+        },
+        {
+          "text": "formula",
+          "start": 23.31,
+          "end": 23.69
+        },
+        {
+          "text": "è",
+          "start": 23.91,
+          "end": 23.95
+        },
+        {
+          "text": "una",
+          "start": 24.01,
+          "end": 24.09
+        },
+        {
+          "text": "passeggiata:",
+          "start": 24.13,
+          "end": 24.671
+        },
+        {
+          "text": "parto",
+          "start": 25.171,
+          "end": 25.391
+        },
+        {
+          "text": "da",
+          "start": 25.431,
+          "end": 25.491
+        },
+        {
+          "text": "x,",
+          "start": 25.651,
+          "end": 25.691
+        }
+      ]
+    },
+    {
+      "start": 26.331,
+      "end": 28.551,
+      "text": "e percorro una frazione casuale della strada.",
+      "words": [
+        {
+          "text": "e",
+          "start": 26.331,
+          "end": 26.371
+        },
+        {
+          "text": "percorro",
+          "start": 26.431,
+          "end": 26.911
+        },
+        {
+          "text": "una",
+          "start": 26.971,
+          "end": 27.071
+        },
+        {
+          "text": "frazione",
+          "start": 27.131,
+          "end": 27.491
+        },
+        {
+          "text": "casuale",
+          "start": 27.571,
+          "end": 27.991
+        },
+        {
+          "text": "della",
+          "start": 28.031,
+          "end": 28.191
+        },
+        {
+          "text": "strada.",
+          "start": 28.231,
+          "end": 28.551
+        }
+      ]
+    },
+    {
+      "start": 29.451,
+      "end": 33.272,
+      "text": "Da due, uno verso quattro, cinque, per un quarto:",
+      "words": [
+        {
+          "text": "Da",
+          "start": 29.451,
+          "end": 29.511
+        },
+        {
+          "text": "due,",
+          "start": 29.731,
+          "end": 30.011
+        },
+        {
+          "text": "uno",
+          "start": 30.331,
+          "end": 30.531
+        },
+        {
+          "text": "verso",
+          "start": 30.971,
+          "end": 31.211
+        },
+        {
+          "text": "quattro,",
+          "start": 31.411,
+          "end": 31.811
+        },
+        {
+          "text": "cinque,",
+          "start": 31.911,
+          "end": 32.312
+        },
+        {
+          "text": "per",
+          "start": 32.672,
+          "end": 32.792
+        },
+        {
+          "text": "un",
+          "start": 32.832,
+          "end": 32.892
+        },
+        {
+          "text": "quarto:",
+          "start": 32.932,
+          "end": 33.272
+        }
+      ]
+    },
+    {
+      "start": 33.912,
+      "end": 34.732,
+      "text": "due e mezzo, due.",
+      "words": [
+        {
+          "text": "due",
+          "start": 33.912,
+          "end": 34.032
+        },
+        {
+          "text": "e",
+          "start": 34.052,
+          "end": 34.092
+        },
+        {
+          "text": "mezzo,",
+          "start": 34.092,
+          "end": 34.352
+        },
+        {
+          "text": "due.",
+          "start": 34.592,
+          "end": 34.732
+        }
+      ]
+    },
+    {
+      "start": 35.812,
+      "end": 39.452,
+      "text": "Attento: il segmento può attraversare la zona della maggioranza.",
+      "words": [
+        {
+          "text": "Attento:",
+          "start": 35.812,
+          "end": 36.352
+        },
+        {
+          "text": "il",
+          "start": 36.932,
+          "end": 37.012
+        },
+        {
+          "text": "segmento",
+          "start": 37.072,
+          "end": 37.532
+        },
+        {
+          "text": "può",
+          "start": 37.572,
+          "end": 37.652
+        },
+        {
+          "text": "attraversare",
+          "start": 37.692,
+          "end": 38.252
+        },
+        {
+          "text": "la",
+          "start": 38.292,
+          "end": 38.352
+        },
+        {
+          "text": "zona",
+          "start": 38.432,
+          "end": 38.612
+        },
+        {
+          "text": "della",
+          "start": 38.652,
+          "end": 38.832
+        },
+        {
+          "text": "maggioranza.",
+          "start": 38.852,
+          "end": 39.452
+        }
+      ]
+    },
+    {
+      "start": 39.993,
+      "end": 43.693,
+      "text": "Quindi spesso, dopo SMOTE, si passa con i Tomek link a pulire.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 39.993,
+          "end": 40.213
+        },
+        {
+          "text": "spesso,",
+          "start": 40.273,
+          "end": 40.693
+        },
+        {
+          "text": "dopo",
+          "start": 40.793,
+          "end": 40.973
+        },
+        {
+          "text": "SMOTE,",
+          "start": 41.033,
+          "end": 41.413
+        },
+        {
+          "text": "si",
+          "start": 41.733,
+          "end": 41.813
+        },
+        {
+          "text": "passa",
+          "start": 41.853,
+          "end": 42.093
+        },
+        {
+          "text": "con",
+          "start": 42.153,
+          "end": 42.293
+        },
+        {
+          "text": "i",
+          "start": 42.313,
+          "end": 42.353
+        },
+        {
+          "text": "Tomek",
+          "start": 42.393,
+          "end": 42.693
+        },
+        {
+          "text": "link",
+          "start": 42.753,
+          "end": 43.033
+        },
+        {
+          "text": "a",
+          "start": 43.233,
+          "end": 43.273
+        },
+        {
+          "text": "pulire.",
+          "start": 43.333,
+          "end": 43.693
+        }
+      ]
+    },
+    {
+      "start": 44.653,
+      "end": 45.833,
+      "text": "E se ci sono categorie?",
+      "words": [
+        {
+          "text": "E",
+          "start": 44.653,
+          "end": 44.693
+        },
+        {
+          "text": "se",
+          "start": 44.873,
+          "end": 44.953
+        },
+        {
+          "text": "ci",
+          "start": 45.013,
+          "end": 45.093
+        },
+        {
+          "text": "sono",
+          "start": 45.133,
+          "end": 45.313
+        },
+        {
+          "text": "categorie?",
+          "start": 45.353,
+          "end": 45.833
+        }
+      ]
+    },
+    {
+      "start": 46.553,
+      "end": 48.334,
+      "text": "A metà fra Italia e Francia non c'è niente:",
+      "words": [
+        {
+          "text": "A",
+          "start": 46.553,
+          "end": 46.593
+        },
+        {
+          "text": "metà",
+          "start": 46.633,
+          "end": 46.833
+        },
+        {
+          "text": "fra",
+          "start": 46.893,
+          "end": 46.993
+        },
+        {
+          "text": "Italia",
+          "start": 47.053,
+          "end": 47.313
+        },
+        {
+          "text": "e",
+          "start": 47.333,
+          "end": 47.373
+        },
+        {
+          "text": "Francia",
+          "start": 47.413,
+          "end": 47.714
+        },
+        {
+          "text": "non",
+          "start": 47.754,
+          "end": 47.854
+        },
+        {
+          "text": "c'è",
+          "start": 47.874,
+          "end": 47.954
+        },
+        {
+          "text": "niente:",
+          "start": 48.014,
+          "end": 48.334
+        }
+      ]
+    },
+    {
+      "start": 49.074,
+      "end": 51.154,
+      "text": "esiste una variante apposta, SMOTENC.",
+      "words": [
+        {
+          "text": "esiste",
+          "start": 49.074,
+          "end": 49.374
+        },
+        {
+          "text": "una",
+          "start": 49.414,
+          "end": 49.514
+        },
+        {
+          "text": "variante",
+          "start": 49.554,
+          "end": 49.854
+        },
+        {
+          "text": "apposta,",
+          "start": 49.874,
+          "end": 50.254
+        },
+        {
+          "text": "SMOTENC.",
+          "start": 50.674,
+          "end": 51.154
+        }
+      ]
+    }
+  ]
+}

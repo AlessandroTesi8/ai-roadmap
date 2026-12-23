@@ -1,0 +1,559 @@
+{
+  "duration": 37.398,
+  "segments": [
+    {
+      "start": 1.015,
+      "end": 4.815,
+      "text": "Secondo: DTW fra una serie di quattro e una di cinque.",
+      "words": [
+        {
+          "text": "Secondo:",
+          "start": 1.015,
+          "end": 1.375
+        },
+        {
+          "text": "DTW",
+          "start": 2.215,
+          "end": 2.475
+        },
+        {
+          "text": "fra",
+          "start": 2.915,
+          "end": 3.015
+        },
+        {
+          "text": "una",
+          "start": 3.075,
+          "end": 3.175
+        },
+        {
+          "text": "serie",
+          "start": 3.215,
+          "end": 3.395
+        },
+        {
+          "text": "di",
+          "start": 3.435,
+          "end": 3.495
+        },
+        {
+          "text": "quattro",
+          "start": 3.555,
+          "end": 3.935
+        },
+        {
+          "text": "e",
+          "start": 4.155,
+          "end": 4.195
+        },
+        {
+          "text": "una",
+          "start": 4.235,
+          "end": 4.355
+        },
+        {
+          "text": "di",
+          "start": 4.395,
+          "end": 4.455
+        },
+        {
+          "text": "cinque.",
+          "start": 4.495,
+          "end": 4.815
+        }
+      ]
+    },
+    {
+      "start": 5.935,
+      "end": 10.196,
+      "text": "Prima riga, somme: zero, zero, uno, quattro, cinque.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 5.935,
+          "end": 6.135
+        },
+        {
+          "text": "riga,",
+          "start": 6.175,
+          "end": 6.376
+        },
+        {
+          "text": "somme:",
+          "start": 6.556,
+          "end": 6.836
+        },
+        {
+          "text": "zero,",
+          "start": 7.576,
+          "end": 7.836
+        },
+        {
+          "text": "zero,",
+          "start": 8.116,
+          "end": 8.376
+        },
+        {
+          "text": "uno,",
+          "start": 8.716,
+          "end": 8.916
+        },
+        {
+          "text": "quattro,",
+          "start": 9.176,
+          "end": 9.556
+        },
+        {
+          "text": "cinque.",
+          "start": 9.876,
+          "end": 10.196
+        }
+      ]
+    },
+    {
+      "start": 11.076,
+      "end": 12.796,
+      "text": "Seconda riga: uno, uno,",
+      "words": [
+        {
+          "text": "Seconda",
+          "start": 11.076,
+          "end": 11.356
+        },
+        {
+          "text": "riga:",
+          "start": 11.396,
+          "end": 11.596
+        },
+        {
+          "text": "uno,",
+          "start": 12.096,
+          "end": 12.316
+        },
+        {
+          "text": "uno,",
+          "start": 12.576,
+          "end": 12.796
+        }
+      ]
+    },
+    {
+      "start": 13.476,
+      "end": 16.576,
+      "text": "poi due contro due costa zero, e la diagonale vale zero.",
+      "words": [
+        {
+          "text": "poi",
+          "start": 13.476,
+          "end": 13.636
+        },
+        {
+          "text": "due",
+          "start": 13.756,
+          "end": 13.876
+        },
+        {
+          "text": "contro",
+          "start": 13.916,
+          "end": 14.156
+        },
+        {
+          "text": "due",
+          "start": 14.216,
+          "end": 14.376
+        },
+        {
+          "text": "costa",
+          "start": 14.496,
+          "end": 14.736
+        },
+        {
+          "text": "zero,",
+          "start": 14.856,
+          "end": 15.136
+        },
+        {
+          "text": "e",
+          "start": 15.556,
+          "end": 15.596
+        },
+        {
+          "text": "la",
+          "start": 15.616,
+          "end": 15.676
+        },
+        {
+          "text": "diagonale",
+          "start": 15.716,
+          "end": 16.096
+        },
+        {
+          "text": "vale",
+          "start": 16.116,
+          "end": 16.276
+        },
+        {
+          "text": "zero.",
+          "start": 16.356,
+          "end": 16.576
+        }
+      ]
+    },
+    {
+      "start": 17.436,
+      "end": 18.256,
+      "text": "Si arriva in fondo a uno.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 17.436,
+          "end": 17.496
+        },
+        {
+          "text": "arriva",
+          "start": 17.496,
+          "end": 17.676
+        },
+        {
+          "text": "in",
+          "start": 17.716,
+          "end": 17.756
+        },
+        {
+          "text": "fondo",
+          "start": 17.776,
+          "end": 17.976
+        },
+        {
+          "text": "a",
+          "start": 17.996,
+          "end": 18.036
+        },
+        {
+          "text": "uno.",
+          "start": 18.096,
+          "end": 18.256
+        }
+      ]
+    },
+    {
+      "start": 18.957,
+      "end": 20.857,
+      "text": "L'unico costo è il tre abbinato al quattro.",
+      "words": [
+        {
+          "text": "L'unico",
+          "start": 18.957,
+          "end": 19.237
+        },
+        {
+          "text": "costo",
+          "start": 19.277,
+          "end": 19.557
+        },
+        {
+          "text": "è",
+          "start": 19.617,
+          "end": 19.657
+        },
+        {
+          "text": "il",
+          "start": 19.677,
+          "end": 19.737
+        },
+        {
+          "text": "tre",
+          "start": 19.797,
+          "end": 19.977
+        },
+        {
+          "text": "abbinato",
+          "start": 20.037,
+          "end": 20.357
+        },
+        {
+          "text": "al",
+          "start": 20.397,
+          "end": 20.457
+        },
+        {
+          "text": "quattro.",
+          "start": 20.497,
+          "end": 20.857
+        }
+      ]
+    },
+    {
+      "start": 21.977,
+      "end": 24.977,
+      "text": "Il primo uno di X si allinea con i due uno di Y.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 21.977,
+          "end": 22.057
+        },
+        {
+          "text": "primo",
+          "start": 22.117,
+          "end": 22.317
+        },
+        {
+          "text": "uno",
+          "start": 22.377,
+          "end": 22.497
+        },
+        {
+          "text": "di",
+          "start": 22.557,
+          "end": 22.697
+        },
+        {
+          "text": "X",
+          "start": 22.777,
+          "end": 22.817
+        },
+        {
+          "text": "si",
+          "start": 23.177,
+          "end": 23.237
+        },
+        {
+          "text": "allinea",
+          "start": 23.257,
+          "end": 23.537
+        },
+        {
+          "text": "con",
+          "start": 23.597,
+          "end": 23.717
+        },
+        {
+          "text": "i",
+          "start": 23.757,
+          "end": 23.797
+        },
+        {
+          "text": "due",
+          "start": 23.877,
+          "end": 24.057
+        },
+        {
+          "text": "uno",
+          "start": 24.197,
+          "end": 24.357
+        },
+        {
+          "text": "di",
+          "start": 24.577,
+          "end": 24.657
+        },
+        {
+          "text": "Y.",
+          "start": 24.937,
+          "end": 24.977
+        }
+      ]
+    },
+    {
+      "start": 26.137,
+      "end": 27.337,
+      "text": "Tre avvertenze da chi corregge:",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 26.137,
+          "end": 26.277
+        },
+        {
+          "text": "avvertenze",
+          "start": 26.317,
+          "end": 26.737
+        },
+        {
+          "text": "da",
+          "start": 26.757,
+          "end": 26.817
+        },
+        {
+          "text": "chi",
+          "start": 26.837,
+          "end": 26.917
+        },
+        {
+          "text": "corregge:",
+          "start": 26.957,
+          "end": 27.337
+        }
+      ]
+    },
+    {
+      "start": 28.157,
+      "end": 30.938,
+      "text": "attento ai bordi, consegna tutte e due le matrici,",
+      "words": [
+        {
+          "text": "attento",
+          "start": 28.157,
+          "end": 28.437
+        },
+        {
+          "text": "ai",
+          "start": 28.457,
+          "end": 28.537
+        },
+        {
+          "text": "bordi,",
+          "start": 28.557,
+          "end": 28.857
+        },
+        {
+          "text": "consegna",
+          "start": 29.457,
+          "end": 29.917
+        },
+        {
+          "text": "tutte",
+          "start": 29.997,
+          "end": 30.237
+        },
+        {
+          "text": "e",
+          "start": 30.257,
+          "end": 30.297
+        },
+        {
+          "text": "due",
+          "start": 30.297,
+          "end": 30.417
+        },
+        {
+          "text": "le",
+          "start": 30.437,
+          "end": 30.497
+        },
+        {
+          "text": "matrici,",
+          "start": 30.517,
+          "end": 30.938
+        }
+      ]
+    },
+    {
+      "start": 31.538,
+      "end": 32.398,
+      "text": "e segna il percorso.",
+      "words": [
+        {
+          "text": "e",
+          "start": 31.538,
+          "end": 31.578
+        },
+        {
+          "text": "segna",
+          "start": 31.638,
+          "end": 31.838
+        },
+        {
+          "text": "il",
+          "start": 31.858,
+          "end": 31.918
+        },
+        {
+          "text": "percorso.",
+          "start": 31.938,
+          "end": 32.398
+        }
+      ]
+    },
+    {
+      "start": 33.198,
+      "end": 35.378,
+      "text": "Se sbagli una cella ma il procedimento è chiaro,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 33.198,
+          "end": 33.278
+        },
+        {
+          "text": "sbagli",
+          "start": 33.318,
+          "end": 33.538
+        },
+        {
+          "text": "una",
+          "start": 33.578,
+          "end": 33.678
+        },
+        {
+          "text": "cella",
+          "start": 33.718,
+          "end": 34.098
+        },
+        {
+          "text": "ma",
+          "start": 34.298,
+          "end": 34.358
+        },
+        {
+          "text": "il",
+          "start": 34.418,
+          "end": 34.478
+        },
+        {
+          "text": "procedimento",
+          "start": 34.498,
+          "end": 34.958
+        },
+        {
+          "text": "è",
+          "start": 34.998,
+          "end": 35.038
+        },
+        {
+          "text": "chiaro,",
+          "start": 35.058,
+          "end": 35.378
+        }
+      ]
+    },
+    {
+      "start": 35.738,
+      "end": 36.898,
+      "text": "i punti in gran parte restano.",
+      "words": [
+        {
+          "text": "i",
+          "start": 35.738,
+          "end": 35.778
+        },
+        {
+          "text": "punti",
+          "start": 35.818,
+          "end": 36.058
+        },
+        {
+          "text": "in",
+          "start": 36.078,
+          "end": 36.138
+        },
+        {
+          "text": "gran",
+          "start": 36.138,
+          "end": 36.278
+        },
+        {
+          "text": "parte",
+          "start": 36.318,
+          "end": 36.518
+        },
+        {
+          "text": "restano.",
+          "start": 36.558,
+          "end": 36.898
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,792 @@
+{
+  "duration": 54.084,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 2.98,
+      "text": "Molti classificatori non dicono sì o no:",
+      "words": [
+        {
+          "text": "Molti",
+          "start": 0.06,
+          "end": 0.3
+        },
+        {
+          "text": "classificatori",
+          "start": 0.38,
+          "end": 1.26
+        },
+        {
+          "text": "non",
+          "start": 1.64,
+          "end": 1.8
+        },
+        {
+          "text": "dicono",
+          "start": 1.9,
+          "end": 2.24
+        },
+        {
+          "text": "sì",
+          "start": 2.36,
+          "end": 2.46
+        },
+        {
+          "text": "o",
+          "start": 2.78,
+          "end": 2.82
+        },
+        {
+          "text": "no:",
+          "start": 2.88,
+          "end": 2.98
+        }
+      ]
+    },
+    {
+      "start": 3.58,
+      "end": 6.36,
+      "text": "danno una probabilità, e la soglia la scegli tu.",
+      "words": [
+        {
+          "text": "danno",
+          "start": 3.58,
+          "end": 3.8
+        },
+        {
+          "text": "una",
+          "start": 3.84,
+          "end": 3.94
+        },
+        {
+          "text": "probabilità,",
+          "start": 3.98,
+          "end": 4.54
+        },
+        {
+          "text": "e",
+          "start": 5.14,
+          "end": 5.18
+        },
+        {
+          "text": "la",
+          "start": 5.28,
+          "end": 5.36
+        },
+        {
+          "text": "soglia",
+          "start": 5.4,
+          "end": 5.72
+        },
+        {
+          "text": "la",
+          "start": 5.88,
+          "end": 5.96
+        },
+        {
+          "text": "scegli",
+          "start": 5.98,
+          "end": 6.24
+        },
+        {
+          "text": "tu.",
+          "start": 6.28,
+          "end": 6.36
+        }
+      ]
+    },
+    {
+      "start": 7.601,
+      "end": 9.361,
+      "text": "La curva ROC le prova tutte.",
+      "words": [
+        {
+          "text": "La",
+          "start": 7.601,
+          "end": 7.661
+        },
+        {
+          "text": "curva",
+          "start": 7.721,
+          "end": 7.981
+        },
+        {
+          "text": "ROC",
+          "start": 8.021,
+          "end": 8.201
+        },
+        {
+          "text": "le",
+          "start": 8.761,
+          "end": 8.821
+        },
+        {
+          "text": "prova",
+          "start": 8.861,
+          "end": 9.041
+        },
+        {
+          "text": "tutte.",
+          "start": 9.101,
+          "end": 9.361
+        }
+      ]
+    },
+    {
+      "start": 10.081,
+      "end": 14.121,
+      "text": "In verticale i positivi trovati, in orizzontale i falsi allarmi.",
+      "words": [
+        {
+          "text": "In",
+          "start": 10.081,
+          "end": 10.161
+        },
+        {
+          "text": "verticale",
+          "start": 10.221,
+          "end": 10.781
+        },
+        {
+          "text": "i",
+          "start": 10.961,
+          "end": 11.001
+        },
+        {
+          "text": "positivi",
+          "start": 11.081,
+          "end": 11.521
+        },
+        {
+          "text": "trovati,",
+          "start": 11.561,
+          "end": 11.981
+        },
+        {
+          "text": "in",
+          "start": 12.381,
+          "end": 12.461
+        },
+        {
+          "text": "orizzontale",
+          "start": 12.481,
+          "end": 13.141
+        },
+        {
+          "text": "i",
+          "start": 13.381,
+          "end": 13.421
+        },
+        {
+          "text": "falsi",
+          "start": 13.461,
+          "end": 13.721
+        },
+        {
+          "text": "allarmi.",
+          "start": 13.761,
+          "end": 14.121
+        }
+      ]
+    },
+    {
+      "start": 15.101,
+      "end": 18.441,
+      "text": "Ordini gli esempi dal punteggio più alto, e abbassi la soglia.",
+      "words": [
+        {
+          "text": "Ordini",
+          "start": 15.101,
+          "end": 15.401
+        },
+        {
+          "text": "gli",
+          "start": 15.441,
+          "end": 15.541
+        },
+        {
+          "text": "esempi",
+          "start": 15.581,
+          "end": 16.001
+        },
+        {
+          "text": "dal",
+          "start": 16.061,
+          "end": 16.181
+        },
+        {
+          "text": "punteggio",
+          "start": 16.241,
+          "end": 16.621
+        },
+        {
+          "text": "più",
+          "start": 16.681,
+          "end": 16.781
+        },
+        {
+          "text": "alto,",
+          "start": 16.881,
+          "end": 17.201
+        },
+        {
+          "text": "e",
+          "start": 17.541,
+          "end": 17.581
+        },
+        {
+          "text": "abbassi",
+          "start": 17.621,
+          "end": 17.941
+        },
+        {
+          "text": "la",
+          "start": 18.001,
+          "end": 18.061
+        },
+        {
+          "text": "soglia.",
+          "start": 18.101,
+          "end": 18.441
+        }
+      ]
+    },
+    {
+      "start": 19.221,
+      "end": 23.462,
+      "text": "Ogni positivo ti fa salire di un gradino, ogni negativo ti sposta a destra.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 19.221,
+          "end": 19.441
+        },
+        {
+          "text": "positivo",
+          "start": 19.501,
+          "end": 20.002
+        },
+        {
+          "text": "ti",
+          "start": 20.222,
+          "end": 20.302
+        },
+        {
+          "text": "fa",
+          "start": 20.362,
+          "end": 20.422
+        },
+        {
+          "text": "salire",
+          "start": 20.522,
+          "end": 20.802
+        },
+        {
+          "text": "di",
+          "start": 20.842,
+          "end": 20.882
+        },
+        {
+          "text": "un",
+          "start": 20.922,
+          "end": 21.002
+        },
+        {
+          "text": "gradino,",
+          "start": 21.042,
+          "end": 21.462
+        },
+        {
+          "text": "ogni",
+          "start": 21.862,
+          "end": 22.022
+        },
+        {
+          "text": "negativo",
+          "start": 22.082,
+          "end": 22.502
+        },
+        {
+          "text": "ti",
+          "start": 22.602,
+          "end": 22.662
+        },
+        {
+          "text": "sposta",
+          "start": 22.722,
+          "end": 23.022
+        },
+        {
+          "text": "a",
+          "start": 23.062,
+          "end": 23.102
+        },
+        {
+          "text": "destra.",
+          "start": 23.122,
+          "end": 23.462
+        }
+      ]
+    },
+    {
+      "start": 24.342,
+      "end": 27.902,
+      "text": "Attento ai pareggi: tre esempi hanno lo stesso punteggio,",
+      "words": [
+        {
+          "text": "Attento",
+          "start": 24.342,
+          "end": 24.662
+        },
+        {
+          "text": "ai",
+          "start": 24.682,
+          "end": 24.762
+        },
+        {
+          "text": "pareggi:",
+          "start": 24.782,
+          "end": 25.162
+        },
+        {
+          "text": "tre",
+          "start": 26.042,
+          "end": 26.162
+        },
+        {
+          "text": "esempi",
+          "start": 26.222,
+          "end": 26.582
+        },
+        {
+          "text": "hanno",
+          "start": 26.702,
+          "end": 26.922
+        },
+        {
+          "text": "lo",
+          "start": 26.982,
+          "end": 27.062
+        },
+        {
+          "text": "stesso",
+          "start": 27.102,
+          "end": 27.382
+        },
+        {
+          "text": "punteggio,",
+          "start": 27.422,
+          "end": 27.902
+        }
+      ]
+    },
+    {
+      "start": 28.242,
+      "end": 30.442,
+      "text": "entrano tutti insieme, e il tratto è obliquo.",
+      "words": [
+        {
+          "text": "entrano",
+          "start": 28.242,
+          "end": 28.582
+        },
+        {
+          "text": "tutti",
+          "start": 28.662,
+          "end": 28.882
+        },
+        {
+          "text": "insieme,",
+          "start": 28.942,
+          "end": 29.342
+        },
+        {
+          "text": "e",
+          "start": 29.462,
+          "end": 29.502
+        },
+        {
+          "text": "il",
+          "start": 29.562,
+          "end": 29.622
+        },
+        {
+          "text": "tratto",
+          "start": 29.682,
+          "end": 29.922
+        },
+        {
+          "text": "è",
+          "start": 29.982,
+          "end": 30.022
+        },
+        {
+          "text": "obliquo.",
+          "start": 30.062,
+          "end": 30.442
+        }
+      ]
+    },
+    {
+      "start": 31.662,
+      "end": 33.503,
+      "text": "In basso a sinistra dici sempre no,",
+      "words": [
+        {
+          "text": "In",
+          "start": 31.662,
+          "end": 31.742
+        },
+        {
+          "text": "basso",
+          "start": 31.782,
+          "end": 31.982
+        },
+        {
+          "text": "a",
+          "start": 32.022,
+          "end": 32.062
+        },
+        {
+          "text": "sinistra",
+          "start": 32.102,
+          "end": 32.582
+        },
+        {
+          "text": "dici",
+          "start": 32.763,
+          "end": 32.983
+        },
+        {
+          "text": "sempre",
+          "start": 33.083,
+          "end": 33.403
+        },
+        {
+          "text": "no,",
+          "start": 33.443,
+          "end": 33.503
+        }
+      ]
+    },
+    {
+      "start": 34.063,
+      "end": 35.423,
+      "text": "in alto a destra sempre sì.",
+      "words": [
+        {
+          "text": "in",
+          "start": 34.063,
+          "end": 34.143
+        },
+        {
+          "text": "alto",
+          "start": 34.203,
+          "end": 34.403
+        },
+        {
+          "text": "a",
+          "start": 34.443,
+          "end": 34.483
+        },
+        {
+          "text": "destra",
+          "start": 34.523,
+          "end": 34.903
+        },
+        {
+          "text": "sempre",
+          "start": 34.983,
+          "end": 35.263
+        },
+        {
+          "text": "sì.",
+          "start": 35.343,
+          "end": 35.423
+        }
+      ]
+    },
+    {
+      "start": 36.323,
+      "end": 38.783,
+      "text": "L'angolo in alto a sinistra è la perfezione,",
+      "words": [
+        {
+          "text": "L'angolo",
+          "start": 36.323,
+          "end": 36.703
+        },
+        {
+          "text": "in",
+          "start": 36.763,
+          "end": 36.843
+        },
+        {
+          "text": "alto",
+          "start": 36.883,
+          "end": 37.043
+        },
+        {
+          "text": "a",
+          "start": 37.063,
+          "end": 37.103
+        },
+        {
+          "text": "sinistra",
+          "start": 37.163,
+          "end": 37.563
+        },
+        {
+          "text": "è",
+          "start": 37.723,
+          "end": 37.763
+        },
+        {
+          "text": "la",
+          "start": 37.863,
+          "end": 37.943
+        },
+        {
+          "text": "perfezione,",
+          "start": 38.003,
+          "end": 38.783
+        }
+      ]
+    },
+    {
+      "start": 39.343,
+      "end": 41.363,
+      "text": "la diagonale è il lancio di una moneta.",
+      "words": [
+        {
+          "text": "la",
+          "start": 39.343,
+          "end": 39.423
+        },
+        {
+          "text": "diagonale",
+          "start": 39.463,
+          "end": 39.983
+        },
+        {
+          "text": "è",
+          "start": 40.363,
+          "end": 40.403
+        },
+        {
+          "text": "il",
+          "start": 40.483,
+          "end": 40.543
+        },
+        {
+          "text": "lancio",
+          "start": 40.583,
+          "end": 40.843
+        },
+        {
+          "text": "di",
+          "start": 40.863,
+          "end": 40.923
+        },
+        {
+          "text": "una",
+          "start": 40.923,
+          "end": 41.023
+        },
+        {
+          "text": "moneta.",
+          "start": 41.063,
+          "end": 41.363
+        }
+      ]
+    },
+    {
+      "start": 42.463,
+      "end": 47.324,
+      "text": "L'area sotto la curva riassume tutto: è la probabilità che un positivo a caso abbia",
+      "words": [
+        {
+          "text": "L'area",
+          "start": 42.463,
+          "end": 42.703
+        },
+        {
+          "text": "sotto",
+          "start": 42.763,
+          "end": 42.963
+        },
+        {
+          "text": "la",
+          "start": 43.003,
+          "end": 43.063
+        },
+        {
+          "text": "curva",
+          "start": 43.103,
+          "end": 43.363
+        },
+        {
+          "text": "riassume",
+          "start": 43.503,
+          "end": 43.883
+        },
+        {
+          "text": "tutto:",
+          "start": 43.943,
+          "end": 44.243
+        },
+        {
+          "text": "è",
+          "start": 44.723,
+          "end": 44.763
+        },
+        {
+          "text": "la",
+          "start": 44.863,
+          "end": 44.943
+        },
+        {
+          "text": "probabilità",
+          "start": 44.983,
+          "end": 45.583
+        },
+        {
+          "text": "che",
+          "start": 45.703,
+          "end": 45.784
+        },
+        {
+          "text": "un",
+          "start": 45.844,
+          "end": 45.924
+        },
+        {
+          "text": "positivo",
+          "start": 45.944,
+          "end": 46.384
+        },
+        {
+          "text": "a",
+          "start": 46.444,
+          "end": 46.484
+        },
+        {
+          "text": "caso",
+          "start": 46.564,
+          "end": 46.904
+        },
+        {
+          "text": "abbia",
+          "start": 47.144,
+          "end": 47.324
+        }
+      ]
+    },
+    {
+      "start": 47.384,
+      "end": 49.664,
+      "text": "un punteggio più alto di un negativo a caso.",
+      "words": [
+        {
+          "text": "un",
+          "start": 47.384,
+          "end": 47.444
+        },
+        {
+          "text": "punteggio",
+          "start": 47.484,
+          "end": 47.984
+        },
+        {
+          "text": "più",
+          "start": 48.084,
+          "end": 48.224
+        },
+        {
+          "text": "alto",
+          "start": 48.344,
+          "end": 48.644
+        },
+        {
+          "text": "di",
+          "start": 48.704,
+          "end": 48.764
+        },
+        {
+          "text": "un",
+          "start": 48.784,
+          "end": 48.844
+        },
+        {
+          "text": "negativo",
+          "start": 48.884,
+          "end": 49.224
+        },
+        {
+          "text": "a",
+          "start": 49.284,
+          "end": 49.324
+        },
+        {
+          "text": "caso.",
+          "start": 49.364,
+          "end": 49.664
+        }
+      ]
+    },
+    {
+      "start": 50.444,
+      "end": 51.904,
+      "text": "Qui è zero cinquantasei:",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 50.444,
+          "end": 50.584
+        },
+        {
+          "text": "è",
+          "start": 50.904,
+          "end": 50.944
+        },
+        {
+          "text": "zero",
+          "start": 51.064,
+          "end": 51.224
+        },
+        {
+          "text": "cinquantasei:",
+          "start": 51.284,
+          "end": 51.904
+        }
+      ]
+    },
+    {
+      "start": 52.504,
+      "end": 53.584,
+      "text": "appena meglio della moneta.",
+      "words": [
+        {
+          "text": "appena",
+          "start": 52.504,
+          "end": 52.784
+        },
+        {
+          "text": "meglio",
+          "start": 52.824,
+          "end": 53.044
+        },
+        {
+          "text": "della",
+          "start": 53.084,
+          "end": 53.244
+        },
+        {
+          "text": "moneta.",
+          "start": 53.264,
+          "end": 53.584
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,619 @@
+{
+  "duration": 44.932,
+  "segments": [
+    {
+      "start": 0.169,
+      "end": 2.969,
+      "text": "Alcuni algoritmi vogliono solo zeri e uni.",
+      "words": [
+        {
+          "text": "Alcuni",
+          "start": 0.169,
+          "end": 0.529
+        },
+        {
+          "text": "algoritmi",
+          "start": 0.589,
+          "end": 1.229
+        },
+        {
+          "text": "vogliono",
+          "start": 1.369,
+          "end": 1.689
+        },
+        {
+          "text": "solo",
+          "start": 1.789,
+          "end": 1.989
+        },
+        {
+          "text": "zeri",
+          "start": 2.129,
+          "end": 2.409
+        },
+        {
+          "text": "e",
+          "start": 2.589,
+          "end": 2.629
+        },
+        {
+          "text": "uni.",
+          "start": 2.729,
+          "end": 2.969
+        }
+      ]
+    },
+    {
+      "start": 3.629,
+      "end": 6.969,
+      "text": "Con cinque valori basterebbero tre bit: è la strada compatta.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 3.629,
+          "end": 3.749
+        },
+        {
+          "text": "cinque",
+          "start": 3.789,
+          "end": 4.069
+        },
+        {
+          "text": "valori",
+          "start": 4.109,
+          "end": 4.429
+        },
+        {
+          "text": "basterebbero",
+          "start": 4.509,
+          "end": 5.049
+        },
+        {
+          "text": "tre",
+          "start": 5.129,
+          "end": 5.229
+        },
+        {
+          "text": "bit:",
+          "start": 5.289,
+          "end": 5.489
+        },
+        {
+          "text": "è",
+          "start": 5.949,
+          "end": 5.989
+        },
+        {
+          "text": "la",
+          "start": 6.069,
+          "end": 6.129
+        },
+        {
+          "text": "strada",
+          "start": 6.169,
+          "end": 6.429
+        },
+        {
+          "text": "compatta.",
+          "start": 6.469,
+          "end": 6.969
+        }
+      ]
+    },
+    {
+      "start": 7.529,
+      "end": 8.829,
+      "text": "Ma guarda cosa succede:",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 7.529,
+          "end": 7.589
+        },
+        {
+          "text": "guarda",
+          "start": 7.929,
+          "end": 8.169
+        },
+        {
+          "text": "cosa",
+          "start": 8.209,
+          "end": 8.389
+        },
+        {
+          "text": "succede:",
+          "start": 8.429,
+          "end": 8.829
+        }
+      ]
+    },
+    {
+      "start": 9.49,
+      "end": 13.71,
+      "text": "good accende due bit insieme, e uno di quei bit è lo stesso di OK.",
+      "words": [
+        {
+          "text": "good",
+          "start": 9.49,
+          "end": 9.77
+        },
+        {
+          "text": "accende",
+          "start": 10.09,
+          "end": 10.49
+        },
+        {
+          "text": "due",
+          "start": 10.59,
+          "end": 10.73
+        },
+        {
+          "text": "bit",
+          "start": 10.77,
+          "end": 10.93
+        },
+        {
+          "text": "insieme,",
+          "start": 11.01,
+          "end": 11.45
+        },
+        {
+          "text": "e",
+          "start": 11.87,
+          "end": 11.91
+        },
+        {
+          "text": "uno",
+          "start": 12.01,
+          "end": 12.15
+        },
+        {
+          "text": "di",
+          "start": 12.19,
+          "end": 12.25
+        },
+        {
+          "text": "quei",
+          "start": 12.29,
+          "end": 12.43
+        },
+        {
+          "text": "bit",
+          "start": 12.45,
+          "end": 12.63
+        },
+        {
+          "text": "è",
+          "start": 12.79,
+          "end": 12.83
+        },
+        {
+          "text": "lo",
+          "start": 12.87,
+          "end": 12.95
+        },
+        {
+          "text": "stesso",
+          "start": 12.99,
+          "end": 13.27
+        },
+        {
+          "text": "di",
+          "start": 13.33,
+          "end": 13.41
+        },
+        {
+          "text": "OK.",
+          "start": 13.55,
+          "end": 13.71
+        }
+      ]
+    },
+    {
+      "start": 14.61,
+      "end": 17.13,
+      "text": "Hai creato somiglianze che nei dati non c'erano.",
+      "words": [
+        {
+          "text": "Hai",
+          "start": 14.61,
+          "end": 14.73
+        },
+        {
+          "text": "creato",
+          "start": 14.75,
+          "end": 15.05
+        },
+        {
+          "text": "somiglianze",
+          "start": 15.11,
+          "end": 15.81
+        },
+        {
+          "text": "che",
+          "start": 15.87,
+          "end": 15.97
+        },
+        {
+          "text": "nei",
+          "start": 16.03,
+          "end": 16.15
+        },
+        {
+          "text": "dati",
+          "start": 16.19,
+          "end": 16.41
+        },
+        {
+          "text": "non",
+          "start": 16.51,
+          "end": 16.67
+        },
+        {
+          "text": "c'erano.",
+          "start": 16.75,
+          "end": 17.13
+        }
+      ]
+    },
+    {
+      "start": 18.41,
+      "end": 20.05,
+      "text": "Allora si usa una colonna per valore.",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 18.41,
+          "end": 18.67
+        },
+        {
+          "text": "si",
+          "start": 18.77,
+          "end": 18.83
+        },
+        {
+          "text": "usa",
+          "start": 18.89,
+          "end": 19.01
+        },
+        {
+          "text": "una",
+          "start": 19.07,
+          "end": 19.21
+        },
+        {
+          "text": "colonna",
+          "start": 19.25,
+          "end": 19.57
+        },
+        {
+          "text": "per",
+          "start": 19.61,
+          "end": 19.71
+        },
+        {
+          "text": "valore.",
+          "start": 19.75,
+          "end": 20.05
+        }
+      ]
+    },
+    {
+      "start": 20.73,
+      "end": 22.09,
+      "text": "Più larga, ma onesta:",
+      "words": [
+        {
+          "text": "Più",
+          "start": 20.73,
+          "end": 20.85
+        },
+        {
+          "text": "larga,",
+          "start": 20.93,
+          "end": 21.31
+        },
+        {
+          "text": "ma",
+          "start": 21.53,
+          "end": 21.61
+        },
+        {
+          "text": "onesta:",
+          "start": 21.69,
+          "end": 22.09
+        }
+      ]
+    },
+    {
+      "start": 22.69,
+      "end": 24.931,
+      "text": "ogni colonna dice solo se quel valore c'è.",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 22.69,
+          "end": 22.87
+        },
+        {
+          "text": "colonna",
+          "start": 22.95,
+          "end": 23.331
+        },
+        {
+          "text": "dice",
+          "start": 23.391,
+          "end": 23.591
+        },
+        {
+          "text": "solo",
+          "start": 23.671,
+          "end": 23.871
+        },
+        {
+          "text": "se",
+          "start": 23.951,
+          "end": 24.051
+        },
+        {
+          "text": "quel",
+          "start": 24.151,
+          "end": 24.331
+        },
+        {
+          "text": "valore",
+          "start": 24.391,
+          "end": 24.691
+        },
+        {
+          "text": "c'è.",
+          "start": 24.811,
+          "end": 24.931
+        }
+      ]
+    },
+    {
+      "start": 25.831,
+      "end": 29.031,
+      "text": "È quello che serve alle regole di associazione, dove conta la presenza.",
+      "words": [
+        {
+          "text": "È",
+          "start": 25.831,
+          "end": 25.871
+        },
+        {
+          "text": "quello",
+          "start": 25.911,
+          "end": 26.091
+        },
+        {
+          "text": "che",
+          "start": 26.111,
+          "end": 26.191
+        },
+        {
+          "text": "serve",
+          "start": 26.231,
+          "end": 26.471
+        },
+        {
+          "text": "alle",
+          "start": 26.531,
+          "end": 26.671
+        },
+        {
+          "text": "regole",
+          "start": 26.731,
+          "end": 27.011
+        },
+        {
+          "text": "di",
+          "start": 27.031,
+          "end": 27.091
+        },
+        {
+          "text": "associazione,",
+          "start": 27.131,
+          "end": 27.731
+        },
+        {
+          "text": "dove",
+          "start": 27.931,
+          "end": 28.071
+        },
+        {
+          "text": "conta",
+          "start": 28.111,
+          "end": 28.331
+        },
+        {
+          "text": "la",
+          "start": 28.411,
+          "end": 28.471
+        },
+        {
+          "text": "presenza.",
+          "start": 28.491,
+          "end": 29.031
+        }
+      ]
+    },
+    {
+      "start": 29.831,
+      "end": 35.131,
+      "text": "Sono attributi binari asimmetrici: ricordi, quelli in cui lo zero non dice niente.",
+      "words": [
+        {
+          "text": "Sono",
+          "start": 29.831,
+          "end": 30.011
+        },
+        {
+          "text": "attributi",
+          "start": 30.111,
+          "end": 30.631
+        },
+        {
+          "text": "binari",
+          "start": 30.711,
+          "end": 31.071
+        },
+        {
+          "text": "asimmetrici:",
+          "start": 31.171,
+          "end": 31.951
+        },
+        {
+          "text": "ricordi,",
+          "start": 32.291,
+          "end": 32.651
+        },
+        {
+          "text": "quelli",
+          "start": 33.111,
+          "end": 33.311
+        },
+        {
+          "text": "in",
+          "start": 33.351,
+          "end": 33.411
+        },
+        {
+          "text": "cui",
+          "start": 33.451,
+          "end": 33.611
+        },
+        {
+          "text": "lo",
+          "start": 33.671,
+          "end": 33.751
+        },
+        {
+          "text": "zero",
+          "start": 33.851,
+          "end": 34.151
+        },
+        {
+          "text": "non",
+          "start": 34.371,
+          "end": 34.491
+        },
+        {
+          "text": "dice",
+          "start": 34.511,
+          "end": 34.691
+        },
+        {
+          "text": "niente.",
+          "start": 34.751,
+          "end": 35.131
+        }
+      ]
+    },
+    {
+      "start": 36.491,
+      "end": 38.652,
+      "text": "Un attributo continuo fa due passaggi:",
+      "words": [
+        {
+          "text": "Un",
+          "start": 36.491,
+          "end": 36.571
+        },
+        {
+          "text": "attributo",
+          "start": 36.611,
+          "end": 36.991
+        },
+        {
+          "text": "continuo",
+          "start": 37.011,
+          "end": 37.572
+        },
+        {
+          "text": "fa",
+          "start": 37.712,
+          "end": 37.792
+        },
+        {
+          "text": "due",
+          "start": 37.952,
+          "end": 38.092
+        },
+        {
+          "text": "passaggi:",
+          "start": 38.132,
+          "end": 38.652
+        }
+      ]
+    },
+    {
+      "start": 39.452,
+      "end": 44.432,
+      "text": "prima lo discretizzi in basso, medio, alto, poi ne fai tre colonne.",
+      "words": [
+        {
+          "text": "prima",
+          "start": 39.452,
+          "end": 39.712
+        },
+        {
+          "text": "lo",
+          "start": 39.952,
+          "end": 40.012
+        },
+        {
+          "text": "discretizzi",
+          "start": 40.072,
+          "end": 40.652
+        },
+        {
+          "text": "in",
+          "start": 40.712,
+          "end": 40.792
+        },
+        {
+          "text": "basso,",
+          "start": 41.012,
+          "end": 41.412
+        },
+        {
+          "text": "medio,",
+          "start": 41.592,
+          "end": 41.872
+        },
+        {
+          "text": "alto,",
+          "start": 42.052,
+          "end": 42.372
+        },
+        {
+          "text": "poi",
+          "start": 42.872,
+          "end": 43.112
+        },
+        {
+          "text": "ne",
+          "start": 43.392,
+          "end": 43.452
+        },
+        {
+          "text": "fai",
+          "start": 43.512,
+          "end": 43.692
+        },
+        {
+          "text": "tre",
+          "start": 43.792,
+          "end": 43.932
+        },
+        {
+          "text": "colonne.",
+          "start": 44.012,
+          "end": 44.432
+        }
+      ]
+    }
+  ]
+}

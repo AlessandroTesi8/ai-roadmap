@@ -1,0 +1,445 @@
+{
+  "duration": 31.503,
+  "segments": [
+    {
+      "start": 0.58,
+      "end": 2.721,
+      "text": "Cinque nomi, cinque mattoncini diversi:",
+      "words": [
+        {
+          "text": "Cinque",
+          "start": 0.58,
+          "end": 0.921
+        },
+        {
+          "text": "nomi,",
+          "start": 0.961,
+          "end": 1.161
+        },
+        {
+          "text": "cinque",
+          "start": 1.421,
+          "end": 1.781
+        },
+        {
+          "text": "mattoncini",
+          "start": 1.801,
+          "end": 2.281
+        },
+        {
+          "text": "diversi:",
+          "start": 2.321,
+          "end": 2.721
+        }
+      ]
+    },
+    {
+      "start": 3.341,
+      "end": 6.861,
+      "text": "onde, rette, medie, medie adattive, lettere.",
+      "words": [
+        {
+          "text": "onde,",
+          "start": 3.341,
+          "end": 3.661
+        },
+        {
+          "text": "rette,",
+          "start": 3.981,
+          "end": 4.381
+        },
+        {
+          "text": "medie,",
+          "start": 4.681,
+          "end": 5.121
+        },
+        {
+          "text": "medie",
+          "start": 5.341,
+          "end": 5.641
+        },
+        {
+          "text": "adattive,",
+          "start": 5.701,
+          "end": 6.201
+        },
+        {
+          "text": "lettere.",
+          "start": 6.481,
+          "end": 6.861
+        }
+      ]
+    },
+    {
+      "start": 7.441,
+      "end": 9.041,
+      "text": "SAX è una ricetta in tre passi.",
+      "words": [
+        {
+          "text": "SAX",
+          "start": 7.441,
+          "end": 7.681
+        },
+        {
+          "text": "è",
+          "start": 7.941,
+          "end": 7.981
+        },
+        {
+          "text": "una",
+          "start": 8.001,
+          "end": 8.081
+        },
+        {
+          "text": "ricetta",
+          "start": 8.121,
+          "end": 8.421
+        },
+        {
+          "text": "in",
+          "start": 8.461,
+          "end": 8.521
+        },
+        {
+          "text": "tre",
+          "start": 8.541,
+          "end": 8.641
+        },
+        {
+          "text": "passi.",
+          "start": 8.701,
+          "end": 9.041
+        }
+      ]
+    },
+    {
+      "start": 9.781,
+      "end": 11.601,
+      "text": "Il consiglio finale delle slide è pratico.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 9.781,
+          "end": 9.861
+        },
+        {
+          "text": "consiglio",
+          "start": 9.901,
+          "end": 10.241
+        },
+        {
+          "text": "finale",
+          "start": 10.281,
+          "end": 10.581
+        },
+        {
+          "text": "delle",
+          "start": 10.601,
+          "end": 10.761
+        },
+        {
+          "text": "slide",
+          "start": 10.781,
+          "end": 11.081
+        },
+        {
+          "text": "è",
+          "start": 11.101,
+          "end": 11.141
+        },
+        {
+          "text": "pratico.",
+          "start": 11.181,
+          "end": 11.601
+        }
+      ]
+    },
+    {
+      "start": 12.121,
+      "end": 14.882,
+      "text": "Serie corte: DTW, provando varie finestre.",
+      "words": [
+        {
+          "text": "Serie",
+          "start": 12.121,
+          "end": 12.381
+        },
+        {
+          "text": "corte:",
+          "start": 12.421,
+          "end": 12.741
+        },
+        {
+          "text": "DTW,",
+          "start": 12.962,
+          "end": 13.582
+        },
+        {
+          "text": "provando",
+          "start": 13.742,
+          "end": 14.082
+        },
+        {
+          "text": "varie",
+          "start": 14.142,
+          "end": 14.382
+        },
+        {
+          "text": "finestre.",
+          "start": 14.422,
+          "end": 14.882
+        }
+      ]
+    },
+    {
+      "start": 15.462,
+      "end": 18.722,
+      "text": "Serie lunghe: se conosci il problema, estrai caratteristiche.",
+      "words": [
+        {
+          "text": "Serie",
+          "start": 15.462,
+          "end": 15.722
+        },
+        {
+          "text": "lunghe:",
+          "start": 15.802,
+          "end": 16.182
+        },
+        {
+          "text": "se",
+          "start": 16.582,
+          "end": 16.662
+        },
+        {
+          "text": "conosci",
+          "start": 16.702,
+          "end": 16.982
+        },
+        {
+          "text": "il",
+          "start": 17.022,
+          "end": 17.062
+        },
+        {
+          "text": "problema,",
+          "start": 17.082,
+          "end": 17.482
+        },
+        {
+          "text": "estrai",
+          "start": 17.642,
+          "end": 17.962
+        },
+        {
+          "text": "caratteristiche.",
+          "start": 17.982,
+          "end": 18.722
+        }
+      ]
+    },
+    {
+      "start": 19.102,
+      "end": 20.962,
+      "text": "Se non lo conosci, prova ad approssimare.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 19.102,
+          "end": 19.182
+        },
+        {
+          "text": "non",
+          "start": 19.282,
+          "end": 19.402
+        },
+        {
+          "text": "lo",
+          "start": 19.422,
+          "end": 19.502
+        },
+        {
+          "text": "conosci,",
+          "start": 19.522,
+          "end": 19.902
+        },
+        {
+          "text": "prova",
+          "start": 20.042,
+          "end": 20.282
+        },
+        {
+          "text": "ad",
+          "start": 20.302,
+          "end": 20.362
+        },
+        {
+          "text": "approssimare.",
+          "start": 20.382,
+          "end": 20.962
+        }
+      ]
+    },
+    {
+      "start": 21.982,
+      "end": 23.982,
+      "text": "Finora abbiamo confrontato una serie con un'altra.",
+      "words": [
+        {
+          "text": "Finora",
+          "start": 21.982,
+          "end": 22.242
+        },
+        {
+          "text": "abbiamo",
+          "start": 22.262,
+          "end": 22.462
+        },
+        {
+          "text": "confrontato",
+          "start": 22.502,
+          "end": 23.002
+        },
+        {
+          "text": "una",
+          "start": 23.042,
+          "end": 23.142
+        },
+        {
+          "text": "serie",
+          "start": 23.202,
+          "end": 23.422
+        },
+        {
+          "text": "con",
+          "start": 23.462,
+          "end": 23.562
+        },
+        {
+          "text": "un'altra.",
+          "start": 23.602,
+          "end": 23.982
+        }
+      ]
+    },
+    {
+      "start": 24.462,
+      "end": 29.103,
+      "text": "Nella prossima lezione guardiamo dentro una sola serie, e cerchiamo i disegni che tornano.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 24.462,
+          "end": 24.622
+        },
+        {
+          "text": "prossima",
+          "start": 24.662,
+          "end": 24.962
+        },
+        {
+          "text": "lezione",
+          "start": 24.982,
+          "end": 25.303
+        },
+        {
+          "text": "guardiamo",
+          "start": 25.363,
+          "end": 25.763
+        },
+        {
+          "text": "dentro",
+          "start": 25.883,
+          "end": 26.223
+        },
+        {
+          "text": "una",
+          "start": 26.283,
+          "end": 26.403
+        },
+        {
+          "text": "sola",
+          "start": 26.523,
+          "end": 26.783
+        },
+        {
+          "text": "serie,",
+          "start": 26.843,
+          "end": 27.223
+        },
+        {
+          "text": "e",
+          "start": 27.583,
+          "end": 27.623
+        },
+        {
+          "text": "cerchiamo",
+          "start": 27.663,
+          "end": 28.023
+        },
+        {
+          "text": "i",
+          "start": 28.083,
+          "end": 28.123
+        },
+        {
+          "text": "disegni",
+          "start": 28.163,
+          "end": 28.503
+        },
+        {
+          "text": "che",
+          "start": 28.543,
+          "end": 28.623
+        },
+        {
+          "text": "tornano.",
+          "start": 28.703,
+          "end": 29.103
+        }
+      ]
+    },
+    {
+      "start": 29.643,
+      "end": 31.003,
+      "text": "E anche quelli che non tornano mai.",
+      "words": [
+        {
+          "text": "E",
+          "start": 29.643,
+          "end": 29.683
+        },
+        {
+          "text": "anche",
+          "start": 29.723,
+          "end": 29.883
+        },
+        {
+          "text": "quelli",
+          "start": 29.923,
+          "end": 30.163
+        },
+        {
+          "text": "che",
+          "start": 30.203,
+          "end": 30.283
+        },
+        {
+          "text": "non",
+          "start": 30.323,
+          "end": 30.443
+        },
+        {
+          "text": "tornano",
+          "start": 30.483,
+          "end": 30.823
+        },
+        {
+          "text": "mai.",
+          "start": 30.843,
+          "end": 31.003
+        }
+      ]
+    }
+  ]
+}

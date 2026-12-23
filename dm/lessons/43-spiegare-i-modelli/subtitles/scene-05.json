@@ -1,0 +1,466 @@
+{
+  "duration": 30.672,
+  "segments": [
+    {
+      "start": 0.384,
+      "end": 4.285,
+      "text": "La differenza fra fedeltà e accuratezza è la domanda più frequente.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.384,
+          "end": 0.444
+        },
+        {
+          "text": "differenza",
+          "start": 0.464,
+          "end": 0.884
+        },
+        {
+          "text": "fra",
+          "start": 0.924,
+          "end": 1.024
+        },
+        {
+          "text": "fedeltà",
+          "start": 1.104,
+          "end": 1.544
+        },
+        {
+          "text": "e",
+          "start": 1.904,
+          "end": 1.944
+        },
+        {
+          "text": "accuratezza",
+          "start": 1.984,
+          "end": 2.724
+        },
+        {
+          "text": "è",
+          "start": 3.064,
+          "end": 3.104
+        },
+        {
+          "text": "la",
+          "start": 3.204,
+          "end": 3.264
+        },
+        {
+          "text": "domanda",
+          "start": 3.304,
+          "end": 3.584
+        },
+        {
+          "text": "più",
+          "start": 3.624,
+          "end": 3.705
+        },
+        {
+          "text": "frequente.",
+          "start": 3.765,
+          "end": 4.285
+        }
+      ]
+    },
+    {
+      "start": 4.985,
+      "end": 8.226,
+      "text": "Prima di scegliere un metodo, dì quale dei quattro problemi vuoi risolvere.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 4.985,
+          "end": 5.185
+        },
+        {
+          "text": "di",
+          "start": 5.225,
+          "end": 5.285
+        },
+        {
+          "text": "scegliere",
+          "start": 5.305,
+          "end": 5.585
+        },
+        {
+          "text": "un",
+          "start": 5.605,
+          "end": 5.665
+        },
+        {
+          "text": "metodo,",
+          "start": 5.685,
+          "end": 5.985
+        },
+        {
+          "text": "dì",
+          "start": 6.405,
+          "end": 6.485
+        },
+        {
+          "text": "quale",
+          "start": 6.565,
+          "end": 6.805
+        },
+        {
+          "text": "dei",
+          "start": 6.845,
+          "end": 6.945
+        },
+        {
+          "text": "quattro",
+          "start": 6.985,
+          "end": 7.246
+        },
+        {
+          "text": "problemi",
+          "start": 7.286,
+          "end": 7.586
+        },
+        {
+          "text": "vuoi",
+          "start": 7.626,
+          "end": 7.746
+        },
+        {
+          "text": "risolvere.",
+          "start": 7.766,
+          "end": 8.226
+        }
+      ]
+    },
+    {
+      "start": 9.246,
+      "end": 12.087,
+      "text": "E TREPAN è il modello di tutti i surrogati globali.",
+      "words": [
+        {
+          "text": "E",
+          "start": 9.246,
+          "end": 9.286
+        },
+        {
+          "text": "TREPAN",
+          "start": 9.446,
+          "end": 9.846
+        },
+        {
+          "text": "è",
+          "start": 10.046,
+          "end": 10.086
+        },
+        {
+          "text": "il",
+          "start": 10.166,
+          "end": 10.246
+        },
+        {
+          "text": "modello",
+          "start": 10.286,
+          "end": 10.606
+        },
+        {
+          "text": "di",
+          "start": 10.646,
+          "end": 10.706
+        },
+        {
+          "text": "tutti",
+          "start": 10.827,
+          "end": 11.127
+        },
+        {
+          "text": "i",
+          "start": 11.147,
+          "end": 11.187
+        },
+        {
+          "text": "surrogati",
+          "start": 11.207,
+          "end": 11.647
+        },
+        {
+          "text": "globali.",
+          "start": 11.687,
+          "end": 12.087
+        }
+      ]
+    },
+    {
+      "start": 13.087,
+      "end": 16.688,
+      "text": "Un modello intero può essere troppo complicato per stare in un albero leggibile.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 13.087,
+          "end": 13.167
+        },
+        {
+          "text": "modello",
+          "start": 13.207,
+          "end": 13.467
+        },
+        {
+          "text": "intero",
+          "start": 13.507,
+          "end": 13.787
+        },
+        {
+          "text": "può",
+          "start": 13.847,
+          "end": 13.907
+        },
+        {
+          "text": "essere",
+          "start": 13.967,
+          "end": 14.187
+        },
+        {
+          "text": "troppo",
+          "start": 14.287,
+          "end": 14.588
+        },
+        {
+          "text": "complicato",
+          "start": 14.628,
+          "end": 15.148
+        },
+        {
+          "text": "per",
+          "start": 15.188,
+          "end": 15.288
+        },
+        {
+          "text": "stare",
+          "start": 15.348,
+          "end": 15.548
+        },
+        {
+          "text": "in",
+          "start": 15.628,
+          "end": 15.688
+        },
+        {
+          "text": "un",
+          "start": 15.728,
+          "end": 15.808
+        },
+        {
+          "text": "albero",
+          "start": 15.848,
+          "end": 16.108
+        },
+        {
+          "text": "leggibile.",
+          "start": 16.168,
+          "end": 16.688
+        }
+      ]
+    },
+    {
+      "start": 17.368,
+      "end": 18.129,
+      "text": "Ma guarda la Terra:",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 17.368,
+          "end": 17.428
+        },
+        {
+          "text": "guarda",
+          "start": 17.508,
+          "end": 17.728
+        },
+        {
+          "text": "la",
+          "start": 17.788,
+          "end": 17.828
+        },
+        {
+          "text": "Terra:",
+          "start": 17.869,
+          "end": 18.129
+        }
+      ]
+    },
+    {
+      "start": 18.809,
+      "end": 21.47,
+      "text": "è una sfera, eppure sotto i tuoi piedi è piatta.",
+      "words": [
+        {
+          "text": "è",
+          "start": 18.809,
+          "end": 18.849
+        },
+        {
+          "text": "una",
+          "start": 18.869,
+          "end": 18.969
+        },
+        {
+          "text": "sfera,",
+          "start": 19.009,
+          "end": 19.309
+        },
+        {
+          "text": "eppure",
+          "start": 19.929,
+          "end": 20.189
+        },
+        {
+          "text": "sotto",
+          "start": 20.249,
+          "end": 20.529
+        },
+        {
+          "text": "i",
+          "start": 20.569,
+          "end": 20.609
+        },
+        {
+          "text": "tuoi",
+          "start": 20.629,
+          "end": 20.769
+        },
+        {
+          "text": "piedi",
+          "start": 20.789,
+          "end": 21.029
+        },
+        {
+          "text": "è",
+          "start": 21.069,
+          "end": 21.109
+        },
+        {
+          "text": "piatta.",
+          "start": 21.149,
+          "end": 21.47
+        }
+      ]
+    },
+    {
+      "start": 22.31,
+      "end": 26.331,
+      "text": "Vicino a un singolo punto, anche il confine più contorto è quasi una retta.",
+      "words": [
+        {
+          "text": "Vicino",
+          "start": 22.31,
+          "end": 22.59
+        },
+        {
+          "text": "a",
+          "start": 22.63,
+          "end": 22.67
+        },
+        {
+          "text": "un",
+          "start": 22.71,
+          "end": 22.79
+        },
+        {
+          "text": "singolo",
+          "start": 22.85,
+          "end": 23.23
+        },
+        {
+          "text": "punto,",
+          "start": 23.27,
+          "end": 23.59
+        },
+        {
+          "text": "anche",
+          "start": 23.83,
+          "end": 24.03
+        },
+        {
+          "text": "il",
+          "start": 24.07,
+          "end": 24.13
+        },
+        {
+          "text": "confine",
+          "start": 24.15,
+          "end": 24.51
+        },
+        {
+          "text": "più",
+          "start": 24.55,
+          "end": 24.63
+        },
+        {
+          "text": "contorto",
+          "start": 24.71,
+          "end": 25.331
+        },
+        {
+          "text": "è",
+          "start": 25.491,
+          "end": 25.531
+        },
+        {
+          "text": "quasi",
+          "start": 25.611,
+          "end": 25.851
+        },
+        {
+          "text": "una",
+          "start": 25.891,
+          "end": 26.011
+        },
+        {
+          "text": "retta.",
+          "start": 26.051,
+          "end": 26.331
+        }
+      ]
+    },
+    {
+      "start": 27.491,
+      "end": 30.172,
+      "text": "Da qui nascono LIME, LORE e SHAP.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 27.491,
+          "end": 27.551
+        },
+        {
+          "text": "qui",
+          "start": 27.611,
+          "end": 27.731
+        },
+        {
+          "text": "nascono",
+          "start": 27.891,
+          "end": 28.251
+        },
+        {
+          "text": "LIME,",
+          "start": 28.451,
+          "end": 28.852
+        },
+        {
+          "text": "LORE",
+          "start": 29.212,
+          "end": 29.512
+        },
+        {
+          "text": "e",
+          "start": 29.792,
+          "end": 29.832
+        },
+        {
+          "text": "SHAP.",
+          "start": 29.892,
+          "end": 30.172
+        }
+      ]
+    }
+  ]
+}

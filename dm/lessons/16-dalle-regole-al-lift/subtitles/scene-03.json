@@ -1,0 +1,775 @@
+{
+  "duration": 54.011,
+  "segments": [
+    {
+      "start": 0.367,
+      "end": 2.847,
+      "text": "Quello che vogliamo è un confronto con il caso.",
+      "words": [
+        {
+          "text": "Quello",
+          "start": 0.367,
+          "end": 0.587
+        },
+        {
+          "text": "che",
+          "start": 0.607,
+          "end": 0.687
+        },
+        {
+          "text": "vogliamo",
+          "start": 0.747,
+          "end": 1.147
+        },
+        {
+          "text": "è",
+          "start": 1.327,
+          "end": 1.367
+        },
+        {
+          "text": "un",
+          "start": 1.427,
+          "end": 1.507
+        },
+        {
+          "text": "confronto",
+          "start": 1.567,
+          "end": 2.207
+        },
+        {
+          "text": "con",
+          "start": 2.247,
+          "end": 2.367
+        },
+        {
+          "text": "il",
+          "start": 2.407,
+          "end": 2.487
+        },
+        {
+          "text": "caso.",
+          "start": 2.547,
+          "end": 2.847
+        }
+      ]
+    },
+    {
+      "start": 3.668,
+      "end": 8.748,
+      "text": "Se X e Y fossero indipendenti, la probabilità di vederli insieme sarebbe il prodotto.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 3.668,
+          "end": 3.748
+        },
+        {
+          "text": "X",
+          "start": 3.968,
+          "end": 4.008
+        },
+        {
+          "text": "e",
+          "start": 4.148,
+          "end": 4.188
+        },
+        {
+          "text": "Y",
+          "start": 4.568,
+          "end": 4.608
+        },
+        {
+          "text": "fossero",
+          "start": 4.888,
+          "end": 5.208
+        },
+        {
+          "text": "indipendenti,",
+          "start": 5.268,
+          "end": 5.968
+        },
+        {
+          "text": "la",
+          "start": 6.248,
+          "end": 6.328
+        },
+        {
+          "text": "probabilità",
+          "start": 6.408,
+          "end": 6.948
+        },
+        {
+          "text": "di",
+          "start": 7.028,
+          "end": 7.088
+        },
+        {
+          "text": "vederli",
+          "start": 7.128,
+          "end": 7.468
+        },
+        {
+          "text": "insieme",
+          "start": 7.508,
+          "end": 7.848
+        },
+        {
+          "text": "sarebbe",
+          "start": 7.928,
+          "end": 8.208
+        },
+        {
+          "text": "il",
+          "start": 8.248,
+          "end": 8.288
+        },
+        {
+          "text": "prodotto.",
+          "start": 8.328,
+          "end": 8.748
+        }
+      ]
+    },
+    {
+      "start": 9.648,
+      "end": 12.328,
+      "text": "Il lift divide quella vera per quella attesa.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 9.648,
+          "end": 9.748
+        },
+        {
+          "text": "lift",
+          "start": 9.828,
+          "end": 10.088
+        },
+        {
+          "text": "divide",
+          "start": 10.328,
+          "end": 10.628
+        },
+        {
+          "text": "quella",
+          "start": 10.728,
+          "end": 11.008
+        },
+        {
+          "text": "vera",
+          "start": 11.088,
+          "end": 11.368
+        },
+        {
+          "text": "per",
+          "start": 11.568,
+          "end": 11.688
+        },
+        {
+          "text": "quella",
+          "start": 11.728,
+          "end": 11.928
+        },
+        {
+          "text": "attesa.",
+          "start": 11.968,
+          "end": 12.328
+        }
+      ]
+    },
+    {
+      "start": 13.008,
+      "end": 14.488,
+      "text": "Uno vuol dire indipendenti.",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 13.008,
+          "end": 13.208
+        },
+        {
+          "text": "vuol",
+          "start": 13.388,
+          "end": 13.528
+        },
+        {
+          "text": "dire",
+          "start": 13.548,
+          "end": 13.728
+        },
+        {
+          "text": "indipendenti.",
+          "start": 13.788,
+          "end": 14.488
+        }
+      ]
+    },
+    {
+      "start": 14.888,
+      "end": 18.009,
+      "text": "Sopra uno si attirano, sotto uno si evitano.",
+      "words": [
+        {
+          "text": "Sopra",
+          "start": 14.888,
+          "end": 15.148
+        },
+        {
+          "text": "uno",
+          "start": 15.268,
+          "end": 15.448
+        },
+        {
+          "text": "si",
+          "start": 15.548,
+          "end": 15.628
+        },
+        {
+          "text": "attirano,",
+          "start": 15.708,
+          "end": 16.308
+        },
+        {
+          "text": "sotto",
+          "start": 16.648,
+          "end": 16.968
+        },
+        {
+          "text": "uno",
+          "start": 17.068,
+          "end": 17.248
+        },
+        {
+          "text": "si",
+          "start": 17.489,
+          "end": 17.549
+        },
+        {
+          "text": "evitano.",
+          "start": 17.649,
+          "end": 18.009
+        }
+      ]
+    },
+    {
+      "start": 18.849,
+      "end": 23.249,
+      "text": "Tè e caffè: zero quindici diviso zero sedici, zero virgola novantaquattro.",
+      "words": [
+        {
+          "text": "Tè",
+          "start": 18.849,
+          "end": 18.929
+        },
+        {
+          "text": "e",
+          "start": 18.989,
+          "end": 19.029
+        },
+        {
+          "text": "caffè:",
+          "start": 19.069,
+          "end": 19.349
+        },
+        {
+          "text": "zero",
+          "start": 19.749,
+          "end": 19.929
+        },
+        {
+          "text": "quindici",
+          "start": 19.989,
+          "end": 20.449
+        },
+        {
+          "text": "diviso",
+          "start": 20.629,
+          "end": 20.909
+        },
+        {
+          "text": "zero",
+          "start": 21.009,
+          "end": 21.189
+        },
+        {
+          "text": "sedici,",
+          "start": 21.249,
+          "end": 21.649
+        },
+        {
+          "text": "zero",
+          "start": 21.969,
+          "end": 22.209
+        },
+        {
+          "text": "virgola",
+          "start": 22.249,
+          "end": 22.569
+        },
+        {
+          "text": "novantaquattro.",
+          "start": 22.589,
+          "end": 23.249
+        }
+      ]
+    },
+    {
+      "start": 23.669,
+      "end": 25.909,
+      "text": "Sotto uno, quindi si evitano leggermente.",
+      "words": [
+        {
+          "text": "Sotto",
+          "start": 23.669,
+          "end": 23.929
+        },
+        {
+          "text": "uno,",
+          "start": 24.009,
+          "end": 24.169
+        },
+        {
+          "text": "quindi",
+          "start": 24.429,
+          "end": 24.649
+        },
+        {
+          "text": "si",
+          "start": 24.769,
+          "end": 24.869
+        },
+        {
+          "text": "evitano",
+          "start": 24.949,
+          "end": 25.289
+        },
+        {
+          "text": "leggermente.",
+          "start": 25.349,
+          "end": 25.909
+        }
+      ]
+    },
+    {
+      "start": 26.449,
+      "end": 28.089,
+      "text": "Il lift ha smascherato la regola.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 26.449,
+          "end": 26.529
+        },
+        {
+          "text": "lift",
+          "start": 26.589,
+          "end": 26.829
+        },
+        {
+          "text": "ha",
+          "start": 26.989,
+          "end": 27.049
+        },
+        {
+          "text": "smascherato",
+          "start": 27.129,
+          "end": 27.649
+        },
+        {
+          "text": "la",
+          "start": 27.689,
+          "end": 27.749
+        },
+        {
+          "text": "regola.",
+          "start": 27.789,
+          "end": 28.089
+        }
+      ]
+    },
+    {
+      "start": 29.189,
+      "end": 32.05,
+      "text": "Le slide chiamano lift la misura per le regole,",
+      "words": [
+        {
+          "text": "Le",
+          "start": 29.189,
+          "end": 29.249
+        },
+        {
+          "text": "slide",
+          "start": 29.309,
+          "end": 29.729
+        },
+        {
+          "text": "chiamano",
+          "start": 29.829,
+          "end": 30.149
+        },
+        {
+          "text": "lift",
+          "start": 30.269,
+          "end": 30.569
+        },
+        {
+          "text": "la",
+          "start": 30.889,
+          "end": 30.969
+        },
+        {
+          "text": "misura",
+          "start": 31.009,
+          "end": 31.289
+        },
+        {
+          "text": "per",
+          "start": 31.349,
+          "end": 31.469
+        },
+        {
+          "text": "le",
+          "start": 31.549,
+          "end": 31.609
+        },
+        {
+          "text": "regole,",
+          "start": 31.669,
+          "end": 32.05
+        }
+      ]
+    },
+    {
+      "start": 32.41,
+      "end": 35.81,
+      "text": "e interest quella per gli itemset: il numero è lo stesso.",
+      "words": [
+        {
+          "text": "e",
+          "start": 32.41,
+          "end": 32.45
+        },
+        {
+          "text": "interest",
+          "start": 32.69,
+          "end": 33.25
+        },
+        {
+          "text": "quella",
+          "start": 33.41,
+          "end": 33.61
+        },
+        {
+          "text": "per",
+          "start": 33.63,
+          "end": 33.75
+        },
+        {
+          "text": "gli",
+          "start": 33.79,
+          "end": 33.87
+        },
+        {
+          "text": "itemset:",
+          "start": 34.01,
+          "end": 34.47
+        },
+        {
+          "text": "il",
+          "start": 34.93,
+          "end": 35.01
+        },
+        {
+          "text": "numero",
+          "start": 35.05,
+          "end": 35.27
+        },
+        {
+          "text": "è",
+          "start": 35.33,
+          "end": 35.37
+        },
+        {
+          "text": "lo",
+          "start": 35.41,
+          "end": 35.49
+        },
+        {
+          "text": "stesso.",
+          "start": 35.51,
+          "end": 35.81
+        }
+      ]
+    },
+    {
+      "start": 36.59,
+      "end": 38.91,
+      "text": "C'è anche la versione con la differenza, la PS:",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 36.59,
+          "end": 36.67
+        },
+        {
+          "text": "anche",
+          "start": 36.69,
+          "end": 36.85
+        },
+        {
+          "text": "la",
+          "start": 36.87,
+          "end": 36.93
+        },
+        {
+          "text": "versione",
+          "start": 36.95,
+          "end": 37.29
+        },
+        {
+          "text": "con",
+          "start": 37.37,
+          "end": 37.47
+        },
+        {
+          "text": "la",
+          "start": 37.49,
+          "end": 37.55
+        },
+        {
+          "text": "differenza,",
+          "start": 37.59,
+          "end": 38.11
+        },
+        {
+          "text": "la",
+          "start": 38.31,
+          "end": 38.39
+        },
+        {
+          "text": "PS:",
+          "start": 38.51,
+          "end": 38.91
+        }
+      ]
+    },
+    {
+      "start": 39.61,
+      "end": 42.09,
+      "text": "zero invece di uno segna l'indipendenza.",
+      "words": [
+        {
+          "text": "zero",
+          "start": 39.61,
+          "end": 39.91
+        },
+        {
+          "text": "invece",
+          "start": 40.15,
+          "end": 40.45
+        },
+        {
+          "text": "di",
+          "start": 40.51,
+          "end": 40.59
+        },
+        {
+          "text": "uno",
+          "start": 40.73,
+          "end": 40.91
+        },
+        {
+          "text": "segna",
+          "start": 41.11,
+          "end": 41.31
+        },
+        {
+          "text": "l'indipendenza.",
+          "start": 41.37,
+          "end": 42.09
+        }
+      ]
+    },
+    {
+      "start": 42.71,
+      "end": 47.591,
+      "text": "E il coefficiente phi, che è semplicemente la correlazione di Pearson fra due variabili binarie,",
+      "words": [
+        {
+          "text": "E",
+          "start": 42.71,
+          "end": 42.75
+        },
+        {
+          "text": "il",
+          "start": 42.81,
+          "end": 42.89
+        },
+        {
+          "text": "coefficiente",
+          "start": 42.91,
+          "end": 43.47
+        },
+        {
+          "text": "phi,",
+          "start": 43.57,
+          "end": 43.69
+        },
+        {
+          "text": "che",
+          "start": 44.15,
+          "end": 44.23
+        },
+        {
+          "text": "è",
+          "start": 44.29,
+          "end": 44.33
+        },
+        {
+          "text": "semplicemente",
+          "start": 44.39,
+          "end": 45.01
+        },
+        {
+          "text": "la",
+          "start": 45.07,
+          "end": 45.13
+        },
+        {
+          "text": "correlazione",
+          "start": 45.17,
+          "end": 45.77
+        },
+        {
+          "text": "di",
+          "start": 45.81,
+          "end": 45.87
+        },
+        {
+          "text": "Pearson",
+          "start": 45.91,
+          "end": 46.29
+        },
+        {
+          "text": "fra",
+          "start": 46.391,
+          "end": 46.491
+        },
+        {
+          "text": "due",
+          "start": 46.571,
+          "end": 46.711
+        },
+        {
+          "text": "variabili",
+          "start": 46.731,
+          "end": 47.151
+        },
+        {
+          "text": "binarie,",
+          "start": 47.191,
+          "end": 47.591
+        }
+      ]
+    },
+    {
+      "start": 47.931,
+      "end": 49.591,
+      "text": "quindi sta fra meno uno e uno.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 47.931,
+          "end": 48.151
+        },
+        {
+          "text": "sta",
+          "start": 48.211,
+          "end": 48.331
+        },
+        {
+          "text": "fra",
+          "start": 48.431,
+          "end": 48.531
+        },
+        {
+          "text": "meno",
+          "start": 48.651,
+          "end": 48.811
+        },
+        {
+          "text": "uno",
+          "start": 48.891,
+          "end": 49.031
+        },
+        {
+          "text": "e",
+          "start": 49.311,
+          "end": 49.351
+        },
+        {
+          "text": "uno.",
+          "start": 49.431,
+          "end": 49.591
+        }
+      ]
+    },
+    {
+      "start": 50.331,
+      "end": 53.511,
+      "text": "Ne esistono decine, e non danno sempre la stessa classifica.",
+      "words": [
+        {
+          "text": "Ne",
+          "start": 50.331,
+          "end": 50.391
+        },
+        {
+          "text": "esistono",
+          "start": 50.471,
+          "end": 50.891
+        },
+        {
+          "text": "decine,",
+          "start": 50.951,
+          "end": 51.451
+        },
+        {
+          "text": "e",
+          "start": 51.771,
+          "end": 51.811
+        },
+        {
+          "text": "non",
+          "start": 51.911,
+          "end": 52.031
+        },
+        {
+          "text": "danno",
+          "start": 52.091,
+          "end": 52.311
+        },
+        {
+          "text": "sempre",
+          "start": 52.351,
+          "end": 52.591
+        },
+        {
+          "text": "la",
+          "start": 52.671,
+          "end": 52.731
+        },
+        {
+          "text": "stessa",
+          "start": 52.751,
+          "end": 52.971
+        },
+        {
+          "text": "classifica.",
+          "start": 53.031,
+          "end": 53.511
+        }
+      ]
+    }
+  ]
+}

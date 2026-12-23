@@ -1,0 +1,573 @@
+{
+  "duration": 42.611,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 1.68,
+      "text": "E se l'attributo è una categoria?",
+      "words": [
+        {
+          "text": "E",
+          "start": 0.06,
+          "end": 0.1
+        },
+        {
+          "text": "se",
+          "start": 0.36,
+          "end": 0.44
+        },
+        {
+          "text": "l'attributo",
+          "start": 0.5,
+          "end": 0.94
+        },
+        {
+          "text": "è",
+          "start": 0.98,
+          "end": 1.02
+        },
+        {
+          "text": "una",
+          "start": 1.04,
+          "end": 1.14
+        },
+        {
+          "text": "categoria?",
+          "start": 1.2,
+          "end": 1.68
+        }
+      ]
+    },
+    {
+      "start": 2.46,
+      "end": 5.44,
+      "text": "Uguale o diverso, zero o uno.",
+      "words": [
+        {
+          "text": "Uguale",
+          "start": 2.46,
+          "end": 2.86
+        },
+        {
+          "text": "o",
+          "start": 3.08,
+          "end": 3.12
+        },
+        {
+          "text": "diverso,",
+          "start": 3.16,
+          "end": 3.68
+        },
+        {
+          "text": "zero",
+          "start": 4.48,
+          "end": 4.76
+        },
+        {
+          "text": "o",
+          "start": 5.12,
+          "end": 5.16
+        },
+        {
+          "text": "uno.",
+          "start": 5.26,
+          "end": 5.44
+        }
+      ]
+    },
+    {
+      "start": 6.381,
+      "end": 7.221,
+      "text": "Ma si può fare meglio.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 6.381,
+          "end": 6.421
+        },
+        {
+          "text": "si",
+          "start": 6.481,
+          "end": 6.541
+        },
+        {
+          "text": "può",
+          "start": 6.581,
+          "end": 6.661
+        },
+        {
+          "text": "fare",
+          "start": 6.741,
+          "end": 6.901
+        },
+        {
+          "text": "meglio.",
+          "start": 6.941,
+          "end": 7.221
+        }
+      ]
+    },
+    {
+      "start": 7.981,
+      "end": 10.181,
+      "text": "L'idea della distanza MVDM:",
+      "words": [
+        {
+          "text": "L'idea",
+          "start": 7.981,
+          "end": 8.381
+        },
+        {
+          "text": "della",
+          "start": 8.581,
+          "end": 8.761
+        },
+        {
+          "text": "distanza",
+          "start": 8.801,
+          "end": 9.261
+        },
+        {
+          "text": "MVDM:",
+          "start": 9.581,
+          "end": 10.181
+        }
+      ]
+    },
+    {
+      "start": 11.081,
+      "end": 13.961,
+      "text": "due valori sono simili se portano alle stesse classi.",
+      "words": [
+        {
+          "text": "due",
+          "start": 11.081,
+          "end": 11.221
+        },
+        {
+          "text": "valori",
+          "start": 11.241,
+          "end": 11.521
+        },
+        {
+          "text": "sono",
+          "start": 11.581,
+          "end": 11.741
+        },
+        {
+          "text": "simili",
+          "start": 11.881,
+          "end": 12.301
+        },
+        {
+          "text": "se",
+          "start": 12.441,
+          "end": 12.521
+        },
+        {
+          "text": "portano",
+          "start": 12.581,
+          "end": 12.941
+        },
+        {
+          "text": "alle",
+          "start": 13.041,
+          "end": 13.221
+        },
+        {
+          "text": "stesse",
+          "start": 13.261,
+          "end": 13.521
+        },
+        {
+          "text": "classi.",
+          "start": 13.561,
+          "end": 13.961
+        }
+      ]
+    },
+    {
+      "start": 15.001,
+      "end": 18.522,
+      "text": "Conta, per ogni stato civile, quanti sono insolventi e quanti no.",
+      "words": [
+        {
+          "text": "Conta,",
+          "start": 15.001,
+          "end": 15.341
+        },
+        {
+          "text": "per",
+          "start": 15.461,
+          "end": 15.561
+        },
+        {
+          "text": "ogni",
+          "start": 15.621,
+          "end": 15.741
+        },
+        {
+          "text": "stato",
+          "start": 15.781,
+          "end": 15.961
+        },
+        {
+          "text": "civile,",
+          "start": 16.001,
+          "end": 16.341
+        },
+        {
+          "text": "quanti",
+          "start": 16.541,
+          "end": 16.962
+        },
+        {
+          "text": "sono",
+          "start": 17.022,
+          "end": 17.182
+        },
+        {
+          "text": "insolventi",
+          "start": 17.222,
+          "end": 17.882
+        },
+        {
+          "text": "e",
+          "start": 18.062,
+          "end": 18.102
+        },
+        {
+          "text": "quanti",
+          "start": 18.142,
+          "end": 18.402
+        },
+        {
+          "text": "no.",
+          "start": 18.462,
+          "end": 18.522
+        }
+      ]
+    },
+    {
+      "start": 19.242,
+      "end": 20.542,
+      "text": "I single sono metà e metà.",
+      "words": [
+        {
+          "text": "I",
+          "start": 19.242,
+          "end": 19.282
+        },
+        {
+          "text": "single",
+          "start": 19.322,
+          "end": 19.622
+        },
+        {
+          "text": "sono",
+          "start": 19.662,
+          "end": 19.842
+        },
+        {
+          "text": "metà",
+          "start": 20.022,
+          "end": 20.202
+        },
+        {
+          "text": "e",
+          "start": 20.282,
+          "end": 20.322
+        },
+        {
+          "text": "metà.",
+          "start": 20.342,
+          "end": 20.542
+        }
+      ]
+    },
+    {
+      "start": 21.162,
+      "end": 23.082,
+      "text": "Gli sposati mai insolventi.",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 21.162,
+          "end": 21.302
+        },
+        {
+          "text": "sposati",
+          "start": 21.342,
+          "end": 21.722
+        },
+        {
+          "text": "mai",
+          "start": 21.962,
+          "end": 22.202
+        },
+        {
+          "text": "insolventi.",
+          "start": 22.462,
+          "end": 23.082
+        }
+      ]
+    },
+    {
+      "start": 23.522,
+      "end": 24.102,
+      "text": "Distanza uno.",
+      "words": [
+        {
+          "text": "Distanza",
+          "start": 23.522,
+          "end": 23.882
+        },
+        {
+          "text": "uno.",
+          "start": 23.962,
+          "end": 24.102
+        }
+      ]
+    },
+    {
+      "start": 25.162,
+      "end": 27.562,
+      "text": "I divorziati sono anche loro metà e metà:",
+      "words": [
+        {
+          "text": "I",
+          "start": 25.162,
+          "end": 25.202
+        },
+        {
+          "text": "divorziati",
+          "start": 25.222,
+          "end": 25.902
+        },
+        {
+          "text": "sono",
+          "start": 26.142,
+          "end": 26.322
+        },
+        {
+          "text": "anche",
+          "start": 26.382,
+          "end": 26.562
+        },
+        {
+          "text": "loro",
+          "start": 26.622,
+          "end": 26.822
+        },
+        {
+          "text": "metà",
+          "start": 27.062,
+          "end": 27.242
+        },
+        {
+          "text": "e",
+          "start": 27.322,
+          "end": 27.362
+        },
+        {
+          "text": "metà:",
+          "start": 27.382,
+          "end": 27.562
+        }
+      ]
+    },
+    {
+      "start": 28.283,
+      "end": 29.783,
+      "text": "distanza zero dai single.",
+      "words": [
+        {
+          "text": "distanza",
+          "start": 28.283,
+          "end": 28.663
+        },
+        {
+          "text": "zero",
+          "start": 28.783,
+          "end": 29.043
+        },
+        {
+          "text": "dai",
+          "start": 29.223,
+          "end": 29.343
+        },
+        {
+          "text": "single.",
+          "start": 29.383,
+          "end": 29.783
+        }
+      ]
+    },
+    {
+      "start": 30.703,
+      "end": 34.523,
+      "text": "Per il problema che stiamo studiando, single e divorziato sono la stessa cosa.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 30.703,
+          "end": 30.823
+        },
+        {
+          "text": "il",
+          "start": 30.843,
+          "end": 30.903
+        },
+        {
+          "text": "problema",
+          "start": 30.923,
+          "end": 31.243
+        },
+        {
+          "text": "che",
+          "start": 31.263,
+          "end": 31.343
+        },
+        {
+          "text": "stiamo",
+          "start": 31.363,
+          "end": 31.563
+        },
+        {
+          "text": "studiando,",
+          "start": 31.603,
+          "end": 32.083
+        },
+        {
+          "text": "single",
+          "start": 32.303,
+          "end": 32.703
+        },
+        {
+          "text": "e",
+          "start": 32.823,
+          "end": 32.863
+        },
+        {
+          "text": "divorziato",
+          "start": 32.903,
+          "end": 33.543
+        },
+        {
+          "text": "sono",
+          "start": 33.683,
+          "end": 33.843
+        },
+        {
+          "text": "la",
+          "start": 33.903,
+          "end": 33.963
+        },
+        {
+          "text": "stessa",
+          "start": 33.983,
+          "end": 34.203
+        },
+        {
+          "text": "cosa.",
+          "start": 34.263,
+          "end": 34.523
+        }
+      ]
+    },
+    {
+      "start": 35.263,
+      "end": 39.584,
+      "text": "In un altro problema, con altre etichette, potrebbero essere lontanissimi.",
+      "words": [
+        {
+          "text": "In",
+          "start": 35.263,
+          "end": 35.343
+        },
+        {
+          "text": "un",
+          "start": 35.383,
+          "end": 35.463
+        },
+        {
+          "text": "altro",
+          "start": 35.523,
+          "end": 35.803
+        },
+        {
+          "text": "problema,",
+          "start": 35.843,
+          "end": 36.403
+        },
+        {
+          "text": "con",
+          "start": 36.603,
+          "end": 36.743
+        },
+        {
+          "text": "altre",
+          "start": 36.823,
+          "end": 37.063
+        },
+        {
+          "text": "etichette,",
+          "start": 37.123,
+          "end": 37.683
+        },
+        {
+          "text": "potrebbero",
+          "start": 38.063,
+          "end": 38.463
+        },
+        {
+          "text": "essere",
+          "start": 38.503,
+          "end": 38.743
+        },
+        {
+          "text": "lontanissimi.",
+          "start": 38.863,
+          "end": 39.584
+        }
+      ]
+    },
+    {
+      "start": 40.204,
+      "end": 42.084,
+      "text": "La distanza si adatta alla domanda.",
+      "words": [
+        {
+          "text": "La",
+          "start": 40.204,
+          "end": 40.284
+        },
+        {
+          "text": "distanza",
+          "start": 40.344,
+          "end": 40.984
+        },
+        {
+          "text": "si",
+          "start": 41.184,
+          "end": 41.244
+        },
+        {
+          "text": "adatta",
+          "start": 41.284,
+          "end": 41.544
+        },
+        {
+          "text": "alla",
+          "start": 41.584,
+          "end": 41.704
+        },
+        {
+          "text": "domanda.",
+          "start": 41.724,
+          "end": 42.084
+        }
+      ]
+    }
+  ]
+}

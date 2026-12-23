@@ -1,0 +1,811 @@
+{
+  "duration": 54.382,
+  "segments": [
+    {
+      "start": 0.418,
+      "end": 3.618,
+      "text": "Con più attributi, il punto di partenza è una formula sola,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 0.418,
+          "end": 0.598
+        },
+        {
+          "text": "più",
+          "start": 0.698,
+          "end": 0.818
+        },
+        {
+          "text": "attributi,",
+          "start": 0.878,
+          "end": 1.418
+        },
+        {
+          "text": "il",
+          "start": 1.658,
+          "end": 1.738
+        },
+        {
+          "text": "punto",
+          "start": 1.798,
+          "end": 2.018
+        },
+        {
+          "text": "di",
+          "start": 2.038,
+          "end": 2.098
+        },
+        {
+          "text": "partenza",
+          "start": 2.138,
+          "end": 2.538
+        },
+        {
+          "text": "è",
+          "start": 2.718,
+          "end": 2.758
+        },
+        {
+          "text": "una",
+          "start": 2.798,
+          "end": 2.918
+        },
+        {
+          "text": "formula",
+          "start": 2.958,
+          "end": 3.318
+        },
+        {
+          "text": "sola,",
+          "start": 3.378,
+          "end": 3.618
+        }
+      ]
+    },
+    {
+      "start": 3.858,
+      "end": 5.218,
+      "text": "con una manopola: r.",
+      "words": [
+        {
+          "text": "con",
+          "start": 3.858,
+          "end": 3.998
+        },
+        {
+          "text": "una",
+          "start": 4.038,
+          "end": 4.158
+        },
+        {
+          "text": "manopola:",
+          "start": 4.198,
+          "end": 4.598
+        },
+        {
+          "text": "r.",
+          "start": 5.178,
+          "end": 5.218
+        }
+      ]
+    },
+    {
+      "start": 6.078,
+      "end": 9.638,
+      "text": "Differenze alla r, somma, radice r-esima.",
+      "words": [
+        {
+          "text": "Differenze",
+          "start": 6.078,
+          "end": 6.578
+        },
+        {
+          "text": "alla",
+          "start": 6.758,
+          "end": 6.918
+        },
+        {
+          "text": "r,",
+          "start": 7.138,
+          "end": 7.178
+        },
+        {
+          "text": "somma,",
+          "start": 7.738,
+          "end": 8.098
+        },
+        {
+          "text": "radice",
+          "start": 8.558,
+          "end": 8.918
+        },
+        {
+          "text": "r-esima.",
+          "start": 9.238,
+          "end": 9.638
+        }
+      ]
+    },
+    {
+      "start": 10.499,
+      "end": 13.199,
+      "text": "Con r uguale a uno cammini come in una città a scacchiera:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 10.499,
+          "end": 10.619
+        },
+        {
+          "text": "r",
+          "start": 10.739,
+          "end": 10.779
+        },
+        {
+          "text": "uguale",
+          "start": 10.839,
+          "end": 11.079
+        },
+        {
+          "text": "a",
+          "start": 11.119,
+          "end": 11.159
+        },
+        {
+          "text": "uno",
+          "start": 11.219,
+          "end": 11.379
+        },
+        {
+          "text": "cammini",
+          "start": 11.599,
+          "end": 11.919
+        },
+        {
+          "text": "come",
+          "start": 11.959,
+          "end": 12.139
+        },
+        {
+          "text": "in",
+          "start": 12.199,
+          "end": 12.279
+        },
+        {
+          "text": "una",
+          "start": 12.299,
+          "end": 12.399
+        },
+        {
+          "text": "città",
+          "start": 12.439,
+          "end": 12.659
+        },
+        {
+          "text": "a",
+          "start": 12.699,
+          "end": 12.739
+        },
+        {
+          "text": "scacchiera:",
+          "start": 12.719,
+          "end": 13.199
+        }
+      ]
+    },
+    {
+      "start": 13.579,
+      "end": 15.139,
+      "text": "cinque isolati di qua, uno di là,",
+      "words": [
+        {
+          "text": "cinque",
+          "start": 13.579,
+          "end": 13.879
+        },
+        {
+          "text": "isolati",
+          "start": 13.919,
+          "end": 14.239
+        },
+        {
+          "text": "di",
+          "start": 14.259,
+          "end": 14.319
+        },
+        {
+          "text": "qua,",
+          "start": 14.339,
+          "end": 14.459
+        },
+        {
+          "text": "uno",
+          "start": 14.819,
+          "end": 14.939
+        },
+        {
+          "text": "di",
+          "start": 14.979,
+          "end": 15.039
+        },
+        {
+          "text": "là,",
+          "start": 15.079,
+          "end": 15.139
+        }
+      ]
+    },
+    {
+      "start": 15.719,
+      "end": 15.879,
+      "text": "sei.",
+      "words": [
+        {
+          "text": "sei.",
+          "start": 15.719,
+          "end": 15.879
+        }
+      ]
+    },
+    {
+      "start": 16.559,
+      "end": 19.479,
+      "text": "Con due voli in linea d'aria: radice di ventisei.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 16.559,
+          "end": 16.719
+        },
+        {
+          "text": "due",
+          "start": 16.799,
+          "end": 16.979
+        },
+        {
+          "text": "voli",
+          "start": 17.279,
+          "end": 17.499
+        },
+        {
+          "text": "in",
+          "start": 17.539,
+          "end": 17.599
+        },
+        {
+          "text": "linea",
+          "start": 17.639,
+          "end": 17.859
+        },
+        {
+          "text": "d'aria:",
+          "start": 17.899,
+          "end": 18.199
+        },
+        {
+          "text": "radice",
+          "start": 18.619,
+          "end": 18.939
+        },
+        {
+          "text": "di",
+          "start": 18.979,
+          "end": 19.019
+        },
+        {
+          "text": "ventisei.",
+          "start": 19.059,
+          "end": 19.479
+        }
+      ]
+    },
+    {
+      "start": 20.179,
+      "end": 23.559,
+      "text": "Con r che va all'infinito conta solo la differenza più grande:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 20.179,
+          "end": 20.319
+        },
+        {
+          "text": "r",
+          "start": 20.439,
+          "end": 20.479
+        },
+        {
+          "text": "che",
+          "start": 20.559,
+          "end": 20.639
+        },
+        {
+          "text": "va",
+          "start": 20.719,
+          "end": 20.799
+        },
+        {
+          "text": "all'infinito",
+          "start": 20.839,
+          "end": 21.739
+        },
+        {
+          "text": "conta",
+          "start": 22.019,
+          "end": 22.279
+        },
+        {
+          "text": "solo",
+          "start": 22.399,
+          "end": 22.599
+        },
+        {
+          "text": "la",
+          "start": 22.639,
+          "end": 22.699
+        },
+        {
+          "text": "differenza",
+          "start": 22.719,
+          "end": 23.099
+        },
+        {
+          "text": "più",
+          "start": 23.139,
+          "end": 23.219
+        },
+        {
+          "text": "grande:",
+          "start": 23.279,
+          "end": 23.559
+        }
+      ]
+    },
+    {
+      "start": 23.839,
+      "end": 24.159,
+      "text": "cinque.",
+      "words": [
+        {
+          "text": "cinque.",
+          "start": 23.839,
+          "end": 24.159
+        }
+      ]
+    },
+    {
+      "start": 24.94,
+      "end": 27.18,
+      "text": "Le tre distanze calano sempre in quest'ordine.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 24.94,
+          "end": 25.02
+        },
+        {
+          "text": "tre",
+          "start": 25.08,
+          "end": 25.2
+        },
+        {
+          "text": "distanze",
+          "start": 25.26,
+          "end": 25.74
+        },
+        {
+          "text": "calano",
+          "start": 25.92,
+          "end": 26.22
+        },
+        {
+          "text": "sempre",
+          "start": 26.28,
+          "end": 26.52
+        },
+        {
+          "text": "in",
+          "start": 26.56,
+          "end": 26.6
+        },
+        {
+          "text": "quest'ordine.",
+          "start": 26.62,
+          "end": 27.18
+        }
+      ]
+    },
+    {
+      "start": 27.84,
+      "end": 30.84,
+      "text": "Sui vettori binari, la distanza Manhattan è quella di Hamming,",
+      "words": [
+        {
+          "text": "Sui",
+          "start": 27.84,
+          "end": 27.96
+        },
+        {
+          "text": "vettori",
+          "start": 27.98,
+          "end": 28.26
+        },
+        {
+          "text": "binari,",
+          "start": 28.3,
+          "end": 28.66
+        },
+        {
+          "text": "la",
+          "start": 28.84,
+          "end": 28.9
+        },
+        {
+          "text": "distanza",
+          "start": 28.92,
+          "end": 29.3
+        },
+        {
+          "text": "Manhattan",
+          "start": 29.38,
+          "end": 29.8
+        },
+        {
+          "text": "è",
+          "start": 29.98,
+          "end": 30.02
+        },
+        {
+          "text": "quella",
+          "start": 30.08,
+          "end": 30.28
+        },
+        {
+          "text": "di",
+          "start": 30.32,
+          "end": 30.38
+        },
+        {
+          "text": "Hamming,",
+          "start": 30.44,
+          "end": 30.84
+        }
+      ]
+    },
+    {
+      "start": 31.16,
+      "end": 32.54,
+      "text": "cioè il numero di bit diversi.",
+      "words": [
+        {
+          "text": "cioè",
+          "start": 31.16,
+          "end": 31.3
+        },
+        {
+          "text": "il",
+          "start": 31.32,
+          "end": 31.38
+        },
+        {
+          "text": "numero",
+          "start": 31.46,
+          "end": 31.74
+        },
+        {
+          "text": "di",
+          "start": 31.78,
+          "end": 31.86
+        },
+        {
+          "text": "bit",
+          "start": 31.9,
+          "end": 32.04
+        },
+        {
+          "text": "diversi.",
+          "start": 32.12,
+          "end": 32.54
+        }
+      ]
+    },
+    {
+      "start": 33.58,
+      "end": 35.72,
+      "text": "Una distanza che si rispetti è una metrica.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 33.58,
+          "end": 33.68
+        },
+        {
+          "text": "distanza",
+          "start": 33.72,
+          "end": 34.04
+        },
+        {
+          "text": "che",
+          "start": 34.08,
+          "end": 34.14
+        },
+        {
+          "text": "si",
+          "start": 34.18,
+          "end": 34.24
+        },
+        {
+          "text": "rispetti",
+          "start": 34.3,
+          "end": 34.78
+        },
+        {
+          "text": "è",
+          "start": 35.02,
+          "end": 35.06
+        },
+        {
+          "text": "una",
+          "start": 35.1,
+          "end": 35.24
+        },
+        {
+          "text": "metrica.",
+          "start": 35.3,
+          "end": 35.72
+        }
+      ]
+    },
+    {
+      "start": 36.42,
+      "end": 38.941,
+      "text": "Mai negativa e nulla solo per punti uguali.",
+      "words": [
+        {
+          "text": "Mai",
+          "start": 36.42,
+          "end": 36.62
+        },
+        {
+          "text": "negativa",
+          "start": 36.7,
+          "end": 37.18
+        },
+        {
+          "text": "e",
+          "start": 37.5,
+          "end": 37.54
+        },
+        {
+          "text": "nulla",
+          "start": 37.62,
+          "end": 37.9
+        },
+        {
+          "text": "solo",
+          "start": 37.98,
+          "end": 38.16
+        },
+        {
+          "text": "per",
+          "start": 38.2,
+          "end": 38.3
+        },
+        {
+          "text": "punti",
+          "start": 38.34,
+          "end": 38.56
+        },
+        {
+          "text": "uguali.",
+          "start": 38.62,
+          "end": 38.941
+        }
+      ]
+    },
+    {
+      "start": 39.461,
+      "end": 40.181,
+      "text": "Simmetrica.",
+      "words": [
+        {
+          "text": "Simmetrica.",
+          "start": 39.461,
+          "end": 40.181
+        }
+      ]
+    },
+    {
+      "start": 40.601,
+      "end": 45.621,
+      "text": "E la disuguaglianza triangolare: passare da un terzo punto non può accorciare la strada.",
+      "words": [
+        {
+          "text": "E",
+          "start": 40.601,
+          "end": 40.641
+        },
+        {
+          "text": "la",
+          "start": 40.681,
+          "end": 40.761
+        },
+        {
+          "text": "disuguaglianza",
+          "start": 40.861,
+          "end": 41.641
+        },
+        {
+          "text": "triangolare:",
+          "start": 41.681,
+          "end": 42.301
+        },
+        {
+          "text": "passare",
+          "start": 42.721,
+          "end": 43.081
+        },
+        {
+          "text": "da",
+          "start": 43.121,
+          "end": 43.181
+        },
+        {
+          "text": "un",
+          "start": 43.241,
+          "end": 43.341
+        },
+        {
+          "text": "terzo",
+          "start": 43.421,
+          "end": 43.741
+        },
+        {
+          "text": "punto",
+          "start": 43.781,
+          "end": 44.121
+        },
+        {
+          "text": "non",
+          "start": 44.341,
+          "end": 44.481
+        },
+        {
+          "text": "può",
+          "start": 44.561,
+          "end": 44.661
+        },
+        {
+          "text": "accorciare",
+          "start": 44.701,
+          "end": 45.161
+        },
+        {
+          "text": "la",
+          "start": 45.201,
+          "end": 45.261
+        },
+        {
+          "text": "strada.",
+          "start": 45.301,
+          "end": 45.621
+        }
+      ]
+    },
+    {
+      "start": 46.321,
+      "end": 49.841,
+      "text": "Serve in pratica, perché permette di scartare confronti senza calcolarli.",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 46.321,
+          "end": 46.521
+        },
+        {
+          "text": "in",
+          "start": 46.561,
+          "end": 46.601
+        },
+        {
+          "text": "pratica,",
+          "start": 46.621,
+          "end": 47.001
+        },
+        {
+          "text": "perché",
+          "start": 47.221,
+          "end": 47.441
+        },
+        {
+          "text": "permette",
+          "start": 47.521,
+          "end": 47.861
+        },
+        {
+          "text": "di",
+          "start": 47.881,
+          "end": 47.941
+        },
+        {
+          "text": "scartare",
+          "start": 47.981,
+          "end": 48.361
+        },
+        {
+          "text": "confronti",
+          "start": 48.401,
+          "end": 48.921
+        },
+        {
+          "text": "senza",
+          "start": 48.981,
+          "end": 49.221
+        },
+        {
+          "text": "calcolarli.",
+          "start": 49.261,
+          "end": 49.841
+        }
+      ]
+    },
+    {
+      "start": 50.401,
+      "end": 53.882,
+      "text": "E ricordati di normalizzare prima, se le scale sono diverse.",
+      "words": [
+        {
+          "text": "E",
+          "start": 50.401,
+          "end": 50.441
+        },
+        {
+          "text": "ricordati",
+          "start": 50.701,
+          "end": 51.301
+        },
+        {
+          "text": "di",
+          "start": 51.361,
+          "end": 51.441
+        },
+        {
+          "text": "normalizzare",
+          "start": 51.501,
+          "end": 52.161
+        },
+        {
+          "text": "prima,",
+          "start": 52.221,
+          "end": 52.541
+        },
+        {
+          "text": "se",
+          "start": 52.881,
+          "end": 52.942
+        },
+        {
+          "text": "le",
+          "start": 52.982,
+          "end": 53.042
+        },
+        {
+          "text": "scale",
+          "start": 53.062,
+          "end": 53.282
+        },
+        {
+          "text": "sono",
+          "start": 53.322,
+          "end": 53.462
+        },
+        {
+          "text": "diverse.",
+          "start": 53.502,
+          "end": 53.882
+        }
+      ]
+    }
+  ]
+}

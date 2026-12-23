@@ -1,0 +1,558 @@
+{
+  "duration": 38.144,
+  "segments": [
+    {
+      "start": 0.438,
+      "end": 3.498,
+      "text": "Quarto: un giro di K-means a più viste.",
+      "words": [
+        {
+          "text": "Quarto:",
+          "start": 0.438,
+          "end": 0.838
+        },
+        {
+          "text": "un",
+          "start": 1.378,
+          "end": 1.518
+        },
+        {
+          "text": "giro",
+          "start": 1.618,
+          "end": 1.858
+        },
+        {
+          "text": "di",
+          "start": 1.898,
+          "end": 1.978
+        },
+        {
+          "text": "K-means",
+          "start": 2.078,
+          "end": 2.698
+        },
+        {
+          "text": "a",
+          "start": 2.938,
+          "end": 2.978
+        },
+        {
+          "text": "più",
+          "start": 3.018,
+          "end": 3.138
+        },
+        {
+          "text": "viste.",
+          "start": 3.218,
+          "end": 3.498
+        }
+      ]
+    },
+    {
+      "start": 4.339,
+      "end": 8.879,
+      "text": "Sei oggetti, due viste con un numero ciascuna, e i gruppi trovati nella prima.",
+      "words": [
+        {
+          "text": "Sei",
+          "start": 4.339,
+          "end": 4.499
+        },
+        {
+          "text": "oggetti,",
+          "start": 4.539,
+          "end": 5.039
+        },
+        {
+          "text": "due",
+          "start": 5.559,
+          "end": 5.719
+        },
+        {
+          "text": "viste",
+          "start": 5.759,
+          "end": 6.019
+        },
+        {
+          "text": "con",
+          "start": 6.079,
+          "end": 6.219
+        },
+        {
+          "text": "un",
+          "start": 6.259,
+          "end": 6.339
+        },
+        {
+          "text": "numero",
+          "start": 6.379,
+          "end": 6.599
+        },
+        {
+          "text": "ciascuna,",
+          "start": 6.659,
+          "end": 7.139
+        },
+        {
+          "text": "e",
+          "start": 7.659,
+          "end": 7.699
+        },
+        {
+          "text": "i",
+          "start": 7.759,
+          "end": 7.799
+        },
+        {
+          "text": "gruppi",
+          "start": 7.799,
+          "end": 8.059
+        },
+        {
+          "text": "trovati",
+          "start": 8.099,
+          "end": 8.399
+        },
+        {
+          "text": "nella",
+          "start": 8.439,
+          "end": 8.619
+        },
+        {
+          "text": "prima.",
+          "start": 8.659,
+          "end": 8.879
+        }
+      ]
+    },
+    {
+      "start": 9.659,
+      "end": 11.84,
+      "text": "Porti i gruppi nella seconda vista,",
+      "words": [
+        {
+          "text": "Porti",
+          "start": 9.659,
+          "end": 9.939
+        },
+        {
+          "text": "i",
+          "start": 10.16,
+          "end": 10.2
+        },
+        {
+          "text": "gruppi",
+          "start": 10.28,
+          "end": 10.68
+        },
+        {
+          "text": "nella",
+          "start": 10.86,
+          "end": 11.06
+        },
+        {
+          "text": "seconda",
+          "start": 11.16,
+          "end": 11.52
+        },
+        {
+          "text": "vista,",
+          "start": 11.56,
+          "end": 11.84
+        }
+      ]
+    },
+    {
+      "start": 12.44,
+      "end": 13.62,
+      "text": "e lì calcoli i centri.",
+      "words": [
+        {
+          "text": "e",
+          "start": 12.44,
+          "end": 12.48
+        },
+        {
+          "text": "lì",
+          "start": 12.54,
+          "end": 12.62
+        },
+        {
+          "text": "calcoli",
+          "start": 12.82,
+          "end": 13.18
+        },
+        {
+          "text": "i",
+          "start": 13.22,
+          "end": 13.26
+        },
+        {
+          "text": "centri.",
+          "start": 13.26,
+          "end": 13.62
+        }
+      ]
+    },
+    {
+      "start": 14.28,
+      "end": 14.86,
+      "text": "Riassegni.",
+      "words": [
+        {
+          "text": "Riassegni.",
+          "start": 14.28,
+          "end": 14.86
+        }
+      ]
+    },
+    {
+      "start": 15.6,
+      "end": 17.121,
+      "text": "C in questa vista vale sei,",
+      "words": [
+        {
+          "text": "C",
+          "start": 15.6,
+          "end": 15.64
+        },
+        {
+          "text": "in",
+          "start": 15.941,
+          "end": 16.001
+        },
+        {
+          "text": "questa",
+          "start": 16.041,
+          "end": 16.241
+        },
+        {
+          "text": "vista",
+          "start": 16.281,
+          "end": 16.521
+        },
+        {
+          "text": "vale",
+          "start": 16.581,
+          "end": 16.781
+        },
+        {
+          "text": "sei,",
+          "start": 16.881,
+          "end": 17.121
+        }
+      ]
+    },
+    {
+      "start": 17.701,
+      "end": 18.521,
+      "text": "quindi cambia gruppo.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 17.701,
+          "end": 17.901
+        },
+        {
+          "text": "cambia",
+          "start": 18.001,
+          "end": 18.221
+        },
+        {
+          "text": "gruppo.",
+          "start": 18.241,
+          "end": 18.521
+        }
+      ]
+    },
+    {
+      "start": 19.321,
+      "end": 21.361,
+      "text": "D vale quattro, e cambia anche lui.",
+      "words": [
+        {
+          "text": "D",
+          "start": 19.321,
+          "end": 19.361
+        },
+        {
+          "text": "vale",
+          "start": 19.601,
+          "end": 19.781
+        },
+        {
+          "text": "quattro,",
+          "start": 19.821,
+          "end": 20.241
+        },
+        {
+          "text": "e",
+          "start": 20.741,
+          "end": 20.781
+        },
+        {
+          "text": "cambia",
+          "start": 20.821,
+          "end": 21.001
+        },
+        {
+          "text": "anche",
+          "start": 21.041,
+          "end": 21.161
+        },
+        {
+          "text": "lui.",
+          "start": 21.201,
+          "end": 21.361
+        }
+      ]
+    },
+    {
+      "start": 22.302,
+      "end": 24.182,
+      "text": "Riporti i gruppi nella prima,",
+      "words": [
+        {
+          "text": "Riporti",
+          "start": 22.302,
+          "end": 22.842
+        },
+        {
+          "text": "i",
+          "start": 22.882,
+          "end": 22.922
+        },
+        {
+          "text": "gruppi",
+          "start": 22.942,
+          "end": 23.302
+        },
+        {
+          "text": "nella",
+          "start": 23.542,
+          "end": 23.782
+        },
+        {
+          "text": "prima,",
+          "start": 23.842,
+          "end": 24.182
+        }
+      ]
+    },
+    {
+      "start": 24.862,
+      "end": 25.842,
+      "text": "e ricalcoli i centri.",
+      "words": [
+        {
+          "text": "e",
+          "start": 24.862,
+          "end": 24.902
+        },
+        {
+          "text": "ricalcoli",
+          "start": 25.002,
+          "end": 25.442
+        },
+        {
+          "text": "i",
+          "start": 25.462,
+          "end": 25.502
+        },
+        {
+          "text": "centri.",
+          "start": 25.482,
+          "end": 25.842
+        }
+      ]
+    },
+    {
+      "start": 26.442,
+      "end": 28.023,
+      "text": "E lì C e D tornano indietro.",
+      "words": [
+        {
+          "text": "E",
+          "start": 26.442,
+          "end": 26.482
+        },
+        {
+          "text": "lì",
+          "start": 26.542,
+          "end": 26.622
+        },
+        {
+          "text": "C",
+          "start": 26.822,
+          "end": 26.862
+        },
+        {
+          "text": "e",
+          "start": 26.982,
+          "end": 27.022
+        },
+        {
+          "text": "D",
+          "start": 27.062,
+          "end": 27.102
+        },
+        {
+          "text": "tornano",
+          "start": 27.382,
+          "end": 27.682
+        },
+        {
+          "text": "indietro.",
+          "start": 27.722,
+          "end": 28.023
+        }
+      ]
+    },
+    {
+      "start": 29.043,
+      "end": 30.803,
+      "text": "Che cosa è passato da una vista all'altra?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 29.043,
+          "end": 29.123
+        },
+        {
+          "text": "cosa",
+          "start": 29.203,
+          "end": 29.363
+        },
+        {
+          "text": "è",
+          "start": 29.403,
+          "end": 29.443
+        },
+        {
+          "text": "passato",
+          "start": 29.483,
+          "end": 29.883
+        },
+        {
+          "text": "da",
+          "start": 29.923,
+          "end": 29.963
+        },
+        {
+          "text": "una",
+          "start": 30.023,
+          "end": 30.103
+        },
+        {
+          "text": "vista",
+          "start": 30.143,
+          "end": 30.343
+        },
+        {
+          "text": "all'altra?",
+          "start": 30.383,
+          "end": 30.803
+        }
+      ]
+    },
+    {
+      "start": 31.743,
+      "end": 34.364,
+      "text": "Solo le etichette, mai i numeri.",
+      "words": [
+        {
+          "text": "Solo",
+          "start": 31.743,
+          "end": 32.063
+        },
+        {
+          "text": "le",
+          "start": 32.243,
+          "end": 32.343
+        },
+        {
+          "text": "etichette,",
+          "start": 32.403,
+          "end": 32.963
+        },
+        {
+          "text": "mai",
+          "start": 33.563,
+          "end": 33.824
+        },
+        {
+          "text": "i",
+          "start": 34.004,
+          "end": 34.044
+        },
+        {
+          "text": "numeri.",
+          "start": 34.064,
+          "end": 34.364
+        }
+      ]
+    },
+    {
+      "start": 35.004,
+      "end": 37.644,
+      "text": "E le due viste, su C e D, restano in disaccordo.",
+      "words": [
+        {
+          "text": "E",
+          "start": 35.004,
+          "end": 35.044
+        },
+        {
+          "text": "le",
+          "start": 35.084,
+          "end": 35.144
+        },
+        {
+          "text": "due",
+          "start": 35.164,
+          "end": 35.284
+        },
+        {
+          "text": "viste,",
+          "start": 35.304,
+          "end": 35.584
+        },
+        {
+          "text": "su",
+          "start": 35.744,
+          "end": 35.824
+        },
+        {
+          "text": "C",
+          "start": 35.924,
+          "end": 35.964
+        },
+        {
+          "text": "e",
+          "start": 36.084,
+          "end": 36.124
+        },
+        {
+          "text": "D,",
+          "start": 36.204,
+          "end": 36.244
+        },
+        {
+          "text": "restano",
+          "start": 36.584,
+          "end": 36.904
+        },
+        {
+          "text": "in",
+          "start": 37.004,
+          "end": 37.084
+        },
+        {
+          "text": "disaccordo.",
+          "start": 37.104,
+          "end": 37.644
+        }
+      ]
+    }
+  ]
+}

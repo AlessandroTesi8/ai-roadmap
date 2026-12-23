@@ -1,0 +1,741 @@
+{
+  "duration": 52.077,
+  "segments": [
+    {
+      "start": 0.719,
+      "end": 4.219,
+      "text": "Dodici clienti di una compagnia telefonica: sei disdicono, sei no.",
+      "words": [
+        {
+          "text": "Dodici",
+          "start": 0.719,
+          "end": 0.999
+        },
+        {
+          "text": "clienti",
+          "start": 1.039,
+          "end": 1.419
+        },
+        {
+          "text": "di",
+          "start": 1.479,
+          "end": 1.5190000000000001
+        },
+        {
+          "text": "una",
+          "start": 1.539,
+          "end": 1.639
+        },
+        {
+          "text": "compagnia",
+          "start": 1.679,
+          "end": 2.059
+        },
+        {
+          "text": "telefonica:",
+          "start": 2.099,
+          "end": 2.639
+        },
+        {
+          "text": "sei",
+          "start": 3.119,
+          "end": 3.239
+        },
+        {
+          "text": "disdicono,",
+          "start": 3.279,
+          "end": 3.799
+        },
+        {
+          "text": "sei",
+          "start": 3.979,
+          "end": 4.119
+        },
+        {
+          "text": "no.",
+          "start": 4.159,
+          "end": 4.219
+        }
+      ]
+    },
+    {
+      "start": 4.819,
+      "end": 6.739,
+      "text": "Quattro attributi, e si usa l'errore.",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 4.819,
+          "end": 5.099
+        },
+        {
+          "text": "attributi,",
+          "start": 5.119,
+          "end": 5.559
+        },
+        {
+          "text": "e",
+          "start": 5.819,
+          "end": 5.859
+        },
+        {
+          "text": "si",
+          "start": 5.959,
+          "end": 6.019
+        },
+        {
+          "text": "usa",
+          "start": 6.079,
+          "end": 6.219
+        },
+        {
+          "text": "l'errore.",
+          "start": 6.299,
+          "end": 6.739
+        }
+      ]
+    },
+    {
+      "start": 7.539,
+      "end": 10.599,
+      "text": "Stato: italiani due sì e un no, un errore.",
+      "words": [
+        {
+          "text": "Stato:",
+          "start": 7.539,
+          "end": 7.799
+        },
+        {
+          "text": "italiani",
+          "start": 8.319,
+          "end": 8.739
+        },
+        {
+          "text": "due",
+          "start": 8.899,
+          "end": 9.039
+        },
+        {
+          "text": "sì",
+          "start": 9.119,
+          "end": 9.199
+        },
+        {
+          "text": "e",
+          "start": 9.419,
+          "end": 9.459
+        },
+        {
+          "text": "un",
+          "start": 9.519,
+          "end": 9.579
+        },
+        {
+          "text": "no,",
+          "start": 9.619,
+          "end": 9.699
+        },
+        {
+          "text": "un",
+          "start": 10.139,
+          "end": 10.239
+        },
+        {
+          "text": "errore.",
+          "start": 10.279,
+          "end": 10.599
+        }
+      ]
+    },
+    {
+      "start": 11.219,
+      "end": 13.44,
+      "text": "Tedeschi quattro e cinque, quattro errori.",
+      "words": [
+        {
+          "text": "Tedeschi",
+          "start": 11.219,
+          "end": 11.6
+        },
+        {
+          "text": "quattro",
+          "start": 11.74,
+          "end": 12.08
+        },
+        {
+          "text": "e",
+          "start": 12.12,
+          "end": 12.16
+        },
+        {
+          "text": "cinque,",
+          "start": 12.22,
+          "end": 12.6
+        },
+        {
+          "text": "quattro",
+          "start": 12.84,
+          "end": 13.1
+        },
+        {
+          "text": "errori.",
+          "start": 13.14,
+          "end": 13.44
+        }
+      ]
+    },
+    {
+      "start": 13.94,
+      "end": 14.68,
+      "text": "Cinque su dodici.",
+      "words": [
+        {
+          "text": "Cinque",
+          "start": 13.94,
+          "end": 14.22
+        },
+        {
+          "text": "su",
+          "start": 14.24,
+          "end": 14.32
+        },
+        {
+          "text": "dodici.",
+          "start": 14.38,
+          "end": 14.68
+        }
+      ]
+    },
+    {
+      "start": 15.56,
+      "end": 19.4,
+      "text": "Contratto, a tre rami: un errore, uno, due.",
+      "words": [
+        {
+          "text": "Contratto,",
+          "start": 15.56,
+          "end": 16.08
+        },
+        {
+          "text": "a",
+          "start": 16.68,
+          "end": 16.72
+        },
+        {
+          "text": "tre",
+          "start": 16.8,
+          "end": 16.92
+        },
+        {
+          "text": "rami:",
+          "start": 17.0,
+          "end": 17.26
+        },
+        {
+          "text": "un",
+          "start": 17.74,
+          "end": 17.8
+        },
+        {
+          "text": "errore,",
+          "start": 17.86,
+          "end": 18.22
+        },
+        {
+          "text": "uno,",
+          "start": 18.68,
+          "end": 18.84
+        },
+        {
+          "text": "due.",
+          "start": 19.24,
+          "end": 19.4
+        }
+      ]
+    },
+    {
+      "start": 20.1,
+      "end": 20.92,
+      "text": "Quattro su dodici.",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 20.1,
+          "end": 20.42
+        },
+        {
+          "text": "su",
+          "start": 20.48,
+          "end": 20.54
+        },
+        {
+          "text": "dodici.",
+          "start": 20.6,
+          "end": 20.92
+        }
+      ]
+    },
+    {
+      "start": 21.72,
+      "end": 22.98,
+      "text": "Sesso e chiamate: cinque.",
+      "words": [
+        {
+          "text": "Sesso",
+          "start": 21.72,
+          "end": 21.92
+        },
+        {
+          "text": "e",
+          "start": 21.96,
+          "end": 22.0
+        },
+        {
+          "text": "chiamate:",
+          "start": 22.02,
+          "end": 22.38
+        },
+        {
+          "text": "cinque.",
+          "start": 22.66,
+          "end": 22.98
+        }
+      ]
+    },
+    {
+      "start": 23.681,
+      "end": 24.541,
+      "text": "Vince il contratto.",
+      "words": [
+        {
+          "text": "Vince",
+          "start": 23.681,
+          "end": 23.961
+        },
+        {
+          "text": "il",
+          "start": 24.001,
+          "end": 24.061
+        },
+        {
+          "text": "contratto.",
+          "start": 24.081,
+          "end": 24.541
+        }
+      ]
+    },
+    {
+      "start": 25.641,
+      "end": 26.721,
+      "text": "Poi si scende in ogni ramo.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 25.641,
+          "end": 25.761
+        },
+        {
+          "text": "si",
+          "start": 25.801,
+          "end": 25.881
+        },
+        {
+          "text": "scende",
+          "start": 25.921,
+          "end": 26.161
+        },
+        {
+          "text": "in",
+          "start": 26.201,
+          "end": 26.261
+        },
+        {
+          "text": "ogni",
+          "start": 26.301,
+          "end": 26.461
+        },
+        {
+          "text": "ramo.",
+          "start": 26.521,
+          "end": 26.721
+        }
+      ]
+    },
+    {
+      "start": 27.521,
+      "end": 29.461,
+      "text": "Nel ramo C ci sono tre sì e un no,",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 27.521,
+          "end": 27.621
+        },
+        {
+          "text": "ramo",
+          "start": 27.661,
+          "end": 27.821
+        },
+        {
+          "text": "C",
+          "start": 27.901,
+          "end": 27.941
+        },
+        {
+          "text": "ci",
+          "start": 28.081,
+          "end": 28.161
+        },
+        {
+          "text": "sono",
+          "start": 28.221,
+          "end": 28.381
+        },
+        {
+          "text": "tre",
+          "start": 28.521,
+          "end": 28.681
+        },
+        {
+          "text": "sì",
+          "start": 28.761,
+          "end": 28.861
+        },
+        {
+          "text": "e",
+          "start": 29.121,
+          "end": 29.161
+        },
+        {
+          "text": "un",
+          "start": 29.221,
+          "end": 29.321
+        },
+        {
+          "text": "no,",
+          "start": 29.361,
+          "end": 29.461
+        }
+      ]
+    },
+    {
+      "start": 29.861,
+      "end": 32.501,
+      "text": "e nessuna domanda fa meglio di un errore: ci si ferma.",
+      "words": [
+        {
+          "text": "e",
+          "start": 29.861,
+          "end": 29.901
+        },
+        {
+          "text": "nessuna",
+          "start": 30.001,
+          "end": 30.301
+        },
+        {
+          "text": "domanda",
+          "start": 30.341,
+          "end": 30.601
+        },
+        {
+          "text": "fa",
+          "start": 30.641,
+          "end": 30.701
+        },
+        {
+          "text": "meglio",
+          "start": 30.741,
+          "end": 30.961
+        },
+        {
+          "text": "di",
+          "start": 31.001,
+          "end": 31.061
+        },
+        {
+          "text": "un",
+          "start": 31.081,
+          "end": 31.161
+        },
+        {
+          "text": "errore:",
+          "start": 31.221,
+          "end": 31.561
+        },
+        {
+          "text": "ci",
+          "start": 31.961,
+          "end": 32.041
+        },
+        {
+          "text": "si",
+          "start": 32.101,
+          "end": 32.181
+        },
+        {
+          "text": "ferma.",
+          "start": 32.221,
+          "end": 32.501
+        }
+      ]
+    },
+    {
+      "start": 33.901,
+      "end": 36.062,
+      "text": "Nel ramo T lo stato separa perfettamente.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 33.901,
+          "end": 34.021
+        },
+        {
+          "text": "ramo",
+          "start": 34.061,
+          "end": 34.201
+        },
+        {
+          "text": "T",
+          "start": 34.301,
+          "end": 34.341
+        },
+        {
+          "text": "lo",
+          "start": 34.581,
+          "end": 34.661
+        },
+        {
+          "text": "stato",
+          "start": 34.701,
+          "end": 34.921
+        },
+        {
+          "text": "separa",
+          "start": 35.001,
+          "end": 35.262
+        },
+        {
+          "text": "perfettamente.",
+          "start": 35.342,
+          "end": 36.062
+        }
+      ]
+    },
+    {
+      "start": 36.662,
+      "end": 39.062,
+      "text": "Nel ramo Y il sesso dimezza gli errori.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 36.662,
+          "end": 36.782
+        },
+        {
+          "text": "ramo",
+          "start": 36.822,
+          "end": 36.982
+        },
+        {
+          "text": "Y",
+          "start": 37.102,
+          "end": 37.142
+        },
+        {
+          "text": "il",
+          "start": 37.722,
+          "end": 37.802
+        },
+        {
+          "text": "sesso",
+          "start": 37.902,
+          "end": 38.242
+        },
+        {
+          "text": "dimezza",
+          "start": 38.302,
+          "end": 38.642
+        },
+        {
+          "text": "gli",
+          "start": 38.642,
+          "end": 38.742
+        },
+        {
+          "text": "errori.",
+          "start": 38.762,
+          "end": 39.062
+        }
+      ]
+    },
+    {
+      "start": 40.002,
+      "end": 42.222,
+      "text": "Infine ripassi i dodici clienti nell'albero:",
+      "words": [
+        {
+          "text": "Infine",
+          "start": 40.002,
+          "end": 40.302
+        },
+        {
+          "text": "ripassi",
+          "start": 40.402,
+          "end": 40.882
+        },
+        {
+          "text": "i",
+          "start": 40.922,
+          "end": 40.962
+        },
+        {
+          "text": "dodici",
+          "start": 40.962,
+          "end": 41.242
+        },
+        {
+          "text": "clienti",
+          "start": 41.282,
+          "end": 41.642
+        },
+        {
+          "text": "nell'albero:",
+          "start": 41.682,
+          "end": 42.222
+        }
+      ]
+    },
+    {
+      "start": 42.822,
+      "end": 44.922,
+      "text": "due falsi positivi, dieci giusti.",
+      "words": [
+        {
+          "text": "due",
+          "start": 42.822,
+          "end": 43.002
+        },
+        {
+          "text": "falsi",
+          "start": 43.042,
+          "end": 43.322
+        },
+        {
+          "text": "positivi,",
+          "start": 43.362,
+          "end": 43.842
+        },
+        {
+          "text": "dieci",
+          "start": 44.342,
+          "end": 44.582
+        },
+        {
+          "text": "giusti.",
+          "start": 44.622,
+          "end": 44.922
+        }
+      ]
+    },
+    {
+      "start": 45.882,
+      "end": 48.963,
+      "text": "Il modo di svolgerlo è questo: una tabellina per attributo,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 45.882,
+          "end": 45.962
+        },
+        {
+          "text": "modo",
+          "start": 46.002,
+          "end": 46.162
+        },
+        {
+          "text": "di",
+          "start": 46.202,
+          "end": 46.262
+        },
+        {
+          "text": "svolgerlo",
+          "start": 46.302,
+          "end": 46.742
+        },
+        {
+          "text": "è",
+          "start": 46.782,
+          "end": 46.822
+        },
+        {
+          "text": "questo:",
+          "start": 46.842,
+          "end": 47.143
+        },
+        {
+          "text": "una",
+          "start": 47.623,
+          "end": 47.743
+        },
+        {
+          "text": "tabellina",
+          "start": 47.783,
+          "end": 48.223
+        },
+        {
+          "text": "per",
+          "start": 48.323,
+          "end": 48.443
+        },
+        {
+          "text": "attributo,",
+          "start": 48.483,
+          "end": 48.963
+        }
+      ]
+    },
+    {
+      "start": 49.363,
+      "end": 51.483,
+      "text": "e la regola di stop scritta esplicitamente.",
+      "words": [
+        {
+          "text": "e",
+          "start": 49.363,
+          "end": 49.403
+        },
+        {
+          "text": "la",
+          "start": 49.463,
+          "end": 49.523
+        },
+        {
+          "text": "regola",
+          "start": 49.543,
+          "end": 49.803
+        },
+        {
+          "text": "di",
+          "start": 49.843,
+          "end": 49.903
+        },
+        {
+          "text": "stop",
+          "start": 49.943,
+          "end": 50.163
+        },
+        {
+          "text": "scritta",
+          "start": 50.243,
+          "end": 50.563
+        },
+        {
+          "text": "esplicitamente.",
+          "start": 50.703,
+          "end": 51.483
+        }
+      ]
+    }
+  ]
+}
