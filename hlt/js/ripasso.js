@@ -4,6 +4,7 @@ import { applyTheme, getSavedTheme, loadProgress, mountThemeSwitcher, setCourseN
 import { registerMathMacros, renderSlideMath } from "./math.js";
 import { isDue, loadSrs, renderQuestion, setQuizNamespace, shuffle } from "./quiz.js";
 import { EXERCISES } from "./exercises.js";
+import { createExamView } from "./esame.js";
 
 const $ = (s, r = document) => r.querySelector(s);
 const cfg = await loadCourseConfig(".");
@@ -18,6 +19,10 @@ const [bank, manifest, sheet, labs] = await Promise.all(
   ["lessons/quiz-bank.json", "lessons/manifest.json", "labs/formulario.json", "labs/laboratori.json"].map((u) => fetch(u).then((r) => r.json()))
 );
 const view = $("#rp-view");
+// Test fissi con timer: solo per le materie che li hanno (exam.tests in course.config.json).
+const examView = cfg.exam?.tests
+  ? createExamView({ view, ns: cfg.slug, chapters: manifest.lessons, data: await fetch(cfg.exam.tests).then((r) => r.json()) })
+  : null;
 const el = (html) => {
   const t = document.createElement("template");
   t.innerHTML = html.trim();
@@ -87,6 +92,7 @@ const TABS = {
   }],
 
   esame: ["Simulazione", () => {
+    if (examView) return examView.show();
     const nMc = cfg.exam?.mc ?? 5;
     const nNum = cfg.exam?.num ?? 0;
     view.append(el(`<p class="rp-note">${cfg.exam?.note || "L'esame è orale, forse con un piccolo test a scelta multipla prima. Qui trovi 5 domande a crocette senza correzione immediata, poi 2 domande da orale."}</p>`));
@@ -182,6 +188,7 @@ Object.entries(TABS).forEach(([id, [name]]) => {
 function show() {
   const id = TABS[location.hash.slice(1)] ? location.hash.slice(1) : "oggi";
   tabs.querySelectorAll(".rp-tab").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.id === id)));
+  examView?.stop();
   view.innerHTML = "";
   TABS[id][1]();
 }

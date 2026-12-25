@@ -46,8 +46,6 @@
   },
   "math_macros": {},
   "exam": {
-    "note": "L'esame è uno scritto a libro chiuso sugli argomenti del corso. Qui trovi 8 domande a crocette senza correzione immediata, poi 4 esercizi numerici e 2 domande aperte.",
-    "mc": 8,
-    "num": 4
+    "tests": "labs/esami.json"
   }
 }
