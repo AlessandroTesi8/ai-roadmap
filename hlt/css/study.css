@@ -89,7 +89,8 @@
 .study-link:hover { border-color: var(--blue); }
 .study-link strong { display: block; font-size: 0.95rem; }
 .study-link span { font-size: 0.82rem; color: var(--ink-soft); }
-@media (max-width: 900px) { .study-links { grid-template-columns: repeat(2, 1fr); } }
+.study-links:has(> :nth-child(6)) { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) { .study-links, .study-links:has(> :nth-child(6)) { grid-template-columns: repeat(2, 1fr); } }
 
 /* --- Pagina ripasso --- */
 .rp { max-width: 860px; margin: 0 auto; padding: 24px 20px 80px; }

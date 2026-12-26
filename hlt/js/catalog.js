@@ -115,6 +115,12 @@ function mountHeroLia(cardEl, spriteEl) {
 
 async function initCatalog() {
   const cfg = await loadCourseConfig(".");
+  // Strumenti in più della materia: study_links = [[indirizzo, titolo, descrizione], ...] in course.config.json.
+  for (const [href, title, desc] of cfg.study_links || []) {
+    const a = Object.assign(document.createElement("a"), { className: "study-link", href });
+    a.append(Object.assign(document.createElement("strong"), { textContent: title }), Object.assign(document.createElement("span"), { textContent: desc }));
+    document.querySelector(".study-links")?.append(a);
+  }
   setCourseNamespace(cfg.slug);
   mountThemeSwitcher(document.getElementById("catalog-theme-switcher"), cfg.default_theme);
 

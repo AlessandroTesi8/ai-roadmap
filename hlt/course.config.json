@@ -47,5 +47,12 @@
   "math_macros": {},
   "exam": {
     "tests": "labs/esami.json"
-  }
+  },
+  "study_links": [
+    [
+      "labs/memoria.html",
+      "Da memorizzare",
+      "parole chiave e formule"
+    ]
+  ]
 }
